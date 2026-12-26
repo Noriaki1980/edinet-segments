@@ -541,8 +541,11 @@ def main(argv=None):
     state = load_state()
     watch = read_tickers(a.tickers)
     rest = sorted(c for c in groups if c not in watch) if a.all else []
-    # companies never built first, then the rest (only those with a new filing are rebuilt)
-    rest.sort(key=lambda c: (c in state, c))
+    # order: never built → companies still filing (latest annual report within ~15 months) → delisted ones last;
+    # already-built companies are only rebuilt when a new filing appears
+    cutoff = (today - dt.timedelta(days=460)).isoformat()
+    active = lambda c: groups[c][0]["periodEnd"] >= cutoff
+    rest.sort(key=lambda c: (c in state, not active(c), c))
     t0, built, skipped, deferred = time.time(), 0, 0, 0
     for i, code in enumerate(watch + rest):
         reps = groups.get(code, [])
@@ -580,7 +583,10 @@ def main(argv=None):
     done = sum(1 for c in (groups if a.all else watch) if c in state)
     ok = sum(1 for v in state.values() if v.get("status") == "ok")
     none = sum(1 for v in state.values() if v.get("status") == "none")
+    n_active = sum(1 for c in groups if active(c)) if a.all else universe
+    done_active = sum(1 for c in groups if active(c) and c in state) if a.all else done
     summary = (f"updated {today.isoformat()}\ncompanies built: {done}/{universe} (ok {ok}, single segment {none}); "
+               f"currently listed: {done_active}/{n_active}; "
                f"this run: {built} built, {skipped} up to date, {deferred} deferred to the next run\n")
     lines = [f"{c}|{state.get(c, {}).get('status', 'pending')}|{state.get(c, {}).get('rows', 0)} rows" for c in watch]
     (SEG_DIR / "_status.txt").write_text(summary + "\n".join(lines) + "\n", encoding="utf-8")

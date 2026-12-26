@@ -20,7 +20,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 350          # GitHub maximum is 360
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -34,7 +34,7 @@ jobs:
           EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
           TICKERS: ${{ github.event.inputs.tickers }}
           SEG_LABEL_LANG: en          # en = English segment names (falls back to Japanese); ja = Japanese
-        run: python scripts/edinet_segments.py --all --tickers "$TICKERS" --years 9 --budget-min 20 --parse-budget-min 100
+        run: python scripts/edinet_segments.py --all --tickers "$TICKERS" --years 9 --budget-min 15 --parse-budget-min 310
       - name: Commit
         run: |
           git config user.name  "github-actions[bot]"
