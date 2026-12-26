@@ -1,0 +1,19 @@
+#|4119|株式会社日本ピグメントホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|750028000||2018-03-31
+B|2018|Adjustments|-324372000||2018-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|904911000||2019-03-31
+B|2019|Adjustments|-587960000||2019-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|576442000||2020-03-31
+B|2020|Adjustments|-561670000||2020-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|788209000||2021-03-31
+B|2021|Adjustments|-718389000||2021-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|825238000||2022-03-31
+B|2022|Adjustments|-548792000||2022-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|602968000||2023-03-31
+B|2023|Adjustments|-262569000||2023-03-31
+B|2024|China|484060000||2024-03-31
+B|2024|Adjustments|-209705000||2024-03-31
+B|2025|China|3021986000||2025-03-31
+B|2025|Adjustments|-306789000||2025-03-31
+B|2026|China|3688569000||2026-03-31
+B|2026|Adjustments|-354697000||2026-03-31

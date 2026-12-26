@@ -1,0 +1,19 @@
+#|8131|株式会社ミツウロコグループホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3711000000|287000000|2018-03-31
+B|2018|Adjustments|-513000000|-985000000|2018-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3705000000|156000000|2019-03-31
+B|2019|Adjustments|-575000000|-902000000|2019-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3403000000|-26000000|2020-03-31
+B|2020|Adjustments|-589000000|-903000000|2020-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2978000000|-14000000|2021-03-31
+B|2021|Adjustments|-529000000|-858000000|2021-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2132000000|46000000|2022-03-31
+B|2022|Adjustments|-578000000|-1046000000|2022-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2388000000|14000000|2023-03-31
+B|2023|Adjustments|-1220000000|-1161000000|2023-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2705000000|96000000|2024-03-31
+B|2024|Adjustments|-1245000000|-1391000000|2024-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2750000000|21000000|2025-03-31
+B|2025|Adjustments|-1210000000|-1552000000|2025-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3125000000|152000000|2026-03-31
+B|2026|Adjustments|-1168000000|-1725000000|2026-03-31

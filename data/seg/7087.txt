@@ -1,0 +1,17 @@
+#|7087|株式会社ウイルテック|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|283239000||2019-03-31
+B|2019|Adjustments|-202854000||2019-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|303669000||2020-03-31
+B|2020|Adjustments|-215610000||2020-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|631461000|-50588000|2021-03-31
+B|2021|Adjustments|-200680000|-116546000|2021-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|721000000||2022-03-31
+B|2022|Adjustments|-222000000||2022-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|737000000|-48000000|2023-03-31
+B|2023|Adjustments|-278000000|-5000000|2023-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|710000000|-81000000|2024-03-31
+B|2024|Adjustments|-301000000|-21000000|2024-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|112000000|-2000000|2025-03-31
+B|2025|Adjustments|0|-205000000|2025-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|81000000|-35000000|2026-03-31
+B|2026|Adjustments|1000000|-207000000|2026-03-31

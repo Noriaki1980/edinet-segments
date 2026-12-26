@@ -1,0 +1,37 @@
+#|1892|徳倉建設株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|architecture|31584754000|2505316000|2018-03-31
+B|2018|civil engineering|14827285000|1461426000|2018-03-31
+B|2018|real estate|591861000|281208000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|708341000|147308000|2018-03-31
+B|2019|architecture|38893000000|3225000000|2019-03-31
+B|2019|civil engineering|15381000000|1573000000|2019-03-31
+B|2019|real estate|744000000|337000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|694000000|168000000|2019-03-31
+B|2020|real estate|728000000|317000000|2020-03-31
+B|2020|architecture|36135000000|3377000000|2020-03-31
+B|2020|civil engineering|19473000000|1863000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|759000000|200000000|2020-03-31
+B|2021|architecture|34006000000|3452000000|2021-03-31
+B|2021|civil engineering|18649000000|2184000000|2021-03-31
+B|2021|real estate|675000000|293000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1129000000|154000000|2021-03-31
+B|2022|architecture|41704000000|3802000000|2022-03-31
+B|2022|civil engineering|23991000000|2018000000|2022-03-31
+B|2022|real estate|655000000|301000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|613000000|188000000|2022-03-31
+B|2023|architecture|38769000000|2558000000|2023-03-31
+B|2023|civil engineering|18549000000|1546000000|2023-03-31
+B|2023|real estate|708000000|371000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|496000000|131000000|2023-03-31
+B|2024|architecture|43570000000|3424000000|2024-03-31
+B|2024|civil engineering|17927000000|1622000000|2024-03-31
+B|2024|real estate|1687000000|561000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|505000000|131000000|2024-03-31
+B|2025|architecture|49520000000|4329000000|2025-03-31
+B|2025|civil engineering|20585000000|1084000000|2025-03-31
+B|2025|real estate|596000000|264000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|813000000|292000000|2025-03-31
+B|2026|architecture|44909000000|4407000000|2026-03-31
+B|2026|civil engineering|22057000000|2838000000|2026-03-31
+B|2026|real estate|624000000|314000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|585000000|154000000|2026-03-31
