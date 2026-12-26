@@ -89,7 +89,7 @@ def package(fye, prior, seg, geo, **kw):
 
 SEG26 = {"GameAndNetworkServicesReportableSegmentMember": (4600000000000, 4400000000000, 500000000000, 410000000000),
          "MusicReportableSegmentMember": (1800000000000, 1700000000000, 380000000000, 340000000000),
-         "PicturesReportableSegmentMember": (1500000000000, 1450000000000, 120000000000, 110000000000),
+         "PicturesBusinessReportableSegmentsMember": (1500000000000, 1450000000000, 120000000000, 110000000000),   # plural form (Japan GAAP filers)
          "ReportableSegmentsMember": (7900000000000, 7550000000000, 1000000000000, 860000000000),   # aggregate → excluded
          "jpcrp_cor:ReconcilingItemsMember": (-5000000000, -3000000000, -90000000000, -80000000000)}
 GEO26 = {"jpcrp_cor:JapanMember": (2700000000000, 2600000000000), "jpcrp_cor:UnitedStatesMember": (3300000000000, 3100000000000),

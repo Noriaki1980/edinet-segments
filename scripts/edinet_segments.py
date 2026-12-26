@@ -207,13 +207,14 @@ STD_MEMBER_NAMES = {
 
 
 def humanize(member: str) -> str:
-    s = re.sub(r"(ReportableSegments?|Segments?)?Member$", "", member)
+    s = re.sub(r"(Business)?(ReportableSegments?|Segments?)?Member$", "", member)
     s = re.sub(r"(?<=[a-z0-9])(?=[A-Z])|(?<=[A-Z])(?=[A-Z][a-z])", " ", s).strip()
     return s.replace(" And ", " & ") or member
 
 
 def is_aggregate(member: str) -> bool:
-    return bool(re.search(r"ReportableSegmentsMember$|^TotalOf|EntityTotal|^Total|TotalMember$|SegmentsTotal|"
+    # standard totals only — company members may themselves end in "...ReportableSegmentsMember" (e.g. ToyBusinessReportableSegmentsMember)
+    return bool(re.search(r"^ReportableSegmentsMember$|^TotalOf|EntityTotal|^Total|TotalMember$|SegmentsTotal|"
                           r"^ConsolidatedMember$|^NonConsolidatedMember$", member))
 
 
@@ -400,10 +401,10 @@ def parsed(api, doc_id: str, lang: str) -> dict:
     p = PARSED_DIR / f"{doc_id}.json"
     if p.exists():
         j = json.loads(p.read_text(encoding="utf-8"))
-        if j.get("lang") == lang and j.get("v") == 3:
+        if j.get("lang") == lang and j.get("v") == 4:
             return j
     j = parse_xbrl(api.xbrl_zip(doc_id), lang)
-    j.update(docID=doc_id, lang=lang, v=3)
+    j.update(docID=doc_id, lang=lang, v=4)
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(j, ensure_ascii=False), encoding="utf-8")
     return j
