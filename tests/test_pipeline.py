@@ -14,7 +14,8 @@ import edinet_segments as es  # noqa: E402
 PFX = "jpcrp030000-asr_E01777-000"
 
 
-def instance(fye: str, prior: str, seg: dict, geo: dict) -> str:
+def instance(fye: str, prior: str, seg: dict, geo: dict, rev_el="RevenuesFromExternalCustomers", twodim=False,
+             geo_axis="GeographicalInformationAxis") -> str:
     """seg/geo: {member: (cur, prior[, profit_cur, profit_prior])}"""
     def ctx(cid, start, end, axis=None, member=None, extra=None):
         dims = ""
@@ -28,15 +29,23 @@ def instance(fye: str, prior: str, seg: dict, geo: dict) -> str:
     y0 = lambda e: f"{int(e[:4]) - 1}-04-01"
     parts = [ctx("CurrentYearDuration", y0(fye), fye), ctx("Prior1YearDuration", y0(prior), prior)]
     facts = []
-    for axis, data, pre in (("jpcrp_cor:OperatingSegmentsAxis", seg, PFX), (f"{PFX}:GeographicalInformationAxis", geo, "jpcrp_cor")):
+    for axis, data, pre in (("jpcrp_cor:OperatingSegmentsAxis", seg, PFX), (f"{PFX}:{geo_axis}", geo, "jpcrp_cor")):
         for mem, vals in data.items():
             q = f"{pre if not mem.startswith('jpcrp_cor:') else ''}{'' if mem.startswith('jpcrp_cor:') else ':'}{mem}".lstrip(":")
             local = q.split(":")[-1]
             for per, end, k in (("CurrentYearDuration", fye, 0), ("Prior1YearDuration", prior, 1)):
                 cid = f"{per}_{q.replace(':', '')}"
                 parts.append(ctx(cid, y0(end), end, axis, q))
-                facts.append(f'<jpcrp_cor:RevenuesFromExternalCustomers contextRef="{cid}" unitRef="JPY" decimals="-6">{vals[k]}</jpcrp_cor:RevenuesFromExternalCustomers>')
-                if axis.endswith("OperatingSegmentsAxis"):
+                is_seg = axis.endswith("OperatingSegmentsAxis")
+                el = rev_el if is_seg else "RevenuesFromExternalCustomers"
+                val = vals[k] + (0 if (not is_seg or el == "RevenuesFromExternalCustomers") else 7000000000)   # total = external + intersegment
+                facts.append(f'<jpigp_cor:{el} contextRef="{cid}" unitRef="JPY" decimals="-6">{val}</jpigp_cor:{el}>')
+                if is_seg and twodim:     # external sales tagged with a second axis
+                    cid3 = cid + "_ExternalCustomersMember"
+                    parts.append(ctx(cid3, y0(end), end, axis, q).replace("</xbrli:segment>",
+                                 f'<xbrldi:explicitMember dimension="{PFX}:CustomerTypeAxis">{PFX}:ExternalCustomersMember</xbrldi:explicitMember></xbrli:segment>'))
+                    facts.append(f'<jpigp_cor:{el} contextRef="{cid3}" unitRef="JPY" decimals="-6">{vals[k]}</jpigp_cor:{el}>')
+                if is_seg:
                     facts.append(f'<jpcrp_cor:TransactionsWithOtherSegments contextRef="{cid}" unitRef="JPY" decimals="-6">1000000</jpcrp_cor:TransactionsWithOtherSegments>')
                     facts.append(f'<jpcrp_cor:SegmentAssets contextRef="{cid}" unitRef="JPY" decimals="-6">999000000</jpcrp_cor:SegmentAssets>')
                     if len(vals) > 2:
@@ -65,11 +74,11 @@ def labels(lang, mapping):
             + locs + "</link:labelLink></link:linkbase>")
 
 
-def package(fye, prior, seg, geo):
+def package(fye, prior, seg, geo, **kw):
     b = io.BytesIO()
     with zipfile.ZipFile(b, "w") as z:
         base = f"XBRL/PublicDoc/jpcrp030000-asr-001_E01777-000_{fye}_01_2026-06-20"
-        z.writestr(base + ".xbrl", instance(fye, prior, seg, geo))
+        z.writestr(base + ".xbrl", instance(fye, prior, seg, geo, **kw))
         z.writestr(base + "_lab.xml", labels("ja", {"GameAndNetworkServicesReportableSegmentMember": "ゲーム＆ネットワークサービス",
                                                      "MusicReportableSegmentMember": "音楽"}))
         z.writestr(base + "_lab-en.xml", labels("en", {"GameAndNetworkServicesReportableSegmentMember": "Game & Network Services",
@@ -93,7 +102,8 @@ class FakeApi:
     def __init__(self):
         self.calls = 0
         self.docs = {"S100A26": package("2026-03-31", "2025-03-31", SEG26, GEO26),
-                     "S100A25": package("2025-03-31", "2024-03-31", SEG25, GEO25)}
+                     "S100A25": package("2025-03-31", "2024-03-31", SEG25, GEO25, rev_el="SalesAndFinancialServicesRevenueIFRS",
+                                        geo_axis="SalesByCustomerLocationsAxis")}
 
     def doclist(self, date):
         self.calls += 1
@@ -123,7 +133,15 @@ def main():
         # --- parser alone
         p = es.parse_xbrl(api.docs["S100A26"], "en")
         assert p["elements"] == {"revenue": "RevenuesFromExternalCustomers", "profit": "OperatingProfitLossIFRS",
-                                 "geo_revenue": "RevenuesFromExternalCustomers"}, p["elements"]
+                                 "geo_revenue": "RevenuesFromExternalCustomers", "basis": "external"}, p["elements"]
+        p25 = es.parse_xbrl(api.docs["S100A25"], "en")
+        assert p25["elements"]["basis"] == "total" and p25["elements"]["revenue"] == "SalesAndFinancialServicesRevenueIFRS", p25["elements"]
+        assert p25["elements"]["geo_revenue"] == "RevenuesFromExternalCustomers", "geo axis found by its members"
+        # external sales on a second axis → picked up as external
+        p2d = es.parse_xbrl(package("2025-03-31", "2024-03-31", SEG25, GEO25, rev_el="SalesAndFinancialServicesRevenueIFRS", twodim=True), "en")
+        assert p2d["elements"]["basis"] == "external" and "ExternalCustomersMember" in p2d["elements"]["revenue"], p2d["elements"]
+        assert p2d["business"]["CurrentYearDuration"][0]["revenue"] == SEG25["GameAndNetworkServicesReportableSegmentMember"][0]
+        assert any("OperatingSegmentsAxis" in l for l in p["diag"])
         names = [r["name"] for r in p["business"]["CurrentYearDuration"]]
         assert names == ["Game & Network Services", "Music", "Pictures", "Adjustments"], names
         assert p["business"]["CurrentYearDuration"][0]["revenue"] == 4600000000000
@@ -155,7 +173,9 @@ def main():
         assert fys == ["2024", "2025", "2026"], fys
         # FY2025 comes from its own filing (current year), not from the 2026 filing's prior-year column
         row = next(l for l in lines if l.startswith("B|2025|Game"))
-        assert row.split("|")[3] == "4401000000000" and row.split("|")[5] == "2025-03-31", row
+        assert row.split("|")[3] == "4400000000000" and row.split("|")[5] == "2025-03-31", row   # external, from the 2026 filing
+        row24 = next(l for l in lines if l.startswith("B|2024|Game"))
+        assert row24.split("|")[3] == str(int(4400000000000 * 0.95) + 7000000000), row24          # only a total exists for FY2024
 
         # --- what the Excel formula does: TEXTSPLIT(|, LF) → FILTER(kind, fy) → name / value pairs
         d = [l.split("|") for l in feed.split("\n") if l]

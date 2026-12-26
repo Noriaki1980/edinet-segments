@@ -290,35 +290,91 @@ def parse_xbrl(zbytes: bytes, lang: str = "en") -> dict:
             order = (lab_en.get(member), STD_MEMBER_NAMES.get(member, (None, None))[0], lab_ja.get(member))
         return next((x for x in order if x), humanize(member)).replace("|", "/").replace("\n", " ").strip()
 
-    def by_member(axis_pred, period):
+    def by_member(axis_pred, period, extra=None):
+        """single-dimension facts on an axis; with extra=(pred) also 2-dim facts whose other member matches pred"""
         rows: "OrderedDict[str, dict]" = OrderedDict()
         for local, cref, v, unit in facts:
             if not cref.startswith(period + "_"):
                 continue
             dims = ctx.get(cref, [])
-            if len(dims) != 1 or not axis_pred(dims[0][0]):
-                continue
-            rows.setdefault(dims[0][1], {}).setdefault(local, v)
+            if extra is None:
+                if len(dims) != 1 or not axis_pred(dims[0][0]):
+                    continue
+                mem = dims[0][1]
+            else:
+                if len(dims) != 2:
+                    continue
+                main = [d for d in dims if axis_pred(d[0])]
+                other = [d for d in dims if not axis_pred(d[0])]
+                if len(main) != 1 or len(other) != 1 or not extra(other[0][1]):
+                    continue
+                mem = main[0][1]
+            rows.setdefault(mem, {}).setdefault(local, v)
         return rows
 
+    REGION = re.compile(r"Japan|UnitedStates|America|Europe|Asia|China|Overseas|Oceania|Africa|MiddleEast|"
+                        r"OtherAreas|OtherRegions|OtherCountries|Domestic|Foreign", re.I)
+    axes_members: dict[str, list] = {}
+    for dims in ctx.values():
+        for ax, mem in dims:
+            lst = axes_members.setdefault(ax, [])
+            if mem not in lst:
+                lst.append(mem)
     seg_axis = lambda a: a == "OperatingSegmentsAxis"
-    geo_axis = lambda a: a != "OperatingSegmentsAxis" and bool(re.search(r"Geograph|Region|Area|Countr", a))
+    geo_named = [a for a in axes_members if a != "OperatingSegmentsAxis" and re.search(r"Geograph|Region|Area|Countr|Location|Destination", a)]
+    geo_by_members = [a for a, ms in axes_members.items() if a != "OperatingSegmentsAxis" and a not in geo_named
+                      and sum(bool(REGION.search(m)) for m in ms) >= 2]
+    external = lambda m: "External" in m and "Intersegment" not in m and "OtherSegment" not in m
     out = {"fyEnd": dei.get("CurrentFiscalYearEndDateDEI", ""), "standard": dei.get("AccountingStandardsDEI", ""),
-           "filer": dei.get("FilerNameInJapaneseDEI", ""), "business": {}, "geography": {}, "elements": {}}
+           "filer": dei.get("FilerNameInJapaneseDEI", ""), "business": {}, "geography": {}, "elements": {}, "basis": {}}
     for period in ("CurrentYearDuration", "Prior1YearDuration"):
         seg = by_member(seg_axis, period)
         rev, prof = pick_element(seg, "rev"), pick_element(seg, "profit")
-        geo = by_member(geo_axis, period)
-        grev = pick_element(geo, "geo")
+        basis = "external" if rev and _score(rev, "rev") == 0 else ("total" if rev else None)
+        rev_src, rev_label = seg, rev
+        if basis != "external":                       # external sales tagged with a second axis?
+            seg2 = by_member(seg_axis, period, extra=external)
+            rev2 = pick_element(seg2, "rev")
+            if rev2:
+                mem2 = next(o[1] for c in ctx.values() if len(c) == 2 for o in c if external(o[1]))
+                rev_src, rev, rev_label, basis = seg2, rev2, f"{rev2}[{mem2}]", "external"
+        grev, geo = None, OrderedDict()
+        for axes in (geo_named, geo_by_members):
+            for ax in axes:
+                g = by_member(lambda a, ax=ax: a == ax, period)
+                e = pick_element(g, "geo")
+                if e:
+                    grev, geo = e, g
+                    break
+            if grev:
+                break
         if period == "CurrentYearDuration":
-            out["elements"] = {"revenue": rev, "profit": prof, "geo_revenue": grev}
+            out["elements"] = {"revenue": rev_label, "profit": prof, "geo_revenue": grev, "basis": basis}
             out["currency"] = units.get(rev or "", "") or "JPY"
+        out["basis"][period] = basis
         out["business"][period] = [
-            {"member": m, "name": label(m), "revenue": d.get(rev), "profit": d.get(prof) if prof else None}
-            for m, d in seg.items() if rev and not is_aggregate(m) and d.get(rev) is not None]
+            {"member": m, "name": label(m), "revenue": rev_src.get(m, {}).get(rev),
+             "profit": seg.get(m, {}).get(prof) if prof else None}
+            for m in (rev_src if rev else {}) if not is_aggregate(m) and rev_src[m].get(rev) is not None]
         out["geography"][period] = [
             {"member": m, "name": label(m), "revenue": d.get(grev)}
             for m, d in geo.items() if grev and not is_aggregate(m) and d.get(grev) is not None]
+    # diagnostics: which axes / elements exist (current year) — written to data/diag/<code>.txt
+    combos: dict[tuple, Counter] = {}
+    for local, cref, v, unit in facts:
+        if not cref.startswith("CurrentYearDuration_"):
+            continue
+        axes = tuple(sorted(a for a, _ in ctx.get(cref, [])))
+        if axes:
+            combos.setdefault(axes, Counter())[local] += 1
+    diag = []
+    for axes, cnt in sorted(combos.items(), key=lambda kv: (not any("Segment" in a for a in kv[0]), -sum(kv[1].values()))):
+        if len(diag) >= 40:
+            break
+        diag.append(" × ".join(axes) + "  →  " + ", ".join(f"{k}({n})" for k, n in cnt.most_common(12)))
+    diag.append("AXES: " + " | ".join(f"{a}: {', '.join(ms[:8])}" for a, ms in axes_members.items()
+                                      if a not in ("ConsolidatedOrNonConsolidatedAxis",))[:6000])
+    out["diag"] = diag
     return out
 
 
@@ -344,10 +400,10 @@ def parsed(api, doc_id: str, lang: str) -> dict:
     p = PARSED_DIR / f"{doc_id}.json"
     if p.exists():
         j = json.loads(p.read_text(encoding="utf-8"))
-        if j.get("lang") == lang and j.get("v") == 2:
+        if j.get("lang") == lang and j.get("v") == 3:
             return j
     j = parse_xbrl(api.xbrl_zip(doc_id), lang)
-    j.update(docID=doc_id, lang=lang, v=2)
+    j.update(docID=doc_id, lang=lang, v=3)
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(j, ensure_ascii=False), encoding="utf-8")
     return j
@@ -364,7 +420,7 @@ def prior_end(fye: str) -> str:
 def build_feed(code: str, reps: list[dict], api, lang: str, max_years: int, today: dt.date) -> str | None:
     years: "OrderedDict[str, dict]" = OrderedDict()      # fyEnd -> {"B": [...], "G": [...]}
     meta = {"filer": "", "standard": "", "currency": "JPY"}
-    log_lines, loaded = [], []
+    log_lines, loaded, diag_lines = [], [], []
     for r in reps[:max_years + 1]:
         try:
             j = parsed(api, r["docID"], lang)
@@ -374,20 +430,30 @@ def build_feed(code: str, reps: list[dict], api, lang: str, max_years: int, toda
         fye = j.get("fyEnd") or r["periodEnd"]
         if not meta["filer"]:
             meta.update(filer=j.get("filer") or r["filerName"], standard=j.get("standard", ""), currency=j.get("currency", "JPY"))
+        diag_lines.append(f"## FYE {fye} {r['docID']} elements={j.get('elements')}\n" + "\n".join(j.get("diag", [])))
         log_lines.append(f"  {code}: FYE {fye} {r['docID']} elements={j.get('elements')} "
                          f"B={len(j['business'].get('CurrentYearDuration', []))} G={len(j['geography'].get('CurrentYearDuration', []))}")
         loaded.append((fye, j))
-    # pass 1: each fiscal year as reported in its own filing; pass 2: prior-year columns fill the gaps
-    for period in ("CurrentYearDuration", "Prior1YearDuration"):
-        for fye, j in loaded:
+    # per fiscal year pick: external-customer basis first, then the year's own filing, then newer filings
+    cand: dict[tuple, list] = {}
+    for order, (fye, j) in enumerate(loaded):
+        for period in ("CurrentYearDuration", "Prior1YearDuration"):
             end = fye if period == "CurrentYearDuration" else prior_end(fye)
-            slot = years.setdefault(end, {})
             for kind, key in (("B", "business"), ("G", "geography")):
                 rows = j[key].get(period) or []
-                if rows and kind not in slot:
-                    slot[kind] = rows
+                if not rows:
+                    continue
+                ext = 0 if (kind == "G" or (j.get("basis") or {}).get(period) == "external") else 1
+                cand.setdefault((end, kind), []).append(((ext, 0 if period == "CurrentYearDuration" else 1, order), rows, j["docID"], period))
+    for (end, kind), lst in cand.items():
+        rank, rows, doc, period = min(lst, key=lambda x: x[0])
+        years.setdefault(end, {})[kind] = rows
+        if kind == "B":
+            log_lines.append(f"  {code}: FY {end} business ← {doc} {period} ({'external' if rank[0] == 0 else 'total incl. intersegment'})")
     for l in log_lines:
         log(l)
+    (DATA / "diag").mkdir(parents=True, exist_ok=True)
+    (DATA / "diag" / f"{code}.txt").write_text("\n\n".join(diag_lines) + "\n", encoding="utf-8")
     years = OrderedDict((k, v) for k, v in years.items() if v)
     if not years:
         return None
