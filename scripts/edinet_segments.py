@@ -23,6 +23,7 @@ from __future__ import annotations
 import argparse
 import csv
 import datetime as dt
+import gzip
 import io
 import json
 import os
@@ -386,28 +387,50 @@ def norm_code(t: str) -> str:
     return t
 
 
-def reports_for(code: str, idx: dict[str, dict]) -> list[dict]:
-    sec = code + "0" if len(code) == 4 else code
-    by_end: dict[str, dict] = {}
+def sec_to_code(sec: str) -> str:
+    sec = sec.strip().upper()
+    return sec[:-1] if len(sec) == 5 and sec.endswith("0") else sec
+
+
+def group_reports(idx: dict[str, dict]) -> dict[str, list[dict]]:
+    """code → annual reports (latest submission per fiscal-year end), newest first"""
+    by: dict[str, dict[str, dict]] = {}
     for r in idx.values():
-        if r["secCode"].upper() == sec and r["docTypeCode"] == "120" and r["periodEnd"]:
-            cur = by_end.get(r["periodEnd"])
-            if cur is None or r["submitDateTime"] > cur["submitDateTime"]:
-                by_end[r["periodEnd"]] = r
-    return [by_end[k] for k in sorted(by_end, reverse=True)]
+        if r["docTypeCode"] != "120" or not r["periodEnd"] or not r["secCode"]:
+            continue
+        d = by.setdefault(sec_to_code(r["secCode"]), {})
+        cur = d.get(r["periodEnd"])
+        if cur is None or r["submitDateTime"] > cur["submitDateTime"]:
+            d[r["periodEnd"]] = r
+    return {c: [d[k] for k in sorted(d, reverse=True)] for c, d in by.items()}
+
+
+def reports_for(code: str, idx: dict[str, dict]) -> list[dict]:
+    return group_reports(idx).get(code, [])
 
 
 def parsed(api, doc_id: str, lang: str) -> dict:
-    p = PARSED_DIR / f"{doc_id}.json"
-    if p.exists():
-        j = json.loads(p.read_text(encoding="utf-8"))
-        if j.get("lang") == lang and j.get("v") == 4:
-            return j
+    """XBRL → segment rows. Cached compactly (gzip, no diagnostics) in data/cache/parsed/<docID>.json.gz."""
+    pz, pj = PARSED_DIR / f"{doc_id}.json.gz", PARSED_DIR / f"{doc_id}.json"
+    for path, opener in ((pz, gzip.open), (pj, open)):
+        if path.exists():
+            with opener(path, "rt", encoding="utf-8") as f:
+                j = json.load(f)
+            if j.get("lang") == lang and j.get("v", 0) >= 4:
+                if path == pj:                      # migrate the old uncompressed cache
+                    _save_cache(pz, j); pj.unlink()
+                return j
     j = parse_xbrl(api.xbrl_zip(doc_id), lang)
-    j.update(docID=doc_id, lang=lang, v=4)
-    p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_text(json.dumps(j, ensure_ascii=False), encoding="utf-8")
+    j.update(docID=doc_id, lang=lang, v=5)
+    _save_cache(pz, j)
     return j
+
+
+def _save_cache(path: Path, j: dict):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    slim = {k: v for k, v in j.items() if k != "diag"}
+    with gzip.open(path, "wt", encoding="utf-8") as f:
+        json.dump(slim, f, ensure_ascii=False, separators=(",", ":"))
 
 
 def prior_end(fye: str) -> str:
@@ -418,7 +441,7 @@ def prior_end(fye: str) -> str:
         return (d.replace(day=28, year=d.year - 1)).isoformat()
 
 
-def build_feed(code: str, reps: list[dict], api, lang: str, max_years: int, today: dt.date) -> str | None:
+def build_feed(code: str, reps: list[dict], api, lang: str, max_years: int, today: dt.date, write_diag: bool = True) -> str | None:
     years: "OrderedDict[str, dict]" = OrderedDict()      # fyEnd -> {"B": [...], "G": [...]}
     meta = {"filer": "", "standard": "", "currency": "JPY"}
     log_lines, loaded, diag_lines = [], [], []
@@ -431,7 +454,7 @@ def build_feed(code: str, reps: list[dict], api, lang: str, max_years: int, toda
         fye = j.get("fyEnd") or r["periodEnd"]
         if not meta["filer"]:
             meta.update(filer=j.get("filer") or r["filerName"], standard=j.get("standard", ""), currency=j.get("currency", "JPY"))
-        diag_lines.append(f"## FYE {fye} {r['docID']} elements={j.get('elements')}\n" + "\n".join(j.get("diag", [])))
+        diag_lines.append(f"## FYE {fye} {r['docID']} elements={j.get('elements')}" + "".join("\n" + d for d in j.get("diag", [])))
         log_lines.append(f"  {code}: FYE {fye} {r['docID']} elements={j.get('elements')} "
                          f"B={len(j['business'].get('CurrentYearDuration', []))} G={len(j['geography'].get('CurrentYearDuration', []))}")
         loaded.append((fye, j))
@@ -453,8 +476,9 @@ def build_feed(code: str, reps: list[dict], api, lang: str, max_years: int, toda
             log_lines.append(f"  {code}: FY {end} business ← {doc} {period} ({'external' if rank[0] == 0 else 'total incl. intersegment'})")
     for l in log_lines:
         log(l)
-    (DATA / "diag").mkdir(parents=True, exist_ok=True)
-    (DATA / "diag" / f"{code}.txt").write_text("\n\n".join(diag_lines) + "\n", encoding="utf-8")
+    if write_diag and any("\n" in d for d in diag_lines):          # only when freshly parsed (cache has no diagnostics)
+        (DATA / "diag").mkdir(parents=True, exist_ok=True)
+        (DATA / "diag" / f"{code}.txt").write_text("\n\n".join(diag_lines) + "\n", encoding="utf-8")
     years = OrderedDict((k, v) for k, v in years.items() if v)
     if not years:
         return None
@@ -487,11 +511,24 @@ def read_tickers(extra: str) -> list[str]:
     return list(OrderedDict.fromkeys(have + new))
 
 
+STATE = DATA / "seg" / "_state.json"
+
+
+def load_state() -> dict:
+    return json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+
+
+def save_state(st: dict):
+    STATE.write_text(json.dumps(st, ensure_ascii=False, separators=(",", ":"), sort_keys=True), encoding="utf-8")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--tickers", default="", help="extra codes, e.g. '6758,7203' (added to tickers.txt)")
+    ap.add_argument("--all", action="store_true", help="build feeds for every listed company in the index (resumable)")
     ap.add_argument("--years", type=int, default=9, help="fiscal years to keep (and to index)")
     ap.add_argument("--budget-min", type=float, default=50, help="time budget for the index back-fill per run")
+    ap.add_argument("--parse-budget-min", type=float, default=90, help="time budget for building feeds per run")
     ap.add_argument("--lang", default=os.environ.get("SEG_LABEL_LANG", "en"), choices=["en", "ja"])
     ap.add_argument("--skip-index", action="store_true")
     a = ap.parse_args(argv)
@@ -499,24 +536,55 @@ def main(argv=None):
     api = Edinet(os.environ.get("EDINET_API_KEY", ""))
     if not a.skip_index:
         update_index(api, a.years, a.budget_min * 60, today)
-    idx = load_index()
+    groups = group_reports(load_index())
     SEG_DIR.mkdir(parents=True, exist_ok=True)
-    status = []
-    for code in read_tickers(a.tickers):
-        reps = reports_for(code, idx)
+    state = load_state()
+    watch = read_tickers(a.tickers)
+    rest = sorted(c for c in groups if c not in watch) if a.all else []
+    # companies never built first, then the rest (only those with a new filing are rebuilt)
+    rest.sort(key=lambda c: (c in state, c))
+    t0, built, skipped, deferred = time.time(), 0, 0, 0
+    for i, code in enumerate(watch + rest):
+        reps = groups.get(code, [])
         if not reps:
-            log(f"{code}: no annual report in the index yet (the back-fill may still be running)")
-            status.append(f"{code}|pending")
+            if code in watch:
+                log(f"{code}: no annual report in the index yet (the back-fill may still be running)")
             continue
-        feed = build_feed(code, reps, api, a.lang, a.years, today)
-        if feed is None:
-            status.append(f"{code}|no segment data")
+        docs = [r["docID"] for r in reps[:a.years + 1]]
+        st = state.get(code, {})
+        if st.get("docs") == docs and (SEG_DIR / f"{code}.txt").exists():
+            skipped += 1
             continue
+        if code not in watch and time.time() - t0 > a.parse_budget_min * 60:
+            deferred += 1
+            continue
+        try:
+            feed = build_feed(code, reps, api, a.lang, a.years, today, write_diag=code in watch)
+        except Exception as e:  # noqa: BLE001 — never let one company stop the run
+            log(f"{code}: failed — {e}")
+            continue
+        if feed is None:      # single-segment companies: header only, so Excel can say so
+            name = reps[0].get("filerName", "")
+            feed = f"#|{code}|{name}||JPY|no segment breakdown in the annual report (single segment) · checked {today.isoformat()}\n"
+            status = "none"
+        else:
+            status = "ok"
         (SEG_DIR / f"{code}.txt").write_text(feed, encoding="utf-8", newline="\n")
-        n = feed.count("\n") - 1
-        log(f"{code}: wrote data/seg/{code}.txt ({n} rows)")
-        status.append(f"{code}|ok|{n} rows")
-    (SEG_DIR / "_status.txt").write_text(f"updated {today.isoformat()}\n" + "\n".join(status) + "\n", encoding="utf-8")
+        state[code] = {"docs": docs, "status": status, "rows": feed.count("\n") - 1, "updated": today.isoformat()}
+        built += 1
+        if built % 25 == 0:
+            save_state(state)
+            log(f"progress: {built} built, {skipped} up to date, {round((time.time() - t0) / 60)} min")
+    save_state(state)
+    universe = len(groups) if a.all else len(watch)
+    done = sum(1 for c in (groups if a.all else watch) if c in state)
+    ok = sum(1 for v in state.values() if v.get("status") == "ok")
+    none = sum(1 for v in state.values() if v.get("status") == "none")
+    summary = (f"updated {today.isoformat()}\ncompanies built: {done}/{universe} (ok {ok}, single segment {none}); "
+               f"this run: {built} built, {skipped} up to date, {deferred} deferred to the next run\n")
+    lines = [f"{c}|{state.get(c, {}).get('status', 'pending')}|{state.get(c, {}).get('rows', 0)} rows" for c in watch]
+    (SEG_DIR / "_status.txt").write_text(summary + "\n".join(lines) + "\n", encoding="utf-8")
+    log(summary.strip())
 
 
 if __name__ == "__main__":

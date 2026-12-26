@@ -2,11 +2,11 @@ name: Update EDINET segments
 
 on:
   schedule:
-    - cron: "17 22 * * *"        # 07:17 JST daily: new annual reports + index back-fill
+    - cron: "17 */2 * * *"       # every 2 hours: builds all listed companies (resumable), then only new filings
   workflow_dispatch:
     inputs:
       tickers:
-        description: "Codes to add / refresh, comma-separated (e.g. 6758,7203). Blank = tickers.txt"
+        description: "Codes to refresh first, comma-separated (e.g. 6758,7203). Blank = tickers.txt"
         required: false
         default: ""
 
@@ -20,7 +20,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,16 +29,18 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Offline self-test
         run: python tests/test_pipeline.py > /dev/null
-      - name: Build feeds
+      - name: Build feeds (all listed companies; tickers.txt first)
         env:
           EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
           TICKERS: ${{ github.event.inputs.tickers }}
           SEG_LABEL_LANG: en          # en = English segment names (falls back to Japanese); ja = Japanese
-        run: python scripts/edinet_segments.py --tickers "$TICKERS" --years 9 --budget-min 75
+        run: python scripts/edinet_segments.py --all --tickers "$TICKERS" --years 9 --budget-min 20 --parse-budget-min 100
       - name: Commit
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data tickers.txt
-          git diff --cached --quiet || git commit -m "EDINET segments $(date -u +%F)"
+          git diff --cached --quiet && exit 0
+          git commit -m "EDINET segments $(date -u +'%F %H:%M')"
+          git pull --rebase --autostash
           git push

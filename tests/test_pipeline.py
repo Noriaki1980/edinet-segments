@@ -101,9 +101,11 @@ GEO25 = {k: (v[1], int(v[1] * 0.95)) for k, v in GEO26.items()}
 class FakeApi:
     def __init__(self):
         self.calls = 0
+        self.downloads = 0
         self.docs = {"S100A26": package("2026-03-31", "2025-03-31", SEG26, GEO26),
                      "S100A25": package("2025-03-31", "2024-03-31", SEG25, GEO25, rev_el="SalesAndFinancialServicesRevenueIFRS",
-                                        geo_axis="SalesByCustomerLocationsAxis")}
+                                        geo_axis="SalesByCustomerLocationsAxis"),
+                     "S100B26": package("2026-03-31", "2025-03-31", {}, {})}      # single-segment company
 
     def doclist(self, date):
         self.calls += 1
@@ -112,12 +114,15 @@ class FakeApi:
         if date == "2026-06-20":
             return [dict(base, docID="S100A26", periodEnd="2026-03-31"),
                     dict(base, docID="S100X", docTypeCode="140", periodEnd="2026-03-31")]   # not an annual report
+        if date == "2026-06-24":
+            return [dict(base, docID="S100B26", edinetCode="E00001", secCode="18140", filerName="大末建設株式会社", periodEnd="2026-03-31")]
         if date == "2025-06-21":
             return [dict(base, docID="S100A25", periodEnd="2025-03-31"),
                     dict(base, docID="S100W", withdrawalStatus="1", periodEnd="2025-03-31")]  # withdrawn
         return []
 
     def xbrl_zip(self, doc_id):
+        self.downloads += 1
         return self.docs[doc_id]
 
 
@@ -155,7 +160,7 @@ def main():
         # --- index: the back-fill scans newest → oldest and keeps only annual reports
         es.update_index(api, years=2, budget_s=600, today=today)
         idx = es.load_index()
-        assert set(idx) == {"S100A26", "S100A25"}, set(idx)
+        assert set(idx) == {"S100A26", "S100A25", "S100B26"}, set(idx)
         calls = api.calls
         es.update_index(api, years=2, budget_s=600, today=today)      # second run: only the last 4 days rescanned
         assert api.calls - calls == 4, api.calls - calls
@@ -187,6 +192,17 @@ def main():
         es.Edinet = lambda key: api
         es.main(["--tickers", "6758.T", "--years", "2"])
         assert (tmp / "data/seg/6758.txt").exists() and "6758" in (tmp / "tickers.txt").read_text()
+        # --- --all: every listed company in the index; single-segment → header-only feed; 2nd run downloads nothing
+        es.main(["--all", "--years", "2", "--skip-index"])
+        one = (tmp / "data/seg/1814.txt").read_text(encoding="utf-8")
+        assert one.startswith("#|1814|大末建設株式会社||JPY|no segment breakdown") and one.count("\n") == 1, one
+        st = es.load_state()
+        assert st["1814"]["status"] == "none" and st["6758"]["status"] == "ok", st
+        n = api.downloads
+        es.main(["--all", "--years", "2", "--skip-index"])
+        assert api.downloads == n, "up-to-date companies must not be downloaded again"
+        assert "companies built: 2/2" in (tmp / "data/seg/_status.txt").read_text(encoding="utf-8")
+        assert list((tmp / "data/cache/parsed").glob("*.json.gz")), "compact cache"
         print("\nALL TESTS PASSED")
     finally:
         shutil.rmtree(tmp)
