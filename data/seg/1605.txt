@@ -1,0 +1,43 @@
+#|1605|株式会社INPEX|IFRS|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2018|Japan, Reportable segments [member]|140311000000|29210000000|2018-12-31
+B|2018|Asia and Oceania, Reportable segments [member]|91630000000|27336000000|2018-12-31
+B|2018|Eurasia, Reportable segments [member]|116718000000|31405000000|2018-12-31
+B|2018|Middle East and Africa, Reportable segments [member]|614420000000|412064000000|2018-12-31
+B|2018|Americas, Reportable segments [member]|8308000000|-8751000000|2018-12-31
+B|2019|Japan, Reportable segments [member]|140311000000|29210000000|2019-03-31
+B|2019|Asia and Oceania, Reportable segments [member]|91630000000|27336000000|2019-03-31
+B|2019|Eurasia, Reportable segments [member]|116718000000|31405000000|2019-03-31
+B|2019|Middle East and Africa, Reportable segments [member]|614420000000|412064000000|2019-03-31
+B|2019|Americas, Reportable segments [member]|8308000000|-8751000000|2019-03-31
+B|2019|Japan, Reportable segments [member]|97038000000|13156000000|2019-12-31
+B|2019|Asia and Oceania, Reportable segments [member]|240927000000|117801000000|2019-12-31
+B|2019|Eurasia, Reportable segments [member]|79054000000|20806000000|2019-12-31
+B|2019|Middle East and Africa, Reportable segments [member]|569166000000|364467000000|2019-12-31
+B|2019|Americas, Reportable segments [member]|13819000000|-6545000000|2019-12-31
+B|2020|Japan, Reportable segments [member]|115838000000|14341000000|2020-12-31
+B|2020|Asia and Oceania, Reportable segments [member]|220969000000|56522000000|2020-12-31
+B|2020|Eurasia, Reportable segments [member]|68369000000|4481000000|2020-12-31
+B|2020|Middle East and Africa, Reportable segments [member]|352388000000|186408000000|2020-12-31
+B|2020|Americas, Reportable segments [member]|13481000000|-2128000000|2020-12-31
+B|2021|Japan|130089000000|11464000000|2021-12-31
+B|2021|Asia and Oceania|354919000000|175542000000|2021-12-31
+B|2021|Eurasia|116959000000|30909000000|2021-12-31
+B|2021|Middle East and Africa|618161000000|376065000000|2021-12-31
+B|2021|Americas|24240000000|10276000000|2021-12-31
+B|2022|Japan|207082000000|-13081000000|2022-12-31
+B|2022|Asia and Oceania|510147000000|277597000000|2022-12-31
+B|2022|Eurasia|320803000000|172197000000|2022-12-31
+B|2022|Middle East and Africa|1252913000000|810885000000|2022-12-31
+B|2022|Americas|33712000000|16371000000|2022-12-31
+B|2023|Oil and Gas Japan|232897000000|9000000|2023-12-31
+B|2023|Ichthys Project|373173000000|191271000000|2023-12-31
+B|2023|Other Projects|1528264000000|22772000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30181000000|1924000000|2023-12-31
+B|2024|Oil and Gas Japan|216953000000|3000000|2024-12-31
+B|2024|Ichthys Project|373263000000|116745000000|2024-12-31
+B|2024|Other Projects|1657921000000|26220000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17699000000|2524000000|2024-12-31
+B|2025|Oil and Gas Japan|192176000000|13000000|2025-12-31
+B|2025|Ichthys Project|315069000000|90166000000|2025-12-31
+B|2025|Other Projects|1486928000000|23941000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17176000000|2550000000|2025-12-31

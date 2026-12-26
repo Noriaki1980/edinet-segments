@@ -1,0 +1,28 @@
+#|1420|サンヨーホームズ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Housing business|22534526000|-118706000|2018-03-31
+B|2018|Condominiums|28777565000|2293879000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2805031000|642345000|2018-03-31
+B|2019|Housing business|25461379000|170001000|2019-03-31
+B|2019|Condominiums|25850408000|2412051000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2576886000|-195087000|2019-03-31
+B|2020|Housing business|24441576000|-282965000|2020-03-31
+B|2020|Condominiums|28629893000|1847463000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3279673000|-151923000|2020-03-31
+B|2021|Housing business|21101628000|-511836000|2021-03-31
+B|2021|Condominiums|28449813000|2288887000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3936487000|-134796000|2021-03-31
+B|2022|Housing business|19869935000|-665888000|2022-03-31
+B|2022|Condominiums|27288747000|1996621000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3964725000|-5254000|2022-03-31
+B|2023|Housing business|23032674000|-5446000|2023-03-31
+B|2023|Condominiums|13761251000|598916000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4176700000|-80046000|2023-03-31
+B|2024|Housing business|20803606000|-483596000|2024-03-31
+B|2024|Condominiums|20582078000|2224458000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4474416000|-38231000|2024-03-31
+B|2025|Housing business|20189237000|5748000|2025-03-31
+B|2025|Condominiums|20534088000|1732617000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4795013000|29393000|2025-03-31
+B|2026|Housing business|20549464000|-226980000|2026-03-31
+B|2026|Condominiums|24647894000|3306494000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5305221000|94264000|2026-03-31

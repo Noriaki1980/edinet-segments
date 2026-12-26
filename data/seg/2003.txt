@@ -1,0 +1,28 @@
+#|2003|日東富士製粉株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Milling and grocery, Reportable segments [member]|42661000000|2495000000|2018-03-31
+B|2018|Restaurant, Reportable segments [member]|6675000000|223000000|2018-03-31
+B|2018|Transportation, Reportable segments [member]|223000000|197000000|2018-03-31
+B|2019|Milling and grocery, Reportable segments [member]|47673000000|3752000000|2019-03-31
+B|2019|Restaurant, Reportable segments [member]|7063000000|200000000|2019-03-31
+B|2019|Transportation, Reportable segments [member]|163000000|178000000|2019-03-31
+B|2020|Milling and grocery, Reportable segments [member]|49270000000|4121000000|2020-03-31
+B|2020|Restaurant, Reportable segments [member]|8109000000|246000000|2020-03-31
+B|2020|Transportation, Reportable segments [member]|163000000|169000000|2020-03-31
+B|2021|Milling and grocery, Reportable segments [member]|47278000000|4057000000|2021-03-31
+B|2021|Restaurant, Reportable segments [member]|9116000000|294000000|2021-03-31
+B|2021|Transportation, Reportable segments [member]|149000000|160000000|2021-03-31
+B|2022|Milling and grocery, Reportable segments [member]|49802000000|4049000000|2022-03-31
+B|2022|Restaurant, Reportable segments [member]|9387000000|219000000|2022-03-31
+B|2022|Transportation, Reportable segments [member]|150000000|101000000|2022-03-31
+B|2023|Milling and grocery|59364000000|4775000000|2023-03-31
+B|2023|Restaurant|10027000000|333000000|2023-03-31
+B|2023|Transportation|147000000|149000000|2023-03-31
+B|2024|Milling and grocery, Reportable segments [member]|61361000000|4691000000|2024-03-31
+B|2024|Restaurant|11088000000|365000000|2024-03-31
+B|2024|Transportation|149000000|132000000|2024-03-31
+B|2025|Milling and grocery, Reportable segments [member]|60760000000|4582000000|2025-03-31
+B|2025|Restaurant|11436000000|415000000|2025-03-31
+B|2025|Transportation|144000000|40000000|2025-03-31
+B|2026|Milling and grocery|60492000000|3523000000|2026-03-31
+B|2026|Restaurant|12219000000|216000000|2026-03-31
+B|2026|Transportation|65000000|39000000|2026-03-31

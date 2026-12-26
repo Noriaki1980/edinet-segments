@@ -1,0 +1,34 @@
+#|1808|株式会社長谷工コーポレーション|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction-related Business, Reportable segments [member]|589776000000|91266000000|2018-03-31
+B|2018|Service related Business, Reportable segments [member]|210895000000|13841000000|2018-03-31
+B|2018|Overseas related Business, Reportable segments [member]|12605000000|348000000|2018-03-31
+B|2019|Construction-related Business, Reportable segments [member]|665019000000|87218000000|2019-03-31
+B|2019|Service related Business, Reportable segments [member]|222022000000|15499000000|2019-03-31
+B|2019|Overseas related Business, Reportable segments [member]|3940000000|-450000000|2019-03-31
+B|2020|Construction-related Business, Reportable segments [member]|595646000000|73038000000|2020-03-31
+B|2020|Service related Business, Reportable segments [member]|249946000000|21276000000|2020-03-31
+B|2020|Overseas related Business, Reportable segments [member]|437000000|-3777000000|2020-03-31
+B|2021|Construction-related Business, Reportable segments [member]|556859000000|64620000000|2021-03-31
+B|2021|Real estate related Business, Reportable segment [member]|73226000000|8511000000|2021-03-31
+B|2021|Service related Business, Reportable segments [member]|178649000000|6953000000|2021-03-31
+B|2021|Overseas related Business, Reportable segments [member]|703000000|-1134000000|2021-03-31
+B|2022|Construction-related Business|600805000000|63283000000|2022-03-31
+B|2022|Real estate related Business|107330000000|15614000000|2022-03-31
+B|2022|Service related Business, Reportable segments [member]|201563000000|13212000000|2022-03-31
+B|2022|Overseas related Business|11000000|-4349000000|2022-03-31
+B|2023|Construction-related Business|689187000000|66939000000|2023-03-31
+B|2023|Real estate related Business|115910000000|19071000000|2023-03-31
+B|2023|Service related Business, Reportable segments [member]|222147000000|14907000000|2023-03-31
+B|2023|Overseas related Business|33000000|-2893000000|2023-03-31
+B|2024|Construction-related Business|710034000000|57847000000|2024-03-31
+B|2024|Real estate related Business|127684000000|19215000000|2024-03-31
+B|2024|Service related Business|255696000000|19156000000|2024-03-31
+B|2024|Overseas related Business|1007000000|-4904000000|2024-03-31
+B|2025|Construction-related Business|735141000000|53473000000|2025-03-31
+B|2025|Real estate related Business|174252000000|24004000000|2025-03-31
+B|2025|Service related Business|264494000000|18053000000|2025-03-31
+B|2025|Overseas related Business|3466000000|-5663000000|2025-03-31
+B|2026|Construction-related Business|820088000000|68536000000|2026-03-31
+B|2026|Real estate related Business|290209000000|35579000000|2026-03-31
+B|2026|Condominium Management and Operation Business, Reportable segment [member]|158525000000|8214000000|2026-03-31
+B|2026|Overseas Business, Reportable segment [member]|4314000000|-6081000000|2026-03-31

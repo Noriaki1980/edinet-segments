@@ -1,0 +1,21 @@
+#|2148|アイティメディア株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|LeadGen.segments|1866986000|277234000|2018-03-31
+B|2018|Media advertising segments|2501910000|505055000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|239908000|-36261000|2018-03-31
+B|2019|LeadGen.segments|1968293000|287241000|2019-03-31
+B|2019|Media advertising segments|2735188000|594257000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|246673000|-189889000|2019-03-31
+B|2020|LeadGen.segments|2249778000|465607000|2020-03-31
+B|2020|Media advertising segments|3028792000|706595000|2020-03-31
+B|2021|LeadGen.segments|3171076000|804554000|2021-03-31
+B|2021|Media advertising segments|3720146000|1217601000|2021-03-31
+B|2022|LeadGen.segments|3411313000|932821000|2022-03-31
+B|2022|Media advertising segments|4680909000|1754434000|2022-03-31
+B|2023|LeadGen.segments|3624855000|1026263000|2023-03-31
+B|2023|Media advertising segments|5127647000|1904186000|2023-03-31
+B|2024|BtoB Media.segments|6610048000|1903981000|2024-03-31
+B|2024|BtoC Media segments|1391449000|324307000|2024-03-31
+B|2025|BtoB Media.segments|6630413000|1704342000|2025-03-31
+B|2025|BtoC Media segments|1470498000|324466000|2025-03-31
+B|2026|BtoB Media.segments|6619949000|1207821000|2026-03-31
+B|2026|BtoC Media segments|1691885000|557657000|2026-03-31

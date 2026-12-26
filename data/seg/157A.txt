@@ -1,0 +1,7 @@
+#|157A|グリーンモンスター株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 2 FYs
+B|2025|Investment learning support business|1541260000|86899000|2025-06-30
+B|2025|Other|433052000|32388000|2025-06-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32547000|4266000|2025-06-30
+B|2026|Investment learning support business|1200954000|-287743000|2026-06-30
+B|2026|Other|707711000|-6851000|2026-06-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12754000|3673000|2026-06-30

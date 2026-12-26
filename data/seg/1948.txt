@@ -1,0 +1,19 @@
+#|1948|株式会社弘電社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|electrical equipment engineering business|25438000000|2552000000|2018-03-31
+B|2018|product sales business|8545000000|355000000|2018-03-31
+B|2019|electrical equipment engineering business|28267000000|3672000000|2019-03-31
+B|2019|product sales business|9260000000|350000000|2019-03-31
+B|2020|electrical equipment engineering business|26637000000|3538000000|2020-03-31
+B|2020|product sales business|9016000000|339000000|2020-03-31
+B|2021|electrical equipment engineering business|24393000000|2368000000|2021-03-31
+B|2021|product sales business|8031000000|223000000|2021-03-31
+B|2022|electrical equipment engineering business|21610000000|1574000000|2022-03-31
+B|2022|product sales business|7549000000|224000000|2022-03-31
+B|2023|electrical equipment engineering business|25553000000|2027000000|2023-03-31
+B|2023|product sales business|8004000000|295000000|2023-03-31
+B|2024|electrical equipment engineering business|25748000000|2514000000|2024-03-31
+B|2024|product sales business|9120000000|464000000|2024-03-31
+B|2025|Electrical equipment engineering business|30318000000|4539000000|2025-03-31
+B|2025|Product sales business|8945000000|417000000|2025-03-31
+B|2026|Electrical equipment engineering business|35474000000|5447000000|2026-03-31
+B|2026|Product sales business|8759000000|344000000|2026-03-31

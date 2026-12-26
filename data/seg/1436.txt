@@ -1,0 +1,7 @@
+#|1436|株式会社グリーンエナジー＆カンパニー|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2022-04-30 · 2 FYs
+B|2021|Clean energy business, Reportable segment [member]|2664219000|332288000|2021-04-30
+B|2021|Smart home business, Reportable segment [member]|2472547000|100857000|2021-04-30
+B|2021|Recurring revenue business, Reportable segment [member]|854062000|205584000|2021-04-30
+B|2022|Clean energy business, Reportable segment [member]|2652749000|352791000|2022-04-30
+B|2022|Smart home business, Reportable segment [member]|3526343000|347874000|2022-04-30
+B|2022|Recurring revenue business, Reportable segment [member]|1007498000|273680000|2022-04-30

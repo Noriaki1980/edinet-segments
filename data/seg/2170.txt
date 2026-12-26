@@ -1,0 +1,35 @@
+#|2170|株式会社リンクアンドモチベーション|IFRS|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 8 FYs
+B|2018|Organizational development division|12449000000|8786000000|2018-12-31
+B|2018|Individual development division|7851000000|2983000000|2018-12-31
+B|2018|ALT placement business|12072000000|3352000000|2018-12-31
+B|2018|Personnel placement and temp staff business|7538000000|2089000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30000000|0|2018-12-31
+B|2019|Organizational development division|11288000000|7696000000|2019-12-31
+B|2019|Individual development division|7824000000|2822000000|2019-12-31
+B|2019|ALT placement business|12472000000|3421000000|2019-12-31
+B|2019|Personnel placement and temp staff business|6575000000|1938000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30000000|-15000000|2019-12-31
+B|2020|Organizational development division|9469000000|6824000000|2020-12-31
+B|2020|Individual development division|6725000000|2121000000|2020-12-31
+B|2020|Matching sivision|19064000000|6336000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18000000|-42000000|2020-12-31
+B|2021|Organizational development division|10461000000|7534000000|2021-12-31
+B|2021|Individual development division|7449000000|2904000000|2021-12-31
+B|2021|Matching sivision|14728000000|5534000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4000000|-46000000|2021-12-31
+B|2022|Organizational development division|11728000000|8248000000|2022-12-31
+B|2022|Individual development division|6817000000|2755000000|2022-12-31
+B|2022|Matching sivision|14227000000|5778000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3000000|-32000000|2022-12-31
+B|2023|Organizational development division|12533000000|9035000000|2023-12-31
+B|2023|Individual development division|6273000000|2931000000|2023-12-31
+B|2023|Matching sivision|15155000000|6377000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6000000|-25000000|2023-12-31
+B|2024|Organizational development division|14539000000|10254000000|2024-12-31
+B|2024|Individual development division|6332000000|3033000000|2024-12-31
+B|2024|Matching sivision|16580000000|7163000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6000000|-18000000|2024-12-31
+B|2025|Organizational development division|16539000000|11757000000|2025-12-31
+B|2025|Individual development division|5951000000|2875000000|2025-12-31
+B|2025|Matching sivision|19022000000|8576000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9000000|-6000000|2025-12-31

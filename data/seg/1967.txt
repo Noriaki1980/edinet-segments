@@ -1,0 +1,7 @@
+#|1967|株式会社ヤマト|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-20 · 3 FYs
+B|2024|Construction work|47782910000|1766150000|2024-03-20
+B|2024|Commercial facility management business|513300000|79829000|2024-03-20
+B|2025|Construction work|52637515000|4651763000|2025-03-20
+B|2025|Commercial facility management business|531028000|160185000|2025-03-20
+B|2026|Construction work|53741355000|5287356000|2026-03-20
+B|2026|Commercial facility management business|585655000|132805000|2026-03-20

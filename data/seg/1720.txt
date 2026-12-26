@@ -1,0 +1,28 @@
+#|1720|東急建設株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction (construction), Reportable segments[member]|244618000000|22130000000|2018-03-31
+B|2018|Construction (engineering), Reportable segments[member]|74089000000|5214000000|2018-03-31
+B|2018|Real estate, Reportable segments[member]|2003000000|245000000|2018-03-31
+B|2019|Real estate, Reportable segments[member]|1888000000|-304000000|2019-03-31
+B|2019|Construction (construction), Reportable segments[member]|258896000000|20200000000|2019-03-31
+B|2019|Construction (engineering), Reportable segments[member]|70652000000|7993000000|2019-03-31
+B|2020|Real estate, Reportable segments[member]|2086000000|-152000000|2020-03-31
+B|2020|Construction (construction), Reportable segments[member]|231572000000|20511000000|2020-03-31
+B|2020|Construction (engineering), Reportable segments[member]|88511000000|6914000000|2020-03-31
+B|2021|Real estate, Reportable segments[member]|2467000000|-1585000000|2021-03-31
+B|2021|Construction (construction), Reportable segments[member]|153253000000|7561000000|2021-03-31
+B|2021|Construction (engineering), Reportable segments[member]|75762000000|3280000000|2021-03-31
+B|2022|Real estate, Reportable segments[member]|2536000000|-1770000000|2022-03-31
+B|2022|Construction (construction), Reportable segments[member]|198045000000|7678000000|2022-03-31
+B|2022|Construction (engineering), Reportable segments[member]|57501000000|-6148000000|2022-03-31
+B|2023|Real estate|10091000000|2556000000|2023-03-31
+B|2023|Construction (construction)|216938000000|7938000000|2023-03-31
+B|2023|Construction (engineering), Reportable segments[member]|61838000000|1106000000|2023-03-31
+B|2024|Real estate|3192000000|2204000000|2024-03-31
+B|2024|Construction (construction)|215591000000|9785000000|2024-03-31
+B|2024|Construction (engineering)|66897000000|3635000000|2024-03-31
+B|2025|Real estate|4968000000|1488000000|2025-03-31
+B|2025|Construction (construction)|219684000000|11818000000|2025-03-31
+B|2025|Construction (engineering)|68486000000|4538000000|2025-03-31
+B|2026|Real estate, Reportable segments[member]|7593000000|1080000000|2026-03-31
+B|2026|Construction (construction)|259236000000|15499000000|2026-03-31
+B|2026|Construction (engineering), Reportable segments[member]|74350000000|9731000000|2026-03-31

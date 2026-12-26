@@ -1,0 +1,11 @@
+#|2173|株式会社博展|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Real Experience and Communication|8597973000|-22411000|2017-03-31
+B|2017|Digital Experience and Communication|670287000|-98749000|2017-03-31
+B|2018|Real Experience and Communication|10949703000|552231000|2018-03-31
+B|2018|Digital Experience and Communication|828210000|-24347000|2018-03-31
+B|2019|Real Experience and Communication|12016533000|642012000|2019-03-31
+B|2019|Digital Experience and Communication|856929000|-52805000|2019-03-31
+B|2020|Real Experience and Communication|11969677000|541674000|2020-03-31
+B|2020|Digital Experience and Communication|951597000|111599000|2020-03-31
+B|2021|Real Experience and Communication|6493798000|-631975000|2021-03-31
+B|2021|Digital Experience and Communication|778418000|43193000|2021-03-31

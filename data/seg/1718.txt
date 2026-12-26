@@ -1,0 +1,42 @@
+#|1718|美樹工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Construction|12830417000|1111417000|2017-12-31
+B|2017|Facilities|3859058000|142040000|2017-12-31
+B|2017|Housing|13013846000|21116000|2017-12-31
+B|2017|Real estate lease|1533754000|404863000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|711886000|213584000|2017-12-31
+B|2018|Construction|11216989000|617948000|2018-12-31
+B|2018|Facilities|4802645000|186753000|2018-12-31
+B|2018|Housing|11148928000|-186736000|2018-12-31
+B|2018|Real estate lease|1602782000|475496000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|699250000|221399000|2018-12-31
+B|2019|Construction|10840382000|641233000|2019-12-31
+B|2019|Facilities|5288126000|204541000|2019-12-31
+B|2019|Housing|11499543000|-117065000|2019-12-31
+B|2019|Real estate lease|1552927000|392156000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|706504000|220986000|2019-12-31
+B|2020|Construction|10428288000|619445000|2020-12-31
+B|2020|Facilities|4099235000|158351000|2020-12-31
+B|2020|Housing|10642617000|-3559000|2020-12-31
+B|2020|Real estate lease|1344652000|407328000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|746104000|127721000|2020-12-31
+B|2021|Construction|9142406000|501497000|2021-12-31
+B|2021|Facilities|4116716000|8404000|2021-12-31
+B|2021|Housing|10983836000|133016000|2021-12-31
+B|2021|Real estate lease|1399191000|490185000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|727910000|130290000|2021-12-31
+B|2022|Construction|13992333000|861420000|2022-12-31
+B|2022|Facilities|3740113000|-452291000|2022-12-31
+B|2022|Housing|10593296000|-14731000|2022-12-31
+B|2022|Real estate lease|1674045000|504423000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|759110000|200276000|2022-12-31
+B|2023|Construction|13313306000|797632000|2023-12-31
+B|2023|Facilities|6199405000|-122936000|2023-12-31
+B|2023|Housing|10352595000|-30565000|2023-12-31
+B|2023|Real estate lease|1556728000|429351000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|781355000|242498000|2023-12-31
+B|2024|Construction|15293155000|820504000|2024-12-31
+B|2024|Housing|11755570000|310582000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|243471000|13151000|2024-12-31
+B|2025|Construction|22572634000|1963177000|2025-12-31
+B|2025|Housing|13330023000|599672000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|249043000|10113000|2025-12-31

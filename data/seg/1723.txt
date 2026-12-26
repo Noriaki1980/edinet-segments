@@ -1,0 +1,13 @@
+#|1723|日本電技株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Building Automation|28841000000|6465000000|2021-03-31
+B|2021|Factory Automation, Process Automation|5237000000|631000000|2021-03-31
+B|2022|Building Automation|28323000000|6802000000|2022-03-31
+B|2022|Factory Automation, Process Automation|3346000000|112000000|2022-03-31
+B|2023|Building Automation|29792000000|6948000000|2023-03-31
+B|2023|Factory Automation, Process Automation|4515000000|456000000|2023-03-31
+B|2024|Building Automation|34864000000|9659000000|2024-03-31
+B|2024|Factory Automation, Process Automation|4029000000|256000000|2024-03-31
+B|2025|Building Automation|39367000000|13540000000|2025-03-31
+B|2025|Factory Automation, Process Automation|3694000000|428000000|2025-03-31
+B|2026|Building Automation|41697000000|16563000000|2026-03-31
+B|2026|Factory Automation, Process Automation|4674000000|867000000|2026-03-31

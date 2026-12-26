@@ -1,0 +1,37 @@
+#|1844|株式会社大盛工業|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-07-31 · 9 FYs
+B|2018|Construction projects|3106785000|312610000|2018-07-31
+B|2018|Real estate business and other|599173000|-42514000|2018-07-31
+B|2018|Telecommunication related businesses|392400000|48164000|2018-07-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|42282000|-6624000|2018-07-31
+B|2019|Construction projects|4503458000|333477000|2019-07-31
+B|2019|Real estate business and other|1043089000|99408000|2019-07-31
+B|2019|Telecommunication related businesses|403786000|11375000|2019-07-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25534000|-10498000|2019-07-31
+B|2020|Construction projects|3974483000|449845000|2020-07-31
+B|2020|Real estate business and other|836067000|49658000|2020-07-31
+B|2020|Telecommunication related businesses|372311000|40793000|2020-07-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4563000|-228000|2020-07-31
+B|2021|Construction projects|3550897000|180608000|2021-07-31
+B|2021|Real estate business and other|1060641000|110570000|2021-07-31
+B|2021|Telecommunication related businesses|338151000|33742000|2021-07-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4846000|383000|2021-07-31
+B|2022|Construction projects|3548660000|150821000|2022-07-31
+B|2022|Real estate business and other|1374619000|147674000|2022-07-31
+B|2022|Telecommunication related businesses|316967000|15696000|2022-07-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4572000|-13000|2022-07-31
+B|2023|Construction projects|4410061000|244910000|2023-07-31
+B|2023|Real estate business and other|1265749000|169464000|2023-07-31
+B|2023|Telecommunication related businesses|373116000|47606000|2023-07-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5098000|-10245000|2023-07-31
+B|2024|Construction projects|4338766000|394599000|2024-07-31
+B|2024|Real estate business|676170000|74048000|2024-07-31
+B|2024|OLY original business|548516000|97757000|2024-07-31
+B|2024|Telecommunication related businesses|418279000|55451000|2024-07-31
+B|2025|Construction projects|4814967000|503577000|2025-07-31
+B|2025|Real estate business|600356000|116737000|2025-07-31
+B|2025|OLY original business|579173000|89581000|2025-07-31
+B|2025|Telecommunication related businesses|449345000|75177000|2025-07-31
+B|2026|Construction projects|5891338000|423546000|2026-07-31
+B|2026|Real estate business|986414000|111228000|2026-07-31
+B|2026|OLY original business|713629000|207113000|2026-07-31
+B|2026|Telecommunication related businesses|483915000|59160000|2026-07-31

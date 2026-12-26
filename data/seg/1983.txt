@@ -1,0 +1,7 @@
+#|1983|東芝プラントシステム株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Power System Division|139669000000|10160000000|2017-03-31
+B|2017|Infrastructure and Industrial Systems Division|87197000000|8932000000|2017-03-31
+B|2018|Power System Division|144054000000|11757000000|2018-03-31
+B|2018|Infrastructure and Industrial Systems Division|88516000000|8481000000|2018-03-31
+B|2019|Power System Division|127341000000|8929000000|2019-03-31
+B|2019|Infrastructure and Industrial Systems Division|116898000000|13394000000|2019-03-31

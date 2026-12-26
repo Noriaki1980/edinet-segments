@@ -1,0 +1,33 @@
+#|2178|株式会社トライステージ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2022-02-28 · 7 FYs
+B|2017|Direct Marketing Support Business|33875299000|1636947000|2017-02-28
+B|2017|Direct Mail business|11535923000|61621000|2017-02-28
+B|2017|Overseas Business|668481000|-295457000|2017-02-28
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1222357000|4425000|2017-02-28
+B|2018|Direct Marketing Support Business|35419954000|1234452000|2018-02-28
+B|2018|Direct Mail business|17144455000|272190000|2018-02-28
+B|2018|Overseas Business|1755651000|-259256000|2018-02-28
+B|2018|Mail Order business|65723000|-237903000|2018-02-28
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1390031000|22877000|2018-02-28
+B|2019|Direct Marketing Support Business|31684139000|1139830000|2019-02-28
+B|2019|Direct Mail business|18493843000|359882000|2019-02-28
+B|2019|Overseas Business|1798361000|-422040000|2019-02-28
+B|2019|Mail Order business|372555000|-271066000|2019-02-28
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1494991000|1992000|2019-02-28
+B|2020|Direct Marketing Support Business|28133821000|773412000|2020-02-28
+B|2020|Direct Mail business|19154096000|113884000|2020-02-28
+B|2020|Overseas Business|1343739000|-81837000|2020-02-28
+B|2020|Mail Order business|155660000|-75635000|2020-02-28
+B|2020|Retail business|1653121000|-102620000|2020-02-28
+B|2020|Direct Marketing Support Business|28133821000|773412000|2020-02-29
+B|2020|Direct Mail business|19154096000|113884000|2020-02-29
+B|2020|Overseas Business|1343739000|-81837000|2020-02-29
+B|2020|Mail Order business|155660000|-75635000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1653121000|-102620000|2020-02-29
+B|2021|Direct Marketing Support Business|27714982000|1105605000|2021-02-28
+B|2021|Direct Mail business|18155178000|328124000|2021-02-28
+B|2021|Overseas Business|856972000|24615000|2021-02-28
+B|2021|Retail business|1055410000|-140698000|2021-02-28
+B|2022|Direct Marketing Support Business|26952276000|1178905000|2022-02-28
+B|2022|Direct Mail business|18723508000|225364000|2022-02-28
+B|2022|Overseas Business|577382000|4302000|2022-02-28
+B|2022|Retail business|1265852000|-58674000|2022-02-28

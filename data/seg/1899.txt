@@ -1,0 +1,28 @@
+#|1899|株式会社福田組|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Construction|164020000000|7553000000|2017-12-31
+B|2017|Real Estate|3105000000|579000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|532000000|5000000|2017-12-31
+B|2018|Construction|170689000000|8016000000|2018-12-31
+B|2018|Real Estate|2646000000|235000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|592000000|19000000|2018-12-31
+B|2019|Construction|178925000000|7886000000|2019-12-31
+B|2019|Real Estate|2511000000|312000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|651000000|43000000|2019-12-31
+B|2020|Construction|181568000000|8747000000|2020-12-31
+B|2020|Real Estate|3541000000|263000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|654000000|33000000|2020-12-31
+B|2021|Construction|174789000000|8488000000|2021-12-31
+B|2021|Real Estate|4393000000|513000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|662000000|48000000|2021-12-31
+B|2022|Construction|150746000000|4788000000|2022-12-31
+B|2022|Real Estate|2959000000|522000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|652000000|44000000|2022-12-31
+B|2023|Construction|159448000000|5001000000|2023-12-31
+B|2023|Real Estate|2141000000|314000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|652000000|43000000|2023-12-31
+B|2024|Construction|160406000000|6924000000|2024-12-31
+B|2024|Real Estate|5583000000|871000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|599000000|31000000|2024-12-31
+B|2025|Construction, Reportable segment [member]|164947000000|7503000000|2025-12-31
+B|2025|Real Estate, Reportable segment [member]|2306000000|390000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|707000000|37000000|2025-12-31

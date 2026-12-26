@@ -1,0 +1,19 @@
+#|1942|株式会社関電工|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|ENGINEERING|496633000000|27491000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10571000000|1706000000|2018-03-31
+B|2019|ENGINEERING|551976000000|27861000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11574000000|2080000000|2019-03-31
+B|2020|ENGINEERING|604726000000|32556000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11417000000|2098000000|2020-03-31
+B|2021|ENGINEERING|544968000000|28025000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11077000000|1964000000|2021-03-31
+B|2022|ENGINEERING|486378000000|29120000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9188000000|1542000000|2022-03-31
+B|2023|ENGINEERING|532537000000|30984000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9042000000|1784000000|2023-03-31
+B|2024|ENGINEERING|587553000000|38997000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10873000000|2000000000|2024-03-31
+B|2025|ENGINEERING|660802000000|56371000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11085000000|1955000000|2025-03-31
+B|2026|ENGINEERING|731647000000|80687000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10374000000|2446000000|2026-03-31

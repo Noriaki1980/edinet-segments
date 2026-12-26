@@ -1,0 +1,19 @@
+#|1414|ショーボンドホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Domestic construction, Reportable segments[member]|57021000000|9916000000|2018-06-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2660000000|835000000|2018-06-30
+B|2019|Domestic construction|57561000000|10750000000|2019-06-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3262000000|923000000|2019-06-30
+B|2020|Domestic construction|64494000000|12112000000|2020-06-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3096000000|812000000|2020-06-30
+B|2021|Domestic construction|77147000000|15055000000|2021-06-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2918000000|647000000|2021-06-30
+B|2022|Domestic construction|77820000000|16476000000|2022-06-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3373000000|766000000|2022-06-30
+B|2023|Domestic construction|80273000000|17231000000|2023-06-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3651000000|851000000|2023-06-30
+B|2024|Domestic construction|81343000000|18776000000|2024-06-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4076000000|870000000|2024-06-30
+B|2025|Domestic construction|86776000000|19827000000|2025-06-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3935000000|920000000|2025-06-30
+B|2026|Domestic construction|84847000000|19675000000|2026-06-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4356000000|1044000000|2026-06-30

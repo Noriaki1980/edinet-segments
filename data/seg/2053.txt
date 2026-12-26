@@ -1,0 +1,23 @@
+#|2053|中部飼料株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Feed|148878000000|11000000|2018-03-31
+B|2018|Consumer Products|19172000000|0|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10184000000|4000000|2018-03-31
+B|2019|Feed|156559000000|19000000|2019-03-31
+B|2019|Consumer Products|20049000000|0|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10372000000|0|2019-03-31
+B|2020|Feed|151626000000|14000000|2020-03-31
+B|2020|Consumer Products|21625000000||2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10176000000||2020-03-31
+B|2021|Feed|153178000000|151000000|2021-03-31
+B|2021|Consumer Products|22808000000||2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5370000000|0|2021-03-31
+B|2022|Feed|181333000000|5000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12059000000||2022-03-31
+B|2023|Feed|229707000000|5000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13768000000|0|2023-03-31
+B|2024|Feed|218889000000|12000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15337000000||2024-03-31
+B|2025|Feed|191390000000|8000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18447000000|0|2025-03-31
+B|2026|Feed|191181000000|99000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20633000000|0|2026-03-31

@@ -1,0 +1,37 @@
+#|1382|株式会社ホーブ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Strawberry and fruit business|3456813000|122179000|2018-06-30
+B|2018|Seeds and seedlings business|41406000|3342000|2018-06-30
+B|2018|Seed potato business|282422000|-31896000|2018-06-30
+B|2018|Transportation business|89574000|6670000|2018-06-30
+B|2019|Strawberry and fruit business|3312108000|224355000|2019-06-30
+B|2019|Seeds and seedlings business|44802000|8162000|2019-06-30
+B|2019|Seed potato business|149699000|-30914000|2019-06-30
+B|2019|Transportation business|84618000|5687000|2019-06-30
+B|2020|Strawberry and fruit business|2968138000|179688000|2020-06-30
+B|2020|Seeds and seedlings business|51790000|7560000|2020-06-30
+B|2020|Seed potato business|121114000|-9246000|2020-06-30
+B|2020|Transportation business|89256000|6958000|2020-06-30
+B|2021|Strawberry and fruit business|2738895000|222713000|2021-06-30
+B|2021|Seeds and seedlings business|74375000|33123000|2021-06-30
+B|2021|Seed potato business|134299000|4183000|2021-06-30
+B|2021|Transportation business|91470000|7418000|2021-06-30
+B|2022|Strawberry and fruit business|2283266000|234404000|2022-06-30
+B|2022|Seeds and seedlings business|90347000|50298000|2022-06-30
+B|2022|Seed potato business|134971000|8524000|2022-06-30
+B|2022|Transportation business|96089000|9733000|2022-06-30
+B|2023|Strawberry and fruit business|2149645000|222685000|2023-06-30
+B|2023|Seeds and seedlings business|93042000|57252000|2023-06-30
+B|2023|Seed potato business|123099000|9483000|2023-06-30
+B|2023|Transportation business|123575000|1842000|2023-06-30
+B|2024|Strawberry and fruit business|2234644000|147562000|2024-06-30
+B|2024|Seeds and seedlings business|61012000|30240000|2024-06-30
+B|2024|Seed potato business|77317000|466000|2024-06-30
+B|2024|Transportation business|146044000|17108000|2024-06-30
+B|2025|Strawberry and fruit business|2153986000|158137000|2025-06-30
+B|2025|Seeds and seedlings business|52124000|15494000|2025-06-30
+B|2025|Seed potato business|74657000|4212000|2025-06-30
+B|2025|Transportation business|131943000|21523000|2025-06-30
+B|2026|Strawberry and fruit business|2083962000|106335000|2026-06-30
+B|2026|Seeds and seedlings business|58017000|24463000|2026-06-30
+B|2026|Seed potato business|75699000|-244000|2026-06-30
+B|2026|Transportation business|154819000|18266000|2026-06-30

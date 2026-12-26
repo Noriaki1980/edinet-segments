@@ -1,0 +1,37 @@
+#|1840|株式会社　土屋ホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-10-31 · 9 FYs
+B|2017|Housing business|17991716000|-195968000|2017-10-31
+B|2017|Enlargement of a building and renovation business|3625482000|27316000|2017-10-31
+B|2017|Real estate business|2231397000|270683000|2017-10-31
+B|2017|House lease business|639418000|195909000|2017-10-31
+B|2018|Housing business|17688426000|-539070000|2018-10-31
+B|2018|Enlargement of a building and renovation business|3426657000|-131923000|2018-10-31
+B|2018|Real estate business|3225772000|290940000|2018-10-31
+B|2018|House lease business|675878000|208903000|2018-10-31
+B|2019|Housing business|20603582000|51629000|2019-10-31
+B|2019|Enlargement of a building and renovation business|4151887000|106854000|2019-10-31
+B|2019|Real estate business|5031648000|304465000|2019-10-31
+B|2019|House lease business|630028000|146714000|2019-10-31
+B|2020|Housing business|19338396000|-582182000|2020-10-31
+B|2020|Enlargement of a building and renovation business|3685368000|-112594000|2020-10-31
+B|2020|Real estate business|5139940000|313479000|2020-10-31
+B|2020|House lease business|575916000|133878000|2020-10-31
+B|2021|Housing business|21427594000|325262000|2021-10-31
+B|2021|Enlargement of a building and renovation business|3890023000|42144000|2021-10-31
+B|2021|Real estate business|5072457000|368068000|2021-10-31
+B|2021|House lease business|661832000|158280000|2021-10-31
+B|2022|Housing business|22218195000|-249363000|2022-10-31
+B|2022|Enlargement of a building and renovation business|4379811000|59854000|2022-10-31
+B|2022|Real estate business|7493929000|549536000|2022-10-31
+B|2022|House lease business|624717000|142001000|2022-10-31
+B|2023|Housing business|21769568000|294337000|2023-10-31
+B|2023|Enlargement of a building and renovation business|4212562000|24481000|2023-10-31
+B|2023|Real estate business|7990058000|215855000|2023-10-31
+B|2023|House lease business|431574000|134464000|2023-10-31
+B|2024|Housing business|20003096000|-228586000|2024-10-31
+B|2024|Enlargement of a building and renovation business|3990967000|15087000|2024-10-31
+B|2024|Real estate business|8883332000|569127000|2024-10-31
+B|2024|House lease business|401311000|100458000|2024-10-31
+B|2025|Housing business|18447597000|-296134000|2025-10-31
+B|2025|Enlargement of a building and renovation business|3910008000|-25581000|2025-10-31
+B|2025|Real estate business|8712582000|420601000|2025-10-31
+B|2025|House lease business|386649000|92313000|2025-10-31

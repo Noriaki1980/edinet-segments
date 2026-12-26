@@ -1,0 +1,37 @@
+#|2114|フジ日本株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Sugar refining, Reportable segments [member]|11932716000|1235163000|2018-03-31
+B|2018|Functional material, Reportable segments [member]|7140866000|52742000|2018-03-31
+B|2018|Real estate, Reportable segments [member]|613724000|549958000|2018-03-31
+B|2018|Other foods, Reportable segments [member]|159207000|-127690000|2018-03-31
+B|2019|Sugar refining, Reportable segments [member]|11171506000|1545876000|2019-03-31
+B|2019|Functional material, Reportable segments [member]|7619228000|213698000|2019-03-31
+B|2019|Real estate, Reportable segments [member]|614796000|544509000|2019-03-31
+B|2019|Other foods, Reportable segments [member]|228955000|-91107000|2019-03-31
+B|2020|Sugar refining, Reportable segments [member]|10727360000|1579421000|2020-03-31
+B|2020|Functional material, Reportable segments [member]|7432158000|320605000|2020-03-31
+B|2020|Other foods, Reportable segments [member]|198179000|-56815000|2020-03-31
+B|2020|Real estate, Reportable segments [member]|601266000|512646000|2020-03-31
+B|2021|Sugar refining, Reportable segments [member]|10510674000|1579242000|2021-03-31
+B|2021|Functional material, Reportable segments [member]|7653286000|360620000|2021-03-31
+B|2021|Other foods, Reportable segments [member]|247026000|-25121000|2021-03-31
+B|2021|Real estate, Reportable segments [member]|581715000|459088000|2021-03-31
+B|2022|Sugar refining|10874056000|1206091000|2022-03-31
+B|2022|Functional material|8290550000|722223000|2022-03-31
+B|2022|Real estate, Reportable segments [member]|573951000|534639000|2022-03-31
+B|2022|Other foods|357495000|16047000|2022-03-31
+B|2023|Sugar refining|11678222000|1024796000|2023-03-31
+B|2023|Functional material|10023387000|1087669000|2023-03-31
+B|2023|Real estate|573541000|533423000|2023-03-31
+B|2023|Other foods, Reportable segments [member]|402700000|13617000|2023-03-31
+B|2024|Sugar refining|13254182000|1769488000|2024-03-31
+B|2024|Functional material|11985739000|901622000|2024-03-31
+B|2024|Real estate|621048000|553022000|2024-03-31
+B|2024|Other foods|28582000|2181000|2024-03-31
+B|2025|Sugar refining|13807117000|2530784000|2025-03-31
+B|2025|Functional material, Reportable segments [member]|13478539000|1286813000|2025-03-31
+B|2025|Real estate|651875000|579936000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|272095000|68429000|2025-03-31
+B|2026|Sugar|13444000000|2507000000|2026-03-31
+B|2026|Functional material|14121000000|1646000000|2026-03-31
+B|2026|Real estate|633000000|581000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|243000000|57000000|2026-03-31

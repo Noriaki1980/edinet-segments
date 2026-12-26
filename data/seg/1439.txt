@@ -1,0 +1,22 @@
+#|1439|株式会社安江工務店|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2023-12-31 · 7 FYs
+B|2017|Home renovation business, Reportable segment [member]|2900128000|122233000|2017-12-31
+B|2017|Home construction business, Reportable segment [member]|576140000|-21814000|2017-12-31
+B|2017|Real estate agency business, Reportable segment [member]|299579000|-1761000|2017-12-31
+B|2018|Home renovation business, Reportable segment [member]|3358235000|190366000|2018-12-31
+B|2018|Home construction business, Reportable segment [member]|1054960000|13717000|2018-12-31
+B|2018|Real estate agency business, Reportable segment [member]|368061000|16572000|2018-12-31
+B|2019|Home renovation business, Reportable segment [member]|3534823000|162074000|2019-12-31
+B|2019|Home construction business, Reportable segment [member]|1063118000|30941000|2019-12-31
+B|2019|Real estate agency business, Reportable segment [member]|461946000|13848000|2019-12-31
+B|2020|Home renovation business, Reportable segment [member]|4041984000|178000|2020-12-31
+B|2020|Home construction business, Reportable segment [member]|883508000|52429000|2020-12-31
+B|2020|Real estate agency business, Reportable segment [member]|471122000|-23430000|2020-12-31
+B|2021|Home renovation business, Reportable segment [member]|5143194000|157368000|2021-12-31
+B|2021|Home construction business, Reportable segment [member]|1008034000|46626000|2021-12-31
+B|2021|Real estate agency business, Reportable segment [member]|762349000|4027000|2021-12-31
+B|2022|Home renovation business|5599512000|193637000|2022-12-31
+B|2022|Home construction business|709304000|3466000|2022-12-31
+B|2022|Real estate agency business|737785000|29705000|2022-12-31
+B|2023|Home renovation business|6046805000|292240000|2023-12-31
+B|2023|Home construction business|464755000|-37429000|2023-12-31
+B|2023|Real estate agency business|888119000|81786000|2023-12-31

@@ -1,0 +1,27 @@
+#|1400|ルーデン・ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2022-12-31 · 7 FYs
+B|2016|House care business|864723000|198100000|2016-12-31
+B|2016|Building integrated management business|1268804000|80854000|2016-12-31
+B|2016|General real estate business|332211000|13238000|2016-12-31
+B|2017|House care business|866520000|151084000|2017-12-31
+B|2017|Building integrated management business|1331639000|77950000|2017-12-31
+B|2017|General real estate business|133811000|-13578000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23225000|3438000|2017-12-31
+B|2018|House care business|1011710000|157630000|2018-12-31
+B|2018|Building integrated management business|1352191000|37646000|2018-12-31
+B|2018|General real estate business|604689000|152905000|2018-12-31
+B|2019|House care business|1146031000|211232000|2019-12-31
+B|2019|Building integrated management business|1428096000|61523000|2019-12-31
+B|2019|General real estate business|1023068000|10540000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|811000|-23680000|2019-12-31
+B|2020|House care business|1033631000|212821000|2020-12-31
+B|2020|Building integrated management business|1481154000|67277000|2020-12-31
+B|2020|General real estate business|111816000|-7063000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|77000|-1008000|2020-12-31
+B|2021|House care business|786620000|62387000|2021-12-31
+B|2021|Building integrated management business|1638124000|82970000|2021-12-31
+B|2021|General real estate business|73035000|-36399000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30011000|26047000|2021-12-31
+B|2022|House care business|501810000|58272000|2022-12-31
+B|2022|Building integrated management business|1694497000|72418000|2022-12-31
+B|2022|General real estate business|33661000|1696000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40000000|34837000|2022-12-31

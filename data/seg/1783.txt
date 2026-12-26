@@ -1,0 +1,33 @@
+#|1783|株式会社ｆａｎｔａｓｉｓｔａ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Golf resort, Reportable segments[member]|1197333000|56960000|2018-09-30
+B|2018|Construction, Reportable segments[member]|1912621000|49433000|2018-09-30
+B|2018|Real estate, Reportable segments[member]|3621399000|824004000|2018-09-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|643000|-566000|2018-09-30
+B|2019|Golf resort, Reportable segments[member]|1231600000|44914000|2019-09-30
+B|2019|Construction, Reportable segments[member]|1780636000|69205000|2019-09-30
+B|2019|Real estate, Reportable segments[member]|287169000|126450000|2019-09-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1487000|2650000|2019-09-30
+B|2020|Golf resort, Reportable segment [member]|1069482000|-2870000|2020-09-30
+B|2020|Construction, Reportable segment [member]|831156000|38564000|2020-09-30
+B|2020|Real estate, Reportable segment [member]|432650000|-408671000|2020-09-30
+B|2020|Real estate consulting, Reportable segment [member]|140610000|2535000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|986000|986000|2020-09-30
+B|2021|Golf resort, Reportable segment [member]|320233000|53133000|2021-09-30
+B|2021|Real estate, Reportable segment [member]|4997607000|567218000|2021-09-30
+B|2021|Real estate consulting, Reportable segment [member]|1576742000|163726000|2021-09-30
+B|2022|Real estate, Reportable segment [member]|4089397000|920313000|2022-09-30
+B|2022|Real estate consulting|569226000|-128848000|2022-09-30
+B|2022|Health care|368667000|-2423000|2022-09-30
+B|2023|Real estate|9854997000|2172103000|2023-09-30
+B|2023|Health care, Reportable segment [member]|707711000|-80607000|2023-09-30
+B|2023|Real estate consulting, Reportable segment [member]|23321000|-66510000|2023-09-30
+B|2024|Real estate|8406180000|1277025000|2024-09-30
+B|2024|Health care|380889000|-988000|2024-09-30
+B|2024|Real estate consulting|18970000|-12415000|2024-09-30
+B|2025|Real estate|9048994000|709706000|2025-09-30
+B|2025|Health care|137809000|-1071000|2025-09-30
+B|2025|CleanEnagy business|235538000|71101000|2025-09-30
+B|2026|Real estate|3449608000|782245000|2026-09-30
+B|2026|Health care, Reportable segment [member]|160477000|2524000|2026-09-30
+B|2026|CleanEnagy business|295030000|155351000|2026-09-30
+B|2026|Re-Use business|735842000|12644000|2026-09-30

@@ -1,0 +1,36 @@
+#|1884|日本道路株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Construction|105365000000|4273000000|2017-03-31
+B|2017|Material sales|22297000000|5728000000|2017-03-31
+B|2017|Leasing business|5164000000|268000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1537000000|229000000|2017-03-31
+B|2018|Construction|111255000000|4784000000|2018-03-31
+B|2018|Material sales|22014000000|4459000000|2018-03-31
+B|2018|Leasing business|5835000000|282000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1585000000|254000000|2018-03-31
+B|2019|Construction|118307000000|6332000000|2019-03-31
+B|2019|Material sales|20719000000|3676000000|2019-03-31
+B|2019|Leasing business|5427000000|351000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1840000000|351000000|2019-03-31
+B|2020|Construction|120250000000|6365000000|2020-03-31
+B|2020|Material sales|20955000000|3361000000|2020-03-31
+B|2020|Leasing business|5493000000|364000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2000000000|389000000|2020-03-31
+B|2021|Construction|128997000000|8956000000|2021-03-31
+B|2021|Material sales|21209000000|4499000000|2021-03-31
+B|2021|Leasing business|5647000000|404000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1941000000|97000000|2021-03-31
+B|2022|Construction|129532000000|8939000000|2022-03-31
+B|2022|Material sales|20217000000|1914000000|2022-03-31
+B|2022|Leasing business|5311000000|417000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1319000000|302000000|2022-03-31
+B|2023|Construction|126743000000|7357000000|2023-03-31
+B|2023|Material sales|22076000000|1232000000|2023-03-31
+B|2023|Leasing business|5350000000|523000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1182000000|287000000|2023-03-31
+B|2024|Construction|131578000000|9050000000|2024-03-31
+B|2024|Material sales|21984000000|2443000000|2024-03-31
+B|2024|Leasing business|5766000000|529000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1189000000|291000000|2024-03-31
+B|2025|Construction|133482000000|11545000000|2025-03-31
+B|2025|Material sales|23625000000|2154000000|2025-03-31
+B|2025|Co-creation business|7186000000|855000000|2025-03-31

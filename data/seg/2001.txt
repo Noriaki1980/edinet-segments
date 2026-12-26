@@ -1,0 +1,28 @@
+#|2001|株式会社ニップン|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Flour milling business|97752000000|5216000000|2018-03-31
+B|2018|Food business|191643000000|4435000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34099000000|374000000|2018-03-31
+B|2019|Flour milling business|102736000000|5538000000|2019-03-31
+B|2019|Food business|195696000000|5221000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36966000000|439000000|2019-03-31
+B|2020|Flour milling business|102621000000|5657000000|2020-03-31
+B|2020|Food business|204399000000|4865000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37818000000|547000000|2020-03-31
+B|2021|Flour milling business|97653000000|5102000000|2021-03-31
+B|2021|Food business|196514000000|4264000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35398000000|1034000000|2021-03-31
+B|2022|Flour milling business|96934000000|6211000000|2022-03-31
+B|2022|Food business|185911000000|4068000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38471000000|996000000|2022-03-31
+B|2023|Flour milling business|117604000000|7528000000|2023-03-31
+B|2023|Food business|204796000000|3449000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43123000000|1263000000|2023-03-31
+B|2024|Flour milling business|125316000000|9186000000|2024-03-31
+B|2024|Food business|226661000000|8354000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|48536000000|2799000000|2024-03-31
+B|2025|Flour milling business|121663000000|9203000000|2025-03-31
+B|2025|Food business|238353000000|9283000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50861000000|3171000000|2025-03-31
+B|2026|Flour milling business|120000000000|9471000000|2026-03-31
+B|2026|Food business|243694000000|9065000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54730000000|3656000000|2026-03-31

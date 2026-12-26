@@ -1,0 +1,48 @@
+#|1407|株式会社ウエストホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Renewable energy business, Reportable segment [member]|24130000000|4248000000|2018-08-31
+B|2018|Energy saving business, Reportable segment [member]|1232000000|40000000|2018-08-31
+B|2018|Electric power business, Reportable segment [member]|26357000000|370000000|2018-08-31
+B|2018|Operation and maintenance business, Reportable segment [member]|784000000|320000000|2018-08-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4000000|3000000|2018-08-31
+B|2019|Renewable energy business, Reportable segment [member]|24578000000|2945000000|2019-08-31
+B|2019|Energy saving business, Reportable segment [member]|1641000000|513000000|2019-08-31
+B|2019|Electric power business, Reportable segment [member]|36743000000|1856000000|2019-08-31
+B|2019|Operation and maintenance business, Reportable segment [member]|938000000|317000000|2019-08-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2000000|2000000|2019-08-31
+B|2020|Renewable energy business, Reportable segment [member]|28094000000|3400000000|2020-08-31
+B|2020|Energy saving business, Reportable segment [member]|1972000000|627000000|2020-08-31
+B|2020|Electric power business, Reportable segment [member]|30766000000|2070000000|2020-08-31
+B|2020|Operation and maintenance business, Reportable segment [member]|1113000000|396000000|2020-08-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|0|2020-08-31
+B|2021|Renewable energy business, Reportable segment [member]|34314000000|4877000000|2021-08-31
+B|2021|Energy saving business, Reportable segment [member]|2214000000|926000000|2021-08-31
+B|2021|Electric power business, Reportable segment [member]|30208000000|2762000000|2021-08-31
+B|2021|Operation and maintenance business, Reportable segment [member]|1200000000|291000000|2021-08-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000000|1000000|2021-08-31
+B|2022|Renewable energy business|35963000000|6900000000|2022-08-31
+B|2022|Energy saving business|1945000000|721000000|2022-08-31
+B|2022|Electric power business, Reportable segment [member]|27854000000|-745000000|2022-08-31
+B|2022|Operation and maintenance business, Reportable segment [member]|1404000000|494000000|2022-08-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000000|1000000|2022-08-31
+B|2023|Renewable energy business|35604000000|5318000000|2023-08-31
+B|2023|Energy saving business|1832000000|532000000|2023-08-31
+B|2023|Electric power business, Reportable segment [member]|4739000000|2005000000|2023-08-31
+B|2023|Operation and maintenance business, Reportable segment [member]|1556000000|472000000|2023-08-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000000|1000000|2023-08-31
+B|2024|Renewable energy business, Reportable segment [member]|41949000000|8284000000|2024-08-31
+B|2024|Energy saving business|1622000000|385000000|2024-08-31
+B|2024|Electric power business|5199000000|1668000000|2024-08-31
+B|2024|Operation and maintenance business|1616000000|633000000|2024-08-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000000|1000000|2024-08-31
+B|2025|Renewable energy business|32668000000|4546000000|2025-08-31
+B|2025|Energy storage business|5711000000|1498000000|2025-08-31
+B|2025|Energy saving business|1156000000|316000000|2025-08-31
+B|2025|Electric power business|6161000000|1579000000|2025-08-31
+B|2025|Operation and maintenance business|1551000000|622000000|2025-08-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000000|1000000|2025-08-31
+B|2026|Renewable energy business, Reportable segment [member]|24689000000|2165000000|2026-08-31
+B|2026|Energy storage business|21728000000|8419000000|2026-08-31
+B|2026|Energy saving business|1007000000|165000000|2026-08-31
+B|2026|Electric power business|7443000000|1623000000|2026-08-31
+B|2026|Operation and maintenance business|1620000000|358000000|2026-08-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|160000000|160000000|2026-08-31

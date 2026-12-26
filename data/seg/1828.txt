@@ -1,0 +1,28 @@
+#|1828|田辺工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Equipment Construction Industry|29116631000|1982528000|2018-03-31
+B|2018|Surface Treatment Industry|1293564000|47968000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|165334000|9829000|2018-03-31
+B|2019|Equipment Construction Industry|35876057000|3058403000|2019-03-31
+B|2019|Surface Treatment Industry|1452046000|163278000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|167431000|-5420000|2019-03-31
+B|2020|Equipment Construction Industry|36476247000|3492315000|2020-03-31
+B|2020|Surface Treatment Industry|1043021000|-58010000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|189351000|4447000|2020-03-31
+B|2021|Equipment Construction Industry|37097884000|3526887000|2021-03-31
+B|2021|Surface Treatment Industry|846226000|-106544000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|178981000|-7988000|2021-03-31
+B|2022|Equipment Construction Industry|41299126000|3673637000|2022-03-31
+B|2022|Surface Treatment Industry|1079333000|48232000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|147689000|-20742000|2022-03-31
+B|2023|Equipment Construction Industry|41772729000|3807604000|2023-03-31
+B|2023|Surface Treatment Industry|1044875000|-85467000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|126574000|-2442000|2023-03-31
+B|2024|Equipment Construction Industry|50514467000|3731967000|2024-03-31
+B|2024|Surface Treatment Industry|1235558000|-59778000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|92332000|-11601000|2024-03-31
+B|2025|Equipment Construction Industry|49315737000|5294762000|2025-03-31
+B|2025|Surface Treatment Industry|1369904000|39597000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|146525000|-49374000|2025-03-31
+B|2026|Equipment Construction Industry|50786444000|6437984000|2026-03-31
+B|2026|Surface Treatment Industry|1483624000|36009000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|96071000|12978000|2026-03-31

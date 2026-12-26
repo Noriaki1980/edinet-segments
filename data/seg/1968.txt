@@ -1,0 +1,19 @@
+#|1968|太平電業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction work department, Reportable segments[member]|23248000000|-1060000000|2018-03-31
+B|2018|Maintenance work department, Reportable segments [member]|58144000000|7607000000|2018-03-31
+B|2019|Construction work department, Reportable segments[member]|38503000000|-1654000000|2019-03-31
+B|2019|Maintenance work department, Reportable segments [member]|62637000000|8228000000|2019-03-31
+B|2020|Construction work department, Reportable segments[member]|50695000000|599000000|2020-03-31
+B|2020|Maintenance work department, Reportable segments [member]|68764000000|11153000000|2020-03-31
+B|2021|Construction work department, Reportable segments[member]|57510000000|2555000000|2021-03-31
+B|2021|Maintenance work department, Reportable segments [member]|70268000000|8222000000|2021-03-31
+B|2022|Construction work department|53294000000|1910000000|2022-03-31
+B|2022|Maintenance work department|73613000000|11781000000|2022-03-31
+B|2023|Construction work department|44207000000|4766000000|2023-03-31
+B|2023|Maintenance work department|81566000000|13744000000|2023-03-31
+B|2024|Construction work department|46954000000|1608000000|2024-03-31
+B|2024|Maintenance work department|82408000000|12245000000|2024-03-31
+B|2025|Construction work department|39152000000|1523000000|2025-03-31
+B|2025|Maintenance work department|86518000000|15523000000|2025-03-31
+B|2026|Construction work department|44531000000|2966000000|2026-03-31
+B|2026|Maintenance work department|97125000000|16113000000|2026-03-31

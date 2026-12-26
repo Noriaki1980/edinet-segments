@@ -1,0 +1,31 @@
+#|1803|清水建設株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction business of the Corporation|1190293000000|105895000000|2018-03-31
+B|2018|Real estate business of the Corporation|31860000000|10972000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|297281000000|18076000000|2018-03-31
+B|2019|Construction business of the Corporation|1335184000000|133901000000|2019-03-31
+B|2019|Real estate business of the Corporation|25193000000|8757000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|304582000000|20086000000|2019-03-31
+B|2020|Construction business of the Corporation|1348316000000|145130000000|2020-03-31
+B|2020|Real estate business of the Corporation|26232000000|10312000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|323743000000|22355000000|2020-03-31
+B|2021|Construction business of the Corporation|1162305000000|107559000000|2021-03-31
+B|2021|Real estate business of the Corporation|45499000000|14993000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|248668000000|14933000000|2021-03-31
+B|2022|Construction business of the Corporation|1155684000000|56762000000|2022-03-31
+B|2022|Real estate business of the Corporation|83102000000|47831000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|244174000000|13933000000|2022-03-31
+B|2023|Construction business of the Corporation|1416879000000|48600000000|2023-03-31
+B|2023|Real estate business of the Corporation|88787000000|38141000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|428147000000|18091000000|2023-03-31
+B|2024|Construction business of the Corporation|1420212000000|20795000000|2024-03-31
+B|2024|Real estate business of the Corporation|82354000000|27581000000|2024-03-31
+B|2024|Road Construction and Paving Work|143496000000|7833000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|359455000000|27951000000|2024-03-31
+B|2025|Construction business of the Corporation|1366701000000|56436000000|2025-03-31
+B|2025|Real estate business of the Corporation|53076000000|16863000000|2025-03-31
+B|2025|Road Construction and Paving Work|150834000000|9895000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|373748000000|24948000000|2025-03-31
+B|2026|Construction business of the Corporation|1477782000000|90681000000|2026-03-31
+B|2026|Real estate business of the Corporation|52581000000|16734000000|2026-03-31
+B|2026|Road Construction and Paving Work|155745000000|10585000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|371693000000|30527000000|2026-03-31

@@ -1,0 +1,63 @@
+#|1447|SAAFホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Consultation Business|1243803000|-161598000|2019-03-31
+B|2019|System Development Business|2024961000|140198000|2019-03-31
+B|2019|Manpower Dispatching Business|2537347000|57334000|2019-03-31
+B|2019|Ground Investigation and Ground Improvement Business|5123673000|94183000|2019-03-31
+B|2019|Warranty and Inspection Business|136276000|50464000|2019-03-31
+B|2019|Information and Communication Technology Business|165333000|26609000|2019-03-31
+B|2019|Overseas Business|41012000|-18583000|2019-03-31
+B|2020|System Development Business|2392004000|117387000|2020-03-31
+B|2020|Ground Investigation and Ground Improvement Business|11847165000|260426000|2020-03-31
+B|2020|Consultation Business|1450123000|-8843000|2020-03-31
+B|2020|Manpower Dispatching Business|4526274000|8605000|2020-03-31
+B|2020|Warranty and Inspection Business|282204000|35956000|2020-03-31
+B|2020|Construction Technology Business|391410000|71641000|2020-03-31
+B|2020|Overseas Business|267290000|5773000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|68287000|-27802000|2020-03-31
+B|2021|System Development Business|2891556000|167489000|2021-03-31
+B|2021|Ground Investigation and Ground Improvement Business|11334186000|177383000|2021-03-31
+B|2021|Consultation Business|1679463000|207809000|2021-03-31
+B|2021|Human Resource Business|4753173000|134037000|2021-03-31
+B|2021|Apparel business|989005000|-414182000|2021-03-31
+B|2021|Warranty and Inspection Business|302271000|55681000|2021-03-31
+B|2021|Construction Technology Business|366897000|28013000|2021-03-31
+B|2021|Overseas Business|411403000|12193000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|102192000|-80162000|2021-03-31
+B|2022|System Development Business|3246074000|-172203000|2022-03-31
+B|2022|Ground Investigation and Ground Improvement Business|14120363000|806626000|2022-03-31
+B|2022|Consultation Business|1464521000|134861000|2022-03-31
+B|2022|Human Resource Business|5681218000|116101000|2022-03-31
+B|2022|Apparel business|201253000|-111795000|2022-03-31
+B|2022|Warranty and Inspection Business|308689000|77749000|2022-03-31
+B|2022|Construction Technology Business|475543000|22323000|2022-03-31
+B|2022|Overseas Business|531135000|21175000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|257066000|-358295000|2022-03-31
+B|2023|System Development Business|3436796000|130752000|2023-03-31
+B|2023|Consultation Business|1741893000|359990000|2023-03-31
+B|2023|Human Resource Business|6476157000|287401000|2023-03-31
+B|2023|Ground Investigation and Ground Improvement Business|17171688000|653626000|2023-03-31
+B|2023|Warranty and Inspection Business|280581000|3269000|2023-03-31
+B|2023|Construction Technology Business|480465000|-5997000|2023-03-31
+B|2023|Overseas Business|551882000|4288000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|388508000|-183797000|2023-03-31
+B|2024|System Development Business|3158888000|203565000|2024-03-31
+B|2024|Ground Investigation and Ground Improvement Business|16081173000|533808000|2024-03-31
+B|2024|Construction Technology Business|445065000|30265000|2024-03-31
+B|2024|Consultation Business|1929173000|272719000|2024-03-31
+B|2024|Human Resource Business|5914765000|127021000|2024-03-31
+B|2024|Warranty and Inspection Business|302868000|2176000|2024-03-31
+B|2024|Overseas Business|931648000|-25498000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|506632000|-32135000|2024-03-31
+B|2025|System Development Business|3343363000|272460000|2025-03-31
+B|2025|Ground Investigation and Ground Improvement Business|16437299000|524722000|2025-03-31
+B|2025|Construction Technology Business|453122000|40259000|2025-03-31
+B|2025|Consultation Business|1994244000|249269000|2025-03-31
+B|2025|Human Resource Business|5851216000|28710000|2025-03-31
+B|2025|Warranty and Inspection Business|255695000|103171000|2025-03-31
+B|2025|Overseas Business|289371000|-228750000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|231344000|-101588000|2025-03-31
+B|2026|System Development Business|5681013000|195786000|2026-03-31
+B|2026|Consultation Business|2276290000|254572000|2026-03-31
+B|2026|Human Resource Business|4427981000|150401000|2026-03-31
+B|2026|Construction and Civil Engineering Business|17179647000|237859000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15742000|-6376000|2026-03-31

@@ -1,0 +1,21 @@
+#|1782|常磐開発株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Construction business|12089605000|1393498000|2017-03-31
+B|2017|Civil engineering business|4631676000|615734000|2017-03-31
+B|2017|environmental associated business|1092275000|354106000|2017-03-31
+B|2017|real estate business|135574000|49688000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1226109000|118869000|2017-03-31
+B|2018|Construction business|14293356000|1711653000|2018-03-31
+B|2018|Civil engineering business|4890608000|550639000|2018-03-31
+B|2018|environmental associated business|1282746000|440529000|2018-03-31
+B|2018|real estate business|192718000|1310000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|895659000|72403000|2018-03-31
+B|2019|Construction business|12090467000|1436453000|2019-03-31
+B|2019|Civil engineering business|4901467000|560879000|2019-03-31
+B|2019|environmental associated business|1085911000|301576000|2019-03-31
+B|2019|real estate business|91347000|-5199000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|861077000|58417000|2019-03-31
+B|2020|Construction business|11527334000|1223762000|2020-03-31
+B|2020|Civil engineering business|4480022000|653072000|2020-03-31
+B|2020|environmental associated business|910913000|245623000|2020-03-31
+B|2020|real estate business|114534000|13375000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|981500000|82566000|2020-03-31

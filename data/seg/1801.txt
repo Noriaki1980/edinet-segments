@@ -1,0 +1,37 @@
+#|1801|大成建設株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Civil engineering, Reportable segments [member]|441269000000|71518000000|2018-03-31
+B|2018|Building construction, Reportable segments [member]|1020765000000|96399000000|2018-03-31
+B|2018|Real estate development, Reportable segments [member]|113736000000|12965000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9727000000|1114000000|2018-03-31
+B|2019|Real estate development, Reportable segments [member]|114855000000|12911000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9241000000|1144000000|2019-03-31
+B|2019|Civil engineering, Reportable segments [member]|439109000000|53097000000|2019-03-31
+B|2019|Building construction, Reportable segments [member]|1087671000000|87685000000|2019-03-31
+B|2020|Real estate development, Reportable segments [member]|112422000000|12560000000|2020-03-31
+B|2020|Civil engineering, Reportable segments [member]|459109000000|71379000000|2020-03-31
+B|2020|Building construction, Reportable segments [member]|1168446000000|82684000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11351000000|1202000000|2020-03-31
+B|2021|Real estate development, Reportable segments [member]|126757000000|9669000000|2021-03-31
+B|2021|Civil engineering, Reportable segments [member]|420549000000|56073000000|2021-03-31
+B|2021|Building construction, Reportable segments [member]|922254000000|63857000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10580000000|1146000000|2021-03-31
+B|2022|Real estate development|132943000000|13305000000|2022-03-31
+B|2022|Civil engineering|414560000000|47907000000|2022-03-31
+B|2022|Building construction|984944000000|33844000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10791000000|1491000000|2022-03-31
+B|2023|Real estate development|115349000000|16968000000|2023-03-31
+B|2023|Civil engineering|423163000000|47834000000|2023-03-31
+B|2023|Building construction|1092725000000|-6670000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11474000000|1636000000|2023-03-31
+B|2024|Real estate development|129726000000|23369000000|2024-03-31
+B|2024|Civil engineering|505504000000|61454000000|2024-03-31
+B|2024|Building construction|1117280000000|-56143000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12512000000|1852000000|2024-03-31
+B|2025|Real estate development, Reportable segments [member]|137589000000|23487000000|2025-03-31
+B|2025|Civil engineering|630627000000|87580000000|2025-03-31
+B|2025|Building construction|1372558000000|11348000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13448000000|2327000000|2025-03-31
+B|2026|Real estate development, Reportable segments [member]|144174000000|23952000000|2026-03-31
+B|2026|Civil engineering|679740000000|95557000000|2026-03-31
+B|2026|Building construction|1248588000000|78370000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16588000000|2360000000|2026-03-31

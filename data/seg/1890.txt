@@ -1,0 +1,46 @@
+#|1890|東洋建設株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Internal Civil|82773000000|3338000000|2017-03-31
+B|2017|Internal Building|49035000000|3004000000|2017-03-31
+B|2017|Foreign Construction|19879000000|402000000|2017-03-31
+B|2017|Real Estate|604000000|290000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|296000000|89000000|2017-03-31
+B|2018|Internal Civil|104429000000|7953000000|2018-03-31
+B|2018|Internal Building|46275000000|2189000000|2018-03-31
+B|2018|Foreign Construction|20691000000|379000000|2018-03-31
+B|2018|Real Estate|891000000|258000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|347000000|47000000|2018-03-31
+B|2019|Internal Civil|92559000000|3648000000|2019-03-31
+B|2019|Internal Building|53707000000|3281000000|2019-03-31
+B|2019|Foreign Construction|16781000000|657000000|2019-03-31
+B|2019|Real Estate|373000000|191000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|438000000|36000000|2019-03-31
+B|2020|Internal Civil|94114000000|4323000000|2020-03-31
+B|2020|Internal Building|56347000000|4112000000|2020-03-31
+B|2020|Foreign Construction|23705000000|606000000|2020-03-31
+B|2020|Real Estate|353000000|195000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|284000000|31000000|2020-03-31
+B|2021|Foreign Construction|15100000000|-512000000|2021-03-31
+B|2021|Internal Civil|108553000000|11548000000|2021-03-31
+B|2021|Internal Building|48519000000|2926000000|2021-03-31
+B|2021|Real Estate|511000000|236000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|291000000|61000000|2021-03-31
+B|2022|Internal Civil|89058000000|6037000000|2022-03-31
+B|2022|Internal Building|43586000000|1599000000|2022-03-31
+B|2022|Foreign Construction|18981000000|1665000000|2022-03-31
+B|2022|Real Estate|676000000|282000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|221000000|31000000|2022-03-31
+B|2023|Internal Civil|77618000000|5217000000|2023-03-31
+B|2023|Internal Building|67542000000|3193000000|2023-03-31
+B|2023|Foreign Construction|22515000000|293000000|2023-03-31
+B|2023|Real Estate|451000000|248000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|224000000|43000000|2023-03-31
+B|2024|Internal Civil|95316000000|6271000000|2024-03-31
+B|2024|Internal Building|63224000000|2941000000|2024-03-31
+B|2024|Foreign Construction|27357000000|1395000000|2024-03-31
+B|2024|Real Estate|445000000|176000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|437000000|101000000|2024-03-31
+B|2025|Internal Civil|92439000000|5415000000|2025-03-31
+B|2025|Internal Building|61306000000|4419000000|2025-03-31
+B|2025|Foreign Construction|18108000000|1542000000|2025-03-31
+B|2025|Real Estate|400000000|205000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|350000000|68000000|2025-03-31

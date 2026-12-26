@@ -1,0 +1,38 @@
+#|1893|五洋建設株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Domestic engineering, Reportable segments [member]|183231000000|14015000000|2018-03-31
+B|2018|Domestic construction, Reportable segments [member]|140075000000|8128000000|2018-03-31
+B|2018|Overseas construction, Reportable segments [member]|195120000000|4791000000|2018-03-31
+B|2018|Domestic development, Reportable segments [member]|576000000|-9000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7897000000|687000000|2018-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8629000000|745000000|2019-03-31
+B|2019|Domestic engineering, Reportable segments [member]|186376000000|13999000000|2019-03-31
+B|2019|Domestic construction, Reportable segments [member]|182880000000|7695000000|2019-03-31
+B|2019|Overseas construction, Reportable segments [member]|164062000000|6788000000|2019-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8464000000|-157000000|2020-03-31
+B|2020|Domestic engineering, Reportable segments [member]|210740000000|20682000000|2020-03-31
+B|2020|Domestic construction, Reportable segments [member]|197013000000|6321000000|2020-03-31
+B|2020|Overseas construction, Reportable segments [member]|157624000000|6312000000|2020-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5696000000|687000000|2021-03-31
+B|2021|Domestic engineering, Reportable segments [member]|199005000000|22855000000|2021-03-31
+B|2021|Domestic construction, Reportable segments [member]|144422000000|4049000000|2021-03-31
+B|2021|Overseas construction, Reportable segments [member]|121934000000|2865000000|2021-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7586000000|801000000|2022-03-31
+B|2022|Domestic engineering, Reportable segments [member]|176940000000|17463000000|2022-03-31
+B|2022|Domestic construction, Reportable segments [member]|153443000000|3648000000|2022-03-31
+B|2022|Overseas construction, Reportable segments [member]|120261000000|-5976000000|2022-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8304000000|714000000|2023-03-31
+B|2023|Domestic engineering|198324000000|17422000000|2023-03-31
+B|2023|Domestic construction, Reportable segments [member]|162447000000|2081000000|2023-03-31
+B|2023|Overseas construction|133129000000|-16101000000|2023-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11355000000|632000000|2024-03-31
+B|2024|Domestic engineering, Reportable segments [member]|266439000000|27814000000|2024-03-31
+B|2024|Domestic construction|189273000000|4856000000|2024-03-31
+B|2024|Overseas construction|150639000000|-4154000000|2024-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13862000000|518000000|2025-03-31
+B|2025|Domestic engineering|307282000000|27772000000|2025-03-31
+B|2025|Domestic construction|254549000000|9005000000|2025-03-31
+B|2025|Overseas construction|151797000000|-15602000000|2025-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13173000000|1523000000|2026-03-31
+B|2026|Domestic engineering|325887000000|40200000000|2026-03-31
+B|2026|Domestic construction, Reportable segments [member]|273431000000|16813000000|2026-03-31
+B|2026|Overseas construction|181814000000|-3235000000|2026-03-31

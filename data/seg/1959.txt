@@ -1,0 +1,19 @@
+#|1959|株式会社クラフティア|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Equipment installation, Reportable segments[member]|346403000000|33273000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14468000000|1735000000|2018-03-31
+B|2019|Equipment installation, Reportable segments[member]|388327000000|34949000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19816000000|1738000000|2019-03-31
+B|2020|Equipment installation, Reportable segments[member]|407506000000|33770000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21432000000|2077000000|2020-03-31
+B|2021|Equipment installation, Reportable segments[member]|377331000000|30485000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14570000000|2371000000|2021-03-31
+B|2022|Equipment installation, Reportable segments[member]|364440000000|30528000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12123000000|2501000000|2022-03-31
+B|2023|Equipment installation|380355000000|28908000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15428000000|3015000000|2023-03-31
+B|2024|Equipment installation|452623000000|34707000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16433000000|3240000000|2024-03-31
+B|2025|Equipment installation, Reportable segments[member]|454373000000|37993000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19580000000|3040000000|2025-03-31
+B|2026|Equipment installation|457524000000|51219000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18598000000|3292000000|2026-03-31

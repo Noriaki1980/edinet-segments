@@ -1,0 +1,33 @@
+#|1973|ＮＥＣネッツエスアイ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Corporate network|107366000000|8823000000|2017-03-31
+B|2017|Carrier network|61579000000|3569000000|2017-03-31
+B|2017|Social infrastructure|82362000000|6029000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6602000000|246000000|2017-03-31
+B|2018|Corporate network|110887000000|10797000000|2018-03-31
+B|2018|Carrier network|64902000000|5021000000|2018-03-31
+B|2018|Social infrastructure|85192000000|3399000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6957000000|263000000|2018-03-31
+B|2019|Corporate network|122775000000|13408000000|2019-03-31
+B|2019|Carrier network|70529000000|4714000000|2019-03-31
+B|2019|Social infrastructure|77260000000|3454000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7383000000|276000000|2019-03-31
+B|2020|Digital solutions|109986000000|11005000000|2020-03-31
+B|2020|Network infrastructures|83953000000|9193000000|2020-03-31
+B|2020|Engineering and support services|99362000000|6300000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10314000000|511000000|2020-03-31
+B|2021|Digital solutions|125960000000|13763000000|2021-03-31
+B|2021|Network infrastructures|89232000000|9291000000|2021-03-31
+B|2021|Engineering and support services|114089000000|11813000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9827000000|794000000|2021-03-31
+B|2022|Digital solutions|110344000000|13047000000|2022-03-31
+B|2022|Network infrastructures|96426000000|10254000000|2022-03-31
+B|2022|Engineering and support services|98116000000|9117000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5446000000|702000000|2022-03-31
+B|2023|Digital solutions|114244000000|13210000000|2023-03-31
+B|2023|Network infrastructures|79217000000|9756000000|2023-03-31
+B|2023|Engineering and support services|119241000000|10683000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8099000000|302000000|2023-03-31
+B|2024|DX Solutions|129710000000|15669000000|2024-03-31
+B|2024|Network Solutions|83088000000|9387000000|2024-03-31
+B|2024|Environmental and Social Solutions|137161000000|12609000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9545000000|249000000|2024-03-31

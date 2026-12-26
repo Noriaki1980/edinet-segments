@@ -1,0 +1,33 @@
+#|1518|三井松島ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Energy, Reportable segments [member]|46249000000|1439000000|2018-03-31
+B|2018|Consumer goods and services, Reportable segments [member]|18253000000|1113000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1718000000|146000000|2018-03-31
+B|2018|Adjustments|101000000|-1167000000|2018-03-31
+B|2019|Energy, Reportable segments [member]|56722000000|5387000000|2019-03-31
+B|2019|Consumer goods and services, Reportable segments [member]|17595000000|1159000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1297000000|74000000|2019-03-31
+B|2019|Adjustments|87000000|-1420000000|2019-03-31
+B|2020|Energy, Reportable segments [member]|41010000000|3291000000|2020-03-31
+B|2020|Consumer goods and services, Reportable segments [member]|24201000000|802000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1302000000|58000000|2020-03-31
+B|2020|Adjustments|82000000|-1410000000|2020-03-31
+B|2021|Energy, Reportable segments [member]|32919000000|1612000000|2021-03-31
+B|2021|Consumer goods and services, Reportable segments [member]|23074000000|1572000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1305000000|145000000|2021-03-31
+B|2021|Adjustments|79000000|-1383000000|2021-03-31
+B|2022|Consumer goods and services|26957000000|2959000000|2022-03-31
+B|2022|Energy|18225000000|6333000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1382000000|171000000|2022-03-31
+B|2022|Adjustments|27000000|-1047000000|2022-03-31
+B|2023|Consumer goods and services|29473000000|3718000000|2023-03-31
+B|2023|Energy|49026000000|33922000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1515000000|148000000|2023-03-31
+B|2024|Consumer goods and services|41100000000|4923000000|2024-03-31
+B|2024|Energy|35073000000|22343000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1297000000|176000000|2024-03-31
+B|2025|Consumer goods|26769000000|2373000000|2025-03-31
+B|2025|Industrial products|29640000000|3829000000|2025-03-31
+B|2025|Finance and others, Reportable segment [member]|4165000000|1412000000|2025-03-31
+B|2026|Consumer goods|27109000000|2459000000|2026-03-31
+B|2026|Industrial products|33255000000|5061000000|2026-03-31
+B|2026|Finance and others|5103000000|2052000000|2026-03-31

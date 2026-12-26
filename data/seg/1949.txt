@@ -1,0 +1,19 @@
+#|1949|住友電設株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Equipment installation, Reportable segments[member]|127150000000|7926000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10076000000|321000000|2017-03-31
+B|2018|Equipment installation, Reportable segments[member]|138062000000|9517000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8748000000|348000000|2018-03-31
+B|2019|Equipment installation, Reportable segments[member]|148497000000|10533000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8518000000|417000000|2019-03-31
+B|2020|Equipment installation, Reportable segments[member]|164024000000|13098000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8886000000|480000000|2020-03-31
+B|2021|Equipment installation, Reportable segments[member]|145767000000|10922000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8285000000|395000000|2021-03-31
+B|2022|Equipment installation|159015000000|12654000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8579000000|346000000|2022-03-31
+B|2023|Equipment installation, Reportable segments[member]|165669000000|13150000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9451000000|306000000|2023-03-31
+B|2024|Equipment installation|177679000000|12273000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7844000000|268000000|2024-03-31
+B|2025|Equipment installation|196562000000|17498000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7076000000|381000000|2025-03-31

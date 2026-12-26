@@ -1,0 +1,28 @@
+#|1776|三井住建道路株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Construction, Reportable segments[member]|26370000000|2383000000|2017-03-31
+B|2017|Manufacturing and sales, Reportable segments[member]|6017000000|1084000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51000000|27000000|2017-03-31
+B|2018|Construction, Reportable segments[member]|27647000000|2657000000|2018-03-31
+B|2018|Manufacturing and sales, Reportable segments[member]|6280000000|968000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|55000000|31000000|2018-03-31
+B|2019|Construction, Reportable segments[member]|28728000000|2918000000|2019-03-31
+B|2019|Manufacturing and sales, Reportable segments[member]|5954000000|834000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|53000000|29000000|2019-03-31
+B|2020|Construction, Reportable segments[member]|27832000000|2896000000|2020-03-31
+B|2020|Manufacturing and sales, Reportable segments[member]|5498000000|858000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52000000|27000000|2020-03-31
+B|2021|Construction, Reportable segments[member]|28336000000|3185000000|2021-03-31
+B|2021|Manufacturing and sales, Reportable segments[member]|5406000000|840000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|53000000|31000000|2021-03-31
+B|2022|Construction|26235000000|2612000000|2022-03-31
+B|2022|Manufacturing and sales|5247000000|571000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52000000|28000000|2022-03-31
+B|2023|Construction|26246000000|2820000000|2023-03-31
+B|2023|Manufacturing and sales, Reportable segments[member]|5616000000|399000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50000000|28000000|2023-03-31
+B|2024|Construction|25199000000|2758000000|2024-03-31
+B|2024|Manufacturing and sales|5668000000|393000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45000000|22000000|2024-03-31
+B|2025|Manufacturing and sales|5503000000|293000000|2025-03-31
+B|2025|Construction|24607000000|2149000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|46000000|15000000|2025-03-31

@@ -1,0 +1,33 @@
+#|2172|株式会社インサイト|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Advertising and marketing business|1658499000|88611000|2018-06-30
+B|2018|Investment in receivables business|108121000|41462000|2018-06-30
+B|2018|Nursing care and welfare business|276003000|-741000|2018-06-30
+B|2018|Care service business|41001000|-7508000|2018-06-30
+B|2019|Advertising and marketing business|1799854000|131084000|2019-06-30
+B|2019|Investment in receivables business|57194000|28318000|2019-06-30
+B|2019|Nursing care and welfare business|285738000|15946000|2019-06-30
+B|2019|Care service business|55779000|-13873000|2019-06-30
+B|2020|Advertising and marketing business|1985744000|124775000|2020-06-30
+B|2020|Investment in receivables business|35191000|15430000|2020-06-30
+B|2020|Nursing care and welfare business|239063000|10817000|2020-06-30
+B|2020|Care service business|67924000|-9909000|2020-06-30
+B|2021|Advertising and marketing business|1629163000|84597000|2021-06-30
+B|2021|Investment in receivables business|33876000|9907000|2021-06-30
+B|2021|Nursing care and welfare business|234240000|-4228000|2021-06-30
+B|2021|Care service business|70465000|-5865000|2021-06-30
+B|2022|Advertising and marketing business|2293283000|212796000|2022-06-30
+B|2022|Investment in receivables business|45623000|15029000|2022-06-30
+B|2022|Nursing care and welfare business|224511000|-16341000|2022-06-30
+B|2022|Care service business|69265000|-1010000|2022-06-30
+B|2023|Advertising and marketing business|2408973000|284774000|2023-06-30
+B|2023|Investment in receivables business|44576000|16206000|2023-06-30
+B|2023|Nursing care and welfare business|229511000|-6624000|2023-06-30
+B|2023|Care service business|65820000|3486000|2023-06-30
+B|2024|Advertising and marketing business|2279379000|274558000|2024-06-30
+B|2024|Investment in receivables business|34446000|10638000|2024-06-30
+B|2024|Nursing care and welfare business|167907000|-8945000|2024-06-30
+B|2024|Care service business|43248000|-2767000|2024-06-30
+B|2025|Advertising and marketing business|2413855000|233486000|2025-06-30
+B|2025|Investment in receivables business|44962000|15337000|2025-06-30
+B|2026|Advertising and marketing business|2340533000|232927000|2026-06-30
+B|2026|Investment in receivables business|60265000|20088000|2026-06-30

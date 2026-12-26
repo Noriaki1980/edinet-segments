@@ -1,0 +1,37 @@
+#|1377|株式会社　サカタのタネ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Domestic wholesaling|16837000000|5166000000|2018-05-31
+B|2018|Overseas wholesaling|37274000000|11174000000|2018-05-31
+B|2018|Retailing|7102000000|51000000|2018-05-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1197000000|7000000|2018-05-31
+B|2019|Domestic wholesaling|16845000000|4925000000|2019-05-31
+B|2019|Overseas wholesaling|38122000000|11613000000|2019-05-31
+B|2019|Retailing|5959000000|-16000000|2019-05-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1818000000|-26000000|2019-05-31
+B|2020|Overseas wholesaling|36829000000|11119000000|2020-05-31
+B|2020|Domestic wholesaling|16370000000|5176000000|2020-05-31
+B|2020|Retailing|5560000000|-10000000|2020-05-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2906000000|103000000|2020-05-31
+B|2021|Domestic wholesaling|16705000000|5291000000|2021-05-31
+B|2021|Overseas wholesaling|43776000000|13339000000|2021-05-31
+B|2021|Retailing|5785000000|110000000|2021-05-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2950000000|38000000|2021-05-31
+B|2022|Domestic wholesaling|12784000000|4929000000|2022-05-31
+B|2022|Overseas wholesaling|52044000000|16276000000|2022-05-31
+B|2022|Retailing|5152000000|31000000|2022-05-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3068000000|81000000|2022-05-31
+B|2023|Domestic wholesaling|12272000000|4907000000|2023-05-31
+B|2023|Overseas wholesaling|56264000000|16821000000|2023-05-31
+B|2023|Retailing|5343000000|-61000000|2023-05-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3383000000|84000000|2023-05-31
+B|2024|Domestic wholesaling|12320000000|4974000000|2024-05-31
+B|2024|Overseas wholesaling|68041000000|18239000000|2024-05-31
+B|2024|Retailing|4920000000|-221000000|2024-05-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3395000000|50000000|2024-05-31
+B|2025|Domestic wholesaling|12661000000|4760000000|2025-05-31
+B|2025|Overseas wholesaling|71977000000|20021000000|2025-05-31
+B|2025|Retailing|4531000000|-256000000|2025-05-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3749000000|105000000|2025-05-31
+B|2026|Domestic wholesaling|13193000000|4835000000|2026-05-31
+B|2026|Overseas wholesaling|82862000000|20981000000|2026-05-31
+B|2026|Retailing|4062000000|-440000000|2026-05-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4161000000|184000000|2026-05-31

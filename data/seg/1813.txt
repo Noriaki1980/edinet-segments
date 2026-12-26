@@ -1,0 +1,37 @@
+#|1813|株式会社不動テトラ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Civil engineering business, Reportable segments [member]|26993000000|1540000000|2018-03-31
+B|2018|Soil improvement business, Reportable segments [member]|32464000000|3243000000|2018-03-31
+B|2018|Block business, Reportable segments [member]|3077000000|-174000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|271000000|-219000000|2018-03-31
+B|2019|Civil engineering business, Reportable segments [member]|31682000000|1143000000|2019-03-31
+B|2019|Soil improvement business, Reportable segments [member]|31887000000|2684000000|2019-03-31
+B|2019|Block business, Reportable segments [member]|3201000000|117000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|311000000|6000000|2019-03-31
+B|2020|Civil engineering business, Reportable segments [member]|33437000000|1298000000|2020-03-31
+B|2020|Soil improvement business, Reportable segments [member]|33778000000|3203000000|2020-03-31
+B|2020|Block business, Reportable segments [member]|3675000000|493000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|310000000|20000000|2020-03-31
+B|2021|Civil engineering business, Reportable segments [member]|34987000000|2235000000|2021-03-31
+B|2021|Soil improvement business, Reportable segments [member]|32654000000|2314000000|2021-03-31
+B|2021|Block business, Reportable segments [member]|4363000000|988000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|303000000|-355000000|2021-03-31
+B|2022|Civil engineering business|31872000000|987000000|2022-03-31
+B|2022|Soil improvement business|30993000000|1862000000|2022-03-31
+B|2022|Block business|3649000000|530000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|263000000|20000000|2022-03-31
+B|2023|Civil engineering business|32345000000|1303000000|2023-03-31
+B|2023|Soil improvement business|35047000000|2597000000|2023-03-31
+B|2023|Block business|2708000000|-406000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|366000000|33000000|2023-03-31
+B|2024|Civil engineering business|27375000000|-1496000000|2024-03-31
+B|2024|Soil improvement business, Reportable segments [member]|36752000000|4060000000|2024-03-31
+B|2024|Block business, Reportable segments [member]|3452000000|70000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|368000000|32000000|2024-03-31
+B|2025|Civil engineering business|29638000000|559000000|2025-03-31
+B|2025|Soil improvement business|37117000000|3395000000|2025-03-31
+B|2025|Block business, Reportable segments [member]|2645000000|63000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|157000000|22000000|2025-03-31
+B|2026|Civil engineering business|34801000000|280000000|2026-03-31
+B|2026|Soil improvement business|44414000000|7164000000|2026-03-31
+B|2026|Block business, Reportable segments [member]|2326000000|69000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|160000000|30000000|2026-03-31

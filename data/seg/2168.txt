@@ -1,0 +1,46 @@
+#|2168|株式会社パソナグループ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Expert service (temporary employee placement), insourcing(consignment, contract) and other, Reportable segments [member]|256828000000|5075000000|2018-05-31
+B|2018|Career solutions (placement / recruiting, outplacement), Reportable segments [member]|16568000000|3020000000|2018-05-31
+B|2018|Outsourcing, Reportable segments [member]|31813000000|6211000000|2018-05-31
+B|2018|Life solution, Reportable segments [member]|5024000000|268000000|2018-05-31
+B|2018|Public solution, Reportable segments [member]|1175000000|-1536000000|2018-05-31
+B|2019|Expert service (temporary employee placement), insourcing(consignment, contract) and other, Reportable segments [member]|270285000000|7316000000|2019-05-31
+B|2019|Career solutions (placement / recruiting, outplacement), Reportable segments [member]|15271000000|3510000000|2019-05-31
+B|2019|Outsourcing, Reportable segments [member]|34231000000|7719000000|2019-05-31
+B|2019|Life solution, Reportable segments [member]|5502000000|168000000|2019-05-31
+B|2019|Public solution, Reportable segments [member]|1693000000|-1279000000|2019-05-31
+B|2020|Expert service, BPO service and other, Reportable segment [member]|264396000000|9139000000|2020-05-31
+B|2020|Career Solutions, Reportable segment [member]|15307000000|3549000000|2020-05-31
+B|2020|Outsourcing, Reportable segments [member]|36603000000|8375000000|2020-05-31
+B|2020|Life solution, Reportable segments [member]|6060000000|224000000|2020-05-31
+B|2020|Regional Revitalization Solution, Reportable segment [member]|2616000000|-1876000000|2020-05-31
+B|2021|Expert service, BPO service and other, Reportable segment [member]|274957000000|17543000000|2021-05-31
+B|2021|Career Solutions, Reportable segment [member]|13833000000|3919000000|2021-05-31
+B|2021|Outsourcing, Reportable segments [member]|36747000000|9794000000|2021-05-31
+B|2021|Life solution, Reportable segments [member]|6257000000|203000000|2021-05-31
+B|2021|Regional Revitalization Solution, Reportable segment [member]|2744000000|-2327000000|2021-05-31
+B|2022|Expert service, BPO service and other, Reportable segment [member]|304064000000|18793000000|2022-05-31
+B|2022|Career Solutions, Reportable segment [member]|14665000000|4470000000|2022-05-31
+B|2022|Outsourcing, Reportable segments [member]|37040000000|12765000000|2022-05-31
+B|2022|Life solution, Reportable segments [member]|6686000000|232000000|2022-05-31
+B|2022|Regional Revitalization Solution, Reportable segment [member]|3639000000|-2612000000|2022-05-31
+B|2023|Expert service, BPO service and other|303164000000|15132000000|2023-05-31
+B|2023|Career Solutions|13893000000|4089000000|2023-05-31
+B|2023|Outsourcing, Reportable segments [member]|41779000000|10487000000|2023-05-31
+B|2023|Life solution|7686000000|364000000|2023-05-31
+B|2023|Regional Revitalization Solution|6055000000|-2877000000|2023-05-31
+B|2024|Expert service, BPO service and other|292376000000|11770000000|2024-05-31
+B|2024|Career Solutions|13031000000|4042000000|2024-05-31
+B|2024|Outsourcing, Reportable segments [member]|38431000000|7615000000|2024-05-31
+B|2024|Life solution|7229000000|128000000|2024-05-31
+B|2024|Regional Revitalization Solution|5663000000|-2588000000|2024-05-31
+B|2025|BPO Solution,Expert Solution|269349000000|9759000000|2025-05-31
+B|2025|Career Solutions|14487000000|5048000000|2025-05-31
+B|2025|Grobal Solution|11121000000|401000000|2025-05-31
+B|2025|Life solution, Reportable segments [member]|8105000000|-26000000|2025-05-31
+B|2025|Regional Revitalization Sightseeing solution|6176000000|-1900000000|2025-05-31
+B|2026|BPO Solution,Expert Solution|266211000000|9990000000|2026-05-31
+B|2026|Career Solutions, Reportable segment [member]|14010000000|4244000000|2026-05-31
+B|2026|Grobal Solution|11717000000|266000000|2026-05-31
+B|2026|Life solution|9195000000|475000000|2026-05-31
+B|2026|Regional Revitalization Sightseeing solution|7362000000|-1491000000|2026-05-31

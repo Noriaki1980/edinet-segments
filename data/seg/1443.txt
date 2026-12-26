@@ -1,0 +1,37 @@
+#|1443|技研ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Engineering works allied enterprise|2804915000|165108000|2018-03-31
+B|2018|Building allied enterprise|4708793000|538574000|2018-03-31
+B|2018|Steel form leasing allied enterprise|4243342000|61325000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|89812000|24544000|2018-03-31
+B|2019|Steel form leasing allied enterprise|2514606000|195527000|2019-03-31
+B|2019|Engineering works allied enterprise|2801039000|336118000|2019-03-31
+B|2019|Building allied enterprise|4055033000|537980000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|84633000|246000|2019-03-31
+B|2020|Steel form leasing allied enterprise|2425731000|202798000|2020-03-31
+B|2020|Engineering works allied enterprise|2842102000|538724000|2020-03-31
+B|2020|Building allied enterprise|4663801000|754499000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|77064000|29194000|2020-03-31
+B|2021|Engineering works allied enterprise|3164096000|594918000|2021-03-31
+B|2021|Building allied enterprise|3522821000|522031000|2021-03-31
+B|2021|Steel form leasing allied enterprise|2602423000|418427000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|71852000|17111000|2021-03-31
+B|2022|Engineering works allied enterprise|3165055000|614563000|2022-03-31
+B|2022|Building allied enterprise|3240177000|435074000|2022-03-31
+B|2022|Steel form leasing allied enterprise|1712997000|287370000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|61282000|20379000|2022-03-31
+B|2023|Engineering works allied enterprise|1320344000|229474000|2023-03-31
+B|2023|Building allied enterprise|2775318000|323159000|2023-03-31
+B|2023|Steel form leasing allied enterprise|1303303000|177365000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|81061000|22946000|2023-03-31
+B|2024|Engineering works allied enterprise|881928000|120362000|2024-03-31
+B|2024|Building allied enterprise|2815124000|376076000|2024-03-31
+B|2024|Steel form leasing allied enterprise|1385590000|317475000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|87090000|1658000|2024-03-31
+B|2025|Engineering works allied enterprise|728657000|100376000|2025-03-31
+B|2025|Building allied enterprise|2732173000|376806000|2025-03-31
+B|2025|Steel form leasing allied enterprise|1368946000|428390000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|76663000|9318000|2025-03-31
+B|2026|Engineering works allied enterprise|834087000|138981000|2026-03-31
+B|2026|Building allied enterprise|2420145000|428400000|2026-03-31
+B|2026|Steel form leasing allied enterprise, Reportable segment [member]|1346925000|376575000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|73952000|6029000|2026-03-31

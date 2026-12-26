@@ -1,0 +1,37 @@
+#|1999|サイタホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Construction business|2980471000|379153000|2018-06-30
+B|2018|Crushed stone business|1844679000|383584000|2018-06-30
+B|2018|Liquor business|289426000|-36883000|2018-06-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|417954000|22474000|2018-06-30
+B|2019|Construction business|3374133000|313259000|2019-06-30
+B|2019|Crushed stone business|2663865000|731368000|2019-06-30
+B|2019|Liquor business|269635000|-31660000|2019-06-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|417198000|29554000|2019-06-30
+B|2020|Construction business|4642262000|432640000|2020-06-30
+B|2020|Crushed stone business|2372736000|501835000|2020-06-30
+B|2020|Liquor business|222933000|-31241000|2020-06-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|370759000|31537000|2020-06-30
+B|2021|Crushed stone business|2253484000|458424000|2021-06-30
+B|2021|Liquor business|240866000|-28239000|2021-06-30
+B|2021|Construction business|3548613000|408728000|2021-06-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|389440000|52831000|2021-06-30
+B|2022|Construction business|3024215000|338607000|2022-06-30
+B|2022|Crushed stone business|2268837000|420763000|2022-06-30
+B|2022|Liquor business|317422000|-21621000|2022-06-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|344893000|45728000|2022-06-30
+B|2023|Construction business|2628816000|209686000|2023-06-30
+B|2023|Crushed stone business|2512243000|480481000|2023-06-30
+B|2023|Liquor business|342830000|-27380000|2023-06-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|332724000|33677000|2023-06-30
+B|2024|Building material business|2256081000|343853000|2024-06-30
+B|2024|Liquor business|319181000|-14965000|2024-06-30
+B|2024|Construction business|1736077000|58715000|2024-06-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|365028000|25229000|2024-06-30
+B|2025|Building material business|3934463000|846892000|2025-06-30
+B|2025|Liquor business|292768000|-40656000|2025-06-30
+B|2025|Construction business|3271645000|394491000|2025-06-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|343034000|33278000|2025-06-30
+B|2026|Construction business|3282271000|236515000|2026-06-30
+B|2026|Building material business|3086820000|541954000|2026-06-30
+B|2026|Liquor business|294002000|-5451000|2026-06-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|372706000|29005000|2026-06-30

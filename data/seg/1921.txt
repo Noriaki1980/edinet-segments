@@ -1,0 +1,19 @@
+#|1921|株式会社巴コーポレーション|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Steel Structures Construction business|29551420000|2001829000|2018-03-31
+B|2018|Real estate business|3804023000|1603721000|2018-03-31
+B|2019|Steel Structures Construction business|28067243000|1729152000|2019-03-31
+B|2019|Real estate business|4517079000|1466355000|2019-03-31
+B|2020|Steel Structures Construction business|29697617000|1745051000|2020-03-31
+B|2020|Real estate business|1986150000|876997000|2020-03-31
+B|2021|Steel Structures Construction business|21206628000|1088263000|2021-03-31
+B|2021|Real estate business|2015396000|960690000|2021-03-31
+B|2022|Steel Structures Construction business|23277093000|2467112000|2022-03-31
+B|2022|Real estate business|2024794000|1030135000|2022-03-31
+B|2023|Steel Structures Construction business|33849436000|2625659000|2023-03-31
+B|2023|Real estate business|2133500000|1156376000|2023-03-31
+B|2024|Steel Structures Construction business|31082250000|1996163000|2024-03-31
+B|2024|Real estate business|2260166000|1182074000|2024-03-31
+B|2025|Steel Structures Construction business|31403612000|2706554000|2025-03-31
+B|2025|Real estate business|3267235000|1225904000|2025-03-31
+B|2026|Steel Structures Construction business|27938748000|1904747000|2026-03-31
+B|2026|Real estate business|7013213000|2854691000|2026-03-31

@@ -1,0 +1,45 @@
+#|2154|株式会社オープンアップグループ|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Technology field|33573935000|3967355000|2018-06-30
+B|2018|Manufacturing field|9816145000|525667000|2018-06-30
+B|2018|Overseas field|21968647000|-118116000|2018-06-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4857000|-131502000|2018-06-30
+B|2019|Technology field|40439000000|5044000000|2019-06-30
+B|2019|Manufacturing field|9955000000|548000000|2019-06-30
+B|2019|Overseas field|31198000000|231000000|2019-06-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3000000|-182000000|2019-06-30
+B|2020|Technology field|43886000000|4518000000|2020-06-30
+B|2020|Manufacturing field|9021000000|162000000|2020-06-30
+B|2020|Overseas field|28845000000|298000000|2020-06-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000000|-229000000|2020-06-30
+B|2021|Machinery and Electronics/IT field|49061000000|5050000000|2021-06-30
+B|2021|Construction field|8720000000|-517000000|2021-06-30
+B|2021|Manufacturing field|8662000000|550000000|2021-06-30
+B|2021|Overseas field|28299000000|28000000|2021-06-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|363000000|-310000000|2021-06-30
+B|2021|Adjustments|4000000|-1445000000|2021-06-30
+B|2022|Mechanical electricity and IT field|70677000000|7118000000|2022-06-30
+B|2022|Construction field|36921000000|5327000000|2022-06-30
+B|2022|Manufacturing field|9682000000|561000000|2022-06-30
+B|2022|Overseas field|30076000000|-417000000|2022-06-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1215000000|-317000000|2022-06-30
+B|2023|Mechanical electricity and IT field|80342000000|8609000000|2023-06-30
+B|2023|Construction field|40121000000|6271000000|2023-06-30
+B|2023|Overseas field|28959000000|398000000|2023-06-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1273000000|38000000|2023-06-30
+B|2023|Manufacturing field|10992000000|556000000|2023-06-30
+B|2024|Mechanical electricity and IT field|91064000000|8930000000|2024-06-30
+B|2024|Construction field|44994000000|6878000000|2024-06-30
+B|2024|Overseas field|35514000000|570000000|2024-06-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1650000000|254000000|2024-06-30
+B|2024|Manufacturing field|7993000000|2063000000|2024-06-30
+B|2024|Adjustments|2000000|-2069000000|2024-06-30
+B|2024|Amount transferred to discontinued operations|-7993000000|-2205000000|2024-06-30
+B|2025|Mechanical electricity and IT field|101504000000|11022000000|2025-06-30
+B|2025|Construction field|56904000000|7537000000|2025-06-30
+B|2025|Overseas field|27696000000|945000000|2025-06-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1848000000|231000000|2025-06-30
+B|2026|Mechanical electricity field|66731000000|8364000000|2026-06-30
+B|2026|IT field|40901000000|4099000000|2026-06-30
+B|2026|Construction field|57599000000|6968000000|2026-06-30
+B|2026|Overseas field|745000000|265000000|2026-06-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1505000000|-95000000|2026-06-30

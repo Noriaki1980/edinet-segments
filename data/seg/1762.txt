@@ -1,0 +1,28 @@
+#|1762|株式会社髙松コンストラクショングループ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Building construction, Reportable segments[member]|117347000000|8528000000|2018-03-31
+B|2018|Civil engineering, Reportable segments[member]|108770000000|6823000000|2018-03-31
+B|2018|Real estate, Reportable segments[member]|18989000000|1353000000|2018-03-31
+B|2019|Building construction, Reportable segments[member]|115114000000|7048000000|2019-03-31
+B|2019|Civil engineering, Reportable segments[member]|108355000000|6949000000|2019-03-31
+B|2019|Real estate, Reportable segments[member]|26250000000|1975000000|2019-03-31
+B|2020|Building construction, Reportable segments[member]|151002000000|8235000000|2020-03-31
+B|2020|Civil engineering, Reportable segments[member]|104299000000|8545000000|2020-03-31
+B|2020|Real estate, Reportable segments[member]|27065000000|1921000000|2020-03-31
+B|2021|Building construction, Reportable segments[member]|140537000000|6035000000|2021-03-31
+B|2021|Civil engineering, Reportable segments[member]|111826000000|8166000000|2021-03-31
+B|2021|Real estate, Reportable segments[member]|30717000000|1886000000|2021-03-31
+B|2022|Building construction|125136000000|5011000000|2022-03-31
+B|2022|Civil engineering|98826000000|7297000000|2022-03-31
+B|2022|Real estate|39944000000|3227000000|2022-03-31
+B|2023|Building construction|136774000000|7035000000|2023-03-31
+B|2023|Civil engineering|94902000000|6702000000|2023-03-31
+B|2023|Real estate|50818000000|3761000000|2023-03-31
+B|2024|Building construction|150403000000|5401000000|2024-03-31
+B|2024|Civil engineering|99559000000|6861000000|2024-03-31
+B|2024|Real estate|62716000000|4253000000|2024-03-31
+B|2025|Building construction|163044000000|3778000000|2025-03-31
+B|2025|Civil engineering, Reportable segments[member]|101399000000|5876000000|2025-03-31
+B|2025|Real estate|82241000000|7188000000|2025-03-31
+B|2026|Building construction|172838000000|12465000000|2026-03-31
+B|2026|Civil engineering|100736000000|6514000000|2026-03-31
+B|2026|Real estate, Reportable segments[member]|84100000000|6084000000|2026-03-31

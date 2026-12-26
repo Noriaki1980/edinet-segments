@@ -1,0 +1,37 @@
+#|1867|株式会社植木組|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|construction business|39714436000|1303272000|2018-03-31
+B|2018|real estate business|2846200000|246721000|2018-03-31
+B|2018|a business that manufactures and sells construction material|493238000|161830000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2505797000|116996000|2018-03-31
+B|2019|construction business|40366530000|1256626000|2019-03-31
+B|2019|real estate business|1292933000|204009000|2019-03-31
+B|2019|a business that manufactures and sells construction material|550703000|141991000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2358213000|134169000|2019-03-31
+B|2020|construction business|46253156000|1806144000|2020-03-31
+B|2020|real estate business|2690667000|338952000|2020-03-31
+B|2020|a business that manufactures and sells construction material|581238000|166449000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2413597000|121941000|2020-03-31
+B|2021|construction business|44329340000|2094472000|2021-03-31
+B|2021|real estate business|1363104000|278770000|2021-03-31
+B|2021|a business that manufactures and sells construction material|604740000|157613000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2550288000|99063000|2021-03-31
+B|2022|construction business|41152111000|1844046000|2022-03-31
+B|2022|real estate business|3652531000|428128000|2022-03-31
+B|2022|a business that manufactures and sells construction material|501306000|54812000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2372501000|114872000|2022-03-31
+B|2023|construction business|43073432000|1606441000|2023-03-31
+B|2023|real estate business|2598934000|305323000|2023-03-31
+B|2023|a business that manufactures and sells construction material|652267000|52487000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2611445000|148168000|2023-03-31
+B|2024|construction business|49425883000|2031232000|2024-03-31
+B|2024|real estate business|3293658000|355141000|2024-03-31
+B|2024|a business that manufactures and sells construction material|647271000|130586000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2543640000|175779000|2024-03-31
+B|2025|construction business|44448068000|2256523000|2025-03-31
+B|2025|real estate business|2772321000|309248000|2025-03-31
+B|2025|a business that manufactures and sells construction material|694123000|116246000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2789062000|292637000|2025-03-31
+B|2026|construction business|57049374000|3257562000|2026-03-31
+B|2026|real estate business|2426374000|227311000|2026-03-31
+B|2026|a business that manufactures and sells construction material|681401000|120165000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3132850000|244152000|2026-03-31

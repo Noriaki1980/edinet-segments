@@ -1,0 +1,8 @@
+#|1906|株式会社細田工務店|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Construction(business)|7769000000|137000000|2017-03-31
+B|2017|Real estate(business)|11883000000|630000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3000000|0|2017-03-31
+B|2018|Construction(business)|8197000000|53000000|2018-03-31
+B|2018|Real estate(business)|10821000000|552000000|2018-03-31
+B|2019|Construction(business)|7720000000|162000000|2019-03-31
+B|2019|Real estate(business)|14380000000|-155000000|2019-03-31

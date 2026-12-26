@@ -1,0 +1,38 @@
+#|2138|クルーズ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Shoplist, Reportable segments [member]|21455260000|866226000|2018-03-31
+B|2018|Internet contents, Reportable segments[member]|2701934000|526508000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1329206000|-667435000|2018-03-31
+B|2019|Shoplist|24966721000|-335755000|2019-03-31
+B|2019|Internet contents|2211881000|342602000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3103745000|-1009092000|2019-03-31
+B|2020|Shoplist|24583465000|359932000|2020-03-31
+B|2020|Internet contents|2142558000|182551000|2020-03-31
+B|2020|Advertising agency|3922695000|44756000|2020-03-31
+B|2020|Investment|371261000|48625000|2020-03-31
+B|2020|Media|782983000|-169699000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2192172000|-563645000|2020-03-31
+B|2021|Shoplist|27194047000|1942751000|2021-03-31
+B|2021|Internet contents|2248221000|149743000|2021-03-31
+B|2021|Investment|394866000|-196199000|2021-03-31
+B|2021|Media|1249002000|379094000|2021-03-31
+B|2021|Advertising agency|2229654000|101619000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2399100000|-242549000|2021-03-31
+B|2022|EC|9789784000|839273000|2022-03-31
+B|2022|Game|2680562000|-379133000|2022-03-31
+B|2022|Media and Internet advertising|1443762000|671438000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1563503000|106484000|2022-03-31
+B|2023|EC|7606573000|-30007000|2023-03-31
+B|2023|Game|2298524000|72695000|2023-03-31
+B|2023|Media and Internet advertising|1749995000|747191000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2345868000|-145028000|2023-03-31
+B|2024|EC|6999127000|209721000|2024-03-31
+B|2024|GameFi|3193543000|56809000|2024-03-31
+B|2024|Media|917761000|204497000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3159930000|-309839000|2024-03-31
+B|2025|Information Technology Outsourcing|4955828000|118917000|2025-03-31
+B|2025|GameFi|1723934000|-872433000|2025-03-31
+B|2025|EC|6942752000|44067000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|569133000|-316250000|2025-03-31
+B|2026|Information Technology Outsourcing|7713482000|274939000|2026-03-31
+B|2026|EC|3740249000|73006000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|366784000|-324447000|2026-03-31

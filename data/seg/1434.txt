@@ -1,0 +1,29 @@
+#|1434|JESCOホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Domestic EPC business, Reportable segments[member]|6741965000|105051000|2018-08-31
+B|2018|ASEAN EPC business, Reportable segments[member]|2310060000|124308000|2018-08-31
+B|2018|Real estate business, Reportable segment [member]|202694000|158971000|2018-08-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|194000|-218195000|2018-08-31
+B|2019|Domestic EPC business, Reportable segments[member]|7418958000|-115689000|2019-08-31
+B|2019|ASEAN EPC business, Reportable segments[member]|2821721000|-27746000|2019-08-31
+B|2019|Real estate business, Reportable segment [member]|130177000|106688000|2019-08-31
+B|2020|Domestic EPC business, Reportable segments[member]|7023377000|344464000|2020-08-31
+B|2020|Real estate business, Reportable segment [member]|143263000|79197000|2020-08-31
+B|2020|ASEAN EPC business, Reportable segments[member]|1826644000|-85856000|2020-08-31
+B|2021|Domestic EPC business, Reportable segments[member]|7454503000|573704000|2021-08-31
+B|2021|Real estate business, Reportable segment [member]|201573000|-14300000|2021-08-31
+B|2021|ASEAN EPC business, Reportable segments[member]|1612622000|28922000|2021-08-31
+B|2022|Domestic EPC business, Reportable segments[member]|8410176000|648180000|2022-08-31
+B|2022|Real estate business, Reportable segment [member]|282278000|100339000|2022-08-31
+B|2022|ASEAN EPC business, Reportable segments[member]|1688583000|123778000|2022-08-31
+B|2023|Domestic EPC business, Reportable segments[member]|8744259000|729363000|2023-08-31
+B|2023|Real estate business, Reportable segment [member]|284456000|134609000|2023-08-31
+B|2023|ASEAN EPC business, Reportable segments[member]|2075778000|-59436000|2023-08-31
+B|2024|Domestic EPC business|11190112000|853547000|2024-08-31
+B|2024|Real estate business|2319529000|763339000|2024-08-31
+B|2024|ASEAN EPC business|1294965000|-354849000|2024-08-31
+B|2025|Domestic EPC business|12820690000|1179639000|2025-08-31
+B|2025|ASEAN EPC business|1387758000|-168391000|2025-08-31
+B|2025|Real estate business|4859191000|811533000|2025-08-31
+B|2026|Domestic EPC business|12401935000|1624503000|2026-08-31
+B|2026|ASEAN EPC business|1453818000|-69771000|2026-08-31
+B|2026|Real estate business, Reportable segment [member]|4207840000|805697000|2026-08-31

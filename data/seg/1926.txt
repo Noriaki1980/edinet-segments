@@ -1,0 +1,19 @@
+#|1926|ライト工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction|99465000000|8886000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|659000000|64000000|2018-03-31
+B|2019|Construction|102125000000|9673000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|699000000|28000000|2019-03-31
+B|2020|Construction|105621000000|9825000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|588000000|50000000|2020-03-31
+B|2021|Construction|107645000000|11701000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|563000000|25000000|2021-03-31
+B|2022|Construction|109147000000|13173000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|356000000|62000000|2022-03-31
+B|2023|Construction|114636000000|12729000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|338000000|54000000|2023-03-31
+B|2024|Construction|117019000000|11210000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|305000000|33000000|2024-03-31
+B|2025|Construction|121170000000|12788000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|286000000|22000000|2025-03-31
+B|2026|Construction|139027000000|17153000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|189000000|46000000|2026-03-31

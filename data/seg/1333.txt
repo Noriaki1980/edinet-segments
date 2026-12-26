@@ -1,0 +1,47 @@
+#|1333|Umios株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Fishery and Aquaculture|38332000000|2332000000|2018-03-31
+B|2018|Trading|471231000000|5051000000|2018-03-31
+B|2018|Overseas|165324000000|8607000000|2018-03-31
+B|2018|Processed|214938000000|5177000000|2018-03-31
+B|2018|Logistics|15969000000|1870000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13022000000|758000000|2018-03-31
+B|2019|Fishery and Aquaculture|35469000000|1526000000|2019-03-31
+B|2019|Trading|445094000000|3280000000|2019-03-31
+B|2019|Overseas|175884000000|7238000000|2019-03-31
+B|2019|Processed|235490000000|6308000000|2019-03-31
+B|2019|Logistics|16348000000|1878000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14179000000|1081000000|2019-03-31
+B|2020|Fishery and Aquaculture|39171000000|-277000000|2020-03-31
+B|2020|Trading|434643000000|2509000000|2020-03-31
+B|2020|Overseas|166404000000|4172000000|2020-03-31
+B|2020|Processed|234328000000|6866000000|2020-03-31
+B|2020|Logistics|16524000000|2073000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14131000000|952000000|2020-03-31
+B|2021|Fishery and Aquaculture|32629000000|-3188000000|2021-03-31
+B|2021|Trading|419654000000|2289000000|2021-03-31
+B|2021|Overseas|154343000000|5129000000|2021-03-31
+B|2021|Processed|226659000000|8002000000|2021-03-31
+B|2021|Logistics|15622000000|2140000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13676000000|1242000000|2021-03-31
+B|2022|Marine Products Business|542651000000|13844000000|2022-03-31
+B|2022|Processed|295976000000|7813000000|2022-03-31
+B|2022|Logistics|14625000000|1125000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13448000000|688000000|2022-03-31
+B|2023|Marine Products Business|598481000000|21376000000|2023-03-31
+B|2023|Foodstuff Distribution Business|297316000000|3087000000|2023-03-31
+B|2023|Logistics|17620000000|1583000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|400000000|278000000|2023-03-31
+B|2023|Processed Foods Business|106637000000|3115000000|2023-03-31
+B|2024|Marine Products Business|591119000000|10997000000|2024-03-31
+B|2024|Processed Foods Business|104954000000|5249000000|2024-03-31
+B|2024|Foodstuff Distribution Business|315262000000|7276000000|2024-03-31
+B|2024|Logistics|17607000000|2306000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1730000000|1184000000|2024-03-31
+B|2025|Marine Products Business|252607000000|1586000000|2025-03-31
+B|2025|Foodstuff Distribution Business|630283000000|13305000000|2025-03-31
+B|2025|Processed Foods Business|175692000000|13462000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20048000000|3791000000|2025-03-31
+B|2026|Marine Products Business|129371000000|2445000000|2026-03-31
+B|2026|Foodstuff Distribution Business|769943000000|15777000000|2026-03-31
+B|2026|Processed Foods Business|185752000000|10074000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20822000000|3722000000|2026-03-31

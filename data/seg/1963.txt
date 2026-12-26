@@ -1,0 +1,28 @@
+#|1963|日揮ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Engineering|670086000000|11541000000|2018-03-31
+B|2018|Fine,Ceramics|42140000000|7199000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10759000000|2606000000|2018-03-31
+B|2019|Engineering|564045000000|13778000000|2019-03-31
+B|2019|Functional Material Manufacturing|45996000000|7400000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9198000000|1989000000|2019-03-31
+B|2020|Engineering|426764000000|12071000000|2020-03-31
+B|2020|Functional Material Manufacturing|46653000000|6743000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7392000000|1541000000|2020-03-31
+B|2021|Engineering, Reportable segment [member]|388585000000|16825000000|2021-03-31
+B|2021|Functional Materials Manufacturing, Reportable segment [member]|40726000000|5816000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4658000000|188000000|2021-03-31
+B|2022|Engineering, Reportable segment [member]|377995000000|13221000000|2022-03-31
+B|2022|Functional Materials Manufacturing, Reportable segment [member]|44250000000|7296000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6155000000|1006000000|2022-03-31
+B|2023|Engineering|551607000000|33429000000|2023-03-31
+B|2023|Functional Materials Manufacturing|47773000000|7169000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7509000000|1786000000|2023-03-31
+B|2024|Engineering|773106000000|-22094000000|2024-03-31
+B|2024|Functional Materials Manufacturing|52012000000|7251000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7475000000|2010000000|2024-03-31
+B|2025|Engineering|794977000000|-14591000000|2025-03-31
+B|2025|Functional Materials Manufacturing|54643000000|8197000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8462000000|2405000000|2025-03-31
+B|2026|Engineering|679588000000|33641000000|2026-03-31
+B|2026|Functional Materials Manufacturing|56995000000|7676000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8696000000|2113000000|2026-03-31

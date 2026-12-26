@@ -1,15 +1,16 @@
 updated 2026-12-26
+companies built: 318/4462 (ok 233, single segment 85); this run: 318 built, 0 up to date, 4144 deferred to the next run
 6758|ok|41 rows
-436A|no segment data
+436A|none|0 rows
 8085|ok|40 rows
 1892|ok|36 rows
 1770|ok|42 rows
 8057|ok|36 rows
-7191|no segment data
+7191|none|0 rows
 8037|ok|72 rows
-7134|no segment data
-5962|no segment data
-1814|no segment data
+7134|none|0 rows
+5962|none|0 rows
+1814|none|0 rows
 4224|ok|18 rows
 7087|ok|41 rows
 7419|ok|49 rows
@@ -17,8 +18,8 @@ updated 2026-12-26
 7552|ok|36 rows
 8157|ok|16 rows
 1960|ok|25 rows
-7513|no segment data
-418A|no segment data
+7513|none|0 rows
+418A|none|0 rows
 4119|ok|27 rows
 4220|ok|43 rows
 8131|ok|50 rows
@@ -27,5 +28,5 @@ updated 2026-12-26
 8267|ok|87 rows
 7119|ok|15 rows
 5018|ok|36 rows
-7181|no segment data
+7181|none|0 rows
 7357|ok|2 rows

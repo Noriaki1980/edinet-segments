@@ -1,0 +1,64 @@
+#|1925|大和ハウス工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Single-Family Houses|382884000000|21566000000|2018-03-31
+B|2018|Rental Housing|1028811000000|106683000000|2018-03-31
+B|2018|Condominiums|284452000000|13328000000|2018-03-31
+B|2018|Existing Home Business|109436000000|13228000000|2018-03-31
+B|2018|Commercial Facilities|610469000000|114178000000|2018-03-31
+B|2018|Logistics, Business and Corporate Facilities|847028000000|88915000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|532909000000|23010000000|2018-03-31
+B|2019|Single-Family Houses|381135000000|19920000000|2019-03-31
+B|2019|Rental Housing|1059600000000|102259000000|2019-03-31
+B|2019|Condominiums|279949000000|13501000000|2019-03-31
+B|2019|Existing Home Business|110334000000|15943000000|2019-03-31
+B|2019|Commercial Facilities|684285000000|137706000000|2019-03-31
+B|2019|Logistics, Business and Corporate Facilities|1015640000000|98997000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|612559000000|32505000000|2019-03-31
+B|2020|Single-Family Houses, Reportable segments [member]|495415000000|18080000000|2020-03-31
+B|2020|Rental Housing, Reportable segments [member]|1004781000000|98587000000|2020-03-31
+B|2020|Condominiums, Reportable segments [member]|364017000000|15883000000|2020-03-31
+B|2020|Existing Home Business, Reportable segments [member]|142193000000|16723000000|2020-03-31
+B|2020|Commercial Facilities, Reportable segments [member]|799232000000|140632000000|2020-03-31
+B|2020|Logistics, Business and Corporate Facilities, Reportable segments [member]|1143301000000|120636000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|431267000000|19285000000|2020-03-31
+B|2021|Single-Family Houses, Reportable segments [member]|513665000000|21818000000|2021-03-31
+B|2021|Rental Housing, Reportable segments [member]|980718000000|90832000000|2021-03-31
+B|2021|Condominiums, Reportable segments [member]|332497000000|5397000000|2021-03-31
+B|2021|Existing Home Business, Reportable segments [member]|121557000000|10438000000|2021-03-31
+B|2021|Commercial Facilities, Reportable segments [member]|796470000000|122898000000|2021-03-31
+B|2021|Logistics, Business and Corporate Facilities, Reportable segments [member]|979889000000|115910000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|401970000000|10771000000|2021-03-31
+B|2022|Single-Family Houses, Reportable segments [member]|625862000000|29708000000|2022-03-31
+B|2022|Rental Housing, Reportable segments [member]|1026414000000|94337000000|2022-03-31
+B|2022|Condominiums, Reportable segments [member]|373032000000|9762000000|2022-03-31
+B|2022|Existing Home Business, Reportable segments [member]|124034000000|8877000000|2022-03-31
+B|2022|Commercial Facilities, Reportable segments [member]|781685000000|114825000000|2022-03-31
+B|2022|Logistics, Business and Corporate Facilities, Reportable segments [member]|1119879000000|131769000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|388627000000|2542000000|2022-03-31
+B|2023|Single-Family Houses|903101000000|46666000000|2023-03-31
+B|2023|Rental Housing|1143863000000|109710000000|2023-03-31
+B|2023|Condominiums|475631000000|40879000000|2023-03-31
+B|2023|Commercial Facilities|1083151000000|132984000000|2023-03-31
+B|2023|Logistics, Business and Corporate Facilities|1101964000000|99630000000|2023-03-31
+B|2023|Environment and Energy|143386000000|6285000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|57100000000|5497000000|2023-03-31
+B|2024|Single-Family Houses|944461000000|35164000000|2024-03-31
+B|2024|Rental Housing|1248673000000|115791000000|2024-03-31
+B|2024|Condominiums|432969000000|37372000000|2024-03-31
+B|2024|Commercial Facilities|1175715000000|143630000000|2024-03-31
+B|2024|Logistics, Business and Corporate Facilities|1259239000000|123244000000|2024-03-31
+B|2024|Environment and Energy|101746000000|9131000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40112000000|2450000000|2024-03-31
+B|2025|Single-Family Houses|1135306000000|69826000000|2025-03-31
+B|2025|Rental Housing|1373970000000|129960000000|2025-03-31
+B|2025|Condominiums|260791000000|10908000000|2025-03-31
+B|2025|Commercial Facilities|1221417000000|145928000000|2025-03-31
+B|2025|Logistics, Business and Corporate Facilities|1332175000000|159655000000|2025-03-31
+B|2025|Environment and Energy|85958000000|12420000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25200000000|2840000000|2025-03-31
+B|2026|Single-Family Houses, Reportable segments [member]|1334831000000|155696000000|2026-03-31
+B|2026|Rental Housing|1426094000000|141142000000|2026-03-31
+B|2026|Condominiums|271502000000|5993000000|2026-03-31
+B|2026|Commercial Facilities|1283062000000|162492000000|2026-03-31
+B|2026|Logistics, Business and Corporate Facilities|1146215000000|127645000000|2026-03-31
+B|2026|Environment and Energy|87009000000|13835000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28146000000|4204000000|2026-03-31

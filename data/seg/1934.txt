@@ -1,0 +1,19 @@
+#|1934|株式会社ユアテック|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Equipment installation, Reportable segments[member]|209336000000|10867000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3915000000|1029000000|2018-03-31
+B|2019|Equipment installation, Reportable segments[member]|200217000000|8742000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3837000000|758000000|2019-03-31
+B|2020|Equipment installation, Reportable segments[member]|199103000000|6235000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3656000000|772000000|2020-03-31
+B|2021|Equipment installation, Reportable segments[member]|193556000000|7622000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3536000000|945000000|2021-03-31
+B|2022|Equipment installation|221981000000|8578000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3335000000|1013000000|2022-03-31
+B|2023|Equipment installation, Reportable segments[member]|224075000000|8749000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3291000000|875000000|2023-03-31
+B|2024|Equipment installation|239963000000|9983000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3208000000|641000000|2024-03-31
+B|2025|Equipment installation|254052000000|15381000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3151000000|875000000|2025-03-31
+B|2026|Equipment installation|248940000000|17330000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3321000000|800000000|2026-03-31

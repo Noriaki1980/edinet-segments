@@ -1,0 +1,27 @@
+#|1824|前田建設工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Building|239558000000|13799000000|2017-03-31
+B|2017|Civil engineering|135743000000|5224000000|2017-03-31
+B|2017|Manufacturing|37112000000|2024000000|2017-03-31
+B|2017|Infrastructure management|8492000000|2084000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1680000000|454000000|2017-03-31
+B|2018|Building|270709000000|18550000000|2018-03-31
+B|2018|Civil engineering|139094000000|10718000000|2018-03-31
+B|2018|Manufacturing|37956000000|2298000000|2018-03-31
+B|2018|Infrastructure management|16613000000|3277000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3351000000|567000000|2018-03-31
+B|2019|Manufacturing|36484000000|2044000000|2019-03-31
+B|2019|Infrastructure management|17773000000|3340000000|2019-03-31
+B|2019|Building|287164000000|14462000000|2019-03-31
+B|2019|Civil engineering|149099000000|16026000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1564000000|642000000|2019-03-31
+B|2020|Manufacturing|38146000000|1941000000|2020-03-31
+B|2020|Infrastructure management|18665000000|4027000000|2020-03-31
+B|2020|Building|265076000000|8954000000|2020-03-31
+B|2020|Civil engineering|154773000000|18708000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11194000000|354000000|2020-03-31
+B|2021|Road paving|232445000000|11684000000|2021-03-31
+B|2021|Manufacturing|34458000000|1491000000|2021-03-31
+B|2021|Infrastructure management|15283000000|3279000000|2021-03-31
+B|2021|Building|245256000000|8433000000|2021-03-31
+B|2021|Civil engineering|149022000000|20972000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1594000000|518000000|2021-03-31

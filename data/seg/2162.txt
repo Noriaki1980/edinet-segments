@@ -1,0 +1,28 @@
+#|2162|ｎｍｓ ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Human Solutions business|17069564000|610216000|2018-03-31
+B|2018|Electronics Manufacturing Service business|26165847000|648767000|2018-03-31
+B|2018|Power Supply business|10936938000|469351000|2018-03-31
+B|2019|Electronics Manufacturing Service business|25819505000|436997000|2019-03-31
+B|2019|Power Supply business|12608492000|443299000|2019-03-31
+B|2019|Human Solutions business|19331366000|196298000|2019-03-31
+B|2020|Electronics Manufacturing Service business|27046730000|33752000|2020-03-31
+B|2020|Power Supply business|13879309000|698806000|2020-03-31
+B|2020|Human Solutions business|21685257000|693282000|2020-03-31
+B|2021|Electronics Manufacturing Service business|24054446000|-29427000|2021-03-31
+B|2021|Human Solutions business|19135985000|874208000|2021-03-31
+B|2021|Power Supply business|11666426000|327287000|2021-03-31
+B|2022|Electronics Manufacturing Service business|28400631000|-536099000|2022-03-31
+B|2022|Human Solutions business|22088784000|647040000|2022-03-31
+B|2022|Power Supply business|12788027000|1565000|2022-03-31
+B|2023|Electronics Manufacturing Service business|38157270000|330414000|2023-03-31
+B|2023|Power Supply business|17615925000|637258000|2023-03-31
+B|2023|Human Solutions business|23260347000|1066258000|2023-03-31
+B|2024|Electronics Manufacturing Service business|34290110000|575162000|2024-03-31
+B|2024|Power Supply business|15888516000|785463000|2024-03-31
+B|2024|Human Solutions business|22695473000|1110748000|2024-03-31
+B|2025|Electronics Manufacturing Service business|36132397000|679620000|2025-03-31
+B|2025|Power Supply business|16402962000|1120426000|2025-03-31
+B|2025|Human Solutions business|23172234000|734285000|2025-03-31
+B|2026|Electronics Manufacturing Service business|33158815000|389053000|2026-03-31
+B|2026|Power Supply business|17216671000|1188660000|2026-03-31
+B|2026|Human Solutions business|25285140000|960493000|2026-03-31

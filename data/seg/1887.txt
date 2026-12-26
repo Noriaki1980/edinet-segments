@@ -1,0 +1,32 @@
+#|1887|日本国土開発株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Engineering, Reportable segments[member]|53407000000|11329000000|2018-05-31
+B|2018|Construction, Reportable segments[member]|48020000000|2296000000|2018-05-31
+B|2018|Related business, Reportable segment [member]|1716000000|51000000|2018-05-31
+B|2018|Subsidiaries and associates, Reportable segments[member]|14435000000|2655000000|2018-05-31
+B|2019|Engineering, Reportable segments[member]|52416000000|9029000000|2019-05-31
+B|2019|Construction, Reportable segments[member]|54303000000|4232000000|2019-05-31
+B|2019|Subsidiaries and associates, Reportable segments[member]|11078000000|1611000000|2019-05-31
+B|2019|Related business, Reportable segment [member]|1726000000|252000000|2019-05-31
+B|2020|Engineering, Reportable segments[member]|54813000000|8138000000|2020-05-31
+B|2020|Construction, Reportable segments[member]|60893000000|1704000000|2020-05-31
+B|2020|Related business, Reportable segment [member]|2823000000|554000000|2020-05-31
+B|2021|Engineering, Reportable segments[member]|55216000000|3903000000|2021-05-31
+B|2021|Construction, Reportable segments[member]|54348000000|5073000000|2021-05-31
+B|2021|Related business, Reportable segment [member]|8238000000|1637000000|2021-05-31
+B|2022|Engineering, Reportable segments[member]|54071000000|628000000|2022-05-31
+B|2022|Construction, Reportable segments[member]|58924000000|1542000000|2022-05-31
+B|2022|Related business, Reportable segment [member]|13795000000|5823000000|2022-05-31
+B|2023|Engineering, Reportable segments[member]|45663000000|-2544000000|2023-05-31
+B|2023|Construction, Reportable segments[member]|92583000000|501000000|2023-05-31
+B|2023|Related business|15956000000|8427000000|2023-05-31
+B|2024|Engineering, Reportable segments[member]|40604000000|-6294000000|2024-05-31
+B|2024|Construction|88136000000|-3612000000|2024-05-31
+B|2024|Related business|6960000000|2056000000|2024-05-31
+B|2025|Engineering, Reportable segments[member]|36042000000|-4550000000|2025-05-31
+B|2025|Construction|74583000000|2582000000|2025-05-31
+B|2025|Related business|12723000000|5905000000|2025-05-31
+B|2026|Engineering|35859000000|318000000|2026-05-31
+B|2026|Construction|92365000000|6987000000|2026-05-31
+B|2026|Real estate business|2470000000|507000000|2026-05-31
+B|2026|Energy business, Reportable segments [member]|3471000000|1331000000|2026-05-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1040000000|-174000000|2026-05-31

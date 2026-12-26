@@ -1,0 +1,30 @@
+#|2060|フィード・ワン株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Feed, Reportable segments [member]|151240000000|5009000000|2018-03-31
+B|2018|Food Business, Reportable segments [member]|53557000000|754000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2764000000|345000000|2018-03-31
+B|2019|Feed, Reportable segments [member]|161026000000|5723000000|2019-03-31
+B|2019|Food Business, Reportable segments [member]|49248000000|442000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2612000000|317000000|2019-03-31
+B|2020|Feed|162525000000|7028000000|2020-03-31
+B|2020|Food Business|49791000000|393000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2733000000|361000000|2020-03-31
+B|2021|Feed|162180000000|7557000000|2021-03-31
+B|2021|Food Business|49259000000|150000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2681000000|346000000|2021-03-31
+B|2022|Feed|203398000000|6531000000|2022-03-31
+B|2022|Food Business|37366000000|-52000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2437000000|286000000|2022-03-31
+B|2023|Feed|264073000000|3925000000|2023-03-31
+B|2023|Food Business|41334000000|-369000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2503000000|266000000|2023-03-31
+B|2024|Feed|267340000000|9380000000|2024-03-31
+B|2024|Food Business|44105000000|860000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2429000000|269000000|2024-03-31
+B|2025|Animal Feed Business|232259000000|8533000000|2025-03-31
+B|2025|Aquatic Feed Business|25640000000|1164000000|2025-03-31
+B|2025|Food Business|38131000000|284000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14000000|103000000|2025-03-31
+B|2026|Animal Feed Business|223744000000|10243000000|2026-03-31
+B|2026|Aquatic Feed Business|24863000000|1426000000|2026-03-31
+B|2026|Food Business|42053000000|163000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13000000|40000000|2026-03-31

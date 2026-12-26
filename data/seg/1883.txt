@@ -1,0 +1,16 @@
+#|1883|前田道路株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Construction, Reportable segments [member]|153249000000|13482000000|2017-03-31
+B|2017|Manufacturing and selling, Reportable segments [member]|79281000000|17316000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|575000000|127000000|2017-03-31
+B|2018|Construction, Reportable segments [member]|155777000000|13228000000|2018-03-31
+B|2018|Manufacturing and selling, Reportable segments [member]|77995000000|14293000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|597000000|89000000|2018-03-31
+B|2019|Construction, Reportable segments [member]|149461000000|10675000000|2019-03-31
+B|2019|Manufacturing and selling, Reportable segments [member]|73677000000|10759000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|618000000|64000000|2019-03-31
+B|2020|Construction, Reportable segments [member]|163344000000|14025000000|2020-03-31
+B|2020|Manufacturing and selling, Reportable segments [member]|73843000000|11618000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|625000000|150000000|2020-03-31
+B|2021|Construction, Reportable segments [member]|160514000000|13325000000|2021-03-31
+B|2021|Manufacturing and selling, Reportable segments [member]|73523000000|13505000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|574000000|229000000|2021-03-31

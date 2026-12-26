@@ -1,0 +1,55 @@
+#|1802|株式会社大林組|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Domestic building construction|1014371000000|2658000000|2018-03-31
+B|2018|Overseas building construction|383995000000|-21000000|2018-03-31
+B|2018|Domestic civil engineering|346119000000|4000000|2018-03-31
+B|2018|Overseas civil engineering|76461000000|-1000000|2018-03-31
+B|2018|Real estate|44566000000|0|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35141000000|-80000000|2018-03-31
+B|2019|Real estate|49105000000|0|2019-03-31
+B|2019|Domestic building construction|1126556000000|386000000|2019-03-31
+B|2019|Overseas building construction|408715000000|-17000000|2019-03-31
+B|2019|Domestic civil engineering|351372000000|-14000000|2019-03-31
+B|2019|Overseas civil engineering|58870000000|-1000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45064000000|-80000000|2019-03-31
+B|2020|Real estate|55043000000|-118000000|2020-03-31
+B|2020|Domestic building construction|1138934000000|-1463000000|2020-03-31
+B|2020|Overseas building construction|398564000000||2020-03-31
+B|2020|Domestic civil engineering|342704000000|-81000000|2020-03-31
+B|2020|Overseas civil engineering|72215000000|-1000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|65580000000|-104000000|2020-03-31
+B|2021|Real estate|42426000000|-38000000|2021-03-31
+B|2021|Domestic building construction|964683000000|61000000|2021-03-31
+B|2021|Overseas building construction|304388000000||2021-03-31
+B|2021|Domestic civil engineering|342203000000|106000000|2021-03-31
+B|2021|Overseas civil engineering|72004000000||2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|41186000000|-103000000|2021-03-31
+B|2022|Real estate|61124000000|59000000|2022-03-31
+B|2022|Domestic building construction|1059945000000|58000000|2022-03-31
+B|2022|Overseas building construction|298818000000||2022-03-31
+B|2022|Domestic civil engineering|346808000000|-137000000|2022-03-31
+B|2022|Overseas civil engineering|89635000000||2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|66551000000|-101000000|2022-03-31
+B|2023|Real estate|83875000000|-56000000|2023-03-31
+B|2023|Domestic building construction|1056407000000|1748000000|2023-03-31
+B|2023|Overseas building construction|343894000000|-187000000|2023-03-31
+B|2023|Domestic civil engineering|343464000000|-97000000|2023-03-31
+B|2023|Overseas civil engineering|103921000000||2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52324000000|-32000000|2023-03-31
+B|2024|Real estate|66888000000|-1017000000|2024-03-31
+B|2024|Domestic building construction|1264181000000|2658000000|2024-03-31
+B|2024|Overseas building construction|457818000000|-182000000|2024-03-31
+B|2024|Domestic civil engineering|369367000000|-163000000|2024-03-31
+B|2024|Overseas civil engineering|115396000000||2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51509000000|-31000000|2024-03-31
+B|2025|Real estate|72932000000|-30000000|2025-03-31
+B|2025|Domestic building construction|1337171000000|-42000000|2025-03-31
+B|2025|Overseas building construction|498777000000|-143000000|2025-03-31
+B|2025|Domestic civil engineering|402252000000|-142000000|2025-03-31
+B|2025|Overseas civil engineering|258678000000||2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50289000000|-27000000|2025-03-31
+B|2026|Real estate|106798000000|-54000000|2026-03-31
+B|2026|Domestic building construction|1138762000000|-473000000|2026-03-31
+B|2026|Overseas building construction|507992000000|-583000000|2026-03-31
+B|2026|Domestic civil engineering|426623000000|-275000000|2026-03-31
+B|2026|Overseas civil engineering|336000000000|469000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70082000000|-72000000|2026-03-31

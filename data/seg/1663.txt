@@ -1,0 +1,28 @@
+#|1663|Ｋ＆Ｏエナジーグループ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Gas business, Reportable segments[member]|53939000000|4440000000|2017-12-31
+B|2017|Iodine business, Reportable segments [member]|3297000000|1114000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2362000000|159000000|2017-12-31
+B|2018|Gas business, Reportable segments[member]|58478000000|4305000000|2018-12-31
+B|2018|Iodine business, Reportable segments [member]|3742000000|1294000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2545000000|78000000|2018-12-31
+B|2019|Gas business, Reportable segments[member]|55215000000|4146000000|2019-12-31
+B|2019|Iodine business, Reportable segments [member]|4191000000|1561000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5726000000|527000000|2019-12-31
+B|2020|Gas business, Reportable segments[member]|47530000000|4002000000|2020-12-31
+B|2020|Iodine business, Reportable segments [member]|4953000000|2152000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5968000000|555000000|2020-12-31
+B|2021|Gas business, Reportable segments[member]|54724000000|3872000000|2021-12-31
+B|2021|Iodine business, Reportable segments [member]|5547000000|2466000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5798000000|529000000|2021-12-31
+B|2022|Gas business, Reportable segments[member]|89993000000|5300000000|2022-12-31
+B|2022|Iodine business, Reportable segments [member]|8892000000|4724000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7313000000|524000000|2022-12-31
+B|2023|Gas business|75880000000|5092000000|2023-12-31
+B|2023|Iodine business|12210000000|6950000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8207000000|1096000000|2023-12-31
+B|2024|Gas business|72147000000|5091000000|2024-12-31
+B|2024|Iodine business|13520000000|7556000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6752000000|450000000|2024-12-31
+B|2025|Gas business|67692000000|4966000000|2025-12-31
+B|2025|Iodine business|15092000000|8768000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8569000000|789000000|2025-12-31

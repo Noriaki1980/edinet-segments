@@ -1,0 +1,19 @@
+#|1945|株式会社東京エネシス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Facility and Equipment Work|67538000000|9089000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1055000000|230000000|2018-03-31
+B|2019|Facility and Equipment Work|67598000000|5168000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1038000000|209000000|2019-03-31
+B|2020|Facility and Equipment Work|65508000000|6828000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1001000000|263000000|2020-03-31
+B|2021|Facility and Equipment Work|58683000000|6961000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|858000000|-9000000|2021-03-31
+B|2022|Facility and Equipment Work|71784000000|7642000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|794000000|-107000000|2022-03-31
+B|2023|Facility and Equipment Work|76740000000|9309000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2570000000|-677000000|2023-03-31
+B|2024|Facility and Equipment Work|83049000000|9999000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5418000000|-45000000|2024-03-31
+B|2025|Facility and Equipment Work|61672000000|4180000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6112000000|113000000|2025-03-31
+B|2026|Facility and Equipment Work|77297000000|10688000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6110000000|70000000|2026-03-31

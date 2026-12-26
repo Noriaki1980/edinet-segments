@@ -1,0 +1,21 @@
+#|1736|株式会社オーテック|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Plumbing sanitary equipment sales business|10408557000|-74909000|2018-03-31
+B|2018|Construction business|11700237000|1990888000|2018-03-31
+B|2018|Environmental equipment sales business|398804000|5604000|2018-03-31
+B|2019|Plumbing sanitary equipment sales business|10621811000|-164783000|2019-03-31
+B|2019|Construction business|12833879000|2199025000|2019-03-31
+B|2019|Environmental equipment sales business|388426000|5134000|2019-03-31
+B|2020|Plumbing sanitary equipment business|11353470000|-163469000|2020-03-31
+B|2020|Environmental system business|15872143000|2852685000|2020-03-31
+B|2021|Environmental system business|13111433000|2546552000|2021-03-31
+B|2021|Plumbing sanitary equipment business|10346809000|-91045000|2021-03-31
+B|2022|Environmental system business|13998166000|2410390000|2022-03-31
+B|2022|Plumbing sanitary equipment business|11412204000|-58541000|2022-03-31
+B|2023|Environmental system business|14637572000|2412309000|2023-03-31
+B|2023|Plumbing sanitary equipment business|11500592000|25312000|2023-03-31
+B|2024|Environmental system business|16595570000|3114408000|2024-03-31
+B|2024|Plumbing sanitary equipment business|12778614000|-481906000|2024-03-31
+B|2025|Environmental system business|19992162000|4789865000|2025-03-31
+B|2025|Plumbing sanitary equipment business|11431896000|64732000|2025-03-31
+B|2026|Environmental system business|21708511000|6075179000|2026-03-31
+B|2026|Plumbing sanitary equipment business|12013750000|-80732000|2026-03-31

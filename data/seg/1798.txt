@@ -1,0 +1,32 @@
+#|1798|株式会社守谷商会|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Building Construction|30379306000|2157802000|2018-03-31
+B|2018|Civil Engineering|7006926000|430292000|2018-03-31
+B|2018|estate business|2955425000|296623000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|201806000|-44907000|2018-03-31
+B|2019|Building Construction|30790413000|2369381000|2019-03-31
+B|2019|Civil Engineering|7039812000|437427000|2019-03-31
+B|2019|estate business|400272000|36644000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|149012000|-23706000|2019-03-31
+B|2020|Building Construction|29639885000|2178361000|2020-03-31
+B|2020|Civil Engineering|8795513000|687044000|2020-03-31
+B|2020|estate business|958487000|52594000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|137951000|-78387000|2020-03-31
+B|2021|Building Construction|25127824000|1170381000|2021-03-31
+B|2021|Civil Engineering|9117681000|856786000|2021-03-31
+B|2021|estate business|2490467000|477655000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|105210000|-28042000|2021-03-31
+B|2022|Building Construction|27985134000|1991531000|2022-03-31
+B|2022|Civil Engineering|8938250000|989079000|2022-03-31
+B|2022|estate business|1916966000|99482000|2022-03-31
+B|2023|Building Construction|30350834000|1944529000|2023-03-31
+B|2023|Civil Engineering|8361390000|671401000|2023-03-31
+B|2023|estate business|263578000|78828000|2023-03-31
+B|2024|Building Construction|31834044000|2138381000|2024-03-31
+B|2024|Civil Engineering|8683027000|842181000|2024-03-31
+B|2024|estate business|2827877000|880811000|2024-03-31
+B|2025|Building Construction|38873334000|3461675000|2025-03-31
+B|2025|Civil Engineering|7833025000|538953000|2025-03-31
+B|2025|estate business|3560410000|250647000|2025-03-31
+B|2026|Building Construction|42865920000|5154061000|2026-03-31
+B|2026|Civil Engineering|7600182000|774639000|2026-03-31
+B|2026|estate business|389591000|-49770000|2026-03-31

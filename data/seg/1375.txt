@@ -1,0 +1,15 @@
+#|1375|ユキグニファクトリー株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Mushroom business|32625000000|6446000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1892000000|68000000|2020-03-31
+B|2021|Mushroom business|33995000000|7766000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|547000000|137000000|2021-03-31
+B|2022|Mushroom business|32021000000|4884000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|422000000|90000000|2022-03-31
+B|2023|Mushroom business|30649000000|2140000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|367000000|60000000|2023-03-31
+B|2024|Mushroom business|33133000000|2801000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|309000000|51000000|2024-03-31
+B|2025|Mushroom business|36779000000|2511000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|322000000|-77000000|2025-03-31
+B|2026|Mushroom business|37471000000|4384000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|373000000|-98000000|2026-03-31

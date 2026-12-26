@@ -1,0 +1,35 @@
+#|2002|株式会社日清製粉グループ本社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Flour Milling|234799000000|9957000000|2018-03-31
+B|2018|Processed Food|254000000000|13473000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51295000000|3613000000|2018-03-31
+B|2019|Flour Milling|245943000000|9179000000|2019-03-31
+B|2019|Processed Food|258783000000|13421000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|60616000000|4088000000|2019-03-31
+B|2020|Flour Milling|306745000000|9326000000|2020-03-31
+B|2020|Processed Food|217959000000|12895000000|2020-03-31
+B|2020|Prepared dishes and other prepared foods|129967000000|1736000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|57507000000|4698000000|2020-03-31
+B|2021|Flour Milling|285798000000|6317000000|2021-03-31
+B|2021|Processed Food|214710000000|15350000000|2021-03-31
+B|2021|Prepared dishes and other prepared foods|142747000000|1278000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36240000000|4240000000|2021-03-31
+B|2022|Flour Milling|313519000000|8587000000|2022-03-31
+B|2022|Processed Food|182968000000|12411000000|2022-03-31
+B|2022|Prepared dishes and other prepared foods|138384000000|3141000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44864000000|5160000000|2022-03-31
+B|2023|Flour Milling|419782000000|17618000000|2023-03-31
+B|2023|Processed Food|187988000000|6037000000|2023-03-31
+B|2023|Prepared dishes and other prepared foods|147487000000|3284000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43423000000|5746000000|2023-03-31
+B|2024|Flour Milling|458226000000|28570000000|2024-03-31
+B|2024|Processed Food|201073000000|8356000000|2024-03-31
+B|2024|Prepared dishes and other prepared foods|153573000000|5396000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45375000000|5409000000|2024-03-31
+B|2025|Flour Milling|443592000000|28119000000|2025-03-31
+B|2025|Processed Food|206252000000|6405000000|2025-03-31
+B|2025|Prepared dishes and other prepared foods|156076000000|5832000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45565000000|6250000000|2025-03-31
+B|2026|Flour Milling|428533000000|27724000000|2026-03-31
+B|2026|Processed Food|216620000000|8224000000|2026-03-31
+B|2026|Prepared dishes and other prepared foods|164552000000|5680000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|55298000000|5480000000|2026-03-31

@@ -1,0 +1,17 @@
+#|1711|株式会社ＳＤＳホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 8 FYs
+B|2017|Saving energy related, Reportable segments[member]|301990000|-33695000|2017-03-31
+B|2017|Renewable energy, Reportable segments[member]|2127975000|-1808000|2017-03-31
+B|2018|Saving energy related, Reportable segments[member]|544159000|-215521000|2018-03-31
+B|2018|Renewable energy, Reportable segments[member]|1245191000|-227552000|2018-03-31
+B|2019|Saving energy related, Reportable segments[member]|969002000|-277938000|2019-03-31
+B|2019|Renewable energy, Reportable segments[member]|311339000|-138158000|2019-03-31
+B|2020|Saving energy related, Reportable segments[member]|1801844000|-211658000|2020-03-31
+B|2020|Renewable energy, Reportable segments[member]|471240000|50303000|2020-03-31
+B|2023|Saving energy related|702284000|-246189000|2023-03-31
+B|2023|Rinobeshon buisiness, Reportable segment [member]|2742776000|141804000|2023-03-31
+B|2024|Saving energy related|890719000|-113628000|2024-03-31
+B|2024|Rinobeshon buisiness|3245118000|136137000|2024-03-31
+B|2025|Saving energy related, Reportable segments[member]|689627000|51051000|2025-03-31
+B|2025|Rinobeshon buisiness|3345864000|145766000|2025-03-31
+B|2026|Saving energy related|896006000|121943000|2026-03-31
+B|2026|Rinobeshon buisiness|4355510000|228097000|2026-03-31

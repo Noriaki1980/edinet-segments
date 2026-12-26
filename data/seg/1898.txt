@@ -1,0 +1,28 @@
+#|1898|世紀東急工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction, Reportable segments[member]|66271000000|5139000000|2018-03-31
+B|2018|Pavement material manufacturing and sales, Reportable segments[member]|15266000000|3407000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|121000000|156000000|2018-03-31
+B|2019|Construction, Reportable segments[member]|58496000000|5122000000|2019-03-31
+B|2019|Pavement material manufacturing and sales, Reportable segments[member]|15450000000|2937000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|89000000|136000000|2019-03-31
+B|2020|Construction, Reportable segments[member]|62836000000|6173000000|2020-03-31
+B|2020|Pavement material manufacturing and sales, Reportable segments[member]|15641000000|2586000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|153000000|166000000|2020-03-31
+B|2021|Construction, Reportable segments[member]|74357000000|8428000000|2021-03-31
+B|2021|Pavement material manufacturing and sales, Reportable segments[member]|15559000000|3163000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|107000000|154000000|2021-03-31
+B|2022|Construction|69699000000|6038000000|2022-03-31
+B|2022|Pavement material manufacturing and sales|15326000000|1623000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|105000000|155000000|2022-03-31
+B|2023|Construction|74700000000|5540000000|2023-03-31
+B|2023|Pavement material manufacturing and sales|17612000000|596000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|101000000|168000000|2023-03-31
+B|2024|Construction|70311000000|5563000000|2024-03-31
+B|2024|Pavement material manufacturing and sales, Reportable segments[member]|17637000000|1841000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|88000000|172000000|2024-03-31
+B|2025|Construction|80366000000|8070000000|2025-03-31
+B|2025|Pavement material manufacturing and sales, Reportable segments[member]|18911000000|1488000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|81000000|158000000|2025-03-31
+B|2026|Construction|74658000000|7252000000|2026-03-31
+B|2026|Pavement material manufacturing and sales|20467000000|2999000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|133000000|221000000|2026-03-31

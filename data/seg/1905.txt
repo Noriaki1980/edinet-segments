@@ -1,0 +1,28 @@
+#|1905|株式会社テノックス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction business|19812396000|715781000|2018-03-31
+B|2018|Civil engineering and construction consulting business|620142000|31326000|2018-03-31
+B|2018|Other business|9456000|2145000|2018-03-31
+B|2019|Construction business|20285480000|867830000|2019-03-31
+B|2019|Civil engineering and construction consulting business|489138000|98160000|2019-03-31
+B|2019|Other business|34000|-12571000|2019-03-31
+B|2020|Construction business|17963288000|1055107000|2020-03-31
+B|2020|Civil engineering and construction consulting business|598361000|78739000|2020-03-31
+B|2020|Other business|21447000|5384000|2020-03-31
+B|2021|Construction business|15337429000|262881000|2021-03-31
+B|2021|Civil engineering and construction consulting business|546295000|41956000|2021-03-31
+B|2021|Other business|23148000|4072000|2021-03-31
+B|2022|Construction business|14428136000|492832000|2022-03-31
+B|2022|Civil engineering and construction consulting business|365761000|-33071000|2022-03-31
+B|2022|Other business|23159000|6795000|2022-03-31
+B|2023|Construction business|17864689000|631516000|2023-03-31
+B|2023|Civil engineering and construction consulting business|430043000|14784000|2023-03-31
+B|2023|Other business|23143000|6794000|2023-03-31
+B|2024|Construction business|19706818000|506130000|2024-03-31
+B|2024|Civil engineering and construction consulting business|477114000|8139000|2024-03-31
+B|2024|Other business|23173000|6665000|2024-03-31
+B|2025|Construction business|23169167000|1103689000|2025-03-31
+B|2025|Civil engineering and construction consulting business|524786000|4701000|2025-03-31
+B|2025|Other business|23159000|7021000|2025-03-31
+B|2026|Construction business|20477733000|1267219000|2026-03-31
+B|2026|Civil engineering and construction consulting business|592591000|14297000|2026-03-31
+B|2026|Other business|23158000|7952000|2026-03-31

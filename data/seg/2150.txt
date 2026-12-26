@@ -1,0 +1,20 @@
+#|2150|株式会社ケアネット|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-12-31 · 9 FYs
+B|2016|Medical operating support service|1819997000|669977000|2016-12-31
+B|2016|Medical contents service|376834000|113962000|2016-12-31
+B|2017|Medical operating support service|2447843000|945545000|2017-12-31
+B|2017|Medical contents service|407133000|130123000|2017-12-31
+B|2018|Medical operating support service|2511870000|1101394000|2018-12-31
+B|2018|Medical contents service|390484000|122890000|2018-12-31
+B|2019|Medical operating support service|2870287000|1476959000|2019-12-31
+B|2019|Medical contents service|398155000|53984000|2019-12-31
+B|2020|Medical operating support service|4816704000|2669083000|2020-12-31
+B|2020|Medical contents service|487668000|29348000|2020-12-31
+B|2021|Medical degital transformation business|6873975000|3841526000|2021-12-31
+B|2021|Medical platform business|364158000|49324000|2021-12-31
+B|2021|Group growth business|765882000|55214000|2021-12-31
+B|2022|Medical degital transformation business|8473481000|4207855000|2022-12-31
+B|2022|Medical platform business|854394000|228231000|2022-12-31
+B|2023|Medical degital transformation business|9178800000|3941289000|2023-12-31
+B|2023|Medical platform business|1057056000|264400000|2023-12-31
+B|2024|Medical degital transformation business|9871930000|3763005000|2024-12-31
+B|2024|Medical platform business|1311056000|274376000|2024-12-31

@@ -1,0 +1,50 @@
+#|1301|株式会社極洋|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Marine products Purchasing Business, Reportable segments [member]|132056000000|2625000000|2018-03-31
+B|2018|Frozen Foods Business, Reportable segments [member]|73188000000|884000000|2018-03-31
+B|2018|Shelf-stable Foods Business, Reportable segments [member]|18973000000|363000000|2018-03-31
+B|2018|Logistics Business, Reportable segments [member]|1035000000|248000000|2018-03-31
+B|2018|Tuna Business, Reportable segments [member]|29145000000|1029000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|384000000|-66000000|2018-03-31
+B|2019|Marine products Purchasing Business, Reportable segments [member]|124952000000|2444000000|2019-03-31
+B|2019|Frozen Foods Business, Reportable segments [member]|82405000000|932000000|2019-03-31
+B|2019|Shelf-stable Foods Business, Reportable segments [member]|18976000000|482000000|2019-03-31
+B|2019|Logistics Business, Reportable segments [member]|994000000|265000000|2019-03-31
+B|2019|Tuna Business, Reportable segments [member]|28442000000|737000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|378000000|-148000000|2019-03-31
+B|2020|Marine products Purchasing Business, Reportable segments [member]|127104000000|1750000000|2020-03-31
+B|2020|Frozen Foods Business, Reportable segments [member]|84946000000|949000000|2020-03-31
+B|2020|Shelf-stable Foods Business, Reportable segments [member]|19370000000|705000000|2020-03-31
+B|2020|Logistics Business, Reportable segments [member]|988000000|315000000|2020-03-31
+B|2020|Tuna Business, Reportable segments [member]|29658000000|213000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|452000000|-48000000|2020-03-31
+B|2021|Marine products Purchasing Business, Reportable segments [member]|118949000000|3067000000|2021-03-31
+B|2021|Frozen Foods Business, Reportable segments [member]|79723000000|849000000|2021-03-31
+B|2021|Shelf-stable Foods Business, Reportable segments [member]|19083000000|835000000|2021-03-31
+B|2021|Logistics Business, Reportable segments [member]|1079000000|369000000|2021-03-31
+B|2021|Tuna Business, Reportable segments [member]|29918000000|506000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|443000000|5000000|2021-03-31
+B|2022|Marine products Purchasing Business|120796000000|5150000000|2022-03-31
+B|2022|Food|96883000000|1046000000|2022-03-31
+B|2022|Tuna Business|34295000000|988000000|2022-03-31
+B|2022|Logistics Business|1176000000|218000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|423000000|115000000|2022-03-31
+B|2023|Marine products Purchasing Business|122783000000|2683000000|2023-03-31
+B|2023|Food|108328000000|936000000|2023-03-31
+B|2023|Tuna Business|39220000000|5325000000|2023-03-31
+B|2023|Logistics Business, Reportable segments [member]|1361000000|203000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|473000000|166000000|2023-03-31
+B|2024|Marine products business|127694000000|5001000000|2024-03-31
+B|2024|Freshfoods business, Reportable segment [member]|66147000000|2485000000|2024-03-31
+B|2024|Processed Food Business, Reportable segment [member]|65634000000|2613000000|2024-03-31
+B|2024|Logistics Business|1599000000|289000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|527000000|170000000|2024-03-31
+B|2025|Marine products business|168668000000|6109000000|2025-03-31
+B|2025|Freshfoods business, Reportable segment [member]|65850000000|3615000000|2025-03-31
+B|2025|Processed Food Business|65940000000|2446000000|2025-03-31
+B|2025|Logistics Business|1667000000|294000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|554000000|254000000|2025-03-31
+B|2026|Marine products business|195039000000|5750000000|2026-03-31
+B|2026|Freshfoods business|71725000000|3856000000|2026-03-31
+B|2026|Processed Food Business, Reportable segment [member]|65528000000|2534000000|2026-03-31
+B|2026|Logistics Business|1737000000|347000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|581000000|278000000|2026-03-31

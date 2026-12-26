@@ -1,0 +1,37 @@
+#|1871|ピーエス・コンストラクション株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Civil engineering and construction business|63798000000|9178000000|2018-03-31
+B|2018|Building and construction business|48770000000|4361000000|2018-03-31
+B|2018|Concrete product manufacturing business|1638000000|3000000|2018-03-31
+B|2018|Other Businesses|634000000|304000000|2018-03-31
+B|2019|Civil engineering and construction business|67489000000|14118000000|2019-03-31
+B|2019|Building and construction business|40592000000|3298000000|2019-03-31
+B|2019|Other Businesses|644000000|304000000|2019-03-31
+B|2019|Concrete product manufacturing business|1551000000|207000000|2019-03-31
+B|2020|Civil engineering and construction business|63637000000|9527000000|2020-03-31
+B|2020|Building and construction business|39431000000|3994000000|2020-03-31
+B|2020|Concrete product manufacturing business|1875000000|416000000|2020-03-31
+B|2020|Other Businesses|799000000|341000000|2020-03-31
+B|2021|Civil engineering and construction business|73916000000|12813000000|2021-03-31
+B|2021|Building and construction business|41005000000|3998000000|2021-03-31
+B|2021|Concrete product manufacturing business|1529000000|490000000|2021-03-31
+B|2021|Other Businesses|768000000|267000000|2021-03-31
+B|2022|Civil engineering and construction business|67550000000|11312000000|2022-03-31
+B|2022|Building and construction business|40160000000|3715000000|2022-03-31
+B|2022|Concrete product manufacturing business|1374000000|509000000|2022-03-31
+B|2022|Other Businesses|554000000|323000000|2022-03-31
+B|2023|Civil engineering and construction business|70247000000|11728000000|2023-03-31
+B|2023|Building and construction business|36536000000|2713000000|2023-03-31
+B|2023|Concrete product manufacturing business|1901000000|618000000|2023-03-31
+B|2023|Other Businesses|641000000|350000000|2023-03-31
+B|2024|Civil engineering and construction business|78451000000|12971000000|2024-03-31
+B|2024|Building and construction business|48414000000|4855000000|2024-03-31
+B|2024|Concrete product manufacturing business|1698000000|626000000|2024-03-31
+B|2024|Other Businesses|730000000|382000000|2024-03-31
+B|2025|Civil engineering and construction business|78737000000|16750000000|2025-03-31
+B|2025|Building and construction business|53203000000|5186000000|2025-03-31
+B|2025|Concrete product manufacturing business|2929000000|759000000|2025-03-31
+B|2025|Other Businesses|756000000|401000000|2025-03-31
+B|2026|Civil engineering and construction business|75814000000|14167000000|2026-03-31
+B|2026|Building and construction business|62905000000|5952000000|2026-03-31
+B|2026|Subsidiaries and Affiliates|10244000000|4488000000|2026-03-31
+B|2026|Other Businesses|406000000|126000000|2026-03-31

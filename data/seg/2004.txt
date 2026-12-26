@@ -1,0 +1,46 @@
+#|2004|昭和産業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Flour milling business|65006000000|2376000000|2018-03-31
+B|2018|Vegetable Oils, Pasta and Premix Business|77571000000|2185000000|2018-03-31
+B|2018|Starches and sweeteners business|32836000000|1040000000|2018-03-31
+B|2018|Animal feed business|52607000000|619000000|2018-03-31
+B|2018|Warehousing business|2843000000|727000000|2018-03-31
+B|2018|Real estate business|1986000000|1092000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|314000000|98000000|2018-03-31
+B|2019|Flour milling business|83148000000|3009000000|2019-03-31
+B|2019|Vegetable Oils, Pasta and Premix Business|80487000000|4195000000|2019-03-31
+B|2019|Starches and sweeteners business|33824000000|289000000|2019-03-31
+B|2019|Animal feed business|53265000000|573000000|2019-03-31
+B|2019|Warehousing business|2843000000|711000000|2019-03-31
+B|2019|Real estate business|2050000000|1160000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|285000000|62000000|2019-03-31
+B|2020|Flour milling business|83190000000|2893000000|2020-03-31
+B|2020|Vegetable Oils, Pasta and Premix Business|78273000000|3705000000|2020-03-31
+B|2020|Starches and sweeteners business|34685000000|1127000000|2020-03-31
+B|2020|Animal feed business|52605000000|762000000|2020-03-31
+B|2020|Warehousing business|2860000000|719000000|2020-03-31
+B|2020|Real estate business|2079000000|1190000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|322000000|68000000|2020-03-31
+B|2021|Flour milling business|74315000000|1704000000|2021-03-31
+B|2021|Vegetable Oils, Pasta and Premix Business|88533000000|3118000000|2021-03-31
+B|2021|Starches and sweeteners business|36607000000|1677000000|2021-03-31
+B|2021|Animal feed business|51620000000|1017000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4921000000|1826000000|2021-03-31
+B|2022|Flour milling business|78154000000|3555000000|2022-03-31
+B|2022|Vegetable Oils, Pasta and Premix Business|100426000000|1020000000|2022-03-31
+B|2022|Starches and sweeteners business|51349000000|550000000|2022-03-31
+B|2022|Animal feed business|52819000000|484000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4886000000|1543000000|2022-03-31
+B|2023|Flour milling business|87373000000|3840000000|2023-03-31
+B|2023|Vegetable Oils, Pasta and Premix Business|119926000000|1064000000|2023-03-31
+B|2023|Starches and sweeteners business|63253000000|-1012000000|2023-03-31
+B|2023|Animal feed business|59426000000|382000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5072000000|1500000000|2023-03-31
+B|2024|Food business|282328000000|12849000000|2024-03-31
+B|2024|Animal feed business|59462000000|713000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4567000000|1320000000|2024-03-31
+B|2025|Food business, Reportable segment [member]|273533000000|10975000000|2025-03-31
+B|2025|Animal feed business|56162000000|485000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4729000000|1428000000|2025-03-31
+B|2026|Food business, Reportable segment [member]|271828000000|11323000000|2026-03-31
+B|2026|Animal feed business|58740000000|1005000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4844000000|1389000000|2026-03-31

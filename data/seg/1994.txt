@@ -1,0 +1,28 @@
+#|1994|高橋カーテンウォール工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Precast concrete curtain wall, Reportable segments [member]|7250944000|1139371000|2017-12-31
+B|2017|Aqua, Reportable segments [member]|441794000|21527000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70659000|-24620000|2017-12-31
+B|2018|Precast concrete curtain wall, Reportable segments [member]|6376500000|872636000|2018-12-31
+B|2018|Aqua, Reportable segments [member]|144082000|-36826000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|47820000|-27281000|2018-12-31
+B|2019|Precast concrete curtain wall, Reportable segments [member]|16190768000|2493559000|2019-12-31
+B|2019|Aqua, Reportable segments [member]|517128000|45960000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|57823000|-17006000|2019-12-31
+B|2020|Precast concrete curtain wall, Reportable segments [member]|6811729000|801118000|2020-12-31
+B|2020|Aqua, Reportable segments [member]|488125000|37218000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|67581000|-69000|2020-12-31
+B|2021|Precast concrete curtain wall|11710411000|1974162000|2021-12-31
+B|2021|Aqua|456136000|12583000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|66913000|-1272000|2021-12-31
+B|2022|Precast concrete curtain wall|6964026000|154231000|2022-12-31
+B|2022|Aqua|500373000|16393000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|66316000|-429000|2022-12-31
+B|2023|Precast concrete curtain wall|6630445000|316165000|2023-12-31
+B|2023|Aqua|639381000|40360000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|62705000|-732000|2023-12-31
+B|2024|Precast concrete curtain wall, Reportable segments [member]|8637881000|568133000|2024-12-31
+B|2024|Aqua|683562000|28470000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|62278000|-2799000|2024-12-31
+B|2025|Precast concrete curtain wall, Reportable segments [member]|6249720000|20047000|2025-12-31
+B|2025|Aqua|1026124000|95061000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|62276000|-2423000|2025-12-31

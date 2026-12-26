@@ -1,0 +1,37 @@
+#|1939|株式会社四電工|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Equipment work, Reportable segments [member]|72327000000|2209000000|2018-03-31
+B|2018|Leasing, Reportable segments [member]|2089000000|278000000|2018-03-31
+B|2018|Photovoltaic power generation, Reportable segment [member]|1554000000|577000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1082000000|14000000|2018-03-31
+B|2019|Equipment work, Reportable segments [member]|75268000000|1920000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|941000000|-46000000|2019-03-31
+B|2019|Leasing, Reportable segments [member]|2182000000|249000000|2019-03-31
+B|2019|Photovoltaic power generation, Reportable segment [member]|2019000000|852000000|2019-03-31
+B|2020|Equipment work, Reportable segments [member]|77358000000|2422000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1053000000|47000000|2020-03-31
+B|2020|Leasing, Reportable segments [member]|2362000000|248000000|2020-03-31
+B|2020|Photovoltaic power generation, Reportable segment [member]|1954000000|731000000|2020-03-31
+B|2021|Equipment work, Reportable segments [member]|82240000000|3899000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2517000000|-60000000|2021-03-31
+B|2021|Leasing, Reportable segments [member]|2458000000|279000000|2021-03-31
+B|2021|Photovoltaic power generation, Reportable segment [member]|2413000000|997000000|2021-03-31
+B|2022|Equipment work, Reportable segments [member]|86524000000|4162000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2160000000|20000000|2022-03-31
+B|2022|Leasing, Reportable segments [member]|1650000000|300000000|2022-03-31
+B|2022|Photovoltaic power generation, Reportable segment [member]|2312000000|933000000|2022-03-31
+B|2023|Equipment work|83835000000|3798000000|2023-03-31
+B|2023|Leasing|1779000000|310000000|2023-03-31
+B|2023|Photovoltaic power generation|2287000000|857000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1218000000|6000000|2023-03-31
+B|2024|Equipment work|86800000000|5179000000|2024-03-31
+B|2024|Leasing, Reportable segments [member]|1753000000|294000000|2024-03-31
+B|2024|Photovoltaic power generation|2145000000|769000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1413000000|205000000|2024-03-31
+B|2025|Equipment work|100847000000|6852000000|2025-03-31
+B|2025|Leasing|1573000000|266000000|2025-03-31
+B|2025|Photovoltaic power generation|2110000000|800000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1346000000|209000000|2025-03-31
+B|2026|Equipment work|93860000000|7311000000|2026-03-31
+B|2026|Leasing|1783000000|272000000|2026-03-31
+B|2026|Photovoltaic power generation|2259000000|938000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1545000000|303000000|2026-03-31

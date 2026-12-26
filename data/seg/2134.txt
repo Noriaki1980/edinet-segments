@@ -1,0 +1,15 @@
+#|2134|北浜キャピタルパートナーズ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Investment, Reportable segments[member]|271651000|-283478000|2017-03-31
+B|2017|Asset management, Reportable segments[member]|1320000|1320000|2017-03-31
+B|2017|Other|16871000|16319000|2017-03-31
+B|2018|Investment, Reportable segments[member]|451842000|-12166000|2018-03-31
+B|2018|Asset management, Reportable segments[member]|530000|530000|2018-03-31
+B|2018|Other|200000000|200000000|2018-03-31
+B|2019|Investment, Reportable segments[member]|1064938000|31448000|2019-03-31
+B|2019|Other|4104000|26904000|2019-03-31
+B|2020|Investment, Reportable segments[member]|507042000|-587466000|2020-03-31
+B|2020|Other|13872000|13872000|2020-03-31
+B|2020|Adjustments|-13872000||2020-03-31
+B|2021|Investment, Reportable segments[member]|473473000|-353647000|2021-03-31
+B|2021|Other|10000000|10000000|2021-03-31
+B|2021|Adjustments|-10000000||2021-03-31

@@ -1,0 +1,20 @@
+#|2158|株式会社FRONTEO|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Regaltech, Reportable segment [member]|11307082000|491630000|2018-03-31
+B|2018|Artificial intelligence solutions, Reportable segment [member]|910687000|-313915000|2018-03-31
+B|2019|Regaltech artificial intelligence, Reportable segment [member]|9834826000|110773000|2019-03-31
+B|2019|Artificial intelligence solutions, Reportable segment [member]|1427243000|133637000|2019-03-31
+B|2020|Regaltech artificial intelligence, Reportable segment [member]|9117422000|-665630000|2020-03-31
+B|2020|Artificial intelligence solutions, Reportable segment [member]|1353273000|-178813000|2020-03-31
+B|2021|Artificial intelligence solutions, Reportable segment [member]|2124523000|286476000|2021-03-31
+B|2021|Regaltech artificial intelligence, Reportable segment [member]|8245557000|220744000|2021-03-31
+B|2022|Artificial intelligence solutions, Reportable segment [member]|2096662000|451330000|2022-03-31
+B|2022|Regaltech artificial intelligence, Reportable segment [member]|8836105000|1270384000|2022-03-31
+B|2023|Artificial intelligence solutions, Reportable segment [member]|1850483000|-298585000|2023-03-31
+B|2023|Regaltech artificial intelligence, Reportable segment [member]|5364787000|-1063404000|2023-03-31
+B|2024|Artificial intelligence solutions, Reportable segment [member]|2797845000|162254000|2024-03-31
+B|2024|Regaltech artificial intelligence, Reportable segment [member]|4577427000|-347583000|2024-03-31
+B|2025|Artificial intelligence solutions|2607892000|277703000|2025-03-31
+B|2025|Regaltech artificial intelligence, Reportable segment [member]|3491510000|249846000|2025-03-31
+B|2026|Life science artificial intelligence|1033237000|-16185000|2026-03-31
+B|2026|Digital Transformation|2590175000|161907000|2026-03-31
+B|2026|Risk management, Reportable segment [member]|4019943000|605569000|2026-03-31

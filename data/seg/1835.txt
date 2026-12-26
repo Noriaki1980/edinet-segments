@@ -1,0 +1,28 @@
+#|1835|東鉄工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Civil Engineering Business, Reportable segment [member]|86702278000|7848463000|2018-03-31
+B|2018|Architectural Business, Reportable segment [member]|37210045000|4339425000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7296921000|798539000|2018-03-31
+B|2019|Civil Engineering Business, Reportable segment [member]|87114819000|7396888000|2019-03-31
+B|2019|Architectural Business, Reportable segment [member]|39726517000|4127899000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7898264000|675952000|2019-03-31
+B|2020|Civil Engineering Business, Reportable segment [member]|89619246000|8483577000|2020-03-31
+B|2020|Architectural Business, Reportable segment [member]|48005159000|5539218000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8410177000|817616000|2020-03-31
+B|2021|Civil Engineering Business, Reportable segment [member]|89888344000|8728131000|2021-03-31
+B|2021|Architectural Business, Reportable segment [member]|33405805000|4144871000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9625644000|1024737000|2021-03-31
+B|2022|Civil Engineering Business, Reportable segment [member]|78574844000|4507895000|2022-03-31
+B|2022|Architectural Business, Reportable segment [member]|27858486000|2013711000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8284771000|717794000|2022-03-31
+B|2023|Civil Engineering Business, Reportable segment [member]|82130559000|5603488000|2023-03-31
+B|2023|Architectural Business, Reportable segment [member]|35786752000|2780690000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6744073000|665069000|2023-03-31
+B|2024|Civil Engineering Business, Reportable segment [member]|88212250000|5972437000|2024-03-31
+B|2024|Architectural Business, Reportable segment [member]|45247994000|4368150000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8385641000|1389688000|2024-03-31
+B|2025|Civil Engineering Business|100837134000|8573807000|2025-03-31
+B|2025|Architectural Business|49668150000|5428526000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9542317000|1504093000|2025-03-31
+B|2026|Civil Engineering Business, Reportable segment [member]|107980676000|9829747000|2026-03-31
+B|2026|Architectural Business|45905312000|6367991000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9132364000|1400300000|2026-03-31

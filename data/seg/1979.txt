@@ -1,0 +1,19 @@
+#|1979|株式会社大気社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Environment system, Reportable segments [member]|139938000000|11885000000|2018-03-31
+B|2018|Painting system, Reportable segments [member]|91960000000|1160000000|2018-03-31
+B|2019|Environment system, Reportable segments [member]|149164000000|13567000000|2019-03-31
+B|2019|Painting system, Reportable segments [member]|76238000000|1676000000|2019-03-31
+B|2020|Environment system, Reportable segments [member]|157374000000|13893000000|2020-03-31
+B|2020|Painting system, Reportable segments [member]|68003000000|2814000000|2020-03-31
+B|2021|Environment system, Reportable segments [member]|134051000000|11192000000|2021-03-31
+B|2021|Painting system, Reportable segments [member]|68497000000|911000000|2021-03-31
+B|2022|Environment system, Reportable segments [member]|134393000000|9302000000|2022-03-31
+B|2022|Painting system, Reportable segments [member]|74867000000|667000000|2022-03-31
+B|2023|Environment system, Reportable segments [member]|171844000000|14599000000|2023-03-31
+B|2023|Painting system, Reportable segments [member]|42948000000|-1606000000|2023-03-31
+B|2024|Environment system|216519000000|17027000000|2024-03-31
+B|2024|Painting system|77036000000|2804000000|2024-03-31
+B|2025|Environment system, Reportable segments [member]|169420000000|15299000000|2025-03-31
+B|2025|Painting system|106792000000|4256000000|2025-03-31
+B|2026|Environment system|183043000000|20820000000|2026-03-31
+B|2026|Painting system, Reportable segments [member]|103084000000|4365000000|2026-03-31

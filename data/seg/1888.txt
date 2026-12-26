@@ -1,0 +1,28 @@
+#|1888|若築建設株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction industry|91406000000|4983000000|2018-03-31
+B|2018|Real estate business|906000000|183000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|154000000|-38000000|2018-03-31
+B|2019|Construction industry|98224000000|6406000000|2019-03-31
+B|2019|Real estate business|813000000|-139000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|638000000|-15000000|2019-03-31
+B|2020|Construction industry|107082000000|6639000000|2020-03-31
+B|2020|Real estate business|592000000|146000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|155000000|-19000000|2020-03-31
+B|2021|Construction industry|88583000000|4371000000|2021-03-31
+B|2021|Real estate business|968000000|325000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|270000000|-4000000|2021-03-31
+B|2022|Construction industry|87909000000|8579000000|2022-03-31
+B|2022|Real estate business|650000000|136000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|604000000|33000000|2022-03-31
+B|2023|Construction industry|82666000000|8018000000|2023-03-31
+B|2023|Real estate business|614000000|197000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|724000000|78000000|2023-03-31
+B|2024|Construction industry|93723000000|8902000000|2024-03-31
+B|2024|Real estate business|472000000|193000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|721000000|52000000|2024-03-31
+B|2025|Construction industry|84862000000|7101000000|2025-03-31
+B|2025|Real estate business|504000000|227000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1095000000|114000000|2025-03-31
+B|2026|Construction industry|102853000000|8403000000|2026-03-31
+B|2026|Real estate business|479000000|253000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1415000000|87000000|2026-03-31

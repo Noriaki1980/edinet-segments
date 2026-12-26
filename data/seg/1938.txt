@@ -1,0 +1,28 @@
+#|1938|日本リーテック株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electricity installation work business, Reportable segments[member]|49069195000|5903949000|2018-03-31
+B|2018|Side line business, Reportable segments[member]|3147804000|326837000|2018-03-31
+B|2018|Real estate leasing business, Reportable segments [member]|412034000|149601000|2018-03-31
+B|2019|Electricity installation work business, Reportable segments[member]|53933695000|6396971000|2019-03-31
+B|2019|Side line business, Reportable segments[member]|3158183000|310672000|2019-03-31
+B|2019|Real estate leasing business, Reportable segments [member]|432719000|210783000|2019-03-31
+B|2020|Electricity installation work business, Reportable segments[member]|57767655000|7014191000|2020-03-31
+B|2020|Side line business, Reportable segments[member]|3403233000|300156000|2020-03-31
+B|2020|Real estate leasing business, Reportable segments [member]|417617000|208744000|2020-03-31
+B|2021|Electricity installation work business, Reportable segments[member]|51788537000|6727754000|2021-03-31
+B|2021|Side line business, Reportable segments[member]|3035845000|212909000|2021-03-31
+B|2021|Real estate leasing business, Reportable segments [member]|376474000|181377000|2021-03-31
+B|2022|Electricity installation work business|50380940000|5766939000|2022-03-31
+B|2022|Side line business|2461173000|-23380000|2022-03-31
+B|2022|Real estate leasing business|389209000|197562000|2022-03-31
+B|2023|Electricity installation work business|50525222000|5491695000|2023-03-31
+B|2023|Side line business|2824691000|95918000|2023-03-31
+B|2023|Real estate leasing business|395232000|200901000|2023-03-31
+B|2024|Electricity installation work business, Reportable segments[member]|55026714000|6154132000|2024-03-31
+B|2024|Side line business|3126322000|303676000|2024-03-31
+B|2024|Real estate leasing business|389649000|195092000|2024-03-31
+B|2025|Electricity installation work business|65263517000|8249698000|2025-03-31
+B|2025|Side line business|3017620000|387970000|2025-03-31
+B|2025|Real estate leasing business, Reportable segments [member]|388590000|187109000|2025-03-31
+B|2026|Electricity installation work business, Reportable segments[member]|70482870000|10152183000|2026-03-31
+B|2026|Side line business|3164449000|418602000|2026-03-31
+B|2026|Real estate leasing business|397578000|203837000|2026-03-31

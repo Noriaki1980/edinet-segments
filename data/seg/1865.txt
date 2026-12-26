@@ -1,0 +1,10 @@
+#|1865|青木あすなろ建設株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Building Construction, Reportable segments [member]|45204000000|4989000000|2017-03-31
+B|2017|Civil Engineering, Reportable segments [member]|91580000000|4997000000|2017-03-31
+B|2017|Real estate, Reportable segments [member]|1150000000|-78000000|2017-03-31
+B|2018|Building Construction, Reportable segments [member]|40811000000|2554000000|2018-03-31
+B|2018|Civil Engineering, Reportable segments [member]|108037000000|6691000000|2018-03-31
+B|2018|Real estate, Reportable segments [member]|4577000000|336000000|2018-03-31
+B|2019|Building Construction, Reportable segments [member]|42784000000|2320000000|2019-03-31
+B|2019|Civil Engineering, Reportable segments [member]|107469000000|6842000000|2019-03-31
+B|2019|Real estate, Reportable segments [member]|2198000000|107000000|2019-03-31

@@ -1,0 +1,28 @@
+#|1969|高砂熱学工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Equipment work, Reportable segments [member]|282714000000|15825000000|2018-03-31
+B|2018|Equipment manufacturing and sales, Reportable segments [member]|7068000000|504000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|149000000|49000000|2018-03-31
+B|2019|Equipment work, Reportable segments [member]|312964000000|16487000000|2019-03-31
+B|2019|Equipment manufacturing and sales, Reportable segments [member]|6713000000|665000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|156000000|64000000|2019-03-31
+B|2020|Equipment work, Reportable segments [member]|314151000000|17418000000|2020-03-31
+B|2020|Equipment manufacturing and sales, Reportable segments [member]|6588000000|417000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|153000000|73000000|2020-03-31
+B|2021|Equipment work, Reportable segments [member]|269252000000|12121000000|2021-03-31
+B|2021|Equipment manufacturing and sales, Reportable segments [member]|5796000000|108000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|132000000|58000000|2021-03-31
+B|2022|Equipment work, Reportable segments [member]|296706000000|14218000000|2022-03-31
+B|2022|Equipment manufacturing and sales, Reportable segments [member]|5953000000|129000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|86000000|50000000|2022-03-31
+B|2023|Equipment work, Reportable segments [member]|332017000000|14950000000|2023-03-31
+B|2023|Equipment manufacturing and sales, Reportable segments [member]|6722000000|304000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|91000000|56000000|2023-03-31
+B|2024|Equipment work|355493000000|23745000000|2024-03-31
+B|2024|Equipment manufacturing and sales|7782000000|405000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|90000000|51000000|2024-03-31
+B|2025|Equipment work|373683000000|31738000000|2025-03-31
+B|2025|Equipment manufacturing and sales|7859000000|579000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|119000000|82000000|2025-03-31
+B|2026|Equipment work|415383000000|46766000000|2026-03-31
+B|2026|Equipment manufacturing and sales|8414000000|907000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|125000000|80000000|2026-03-31

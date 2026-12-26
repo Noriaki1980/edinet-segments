@@ -1,0 +1,55 @@
+#|2108|日本甜菜製糖株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Sugar, Reportable segments[member]|39945000000|-476000000|2018-03-31
+B|2018|Grocery, Reportable segments[member]|2728000000|107000000|2018-03-31
+B|2018|Feed, Reportable segments[member]|8977000000|664000000|2018-03-31
+B|2018|Agricultural materials, Reportable segments[member]|4324000000|352000000|2018-03-31
+B|2018|Real estate, Reportable segments[member]|1428000000|823000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1491000000|123000000|2018-03-31
+B|2019|Sugar, Reportable segments[member]|38340000000|-470000000|2019-03-31
+B|2019|Grocery, Reportable segments[member]|2548000000|-5000000|2019-03-31
+B|2019|Feed, Reportable segments[member]|9530000000|658000000|2019-03-31
+B|2019|Agricultural materials, Reportable segments[member]|4631000000|491000000|2019-03-31
+B|2019|Real estate, Reportable segments[member]|1529000000|833000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1416000000|58000000|2019-03-31
+B|2020|Sugar, Reportable segments[member]|37729000000|-613000000|2020-03-31
+B|2020|Grocery, Reportable segments[member]|2278000000|-70000000|2020-03-31
+B|2020|Feed, Reportable segments[member]|9714000000|929000000|2020-03-31
+B|2020|Agricultural materials, Reportable segments[member]|4451000000|410000000|2020-03-31
+B|2020|Real estate, Reportable segments[member]|1534000000|852000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1312000000|113000000|2020-03-31
+B|2021|Sugar, Reportable segments[member]|35339000000|-716000000|2021-03-31
+B|2021|Grocery, Reportable segments[member]|2225000000|23000000|2021-03-31
+B|2021|Feed, Reportable segments[member]|10022000000|1164000000|2021-03-31
+B|2021|Agricultural materials, Reportable segments[member]|4507000000|470000000|2021-03-31
+B|2021|Real estate, Reportable segments[member]|1510000000|866000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1186000000|79000000|2021-03-31
+B|2022|Sugar|37809000000|-331000000|2022-03-31
+B|2022|Grocery|2350000000|-21000000|2022-03-31
+B|2022|Feed|11253000000|1321000000|2022-03-31
+B|2022|Agricultural materials|4228000000|190000000|2022-03-31
+B|2022|Real estate|1549000000|968000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1301000000|94000000|2022-03-31
+B|2023|Sugar|42818000000|-243000000|2023-03-31
+B|2023|Grocery|2528000000|49000000|2023-03-31
+B|2023|Feed|12536000000|440000000|2023-03-31
+B|2023|Agricultural materials|4353000000|207000000|2023-03-31
+B|2023|Real estate|1510000000|965000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1265000000|70000000|2023-03-31
+B|2024|Sugar|47294000000|-552000000|2024-03-31
+B|2024|Grocery|2615000000|188000000|2024-03-31
+B|2024|Feed|12673000000|121000000|2024-03-31
+B|2024|Agricultural materials|3847000000|179000000|2024-03-31
+B|2024|Real estate|1462000000|903000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1404000000|65000000|2024-03-31
+B|2025|Sugar|42897000000|-1598000000|2025-03-31
+B|2025|Grocery|2700000000|221000000|2025-03-31
+B|2025|Feed|12858000000|1221000000|2025-03-31
+B|2025|Agricultural materials|3928000000|-50000000|2025-03-31
+B|2025|Real estate|1233000000|602000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1177000000|185000000|2025-03-31
+B|2026|Sugar|46694000000|-2557000000|2026-03-31
+B|2026|Grocery|2801000000|171000000|2026-03-31
+B|2026|Feed, Reportable segments[member]|12744000000|1363000000|2026-03-31
+B|2026|Agricultural materials|3987000000|270000000|2026-03-31
+B|2026|Real estate|1166000000|594000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1300000000|293000000|2026-03-31

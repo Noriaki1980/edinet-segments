@@ -1,0 +1,13 @@
+#|156A|マテリアルグループ株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-08-31 · 4 FYs
+B|2023|Public relations consulting|3993158000|1052823000|2023-08-31
+B|2023|Digital marketing business|409190000|44563000|2023-08-31
+B|2023|Public relations platform|253554000|-45522000|2023-08-31
+B|2024|Public relations consulting|4521107000|1075861000|2024-08-31
+B|2024|Digital marketing business|503458000|142203000|2024-08-31
+B|2024|Public relations platform|257037000|-18922000|2024-08-31
+B|2025|Public relations consulting|5322405000|1145808000|2025-08-31
+B|2025|Digital marketing business|697563000|169913000|2025-08-31
+B|2025|Public relations platform|268355000|60885000|2025-08-31
+B|2026|Public relations consulting|6163840000|1343034000|2026-08-31
+B|2026|Digital marketing business|1464308000|294676000|2026-08-31
+B|2026|Public relations platform|1086728000|296965000|2026-08-31
