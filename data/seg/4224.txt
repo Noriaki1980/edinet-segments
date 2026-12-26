@@ -1,0 +1,19 @@
+#|4224|ロンシール工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Plastic processing products, Reportable segments [member]|20310000000|1850000000|2018-03-31
+B|2018|Leasing, Reportable segments [member]|376000000|279000000|2018-03-31
+B|2019|Plastic processing products, Reportable segments [member]|19929000000|1650000000|2019-03-31
+B|2019|Leasing, Reportable segments [member]|369000000|277000000|2019-03-31
+B|2020|Plastic processing products, Reportable segments [member]|19535000000|1470000000|2020-03-31
+B|2020|Leasing, Reportable segments [member]|360000000|272000000|2020-03-31
+B|2021|Plastic processing products, Reportable segments [member]|16807000000|866000000|2021-03-31
+B|2021|Leasing, Reportable segments [member]|360000000|273000000|2021-03-31
+B|2022|Plastic processing products|17769000000|1005000000|2022-03-31
+B|2022|Leasing|360000000|274000000|2022-03-31
+B|2023|Plastic processing products|19200000000|306000000|2023-03-31
+B|2023|Leasing|360000000|261000000|2023-03-31
+B|2024|Plastic processing products|20661000000|806000000|2024-03-31
+B|2024|Leasing|360000000|265000000|2024-03-31
+B|2025|Plastic processing products|21073000000|639000000|2025-03-31
+B|2025|Leasing|360000000|230000000|2025-03-31
+B|2026|Plastic processing products|21747000000|1075000000|2026-03-31
+B|2026|Leasing, Reportable segments [member]|360000000|268000000|2026-03-31

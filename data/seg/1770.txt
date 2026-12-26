@@ -1,0 +1,43 @@
+#|1770|藤田エンジニアリング株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction of equipment and facilities|16843778000|1041848000|2018-03-31
+B|2018|Sales of industrial equipment and software development|5600746000|246164000|2018-03-31
+B|2018|Maintenance of equipment and facilities|5495124000|552992000|2018-03-31
+B|2018|Manufacturing of electronic device|1473786000|105367000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|326421000|34343000|2018-03-31
+B|2019|Construction of equipment and facilities|16252129000|927678000|2019-03-31
+B|2019|Sales of industrial equipment and software development|5222470000|130711000|2019-03-31
+B|2019|Maintenance of equipment and facilities|5683025000|630614000|2019-03-31
+B|2019|Manufacturing of electronic device|1582007000|76356000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|331249000|25368000|2019-03-31
+B|2020|Construction of equipment and facilities|16293880000|731441000|2020-03-31
+B|2020|Sales of industrial equipment and software development|4808759000|153467000|2020-03-31
+B|2020|Maintenance of equipment and facilities|6025264000|658613000|2020-03-31
+B|2020|Manufacturing of electronic device|1626406000|49510000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|333002000|16310000|2020-03-31
+B|2021|Construction of equipment and facilities|14713689000|889681000|2021-03-31
+B|2021|Sales of industrial equipment and software development|4700253000|158306000|2021-03-31
+B|2021|Maintenance of equipment and facilities|5008053000|520269000|2021-03-31
+B|2021|Manufacturing of electronic device|1485631000|59401000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|343004000|25590000|2021-03-31
+B|2022|Construction of equipment and facilities|15833403000|752828000|2022-03-31
+B|2022|Sales of industrial equipment and software development|4525849000|154671000|2022-03-31
+B|2022|Maintenance of equipment and facilities|5096686000|578613000|2022-03-31
+B|2022|Manufacturing of electronic device|1933998000|262626000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|319045000|12682000|2022-03-31
+B|2023|Construction of equipment and facilities|14105190000|640723000|2023-03-31
+B|2023|Sales of industrial equipment and software development|5285313000|227272000|2023-03-31
+B|2023|Maintenance of equipment and facilities|5605619000|630431000|2023-03-31
+B|2023|Manufacturing of electronic device|1824874000|78162000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|343887000|19660000|2023-03-31
+B|2024|Construction of equipment and facilities|18605192000|1042613000|2024-03-31
+B|2024|Sales of industrial equipment and software development|5515315000|260328000|2024-03-31
+B|2024|Maintenance of equipment and facilities|6375655000|649802000|2024-03-31
+B|2024|Manufacturing of electronic device|1777333000|73761000|2024-03-31
+B|2025|Construction of equipment and facilities|18339004000|1727115000|2025-03-31
+B|2025|Sales of industrial equipment and software development|5627174000|330289000|2025-03-31
+B|2025|Maintenance of equipment and facilities|6911084000|661587000|2025-03-31
+B|2025|Manufacturing of electronic device|1769416000|91212000|2025-03-31
+B|2026|Construction of equipment and facilities|14692555000|1070616000|2026-03-31
+B|2026|Sales of industrial equipment and software development|6625535000|468998000|2026-03-31
+B|2026|Maintenance of equipment and facilities|7154351000|831684000|2026-03-31
+B|2026|Manufacturing of electronic device|1296998000|97035000|2026-03-31

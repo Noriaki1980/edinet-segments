@@ -1,19 +1,28 @@
 #|4119|株式会社日本ピグメントホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|750028000||2018-03-31
-B|2018|Adjustments|-324372000||2018-03-31
-B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|904911000||2019-03-31
-B|2019|Adjustments|-587960000||2019-03-31
-B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|576442000||2020-03-31
-B|2020|Adjustments|-561670000||2020-03-31
-B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|788209000||2021-03-31
-B|2021|Adjustments|-718389000||2021-03-31
-B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|825238000||2022-03-31
-B|2022|Adjustments|-548792000||2022-03-31
-B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|602968000||2023-03-31
-B|2023|Adjustments|-262569000||2023-03-31
-B|2024|China|484060000||2024-03-31
-B|2024|Adjustments|-209705000||2024-03-31
-B|2025|China|3021986000||2025-03-31
-B|2025|Adjustments|-306789000||2025-03-31
-B|2026|China|3688569000||2026-03-31
-B|2026|Adjustments|-354697000||2026-03-31
+B|2018|Japan, Reportable segments [member]|26327738000|600962000|2018-03-31
+B|2018|Southeast Asia, Reportable segments [member]|19136398000|379281000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|733675000|-41907000|2018-03-31
+B|2019|Japan, Reportable segments [member]|27192947000|517883000|2019-03-31
+B|2019|Southeast Asia, Reportable segments [member]|17963474000|406082000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|759618000|22568000|2019-03-31
+B|2020|Japan, Reportable segments [member]|24774749000|44459000|2020-03-31
+B|2020|Southeast Asia, Reportable segments [member]|13177223000|476496000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|454854000|-59455000|2020-03-31
+B|2021|Japan, Reportable segments [member]|21932336000|224166000|2021-03-31
+B|2021|Southeast Asia, Reportable segments [member]|7712176000|15440000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|472499000|24456000|2021-03-31
+B|2022|Japan|14470683000|779902000|2022-03-31
+B|2022|Southeast Asia|12486383000|480198000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|610055000|24483000|2022-03-31
+B|2023|Japan|13496522000|-336616000|2023-03-31
+B|2023|Southeast Asia|13400969000|308067000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|566352000|-30574000|2023-03-31
+B|2024|Japan|14414909000|60910000|2024-03-31
+B|2024|Southeast Asia|11784257000|438212000|2024-03-31
+B|2024|China|484060000|-73286000|2024-03-31
+B|2025|Japan|22537731000|6425000|2025-03-31
+B|2025|Southeast Asia|12403971000|209215000|2025-03-31
+B|2025|China|2979463000|-39077000|2025-03-31
+B|2026|Japan|26224086000|1204093000|2026-03-31
+B|2026|Southeast Asia|12361471000|161670000|2026-03-31
+B|2026|China|3639023000|143537000|2026-03-31

@@ -1,11 +1,12 @@
 #|4220|リケンテクノス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4591822000|-43356000|2018-03-31
-B|2018|Adjustments|-1128954000|-217614000|2018-03-31
-B|2019|Transportation, Reportable segment [member]|30891538000|3000388000|2019-03-31
-B|2019|Daily Life and Healthcare, Reportable segment [member]|24249646000|1668629000|2019-03-31
-B|2019|Electronics, Reportable segment [member]|21149966000|408051000|2019-03-31
-B|2019|Building and Construction, Reportable segment [member]|20853047000|470725000|2019-03-31
-B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|669762000|55196000|2019-03-31
+B|2018|Compound, Reportable segments [member]|66279670000|5108885000|2018-03-31
+B|2018|Film, Reportable segments [member]|13064571000|-239401000|2018-03-31
+B|2018|Food Wrapping Film, Reportable segments [member]|11481226000|790795000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3775665000|-43356000|2018-03-31
+B|2019|Compound, Reportable segments [member]|67967748000|5215256000|2019-03-31
+B|2019|Film, Reportable segments [member]|14355223000|-53355000|2019-03-31
+B|2019|Food Wrapping Film, Reportable segments [member]|11523247000|671023000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3967741000|117050000|2019-03-31
 B|2020|Daily Life and Healthcare, Reportable segment [member]|24308394000|1860082000|2020-03-31
 B|2020|Electronics, Reportable segment [member]|20883426000|282607000|2020-03-31
 B|2020|Transportation, Reportable segment [member]|29758873000|2740784000|2020-03-31
