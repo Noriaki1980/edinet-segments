@@ -1,0 +1,19 @@
+#|8255|アクシアル　リテイリング株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Supermarket, Reportable segments [member]|231570000000|8468000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1239000000|679000000|2018-03-31
+B|2019|Supermarket, Reportable segments [member]|234336000000|8858000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1010000000|632000000|2019-03-31
+B|2020|Supermarket, Reportable segments [member]|239937000000|8848000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|961000000|599000000|2020-03-31
+B|2021|Supermarket, Reportable segments [member]|255370000000|11524000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|981000000|554000000|2021-03-31
+B|2022|Supermarket, Reportable segments [member]|245634000000|9661000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|815000000|590000000|2022-03-31
+B|2023|Supermarket|254052000000|9754000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|913000000|601000000|2023-03-31
+B|2024|Supermarket|269324000000|11186000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|899000000|646000000|2024-03-31
+B|2025|Supermarket|281075000000|11795000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|795000000|513000000|2025-03-31
+B|2026|Supermarket|294769000000|11952000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|767000000|476000000|2026-03-31

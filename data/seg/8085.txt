@@ -1,0 +1,41 @@
+#|8085|ナラサキ産業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electric-related business|24427000000|1280000000|2018-03-31
+B|2018|Machine-related business|11422000000|371000000|2018-03-31
+B|2018|Building materials and fuel-related businesses|44572000000|548000000|2018-03-31
+B|2018|Shipping-related businesses|17071000000|257000000|2018-03-31
+B|2018|Construction machine-related businesses|4103000000|126000000|2018-03-31
+B|2019|Electric-related business|24078000000|1193000000|2019-03-31
+B|2019|Machine-related business|12014000000|167000000|2019-03-31
+B|2019|Building materials and fuel-related businesses|44669000000|729000000|2019-03-31
+B|2019|Shipping-related businesses|17896000000|296000000|2019-03-31
+B|2019|Construction machine-related businesses|4486000000|175000000|2019-03-31
+B|2020|Electric-related business|23900000000|1189000000|2020-03-31
+B|2020|Machine-related business|9970000000|50000000|2020-03-31
+B|2020|Building materials and fuel-related businesses|43501000000|811000000|2020-03-31
+B|2020|Shipping-related businesses|16392000000|195000000|2020-03-31
+B|2020|Construction machine-related businesses|4933000000|168000000|2020-03-31
+B|2021|Electric-related business|23632000000|895000000|2021-03-31
+B|2021|Machine-related business|7495000000|-8000000|2021-03-31
+B|2021|Building materials and fuel-related businesses|37383000000|652000000|2021-03-31
+B|2021|Shipping-related businesses|14740000000|224000000|2021-03-31
+B|2021|Construction machine-related businesses|3916000000|132000000|2021-03-31
+B|2022|Electric-related business|22455000000|887000000|2022-03-31
+B|2022|Machine-related business|8910000000|175000000|2022-03-31
+B|2022|Building materials and fuel-related businesses|48032000000|856000000|2022-03-31
+B|2022|Shipping-related businesses|15400000000|378000000|2022-03-31
+B|2023|Electric-related business|25724000000|1418000000|2023-03-31
+B|2023|Machine-related business|6907000000|196000000|2023-03-31
+B|2023|Building materials and fuel-related businesses|50646000000|729000000|2023-03-31
+B|2023|Shipping-related businesses|16648000000|449000000|2023-03-31
+B|2024|Electric-related business|25947000000|1350000000|2024-03-31
+B|2024|Machine-related business|12296000000|684000000|2024-03-31
+B|2024|Building materials and fuel-related businesses|53680000000|768000000|2024-03-31
+B|2024|Shipping-related businesses|15531000000|180000000|2024-03-31
+B|2025|Electric-related business|29265000000|1585000000|2025-03-31
+B|2025|Machine-related business|9189000000|269000000|2025-03-31
+B|2025|Building materials and fuel-related businesses|57917000000|910000000|2025-03-31
+B|2025|Shipping-related businesses|16140000000|317000000|2025-03-31
+B|2026|Electric-related business|31824000000|1370000000|2026-03-31
+B|2026|Machine-related business|9469000000|417000000|2026-03-31
+B|2026|Building materials and fuel-related businesses|62983000000|876000000|2026-03-31
+B|2026|Shipping-related businesses|16005000000|398000000|2026-03-31

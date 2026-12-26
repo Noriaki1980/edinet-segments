@@ -1,4 +1,4 @@
-## FYE 2026-02-28 S100Y7GV elements={'revenue': None, 'profit': None, 'geo_revenue': None, 'basis': None}
+## FYE 2026-02-28 S100Y7GV elements={'revenue': 'RevenuesFromExternalCustomers', 'profit': 'OperatingIncome', 'geo_revenue': None, 'basis': 'external'}
 OperatingSegmentsAxis  →  OperatingIncome(4), DepreciationSegmentInformation(4), RevenuesFromExternalCustomers(3), NetSales(3)
 ConsolidatedOrNonConsolidatedAxis  →  ProfitLoss(2), NetSalesSummaryOfBusinessResults(1), OrdinaryIncomeLossSummaryOfBusinessResults(1), NetIncomeLossSummaryOfBusinessResults(1), DividendPaidPerShareSummaryOfBusinessResults(1), InterimDividendPaidPerShareSummaryOfBusinessResults(1), BasicEarningsLossPerShareSummaryOfBusinessResults(1), DilutedEarningsPerShareSummaryOfBusinessResults(1), RateOfReturnOnEquitySummaryOfBusinessResults(1), PriceEarningsRatioSummaryOfBusinessResults(1), PayoutRatioSummaryOfBusinessResults(1), NetSales(1)
 ComponentsOfEquityAxis × ConsolidatedOrNonConsolidatedAxis  →  TotalChangesOfItemsDuringThePeriod(8), IssuanceOfNewSharesexerciseOfSubscriptionRightsToShares(4), DividendsFromSurplus(3), ProfitLoss(3), NetChangesOfItemsOtherThanShareholdersEquity(2)

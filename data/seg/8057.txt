@@ -1,19 +1,37 @@
 #|8057|株式会社内田洋行|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-07-20 · 9 FYs
-B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4616000000|122000000|2018-07-20
-B|2018|Adjustments|-4772000000|112000000|2018-07-20
-B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4472000000|103000000|2019-07-20
-B|2019|Adjustments|-4781000000|105000000|2019-07-20
-B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4246000000|55000000|2020-07-20
-B|2020|Adjustments|-4558000000|123000000|2020-07-20
-B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5667000000|321000000|2021-07-20
-B|2021|Adjustments|-5083000000|84000000|2021-07-20
-B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7022000000|404000000|2022-07-20
-B|2022|Adjustments|-6410000000|103000000|2022-07-20
-B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6983000000|265000000|2023-07-20
-B|2023|Adjustments|-6655000000|23000000|2023-07-20
-B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6683000000|198000000|2024-07-20
-B|2024|Adjustments|-6242000000|98000000|2024-07-20
-B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6887000000|290000000|2025-07-20
-B|2025|Adjustments|-6234000000|64000000|2025-07-20
-B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7109000000|174000000|2026-07-20
-B|2026|Adjustments|-6485000000|56000000|2026-07-20
+B|2018|Public related|54794000000|1132000000|2018-07-20
+B|2018|Office related|47180000000|-80000000|2018-07-20
+B|2018|Information related|48551000000|1653000000|2018-07-20
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|915000000|122000000|2018-07-20
+B|2019|Public related|57536000000|1362000000|2019-07-20
+B|2019|Office related|47944000000|2000000|2019-07-20
+B|2019|Information related|58074000000|2240000000|2019-07-20
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|830000000|103000000|2019-07-20
+B|2020|Public related|73852000000|4414000000|2020-07-20
+B|2020|Office related|49100000000|153000000|2020-07-20
+B|2020|Information related|76550000000|2495000000|2020-07-20
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|804000000|55000000|2020-07-20
+B|2021|Public related|156718000000|7976000000|2021-07-20
+B|2021|Office related|46345000000|-626000000|2021-07-20
+B|2021|Information related|86959000000|2607000000|2021-07-20
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1011000000|321000000|2021-07-20
+B|2022|Public related|74747000000|4284000000|2022-07-20
+B|2022|Office related|48394000000|489000000|2022-07-20
+B|2022|Information related|97687000000|2608000000|2022-07-20
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1027000000|404000000|2022-07-20
+B|2023|Public related|80708000000|3426000000|2023-07-20
+B|2023|Office related|51092000000|1071000000|2023-07-20
+B|2023|Information related|113721000000|3649000000|2023-07-20
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1027000000|265000000|2023-07-20
+B|2024|Public related|80949000000|3022000000|2024-07-20
+B|2024|Office related|56306000000|1620000000|2024-07-20
+B|2024|Information related|139657000000|4405000000|2024-07-20
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1026000000|198000000|2024-07-20
+B|2025|Public related|92781000000|5240000000|2025-07-20
+B|2025|Office related|59419000000|1987000000|2025-07-20
+B|2025|Information related|183661000000|4591000000|2025-07-20
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1192000000|290000000|2025-07-20
+B|2026|Public related|161038000000|8974000000|2026-07-20
+B|2026|Office related|59172000000|2132000000|2026-07-20
+B|2026|Information related|204447000000|4293000000|2026-07-20
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1071000000|174000000|2026-07-20

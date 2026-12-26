@@ -1,19 +1,51 @@
 #|8131|株式会社ミツウロコグループホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3711000000|287000000|2018-03-31
-B|2018|Adjustments|-513000000|-985000000|2018-03-31
-B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3705000000|156000000|2019-03-31
-B|2019|Adjustments|-575000000|-902000000|2019-03-31
-B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3403000000|-26000000|2020-03-31
-B|2020|Adjustments|-589000000|-903000000|2020-03-31
-B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2978000000|-14000000|2021-03-31
-B|2021|Adjustments|-529000000|-858000000|2021-03-31
-B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2132000000|46000000|2022-03-31
-B|2022|Adjustments|-578000000|-1046000000|2022-03-31
-B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2388000000|14000000|2023-03-31
-B|2023|Adjustments|-1220000000|-1161000000|2023-03-31
-B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2705000000|96000000|2024-03-31
-B|2024|Adjustments|-1245000000|-1391000000|2024-03-31
-B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2750000000|21000000|2025-03-31
-B|2025|Adjustments|-1210000000|-1552000000|2025-03-31
-B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3125000000|152000000|2026-03-31
-B|2026|Adjustments|-1168000000|-1725000000|2026-03-31
+B|2018|Energy enterprise|135952000000|3364000000|2018-03-31
+B|2018|Power industry|55068000000|912000000|2018-03-31
+B|2018|Food provisions|14077000000|-61000000|2018-03-31
+B|2018|Real estate, health, and a sport Enterprise|2740000000|434000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3503000000|287000000|2018-03-31
+B|2019|Energy enterprise|138784000000|2868000000|2019-03-31
+B|2019|Power industry|69209000000|1047000000|2019-03-31
+B|2019|Food provisions|14965000000|-151000000|2019-03-31
+B|2019|Real estate, health, and a sport Enterprise|2909000000|610000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3513000000|156000000|2019-03-31
+B|2020|Energy enterprise|132164000000|3598000000|2020-03-31
+B|2020|Power industry|88549000000|3789000000|2020-03-31
+B|2020|Foods|13328000000|85000000|2020-03-31
+B|2020|Living and wellness|2848000000|670000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3236000000|-26000000|2020-03-31
+B|2021|Energy enterprise|110736000000|4194000000|2021-03-31
+B|2021|Power industry|99380000000|1590000000|2021-03-31
+B|2021|Foods|11351000000|-95000000|2021-03-31
+B|2021|Living and wellness|2195000000|415000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2798000000|-14000000|2021-03-31
+B|2022|Energy enterprise|137840000000|2791000000|2022-03-31
+B|2022|Power industry|94057000000|-1343000000|2022-03-31
+B|2022|Foods|13476000000|127000000|2022-03-31
+B|2022|Living and wellness|2206000000|324000000|2022-03-31
+B|2022|Overseas Business Segment|508000000|-77000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1943000000|46000000|2022-03-31
+B|2023|Energy enterprise|141072000000|2733000000|2023-03-31
+B|2023|Power industry|157181000000|10037000000|2023-03-31
+B|2023|Foods|18346000000|524000000|2023-03-31
+B|2023|Living and wellness|2512000000|-38000000|2023-03-31
+B|2023|Overseas Business Segment|2456000000|207000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2130000000|14000000|2023-03-31
+B|2024|Energy enterprise|146757000000|2924000000|2024-03-31
+B|2024|Power industry|133365000000|9806000000|2024-03-31
+B|2024|Foods|21285000000|855000000|2024-03-31
+B|2024|Living and wellness|2671000000|169000000|2024-03-31
+B|2024|Overseas Business Segment|2676000000|-127000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2327000000|96000000|2024-03-31
+B|2025|Energy enterprise|153464000000|2414000000|2025-03-31
+B|2025|Power industry|156972000000|6722000000|2025-03-31
+B|2025|Foods|21161000000|899000000|2025-03-31
+B|2025|Living and wellness|2734000000|88000000|2025-03-31
+B|2025|Overseas Business Segment|2908000000|176000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2414000000|21000000|2025-03-31
+B|2026|Energy enterprise|143636000000|1932000000|2026-03-31
+B|2026|Power industry|167929000000|11537000000|2026-03-31
+B|2026|Foods|20028000000|334000000|2026-03-31
+B|2026|Living and wellness|2042000000|-118000000|2026-03-31
+B|2026|Overseas Business Segment|3054000000|254000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2806000000|152000000|2026-03-31
