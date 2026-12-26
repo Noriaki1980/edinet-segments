@@ -1,0 +1,28 @@
+#|2673|夢みつけ隊株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|mail-order retail business|313349000|57472000|2018-03-31
+B|2018|real estate business|74286000|43198000|2018-03-31
+B|2018|long term care service|72046000|-3426000|2018-03-31
+B|2019|mail-order retail business|358309000|60364000|2019-03-31
+B|2019|real estate business|83892000|29450000|2019-03-31
+B|2019|long term care service|67032000|842000|2019-03-31
+B|2020|mail-order retail business|367980000|57571000|2020-03-31
+B|2020|real estate business|83943000|15695000|2020-03-31
+B|2020|long term care service|65275000|-410000|2020-03-31
+B|2021|mail-order retail business|463487000|66042000|2021-03-31
+B|2021|real estate business|148675000|26086000|2021-03-31
+B|2021|long term care service|56935000|-7074000|2021-03-31
+B|2022|mail-order retail business|365817000|37821000|2022-03-31
+B|2022|real estate business|132668000|19151000|2022-03-31
+B|2022|long term care service|54926000|-3464000|2022-03-31
+B|2023|mail-order retail business|168417000|6162000|2023-03-31
+B|2023|real estate business|37263000|18972000|2023-03-31
+B|2023|long term care service|57268000|-4426000|2023-03-31
+B|2024|Mail-order retail business|127351000|5986000|2024-03-31
+B|2024|Real estate business|356605000|121624000|2024-03-31
+B|2024|Long term care service|57191000|-9722000|2024-03-31
+B|2025|Mail-order retail business|158538000|24553000|2025-03-31
+B|2025|Real estate business|36173000|19762000|2025-03-31
+B|2025|Long term care service|56494000|-5031000|2025-03-31
+B|2026|Mail-order retail business|130809000|22260000|2026-03-31
+B|2026|Real estate business|159527000|64554000|2026-03-31
+B|2026|Long term care service|59519000|-2079000|2026-03-31

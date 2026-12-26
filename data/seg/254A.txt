@@ -1,0 +1,9 @@
+#|254A|AIフュージョンキャピタルグループ株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 2 FYs
+B|2025|Financial Solutions Business|1182000000|502000000|2025-03-31
+B|2025|SaaS business|380000000|1163000000|2025-03-31
+B|2025|Information and communications related business|1379000000|-10000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|146000000|-68000000|2025-03-31
+B|2026|Financial Solutions Business|497000000|-422000000|2026-03-31
+B|2026|DX Solutions Business|1290000000|171000000|2026-03-31
+B|2026|Marketing Solutions Business|1302000000|32000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|207000000|-564000000|2026-03-31

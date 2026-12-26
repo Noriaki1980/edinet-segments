@@ -1,0 +1,25 @@
+#|2763|株式会社エフティグループ|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Corporate, Reportable segments [member]|29310501000|4715664000|2018-03-31
+B|2018|Consumer, Reportable segments [member]|11908009000|499515000|2018-03-31
+B|2019|Corporate, Reportable segments [member]|35110083000|4702378000|2019-03-31
+B|2019|Consumer, Reportable segments [member]|10723153000|1216338000|2019-03-31
+B|2020|Corporate enterprise, Reportable segment [member]|36829000000|4722000000|2020-03-31
+B|2020|Consumer business, Reportable segment [member]|9058000000|1294000000|2020-03-31
+B|2021|Network Infrastructure, Reportable segment [member]|20789000000|809000000|2021-03-31
+B|2021|Corporate Slution, Reportable segment [member]|18577000000|4182000000|2021-03-31
+B|2021|Other|1963000000|825000000|2021-03-31
+B|2022|Network Infrastructure|26604000000|-1021000000|2022-03-31
+B|2022|Corporate Slution|18612000000|7766000000|2022-03-31
+B|2022|Other|24000000|4000000|2022-03-31
+B|2023|Network Infrastructure|26003000000|2655000000|2023-03-31
+B|2023|Corporate Slution, Reportable segment [member]|14671000000|3649000000|2023-03-31
+B|2023|Other|24000000|2000000|2023-03-31
+B|2024|Network Infrastructure|21046000000|4381000000|2024-03-31
+B|2024|Corporate Slution|15427000000|3511000000|2024-03-31
+B|2024|Other|6000000|1000000|2024-03-31
+B|2025|Network Infrastructure|19625000000|4581000000|2025-03-31
+B|2025|Corporate Slution|14997000000|4772000000|2025-03-31
+B|2025|Other|2000000|0|2025-03-31
+B|2026|Network Infrastructure, Reportable segment [member]|16206000000|5732000000|2026-03-31
+B|2026|Corporate Slution|15371000000|3265000000|2026-03-31
+B|2026|Other|1000000|0|2026-03-31

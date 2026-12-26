@@ -1,0 +1,21 @@
+#|2196|株式会社エスクリ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Bridal business, Reportable segment [member]|25815938000|2590484000|2017-03-31
+B|2017|Construction and real estate business, Reportable segment [member]|3101038000|180473000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|560286000|946000|2017-03-31
+B|2018|Bridal business, Reportable segment [member]|27289665000|3125112000|2018-03-31
+B|2018|Construction and real estate business, Reportable segment [member]|4410571000|229338000|2018-03-31
+B|2019|Bridal business, Reportable segment [member]|28671712000|3016855000|2019-03-31
+B|2019|Construction and real estate business, Reportable segment [member]|4631118000|282276000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33302830000|3299132000|2019-03-31
+B|2020|Bridal business, Reportable segment [member]|28115509000|2480866000|2020-03-31
+B|2020|Construction and real estate business, Reportable segment [member]|3314874000|135126000|2020-03-31
+B|2021|Bridal business, Reportable segment [member]|9167539000|-5650008000|2021-03-31
+B|2021|Construction and real estate business, Reportable segment [member]|3774010000|38549000|2021-03-31
+B|2022|Bridal business|18628854000|-178770000|2022-03-31
+B|2022|Construction and real estate business|3613521000|-285973000|2022-03-31
+B|2023|Bridal business|21233196000|1331544000|2023-03-31
+B|2023|Construction and real estate business|2895858000|-282224000|2023-03-31
+B|2024|Bridal business|22152806000|1419493000|2024-03-31
+B|2024|Construction and real estate business, Reportable segment [member]|4486542000|288878000|2024-03-31
+B|2025|Bridal business|20950048000|1165639000|2025-03-31
+B|2025|Construction and real estate business|5229275000|330788000|2025-03-31

@@ -1,0 +1,47 @@
+#|2602|日清オイリオグループ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Oil, meal and processed food business, Reportable segment [member]|222742000000|3186000000|2018-03-31
+B|2018|Processed oil and fat business, Reportable segment [member]|93233000000|4589000000|2018-03-31
+B|2018|Fine chemical business, Reportable segments[member]|18076000000|1388000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3945000000|452000000|2018-03-31
+B|2019|Oil, meal and processed food business, Reportable segment [member]|238496000000|7546000000|2019-03-31
+B|2019|Processed oil and fat business, Reportable segment [member]|82309000000|3988000000|2019-03-31
+B|2019|Fine chemical business, Reportable segments[member]|18699000000|1554000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3554000000|402000000|2019-03-31
+B|2020|Oil, meal and processed food business, Reportable segment [member]|233594000000|8740000000|2020-03-31
+B|2020|Processed oil and fat business, Reportable segment [member]|76972000000|2861000000|2020-03-31
+B|2020|Fine chemical business, Reportable segments[member]|18905000000|1731000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3944000000|382000000|2020-03-31
+B|2021|Oil, meal and processed food business, Reportable segment [member]|236787000000|10467000000|2021-03-31
+B|2021|Processed oil and fat business, Reportable segment [member]|79244000000|1295000000|2021-03-31
+B|2021|Fine chemical business, Reportable segments[member]|17268000000|1183000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3006000000|-24000000|2021-03-31
+B|2022|Oil and fat business, Reportable segment [member]|355026000000|8975000000|2022-03-31
+B|2022|Processed food and material business, Reportable segment [member]|58185000000|1672000000|2022-03-31
+B|2022|Fine chemical business, Reportable segments[member]|17003000000|1336000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2563000000|351000000|2022-03-31
+B|2022|Oil,fat and meal business, Reportable segment [member]|267840000000|4716000000|2022-03-31
+B|2022|Processed oil and fat business, Reportable segment [member]|87186000000|4258000000|2022-03-31
+B|2023|Oil and fat business, Reportable segment [member]|468379000000|14625000000|2023-03-31
+B|2023|Processed food and material business, Reportable segment [member]|65103000000|533000000|2023-03-31
+B|2023|Fine chemical business, Reportable segments[member]|20462000000|1385000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2619000000|462000000|2023-03-31
+B|2023|Oil,fat and meal business, Reportable segment [member]|350356000000|9097000000|2023-03-31
+B|2023|Processed oil and fat business, Reportable segment [member]|118023000000|5528000000|2023-03-31
+B|2024|Oil and fat business|421973000000|18981000000|2024-03-31
+B|2024|Processed food and material business|70129000000|990000000|2024-03-31
+B|2024|Fine chemical business|18884000000|1208000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2553000000|534000000|2024-03-31
+B|2024|Oil,fat and meal business, Reportable segment [member]|317995000000|14478000000|2024-03-31
+B|2024|Processed oil and fat business|103978000000|4503000000|2024-03-31
+B|2025|Oil and fat business|428962000000|13270000000|2025-03-31
+B|2025|Processed food and material business|78708000000|4774000000|2025-03-31
+B|2025|Fine chemical business|20830000000|1771000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2376000000|479000000|2025-03-31
+B|2025|Oil,fat and meal business|299045000000|6968000000|2025-03-31
+B|2025|Processed oil and fat business|129917000000|6302000000|2025-03-31
+B|2026|GlobalOilAndFatAndProcessedOilAndFatBusinessReportableSegmentMember|138848000000|4766000000|2026-03-31
+B|2026|Oil, fat and meal and processed food and materials business|389586000000|11124000000|2026-03-31
+B|2026|Fine chemical business, Reportable segments[member]|15509000000|1559000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10307000000|524000000|2026-03-31
+B|2026|Oil,fat and meal business|311544000000|6706000000|2026-03-31
+B|2026|Processed food and material business|78042000000|4418000000|2026-03-31

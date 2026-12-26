@@ -1,0 +1,25 @@
+#|2315|株式会社ＣＡＩＣＡ ＤＩＧＩＴＡＬ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-10-31 · 8 FYs
+B|2018|Information Service Business, Reportable segment [member]|7289805000|238969000|2018-10-31
+B|2018|Virtual currencies related, Reportable segment [member]|-82306000|-671010000|2018-10-31
+B|2018|Financial Instruments Trading, Reportable segment [member]|432744000|-19241000|2018-10-31
+B|2019|Information Service Business, Reportable segment [member]|6632088000|81396000|2019-10-31
+B|2019|Virtual currencies related, Reportable segment [member]|8821000|-310603000|2019-10-31
+B|2019|Financial Instruments Trading, Reportable segment [member]|457856000|-266782000|2019-10-31
+B|2019|HR Technology business, Reportable segment [member]|501742000|-46831000|2019-10-31
+B|2020|Information Service Business, Reportable segment [member]|4696631000|177799000|2020-10-31
+B|2020|Crypto assets related, Reportable segment [member]|308845000|-125727000|2020-10-31
+B|2020|Financial Instruments Trading, Reportable segment [member]|155456000|-426556000|2020-10-31
+B|2020|HR Technology business, Reportable segment [member]|842389000|-18139000|2020-10-31
+B|2021|IT Services Business, Reportable segment [member]|4821706000|313285000|2021-10-31
+B|2021|Financial service business, Reportable segment [member]|1125117000|-704109000|2021-10-31
+B|2022|IT Services Business|5048190000|775744000|2022-10-31
+B|2022|Financial service business, Reportable segment [member]|1373840000|-1828573000|2022-10-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20544000|20544000|2022-10-31
+B|2023|IT Services Business|5543508000|412027000|2023-10-31
+B|2023|Financial service business|-139699000|-2407737000|2023-10-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5074000|5074000|2023-10-31
+B|2024|IT Services Business, Reportable segment [member]|5569174000|636554000|2024-10-31
+B|2024|Financial service business|36816000|-469018000|2024-10-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|659000|659000|2024-10-31
+B|2025|IT Services Business|5194246000|609858000|2025-10-31
+B|2025|Financial service business|1284000|-117697000|2025-10-31

@@ -1,0 +1,30 @@
+#|2613|株式会社Ｊ－オイルミルズ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Oils and meals business, Reportable segments [member]|166620000000|5939000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16741000000|1414000000|2018-03-31
+B|2019|Oils and meals business, Reportable segment [member]|158456000000|4919000000|2019-03-31
+B|2019|Processed oil and fat business, Reportable segment [member]|12781000000|148000000|2019-03-31
+B|2019|Food and Fine Chemicals business, Reportable segment [member]|14095000000|458000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1445000000|137000000|2019-03-31
+B|2020|Oils and meals business, Reportable segment [member]|150490000000|6060000000|2020-03-31
+B|2020|Processed oil and fat business, Reportable segment [member]|12757000000|-396000000|2020-03-31
+B|2020|Food and Fine Chemicals business, Reportable segment [member]|13656000000|771000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1291000000|225000000|2020-03-31
+B|2021|Oils and meals business, Reportable segment [member]|138899000000|6223000000|2021-03-31
+B|2021|Processed oil and fat business, Reportable segment [member]|12128000000|-443000000|2021-03-31
+B|2021|Food and Fine Chemicals business, Reportable segment [member]|12786000000|754000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1001000000|153000000|2021-03-31
+B|2022|Oil and Fats, Reportable segment [member]|178364000000|325000000|2022-03-31
+B|2022|Speciality Food, Reportable segment [member]|21128000000|-620000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2058000000|273000000|2022-03-31
+B|2023|Oil and Fats, Reportable segment [member]|236513000000|1394000000|2023-03-31
+B|2023|Speciality Food, Reportable segment [member]|22847000000|-815000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1049000000|155000000|2023-03-31
+B|2024|Oil and Fats, Reportable segment [member]|220000000000|6952000000|2024-03-31
+B|2024|Speciality Food, Reportable segment [member]|23279000000|122000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1040000000|168000000|2024-03-31
+B|2025|Oil and Fats, Reportable segment [member]|209231000000|8243000000|2025-03-31
+B|2025|Speciality Food|20566000000|135000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|985000000|192000000|2025-03-31
+B|2026|Oil and Fats|206849000000|3375000000|2026-03-31
+B|2026|Speciality Food, Reportable segment [member]|18991000000|828000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|733000000|200000000|2026-03-31

@@ -1,0 +1,33 @@
+#|2753|株式会社　あみやき亭|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|yakiniku restaurant|24248000000|2530000000|2018-03-31
+B|2018|yakitori restaurant|3702000000|257000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3688000000|285000000|2018-03-31
+B|2019|yakiniku restaurant|24331000000|2324000000|2019-03-31
+B|2019|yakitori restaurant|3682000000|228000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4122000000|254000000|2019-03-31
+B|2020|yakiniku restaurant|24026000000|1574000000|2020-03-31
+B|2020|yakitori restaurant|3633000000|188000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4217000000|166000000|2020-03-31
+B|2021|yakiniku restaurant|17304000000|-1221000000|2021-03-31
+B|2021|yakitori restaurant|2317000000|-403000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2516000000|-695000000|2021-03-31
+B|2022|yakiniku restaurant|17245000000|-2108000000|2022-03-31
+B|2022|yakitori restaurant|1732000000|-628000000|2022-03-31
+B|2022|restaurant|1991000000|-282000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|595000000|-285000000|2022-03-31
+B|2023|yakiniku restaurant|21094000000|422000000|2023-03-31
+B|2023|yakitori restaurant|2562000000|48000000|2023-03-31
+B|2023|restaurant|3741000000|114000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1140000000|-86000000|2023-03-31
+B|2024|yakiniku restaurant|22446000000|1689000000|2024-03-31
+B|2024|yakitori restaurant|3427000000|290000000|2024-03-31
+B|2024|restaurant|5864000000|340000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1529000000|70000000|2024-03-31
+B|2025|yakiniku restaurant|22366000000|1831000000|2025-03-31
+B|2025|yakitori restaurant|3705000000|352000000|2025-03-31
+B|2025|restaurant|7669000000|560000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1591000000|93000000|2025-03-31
+B|2026|yakiniku restaurant|21979000000|1392000000|2026-03-31
+B|2026|yakitori restaurant|3918000000|343000000|2026-03-31
+B|2026|restaurant|9686000000|607000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2127000000|105000000|2026-03-31

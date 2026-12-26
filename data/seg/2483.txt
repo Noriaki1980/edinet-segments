@@ -1,0 +1,46 @@
+#|2483|株式会社翻訳センター|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Translation Business|7593742000|700838000|2018-03-31
+B|2018|Temporary Staffing Business|1127073000|70919000|2018-03-31
+B|2018|Interpretation Business|933918000|44712000|2018-03-31
+B|2018|Language Education Business|197964000|-8880000|2018-03-31
+B|2018|Convention Business|496864000|-10290000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|269337000|10006000|2018-03-31
+B|2019|Translation Business|8506160000|811402000|2019-03-31
+B|2019|Temporary Staffing Business|1192129000|72768000|2019-03-31
+B|2019|Interpretation Business|1039664000|52702000|2019-03-31
+B|2019|Convention Business|677232000|-15052000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|593568000|-17321000|2019-03-31
+B|2020|Translation Business|8112306000|686338000|2020-03-31
+B|2020|Temporary Staffing Business|1200061000|72915000|2020-03-31
+B|2020|Interpretation Business|1022368000|60615000|2020-03-31
+B|2020|Convention Business|782299000|16004000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|433542000|-40665000|2020-03-31
+B|2021|Translation Business|7520068000|496101000|2021-03-31
+B|2021|Temporary Staffing Business|1228589000|105182000|2021-03-31
+B|2021|Interpretation Business|477966000|-69383000|2021-03-31
+B|2021|Language education|104571000|-45023000|2021-03-31
+B|2021|Convention Business|298781000|-57649000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|280901000|-19334000|2021-03-31
+B|2022|Translation Business|7828442000|784045000|2022-03-31
+B|2022|Temporary Staffing Business|1212296000|86332000|2022-03-31
+B|2022|Interpretation Business|655136000|-16094000|2022-03-31
+B|2022|Convention Business|220790000|-16164000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|420660000|-31537000|2022-03-31
+B|2023|Translation Business|8457049000|957154000|2023-03-31
+B|2023|Temporary Staffing Business|1119267000|43610000|2023-03-31
+B|2023|Interpretation Business|854022000|28598000|2023-03-31
+B|2023|Convention Business|152158000|-37629000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|365351000|-68354000|2023-03-31
+B|2024|Translation Business|8458931000|911068000|2024-03-31
+B|2024|Temporary Staffing Business|1174286000|44026000|2024-03-31
+B|2024|Interpretation Business|1095135000|95631000|2024-03-31
+B|2024|Convention Business|233375000|-63519000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|342245000|-89058000|2024-03-31
+B|2025|Translation Business|8507117000|776158000|2025-03-31
+B|2025|Temporary Staffing Business|1175576000|30456000|2025-03-31
+B|2025|Interpretation Business|1187064000|89519000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|340388000|-10114000|2025-03-31
+B|2026|Translation Business|8096428000|545364000|2026-03-31
+B|2026|Temporary Staffing Business|1123622000|36643000|2026-03-31
+B|2026|Interpretation Business|1323331000|113671000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|328074000|10028000|2026-03-31

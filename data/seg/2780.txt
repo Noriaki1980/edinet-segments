@@ -1,0 +1,28 @@
+#|2780|株式会社コメ兵ホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|brand fashion business|40617586000|1476948000|2018-03-31
+B|2018|tire wheel business|4787795000|95115000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|91947000|53580000|2018-03-31
+B|2019|brand fashion business|46375386000|1730276000|2019-03-31
+B|2019|tire wheel business|4507623000|95481000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|77049000|34524000|2019-03-31
+B|2020|brand fashion business|53886858000|424928000|2020-03-31
+B|2020|tire wheel business|3544724000|-128722000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|78744000|1269000|2020-03-31
+B|2021|brand fashion business|46608261000|484182000|2021-03-31
+B|2021|tire wheel business|4046049000|39166000|2021-03-31
+B|2021|real estate leasing business|68929000|45652000|2021-03-31
+B|2022|brand fashion business|66688207000|3254355000|2022-03-31
+B|2022|tire wheel business|4382542000|147382000|2022-03-31
+B|2022|real estate leasing business|77681000|101117000|2022-03-31
+B|2023|brand fashion business|81234191000|4856390000|2023-03-31
+B|2023|tire wheel business|4833036000|245702000|2023-03-31
+B|2023|real estate leasing business|46398000|84929000|2023-03-31
+B|2024|brand fashion business|114339446000|6891127000|2024-03-31
+B|2024|tire wheel business|5073822000|267606000|2024-03-31
+B|2024|real estate leasing business|46640000|86627000|2024-03-31
+B|2025|brand fashion business|153078889000|5717513000|2025-03-31
+B|2025|tire wheel business|5872719000|300504000|2025-03-31
+B|2025|real estate leasing business|43082000|108719000|2025-03-31
+B|2026|brand fashion business|215146041000|8731841000|2026-03-31
+B|2026|tire wheel business|6522896000|323252000|2026-03-31
+B|2026|real estate leasing business|38293000|122723000|2026-03-31

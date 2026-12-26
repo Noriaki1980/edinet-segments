@@ -1,0 +1,9 @@
+#|242A|株式会社リプライオリティ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 4 FYs
+B|2023|Catalog and internet sales support|1982246000|228569000|2023-09-30
+B|2023|Catalog and internet sales|651069000|-15301000|2023-09-30
+B|2024|Catalog and internet sales support|2018682000|305878000|2024-09-30
+B|2024|Catalog and internet sales|684752000|11242000|2024-09-30
+B|2025|Catalog and internet sales support|1947721000|311322000|2025-09-30
+B|2025|Catalog and internet sales|683540000|3668000|2025-09-30
+B|2026|Catalog and internet sales support|1965691000|306365000|2026-09-30
+B|2026|Catalog and internet sales|591367000|-16232000|2026-09-30

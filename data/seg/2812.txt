@@ -1,0 +1,29 @@
+#|2812|焼津水産化学工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2023-03-31 · 7 FYs
+B|2017|Seasoning, Reportable segments[member]|7840760000|828310000|2017-03-31
+B|2017|Functional food, Reportable segments[member]|3070007000|542212000|2017-03-31
+B|2017|Marine products, Reportable segments[member]|2979773000|-30213000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1357640000|61694000|2017-03-31
+B|2018|Seasoning, Reportable segments[member]|7519763000|848017000|2018-03-31
+B|2018|Functional food, Reportable segments[member]|3138007000|648321000|2018-03-31
+B|2018|Marine products, Reportable segments[member]|3855042000|33885000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1297990000|80093000|2018-03-31
+B|2019|Seasoning, Reportable segments[member]|7686956000|844539000|2019-03-31
+B|2019|Functional food, Reportable segments[member]|2933720000|585450000|2019-03-31
+B|2019|Marine products, Reportable segments[member]|4616036000|17059000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1221592000|39950000|2019-03-31
+B|2020|Seasoning, Reportable segments[member]|7453345000|746922000|2020-03-31
+B|2020|Functional food, Reportable segments[member]|2805090000|607918000|2020-03-31
+B|2020|Marine products, Reportable segments[member]|3491524000|39666000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1171301000|28591000|2020-03-31
+B|2021|Seasoning, Reportable segments[member]|6802254000|572756000|2021-03-31
+B|2021|Functional food, Reportable segments[member]|2715284000|683352000|2021-03-31
+B|2021|Marine products, Reportable segments[member]|3741283000|-615000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1053536000|37559000|2021-03-31
+B|2022|Seasoning|6429152000|484730000|2022-03-31
+B|2022|Functional food|2750128000|671878000|2022-03-31
+B|2022|Marine products|1909854000|44635000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1029975000|33565000|2022-03-31
+B|2023|Seasoning|6570651000|423801000|2023-03-31
+B|2023|Functional food|2658207000|467236000|2023-03-31
+B|2023|Marine products|2521391000|38987000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1078850000|24515000|2023-03-31

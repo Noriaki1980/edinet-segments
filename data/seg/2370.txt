@@ -1,0 +1,7 @@
+#|2370|株式会社メディネット|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2018-09-30 · 3 FYs
+B|2016|Contracted Cell Manufacturing Business|1876719000|-374018000|2016-09-30
+B|2016|Cell Medicinal Product Business|32604000|-653280000|2016-09-30
+B|2017|Contracted Cell Manufacturing Business|1702523000|-462801000|2017-09-30
+B|2017|Cell Medicinal Product Business|1481000|-707420000|2017-09-30
+B|2018|Contracted Cell Manufacturing Business|994525000|-571937000|2018-09-30
+B|2018|Cellular and tissue-based product business|3753000|-1579263000|2018-09-30

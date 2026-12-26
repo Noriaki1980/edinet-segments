@@ -1,0 +1,28 @@
+#|2373|株式会社ケア21|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-10-31 · 9 FYs
+B|2017|Home-based care, Reportable segments[member]|8851876000|1363058000|2017-10-31
+B|2017|Facility-based care, Reportable segments[member]|13142576000|332105000|2017-10-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3231437000|216087000|2017-10-31
+B|2018|Home-based care, Reportable segments[member]|9093955000|1238837000|2018-10-31
+B|2018|Facility-based care, Reportable segments[member]|15546098000|40105000|2018-10-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3480501000|408885000|2018-10-31
+B|2019|Home-based care, Reportable segments[member]|9235159000|1204983000|2019-10-31
+B|2019|Facility-based care, Reportable segments[member]|17882884000|646947000|2019-10-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3846477000|603605000|2019-10-31
+B|2020|Home-based care, Reportable segments[member]|11453607000|1473463000|2020-10-31
+B|2020|Facility-based care, Reportable segments[member]|18228409000|852830000|2020-10-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4302290000|503520000|2020-10-31
+B|2021|Home-based care, Reportable segments[member]|12339264000|1965506000|2021-10-31
+B|2021|Facility-based care, Reportable segments[member]|18741823000|953206000|2021-10-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5279914000|796677000|2021-10-31
+B|2022|Home-based care|13496451000|2457308000|2022-10-31
+B|2022|Facility-based care|19303745000|724335000|2022-10-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5597931000|879878000|2022-10-31
+B|2023|Home-based care|14243794000|2429964000|2023-10-31
+B|2023|Facility-based care|20852763000|127742000|2023-10-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6002428000|940349000|2023-10-31
+B|2024|Home-based care|14876628000|2628520000|2024-10-31
+B|2024|Facility-based care|23645672000|373319000|2024-10-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6874466000|836516000|2024-10-31
+B|2025|Home-based care|15037688000|3126305000|2025-10-31
+B|2025|Facility-based care|25585582000|1651792000|2025-10-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7534891000|758550000|2025-10-31

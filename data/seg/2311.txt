@@ -1,0 +1,30 @@
+#|2311|株式会社エプコ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Design consulting, Reportable segments[member]|2323689000|718822000|2017-12-31
+B|2017|Customer support, Reportable segments[member]|885661000|246453000|2017-12-31
+B|2017|Smart energy, Reportable segments [member]|229056000|-119644000|2017-12-31
+B|2018|Design consulting, Reportable segments[member]|2457912000|730235000|2018-12-31
+B|2018|Customer support, Reportable segments[member]|1114324000|264430000|2018-12-31
+B|2018|Smart energy, Reportable segments [member]|327088000|-66653000|2018-12-31
+B|2019|Design Service, Reportable segment [member]|2526224000|633831000|2019-12-31
+B|2019|Customer support, Reportable segments[member]|1183267000|275231000|2019-12-31
+B|2019|Smart energy, Reportable segments [member]|441175000|-8640000|2019-12-31
+B|2020|D-TECH, Reportable segment [member]|2228173000|463148000|2020-12-31
+B|2020|H-M, Reportable segment [member]|1228220000|327723000|2020-12-31
+B|2020|E-Saving, Reportable segment [member]|529101000|13534000|2020-12-31
+B|2020|System development, Reportable segment [member]|395112000|-26745000|2020-12-31
+B|2021|D-TECH, Reportable segment [member]|2249780000|498962000|2021-12-31
+B|2021|H-M, Reportable segment [member]|1345551000|288073000|2021-12-31
+B|2021|E-Saving, Reportable segment [member]|792270000|25957000|2021-12-31
+B|2021|System development, Reportable segment [member]|308685000|-37638000|2021-12-31
+B|2022|Design Service, Reportable segment [member]|2106565000|172327000|2022-12-31
+B|2022|Maintenance service, Reportable segment [member]|1758414000|245300000|2022-12-31
+B|2022|Saving energy service, Reportable segment [member]|953272000|38355000|2022-12-31
+B|2023|RenewableEnergyService, Reportable segment [member]|1117363000|315376000|2023-12-31
+B|2023|Maintenance service, Reportable segment [member]|1941571000|250835000|2023-12-31
+B|2023|Design Service, Reportable segment [member]|2000829000|275571000|2023-12-31
+B|2024|RenewableEnergyService|1379986000|185708000|2024-12-31
+B|2024|Maintenance service|2010326000|311509000|2024-12-31
+B|2024|Design Service|2216703000|360093000|2024-12-31
+B|2025|RenewableEnergyService, Reportable segment [member]|2103924000|258009000|2025-12-31
+B|2025|Maintenance service|1933801000|291415000|2025-12-31
+B|2025|Design Service|2214344000|345436000|2025-12-31

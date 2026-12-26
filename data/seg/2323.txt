@@ -1,0 +1,39 @@
+#|2323|株式会社ｆｏｎｆｕｎ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 8 FYs
+B|2017|Remote mail business|323296000|115885000|2017-03-31
+B|2017|SMS business|49911000|-9126000|2017-03-31
+B|2017|date entry business|120071000|3818000|2017-03-31
+B|2017|software development business|47897000|-2402000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50846000|883000|2017-03-31
+B|2018|Remote mail business|289339000|111245000|2018-03-31
+B|2018|SMS business|79360000|7123000|2018-03-31
+B|2018|date entry business|95564000|-388000|2018-03-31
+B|2018|software development business|77997000|6402000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16981000|856000|2018-03-31
+B|2019|Remote mail business, Reportable segments [member]|253652000|116560000|2019-03-31
+B|2019|SMS business, Reportable segments [member]|130840000|25631000|2019-03-31
+B|2019|Software development business, Reportable segment [member]|94912000|10084000|2019-03-31
+B|2019|Media business, Reportable segment [member]|45363000|11677000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13416000|-7000|2019-03-31
+B|2020|Remote mail business, Reportable segments [member]|220221000|91932000|2020-03-31
+B|2020|SMS business, Reportable segments [member]|163603000|59155000|2020-03-31
+B|2020|Software development business, Reportable segment [member]|26913000|1686000|2020-03-31
+B|2020|Media business, Reportable segment [member]|74893000|20148000|2020-03-31
+B|2020|Voice mail business, Reportable segment [member]|29364000|8129000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30414000|5842000|2020-03-31
+B|2021|Remote mail business, Reportable segments [member]|219629000|67818000|2021-03-31
+B|2021|SMS business, Reportable segments [member]|172398000|74705000|2021-03-31
+B|2021|Media business, Reportable segment [member]|61734000|22065000|2021-03-31
+B|2021|Voice mail business, Reportable segment [member]|89493000|24673000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49054000|6909000|2021-03-31
+B|2022|Remote mail business|186010000|80090000|2022-03-31
+B|2022|SMS business|211027000|68625000|2022-03-31
+B|2022|Media business|8972000|-5400000|2022-03-31
+B|2022|Voice mail business|86932000|25091000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|63377000|9899000|2022-03-31
+B|2023|Remote mail business, Reportable segments [member]|171838000|71799000|2023-03-31
+B|2023|SMS business|295767000|99327000|2023-03-31
+B|2023|Media business|64135000|33807000|2023-03-31
+B|2023|Voice mail business|79191000|20472000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27766000|-623000|2023-03-31
+B|2026|Cloud Solution Business|956495000|342830000|2026-03-31
+B|2026|DX Solution Business|1154709000|112307000|2026-03-31

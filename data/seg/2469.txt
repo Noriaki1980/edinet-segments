@@ -1,0 +1,38 @@
+#|2469|ヒビノ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Import and sales of audio equipment and system|16914369000|900209000|2018-03-31
+B|2018|Development, manufacture and sales of visual equipment and system|1420535000|65320000|2018-03-31
+B|2018|Rental and operation of audio and visual equipment and system|10876838000|1163878000|2018-03-31
+B|2018|Other business|520691000|27517000|2018-03-31
+B|2019|Import and sales of audio equipment and system|19808646000|1141687000|2019-03-31
+B|2019|Development, manufacture and sales of visual equipment and system|1963826000|115214000|2019-03-31
+B|2019|Rental and operation of audio and visual equipment and system|11642672000|1319008000|2019-03-31
+B|2019|Other business|494911000|25087000|2019-03-31
+B|2020|Audio equipment sales and installation|16229793000|342387000|2020-03-31
+B|2020|Architectural acoustics design and construction|8871307000|909414000|2020-03-31
+B|2020|Development, manufacture and sales of visual equipment and system|2012651000|231626000|2020-03-31
+B|2020|Concert and event production services|13180787000|1052063000|2020-03-31
+B|2020|Other business|531282000|40044000|2020-03-31
+B|2021|Audio equipment sales and installation|15303225000|-46175000|2021-03-31
+B|2021|Architectural acoustics design and construction|8203223000|463934000|2021-03-31
+B|2021|Development, manufacture and sales of visual equipment and system|1748651000|214577000|2021-03-31
+B|2021|Concert and event production services|4969940000|-3622258000|2021-03-31
+B|2021|Other business|298437000|-7052000|2021-03-31
+B|2022|Audio equipment sales and installation|16051170000|54802000|2022-03-31
+B|2022|Architectural acoustics design and construction|9669367000|648770000|2022-03-31
+B|2022|Development, manufacture and sales of visual equipment and system|1551430000|77940000|2022-03-31
+B|2022|Concert and event production services|14844522000|1766686000|2022-03-31
+B|2022|Other business|309790000|1543000|2022-03-31
+B|2023|sales and installation|20124497000|449923000|2023-03-31
+B|2023|Architectural acoustics design and construction|7963020000|466032000|2023-03-31
+B|2023|Concert and event production services|13835058000|1435373000|2023-03-31
+B|2024|sales and installation|25123745000|1194134000|2024-03-31
+B|2024|Architectural acoustics design and construction|9267674000|657840000|2024-03-31
+B|2024|Concert and event production services|16099628000|2358418000|2024-03-31
+B|2025|sales and installation|30510000000|2114000000|2025-03-31
+B|2025|Architectural acoustics design and construction|10597000000|1030000000|2025-03-31
+B|2025|Concert and event production services|17467000000|2468000000|2025-03-31
+B|2025|Other|898000000|-18000000|2025-03-31
+B|2026|sales and installation|32690000000|1098000000|2026-03-31
+B|2026|Architectural acoustics design and construction|11628000000|1026000000|2026-03-31
+B|2026|Concert and event production services|21342000000|4231000000|2026-03-31
+B|2026|Other|1942000000|59000000|2026-03-31

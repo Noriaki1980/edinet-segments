@@ -1,0 +1,9 @@
+#|2217|モロゾフ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-01-31 · 4 FYs
+B|2023|Confectionery Division|30875974000|3548276000|2023-01-31
+B|2023|Cafe and restaurant management Division|1629859000|9393000|2023-01-31
+B|2024|Confectionery Division|33057407000|3745719000|2024-01-31
+B|2024|Cafe and restaurant management Division|1876440000|-19669000|2024-01-31
+B|2025|Confectionery Division|34039794000|3398482000|2025-01-31
+B|2025|Cafe and restaurant management Division|1977940000|-25041000|2025-01-31
+B|2026|Confectionery Division|34199885000|2628699000|2026-01-31
+B|2026|Cafe and restaurant management Division|2073486000|22589000|2026-01-31

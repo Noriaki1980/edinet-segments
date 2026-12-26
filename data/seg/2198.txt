@@ -1,0 +1,10 @@
+#|2198|アイ・ケイ・ケイホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-10-31 · 2 FYs
+B|2024|Wedding business|21902329000|2267108000|2024-10-31
+B|2024|Nursing care business|634435000|-224000|2024-10-31
+B|2024|Food Business|47249000|68672000|2024-10-31
+B|2024|Photo Business|672358000|164012000|2024-10-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7166000|-3938000|2024-10-31
+B|2025|Wedding business|20771399000|1654183000|2025-10-31
+B|2025|Nursing care business|663952000|4030000|2025-10-31
+B|2025|Food Business|115774000|-40178000|2025-10-31
+B|2025|Photo Business|904096000|196331000|2025-10-31

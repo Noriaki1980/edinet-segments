@@ -1,0 +1,46 @@
+#|2796|ファーマライズホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Dispensing pharmacy, Reportable segments[member]|43202000000|1529000000|2018-05-31
+B|2018|Cosmetic,drug and convenience store, Reportable segments [member]|9490000000|-235000000|2018-05-31
+B|2018|Custody of medical documents, Reportable segments[member]|760000000|151000000|2018-05-31
+B|2018|Medical mall, Reportable segments [member]|511000000|112000000|2018-05-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|596000000|5000000|2018-05-31
+B|2019|Dispensing pharmacy, Reportable segments[member]|40613000000|945000000|2019-05-31
+B|2019|Cosmetic,drug and convenience store, Reportable segments [member]|9244000000|-153000000|2019-05-31
+B|2019|Custody of medical documents, Reportable segments[member]|702000000|94000000|2019-05-31
+B|2019|Medical mall, Reportable segments [member]|511000000|89000000|2019-05-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|656000000|11000000|2019-05-31
+B|2020|Dispensing pharmacy, Reportable segments[member]|40417000000|1323000000|2020-05-31
+B|2020|Cosmetic,drug and convenience store, Reportable segments [member]|8816000000|-136000000|2020-05-31
+B|2020|Custody of medical documents, Reportable segments[member]|667000000|72000000|2020-05-31
+B|2020|Medical mall, Reportable segments [member]|505000000|73000000|2020-05-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|623000000|-6000000|2020-05-31
+B|2021|Dispensing pharmacy, Reportable segments[member]|42530000000|1444000000|2021-05-31
+B|2021|Cosmetic,drug and convenience store, Reportable segments [member]|7963000000|-42000000|2021-05-31
+B|2021|Custody of medical documents, Reportable segments[member]|622000000|64000000|2021-05-31
+B|2021|Medical mall, Reportable segments [member]|491000000|60000000|2021-05-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|716000000|40000000|2021-05-31
+B|2022|Dispensing pharmacy, Reportable segments[member]|42038000000|1745000000|2022-05-31
+B|2022|Cosmetic,drug and convenience store, Reportable segments [member]|7602000000|-146000000|2022-05-31
+B|2022|Custody of medical documents, Reportable segments[member]|699000000|107000000|2022-05-31
+B|2022|Medical mall, Reportable segments [member]|503000000|67000000|2022-05-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|764000000|41000000|2022-05-31
+B|2023|Dispensing pharmacy, Reportable segments[member]|42327000000|1685000000|2023-05-31
+B|2023|Cosmetic,drug and convenience store, Reportable segments [member]|7771000000|-199000000|2023-05-31
+B|2023|Custody of medical documents, Reportable segments[member]|646000000|81000000|2023-05-31
+B|2023|Medical mall, Reportable segments [member]|505000000|90000000|2023-05-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|779000000|36000000|2023-05-31
+B|2024|Dispensing pharmacy, Reportable segments[member]|44178000000|1096000000|2024-05-31
+B|2024|Cosmetic,drug and convenience store|8283000000|-50000000|2024-05-31
+B|2024|Custody of medical documents|664000000|91000000|2024-05-31
+B|2024|Medical mall|506000000|113000000|2024-05-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|834000000|-5000000|2024-05-31
+B|2025|Dispensing pharmacy|52625000000|578000000|2025-05-31
+B|2025|Cosmetic,drug and convenience store|8696000000|-44000000|2025-05-31
+B|2025|Custody of medical documents, Reportable segments[member]|609000000|51000000|2025-05-31
+B|2025|Medical mall, Reportable segments [member]|511000000|103000000|2025-05-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1064000000|-52000000|2025-05-31
+B|2026|Dispensing pharmacy|59331000000|1386000000|2026-05-31
+B|2026|Cosmetic,drug and convenience store|8042000000|-83000000|2026-05-31
+B|2026|Custody of medical documents|647000000|100000000|2026-05-31
+B|2026|Medical mall|505000000|87000000|2026-05-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|986000000|-113000000|2026-05-31

@@ -1,0 +1,28 @@
+#|2689|オルバヘルスケアホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Medical equipment, Reportable segments[member]|89407268000|1264999000|2018-06-30
+B|2018|SPD, Reportable segments[member]|16223623000|59758000|2018-06-30
+B|2018|Care nursing goods, Reportable segments[member]|2032662000|114507000|2018-06-30
+B|2019|Medical equipment, Reportable segments[member]|88902837000|1366593000|2019-06-30
+B|2019|SPD, Reportable segments[member]|16429773000|77223000|2019-06-30
+B|2019|Care nursing goods, Reportable segments[member]|2095821000|92776000|2019-06-30
+B|2020|Medical equipment, Reportable segments[member]|87895374000|1253517000|2020-06-30
+B|2020|SPD, Reportable segments[member]|17818964000|86279000|2020-06-30
+B|2020|Care nursing goods, Reportable segments[member]|2182454000|119423000|2020-06-30
+B|2021|Medical equipment, Reportable segments[member]|91497163000|1412113000|2021-06-30
+B|2021|SPD, Reportable segments[member]|19163798000|133578000|2021-06-30
+B|2021|Care nursing goods, Reportable segments[member]|2315233000|145303000|2021-06-30
+B|2022|Medical equipment, Reportable segments[member]|101009898000|1888745000|2022-06-30
+B|2022|SPD, Reportable segments[member]|4578404000|170775000|2022-06-30
+B|2022|Care nursing goods, Reportable segments[member]|2371122000|171428000|2022-06-30
+B|2023|Medical equipment|102801161000|1897141000|2023-06-30
+B|2023|SPD|5148216000|171545000|2023-06-30
+B|2023|Care nursing goods|2523262000|201140000|2023-06-30
+B|2024|Medical equipment|110837572000|2037581000|2024-06-30
+B|2024|SPD|5089377000|104508000|2024-06-30
+B|2024|Care nursing goods|2637975000|209024000|2024-06-30
+B|2025|Medical equipment|114336640000|1774169000|2025-06-30
+B|2025|SPD|5588730000|113906000|2025-06-30
+B|2025|Care nursing goods|2777092000|205178000|2025-06-30
+B|2026|Medical equipment|117720937000|1466434000|2026-06-30
+B|2026|SPD|5964183000|119575000|2026-06-30
+B|2026|Care nursing goods|2910498000|245400000|2026-06-30

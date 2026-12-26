@@ -1,0 +1,28 @@
+#|2818|株式会社ピエトロ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Food Business|6908739000|2027003000|2018-03-31
+B|2018|Restaurant business|2543027000|-72800000|2018-03-31
+B|2018|Other business(rental of headquarters building)|166233000|92413000|2018-03-31
+B|2019|Food Business|6934480000|1886354000|2019-03-31
+B|2019|Restaurant business|2584782000|32111000|2019-03-31
+B|2019|Other business(rental of headquarters building)|164414000|90035000|2019-03-31
+B|2020|Food Business|6947152000|1837079000|2020-03-31
+B|2020|Restaurant business|2431861000|-28405000|2020-03-31
+B|2020|Other business(rental of headquarters building)|169258000|89598000|2020-03-31
+B|2021|Food Business|8076024000|2323222000|2021-03-31
+B|2021|Restaurant business|1626056000|-329253000|2021-03-31
+B|2021|Other business(rental of headquarters building)|167634000|89817000|2021-03-31
+B|2022|Food Business|6395483000|1920794000|2022-03-31
+B|2022|Restaurant business|1984529000|-217063000|2022-03-31
+B|2022|Other business(rental of headquarters building)|160462000|77447000|2022-03-31
+B|2023|Food Business|5874728000|1533492000|2023-03-31
+B|2023|Restaurant business|3076943000|-119238000|2023-03-31
+B|2023|Other business(rental of headquarters building)|156597000|66423000|2023-03-31
+B|2024|Food Business|6069974000|1656186000|2024-03-31
+B|2024|Restaurant business|3859511000|24921000|2024-03-31
+B|2024|Other business(rental of headquarters building)|167000000|80201000|2024-03-31
+B|2025|Food Business|6674089000|1561528000|2025-03-31
+B|2025|Restaurant business|4295864000|100089000|2025-03-31
+B|2025|Other business(rental of headquarters building)|165073000|69963000|2025-03-31
+B|2026|Food Business|7094571000|1536750000|2026-03-31
+B|2026|Restaurant business|4871675000|147857000|2026-03-31
+B|2026|Other business(rental of headquarters building)|179876000|72792000|2026-03-31

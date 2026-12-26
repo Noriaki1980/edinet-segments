@@ -1,0 +1,13 @@
+#|286A|株式会社ユカリア|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 3 FYs
+B|2023|Comprehensive medical management support business|5404197000|2010525000|2023-12-31
+B|2023|Elderly care related business, Reportable segment [member]|6653231000|625598000|2023-12-31
+B|2023|Specially-controlled medical device business|5961475000|377016000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36020000|-215418000|2023-12-31
+B|2024|Comprehensive medical management support business|6364031000|2803780000|2024-12-31
+B|2024|Elderly care related business, Reportable segment [member]|6867065000|308814000|2024-12-31
+B|2024|Specially-controlled medical device business|6539394000|484853000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|63405000|-139748000|2024-12-31
+B|2025|Comprehensive medical management support business|7728235000|2448645000|2025-12-31
+B|2025|Elderly care related business|8894022000|529822000|2025-12-31
+B|2025|Specially-controlled medical device business|7456078000|524522000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|656431000|239195000|2025-12-31

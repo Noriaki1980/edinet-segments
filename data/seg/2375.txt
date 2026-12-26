@@ -1,0 +1,28 @@
+#|2375|ギグワークス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-10-31 · 9 FYs
+B|2017|BPO, Reportable segments[member]|11957667000|939155000|2017-10-31
+B|2017|CoWorkingSpace, Reportable segment [member]|1496673000|57884000|2017-10-31
+B|2018|BPO, Reportable segments[member]|14475257000|1326807000|2018-10-31
+B|2018|CoWorkingSpace, Reportable segment [member]|1577196000|-57112000|2018-10-31
+B|2019|BPO, Reportable segments[member]|15633525000|1576203000|2019-10-31
+B|2019|CoWorkingSpace, Reportable segment [member]|1951348000|43711000|2019-10-31
+B|2020|OnDemand Economy, Reportable segment [member]|17235675000|1923342000|2020-10-31
+B|2020|Sharing Economy, Reportable segment [member]|2535282000|69408000|2020-10-31
+B|2021|OnDemand Economy, Reportable segment [member]|18459020000|2293598000|2021-10-31
+B|2021|Sharing Economy, Reportable segment [member]|2710021000|-221967000|2021-10-31
+B|2022|OnDemand Economy, Reportable segment [member]|14987262000|1174076000|2022-10-31
+B|2022|System solution, Reportable segment [member]|4205238000|556466000|2022-10-31
+B|2022|Sharing Economy, Reportable segment [member]|3740468000|-122822000|2022-10-31
+B|2023|OnDemand Economy, Reportable segment [member]|11166616000|712585000|2023-10-31
+B|2023|Digital marketing, Reportable segment [member]|6365741000|-112778000|2023-10-31
+B|2023|System solution, Reportable segment [member]|4688486000|701085000|2023-10-31
+B|2023|Sharing Economy, Reportable segment [member]|4211639000|16047000|2023-10-31
+B|2024|OnDemand Economy|10491475000|271088000|2024-10-31
+B|2024|Digital marketing|5327111000|-284621000|2024-10-31
+B|2024|System solution|4612049000|657956000|2024-10-31
+B|2024|Sharing Economy|4938378000|516607000|2024-10-31
+B|2025|OnDemand Economy|10328462000|683135000|2025-10-31
+B|2025|Web3 segment|159707000|-581066000|2025-10-31
+B|2025|Digital marketing|1290736000|-163556000|2025-10-31
+B|2025|System solution|4776312000|790328000|2025-10-31
+B|2025|Sharing Economy|5702350000|716746000|2025-10-31
+B|2025|Adjustments|4300000|-1430570000|2025-10-31

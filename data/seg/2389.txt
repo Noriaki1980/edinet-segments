@@ -1,0 +1,27 @@
+#|2389|株式会社デジタルホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-12-31 · 9 FYs
+B|2016|Marketing Business|68288625000|2667359000|2016-12-31
+B|2016|Investment and Value Creation Business|52839000|-179220000|2016-12-31
+B|2016|Overseas Business|1437741000|-96470000|2016-12-31
+B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36384000|118170000|2016-12-31
+B|2017|Marketing Business|79434303000|3487014000|2017-12-31
+B|2017|Investment and Value Creation Business|174143000|-766749000|2017-12-31
+B|2017|Overseas Business|2984749000|-25167000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8988000|271066000|2017-12-31
+B|2018|Marketing Business|82012318000|4058148000|2018-12-31
+B|2018|Synergy Investments Business|5204630000|-466849000|2018-12-31
+B|2019|Marketing Business|83339000000|3028000000|2019-12-31
+B|2019|Synergy Investments Business|6614000000|1916000000|2019-12-31
+B|2020|Marketing Business|82724000000|2507000000|2020-12-31
+B|2020|Synergy Investments Business|6043000000|3080000000|2020-12-31
+B|2021|Digital Shift Business|8615000000|-741000000|2021-12-31
+B|2021|Advertising Business|75715000000|3222000000|2021-12-31
+B|2021|Financial Investment Business|14183000000|11059000000|2021-12-31
+B|2022|Digital Shift Business|4987000000|-603000000|2022-12-31
+B|2022|Advertising Business|9344000000|2658000000|2022-12-31
+B|2022|Financial Investment Business|2593000000|763000000|2022-12-31
+B|2023|Digital Shift Business|4482000000|-819000000|2023-12-31
+B|2023|Advertising Business|8253000000|2157000000|2023-12-31
+B|2023|Financial Investment Business|3529000000|1945000000|2023-12-31
+B|2024|Marketing Business|11950000000|2194000000|2024-12-31
+B|2024|Financial Services Business|479000000|-356000000|2024-12-31
+B|2024|Investment Business|3725000000|1186000000|2024-12-31

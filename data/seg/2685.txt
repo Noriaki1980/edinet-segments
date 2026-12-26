@@ -1,0 +1,11 @@
+#|2685|株式会社アンドエスティHD|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 5 FYs
+B|2023|Apparel and Miscellaneous goods Related|232925000000|12289000000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9626000000|-263000000|2023-02-28
+B|2024|Apparel and Miscellaneous goods Related|262844000000|18558000000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12751000000|-139000000|2024-02-28
+B|2024|Apparel and Miscellaneous goods Related|262844000000|18558000000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12751000000|-139000000|2024-02-29
+B|2025|Apparel and Miscellaneous goods Related|278574000000|16682000000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14535000000|-717000000|2025-02-28
+B|2026|Apparel and Miscellaneous goods Related|289661000000|17301000000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14690000000|-474000000|2026-02-28

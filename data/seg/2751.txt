@@ -1,0 +1,28 @@
+#|2751|株式会社テンポスホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-04-30 · 9 FYs
+B|2018|Retail, Reportable segments [member]|14485000000|1089000000|2018-04-30
+B|2018|Information Service Business, Reportable segments [member]|4649000000|361000000|2018-04-30
+B|2018|Food and beverage, Reportable segments[member]|9948000000|764000000|2018-04-30
+B|2019|Retail, Reportable segments [member]|14244000000|1236000000|2019-04-30
+B|2019|Food and beverage, Reportable segments[member]|9941000000|579000000|2019-04-30
+B|2019|Information Service Business, Reportable segments [member]|5947000000|259000000|2019-04-30
+B|2020|Retail, Reportable segments [member]|14290000000|1271000000|2020-04-30
+B|2020|Information Service Business, Reportable segments [member]|5752000000|349000000|2020-04-30
+B|2020|Food and beverage, Reportable segments[member]|9153000000|206000000|2020-04-30
+B|2021|Retail, Reportable segments [member]|17759000000|1854000000|2021-04-30
+B|2021|Information Service Business, Reportable segments [member]|2736000000|-69000000|2021-04-30
+B|2021|Food and beverage, Reportable segments[member]|6517000000|-723000000|2021-04-30
+B|2022|Retail, Reportable segments [member]|20627000000|2373000000|2022-04-30
+B|2022|Information Service Business, Reportable segments [member]|3209000000|132000000|2022-04-30
+B|2022|Food and beverage, Reportable segments[member]|5172000000|-541000000|2022-04-30
+B|2023|Retail, Reportable segments [member]|21312000000|2079000000|2023-04-30
+B|2023|Information Service Business, Reportable segments [member]|3811000000|263000000|2023-04-30
+B|2023|Food and beverage, Reportable segments[member]|6160000000|-22000000|2023-04-30
+B|2024|Retail|24020000000|2505000000|2024-04-30
+B|2024|Information Service Business, Reportable segments [member]|3591000000|208000000|2024-04-30
+B|2024|Food and beverage|9462000000|231000000|2024-04-30
+B|2025|Retail|27159000000|2275000000|2025-04-30
+B|2025|Information Service Business|3861000000|144000000|2025-04-30
+B|2025|Food and beverage|16033000000|347000000|2025-04-30
+B|2026|Retail|28190000000|2334000000|2026-04-30
+B|2026|Information Service Business|3355000000|-101000000|2026-04-30
+B|2026|Food and beverage|21862000000|789000000|2026-04-30

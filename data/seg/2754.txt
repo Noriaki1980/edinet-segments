@@ -1,0 +1,20 @@
+#|2754|株式会社東葛ホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Newcar Sales|5795317000|425755000|2017-03-31
+B|2017|Usedcar Sales|1317872000|131511000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|106778000|23357000|2017-03-31
+B|2018|Newcar Sales|6414484000|475775000|2018-03-31
+B|2018|Usedcar Sales|1253017000|130179000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|100464000|21227000|2018-03-31
+B|2019|Newcar Sales|6508626000|432107000|2019-03-31
+B|2019|Usedcar Sales|1173350000|102863000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|105233000|32565000|2019-03-31
+B|2020|car Sales|7157844000|512123000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|105972000|34825000|2020-03-31
+B|2021|car Sales|6979531000|531602000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|100420000|23839000|2021-03-31
+B|2022|car Sales|7286224000|533432000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|93616000|30689000|2022-03-31
+B|2023|car Sales|7172196000|560202000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|92761000|35062000|2023-03-31
+B|2024|car Sales|8453840000|675506000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|85511000|50993000|2024-03-31

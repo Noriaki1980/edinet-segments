@@ -1,0 +1,19 @@
+#|2449|株式会社プラップジャパン|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-08-31 · 8 FYs
+B|2019|Public relations business, Reportable segments [member]|6113125000|693451000|2019-08-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2239000|-4325000|2019-08-31
+B|2020|Public relations business, Reportable segments [member]|4752321000|246365000|2020-08-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7191000|-4896000|2020-08-31
+B|2021|Communication service business, Reportable segment [member]|5092139000|433651000|2021-08-31
+B|2021|Digital solution business, Reportable segment [member]|3119761000|7174000|2021-08-31
+B|2022|Communication service business, Reportable segment [member]|5392124000|424391000|2022-08-31
+B|2022|Digital solution business, Reportable segment [member]|882107000|89171000|2022-08-31
+B|2023|Communication service business, Reportable segment [member]|5720647000|737222000|2023-08-31
+B|2023|Digital solution business, Reportable segment [member]|915193000|70833000|2023-08-31
+B|2024|Communication service business|5910400000|676791000|2024-08-31
+B|2024|Digital solution business, Reportable segment [member]|974724000|-29352000|2024-08-31
+B|2025|Communication service business|4696724000|633541000|2025-08-31
+B|2025|Digital solution business|783255000|-39554000|2025-08-31
+B|2025|Overseas business|1908154000|100978000|2025-08-31
+B|2026|Communication service business|5098430000|681936000|2026-08-31
+B|2026|Digital solution business|788171000|102000|2026-08-31
+B|2026|Overseas business|1873914000|35973000|2026-08-31

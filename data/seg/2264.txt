@@ -1,0 +1,19 @@
+#|2264|森永乳業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Food, Reportable segments [member]|571064000000|29315000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21023000000|2719000000|2018-03-31
+B|2019|Food, Reportable segments [member]|563588000000|30486000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19994000000|2675000000|2019-03-31
+B|2020|Food, Reportable segments [member]|569387000000|32734000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21504000000|3309000000|2020-03-31
+B|2021|Food, Reportable segments [member]|559379000000|36086000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24170000000|3085000000|2021-03-31
+B|2022|Food, Reportable segments [member]|478662000000|38262000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24692000000|2782000000|2022-03-31
+B|2023|Food, Reportable segments [member]|502083000000|33415000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23520000000|2129000000|2023-03-31
+B|2024|Food, Reportable segments [member]|520715000000|38119000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26343000000|1980000000|2024-03-31
+B|2025|Food|537473000000|39811000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23700000000|2895000000|2025-03-31
+B|2026|Food|547418000000|45807000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24039000000|3582000000|2026-03-31

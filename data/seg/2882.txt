@@ -1,0 +1,19 @@
+#|2882|株式会社イートアンドホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Grocery busines, Reportable segment [member]|16297174000|961948000|2020-02-28
+B|2020|Restaurant business,Reportable segments [member]|14064702000|196381000|2020-02-28
+B|2020|Grocery busines, Reportable segment [member]|16297174000|961948000|2020-03-31
+B|2020|Restaurant business,Reportable segments [member]|14064702000|196381000|2020-03-31
+B|2021|Grocery busines, Reportable segment [member]|15667948000|970349000|2021-02-28
+B|2021|Restaurant business,Reportable segments [member]|10296371000|-501162000|2021-02-28
+B|2022|Grocery busines, Reportable segment [member]|18789000000|1153000000|2022-02-28
+B|2022|Restaurant business|12091000000|11000000|2022-02-28
+B|2023|Grocery busines|20053000000|1246000000|2023-02-28
+B|2023|Restaurant business|12979000000|61000000|2023-02-28
+B|2024|Grocery busines|21433000000|1275000000|2024-02-28
+B|2024|Restaurant business|14488000000|280000000|2024-02-28
+B|2024|Grocery busines, Reportable segment [member]|21433000000|1275000000|2024-02-29
+B|2024|Restaurant business,Reportable segments [member]|14488000000|280000000|2024-02-29
+B|2025|Grocery busines|21452000000|1126000000|2025-02-28
+B|2025|Restaurant business|15882000000|510000000|2025-02-28
+B|2026|Grocery busines|23197000000|1288000000|2026-02-28
+B|2026|Restaurant business|17259000000|423000000|2026-02-28

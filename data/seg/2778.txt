@@ -1,0 +1,19 @@
+#|2778|パレモ・ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2023-02-20 · 6 FYs
+B|2018|Store retail business, Reportable segments [member]|22481089000|678592000|2018-02-20
+B|2018|FC business, Reportable segments [member]|643618000|44468000|2018-02-20
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|137611000|18254000|2018-02-20
+B|2019|Store retail business, Reportable segments [member]|22512217000|636313000|2019-02-20
+B|2019|FC business, Reportable segments [member]|564431000|51746000|2019-02-20
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|191905000|12368000|2019-02-20
+B|2020|Store retail business, Reportable segments [member]|23098896000|472393000|2020-02-20
+B|2020|FC business, Reportable segments [member]|492597000|36315000|2020-02-20
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|492792000|-3852000|2020-02-20
+B|2021|Store retail business, Reportable segments [member]|17380346000|-1330459000|2021-02-20
+B|2021|FC business, Reportable segments [member]|312973000|-18384000|2021-02-20
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|564040000|22922000|2021-02-20
+B|2022|Store retail business|16844352000|-745550000|2022-02-20
+B|2022|FC business|368475000|22478000|2022-02-20
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|694361000|13490000|2022-02-20
+B|2023|Store retail business|16476810000|492704000|2023-02-20
+B|2023|FC business|331189000|16651000|2023-02-20
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|705598000|17661000|2023-02-20

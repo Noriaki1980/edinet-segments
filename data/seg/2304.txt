@@ -1,0 +1,37 @@
+#|2304|株式会社ＣＳＳホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Steward|6757820000|216734000|2018-09-30
+B|2018|Food service|5196312000|-38509000|2018-09-30
+B|2018|Space produce|5337449000|127986000|2018-09-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34562000|13243000|2018-09-30
+B|2019|Steward|7191524000|284282000|2019-09-30
+B|2019|Food service|5079051000|-24591000|2019-09-30
+B|2019|Space produce|6134601000|252818000|2019-09-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40573000|27477000|2019-09-30
+B|2020|Steward|4962531000|-1001639000|2020-09-30
+B|2020|Food service|2180655000|-130580000|2020-09-30
+B|2020|Space produce|4773912000|50471000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45568000|28521000|2020-09-30
+B|2021|Steward|3354859000|-502529000|2021-09-30
+B|2021|Food service|1827565000|-127502000|2021-09-30
+B|2021|Space produce|4187745000|58641000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|42057000|498000|2021-09-30
+B|2022|Steward|4696664000|32213000|2022-09-30
+B|2022|Food service|2194146000|-39207000|2022-09-30
+B|2022|Space produce|3965534000|-52025000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26902000|-14213000|2022-09-30
+B|2023|Steward|6631140000|255906000|2023-09-30
+B|2023|Food service|3236007000|87105000|2023-09-30
+B|2023|Space produce|4954070000|123827000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11350000|-238000|2023-09-30
+B|2024|Steward|8476981000|538846000|2024-09-30
+B|2024|Food service|3917922000|104668000|2024-09-30
+B|2024|Space produce|5225868000|224283000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10610000|22227000|2024-09-30
+B|2025|Steward|9354163000|555108000|2025-09-30
+B|2025|Food service|4598427000|91944000|2025-09-30
+B|2025|Space produce|5535669000|313163000|2025-09-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11312000|23821000|2025-09-30
+B|2026|Steward|9681966000|681053000|2026-09-30
+B|2026|Food service|5262430000|97140000|2026-09-30
+B|2026|Space produce|5839929000|365534000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10543000|5868000|2026-09-30

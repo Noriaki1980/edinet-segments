@@ -1,0 +1,21 @@
+#|2398|株式会社ツクイ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Home Care Business|55230301000|3316112000|2017-03-31
+B|2017|Pay Nursing Home Business|9831682000|425364000|2017-03-31
+B|2017|Assisted-Living Facilities Business|1579820000|-318596000|2017-03-31
+B|2017|Human Resource Development Business|6654088000|454523000|2017-03-31
+B|2018|Home Care Business|60804781000|3821031000|2018-03-31
+B|2018|Pay Nursing Home Business|10735506000|645070000|2018-03-31
+B|2018|Assisted-Living Facilities Business|2579244000|38068000|2018-03-31
+B|2018|Human Resource Development Business|7594021000|490642000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|59111000|-132041000|2018-03-31
+B|2019|Home Care Business|63902532000|2487422000|2019-03-31
+B|2019|Pay Nursing Home Business|11400300000|829545000|2019-03-31
+B|2019|Assisted-Living Facilities Business|2923284000|79118000|2019-03-31
+B|2019|Human Resource Development Business|8003169000|417801000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|119830000|-34466000|2019-03-31
+B|2020|Leasing|14000000|85000000|2020-03-31
+B|2020|Day service|56304000000|2759000000|2020-03-31
+B|2020|Residential|18565000000|1180000000|2020-03-31
+B|2020|Home care|8037000000|32000000|2020-03-31
+B|2020|Human resource|8145000000|357000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|128000000|-435000000|2020-03-31

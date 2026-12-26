@@ -1,0 +1,9 @@
+#|2215|第一屋製パン株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 4 FYs
+B|2022|Grocery business|24390000000|588000000|2022-12-31
+B|2022|Realestate business, Reportable segment [member]|161000000|122000000|2022-12-31
+B|2023|Grocery business|26280000000|1691000000|2023-12-31
+B|2023|Realestate business, Reportable segment [member]|161000000|98000000|2023-12-31
+B|2024|Grocery business|27063000000|1778000000|2024-12-31
+B|2024|Real estate business|120000000|81000000|2024-12-31
+B|2025|Grocery business|28653000000|1434000000|2025-12-31
+B|2025|Realestate business, Reportable segment [member]|303000000|275000000|2025-12-31

@@ -1,0 +1,26 @@
+#|2461|株式会社ファンコミュニケーションズ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|CPA Ad Network Business|25794338000|4947032000|2017-12-31
+B|2017|CPC/Targeting Ad Network Business|12845096000|1838939000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|463408000|19221000|2017-12-31
+B|2018|CPA Ad Network Business|24986622000|4648220000|2018-12-31
+B|2018|CPC/Targeting Ad Network Business|9594911000|833201000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|759134000|-171035000|2018-12-31
+B|2019|CPA Ad Network Business|24064731000|4336991000|2019-12-31
+B|2019|CPC/Targeting Ad Network Business|9391889000|696010000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|743867000|-160844000|2019-12-31
+B|2020|Cost Per Action Solution Business|22565645000|3818537000|2020-12-31
+B|2020|AD Communication Business|6143384000|94091000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|670968000|-57960000|2020-12-31
+B|2021|Cost Per Action Solution Business|20944934000|3457183000|2021-12-31
+B|2021|AD Communication Business|5216159000|-126333000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|539135000|-115546000|2021-12-31
+B|2022|Cost Per Action Solution Business|6029461000|3483363000|2022-12-31
+B|2022|AD Communication Business|1250461000|-160871000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|457605000|-88999000|2022-12-31
+B|2023|Cost Per Action Solution Business|6011325000|3434926000|2023-12-31
+B|2023|AD Communication Business|1074912000|-408183000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|310423000|-109703000|2023-12-31
+B|2024|Cost Per Action Solution Business|5913658000|3426518000|2024-12-31
+B|2024|New Business|1048005000|-854215000|2024-12-31
+B|2025|Cost Per Action Solution Business|5660912000|3802507000|2025-12-31
+B|2025|Strategy Business|1435744000|-619155000|2025-12-31

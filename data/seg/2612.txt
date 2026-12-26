@@ -1,0 +1,28 @@
+#|2612|かどや製油株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Sesame oil|24846000000|4347000000|2018-03-31
+B|2018|Edible sesame seed|5731000000|704000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23000000|11000000|2018-03-31
+B|2019|Sesame oil|25494000000|3464000000|2019-03-31
+B|2019|Edible sesame seed|8823000000|708000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|62000000|32000000|2019-03-31
+B|2020|Sesame oil|24826000000|2621000000|2020-03-31
+B|2020|Edible sesame seed|8867000000|587000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|87000000|45000000|2020-03-31
+B|2021|Sesame oil|26438000000|2375000000|2021-03-31
+B|2021|Edible sesame seed|8550000000|584000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|111000000|60000000|2021-03-31
+B|2022|Sesame oil|24516000000|3025000000|2022-03-31
+B|2022|Edible sesame seed|7553000000|362000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|116000000|63000000|2022-03-31
+B|2023|Sesame oil|25925000000|2447000000|2023-03-31
+B|2023|Edible sesame seed|7628000000|116000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|136000000|74000000|2023-03-31
+B|2024|Sesame oil|27648000000|2785000000|2024-03-31
+B|2024|Edible sesame seed|7896000000|260000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|135000000|71000000|2024-03-31
+B|2025|Sesame oil|31081000000|2874000000|2025-03-31
+B|2025|Edible sesame seed|8269000000|237000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|99000000|54000000|2025-03-31
+B|2026|Sesame oil|31401000000|3625000000|2026-03-31
+B|2026|Edible sesame seed|8611000000|184000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16000000|8000000|2026-03-31

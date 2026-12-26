@@ -1,0 +1,69 @@
+#|2734|株式会社サーラコーポレーション|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Energy and solutions segments|85948000000|2139000000|2017-11-30
+B|2017|Engineering and maintenance segments|28129000000|1037000000|2017-11-30
+B|2017|Housing segments|34359000000|869000000|2017-11-30
+B|2017|Car life supports segments|13731000000|-265000000|2017-11-30
+B|2017|Animal health care segments|25216000000|585000000|2017-11-30
+B|2017|Property segments|9010000000|671000000|2017-11-30
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3279000000|65000000|2017-11-30
+B|2018|Energy and solutions segments|93770000000|2535000000|2018-11-30
+B|2018|Engineering and maintenance segments|28138000000|1644000000|2018-11-30
+B|2018|Housing segments|35543000000|670000000|2018-11-30
+B|2018|Car life supports segments|15090000000|-23000000|2018-11-30
+B|2018|Animal health care segments|26253000000|608000000|2018-11-30
+B|2018|Property segments|5755000000|271000000|2018-11-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4049000000|144000000|2018-11-30
+B|2019|Energy and solutions segments|98893000000|3141000000|2019-11-30
+B|2019|Engineering and maintenance segments|29961000000|1932000000|2019-11-30
+B|2019|Housing segments|35336000000|293000000|2019-11-30
+B|2019|Car life supports segments|13884000000|-252000000|2019-11-30
+B|2019|Animal health care segments|27545000000|520000000|2019-11-30
+B|2019|Property segments|4946000000|107000000|2019-11-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3243000000|47000000|2019-11-30
+B|2020|Energy and solutions segments|95723000000|2992000000|2020-11-30
+B|2020|Engineering and maintenance segments|30252000000|2283000000|2020-11-30
+B|2020|Housing segments|35690000000|462000000|2020-11-30
+B|2020|Car life supports segments|13043000000|69000000|2020-11-30
+B|2020|Animal health care segments|29789000000|698000000|2020-11-30
+B|2020|Property segments|3752000000|-476000000|2020-11-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3451000000|30000000|2020-11-30
+B|2021|Energy and solutions segments|98983000000|3004000000|2021-11-30
+B|2021|Engineering and maintenance segments|30750000000|2286000000|2021-11-30
+B|2021|Housing segments|38582000000|780000000|2021-11-30
+B|2021|Car life supports segments|15539000000|267000000|2021-11-30
+B|2021|Animal health care segments|30920000000|727000000|2021-11-30
+B|2021|Property segments|9736000000|-189000000|2021-11-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3411000000|131000000|2021-11-30
+B|2021|Adjustments|9000000|-416000000|2021-11-30
+B|2022|Energy and solutions segments|116634000000|3996000000|2022-11-30
+B|2022|Engineering and maintenance segments|30184000000|2192000000|2022-11-30
+B|2022|Housing segments|38209000000|568000000|2022-11-30
+B|2022|Car life supports segments|16964000000|241000000|2022-11-30
+B|2022|Animal health care segments|25989000000|669000000|2022-11-30
+B|2022|Property segments|4728000000|-418000000|2022-11-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1998000000|102000000|2022-11-30
+B|2022|Adjustments|137000000|-461000000|2022-11-30
+B|2023|Energy and solutions segments|127117000000|2989000000|2023-11-30
+B|2023|Engineering and maintenance segments|30646000000|2659000000|2023-11-30
+B|2023|Housing segments|34180000000|142000000|2023-11-30
+B|2023|Car life supports segments|18154000000|19000000|2023-11-30
+B|2023|Animal health care segments|25122000000|313000000|2023-11-30
+B|2023|Property segments|5005000000|411000000|2023-11-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1664000000|114000000|2023-11-30
+B|2023|Adjustments|167000000|-567000000|2023-11-30
+B|2024|Energy and solutions segments|119502000000|2966000000|2024-11-30
+B|2024|Engineering and maintenance segments|32727000000|2643000000|2024-11-30
+B|2024|Housing segments|35626000000|747000000|2024-11-30
+B|2024|Car life supports segments|17111000000|64000000|2024-11-30
+B|2024|Animal health care segments|25523000000|138000000|2024-11-30
+B|2024|Property segments|8131000000|405000000|2024-11-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1681000000|96000000|2024-11-30
+B|2024|Adjustments|195000000|-753000000|2024-11-30
+B|2025|Energy and solutions segments|120870000000|4287000000|2025-11-30
+B|2025|Engineering and maintenance segments|35264000000|3454000000|2025-11-30
+B|2025|Housing segments|44853000000|912000000|2025-11-30
+B|2025|Car life supports segments|17955000000|-629000000|2025-11-30
+B|2025|Animal health care segments|23416000000|-566000000|2025-11-30
+B|2025|Property segments|7347000000|405000000|2025-11-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1621000000|44000000|2025-11-30
+B|2025|Adjustments|203000000|-526000000|2025-11-30

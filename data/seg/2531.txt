@@ -1,0 +1,41 @@
+#|2531|宝ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Takara Shuzo|149426000000|5569000000|2018-03-31
+B|2018|Takara Shuzo International Group|70456000000|4393000000|2018-03-31
+B|2018|Takara Bio Group|31617000000|3555000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16633000000|2318000000|2018-03-31
+B|2018|Adjustments|8000000|-224000000|2018-03-31
+B|2019|Takara Shuzo|151805000000|5948000000|2019-03-31
+B|2019|Takara Bio Group|35432000000|5463000000|2019-03-31
+B|2019|Takara Shuzo International Group|77573000000|4532000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12627000000|1954000000|2019-03-31
+B|2019|Adjustments|3000000|-95000000|2019-03-31
+B|2020|Takara Shuzo|152496000000|4175000000|2020-03-31
+B|2020|Takara Bio Group|34563000000|6274000000|2020-03-31
+B|2020|Takara Shuzo International Group|82456000000|3532000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11670000000|2018000000|2020-03-31
+B|2020|Adjustments|5000000|-164000000|2020-03-31
+B|2021|Takara Shuzo|151972000000|4879000000|2021-03-31
+B|2021|Takara Bio Group|46086000000|13952000000|2021-03-31
+B|2021|Takara Shuzo International Group|69348000000|1043000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11036000000|1803000000|2021-03-31
+B|2021|Adjustments|0|-84000000|2021-03-31
+B|2022|Takara Shuzo|118889000000|4135000000|2022-03-31
+B|2022|Takara Bio Group|67699000000|28902000000|2022-03-31
+B|2022|Takara Shuzo International Group|101920000000|8472000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12408000000|2222000000|2022-03-31
+B|2023|Takara Shuzo|122116000000|4890000000|2023-03-31
+B|2023|Takara Bio Group|78139000000|20541000000|2023-03-31
+B|2023|Takara Shuzo International Group|137256000000|10821000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13152000000|2293000000|2023-03-31
+B|2024|Takara Shuzo|122964000000|5503000000|2024-03-31
+B|2024|Takara Bio Group|43504000000|3003000000|2024-03-31
+B|2024|Takara Shuzo International Group|160082000000|12291000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12821000000|2363000000|2024-03-31
+B|2025|Takara Shuzo|118774000000|5037000000|2025-03-31
+B|2025|Takara Bio Group|45038000000|2263000000|2025-03-31
+B|2025|Takara Shuzo International Group|185434000000|11655000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13446000000|2708000000|2025-03-31
+B|2026|Takara Shuzo|118032000000|5729000000|2026-03-31
+B|2026|Takara Bio Group|40317000000|-4688000000|2026-03-31
+B|2026|Takara Shuzo International Group|221549000000|14201000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14416000000|3358000000|2026-03-31

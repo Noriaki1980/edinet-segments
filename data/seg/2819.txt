@@ -1,0 +1,28 @@
+#|2819|エバラ食品工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Food business|43268000000|1719000000|2018-03-31
+B|2018|Logistics business|5304000000|175000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1824000000|71000000|2018-03-31
+B|2019|Food business|43492000000|2719000000|2019-03-31
+B|2019|Logistics business|5963000000|171000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1850000000|35000000|2019-03-31
+B|2020|Food business|43399000000|2620000000|2020-03-31
+B|2020|Logistics business|6003000000|146000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1825000000|48000000|2020-03-31
+B|2021|Food business|43445000000|3967000000|2021-03-31
+B|2021|Logistics business|6265000000|182000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1623000000|13000000|2021-03-31
+B|2022|Food business|35672000000|3806000000|2022-03-31
+B|2022|Logistics business|6483000000|197000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1189000000|-5000000|2022-03-31
+B|2023|Food business|36194000000|3555000000|2023-03-31
+B|2023|Logistics business|6668000000|157000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|555000000|-21000000|2023-03-31
+B|2024|Food business|37946000000|3039000000|2024-03-31
+B|2024|Logistics business|6633000000|94000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|636000000|-117000000|2024-03-31
+B|2025|Food business|40364000000|2652000000|2025-03-31
+B|2025|Logistics business|6993000000|80000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|605000000|-8000000|2025-03-31
+B|2026|Food business|42412000000|2766000000|2026-03-31
+B|2026|Logistics business|6838000000|121000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|754000000|42000000|2026-03-31

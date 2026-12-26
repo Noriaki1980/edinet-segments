@@ -1,0 +1,28 @@
+#|2418|株式会社ツカダ・グローバルホールディング|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|bridal operations|35339000000|5060000000|2017-12-31
+B|2017|hotel operations|18290000000|1296000000|2017-12-31
+B|2017|wellness relaxation operations|3623000000|-406000000|2017-12-31
+B|2018|Bridal operations, Reportable segments [member]|38113000000|6333000000|2018-12-31
+B|2018|Hotel operations, Reportable segments [member]|18244000000|981000000|2018-12-31
+B|2018|Wellness relaxation operations,Reportable segments [member]|3839000000|-426000000|2018-12-31
+B|2019|Bridal operations, Reportable segments [member]|39414000000|7797000000|2019-12-31
+B|2019|Hotel operations, Reportable segments [member]|17768000000|477000000|2019-12-31
+B|2019|Wellness relaxation operations,Reportable segments [member]|3939000000|-229000000|2019-12-31
+B|2020|Bridal operations, Reportable segments [member]|16527000000|-3667000000|2020-12-31
+B|2020|Hotel operations, Reportable segments [member]|7958000000|-5393000000|2020-12-31
+B|2020|Wellness relaxation operations,Reportable segments [member]|2629000000|-678000000|2020-12-31
+B|2021|Bridal operations, Reportable segments [member]|20167000000|-715000000|2021-12-31
+B|2021|Hotel operations, Reportable segments [member]|10526000000|-3780000000|2021-12-31
+B|2021|Wellness relaxation operations,Reportable segments [member]|2735000000|-525000000|2021-12-31
+B|2022|Bridal operations|34182000000|6154000000|2022-12-31
+B|2022|Hotel operations|14554000000|-1441000000|2022-12-31
+B|2022|Wellness relaxation operations|2961000000|-334000000|2022-12-31
+B|2023|Bridal operations|34240000000|4929000000|2023-12-31
+B|2023|Hotel operations|20301000000|2386000000|2023-12-31
+B|2023|Wellness relaxation operations|2933000000|-113000000|2023-12-31
+B|2024|Bridal operations|35719000000|5781000000|2024-12-31
+B|2024|Hotel operations|24877000000|3673000000|2024-12-31
+B|2024|Wellness relaxation operations|2948000000|100000000|2024-12-31
+B|2025|Bridal operations|38800000000|7314000000|2025-12-31
+B|2025|Hotel operations|31345000000|4355000000|2025-12-31
+B|2025|Wellness relaxation operations|2949000000|169000000|2025-12-31

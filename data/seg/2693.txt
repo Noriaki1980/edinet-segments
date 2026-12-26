@@ -1,0 +1,19 @@
+#|2693|ＹＫＴ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Electronic Equipment, Machine Tools, and Others|7960096000|142569000|2017-12-31
+B|2017|Optoelectronics|619229000|31311000|2017-12-31
+B|2018|Electronic Equipment, Machine Tools, and Others|12857760000|434895000|2018-12-31
+B|2018|Optoelectronics|418830000|13490000|2018-12-31
+B|2019|Electronic Equipment, Machine Tools, and Others|10906537000|436782000|2019-12-31
+B|2019|Optoelectronics|708969000|31873000|2019-12-31
+B|2020|Electronic Equipment, Machine Tools, and Others|11229411000|283537000|2020-12-31
+B|2020|Optoelectronics|548174000|35317000|2020-12-31
+B|2021|Electronic Equipment, Machine Tools, and Others|14944824000|374262000|2021-12-31
+B|2021|Optoelectronics|737724000|84354000|2021-12-31
+B|2022|Electronic Equipment, Machine Tools, and Others|21190118000|898294000|2022-12-31
+B|2022|Optoelectronics|889740000|106825000|2022-12-31
+B|2023|Electronic Equipment, Machine Tools, and Others|11710943000|192500000|2023-12-31
+B|2023|Optoelectronics|1171999000|191454000|2023-12-31
+B|2024|Electronic Equipment, Machine Tools, and Others|10976527000|-148171000|2024-12-31
+B|2024|Optoelectronics|954399000|136468000|2024-12-31
+B|2025|Electronic Equipment, Machine Tools, and Others|12814581000|-257359000|2025-12-31
+B|2025|Optoelectronics|571832000|57860000|2025-12-31

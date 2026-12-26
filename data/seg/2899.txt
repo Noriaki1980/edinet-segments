@@ -1,0 +1,30 @@
+#|2899|株式会社永谷園ホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-03-31 · 8 FYs
+B|2017|domestic foods|69371000000|4891000000|2017-03-31
+B|2017|home meal replacement and others|11233000000|43000000|2017-03-31
+B|2018|domestic foods|69695000000|5131000000|2018-03-31
+B|2018|overseas foods|16895000000|239000000|2018-03-31
+B|2018|home meal replacement and others|12308000000|-66000000|2018-03-31
+B|2019|domestic foods|69809000000|4104000000|2019-03-31
+B|2019|overseas foods|23042000000|-396000000|2019-03-31
+B|2019|home meal replacement and others|11709000000|-36000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|185000000|171000000|2019-03-31
+B|2020|domestic foods|69390000000|4132000000|2020-03-31
+B|2020|overseas foods|23655000000|706000000|2020-03-31
+B|2020|home meal replacement and others|11814000000|-84000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|203000000|193000000|2020-03-31
+B|2021|domestic foods|69181000000|5647000000|2021-03-31
+B|2021|overseas foods|24065000000|1388000000|2021-03-31
+B|2021|home meal replacement and others|9174000000|-998000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|190000000|187000000|2021-03-31
+B|2022|domestic foods|54874000000|5082000000|2022-03-31
+B|2022|overseas foods|29082000000|881000000|2022-03-31
+B|2022|home meal replacement and others|11290000000|253000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|159000000|155000000|2022-03-31
+B|2023|domestic foods|54950000000|3330000000|2023-03-31
+B|2023|overseas foods|42196000000|2746000000|2023-03-31
+B|2023|home meal replacement and others|13085000000|828000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|216000000|189000000|2023-03-31
+B|2024|domestic foods|56409000000|2803000000|2024-03-31
+B|2024|overseas foods|42007000000|4024000000|2024-03-31
+B|2024|home meal replacement and others|15071000000|915000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|332000000|312000000|2024-03-31

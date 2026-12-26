@@ -1,0 +1,9 @@
+#|2204|株式会社中村屋|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2018-03-31 · 2 FYs
+B|2017|Confectionery, Reportable segments [member]|29847057000|2601485000|2017-03-31
+B|2017|Grocery, Reportable segments [member]|9963025000|424218000|2017-03-31
+B|2017|Leasing, Reportable segments[member]|1158838000|366041000|2017-03-31
+B|2017|Other, Reportable segments[member]|932026000|86776000|2017-03-31
+B|2018|Confectionery, Reportable segments [member]|30520807000|2242435000|2018-03-31
+B|2018|Grocery, Reportable segments [member]|9266461000|402794000|2018-03-31
+B|2018|Leasing, Reportable segments[member]|578363000|187686000|2018-03-31
+B|2018|Other, Reportable segments[member]|992198000|70654000|2018-03-31

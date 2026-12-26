@@ -1,0 +1,34 @@
+#|2743|ピクセルカンパニーズ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-12-31 · 9 FYs
+B|2016|office supply|10142050000|160597000|2016-12-31
+B|2016|Renewable energy|3512462000|7780000|2016-12-31
+B|2016|Fintech, Internet of Things|2114179000|42212000|2016-12-31
+B|2016|beauty Trans boundary|1116593000|27560000|2016-12-31
+B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|793401000|15939000|2016-12-31
+B|2017|office supply|6271484000|39472000|2017-12-31
+B|2017|Renewable energy|1956891000|23672000|2017-12-31
+B|2017|Fintech, Internet of Things|1963777000|-222552000|2017-12-31
+B|2017|beauty Trans boundary|1023235000|18078000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|109783000|-18778000|2017-12-31
+B|2018|Renewable energy|1690169000|-135036000|2018-12-31
+B|2018|Fintech, Internet of Things|624384000|-192162000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37321000|-17044000|2018-12-31
+B|2019|Entertainment|348106000|130686000|2019-12-31
+B|2019|Development|1294248000|113051000|2019-12-31
+B|2019|System innovation business|841833000|18333000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32205000|1369000|2019-12-31
+B|2020|Development|1684895000||2020-12-31
+B|2020|System innovation business|550698000||2020-12-31
+B|2020|Entertainment|63636000||2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|53057000||2020-12-31
+B|2021|Development|354506000|-68191000|2021-12-31
+B|2021|System innovation business|645691000|-60678000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14441000|-3055000|2021-12-31
+B|2022|Development|26347000|-14457000|2022-12-31
+B|2022|System innovation business|548148000|-68883000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|90000|-7644000|2022-12-31
+B|2023|System innovation business|581813000|5712000|2023-12-31
+B|2023|Development|27609000|-20124000|2023-12-31
+B|2024|Data center business, Reportable segment [member]|242637000|-59464000|2024-12-31
+B|2024|System innovation business|646085000|53455000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|459000|-5436000|2024-12-31
+B|2024|Adjustments|-2126000|-592689000|2024-12-31

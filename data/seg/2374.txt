@@ -1,0 +1,19 @@
+#|2374|セントケア・ホールディング株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-03-31 · 9 FYs
+B|2017|nursing care service business|36182618000|1594817000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|906013000|261472000|2017-03-31
+B|2018|nursing care service business|38563027000|1610823000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|893728000|189306000|2018-03-31
+B|2019|nursing care service business|40103950000|1694013000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000426000|208590000|2019-03-31
+B|2020|nursing care service business|42174496000|1310398000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|993320000|241489000|2020-03-31
+B|2021|nursing care service business|44842321000|2189946000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1067253000|118914000|2021-03-31
+B|2022|nursing care service business|47782332000|2138988000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1094472000|78026000|2022-03-31
+B|2023|nursing care service business|51545434000|1709505000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1006441000|58523000|2023-03-31
+B|2024|nursing care service business|52983988000|2087165000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1073092000|145617000|2024-03-31
+B|2025|nursing care service business|55223331000|1552532000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1075019000|131864000|2025-03-31

@@ -1,0 +1,29 @@
+#|2220|亀田製菓株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Domestic rice crackers|83270000000|5878000000|2020-03-31
+B|2020|Overseas|7892000000|-534000000|2020-03-31
+B|2020|Food|5345000000|198000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7299000000|258000000|2020-03-31
+B|2021|Domestic rice crackers|81675000000|5070000000|2021-03-31
+B|2021|Overseas|8503000000|-376000000|2021-03-31
+B|2021|Food|6222000000|533000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6903000000|382000000|2021-03-31
+B|2022|Domestic rice crackers|62971000000|4624000000|2022-03-31
+B|2022|Overseas|9183000000|-278000000|2022-03-31
+B|2022|Food|6309000000|181000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6699000000|319000000|2022-03-31
+B|2023|Domestic rice crackers|67703000000|3449000000|2023-03-31
+B|2023|Overseas|13751000000|-589000000|2023-03-31
+B|2023|Food|7065000000|374000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6471000000|315000000|2023-03-31
+B|2024|Domestic rice crackers|66307000000|4330000000|2024-03-31
+B|2024|Overseas|15096000000|-413000000|2024-03-31
+B|2024|Food|7278000000|154000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6852000000|383000000|2024-03-31
+B|2025|Domestic rice crackers|69748000000|4442000000|2025-03-31
+B|2025|Overseas|17239000000|135000000|2025-03-31
+B|2025|Food|9068000000|654000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7205000000|249000000|2025-03-31
+B|2026|Domestic rice crackers|72309000000|5139000000|2026-03-31
+B|2026|Overseas|49477000000|1792000000|2026-03-31
+B|2026|Food|8820000000|451000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7445000000|95000000|2026-03-31

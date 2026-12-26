@@ -1,0 +1,7 @@
+#|256A|飛島ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 2 FYs
+B|2025|Growth business and other|18483000000|2072000000|2025-03-31
+B|2025|Engineering|68669000000|5507000000|2025-03-31
+B|2025|Construction|51106000000|2570000000|2025-03-31
+B|2026|Construction, Reportable segments [member]|51535000000|3991000000|2026-03-31
+B|2026|Growth business and other|27490000000|2458000000|2026-03-31
+B|2026|Engineering, Reportable segments [member]|60229000000|4371000000|2026-03-31

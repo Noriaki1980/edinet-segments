@@ -1,0 +1,20 @@
+#|2493|イーサポートリンク株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Systems business|2606466000|1077029000|2017-11-30
+B|2017|Contract service on business consignment|1580179000|489654000|2017-11-30
+B|2017|Agricultural products sales business|409124000|-40162000|2017-11-30
+B|2018|Operations support business consignment|4200896000|1302425000|2018-11-30
+B|2018|Agricultural support business|683811000|-122413000|2018-11-30
+B|2019|Operations support business consignment|4629962000|1559848000|2019-11-30
+B|2019|Agricultural support business|932157000|-203901000|2019-11-30
+B|2020|Operations support business consignment|4475471000|1475273000|2020-11-30
+B|2020|Agricultural support business|1177735000|-193423000|2020-11-30
+B|2021|Operations support business consignment|3851996000|1070762000|2021-11-30
+B|2021|Agricultural support business|1335471000|-121772000|2021-11-30
+B|2022|Operations support business consignment|3238374000|1219327000|2022-11-30
+B|2022|Agricultural support business|1612495000|-127878000|2022-11-30
+B|2023|Operations support business consignment|3127928000|1065333000|2023-11-30
+B|2023|Agricultural support business|1435651000|-108728000|2023-11-30
+B|2024|Operations support business consignment|3507382000|1187339000|2024-11-30
+B|2024|Agricultural support business|1899484000|-88602000|2024-11-30
+B|2025|Operations support business consignment|4015314000|1308655000|2025-11-30
+B|2025|Agricultural support business|2454813000|-199300000|2025-11-30

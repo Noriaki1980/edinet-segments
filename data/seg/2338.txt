@@ -1,0 +1,26 @@
+#|2338|クオンタムソリューションズ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
+B|2020|System solution, Reportable segments [member]|51940000|113853000|2020-02-28
+B|2020|Eye lash care, Reportable segments [member]|396404000|-20641000|2020-02-28
+B|2020|Other|448344000|93212000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8456000|-169576000|2020-02-28
+B|2020|Fintech, Reportable segment [member]|8456000|-169576000|2020-02-29
+B|2020|System solution, Reportable segments [member]|51940000|113853000|2020-02-29
+B|2020|Eye lash care, Reportable segments [member]|396404000|-20641000|2020-02-29
+B|2021|System solution, Reportable segments [member]|19193000|-31472000|2021-02-28
+B|2021|Eye lash care, Reportable segments [member]|225272000|-108209000|2021-02-28
+B|2021|Other|244465000|-139682000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1031000|-73991000|2021-02-28
+B|2022|System solution|32200000|-65882000|2022-02-28
+B|2022|Eye lash care|224315000|-110386000|2022-02-28
+B|2022|Other|256515000|-176269000|2022-02-28
+B|2023|System solution|58473000|-191562000|2023-02-28
+B|2023|Eye lash care|205816000|-54288000|2023-02-28
+B|2023|Other|264289000|-245851000|2023-02-28
+B|2024|AI solution|26200000|-158612000|2024-02-28
+B|2024|Eye lash care|179044000|-21589000|2024-02-28
+B|2024|System solution|26200000|-158612000|2024-02-29
+B|2024|Eye lash care|179044000|-21589000|2024-02-29
+B|2025|AI solution|536689000|6825000|2025-02-28
+B|2025|Eye lash care|161399000|-5810000|2025-02-28
+B|2026|AI solution|120939000|-304541000|2026-02-28
+B|2026|WELLNESS|145817000|5208000|2026-02-28

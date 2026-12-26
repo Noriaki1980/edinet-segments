@@ -1,0 +1,37 @@
+#|2435|株式会社シダー|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Day service section|3530876000|453974000|2018-03-31
+B|2018|Institution service section|9416253000|977560000|2018-03-31
+B|2018|Home care section|853746000|-67379000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|61069000|37588000|2018-03-31
+B|2019|Day service section|3438668000|345756000|2019-03-31
+B|2019|Institution service section|9908347000|1226400000|2019-03-31
+B|2019|Home care section|841853000|-97335000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|69730000|65201000|2019-03-31
+B|2020|Day service section|3630000000|387000000|2020-03-31
+B|2020|Institution service section|10517000000|1339000000|2020-03-31
+B|2020|Home care section|913000000|-68000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70000000|86000000|2020-03-31
+B|2021|Day service section|3601000000|337000000|2021-03-31
+B|2021|Institution service section|10931000000|1521000000|2021-03-31
+B|2021|Home care section|979000000|-69000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|101000000|139000000|2021-03-31
+B|2022|Day service section|3535000000|256000000|2022-03-31
+B|2022|Institution service section|11035000000|1079000000|2022-03-31
+B|2022|Home care section|1081000000|-59000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|96000000|131000000|2022-03-31
+B|2023|Day service section|3398000000|162000000|2023-03-31
+B|2023|Institution service section|11860000000|1168000000|2023-03-31
+B|2023|Home care section|1083000000|-44000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|100000000|144000000|2023-03-31
+B|2024|Day service section|3658000000|328000000|2024-03-31
+B|2024|Institution service section|12427000000|1663000000|2024-03-31
+B|2024|Home care section|1119000000|-55000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|99000000|122000000|2024-03-31
+B|2025|Day service section|3899000000|350000000|2025-03-31
+B|2025|Institution service section|12674000000|1773000000|2025-03-31
+B|2025|Home care section|1158000000|-62000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|96000000|124000000|2025-03-31
+B|2026|Day service section|4138000000|417000000|2026-03-31
+B|2026|Institution service section|12752000000|1622000000|2026-03-31
+B|2026|Home care section|1165000000|-138000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|107000000|117000000|2026-03-31

@@ -1,0 +1,15 @@
+#|2599|ジャパンフーズ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-03-31 · 7 FYs
+B|2018|Domestic beverage contract manufacturing|14663232000|859143000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|188552000|27795000|2018-03-31
+B|2019|Domestic beverage contract manufacturing|16375009000|725206000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|202125000|39410000|2019-03-31
+B|2020|Domestic beverage contract manufacturing|15510574000|416321000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|161910000|38731000|2020-03-31
+B|2021|Domestic beverage contract manufacturing|12254985000|-797844000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|123825000|25378000|2021-03-31
+B|2022|Domestic beverage contract manufacturing|9451317000|-426969000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|125215000|44806000|2022-03-31
+B|2023|Domestic beverage contract manufacturing|9950131000|156982000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|133117000|29083000|2023-03-31
+B|2024|Domestic beverage contract manufacturing|11917960000|1036169000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|140208000|16263000|2024-03-31

@@ -1,0 +1,40 @@
+#|2802|味の素株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan Food Products|384185000000|38899000000|2018-03-31
+B|2018|Internal Food Products|464712000000|41491000000|2018-03-31
+B|2018|Life Support|118584000000|8082000000|2018-03-31
+B|2018|Healthcare|119982000000|9373000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27319000000|-2173000000|2018-03-31
+B|2019|Japan Food Products|375034000000|29896000000|2019-03-31
+B|2019|Internal Food Products|481699000000|42312000000|2019-03-31
+B|2019|Life Support|107947000000|9579000000|2019-03-31
+B|2019|Healthcare|135342000000|12079000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27458000000|-1232000000|2019-03-31
+B|2020|Japan Food Products|375312000000|32854000000|2020-03-31
+B|2020|Internal Food Products|477674000000|48854000000|2020-03-31
+B|2020|Life Support|95308000000|7149000000|2020-03-31
+B|2020|Healthcare|136355000000|12363000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15389000000|-1986000000|2020-03-31
+B|2021|Seasonings and Foods|620507000000|86796000000|2021-03-31
+B|2021|Frozen Foods|198254000000|2318000000|2021-03-31
+B|2021|Healthcare and others|239518000000|26264000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13173000000|-2244000000|2021-03-31
+B|2022|Seasonings and Foods|664237000000|81269000000|2022-03-31
+B|2022|Frozen Foods|221702000000|-678000000|2022-03-31
+B|2022|Healthcare and others|251259000000|43362000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12171000000|-3038000000|2022-03-31
+B|2023|Seasonings and Foods|775021000000|82999000000|2023-03-31
+B|2023|Frozen Foods|267237000000|277000000|2023-03-31
+B|2023|Healthcare and others|299670000000|52504000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17185000000|-440000000|2023-03-31
+B|2024|Seasonings and Foods|846977000000|111550000000|2024-03-31
+B|2024|Frozen Foods|281870000000|9576000000|2024-03-31
+B|2024|Healthcare and others|294564000000|24386000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15819000000|2167000000|2024-03-31
+B|2025|Seasonings and Foods|896012000000|113997000000|2025-03-31
+B|2025|Frozen Foods|289388000000|8040000000|2025-03-31
+B|2025|Healthcare and others|328397000000|31795000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16758000000|5468000000|2025-03-31
+B|2026|Seasonings and Foods|936926000000|143036000000|2026-03-31
+B|2026|Frozen Foods|290308000000|8457000000|2026-03-31
+B|2026|Healthcare and others|341504000000|66202000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14979000000|6064000000|2026-03-31

@@ -1,0 +1,9 @@
+#|2195|アミタホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2019-12-31 · 4 FYs
+B|2016|Terrestrial Resources Business|4562029000|178889000|2016-12-31
+B|2016|Eco-solutions Business|167661000|-100940000|2016-12-31
+B|2017|Terrestrial Resources Business|4671113000|147428000|2017-12-31
+B|2017|Eco-solutions Business|132516000|-67242000|2017-12-31
+B|2018|Terrestrial Resources Business|4494548000|127266000|2018-12-31
+B|2018|Eco-solutions Business|209635000|9055000|2018-12-31
+B|2019|Terrestrial Resources Business|4543484000|206029000|2019-12-31
+B|2019|Eco-solutions Business|200568000|30033000|2019-12-31

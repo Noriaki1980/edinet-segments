@@ -1,0 +1,15 @@
+#|2484|株式会社出前館|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2022-08-31 · 7 FYs
+B|2016|DEMAE-KAN, Reportable segments[member]|2521710000|676363000|2016-08-31
+B|2016|Catalog and internet sales, Reportable segments[member]|1633122000|217058000|2016-08-31
+B|2017|DEMAE-KAN, Reportable segments[member]|3499261000|854275000|2017-08-31
+B|2017|Catalog and internet sales, Reportable segments[member]|1444683000|258923000|2017-08-31
+B|2018|DEMAE-KAN, Reportable segments[member]|4078043000|863296000|2018-08-31
+B|2018|Catalog and internet sales, Reportable segments[member]|1352752000|218264000|2018-08-31
+B|2019|DEMAE-KAN, Reportable segments[member]|5395299000|-17735000|2019-08-31
+B|2019|Catalog and internet sales, Reportable segments[member]|1270883000|224268000|2019-08-31
+B|2020|DEMAE-KAN, Reportable segments[member]|9375259000|-2455849000|2020-08-31
+B|2020|Catalog and internet sales, Reportable segments[member]|931203000|154733000|2020-08-31
+B|2021|DEMAE-KAN, Reportable segments[member]|28410875000|-19213048000|2021-08-31
+B|2021|Catalog and internet sales, Reportable segments[member]|543533000|73558000|2021-08-31
+B|2022|DEMAE-KAN, Reportable segments[member]|46820775000|-36514942000|2022-08-31
+B|2022|Catalog and internet sales, Reportable segments[member]|493939000|89081000|2022-08-31

@@ -1,0 +1,18 @@
+#|2345|株式会社クシム|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-10-31 · 6 FYs
+B|2019|Software, Reportable segment [member]|370872000|16139000|2019-10-31
+B|2019|LearningService, Reportable segment [member]|383166000|21095000|2019-10-31
+B|2020|Elearning, Reportable segment [member]|938852000|205444000|2020-10-31
+B|2020|Academy, Reportable segment [member]|680051000|-47154000|2020-10-31
+B|2020|Incu, Reportable segment [member]|240711000|57168000|2020-10-31
+B|2021|Elearning, Reportable segment [member]|907973000|88573000|2021-10-31
+B|2021|Academy, Reportable segment [member]|638796000|6102000|2021-10-31
+B|2021|Incu, Reportable segment [member]|75154000|10883000|2021-10-31
+B|2022|BlockchainService|491670000|184337000|2022-10-31
+B|2022|System Engineering|800650000|37164000|2022-10-31
+B|2022|Incubations|324647000|174479000|2022-10-31
+B|2023|BlockchainService|219628000|-312429000|2023-10-31
+B|2023|System Engineering|579896000|8443000|2023-10-31
+B|2023|Incubations|-405445000|-405491000|2023-10-31
+B|2024|BlockchainService|729936000|-772091000|2024-10-31
+B|2024|System Engineering|492188000|-40659000|2024-10-31
+B|2024|Incubations|391306000|-19511000|2024-10-31

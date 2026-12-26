@@ -1,0 +1,36 @@
+#|2464|株式会社Aoba-BBT|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Business and Management Education Program|2753123000|157173000|2018-03-31
+B|2018|Media and Educational Contents for Business and Management|282258000|155636000|2018-03-31
+B|2018|Platform|1949192000|217256000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19724000|-20185000|2018-03-31
+B|2018|Adjustments|85998000|-78034000|2018-03-31
+B|2019|Business and Management Education Program|2582526000|23860000|2019-03-31
+B|2019|Media and Educational Contents for Business and Management|275734000|178795000|2019-03-31
+B|2019|Platform|2306521000|255653000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22602000|-13466000|2019-03-31
+B|2019|Adjustments|173269000|13791000|2019-03-31
+B|2020|Recurrent Education Program|2904705000|47884000|2020-03-31
+B|2020|Platform|2527334000|104454000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14222000|-4359000|2020-03-31
+B|2020|Adjustments|154727000|12259000|2020-03-31
+B|2021|Recurrent Education Program|3036093000|97518000|2021-03-31
+B|2021|Platform|2660759000|39142000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13350000|3120000|2021-03-31
+B|2021|Adjustments|178791000|60716000|2021-03-31
+B|2022|Recurrent Education Program|3292059000|113303000|2022-03-31
+B|2022|Platform|3236145000|239267000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13781000|2447000|2022-03-31
+B|2022|Adjustments|214921000|116161000|2022-03-31
+B|2023|Recurrent Education Program|3521616000|-8603000|2023-03-31
+B|2023|Platform|3655070000|300679000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12811000|-1144000|2023-03-31
+B|2023|Adjustments|67747000|38299000|2023-03-31
+B|2024|Recurrent Education Program|3632631000|134782000|2024-03-31
+B|2024|Platform|3827535000|252012000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14638000|-3714000|2024-03-31
+B|2025|Recurrent Education Program|3606122000|87514000|2025-03-31
+B|2025|Platform|4085785000|356487000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8119000|-3287000|2025-03-31
+B|2026|Platform|4199232000|384265000|2026-03-31
+B|2026|Recurrent Education Program|3457278000|69410000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12309000|1495000|2026-03-31

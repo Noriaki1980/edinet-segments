@@ -1,0 +1,28 @@
+#|2359|株式会社コア|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|System Integration, Reportable segments[member]|12433187000|379629000|2018-03-31
+B|2018|Solution, Reportable segments[member]|8109535000|903007000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|67075000|21632000|2018-03-31
+B|2019|Solution|7992690000|1173257000|2019-03-31
+B|2019|System Integration|12403588000|428138000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|68642000|15280000|2019-03-31
+B|2020|Solution|9511373000|1544894000|2020-03-31
+B|2020|System Integration|11418993000|234374000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|67000000|21455000|2020-03-31
+B|2021|Solution|10521594000|1791900000|2021-03-31
+B|2021|System Integration|10195843000|214051000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|67824000|26132000|2021-03-31
+B|2022|Solution|11630156000|2162214000|2022-03-31
+B|2022|System Integration|10102703000|181158000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|65218000|24285000|2022-03-31
+B|2023|Solution|13190601000|2573691000|2023-03-31
+B|2023|System Integration|9588015000|137829000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|69512000|32346000|2023-03-31
+B|2024|Future society solution business|4768722000|675678000|2024-03-31
+B|2024|Industrial technology solution business|10548587000|1641643000|2024-03-31
+B|2024|Customer business integration business|8681253000|823261000|2024-03-31
+B|2025|Future society solution business|4570562000|461388000|2025-03-31
+B|2025|Industrial technology solution business|12035600000|1884789000|2025-03-31
+B|2025|Customer business integration business|7993003000|829285000|2025-03-31
+B|2026|Future society solution business|5084567000|741703000|2026-03-31
+B|2026|Industrial technology solution business|13695680000|2312377000|2026-03-31
+B|2026|Customer business integration business|7751777000|765521000|2026-03-31

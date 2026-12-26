@@ -1,0 +1,28 @@
+#|2776|新都ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Apparel, Reportable segment [member]|286817000|-104677000|2018-01-31
+B|2018|Property management and related services, Reportable segment [member]|345520000|238020000|2018-01-31
+B|2019|Apparel, Reportable segment [member]|212364000|-129269000|2019-01-31
+B|2019|Property management and related services, Reportable segment [member]|3393000|-10250000|2019-01-31
+B|2019|Trading, Reportable segment [member]|1359494000|3279000|2019-01-31
+B|2020|Apparel, Reportable segment [member]|186797000|-39299000|2020-01-31
+B|2020|Property management and related services, Reportable segment [member]|22825000|13011000|2020-01-31
+B|2020|Trading, Reportable segment [member]|676070000|-16596000|2020-01-31
+B|2021|Apparel, Reportable segment [member]|61983000|-22276000|2021-01-31
+B|2021|Property management and related services, Reportable segment [member]|22760000|8283000|2021-01-31
+B|2021|Trading, Reportable segment [member]|626939000|58000000|2021-01-31
+B|2022|Apparel|42448000|9140000|2022-01-31
+B|2022|Property management and related services|334658000|-1266000|2022-01-31
+B|2022|Trading|4392392000|287520000|2022-01-31
+B|2023|Apparel|24393000|2042000|2023-01-31
+B|2023|Property management and related services|3216000|-433000|2023-01-31
+B|2023|Trading|3992059000|114324000|2023-01-31
+B|2024|Trading|6271284000|22697000|2024-01-31
+B|2024|Apparel|15521000|1403000|2024-01-31
+B|2024|Property management and related services|6463000|-6178000|2024-01-31
+B|2025|Trading|12160826000|276169000|2025-01-31
+B|2025|Apparel|8252000|6053000|2025-01-31
+B|2025|Property management and related services|127723000|97802000|2025-01-31
+B|2026|Metal resicle, Reportable segment [member]|24509933000|847307000|2026-01-31
+B|2026|Plastic recicle|1540141000|-26447000|2026-01-31
+B|2026|Property management and related services|185509000|102872000|2026-01-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1704053000|109572000|2026-01-31

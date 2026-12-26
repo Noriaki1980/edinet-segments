@@ -1,0 +1,49 @@
+#|2651|株式会社ローソン|IFRS|JPY|updated 2026-12-26 · latest FYE 2024-02-29 · 9 FYs
+B|2017|Domestic convenience store, Reportable segments [member]|419690000000|59865000000|2017-02-28
+B|2017|Seijo ishii, Reportable segments[member]|85824000000|6911000000|2017-02-28
+B|2017|Entertainment related business, Reportable segments[member]|71545000000|3988000000|2017-02-28
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54227000000|2999000000|2017-02-28
+B|2018|Domestic convenience store, Reportable segments [member]|437216000000|53648000000|2018-02-28
+B|2018|Seijo ishii, Reportable segments[member]|81957000000|6854000000|2018-02-28
+B|2018|Entertainment related business, Reportable segments[member]|73967000000|3853000000|2018-02-28
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|64183000000|1464000000|2018-02-28
+B|2019|Domestic convenience store, Reportable segments [member]|462632000000|48262000000|2019-02-28
+B|2019|Seijo ishii, Reportable segments[member]|86672000000|7413000000|2019-02-28
+B|2019|Entertainment related business, Reportable segments[member]|76661000000|4499000000|2019-02-28
+B|2019|Financial related business, Reportable segment [member]|30355000000|2223000000|2019-02-28
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44324000000|-1618000000|2019-02-28
+B|2020|Domestic convenience store, Reportable segments [member]|465333000000|47121000000|2020-02-28
+B|2020|Seijo ishii, Reportable segments[member]|93119000000|8348000000|2020-02-28
+B|2020|Entertainment related business, Reportable segments[member]|83960000000|5313000000|2020-02-28
+B|2020|Financial related business, Reportable segment [member]|31646000000|3088000000|2020-02-28
+B|2020|Overseas business, Reportable segment [member]|56169000000|-1005000000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7000000|76000000|2020-02-28
+B|2020|Domestic convenience store, Reportable segments [member]|465333000000|47121000000|2020-02-29
+B|2020|Seijo ishii, Reportable segments[member]|93119000000|8348000000|2020-02-29
+B|2020|Entertainment related business, Reportable segments[member]|83960000000|5313000000|2020-02-29
+B|2020|Financial related business, Reportable segment [member]|31646000000|3088000000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56176000000|-929000000|2020-02-29
+B|2021|Domestic convenience store, Reportable segments [member]|416436000000|28739000000|2021-02-28
+B|2021|Seijo ishii, Reportable segments[member]|103037000000|10329000000|2021-02-28
+B|2021|Entertainment related business, Reportable segments[member]|56592000000|-297000000|2021-02-28
+B|2021|Financial related business, Reportable segment [member]|28575000000|1753000000|2021-02-28
+B|2021|Overseas business, Reportable segment [member]|61356000000|809000000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2000000|-456000000|2021-02-28
+B|2022|Domestic convenience store, Reportable segments [member]|417527000000|28396000000|2022-02-28
+B|2022|Seijo ishii, Reportable segments[member]|108632000000|11240000000|2022-02-28
+B|2022|Financial related business, Reportable segment [member]|30526000000|2962000000|2022-02-28
+B|2022|Overseas business, Reportable segment [member]|80039000000|2342000000|2022-02-28
+B|2022|Entertainment related business, Reportable segment [member]|61641000000|2275000000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3000000|-121000000|2022-02-28
+B|2023|Domestic convenience store|691941000000|47611000000|2023-02-28
+B|2023|Seijo Ishii|110146000000|12798000000|2023-02-28
+B|2023|Entertainment related business|70017000000|4858000000|2023-02-28
+B|2023|Financial related business|31367000000|3848000000|2023-02-28
+B|2023|Overseas business, Reportable segment [member]|94959000000|-4999000000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1952000000|195000000|2023-02-28
+B|2024|Domestic convenience store|747008000000|69734000000|2024-02-29
+B|2024|Seijo Ishii|112544000000|12247000000|2024-02-29
+B|2024|Entertainment related business|79342000000|6593000000|2024-02-29
+B|2024|Financial related business|32576000000|2960000000|2024-02-29
+B|2024|Overseas business|114686000000|2501000000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1806000000|52000000|2024-02-29

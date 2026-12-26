@@ -1,0 +1,26 @@
+#|2325|株式会社NJS|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Domestic operations, Reportable segments [member]|10560155000|922135000|2017-12-31
+B|2017|Overseas operations, Reportable segments [member]|5809263000|215236000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|218495000|98937000|2017-12-31
+B|2018|Domestic operations, Reportable segments [member]|14208232000|2649168000|2018-12-31
+B|2018|Overseas operations, Reportable segments [member]|3840887000|129420000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|216215000|99686000|2018-12-31
+B|2019|Domestic operations, Reportable segments [member]|14206617000|2229399000|2019-12-31
+B|2019|Overseas operations, Reportable segments [member]|2906023000|-75753000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|228699000|107747000|2019-12-31
+B|2020|Domestic operations, Reportable segments [member]|15407285000|2597351000|2020-12-31
+B|2020|Overseas operations, Reportable segments [member]|3318328000|-205254000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|226373000|87276000|2020-12-31
+B|2021|Domestic operations|16156541000|2483780000|2021-12-31
+B|2021|Overseas operations|2930952000|181465000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|227603000|94116000|2021-12-31
+B|2022|Domestic operations|16717790000|2199498000|2022-12-31
+B|2022|Overseas operations|2283967000|-364296000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|230076000|103434000|2022-12-31
+B|2023|Domestic operations|17230124000|1521418000|2023-12-31
+B|2023|Overseas operations|4594163000|37665000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|203289000|59564000|2023-12-31
+B|2024|Domestic operations|20193432000|3131432000|2024-12-31
+B|2024|Overseas operations|2400744000|-138119000|2024-12-31
+B|2025|Domestic operations|22909802000|3488585000|2025-12-31
+B|2025|Overseas operations|1944534000|-220369000|2025-12-31

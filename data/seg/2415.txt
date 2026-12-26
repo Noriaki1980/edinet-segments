@@ -1,0 +1,37 @@
+#|2415|ヒューマンホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Human resources|44764100000|631966000|2018-03-31
+B|2018|Education|22608667000|1118039000|2018-03-31
+B|2018|Care|9531442000|-20730000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1858866000|48572000|2018-03-31
+B|2019|Human resources|48503440000|615231000|2019-03-31
+B|2019|Education|23435242000|990702000|2019-03-31
+B|2019|Care|9914382000|410255000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2458216000|-38312000|2019-03-31
+B|2020|Human resources|48507189000|587142000|2020-03-31
+B|2020|Education|24514539000|1169884000|2020-03-31
+B|2020|Care|10242539000|299501000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2709518000|-200771000|2020-03-31
+B|2021|Human resources|49309802000|1739852000|2021-03-31
+B|2021|Education|23629877000|721069000|2021-03-31
+B|2021|Care|10430592000|184606000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2429705000|-108073000|2021-03-31
+B|2022|Human resources|50244364000|1646003000|2022-03-31
+B|2022|Education|22600166000|467745000|2022-03-31
+B|2022|Care|11075178000|243183000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2359487000|-165220000|2022-03-31
+B|2023|Human resources|53177770000|1311516000|2023-03-31
+B|2023|Education|24446701000|815965000|2023-03-31
+B|2023|Care|11317110000|20500000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2623524000|-107214000|2023-03-31
+B|2024|Human resources|55642767000|1787100000|2024-03-31
+B|2024|Education|25593128000|1046434000|2024-03-31
+B|2024|Care|11723950000|234933000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2876076000|-49251000|2024-03-31
+B|2025|Human resources|59539013000|2432068000|2025-03-31
+B|2025|Education|26270093000|802825000|2025-03-31
+B|2025|Care|12330860000|200930000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2179270000|-184268000|2025-03-31
+B|2026|Human resources|60658171000|2615573000|2026-03-31
+B|2026|Education|26359211000|538237000|2026-03-31
+B|2026|Care|12940539000|316790000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2572429000|231366000|2026-03-31

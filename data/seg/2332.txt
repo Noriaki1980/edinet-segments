@@ -1,0 +1,10 @@
+#|2332|株式会社クエスト|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-03-31 · 3 FYs
+B|2023|System development|8763758000|1483994000|2023-03-31
+B|2023|Infrastructure Services|5421254000|833644000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16980000|4532000|2023-03-31
+B|2024|System development|8645095000|1447830000|2024-03-31
+B|2024|Infrastructure Services, Reportable segments [member]|5566279000|925615000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13558000|1204000|2024-03-31
+B|2025|System development|9252171000|1650798000|2025-03-31
+B|2025|Infrastructure Services, Reportable segments [member]|5634692000|873433000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49282000|10097000|2025-03-31

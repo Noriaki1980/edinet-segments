@@ -1,0 +1,10 @@
+#|231A|Ｃｒｏｓｓ　Ｅホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 4 FYs
+B|2023|Construction Business Reportable Segments Member|2089942000|254769000|2023-09-30
+B|2023|Facility business|724331000|174668000|2023-09-30
+B|2024|Construction Business Reportable Segments Member|3579282000|571222000|2024-09-30
+B|2024|Facility business|734054000|132170000|2024-09-30
+B|2025|Construction Business Reportable Segments Member|3790978000|639291000|2025-09-30
+B|2025|Facility business|791872000|136110000|2025-09-30
+B|2026|Construction Business Reportable Segments Member|2898607000|335050000|2026-09-30
+B|2026|Facility business|820579000|158306000|2026-09-30
+B|2026|Photovoltaic business|88608000|20404000|2026-09-30

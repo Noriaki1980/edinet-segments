@@ -1,0 +1,38 @@
+#|2488|JTP株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2023-03-31 · 7 FYs
+B|2017|Education solution business|640056000|104226000|2017-03-31
+B|2017|ICT solution business|2583275000|538154000|2017-03-31
+B|2017|West Japan solution business|535929000|55314000|2017-03-31
+B|2017|Life science service business|627497000|111187000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|247801000|-78492000|2017-03-31
+B|2018|Education solution business|684762000|156712000|2018-03-31
+B|2018|ICT solution business|2620917000|526681000|2018-03-31
+B|2018|West Japan solution business|613415000|74730000|2018-03-31
+B|2018|Life science service business|699302000|110559000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|129953000|-76415000|2018-03-31
+B|2019|Education solution business|703080000|189634000|2019-03-31
+B|2019|ICT solution business|2905051000|501663000|2019-03-31
+B|2019|West Japan solution business|676122000|114919000|2019-03-31
+B|2019|Life science service business|753026000|90978000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|434809000|-130174000|2019-03-31
+B|2020|Education solution business|781403000|255451000|2020-03-31
+B|2020|ICT solution business|3331821000|615712000|2020-03-31
+B|2020|West Japan solution business|800826000|150827000|2020-03-31
+B|2020|Life science service business|939099000|111834000|2020-03-31
+B|2020|Digital innovation business|391313000|-66176000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|657000|-35030000|2020-03-31
+B|2021|Education solution business|679298000|165439000|2021-03-31
+B|2021|ICT solution business|3245946000|555261000|2021-03-31
+B|2021|West Japan solution business|916896000|160091000|2021-03-31
+B|2021|Life science service business|975396000|104786000|2021-03-31
+B|2021|Digital innovation business|492699000|-82440000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|198000|-12599000|2021-03-31
+B|2022|Education solution business|598859000|124648000|2022-03-31
+B|2022|ICT solution business|3176025000|624068000|2022-03-31
+B|2022|West Japan solution business|1025201000|224384000|2022-03-31
+B|2022|Life science service business|1389635000|156111000|2022-03-31
+B|2022|Digital innovation business|850415000|-39388000|2022-03-31
+B|2023|Education solution business|578691000|182619000|2023-03-31
+B|2023|ICT solution business|3275510000|584996000|2023-03-31
+B|2023|West Japan solution business|1186500000|228450000|2023-03-31
+B|2023|Life science service business|1548781000|253862000|2023-03-31
+B|2023|Digital innovation business|792036000|-57062000|2023-03-31

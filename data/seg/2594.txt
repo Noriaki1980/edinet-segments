@@ -1,0 +1,28 @@
+#|2594|キーコーヒー株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Coffee related, Reportable segments[member]|54837000000|980000000|2018-03-31
+B|2018|Food and beverage related, Reportable segments[member]|4566000000|-125000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3623000000|0|2018-03-31
+B|2019|Coffee related, Reportable segments[member]|54743000000|1068000000|2019-03-31
+B|2019|Food and beverage related, Reportable segments[member]|5185000000|-162000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3676000000|183000000|2019-03-31
+B|2020|Coffee related, Reportable segments[member]|54178000000|1005000000|2020-03-31
+B|2020|Food and beverage related, Reportable segments[member]|4955000000|-171000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3530000000|281000000|2020-03-31
+B|2021|Coffee related, Reportable segments[member]|45775000000|-834000000|2021-03-31
+B|2021|Food and beverage related, Reportable segments[member]|3363000000|-863000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3463000000|30000000|2021-03-31
+B|2022|Coffee related, Reportable segments[member]|48474000000|1024000000|2022-03-31
+B|2022|Food and beverage related, Reportable segments[member]|3522000000|-326000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3683000000|188000000|2022-03-31
+B|2023|Coffee related, Reportable segments[member]|55604000000|882000000|2023-03-31
+B|2023|Food and beverage related, Reportable segments[member]|3875000000|-219000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3818000000|134000000|2023-03-31
+B|2024|Coffee related, Reportable segments[member]|65690000000|1157000000|2024-03-31
+B|2024|Food and beverage related, Reportable segments[member]|4232000000|-14000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3876000000|241000000|2024-03-31
+B|2025|Coffee related|69883000000|1003000000|2025-03-31
+B|2025|Food and beverage related|4171000000|26000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3729000000|259000000|2025-03-31
+B|2026|Coffee related|83602000000|1574000000|2026-03-31
+B|2026|Food and beverage related|5594000000|59000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3870000000|256000000|2026-03-31

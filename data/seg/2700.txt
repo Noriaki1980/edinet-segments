@@ -1,0 +1,37 @@
+#|2700|木徳神糧株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Rice business, Reportable segments[member]|89865486000|1248230000|2017-12-31
+B|2017|Food business, Reportable segments [member]|3901879000|-86302000|2017-12-31
+B|2017|Feed business, Reportable segments[member]|6505012000|359331000|2017-12-31
+B|2017|Egg business, Reportable segments[member]|5139339000|4205000|2017-12-31
+B|2018|Rice business, Reportable segments[member]|98531041000|1316655000|2018-12-31
+B|2018|Feed business, Reportable segments[member]|6648702000|337054000|2018-12-31
+B|2018|Egg business, Reportable segments[member]|5169074000|19325000|2018-12-31
+B|2018|Food business, Reportable segments [member]|3997150000|-57616000|2018-12-31
+B|2019|Rice business, Reportable segments[member]|101761719000|501693000|2019-12-31
+B|2019|Feed business, Reportable segments[member]|6799410000|341527000|2019-12-31
+B|2019|Egg business, Reportable segments[member]|5316655000|15340000|2019-12-31
+B|2019|Food business, Reportable segments [member]|3734486000|-499000|2019-12-31
+B|2020|Rice business, Reportable segments[member]|92333666000|287160000|2020-12-31
+B|2020|Feed business, Reportable segments[member]|6727237000|370640000|2020-12-31
+B|2020|Egg business, Reportable segments[member]|4935398000|20725000|2020-12-31
+B|2020|Food business, Reportable segments [member]|3600198000|55768000|2020-12-31
+B|2021|Rice business, Reportable segments[member]|91799842000|874353000|2021-12-31
+B|2021|Feed business, Reportable segments[member]|7449612000|391273000|2021-12-31
+B|2021|Egg business, Reportable segments[member]|5228913000|34341000|2021-12-31
+B|2021|Food business, Reportable segments [member]|3334254000|32660000|2021-12-31
+B|2022|Rice business, Reportable segments[member]|84916068000|1655423000|2022-12-31
+B|2022|Feed business, Reportable segments[member]|9359760000|515634000|2022-12-31
+B|2022|Egg business, Reportable segments[member]|6815438000|21657000|2022-12-31
+B|2022|Food business, Reportable segments [member]|3613044000|45432000|2022-12-31
+B|2023|Rice business, Reportable segments[member]|91817696000|2382453000|2023-12-31
+B|2023|Feed business, Reportable segments[member]|10007521000|493329000|2023-12-31
+B|2023|Egg business, Reportable segments[member]|9815721000|109583000|2023-12-31
+B|2023|Food business, Reportable segments [member]|3194204000|124489000|2023-12-31
+B|2024|Rice business, Reportable segments[member]|96566899000|2643137000|2024-12-31
+B|2024|Feed business|10331180000|496969000|2024-12-31
+B|2024|Egg business|8736019000|274476000|2024-12-31
+B|2024|Food business|3364407000|107385000|2024-12-31
+B|2025|Rice business, Reportable segments[member]|151325910000|8729031000|2025-12-31
+B|2025|Feed business|10556467000|539876000|2025-12-31
+B|2025|Egg business|10882710000|288135000|2025-12-31
+B|2025|Food business|3426252000|38282000|2025-12-31

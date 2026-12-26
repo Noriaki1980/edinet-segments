@@ -1,0 +1,37 @@
+#|2462|ライク株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Comprehensive staffing services|21786808000|2170353000|2018-05-31
+B|2018|Childcare-related services|17776905000|387983000|2018-05-31
+B|2018|Care-related services|5525160000|90964000|2018-05-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|574730000|24685000|2018-05-31
+B|2019|Childcare-related services|20534060000|669805000|2019-05-31
+B|2019|Comprehensive staffing services|20681014000|1773816000|2019-05-31
+B|2019|Care-related services|6175669000|-45020000|2019-05-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|407090000|36618000|2019-05-31
+B|2020|Comprehensive staffing services|20814138000|1902203000|2020-05-31
+B|2020|Childcare-related services|22966693000|514171000|2020-05-31
+B|2020|Care-related services|6984247000|297902000|2020-05-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|307147000|33418000|2020-05-31
+B|2021|Comprehensive staffing services|20301630000|1922172000|2021-05-31
+B|2021|Childcare-related services|26396178000|2118118000|2021-05-31
+B|2021|Care-related services|7252584000|347767000|2021-05-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|323722000|40667000|2021-05-31
+B|2022|Comprehensive staffing services|22087063000|1870309000|2022-05-31
+B|2022|Childcare-related services|27790448000|2579206000|2022-05-31
+B|2022|Care-related services|7506452000|426523000|2022-05-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|258546000|15729000|2022-05-31
+B|2023|Comprehensive staffing services|22981374000|1851019000|2023-05-31
+B|2023|Childcare-related services|29047620000|2359044000|2023-05-31
+B|2023|Care-related services|7748981000|226147000|2023-05-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|237245000|45948000|2023-05-31
+B|2024|Comprehensive staffing services|21863642000|1485156000|2024-05-31
+B|2024|Childcare-related services|30402234000|2453566000|2024-05-31
+B|2024|Care-related services|8111203000|348184000|2024-05-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|92278000|120940000|2024-05-31
+B|2025|Comprehensive staffing services|20642458000|1500333000|2025-05-31
+B|2025|Childcare-related services|33027464000|2175611000|2025-05-31
+B|2025|Care-related services|8564462000|265922000|2025-05-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|101841000|137720000|2025-05-31
+B|2026|Comprehensive staffing services|21982983000|1676293000|2026-05-31
+B|2026|Childcare-related services|35814007000|1917643000|2026-05-31
+B|2026|Care-related services|9382202000|371707000|2026-05-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|136327000|215329000|2026-05-31

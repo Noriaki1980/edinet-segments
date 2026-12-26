@@ -1,0 +1,33 @@
+#|2489|株式会社アドウェイズ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2019|Domestic Advertising Business|36977629000|2613138000|2019-03-31
+B|2019|Apps and Media Business|582451000|-21497000|2019-03-31
+B|2019|Overseas Advertising Business|4084146000|-130084000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|213259000|-84429000|2019-03-31
+B|2020|Domestic Advertising Business|33047467000|2202492000|2020-03-31
+B|2020|Media Contents Business|623023000|56270000|2020-03-31
+B|2020|Overseas Advertising Business|3202087000|-324763000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|432012000|-100347000|2020-03-31
+B|2020|Domestic Advertising Business|41747479000|3555260000|2020-12-31
+B|2020|Media Contents Business|756714000|49707000|2020-12-31
+B|2020|Overseas Advertising Business|5917063000|-117011000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|599335000|-90185000|2020-12-31
+B|2021|Domestic Advertising Business|41747479000|3555260000|2021-03-31
+B|2021|Overseas Advertising Business|5917063000|-117011000|2021-03-31
+B|2021|Media Contents Business|756714000|49707000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|599335000|-90185000|2021-03-31
+B|2021|Domestic Advertising Business|5245077000|2533973000|2021-12-31
+B|2021|Media Contents Business|221266000|56040000|2021-12-31
+B|2021|Overseas Advertising Business|3675362000|335491000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|555869000|-45790000|2021-12-31
+B|2022|Ad platform segment|3624814000|1675870000|2022-12-31
+B|2022|Agency segment|8169904000|2099087000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1620901000|86106000|2022-12-31
+B|2023|Agency segment|7899877000|1537923000|2023-12-31
+B|2023|Ad platform segment|4077238000|1326596000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1546932000|67067000|2023-12-31
+B|2024|Agency segment|7172897000|1154484000|2024-12-31
+B|2024|Ad platform segment|4133232000|781955000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1378370000|359007000|2024-12-31
+B|2025|Ad platform segment|4674219000|1120612000|2025-12-31
+B|2025|Agency segment|6083446000|723134000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1461827000|292752000|2025-12-31

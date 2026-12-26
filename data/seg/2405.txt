@@ -1,0 +1,13 @@
+#|2405|株式会社フジコー|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2019-06-30 · 3 FYs
+B|2017|Construction related recycle, Reportable segments [member]|1456772000|160991000|2017-06-30
+B|2017|Grocery related recycle, Reportable segments [member]|217253000|26137000|2017-06-30
+B|2017|Termite demolition work, Reportable segments [member]|187961000|7601000|2017-06-30
+B|2017|Woody biomass power generation, Reportable segments [member]|1501483000|241795000|2017-06-30
+B|2018|Construction related recycle, Reportable segments [member]|1481400000|150002000|2018-06-30
+B|2018|Grocery related recycle, Reportable segments [member]|165732000|24031000|2018-06-30
+B|2018|Termite demolition work, Reportable segments [member]|211077000|18840000|2018-06-30
+B|2018|Woody biomass power generation, Reportable segments [member]|1569780000|157138000|2018-06-30
+B|2019|Construction related recycle, Reportable segments [member]|1590282000|283104000|2019-06-30
+B|2019|Grocery related recycle, Reportable segments [member]|172638000|-25758000|2019-06-30
+B|2019|Termite demolition work, Reportable segments [member]|238394000|16672000|2019-06-30
+B|2019|Woody biomass power generation, Reportable segments [member]|1920822000|210433000|2019-06-30

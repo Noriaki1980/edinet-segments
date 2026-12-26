@@ -1,0 +1,32 @@
+#|2708|株式会社久世|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Food wholesale, Reportable segments[member]|58139000000|760000000|2018-03-31
+B|2018|Food manufacturing, Reportable segments[member]|4713000000|480000000|2018-03-31
+B|2018|Leasing, Reportable segments[member]|12000000|110000000|2018-03-31
+B|2019|Food wholesale, Reportable segments[member]|61317000000|664000000|2019-03-31
+B|2019|Food manufacturing, Reportable segments[member]|4676000000|452000000|2019-03-31
+B|2019|Leasing, Reportable segments[member]|12000000|114000000|2019-03-31
+B|2020|Food wholesale, Reportable segments[member]|59427000000|350000000|2020-03-31
+B|2020|Food manufacturing, Reportable segments[member]|4924000000|477000000|2020-03-31
+B|2020|Leasing, Reportable segments[member]|4000000|103000000|2020-03-31
+B|2021|Food wholesale, Reportable segments[member]|33898000000|-1604000000|2021-03-31
+B|2021|Food manufacturing, Reportable segments[member]|3951000000|89000000|2021-03-31
+B|2021|Leasing, Reportable segments[member]|4000000|84000000|2021-03-31
+B|2022|Food wholesale|39065000000|-359000000|2022-03-31
+B|2022|Food manufacturing|4668000000|178000000|2022-03-31
+B|2022|Leasing|6000000|96000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|111000000|-24000000|2022-03-31
+B|2023|Food wholesale|50744000000|1271000000|2023-03-31
+B|2023|Food manufacturing|5595000000|386000000|2023-03-31
+B|2023|Leasing|5000000|102000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|115000000|-41000000|2023-03-31
+B|2024|Food wholesale|58186000000|2284000000|2024-03-31
+B|2024|Food manufacturing|6155000000|537000000|2024-03-31
+B|2024|Leasing|7000000|108000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|125000000|-48000000|2024-03-31
+B|2025|Food wholesale|61834000000|2416000000|2025-03-31
+B|2025|Food manufacturing|6591000000|442000000|2025-03-31
+B|2025|Leasing|6000000|111000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|135000000|-57000000|2025-03-31
+B|2026|Food wholesale|66419000000|2560000000|2026-03-31
+B|2026|Food manufacturing|6920000000|869000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|163000000|29000000|2026-03-31

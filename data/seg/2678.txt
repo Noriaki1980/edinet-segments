@@ -1,0 +1,28 @@
+#|2678|アスクル株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-20 · 9 FYs
+B|2018|E-commerce, Reportable segment [member]|353316000000|3797000000|2018-05-20
+B|2018|Logistics, Reportable segment [member]|6422000000|997000000|2018-05-20
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|706000000|22000000|2018-05-20
+B|2019|E-commerce, Reportable segment [member]|381093000000|5025000000|2019-05-20
+B|2019|Logistics, Reportable segment [member]|5558000000|-517000000|2019-05-20
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|819000000|22000000|2019-05-20
+B|2020|E-commerce, Reportable segment [member]|392406000000|9188000000|2020-05-20
+B|2020|Logistics, Reportable segment [member]|7197000000|-400000000|2020-05-20
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|773000000|59000000|2020-05-20
+B|2021|E-commerce, Reportable segment [member]|413781000000|14988000000|2021-05-20
+B|2021|Logistics, Reportable segment [member]|7677000000|-1100000000|2021-05-20
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|692000000|71000000|2021-05-20
+B|2022|E-commerce|418698000000|14346000000|2022-05-20
+B|2022|Logistics|9030000000|-34000000|2022-05-20
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|788000000|0|2022-05-20
+B|2023|E-commerce|437120000000|14940000000|2023-05-20
+B|2023|Logistics|8701000000|-324000000|2023-05-20
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|890000000|12000000|2023-05-20
+B|2024|E-commerce, Reportable segment [member]|462374000000|17097000000|2024-05-20
+B|2024|Logistics, Reportable segment [member]|8558000000|-146000000|2024-05-20
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|749000000|29000000|2024-05-20
+B|2025|E-commerce|472226000000|14255000000|2025-05-20
+B|2025|Logistics|8215000000|-299000000|2025-05-20
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|659000000|99000000|2025-05-20
+B|2026|E-commerce|393081000000|-16270000000|2026-05-20
+B|2026|Logistics|6276000000|-1199000000|2026-05-20
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|840000000|10000000|2026-05-20

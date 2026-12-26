@@ -1,0 +1,15 @@
+#|2773|株式会社ミューチュアル|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Industrial machine business|11674590000|1717369000|2017-03-31
+B|2017|Industrial diamond business|474798000|56674000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|69848000|11135000|2017-03-31
+B|2018|Industrial machine business|7773850000|791060000|2018-03-31
+B|2018|Industrial diamond business|503598000|45729000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|73535000|9725000|2018-03-31
+B|2019|Industrial machine business|10512955000|1469072000|2019-03-31
+B|2019|Industrial diamond business|553715000|76244000|2019-03-31
+B|2020|Industrial machine business|11385868000|1721227000|2020-03-31
+B|2020|Industrial diamond business|461640000|52072000|2020-03-31
+B|2021|Industrial machine business|10878292000|1733677000|2021-03-31
+B|2021|Industrial diamond business|407914000|47476000|2021-03-31
+B|2022|Industrial machine business|8972015000|1263444000|2022-03-31
+B|2022|Industrial diamond business|446746000|61471000|2022-03-31

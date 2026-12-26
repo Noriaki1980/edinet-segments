@@ -1,0 +1,17 @@
+#|2579|コカ・コーラ ボトラーズジャパンホールディングス株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 6 FYs
+B|2016|Soft Drink Segment|428394000000|18369000000|2016-12-31
+B|2016|Health-care Skin-care Segment|32061000000|2774000000|2016-12-31
+B|2017|Soft Drink Segment|842885000000|37422000000|2017-12-31
+B|2017|Health-care Skin-care Segment|29737000000|3156000000|2017-12-31
+B|2018|Beverage business segment, Reportable segment [member]|899863000000|8864000000|2018-12-31
+B|2018|Health-care Skin-care segment, Reportable segment [member]|27444000000|5818000000|2018-12-31
+B|2019|Beverage business segment, Reportable segment [member]|890009000000|-58904000000|2019-12-31
+B|2019|Health-care Skin-care segment, Reportable segment [member]|24774000000|3515000000|2019-12-31
+B|2024|Vending business|410954000000|5189000000|2024-12-31
+B|2024|OTC business|410852000000|49625000000|2024-12-31
+B|2024|Food service business|41867000000|6884000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|29008000000|-49652000000|2024-12-31
+B|2025|Vending business|399880000000|11266000000|2025-12-31
+B|2025|OTC business|417949000000|46975000000|2025-12-31
+B|2025|Food service business|45323000000|8775000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30652000000|-42491000000|2025-12-31

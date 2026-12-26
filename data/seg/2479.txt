@@ -1,0 +1,17 @@
+#|2479|株式会社ジェイテック|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Technical outsourcing business|3138554000|428399000|2017-03-31
+B|2017|General Worker Dispatching and Engineer Dispatching|192362000|-4586000|2017-03-31
+B|2018|Technical outsourcing business|2909714000|385513000|2018-03-31
+B|2018|General Worker Dispatching and Engineer Dispatching|144959000|9376000|2018-03-31
+B|2019|Technical outsourcing business|2974142000|468871000|2019-03-31
+B|2019|General Worker Dispatching and Engineer Dispatching|151572000|24427000|2019-03-31
+B|2020|Technical outsourcing business|2915983000|455095000|2020-03-31
+B|2020|General Worker Dispatching and Engineer Dispatching|118428000|6844000|2020-03-31
+B|2021|Technical outsourcing business|2712560000|316507000|2021-03-31
+B|2021|General Worker Dispatching and Engineer Dispatching|59283000|-23955000|2021-03-31
+B|2022|Technical outsourcing business|2958102000|264841000|2022-03-31
+B|2022|General Worker Dispatching and Engineer Dispatching|33404000|-28790000|2022-03-31
+B|2023|Technical outsourcing business|3145350000|547416000|2023-03-31
+B|2023|General Worker Dispatching and Engineer Dispatching|32597000|5072000|2023-03-31
+B|2024|Technical outsourcing business|3217085000|576574000|2024-03-31
+B|2024|General Worker Dispatching and Engineer Dispatching|25879000|-4021000|2024-03-31

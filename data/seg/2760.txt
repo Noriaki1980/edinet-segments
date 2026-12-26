@@ -1,0 +1,19 @@
+#|2760|東京エレクトロン デバイス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Semiconductor and electronic device, Reportable segments [member]|142076000000|1619000000|2018-03-31
+B|2018|Computer system, Reportable segments [member]|17764000000|1018000000|2018-03-31
+B|2019|Semiconductor and electronic device, Reportable segments [member]|119660000000|1319000000|2019-03-31
+B|2019|Computer system, Reportable segments [member]|21340000000|1757000000|2019-03-31
+B|2020|Semiconductor and electronic device, Reportable segments [member]|110138000000|871000000|2020-03-31
+B|2020|Computer system, Reportable segments [member]|25255000000|2701000000|2020-03-31
+B|2021|Semiconductor and electronic device, Reportable segments [member]|119334000000|1790000000|2021-03-31
+B|2021|Computer system, Reportable segments [member]|23933000000|2834000000|2021-03-31
+B|2022|Semiconductor and electronic device|156446000000|5083000000|2022-03-31
+B|2022|Computer system|23460000000|2234000000|2022-03-31
+B|2023|Semiconductor and electronic device|211094000000|10459000000|2023-03-31
+B|2023|Computer system|29255000000|2019000000|2023-03-31
+B|2024|Semiconductor and electronic device|209909000000|10459000000|2024-03-31
+B|2024|Computer system|32978000000|3463000000|2024-03-31
+B|2025|Semiconductor and electronic device, Reportable segments [member]|179051000000|6149000000|2025-03-31
+B|2025|Computer system|37327000000|5266000000|2025-03-31
+B|2026|Semiconductor and electronic device, Reportable segments [member]|162543000000|3208000000|2026-03-31
+B|2026|Computer system|41204000000|6542000000|2026-03-31

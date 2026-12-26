@@ -1,0 +1,23 @@
+#|2437|Shinwa Wise Holdings株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Auction-related business|1475879000|140601000|2018-05-31
+B|2018|Energy-related business|1262679000|-226600000|2018-05-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|42808000|6552000|2018-05-31
+B|2019|Auction-related business|2133566000|63494000|2019-05-31
+B|2019|Energy-related business|747287000|-64779000|2019-05-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51604000|26739000|2019-05-31
+B|2020|Auction-related business|1538425000|-146361000|2020-05-31
+B|2020|Energy-related business|175118000|-34590000|2020-05-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5611000|-417000|2020-05-31
+B|2021|Auction-related business|1869280000|275843000|2021-05-31
+B|2021|Energy-related business|937177000|51555000|2021-05-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6688000|2068000|2021-05-31
+B|2022|Auction-related business|2479524000|582108000|2022-05-31
+B|2022|Energy-related business|149941000|-17161000|2022-05-31
+B|2023|Auction-related business|3453140000|699492000|2023-05-31
+B|2023|Energy-related business|194075000|4066000|2023-05-31
+B|2024|Auction-related business|2009993000|-39259000|2024-05-31
+B|2024|Energy-related business|26006000|-30149000|2024-05-31
+B|2025|Auction-related business|2037021000|194306000|2025-05-31
+B|2025|Energy-related business|30567000|-15326000|2025-05-31
+B|2026|Auction-related business|1554119000|29262000|2026-05-31
+B|2026|Energy-related business|23766000|-747000|2026-05-31

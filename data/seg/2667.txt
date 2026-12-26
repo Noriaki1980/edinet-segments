@@ -1,0 +1,8 @@
+#|2667|株式会社イメージワン|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2023-09-30 · 3 FYs
+B|2017|Medical image, Reportable segments[member]|1274821000|83504000|2017-09-30
+B|2017|Satellite image, Reportable segments[member]|110696000|22776000|2017-09-30
+B|2017|Web Service, Reportable segment [member]|153000|-69030000|2017-09-30
+B|2022|Healthcare solution|2765412000|162331000|2022-09-30
+B|2022|Global Environment Solution Business, Reportable segment [member]|666199000|-79276000|2022-09-30
+B|2023|Global Environment Solution Business|1633778000|3619000|2023-09-30
+B|2023|Healthcare solution, Reportable segment [member]|1341545000|-265188000|2023-09-30

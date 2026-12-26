@@ -1,0 +1,42 @@
+#|2395|株式会社新日本科学|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Preclinical Services|13904878000|-623505000|2018-03-31
+B|2018|Clinical Services|1741530000|127425000|2018-03-31
+B|2018|Translational Research|39687000|-245819000|2018-03-31
+B|2018|Medipolis|912459000|12180000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1995000|45637000|2018-03-31
+B|2019|Preclinical Services|13717246000|1386047000|2019-03-31
+B|2019|Translational Research|11535000|-299312000|2019-03-31
+B|2019|Clinical Services|981292000|56891000|2019-03-31
+B|2019|Medipolis|931270000|-239341000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17332000|-33808000|2019-03-31
+B|2020|Preclinical Services|13084437000|2870042000|2020-03-31
+B|2020|Translational Research|1202000|-503355000|2020-03-31
+B|2020|Clinical Services|453977000|67886000|2020-03-31
+B|2020|Medipolis|964483000|2568000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56984000|-83886000|2020-03-31
+B|2021|Translational Research|12242000|-708029000|2021-03-31
+B|2021|Medipolis|512939000|-54903000|2021-03-31
+B|2021|CRO Services|14435282000|3393225000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|150083000|-35471000|2021-03-31
+B|2022|Translational Research|12062000|-746987000|2022-03-31
+B|2022|Medipolis|528035000|-17798000|2022-03-31
+B|2022|CRO Services|16943913000|5035685000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|264470000|41581000|2022-03-31
+B|2023|Translational Research|16480000|-879983000|2023-03-31
+B|2023|Medipolis|600834000|-203978000|2023-03-31
+B|2023|CRO Services|23924368000|6336629000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|549221000|110905000|2023-03-31
+B|2024|Translational Research|11670000|-2465386000|2024-03-31
+B|2024|Medipolis|477550000|-254432000|2024-03-31
+B|2024|CRO Services|25660795000|6998954000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|300452000|88246000|2024-03-31
+B|2025|Translational Research|54161000|-3680520000|2025-03-31
+B|2025|CRO Services|31514523000|7257733000|2025-03-31
+B|2025|Medipolis|470398000|-422318000|2025-03-31
+B|2025|US Asset Management|45980000|-60500000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|328743000|-26611000|2025-03-31
+B|2026|Translational Research|105514000|-4028787000|2026-03-31
+B|2026|CRO Services|31204872000|6909191000|2026-03-31
+B|2026|Medipolis|717061000|-65892000|2026-03-31
+B|2026|US Asset Management|184402000|-1490000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|313109000|13199000|2026-03-31
