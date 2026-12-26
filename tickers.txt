@@ -1,0 +1,2 @@
+# One securities code per line (4 digits / alphanumeric, ".T" optional)
+6758
