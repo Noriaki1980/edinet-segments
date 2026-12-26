@@ -1,0 +1,7 @@
+#|1960|株式会社サンテック|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 3 FYs
+B|2024|Facility installation business|50172000000|-887000000|2024-03-31
+B|2024|Equipment production business|559000000|-100000000|2024-03-31
+B|2025|Facility installation business|67277000000|2531000000|2025-03-31
+B|2025|Equipment production business|581000000|-54000000|2025-03-31
+B|2026|Facility installation business|60505000000|3376000000|2026-03-31
+B|2026|Equipment production business|572000000|-59000000|2026-03-31

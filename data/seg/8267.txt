@@ -1,0 +1,52 @@
+#|8267|イオン株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Health and Wellness, Reportable segment [member]|878291000000|35625000000|2020-02-28
+B|2020|Financial services, Reportable segment [member]|436936000000|70464000000|2020-02-28
+B|2020|SC development, Reportable segment [member]|290482000000|63279000000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3297000000|1558000000|2020-02-28
+B|2020|Adjustments|-50337000000|564000000|2020-02-28
+B|2020|Health and Wellness, Reportable segment [member]|882857000000|35029000000|2020-02-29
+B|2020|Financial services, Reportable segment [member]|436936000000|70464000000|2020-02-29
+B|2020|SC development, Reportable segment [member]|290482000000|63279000000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3260000000|1789000000|2020-02-29
+B|2020|Adjustments|-50337000000|724000000|2020-02-29
+B|2021|Health and Wellness, Reportable segment [member]|955893000000|41532000000|2021-02-28
+B|2021|Financial services, Reportable segment [member]|438870000000|42648000000|2021-02-28
+B|2021|SC development, Reportable segment [member]|250532000000|35738000000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7089000000|2357000000|2021-02-28
+B|2021|Adjustments|-40225000000|4932000000|2021-02-28
+B|2022|Discount Store|387039000000|2759000000|2022-02-28
+B|2022|Health and Wellness|1030230000000|41909000000|2022-02-28
+B|2022|Financial services, Reportable segment [member]|421803000000|61791000000|2022-02-28
+B|2022|SC development|285884000000|38870000000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7995000000|-521000000|2022-02-28
+B|2022|Adjustments|-42405000000|-1576000000|2022-02-28
+B|2023|Discount Store|382646000000|3682000000|2023-02-28
+B|2023|Health and Wellness|1148940000000|44828000000|2023-02-28
+B|2023|Financial services|403040000000|60313000000|2023-02-28
+B|2023|SC development|360441000000|45242000000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4833000000|-5422000000|2023-02-28
+B|2023|Adjustments|-47608000000|1067000000|2023-02-28
+B|2024|Discount Store|399207000000|8489000000|2024-02-28
+B|2024|Health and Wellness|1234329000000|42600000000|2024-02-28
+B|2024|Financial services|424722000000|51231000000|2024-02-28
+B|2024|SC development, Reportable segment [member]|383652000000|47348000000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10481000000|-11474000000|2024-02-28
+B|2024|Adjustments|-51394000000|14709000000|2024-02-28
+B|2024|Discount Store|399207000000|8489000000|2024-02-29
+B|2024|Health and Wellness|1234329000000|42600000000|2024-02-29
+B|2024|Financial services|424722000000|51231000000|2024-02-29
+B|2024|SC development|383652000000|47348000000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10924000000|-11555000000|2024-02-29
+B|2024|Adjustments|-51394000000|14780000000|2024-02-29
+B|2025|Discount Store|410235000000|7991000000|2025-02-28
+B|2025|Health and Wellness|1321997000000|36007000000|2025-02-28
+B|2025|Financial services|467023000000|61165000000|2025-02-28
+B|2025|SC development, Reportable segment [member]|409338000000|53035000000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15421000000|-10072000000|2025-02-28
+B|2025|Adjustments|-54924000000|7700000000|2025-02-28
+B|2026|Discount Store, Reportable segment [member]|429219000000|7233000000|2026-02-28
+B|2026|Health and Wellness|1632463000000|52368000000|2026-02-28
+B|2026|Financial services|486237000000|60871000000|2026-02-28
+B|2026|SC development|431506000000|70916000000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25403000000|-14134000000|2026-02-28
+B|2026|Adjustments|-60217000000|4670000000|2026-02-28

@@ -1,0 +1,25 @@
+#|7419|株式会社ノジマ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8163000000|469000000|2018-03-31
+B|2018|Adjustments|-1521000000|-389000000|2018-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8045000000|750000000|2019-03-31
+B|2019|Adjustments|-1464000000|-216000000|2019-03-31
+B|2020|Overseas Business, Reportable segment [member]|46607000000|-123000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7497000000|663000000|2020-03-31
+B|2021|Overseas Business, Reportable segment [member]|39947000000|2893000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10139000000|28901000000|2021-03-31
+B|2022|Overseas Business|43005000000|2102000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12399000000|1563000000|2022-03-31
+B|2023|Overseas Business|51443000000|1508000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8677000000|1328000000|2023-03-31
+B|2024|Overseas Business|69436000000|-329000000|2024-03-31
+B|2024|Financial business|6010000000|1795000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9406000000|1844000000|2024-03-31
+B|2025|Overseas Business|81359000000|953000000|2025-03-31
+B|2025|Financial business|5285000000|1153000000|2025-03-31
+B|2025|Product Buisiness, Reportable segment [member]|17514000000|854000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15602000000|2798000000|2025-03-31
+B|2026|Overseas Business|86672000000|1092000000|2026-03-31
+B|2026|Financial business|1851000000|437000000|2026-03-31
+B|2026|Product Business|64984000000|4944000000|2026-03-31
+B|2026|Media business|24835000000|1595000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3741000000|1391000000|2026-03-31

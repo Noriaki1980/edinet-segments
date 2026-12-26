@@ -1,0 +1,19 @@
+#|8037|カメイ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21244000000|1149000000|2018-03-31
+B|2018|Adjustments|-7127000000|-2381000000|2018-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20165000000|1038000000|2019-03-31
+B|2019|Adjustments|-7407000000|-2352000000|2019-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18974000000|858000000|2020-03-31
+B|2020|Adjustments|-8128000000|-2017000000|2020-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17346000000|1235000000|2021-03-31
+B|2021|Adjustments|-7907000000|-1526000000|2021-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16090000000|1348000000|2022-03-31
+B|2022|Adjustments|-9398000000|-1750000000|2022-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16075000000|1315000000|2023-03-31
+B|2023|Adjustments|-11168000000|-1946000000|2023-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16606000000|1447000000|2024-03-31
+B|2024|Adjustments|-11134000000|-2212000000|2024-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15605000000|1186000000|2025-03-31
+B|2025|Adjustments|-13407000000|-2599000000|2025-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16370000000|1489000000|2026-03-31
+B|2026|Adjustments|-12591000000|-3067000000|2026-03-31
