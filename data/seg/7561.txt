@@ -1,0 +1,42 @@
+#|7561|株式会社ハークスレイ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Takeout food business|18925979000|1113241000|2018-03-31
+B|2018|Consignment store business|23853826000|494375000|2018-03-31
+B|2018|Store management business|616471000|356237000|2018-03-31
+B|2018|Fresh bakery business|1378830000|-162635000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1600266000|45493000|2018-03-31
+B|2019|Takeout food business|18202000000|1182000000|2019-03-31
+B|2019|Consignment store business|24208000000|714000000|2019-03-31
+B|2019|Store management business|607000000|333000000|2019-03-31
+B|2019|Fresh bakery business|1306000000|-39000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1627000000|35000000|2019-03-31
+B|2020|Takeout food business|17794000000|1038000000|2020-03-31
+B|2020|Consignment store business|25168000000|862000000|2020-03-31
+B|2020|Store management business|795000000|369000000|2020-03-31
+B|2020|Fresh bakery business|1215000000|-50000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2408000000|59000000|2020-03-31
+B|2021|Takeout food business|16191000000|1216000000|2021-03-31
+B|2021|Consignment store business|14982000000|735000000|2021-03-31
+B|2021|Store management business|728000000|218000000|2021-03-31
+B|2021|Logistics Food processing business|2350000000|71000000|2021-03-31
+B|2021|Catering business|149000000|-305000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|725000000|-180000000|2021-03-31
+B|2022|Takeout food business|15587000000|802000000|2022-03-31
+B|2022|Consignment store business|8068000000|919000000|2022-03-31
+B|2022|Store management business|6026000000|872000000|2022-03-31
+B|2022|Logistics Food processing business|2993000000|52000000|2022-03-31
+B|2022|Catering business|528000000|-121000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|235000000|62000000|2022-03-31
+B|2022|Adjustments|-1708000000|-1484000000|2022-03-31
+B|2023|Takeout food business|16686000000|257000000|2023-03-31
+B|2023|Store asset and solution business|11524000000|1691000000|2023-03-31
+B|2023|Logistics Food processing business|7401000000|212000000|2023-03-31
+B|2023|Adjustments|1000000|-1183000000|2023-03-31
+B|2024|Takeout food business|16794000000|259000000|2024-03-31
+B|2024|Store asset and solution business|15428000000|1956000000|2024-03-31
+B|2024|Logistics Food processing business|14538000000|673000000|2024-03-31
+B|2025|Takeout lunch business|17196000000|-72000000|2025-03-31
+B|2025|Store asset and solution business|11820000000|1734000000|2025-03-31
+B|2025|Logistics Food processing business|16158000000|888000000|2025-03-31
+B|2026|Takeout lunch business|16533000000|320000000|2026-03-31
+B|2026|Store asset and solution business|14003000000|2228000000|2026-03-31
+B|2026|Logistics Food processing business|21890000000|835000000|2026-03-31

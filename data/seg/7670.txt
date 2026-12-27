@@ -1,0 +1,19 @@
+#|7670|オーウエル株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Paint-related Business, Reportable segment [member]|49807000000|2326000000|2018-03-31
+B|2018|Electrical and Electronics Components Business, Reportable segment [member]|13942000000|606000000|2018-03-31
+B|2019|Paint-related Business, Reportable segment [member]|50280000000|2428000000|2019-03-31
+B|2019|Electrical and Electronics Components Business, Reportable segment [member]|14391000000|483000000|2019-03-31
+B|2020|Paint-related Business, Reportable segment [member]|49290000000|2210000000|2020-03-31
+B|2020|Electrical and Electronics Components Business, Reportable segment [member]|15217000000|191000000|2020-03-31
+B|2021|Paint-related Business, Reportable segment [member]|41170000000|1404000000|2021-03-31
+B|2021|Electrical and Electronics Components Business, Reportable segment [member]|13450000000|124000000|2021-03-31
+B|2022|Paint-related Business, Reportable segment [member]|41931000000|1633000000|2022-03-31
+B|2022|Electrical and Electronics Components Business, Reportable segment [member]|15013000000|230000000|2022-03-31
+B|2023|Paint-related Business, Reportable segment [member]|46393000000|1917000000|2023-03-31
+B|2023|Electrical and Electronics Components Business, Reportable segment [member]|17935000000|517000000|2023-03-31
+B|2024|Paint-related Business|49701000000|2442000000|2024-03-31
+B|2024|Electrical and Electronics Components Business|21348000000|451000000|2024-03-31
+B|2025|Paint-related Business|48972000000|2482000000|2025-03-31
+B|2025|Electrical and Electronics Components Business|20443000000|574000000|2025-03-31
+B|2026|Paint-related Business|47861000000|2253000000|2026-03-31
+B|2026|Electrical and Electronics Components Business|20407000000|761000000|2026-03-31

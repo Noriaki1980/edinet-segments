@@ -1,0 +1,55 @@
+#|7634|株式会社星医療酸器|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Medical gas related, Reportable segments[member]|3330836000|430752000|2018-03-31
+B|2018|Home medical treatment related, Reportable segments[member]|4235372000|539143000|2018-03-31
+B|2018|Medical gas equipment installation related, Reportable segments[member]|1290965000|159593000|2018-03-31
+B|2018|Care welfare related, Reportable segments[member]|653969000|102242000|2018-03-31
+B|2018|Nursing home, Reportable segments[member]|274533000|-66041000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|648898000|83740000|2018-03-31
+B|2019|Medical gas related, Reportable segments[member]|3363092000|378754000|2019-03-31
+B|2019|Home medical treatment related, Reportable segments[member]|4410825000|649046000|2019-03-31
+B|2019|Medical gas equipment installation related, Reportable segments[member]|1378427000|140106000|2019-03-31
+B|2019|Care welfare related, Reportable segments[member]|681415000|71935000|2019-03-31
+B|2019|Nursing home, Reportable segments[member]|322587000|-24169000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|670325000|83424000|2019-03-31
+B|2020|Medical gas related, Reportable segments[member]|3347382000|193375000|2020-03-31
+B|2020|Home medical treatment related, Reportable segments[member]|4551174000|578603000|2020-03-31
+B|2020|Nursing home, Reportable segments[member]|335279000|2981000|2020-03-31
+B|2020|Medical gas equipment installation related, Reportable segments[member]|1100461000|146387000|2020-03-31
+B|2020|Care welfare related, Reportable segments[member]|716514000|36096000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|827849000|80177000|2020-03-31
+B|2021|Medical gas related, Reportable segments[member]|3265465000|450073000|2021-03-31
+B|2021|Home medical treatment related, Reportable segments[member]|4903564000|510021000|2021-03-31
+B|2021|Medical gas equipment installation related, Reportable segments[member]|1226648000|155488000|2021-03-31
+B|2021|Care welfare related, Reportable segments[member]|834285000|141706000|2021-03-31
+B|2021|Nursing home, Reportable segments[member]|368520000|24166000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1210799000|159536000|2021-03-31
+B|2022|Medical gas related|3502636000|568956000|2022-03-31
+B|2022|Home medical treatment related|5500510000|579857000|2022-03-31
+B|2022|Medical gas equipment installation related, Reportable segments[member]|1128546000|195878000|2022-03-31
+B|2022|Care welfare related|936164000|70928000|2022-03-31
+B|2022|Nursing home|359603000|10018000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1344325000|169569000|2022-03-31
+B|2023|Medical gas related|3640355000|481158000|2023-03-31
+B|2023|Home medical treatment related|5978802000|836897000|2023-03-31
+B|2023|Medical gas equipment installation related, Reportable segments[member]|1725313000|264973000|2023-03-31
+B|2023|Care welfare related|965997000|14999000|2023-03-31
+B|2023|Nursing home|350502000|29198000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1118807000|150628000|2023-03-31
+B|2024|Medical gas related, Reportable segments[member]|3825291000|609195000|2024-03-31
+B|2024|Home medical treatment related|6305819000|800057000|2024-03-31
+B|2024|Medical gas equipment installation related|2056532000|344403000|2024-03-31
+B|2024|Care welfare related|1211464000|40434000|2024-03-31
+B|2024|Nursing home|349989000|16858000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1029113000|150853000|2024-03-31
+B|2025|Medical gas related|4002087000|635680000|2025-03-31
+B|2025|Home medical treatment related, Reportable segments[member]|6730979000|907121000|2025-03-31
+B|2025|Medical gas equipment installation related|1860747000|272059000|2025-03-31
+B|2025|Care welfare related|1162159000|44266000|2025-03-31
+B|2025|Nursing home|331153000|-18174000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1015202000|141335000|2025-03-31
+B|2026|Medical gas related|3944024000|461744000|2026-03-31
+B|2026|Home medical treatment related|7226321000|999363000|2026-03-31
+B|2026|Medical gas equipment installation related, Reportable segments[member]|1719640000|275996000|2026-03-31
+B|2026|Care welfare related|1194421000|61213000|2026-03-31
+B|2026|Nursing home, Reportable segments[member]|350293000|-15567000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1085426000|136473000|2026-03-31

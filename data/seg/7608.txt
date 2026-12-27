@@ -1,0 +1,19 @@
+#|7608|株式会社エスケイジャパン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Amusement business|4478510000|551828000|2020-02-28
+B|2020|Fancy goods production and distribution business|2127126000|58138000|2020-02-28
+B|2020|Amusement business|4478510000|551828000|2020-02-29
+B|2020|Fancy goods production and distribution business|2127126000|58138000|2020-02-29
+B|2021|Amusement business|2994764000|184853000|2021-02-28
+B|2021|Fancy goods production and distribution business|2362869000|39808000|2021-02-28
+B|2022|Amusement business|4156933000|329128000|2022-02-28
+B|2022|Fancy goods production and distribution business|2341739000|125718000|2022-02-28
+B|2023|Amusement business|7211688000|505172000|2023-02-28
+B|2023|Fancy goods production and distribution business|2519723000|72233000|2023-02-28
+B|2024|Amusement business|7311581000|765627000|2024-02-28
+B|2024|Fancy goods production and distribution business|3301341000|226704000|2024-02-28
+B|2024|Amusement business|7311581000|765627000|2024-02-29
+B|2024|Fancy goods production and distribution business|3301341000|226704000|2024-02-29
+B|2025|Amusement business|9709854000|1026581000|2025-02-28
+B|2025|Fancy goods production and distribution business|3564899000|202489000|2025-02-28
+B|2026|Amusement business|12266016000|1582485000|2026-02-28
+B|2026|Fancy goods production and distribution business|3966616000|277451000|2026-02-28

@@ -1,0 +1,46 @@
+#|7570|橋本総業ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Plumber equipment|41249000000|4731000000|2018-03-31
+B|2018|Sanitary equipment|37791000000|3677000000|2018-03-31
+B|2018|Household appliance|21475000000|1814000000|2018-03-31
+B|2018|Air-conditioning and Pumping equipment|26294000000|2242000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1546000000|542000000|2018-03-31
+B|2019|Plumber equipment|42895000000|4983000000|2019-03-31
+B|2019|Sanitary equipment|38036000000|3865000000|2019-03-31
+B|2019|Household appliance|21615000000|1842000000|2019-03-31
+B|2019|Air-conditioning and Pumping equipment|28917000000|2435000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1479000000|516000000|2019-03-31
+B|2020|Plumber equipment|42243000000|5053000000|2020-03-31
+B|2020|Sanitary equipment|39955000000|4325000000|2020-03-31
+B|2020|Household appliance|22627000000|1969000000|2020-03-31
+B|2020|Air-conditioning and Pumping equipment|31251000000|2635000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1737000000|628000000|2020-03-31
+B|2021|Plumber equipment|38201000000|4731000000|2021-03-31
+B|2021|Sanitary equipment|40889000000|4391000000|2021-03-31
+B|2021|Household appliance|23192000000|2043000000|2021-03-31
+B|2021|Air-conditioning and Pumping equipment|30630000000|2538000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1776000000|626000000|2021-03-31
+B|2022|Plumber equipment|39408000000|4961000000|2022-03-31
+B|2022|Sanitary equipment|42226000000|4536000000|2022-03-31
+B|2022|Household appliance|24317000000|2210000000|2022-03-31
+B|2022|Air-conditioning and Pumping equipment|30110000000|2710000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1543000000|112000000|2022-03-31
+B|2023|Plumber equipment|42837000000|5697000000|2023-03-31
+B|2023|Sanitary equipment|43696000000|4555000000|2023-03-31
+B|2023|Household appliance|26999000000|2527000000|2023-03-31
+B|2023|Air-conditioning and Pumping equipment|32892000000|2901000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1764000000|87000000|2023-03-31
+B|2024|Plumber equipment|45566000000|6118000000|2024-03-31
+B|2024|Sanitary equipment|45657000000|4672000000|2024-03-31
+B|2024|Household appliance|26936000000|2464000000|2024-03-31
+B|2024|Air-conditioning and Pumping equipment|36186000000|3309000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1286000000|-132000000|2024-03-31
+B|2025|Plumber equipment|46685000000|6149000000|2025-03-31
+B|2025|Sanitary equipment|47219000000|4865000000|2025-03-31
+B|2025|Household appliance|29414000000|2717000000|2025-03-31
+B|2025|Air-conditioning and Pumping equipment|40598000000|3667000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1421000000|42000000|2025-03-31
+B|2026|Plumber equipment|48770000000|6360000000|2026-03-31
+B|2026|Sanitary equipment|46691000000|4764000000|2026-03-31
+B|2026|Household appliance|30453000000|2793000000|2026-03-31
+B|2026|Air-conditioning and Pumping equipment|44008000000|4032000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2538000000|343000000|2026-03-31

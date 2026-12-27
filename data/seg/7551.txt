@@ -1,0 +1,46 @@
+#|7551|株式会社ウェッズ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automotive parts wholesale business|24286194000|1608532000|2018-03-31
+B|2018|Logistics business|1154885000|52421000|2018-03-31
+B|2018|Automotive parts retail business|1799018000|35064000|2018-03-31
+B|2018|Welfare busines|442128000|-26010000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1097905000|73185000|2018-03-31
+B|2019|Automotive parts wholesale business|24192556000|1291848000|2019-03-31
+B|2019|Logistics business|4804583000|358140000|2019-03-31
+B|2019|Automotive parts retail business|1875467000|37931000|2019-03-31
+B|2019|Welfare busines|409284000|-43803000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1251186000|55771000|2019-03-31
+B|2020|Automotive parts wholesale business|21572664000|895092000|2020-03-31
+B|2020|Logistics business|4980403000|319537000|2020-03-31
+B|2020|Automotive parts retail business|1931150000|35084000|2020-03-31
+B|2020|Welfare busines|403058000|-6107000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1220983000|68425000|2020-03-31
+B|2021|Automotive parts wholesale business|22308567000|1231366000|2021-03-31
+B|2021|Logistics business|4848962000|198949000|2021-03-31
+B|2021|Automotive parts retail business|2197740000|29255000|2021-03-31
+B|2021|Welfare busines|427469000|40059000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1084490000|49689000|2021-03-31
+B|2022|Automotive parts wholesale business|25057028000|1033391000|2022-03-31
+B|2022|Logistics business|5791160000|315225000|2022-03-31
+B|2022|Automotive parts retail business|2449752000|112214000|2022-03-31
+B|2022|Welfare busines|439998000|28499000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1034929000|30957000|2022-03-31
+B|2023|Automotive parts wholesale business|26232355000|1898507000|2023-03-31
+B|2023|Logistics business|6395021000|419598000|2023-03-31
+B|2023|Automotive parts retail business|2612513000|143272000|2023-03-31
+B|2023|Welfare busines|518380000|55423000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|739511000|12562000|2023-03-31
+B|2024|Automotive parts wholesale business|24550531000|1378248000|2024-03-31
+B|2024|Logistics business|6555914000|475157000|2024-03-31
+B|2024|Automotive parts retail business|2517882000|87644000|2024-03-31
+B|2024|Welfare busines|484282000|35428000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|673210000|9575000|2024-03-31
+B|2025|Automotive parts wholesale business|25347896000|1524826000|2025-03-31
+B|2025|Logistics business|6691491000|545528000|2025-03-31
+B|2025|Automotive parts retail business|2467608000|59636000|2025-03-31
+B|2025|Welfare busines|507142000|38552000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|124146000|79639000|2025-03-31
+B|2026|Automotive parts wholesale business|24816912000|1288418000|2026-03-31
+B|2026|Logistics business|6412301000|339184000|2026-03-31
+B|2026|Automotive parts retail business|2648436000|138981000|2026-03-31
+B|2026|Welfare busines|539814000|73350000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|113261000|64624000|2026-03-31

@@ -1,0 +1,19 @@
+#|7601|株式会社ポプラ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 6 FYs
+B|2022|Smartstore|5224597000|-919382000|2022-02-28
+B|2022|LawsonPoplar|7234925000|-234042000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1170002000|9568000|2022-02-28
+B|2023|Smartstore|4983920000|76067000|2023-02-28
+B|2023|LawsonPoplar|7244561000|437800000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|836412000|21390000|2023-02-28
+B|2024|Smartstore|5164546000|-34323000|2024-02-28
+B|2024|LawsonPoplar|6350865000|754871000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|854659000|28281000|2024-02-28
+B|2024|Smartstore|5164546000|-34323000|2024-02-29
+B|2024|LawsonPoplar|6350865000|754871000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|854659000|28281000|2024-02-29
+B|2025|Smartstore|5078122000|-135302000|2025-02-28
+B|2025|LawsonPoplar|6126395000|877008000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|823532000|1935000|2025-02-28
+B|2026|Smartstore|5001533000|-316699000|2026-02-28
+B|2026|LawsonPoplar|5969821000|943229000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|682692000|2213000|2026-02-28

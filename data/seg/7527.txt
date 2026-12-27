@@ -1,0 +1,26 @@
+#|7527|株式会社システムソフト|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
+B|2018|System solution, Reportable segments [member]|1795238000|-31731000|2018-09-30
+B|2018|Marketing, Reportable segments [member]|669186000|30014000|2018-09-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11470000|1901000|2018-09-30
+B|2019|System solution, Reportable segments [member]|2114110000|100136000|2019-09-30
+B|2019|Marketing, Reportable segments [member]|868198000|195397000|2019-09-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18153000|-47825000|2019-09-30
+B|2020|System solution, Reportable segments [member]|2381185000|150464000|2020-09-30
+B|2020|Marketing, Reportable segments [member]|393110000|-109574000|2020-09-30
+B|2020|Investment, Reportable segment [member]|89030000|-123533000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|300000|-6000|2020-09-30
+B|2021|Technology, Reportable segment [member]|3731118000|295092000|2021-09-30
+B|2021|Opne innovation, Reportable segment [member]|1031476000|97233000|2021-09-30
+B|2021|Investment, Reportable segment [member]|156931000|148674000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|600000|157000|2021-09-30
+B|2022|Technology|3348406000|336967000|2022-09-30
+B|2022|Opne innovation|1355998000|210387000|2022-09-30
+B|2023|Technology|2429624000|238915000|2023-09-30
+B|2023|Opne innovation, Reportable segment [member]|960942000|50896000|2023-09-30
+B|2024|Technology|1575927000|-136850000|2024-09-30
+B|2024|Opne innovation|734970000|-39776000|2024-09-30
+B|2025|Technology|1047378000|-67097000|2025-09-30
+B|2025|Opne innovation|325973000|-47285000|2025-09-30
+B|2026|Technology|1539111000|99883000|2026-09-30
+B|2026|Opne innovation|11706000|427000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45000000|43426000|2026-09-30

@@ -1,0 +1,35 @@
+#|7550|株式会社ゼンショーホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Restaurant business, Reportable segments [member]|495638000000|16851000000|2018-03-31
+B|2018|Retail business, Reportable segments [member]|83469000000|758000000|2018-03-31
+B|2019|Restaurant business, Reportable segments [member]|524637000000|18695000000|2019-03-31
+B|2019|Retail business, Reportable segments [member]|83042000000|138000000|2019-03-31
+B|2020|Restaurant business, Reportable segments [member]|547677000000|20322000000|2020-03-31
+B|2020|Retail business, Reportable segments [member]|82757000000|595000000|2020-03-31
+B|2021|Restaurant business, Reportable segments [member]|507628000000|10571000000|2021-03-31
+B|2021|Retail business, Reportable segments [member]|87419000000|1516000000|2021-03-31
+B|2022|Restaurant business, Reportable segments [member]|578928000000|9326000000|2022-03-31
+B|2022|Retail business, Reportable segments [member]|79575000000|-93000000|2022-03-31
+B|2023|Restaurant business|701731000000|24028000000|2023-03-31
+B|2023|Retail business|78232000000|-2294000000|2023-03-31
+B|2024|Headoffice and support|4456000000|3948000000|2024-03-31
+B|2024|Global sukiya|265341000000|18507000000|2024-03-31
+B|2024|Global hamazushi|197058000000|11417000000|2024-03-31
+B|2024|Global fastfood, Reportable segment [member]|243761000000|13969000000|2024-03-31
+B|2024|Restaurant, Reportable segment [member]|140750000000|7418000000|2024-03-31
+B|2024|Retail|78429000000|-924000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35979000000|-605000000|2024-03-31
+B|2025|Headoffice and support, Reportable segment [member]|4887000000|-7418000000|2025-03-31
+B|2025|Global sukiya|295757000000|24508000000|2025-03-31
+B|2025|Global hamazushi|248495000000|21352000000|2025-03-31
+B|2025|Global fastfood|314125000000|29150000000|2025-03-31
+B|2025|Restaurant, Reportable segment [member]|156085000000|11393000000|2025-03-31
+B|2025|Retail|76032000000|-1794000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|41300000000|-2002000000|2025-03-31
+B|2026|Headoffice and support|10709000000|2780000000|2026-03-31
+B|2026|Global sukiya|314454000000|9317000000|2026-03-31
+B|2026|Global hamazushi, Reportable segment [member]|320277000000|26771000000|2026-03-31
+B|2026|Global Prepared Food|221895000000|27376000000|2026-03-31
+B|2026|Global fastfood|112818000000|3310000000|2026-03-31
+B|2026|Restaurant|171281000000|12998000000|2026-03-31
+B|2026|Retail|76977000000|-1025000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35638000000|-371000000|2026-03-31

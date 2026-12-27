@@ -1,0 +1,28 @@
+#|7609|ダイトロン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Domestic Marketing and Sales Business|42687911000|1318796000|2017-12-31
+B|2017|Domestic Development and Production Business|2754565000|717874000|2017-12-31
+B|2017|Overseas Subsidiary Company|6241850000|576417000|2017-12-31
+B|2018|Domestic Marketing and Sales Business|50128248000|1727253000|2018-12-31
+B|2018|Domestic Development and Production Business|3362246000|1371297000|2018-12-31
+B|2018|Overseas Subsidiary Company|6172295000|479046000|2018-12-31
+B|2019|Domestic Marketing and Sales Business|41544544000|1166106000|2019-12-31
+B|2019|Domestic Development and Production Business|3501963000|1121647000|2019-12-31
+B|2019|Overseas Business|16574847000|976374000|2019-12-31
+B|2020|Domestic Marketing and Sales Business|41833347000|1237766000|2020-12-31
+B|2020|Domestic Development and Production Business|3844742000|870384000|2020-12-31
+B|2020|Overseas Business|11739965000|358134000|2020-12-31
+B|2021|Domestic Marketing and Sales Business|52472838000|2221813000|2021-12-31
+B|2021|Domestic Development and Production Business|3188771000|886461000|2021-12-31
+B|2021|Overseas Business|16680148000|1150611000|2021-12-31
+B|2022|Domestic Marketing and Sales Business|61645408000|3180987000|2022-12-31
+B|2022|Domestic Development and Production Business|3947761000|1123845000|2022-12-31
+B|2022|Overseas Business|22046821000|1818167000|2022-12-31
+B|2023|Domestic Marketing and Sales Business|69263753000|4416697000|2023-12-31
+B|2023|Domestic Development and Production Business|3957173000|786777000|2023-12-31
+B|2023|Overseas Business|18935452000|862220000|2023-12-31
+B|2024|Domestic Marketing and Sales Business|65184135000|3760697000|2024-12-31
+B|2024|Domestic Development and Production Business|3888332000|755037000|2024-12-31
+B|2024|Overseas Business|24470451000|1838128000|2024-12-31
+B|2025|Domestic Marketing and Sales Business|71834162000|4060742000|2025-12-31
+B|2025|Domestic Development and Production Business|4443621000|1202562000|2025-12-31
+B|2025|Overseas Business|26864692000|1899349000|2025-12-31

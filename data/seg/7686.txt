@@ -1,0 +1,13 @@
+#|7686|株式会社ひとまいる|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 3 FYs
+B|2024|Quick Delivery|74364000000|2261000000|2024-03-31
+B|2024|Route Delivery|36225000000|829000000|2024-03-31
+B|2024|Store Sales|16555000000|751000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2260000000|265000000|2024-03-31
+B|2025|Quick Delivery|78986000000|1646000000|2025-03-31
+B|2025|Route Delivery|38385000000|857000000|2025-03-31
+B|2025|Store Sales|15526000000|644000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1615000000|171000000|2025-03-31
+B|2026|Quick Delivery|82939000000|1604000000|2026-03-31
+B|2026|Route Delivery|41014000000|482000000|2026-03-31
+B|2026|Store Sales|14104000000|905000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1779000000|285000000|2026-03-31

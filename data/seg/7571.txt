@@ -1,0 +1,40 @@
+#|7571|株式会社ヤマノホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Beauty, Reportable segments[member]|2046992000|41031000|2018-03-31
+B|2018|Japanese style jewelry, Reportable segments [member]|10527156000|370235000|2018-03-31
+B|2018|DSM, Reportable segments [member]|1991020000|-22322000|2018-03-31
+B|2018|Sports, Reportable segments[member]|378687000|-136214000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|414000|-13775000|2018-03-31
+B|2018|Adjustments|3213000|-19576000|2018-03-31
+B|2019|Beauty, Reportable segments[member]|1947537000|3303000|2019-03-31
+B|2019|Japanese style jewelry, Reportable segments [member]|10443877000|302011000|2019-03-31
+B|2019|DSM, Reportable segments [member]|1706897000|669000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6875000|-7206000|2019-03-31
+B|2020|Beauty, Reportable segments[member]|2223118000|-23794000|2020-03-31
+B|2020|Japanese style jewelry, Reportable segments [member]|10424054000|223586000|2020-03-31
+B|2020|DSM, Reportable segments [member]|1407426000|-53493000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9651000|-34796000|2020-03-31
+B|2021|Beauty, Reportable segments[member]|2119259000|10261000|2021-03-31
+B|2021|Japanese style jewelry, Reportable segments [member]|9048958000|216678000|2021-03-31
+B|2021|DSM, Reportable segments [member]|1057000000|-33835000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|475889000|8745000|2021-03-31
+B|2022|Beauty|1991857000|-51462000|2022-03-31
+B|2022|Japanese style jewelry|9706211000|319930000|2022-03-31
+B|2022|DSM|968388000|-22523000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|509071000|-32841000|2022-03-31
+B|2023|Beauty|1960801000|20501000|2023-03-31
+B|2023|Japanese style jewelry|9821382000|297285000|2023-03-31
+B|2023|Education, Reportable segment [member]|941560000|43699000|2023-03-31
+B|2023|DSM, Reportable segments [member]|946437000|-9022000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|234372000|-40153000|2023-03-31
+B|2024|Beauty|1931371000|6216000|2024-03-31
+B|2024|Japanese style jewelry|9579704000|138769000|2024-03-31
+B|2024|Education|1150264000|94745000|2024-03-31
+B|2024|DSM|868881000|-49129000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|307072000|-69371000|2024-03-31
+B|2025|Beauty|1776664000|25524000|2025-03-31
+B|2025|Japanese style jewelry|9582243000|181030000|2025-03-31
+B|2025|DSM|834054000|-31649000|2025-03-31
+B|2025|Education|1453210000|123307000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|318432000|-23230000|2025-03-31
+B|2026|New Value|2244332000|120883000|2026-03-31
+B|2026|Core Value|12479864000|450616000|2026-03-31

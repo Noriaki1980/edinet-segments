@@ -1,0 +1,28 @@
+#|7593|ＶＴホールディングス株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Car|193005000000|6391000000|2018-03-31
+B|2018|Housing|8935000000|735000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|192000000|1104000000|2018-03-31
+B|2019|Car Business|209308000000|5030000000|2019-03-31
+B|2019|Housing Business|9348000000|955000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|192000000|1135000000|2019-03-31
+B|2020|Car Business|196549000000|3646000000|2020-03-31
+B|2020|Housing Business|10729000000|1088000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|191000000|631000000|2020-03-31
+B|2021|Car Business|186711000000|4901000000|2021-03-31
+B|2021|Housing Business|12660000000|2170000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|164000000|755000000|2021-03-31
+B|2022|Car Business|221772000000|8066000000|2022-03-31
+B|2022|Housing Business|16016000000|1433000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|141000000|820000000|2022-03-31
+B|2023|Car Business|244328000000|8626000000|2023-03-31
+B|2023|Housing Business|21860000000|3396000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|141000000|983000000|2023-03-31
+B|2024|Car Business|284418000000|8858000000|2024-03-31
+B|2024|Housing Business|26993000000|1954000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|192000000|1412000000|2024-03-31
+B|2025|Car Business|323829000000|8725000000|2025-03-31
+B|2025|Housing Business|27611000000|1643000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|191000000|842000000|2025-03-31
+B|2026|Car Business|357041000000|8005000000|2026-03-31
+B|2026|Housing Business|31493000000|2061000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|200000000|867000000|2026-03-31

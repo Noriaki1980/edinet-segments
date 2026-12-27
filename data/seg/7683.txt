@@ -1,0 +1,7 @@
+#|7683|株式会社ダブルエー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-01-31 · 3 FYs
+B|2024|Planning and sales of women's shoes|19646393000|3548568000|2024-01-31
+B|2024|Planning and sales of women's clothing|1614255000|24427000|2024-01-31
+B|2025|Planning and sales of women's shoes|20464905000|3487588000|2025-01-31
+B|2025|Planning and sales of women's clothing|2336029000|85746000|2025-01-31
+B|2026|Planning and sales of women's shoes|20347988000|3093678000|2026-01-31
+B|2026|Planning and sales of women's clothing|2979370000|-94482000|2026-01-31

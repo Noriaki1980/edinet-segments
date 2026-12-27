@@ -1,0 +1,25 @@
+#|7709|クボテック株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan, Reportable segments [member]|2670371000|110841000|2018-03-31
+B|2018|America, Reportable segments [member]|386416000|40843000|2018-03-31
+B|2018|Korea, Reportable segments [member]|206472000|1953000|2018-03-31
+B|2019|Japan, Reportable segments [member]|1006709000|-783479000|2019-03-31
+B|2019|America, Reportable segments [member]|383960000|5397000|2019-03-31
+B|2019|Korea, Reportable segments [member]|247180000|16973000|2019-03-31
+B|2020|Japan, Reportable segments [member]|1343579000|57792000|2020-03-31
+B|2020|America, Reportable segments [member]|417584000|-66711000|2020-03-31
+B|2020|Korea, Reportable segments [member]|119947000|-54480000|2020-03-31
+B|2021|Japan, Reportable segments [member]|631515000|-62449000|2021-03-31
+B|2021|America, Reportable segments [member]|384406000|-25041000|2021-03-31
+B|2021|Korea, Reportable segments [member]|58798000|-33198000|2021-03-31
+B|2022|Japan|554037000|-123994000|2022-03-31
+B|2022|America|427070000|-24741000|2022-03-31
+B|2022|Korea, Reportable segments [member]|36565000|-28799000|2022-03-31
+B|2023|Japan|714426000|-243091000|2023-03-31
+B|2023|America|492774000|-64709000|2023-03-31
+B|2023|Korea|10575000|-21576000|2023-03-31
+B|2024|Japan, Reportable segments [member]|797836000|-196356000|2024-03-31
+B|2024|America|508516000|-32142000|2024-03-31
+B|2025|Japan|1092335000|-129105000|2025-03-31
+B|2025|America|569722000|-56451000|2025-03-31
+B|2026|Japan|1533744000|-93863000|2026-03-31
+B|2026|America|568276000|-63935000|2026-03-31

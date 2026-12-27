@@ -1,0 +1,19 @@
+#|7539|株式会社アイナボホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Large-scale properties, Reportable segments[member]|6601737000|373218000|2018-09-30
+B|2018|Detached house, Reportable segments[member]|56597502000|2180159000|2018-09-30
+B|2019|Large-scale properties, Reportable segments[member]|8741248000|566978000|2019-09-30
+B|2019|Detached house, Reportable segments[member]|60843729000|2913639000|2019-09-30
+B|2020|Large-scale properties, Reportable segments[member]|9657072000|817220000|2020-09-30
+B|2020|Detached house, Reportable segments[member]|55681373000|2285867000|2020-09-30
+B|2021|Large-scale properties, Reportable segments[member]|9641024000|827756000|2021-09-30
+B|2021|Detached house, Reportable segments[member]|56480875000|2325777000|2021-09-30
+B|2022|Large-scale properties, Reportable segments[member]|11409447000|392237000|2022-09-30
+B|2022|Detached house, Reportable segments[member]|67734102000|2843762000|2022-09-30
+B|2023|Large-scale properties, Reportable segments[member]|12540636000|569534000|2023-09-30
+B|2023|Detached house, Reportable segments[member]|73545287000|2830049000|2023-09-30
+B|2024|Large-scale properties|15098451000|1044304000|2024-09-30
+B|2024|Detached house, Reportable segments[member]|74684389000|2803115000|2024-09-30
+B|2025|Large-scale properties|14308904000|1140196000|2025-09-30
+B|2025|Detached house, Reportable segments[member]|77963271000|3121684000|2025-09-30
+B|2026|Large-scale properties|15085000000|1144000000|2026-09-30
+B|2026|Detached house|79883000000|3410000000|2026-09-30

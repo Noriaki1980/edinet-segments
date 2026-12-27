@@ -1,0 +1,46 @@
+#|7701|株式会社　島津製作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Measurement equipment|231561000000|37046000000|2018-03-31
+B|2018|Medical equipment|65916000000|2701000000|2018-03-31
+B|2018|Aircraft equipment|27639000000|479000000|2018-03-31
+B|2018|Industrial equipment|44190000000|4084000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7223000000|891000000|2018-03-31
+B|2019|Measurement equipment|241395000000|38776000000|2019-03-31
+B|2019|Medical equipment|69084000000|2327000000|2019-03-31
+B|2019|Aircraft equipment|27343000000|119000000|2019-03-31
+B|2019|Industrial equipment|45419000000|4465000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7971000000|1375000000|2019-03-31
+B|2020|Measurement equipment|236218000000|35752000000|2020-03-31
+B|2020|Medical equipment|70178000000|3190000000|2020-03-31
+B|2020|Aircraft equipment|30039000000|791000000|2020-03-31
+B|2020|Industrial equipment|43031000000|3659000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5974000000|1199000000|2020-03-31
+B|2021|Measurement equipment|248550000000|42485000000|2021-03-31
+B|2021|Medical equipment|66903000000|4370000000|2021-03-31
+B|2021|Aircraft equipment|28560000000|67000000|2021-03-31
+B|2021|Industrial equipment|45082000000|4123000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4401000000|989000000|2021-03-31
+B|2022|Measurement equipment|277515000000|52956000000|2022-03-31
+B|2022|Medical equipment|66894000000|6083000000|2022-03-31
+B|2022|Industrial equipment|56736000000|5978000000|2022-03-31
+B|2022|Aircraft equipment|22301000000|118000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4727000000|1256000000|2022-03-31
+B|2023|Measurement equipment|314668000000|57615000000|2023-03-31
+B|2023|Medical equipment|75876000000|5538000000|2023-03-31
+B|2023|Industrial equipment|62982000000|5422000000|2023-03-31
+B|2023|Aircraft equipment|23985000000|1389000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4726000000|597000000|2023-03-31
+B|2024|Measurement equipment|338257000000|57488000000|2024-03-31
+B|2024|Medical equipment|72303000000|4779000000|2024-03-31
+B|2024|Industrial equipment|65381000000|7176000000|2024-03-31
+B|2024|Aircraft equipment|29465000000|3714000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6487000000|1045000000|2024-03-31
+B|2025|Measurement equipment|347915000000|52073000000|2025-03-31
+B|2025|Medical equipment|72567000000|4263000000|2025-03-31
+B|2025|Industrial equipment|72335000000|10467000000|2025-03-31
+B|2025|Aircraft equipment|38662000000|6068000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7566000000|630000000|2025-03-31
+B|2026|Measurement equipment|364908000000|52578000000|2026-03-31
+B|2026|Medical equipment|73794000000|4871000000|2026-03-31
+B|2026|Industrial equipment|71523000000|10595000000|2026-03-31
+B|2026|Aircraft equipment|43371000000|8220000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7130000000|1180000000|2026-03-31

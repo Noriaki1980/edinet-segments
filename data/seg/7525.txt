@@ -1,0 +1,78 @@
+#|7525|リックス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Steel, Reportable segments[member]|11706697000|1177223000|2018-03-31
+B|2018|Automobile, Reportable segments[member]|10149132000|680473000|2018-03-31
+B|2018|Electric and semiconductor, Reportable segments[member]|4231755000|232115000|2018-03-31
+B|2018|Rubber and tire, Reportable segments[member]|2862196000|105567000|2018-03-31
+B|2018|High-Tech Material, Reportable segment[member]|1519483000|150143000|2018-03-31
+B|2018|Environment, Reportable segments[member]|1718571000|141589000|2018-03-31
+B|2018|Paper pulp, Reportable segments[member]|732425000|68160000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5487234000|562831000|2018-03-31
+B|2019|Steel, Reportable segments[member]|13321366000|1386057000|2019-03-31
+B|2019|Automobile, Reportable segments[member]|11895796000|927043000|2019-03-31
+B|2019|Electric and semiconductor, Reportable segments[member]|4297453000|237845000|2019-03-31
+B|2019|Rubber and tire, Reportable segments[member]|2992242000|159237000|2019-03-31
+B|2019|High-Tech Material, Reportable segment[member]|1552981000|138434000|2019-03-31
+B|2019|Environment, Reportable segments[member]|1830746000|129066000|2019-03-31
+B|2019|Paper pulp, Reportable segments[member]|729569000|79524000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5515514000|554402000|2019-03-31
+B|2020|Steel, Reportable segments[member]|13509089000|1362392000|2020-03-31
+B|2020|Automobile, Reportable segments[member]|11605039000|784816000|2020-03-31
+B|2020|Electric and semiconductor, Reportable segments[member]|4053937000|257269000|2020-03-31
+B|2020|Rubber and tire, Reportable segments[member]|2962974000|178192000|2020-03-31
+B|2020|High-Tech Material, Reportable segment[member]|2574944000|248727000|2020-03-31
+B|2020|Environment, Reportable segments[member]|1545037000|141683000|2020-03-31
+B|2020|Paper pulp, Reportable segments[member]|937117000|131154000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6058512000|723571000|2020-03-31
+B|2021|Steel, Reportable segments[member]|10946559000|1014799000|2021-03-31
+B|2021|Automobile, Reportable segments[member]|9103247000|644212000|2021-03-31
+B|2021|Electric and semiconductor, Reportable segments[member]|4583452000|303745000|2021-03-31
+B|2021|Rubber and tire, Reportable segments[member]|2049214000|100738000|2021-03-31
+B|2021|High-Tech Material, Reportable segment[member]|1728406000|166524000|2021-03-31
+B|2021|Environment, Reportable segments[member]|1637528000|137553000|2021-03-31
+B|2021|Paper pulp, Reportable segments[member]|737525000|79422000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5237476000|484357000|2021-03-31
+B|2022|Steel|11328618000|1142883000|2022-03-31
+B|2022|Automobile|8006404000|565042000|2022-03-31
+B|2022|Electric and semiconductor|5840577000|384185000|2022-03-31
+B|2022|Rubber and tire|2673901000|162228000|2022-03-31
+B|2022|Machine tools|1874777000|202368000|2022-03-31
+B|2022|High-Tech Material|1737704000|157643000|2022-03-31
+B|2022|Environment, Reportable segments[member]|1944166000|173811000|2022-03-31
+B|2022|Paper pulp|864096000|82879000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5699301000|595831000|2022-03-31
+B|2023|Steel, Reportable segments[member]|12232894000|1269416000|2023-03-31
+B|2023|Automobile|9446661000|1138916000|2023-03-31
+B|2023|Electric and semiconductor, Reportable segments[member]|6877223000|512139000|2023-03-31
+B|2023|Rubber and tire|3394419000|300444000|2023-03-31
+B|2023|Machine tools, Reportable segment [member]|2436701000|286085000|2023-03-31
+B|2023|High-Tech Material|1973398000|188476000|2023-03-31
+B|2023|Environment|2094574000|158559000|2023-03-31
+B|2023|Paper pulp|789449000|69759000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5978347000|474806000|2023-03-31
+B|2024|Steel|13983530000|1626198000|2024-03-31
+B|2024|Automobile|10403413000|1349202000|2024-03-31
+B|2024|Electric and semiconductor|6739370000|406797000|2024-03-31
+B|2024|Rubber and tire, Reportable segments[member]|3959136000|375517000|2024-03-31
+B|2024|Machine tools, Reportable segment [member]|2441585000|216513000|2024-03-31
+B|2024|High-Tech Material|2136364000|245687000|2024-03-31
+B|2024|Environment, Reportable segments[member]|2334851000|237063000|2024-03-31
+B|2024|Paper pulp|965026000|102572000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6789356000|580152000|2024-03-31
+B|2025|Steel, Reportable segments[member]|15633369000|2006208000|2025-03-31
+B|2025|Automobile|11723765000|1300255000|2025-03-31
+B|2025|Electric and semiconductor|7406748000|890157000|2025-03-31
+B|2025|Rubber and tire|3870027000|415750000|2025-03-31
+B|2025|Machine tools, Reportable segment [member]|2320540000|502458000|2025-03-31
+B|2025|High-Tech Material|2539416000|267534000|2025-03-31
+B|2025|Environment|3045757000|295140000|2025-03-31
+B|2025|Paper pulp|918979000|106251000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7269134000|965613000|2025-03-31
+B|2026|Steel|15822331000|2025598000|2026-03-31
+B|2026|Automobile|12179853000|1366189000|2026-03-31
+B|2026|Electric and semiconductor|7858658000|959861000|2026-03-31
+B|2026|Rubber and tire|3764855000|339497000|2026-03-31
+B|2026|Machine tools|2633923000|636222000|2026-03-31
+B|2026|High-Tech Material|2252678000|245834000|2026-03-31
+B|2026|Environment, Reportable segments[member]|2742525000|231969000|2026-03-31
+B|2026|Paper pulp|893359000|107445000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7679162000|1120602000|2026-03-31

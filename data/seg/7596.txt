@@ -1,0 +1,37 @@
+#|7596|株式会社魚力|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Retailing business|25379120000|1037689000|2018-03-31
+B|2018|Restaurant business|830617000|7107000|2018-03-31
+B|2018|Wholesale business|1242173000|-2808000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|65752000|32697000|2018-03-31
+B|2019|Retailing business|26648702000|1119143000|2019-03-31
+B|2019|Restaurant business|898787000|-8518000|2019-03-31
+B|2019|Wholesale business|1571708000|-6053000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|64715000|32012000|2019-03-31
+B|2020|Retailing business|27911545000|1280171000|2020-03-31
+B|2020|Restaurant business|724188000|-29078000|2020-03-31
+B|2020|Wholesale business|2008873000|20871000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|64338000|31888000|2020-03-31
+B|2021|Retailing business|28636437000|1724623000|2021-03-31
+B|2021|Restaurant business|540708000|-319925000|2021-03-31
+B|2021|Wholesale business|2827839000|115482000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|67003000|34805000|2021-03-31
+B|2022|Retailing business|29649305000|1738665000|2022-03-31
+B|2022|Restaurant business|844288000|-260573000|2022-03-31
+B|2022|Wholesale business|3568344000|101922000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|65668000|35003000|2022-03-31
+B|2023|Retailing business|27887255000|1154635000|2023-03-31
+B|2023|Restaurant business|1227039000|-56253000|2023-03-31
+B|2023|Wholesale business|4564821000|166693000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|64208000|36989000|2023-03-31
+B|2024|Retailing business|30721993000|1731517000|2024-03-31
+B|2024|Restaurant business|1411872000|-12041000|2024-03-31
+B|2024|Wholesale business|4146124000|120499000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|64868000|33281000|2024-03-31
+B|2025|Retailing business|31506931000|1760028000|2025-03-31
+B|2025|Restaurant business|1523409000|831000|2025-03-31
+B|2025|Wholesale business|3531242000|32948000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|67907000|41065000|2025-03-31
+B|2026|Retailing business|38228737000|1954913000|2026-03-31
+B|2026|Restaurant business|1667680000|12246000|2026-03-31
+B|2026|Wholesale business|3632218000|29150000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|71732000|48012000|2026-03-31

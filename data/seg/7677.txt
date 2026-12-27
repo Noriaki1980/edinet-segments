@@ -1,0 +1,19 @@
+#|7677|株式会社ヤシマキザイ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Railway operation, Reportable segments [member]|29424973000|509376000|2018-03-31
+B|2018|General operation, Reportable segments [member]|4074877000|-101182000|2018-03-31
+B|2019|Railway operation, Reportable segments [member]|33160957000|806116000|2019-03-31
+B|2019|General operation, Reportable segments [member]|3853734000|-165807000|2019-03-31
+B|2020|Railway operation, Reportable segments [member]|32865574000|589786000|2020-03-31
+B|2020|General operation, Reportable segments [member]|3217245000|-238896000|2020-03-31
+B|2021|Railway operation, Reportable segments [member]|29096897000|743706000|2021-03-31
+B|2021|General operation, Reportable segments [member]|2731518000|-217666000|2021-03-31
+B|2022|Railway operation, Reportable segments [member]|25323126000|493763000|2022-03-31
+B|2022|General operation, Reportable segments [member]|2970764000|-121762000|2022-03-31
+B|2023|Railway operation|22634561000|161132000|2023-03-31
+B|2023|General operation|2889273000|-95858000|2023-03-31
+B|2024|Railway operation, Reportable segments [member]|25094492000|582999000|2024-03-31
+B|2024|General operation|2635367000|-218140000|2024-03-31
+B|2025|Railway operation|26605672000|92347000|2025-03-31
+B|2025|General operation|2441108000|-136359000|2025-03-31
+B|2026|Railway operation|31362256000|804113000|2026-03-31
+B|2026|General operation|2502297000|-76468000|2026-03-31

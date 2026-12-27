@@ -1,0 +1,19 @@
+#|7614|株式会社オーエムツーネットワーク|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Retail meat products reportable segments|23112834000|1280508000|2018-01-31
+B|2018|Food service industry|7962606000|407035000|2018-01-31
+B|2019|Retail meat products reportable segments|22153559000|1242144000|2019-01-31
+B|2019|Food service industry|8259726000|356810000|2019-01-31
+B|2020|Retail meat products reportable segments|21588885000|1031623000|2020-01-31
+B|2020|Food service industry|8372853000|319557000|2020-01-31
+B|2021|Retail meat products reportable segments|24128178000|1993203000|2021-01-31
+B|2021|Food service industry|5451625000|-331928000|2021-01-31
+B|2022|Retail meat products reportable segments|24770097000|1667044000|2022-01-31
+B|2022|Food service industry|4954390000|-294200000|2022-01-31
+B|2023|Retail meat products reportable segments|24803940000|1586850000|2023-01-31
+B|2023|Food service industry|6737424000|162581000|2023-01-31
+B|2024|Retail meat products reportable segments|24034449000|1626742000|2024-01-31
+B|2024|Food service industry|8074835000|544565000|2024-01-31
+B|2025|Retail meat products reportable segments|24046491000|1319132000|2025-01-31
+B|2025|Food service industry|8731768000|486259000|2025-01-31
+B|2026|Retail meat products reportable segments|24850345000|1185659000|2026-01-31
+B|2026|Food service industry|10520727000|410391000|2026-01-31

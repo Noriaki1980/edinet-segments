@@ -1,0 +1,37 @@
+#|7565|萬世電機株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electrical machinery and apparatus and an industrial system|11244230000|487855000|2018-03-31
+B|2018|An electronic devide and information-and-telecommunications apparatus|6057289000|72665000|2018-03-31
+B|2018|Equipment item|4525655000|117266000|2018-03-31
+B|2018|Photovoltaic power generation|112418000|53990000|2018-03-31
+B|2019|Electrical machinery and apparatus and an industrial system|11618689000|515146000|2019-03-31
+B|2019|An electronic devide and information-and-telecommunications apparatus|6384713000|125197000|2019-03-31
+B|2019|Equipment item|5514898000|215680000|2019-03-31
+B|2019|Photovoltaic power generation|108260000|49710000|2019-03-31
+B|2020|Electrical machinery and apparatus and an industrial system|11546594000|533787000|2020-03-31
+B|2020|An electronic devide and information-and-telecommunications apparatus|6029281000|101525000|2020-03-31
+B|2020|Equipment item|4796989000|169178000|2020-03-31
+B|2020|Photovoltaic power generation|111586000|51140000|2020-03-31
+B|2021|Electrical machinery and apparatus and an industrial system|10554805000|412392000|2021-03-31
+B|2021|An electronic devide and information-and-telecommunications apparatus|5291470000|119188000|2021-03-31
+B|2021|Equipment item|4115198000|134340000|2021-03-31
+B|2021|Photovoltaic power generation|113167000|58277000|2021-03-31
+B|2022|Electrical machinery and apparatus and an industrial system|9542494000|376454000|2022-03-31
+B|2022|An electronic devide and information-and-telecommunications apparatus|5595048000|180053000|2022-03-31
+B|2022|Equipment item|3411841000|47419000|2022-03-31
+B|2022|Photovoltaic power generation|106384000|51810000|2022-03-31
+B|2023|Electrical machinery and apparatus and an industrial system|10915768000|601382000|2023-03-31
+B|2023|An electronic devide and information-and-telecommunications apparatus|7727218000|437299000|2023-03-31
+B|2023|Equipment item|4371193000|152448000|2023-03-31
+B|2023|Photovoltaic power generation|107242000|52986000|2023-03-31
+B|2024|Electrical machinery and apparatus and an industrial system|11670893000|713357000|2024-03-31
+B|2024|An electronic devide and information-and-telecommunications apparatus|9645726000|622412000|2024-03-31
+B|2024|Equipment item|4737949000|244026000|2024-03-31
+B|2024|Photovoltaic power generation|96902000|43140000|2024-03-31
+B|2025|Electrical machinery and apparatus and an industrial system|10673003000|611916000|2025-03-31
+B|2025|An electronic devide and information-and-telecommunications apparatus|8615867000|323489000|2025-03-31
+B|2025|Equipment item|5035121000|270631000|2025-03-31
+B|2025|Photovoltaic power generation|98869000|45394000|2025-03-31
+B|2026|Electrical machinery and apparatus and an industrial system|12017917000|748229000|2026-03-31
+B|2026|An electronic devide and information-and-telecommunications apparatus|8428557000|436340000|2026-03-31
+B|2026|Equipment item|6444715000|484677000|2026-03-31
+B|2026|Photovoltaic power generation|101634000|47423000|2026-03-31
