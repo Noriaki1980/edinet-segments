@@ -1,0 +1,28 @@
+#|3054|株式会社ハイパー|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Equipment sales business|14545018000|295646000|2017-12-31
+B|2017|Askul agent business|7696943000|59756000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26252000|-16860000|2017-12-31
+B|2018|Equipment sales business|13695255000|256300000|2018-12-31
+B|2018|Askul agent business|8404626000|113503000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|47328000|-24842000|2018-12-31
+B|2019|Equipment sales business|16196040000|415236000|2019-12-31
+B|2019|Askul agent business|8860971000|124693000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|82286000|4943000|2019-12-31
+B|2020|Equipment sales business|12385106000|245051000|2020-12-31
+B|2020|Askul agent business|8863753000|68156000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|102719000|17457000|2020-12-31
+B|2021|Equipment sales business|11212595000|-59068000|2021-12-31
+B|2021|Askul agent business|9232238000|108715000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|91703000|-1038000|2021-12-31
+B|2022|Equipment sales business|9397222000|-209531000|2022-12-31
+B|2022|Askul agent business|1116908000|157217000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|84932000|7058000|2022-12-31
+B|2023|Equipment sales business|10002648000|432374000|2023-12-31
+B|2023|Askul agent business|1346908000|321459000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|47818000|2509000|2023-12-31
+B|2024|Equipment sales business|10967537000|483125000|2024-12-31
+B|2024|Askul agent business|1381090000|480074000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|60962000|8079000|2024-12-31
+B|2025|Equipment sales business|12505302000|199234000|2025-12-31
+B|2025|Askul agent business|1198358000|119235000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|72107000|1592000|2025-12-31

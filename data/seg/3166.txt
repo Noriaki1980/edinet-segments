@@ -1,0 +1,43 @@
+#|3166|ＯＣＨＩホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction material business, Reportable segments[member]|69440000000|1507000000|2018-03-31
+B|2018|Household equipment and utensils business, Reportable segments [member]|7317000000|85000000|2018-03-31
+B|2018|Construction business, Reportable segments[member]|12982000000|632000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5288000000|198000000|2018-03-31
+B|2019|Construction material business, Reportable segments[member]|71538000000|1563000000|2019-03-31
+B|2019|Heating,cooling and household products, Reportable segment [member]|12147000000|58000000|2019-03-31
+B|2019|Construction business, Reportable segments[member]|15809000000|607000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5176000000|180000000|2019-03-31
+B|2020|Construction material business, Reportable segments[member]|69510000000|1320000000|2020-03-31
+B|2020|Heating,cooling and household products, Reportable segment [member]|14537000000|228000000|2020-03-31
+B|2020|Construction business, Reportable segments[member]|15405000000|835000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4765000000|175000000|2020-03-31
+B|2021|Construction material business, Reportable segments[member]|67704000000|1376000000|2021-03-31
+B|2021|Heating,cooling and household products, Reportable segment [member]|15044000000|224000000|2021-03-31
+B|2021|Precut lumber business, Reportable segments[member]|13313000000|704000000|2021-03-31
+B|2021|Engineering business, Reportable segment [member]|2819000000|127000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2961000000|27000000|2021-03-31
+B|2022|Construction materials business|69231000000|1335000000|2022-03-31
+B|2022|Heating,cooling and household products, Reportable segment [member]|16144000000|69000000|2022-03-31
+B|2022|Precut lumber business|17239000000|1633000000|2022-03-31
+B|2022|Engineering business|6104000000|525000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3155000000|82000000|2022-03-31
+B|2023|Construction materials business|70844000000|1311000000|2023-03-31
+B|2023|Air-conditioning,heating and cooling, and household products|17305000000|196000000|2023-03-31
+B|2023|Precut lumber business|18413000000|1578000000|2023-03-31
+B|2023|Engineering business|5644000000|356000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3405000000|131000000|2023-03-31
+B|2024|Construction materials business|69693000000|807000000|2024-03-31
+B|2024|Air-conditioning,heating and cooling, and household products|17763000000|271000000|2024-03-31
+B|2024|Precut lumber business, Reportable segments[member]|14510000000|850000000|2024-03-31
+B|2024|Engineering business|8258000000|833000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3139000000|120000000|2024-03-31
+B|2025|Construction materials business|72506000000|835000000|2025-03-31
+B|2025|Air-conditioning,heating and cooling, and household products|17547000000|309000000|2025-03-31
+B|2025|Precut lumber business|13890000000|637000000|2025-03-31
+B|2025|Engineering business|9541000000|444000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3598000000|122000000|2025-03-31
+B|2026|Construction materials business|70007000000|546000000|2026-03-31
+B|2026|Air-conditioning,heating and cooling, and household products|17226000000|303000000|2026-03-31
+B|2026|Precut lumber business|14747000000|528000000|2026-03-31
+B|2026|Engineering business|14190000000|1152000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4259000000|188000000|2026-03-31

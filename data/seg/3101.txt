@@ -1,0 +1,55 @@
+#|3101|東洋紡株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Films and Functional Polymers|148667000000|13713000000|2018-03-31
+B|2018|Industrial Materials|63454000000|4262000000|2018-03-31
+B|2018|Helthcare|35723000000|5179000000|2018-03-31
+B|2018|Textiles and Trading|68317000000|645000000|2018-03-31
+B|2018|Real estate|4284000000|2023000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10703000000|796000000|2018-03-31
+B|2019|Films and Functional Polymers|156241000000|13727000000|2019-03-31
+B|2019|Industrial Materials|66540000000|2620000000|2019-03-31
+B|2019|Helthcare|34675000000|5170000000|2019-03-31
+B|2019|Textiles and Trading|64585000000|914000000|2019-03-31
+B|2019|Real estate|4197000000|1572000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10460000000|661000000|2019-03-31
+B|2020|Films and Functional Polymers|158833000000|16541000000|2020-03-31
+B|2020|Industrial Materials|65405000000|1035000000|2020-03-31
+B|2020|Helthcare|39412000000|5547000000|2020-03-31
+B|2020|Textiles and Trading|61328000000|561000000|2020-03-31
+B|2020|Real estate|4405000000|1482000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10224000000|1141000000|2020-03-31
+B|2021|Films and Functional Materials|152842000000|20028000000|2021-03-31
+B|2021|Mobility|36573000000|-1572000000|2021-03-31
+B|2021|Lifestyle and Environment|109148000000|4376000000|2021-03-31
+B|2021|Life Science|27087000000|4517000000|2021-03-31
+B|2021|Real Estate|3959000000|1548000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7798000000|754000000|2021-03-31
+B|2022|Films and Functional Materials|170326000000|19897000000|2022-03-31
+B|2022|Mobility|44721000000|-1753000000|2022-03-31
+B|2022|Lifestyle and Environment|114295000000|3453000000|2022-03-31
+B|2022|Life Science|35003000000|8655000000|2022-03-31
+B|2022|Real Estate|3957000000|1408000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7419000000|810000000|2022-03-31
+B|2023|Films and Functional Materials|170028000000|4641000000|2023-03-31
+B|2023|Mobility|49320000000|-4485000000|2023-03-31
+B|2023|Lifestyle and Environment|129872000000|2999000000|2023-03-31
+B|2023|Life Science|38134000000|9212000000|2023-03-31
+B|2023|Real Estate|4053000000|1439000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8514000000|748000000|2023-03-31
+B|2024|Films|156531000000|2688000000|2024-03-31
+B|2024|Life Science|34564000000|4438000000|2024-03-31
+B|2024|Environment and Functional material|115327000000|4668000000|2024-03-31
+B|2024|Functional fiber and trading|95665000000|-1044000000|2024-03-31
+B|2024|Real Estate|4070000000|2018000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8108000000|995000000|2024-03-31
+B|2025|Films|166842000000|6920000000|2025-03-31
+B|2025|Life Science|34341000000|2010000000|2025-03-31
+B|2025|Environment and Functional material|110807000000|7961000000|2025-03-31
+B|2025|Functional fiber and trading|98062000000|539000000|2025-03-31
+B|2025|Real Estate|4147000000|1775000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7834000000|778000000|2025-03-31
+B|2026|Films|175169000000|16638000000|2026-03-31
+B|2026|Life Science|34494000000|65000000|2026-03-31
+B|2026|Environment and Functional material|110126000000|9702000000|2026-03-31
+B|2026|Functional fiber and trading|89612000000|1254000000|2026-03-31
+B|2026|Real Estate|4495000000|2048000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7666000000|1129000000|2026-03-31

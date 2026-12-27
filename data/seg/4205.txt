@@ -1,0 +1,28 @@
+#|4205|日本ゼオン株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Elastomer|192542000000|22169000000|2018-03-31
+B|2018|Specialty Material|86479000000|16742000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|53661000000|3206000000|2018-03-31
+B|2019|Elastomer|195931000000|17691000000|2019-03-31
+B|2019|Specialty Material|85142000000|16115000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56426000000|2786000000|2019-03-31
+B|2020|Elastomer|176956000000|9642000000|2020-03-31
+B|2020|Specialty Material|91749000000|17311000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|53262000000|2098000000|2020-03-31
+B|2021|Elastomer|159979000000|12283000000|2021-03-31
+B|2021|Specialty Material|95432000000|21960000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|46550000000|2156000000|2021-03-31
+B|2022|Elastomer|197619000000|18623000000|2022-03-31
+B|2022|Specialty Material|106756000000|26360000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|57355000000|2318000000|2022-03-31
+B|2023|Elastomer|218631000000|10184000000|2023-03-31
+B|2023|Specialty Material|105335000000|18296000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|64648000000|2381000000|2023-03-31
+B|2024|Elastomer|211356000000|6635000000|2024-03-31
+B|2024|Specialty Material|107334000000|13241000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|63589000000|3927000000|2024-03-31
+B|2025|Elastomer|232469000000|10931000000|2025-03-31
+B|2025|Specialty Material|121551000000|17560000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|66627000000|3865000000|2025-03-31
+B|2026|Elastomer|221756000000|11665000000|2026-03-31
+B|2026|Specialty Material|124163000000|22421000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|66047000000|4290000000|2026-03-31

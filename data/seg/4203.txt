@@ -1,0 +1,37 @@
+#|4203|住友ベークライト株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Semiconductor materials, Reportable segment [member]|51659000000|9549000000|2018-03-31
+B|2018|High-performance plastics, Reportable segment [member]|92583000000|7589000000|2018-03-31
+B|2018|Quality of life products, Reportable segment [member]|66879000000|5110000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|698000000|215000000|2018-03-31
+B|2019|Semiconductor materials, Reportable segment [member]|48860000000|7997000000|2019-03-31
+B|2019|High-performance plastics, Reportable segment [member]|93792000000|6664000000|2019-03-31
+B|2019|Quality of life products, Reportable segment [member]|69541000000|5420000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|759000000|225000000|2019-03-31
+B|2020|Semiconductor materials, Reportable segment [member]|49824000000|7684000000|2020-03-31
+B|2020|High-performance plastics, Reportable segment [member]|84882000000|4065000000|2020-03-31
+B|2020|Quality of life products, Reportable segment [member]|71207000000|5567000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|707000000|152000000|2020-03-31
+B|2021|Semiconductor materials, Reportable segment [member]|57266000000|9439000000|2021-03-31
+B|2021|High-performance plastics, Reportable segment [member]|72559000000|3491000000|2021-03-31
+B|2021|Quality of life products, Reportable segment [member]|78583000000|6613000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|594000000|10000000|2021-03-31
+B|2022|Semiconductor materials|75787000000|16506000000|2022-03-31
+B|2022|High-performance plastics|92244000000|5934000000|2022-03-31
+B|2022|Quality of life products|94444000000|7427000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|639000000|110000000|2022-03-31
+B|2023|Semiconductor materials|79540000000|15323000000|2023-03-31
+B|2023|High-performance plastics|102351000000|4637000000|2023-03-31
+B|2023|Quality of life products, Reportable segment [member]|102273000000|9210000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|775000000|219000000|2023-03-31
+B|2024|Semiconductor materials, Reportable segment [member]|82917000000|16139000000|2024-03-31
+B|2024|High-performance plastics, Reportable segment [member]|101401000000|5302000000|2024-03-31
+B|2024|Quality of life products|102186000000|9723000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|763000000|176000000|2024-03-31
+B|2025|Semiconductor materials, Reportable segment [member]|91336000000|17988000000|2025-03-31
+B|2025|High-performance plastics, Reportable segment [member]|105463000000|5256000000|2025-03-31
+B|2025|Quality of life products|107203000000|11782000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|771000000|67000000|2025-03-31
+B|2026|Semiconductor materials, Reportable segment [member]|106396000000|20714000000|2026-03-31
+B|2026|High-performance plastics|105490000000|6224000000|2026-03-31
+B|2026|Quality of life products|107189000000|12902000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|792000000|79000000|2026-03-31

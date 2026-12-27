@@ -1,0 +1,28 @@
+#|4099|四国化成ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2019|Chemical products, Reportable segments [member]|31879000000|6338000000|2019-03-31
+B|2019|Building materials, Reportable segments [member]|20124000000|3527000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|810000000|96000000|2019-03-31
+B|2020|Chemical products, Reportable segments [member]|30150000000|5656000000|2020-03-31
+B|2020|Building materials, Reportable segments [member]|20619000000|3966000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|794000000|91000000|2020-03-31
+B|2021|Chemical products, Reportable segments [member]|29850000000|5664000000|2021-03-31
+B|2021|Building materials, Reportable segments [member]|18760000000|3505000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|979000000|130000000|2021-03-31
+B|2021|Chemical products, Reportable segments [member]|34995000000|7545000000|2021-12-31
+B|2021|Building materials, Reportable segments [member]|17961000000|2576000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1181000000|171000000|2021-12-31
+B|2022|Chemical products, Reportable segments [member]|34995000000|7545000000|2022-03-31
+B|2022|Building materials, Reportable segments [member]|17961000000|2576000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1181000000|171000000|2022-03-31
+B|2022|Chemical products, Reportable segments [member]|32380000000|6491000000|2022-12-31
+B|2022|Building materials, Reportable segments [member]|13353000000|1490000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|833000000|110000000|2022-12-31
+B|2023|Chemical products|43332000000|6381000000|2023-12-31
+B|2023|Building materials|18712000000|1508000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1073000000|103000000|2023-12-31
+B|2024|Chemical products|49933000000|8611000000|2024-12-31
+B|2024|Building materials|18477000000|954000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1082000000|106000000|2024-12-31
+B|2025|Chemical products|51551000000|10103000000|2025-12-31
+B|2025|Building materials|17955000000|546000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1198000000|113000000|2025-12-31

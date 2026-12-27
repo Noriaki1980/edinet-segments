@@ -1,0 +1,32 @@
+#|4241|株式会社 アテクト|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|PIM, Reportable segments[member]|67952000|14505000|2018-03-31
+B|2018|Sanitary survey equipment, Reportable segments[member]|1525404000|77468000|2018-03-31
+B|2018|Semiconductor materials, Reportable segments[member]|1075678000|68550000|2018-03-31
+B|2019|PIM, Reportable segments[member]|113875000|43567000|2019-03-31
+B|2019|Sanitary survey equipment, Reportable segments[member]|1533205000|49074000|2019-03-31
+B|2019|Semiconductor materials, Reportable segments[member]|1308797000|116578000|2019-03-31
+B|2020|PIM, Reportable segments[member]|115192000|44271000|2020-03-31
+B|2020|Sanitary survey equipment, Reportable segments[member]|1570709000|49640000|2020-03-31
+B|2020|Semiconductor materials, Reportable segments[member]|1292087000|63296000|2020-03-31
+B|2021|PIM, Reportable segments[member]|83469000|28704000|2021-03-31
+B|2021|Sanitary survey equipment, Reportable segments[member]|1536771000|63158000|2021-03-31
+B|2021|Semiconductor materials, Reportable segments[member]|1235321000|70285000|2021-03-31
+B|2022|Semiconductor materials|1246840000|129218000|2022-03-31
+B|2022|Sanitary survey equipment|1678772000|146101000|2022-03-31
+B|2022|PIM|149093000|45796000|2022-03-31
+B|2022|Others|11468000|3000000|2022-03-31
+B|2023|Sanitary survey equipment|1761334000|79476000|2023-03-31
+B|2023|PIM|162539000|30990000|2023-03-31
+B|2023|Semiconductor materials|1003438000|58960000|2023-03-31
+B|2023|Others|34404000|6788000|2023-03-31
+B|2024|Semiconductor materials|1169240000|83672000|2024-03-31
+B|2024|Sanitary survey equipment|1834022000|79464000|2024-03-31
+B|2024|PIM|138256000|-104153000|2024-03-31
+B|2024|Others|34404000|5527000|2024-03-31
+B|2025|Semiconductor materials|1136402000|84512000|2025-03-31
+B|2025|Sanitary survey equipment|1840454000|134583000|2025-03-31
+B|2025|PIM|213306000|-145038000|2025-03-31
+B|2025|Others|11468000|6580000|2025-03-31
+B|2026|Semiconductor materials|1165416000|102494000|2026-03-31
+B|2026|Sanitary survey equipment|1928675000|232185000|2026-03-31
+B|2026|PIM|263059000|-129890000|2026-03-31

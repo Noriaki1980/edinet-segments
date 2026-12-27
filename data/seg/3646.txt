@@ -1,0 +1,22 @@
+#|3646|株式会社駅探|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Consumer Business|2133591000|546471000|2018-03-31
+B|2018|Corporate Business|803086000|211209000|2018-03-31
+B|2019|Corporate Business|1005287000|354428000|2019-03-31
+B|2019|Consumer Business|2029945000|478916000|2019-03-31
+B|2020|Corporate Business|1000832000|262448000|2020-03-31
+B|2020|Consumer Business|1863753000|461287000|2020-03-31
+B|2021|Corporate Business|745098000|195581000|2021-03-31
+B|2021|Consumer Business|1202670000|417693000|2021-03-31
+B|2022|Mobility support Business|1635863000|554574000|2022-03-31
+B|2022|Advertisement delivery platform Business|1255303000|-77228000|2022-03-31
+B|2023|Mobility support Business|1595863000|457538000|2023-03-31
+B|2023|Advertisement delivery platform Business|1610222000|-61499000|2023-03-31
+B|2024|Mobility support Business|1483895000|323554000|2024-03-31
+B|2024|Advertisement delivery platform Business|1485518000|-55545000|2024-03-31
+B|2024|Mergers and Acquisitions / Incubation Business|1068886000|51998000|2024-03-31
+B|2025|Mobility support Business|1420382000|318263000|2025-03-31
+B|2025|Mergers and Acquisitions / Incubation Business|1026023000|99350000|2025-03-31
+B|2025|Advertisement delivery platform Business|1053173000|-8586000|2025-03-31
+B|2026|Mobility support Business|1310005000|191718000|2026-03-31
+B|2026|Mergers and Acquisitions / Incubation Business|948555000|68801000|2026-03-31
+B|2026|Advertisement delivery platform Business|734234000|10442000|2026-03-31

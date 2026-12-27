@@ -1,0 +1,21 @@
+#|3663|株式会社セルシス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-12-31 · 9 FYs
+B|2016|Creator support business, Reportable segments [member]|2130372000|195914000|2016-12-31
+B|2016|UI/UX business, Reportable segments [member]|1705480000|280666000|2016-12-31
+B|2017|Creator support business, Reportable segments [member]|2345913000|300075000|2017-12-31
+B|2017|UI/UX business, Reportable segments [member]|1290104000|55573000|2017-12-31
+B|2018|Creator support business, Reportable segments [member]|2903801000|472096000|2018-12-31
+B|2018|UI/UX business, Reportable segments [member]|885850000|-67423000|2018-12-31
+B|2019|Creator support business, Reportable segments [member]|3596259000|692569000|2019-12-31
+B|2019|UI/UX business, Reportable segments [member]|1785013000|-436225000|2019-12-31
+B|2020|Creator support business, Reportable segments [member]|4806760000|1463087000|2020-12-31
+B|2020|UI/UX business, Reportable segments [member]|1567047000|-812242000|2020-12-31
+B|2021|Creator support business|5807509000|1777148000|2021-12-31
+B|2021|UI/UX business|1070793000|-498019000|2021-12-31
+B|2021|Adjustments|12500000|99625000|2021-12-31
+B|2022|Creator support business|6355732000|1965652000|2022-12-31
+B|2022|UI/UX business|1187443000|-545628000|2022-12-31
+B|2023|Creative solutions|6007631000|2177177000|2023-12-31
+B|2023|Content distribution|1012375000|-744687000|2023-12-31
+B|2023|UI/UX business|1071092000|-79701000|2023-12-31
+B|2024|Creative solutions|7143207000|2848718000|2024-12-31
+B|2024|Content distribution|1061751000|-681995000|2024-12-31

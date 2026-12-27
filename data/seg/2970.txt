@@ -1,0 +1,15 @@
+#|2970|株式会社グッドライフカンパニー|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 5 FYs
+B|2021|Real estate investment management|7293000000|590000000|2021-12-31
+B|2021|Energy|72000000|-27000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25000000|-43000000|2021-12-31
+B|2022|Real estate investment management|7926000000|704000000|2022-12-31
+B|2022|Energy|134000000|-22000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|-5000000|2022-12-31
+B|2023|Real estate investment management|11246000000|1194000000|2023-12-31
+B|2023|Energy|189000000|-12000000|2023-12-31
+B|2024|Real estate investment management|16877000000|1661000000|2024-12-31
+B|2024|Energy|248000000|-1000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|0|2024-12-31
+B|2025|Real estate investment management|24178000000|2735000000|2025-12-31
+B|2025|Energy|319000000|5000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8000000|14000000|2025-12-31

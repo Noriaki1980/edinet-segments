@@ -1,0 +1,29 @@
+#|3260|株式会社エスポア|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Development Sales|45171000|-7426000|2020-02-28
+B|2020|Rental and ,manegement|1347505000|314998000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4375000|-879000|2020-02-28
+B|2020|Development Sales|45171000|-7426000|2020-02-29
+B|2020|Rental and ,manegement|1347505000|314998000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4375000|-879000|2020-02-29
+B|2021|Development Sales|195017000|4832000|2021-02-28
+B|2021|Rental and ,manegement|1226712000|254267000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14006000|3749000|2021-02-28
+B|2022|Development Sales|250850000|6123000|2022-02-28
+B|2022|Rental and ,manegement|1216305000|207199000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16456000|2284000|2022-02-28
+B|2023|Development Sales|60984000|-425000|2023-02-28
+B|2023|Rental and ,manegement|1316237000|232322000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17883000|4945000|2023-02-28
+B|2024|Rental and ,manegement|491472000|98987000|2024-02-28
+B|2024|Real Estate Consulting|193152000|193152000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23440000|10423000|2024-02-28
+B|2024|Rental and ,manegement|491472000|98987000|2024-02-29
+B|2024|Real Estate Consulting|193152000|193152000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23440000|10423000|2024-02-29
+B|2025|Development Sales|81466000|-14147000|2025-02-28
+B|2025|Rental and ,manegement|200928000|-25871000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24093000|-159000|2025-02-28
+B|2026|Development Sales|203762000|4787000|2026-02-28
+B|2026|Rental and ,manegement|182373000|-1170000|2026-02-28
+B|2026|Real Estate Consulting|155454000|155454000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15066000|-1581000|2026-02-28

@@ -1,0 +1,50 @@
+#|4061|デンカ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Elastomers and Performance Plastics, Reportable segments [member]|178444000000|16808000000|2018-03-31
+B|2018|Infrastructure and Social Solutions, Reportable segment [member]|53146000000|189000000|2018-03-31
+B|2018|Electronics and Innovative Products, Reportable segments [member]|54279000000|9512000000|2018-03-31
+B|2018|Life Science and Environment Products, Reportable segments [member]|40980000000|817000000|2018-03-31
+B|2018|Life Innovation, Reportable segment [member]|32338000000|5541000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36439000000|758000000|2018-03-31
+B|2019|Elastomers and Performance Plastics, Reportable segments [member]|179237000000|14176000000|2019-03-31
+B|2019|Infrastructure and Social Solutions, Reportable segment [member]|54846000000|-274000000|2019-03-31
+B|2019|Electronics and Innovative Products, Reportable segments [member]|67113000000|11789000000|2019-03-31
+B|2019|Life Science and Environment Products, Reportable segments [member]|39034000000|889000000|2019-03-31
+B|2019|Life Innovation, Reportable segment [member]|34104000000|6300000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38791000000|1322000000|2019-03-31
+B|2020|Elastomers and Performance Plastics, Reportable segments [member]|149325000000|10903000000|2020-03-31
+B|2020|Infrastructure and Social Solutions, Reportable segment [member]|54802000000|259000000|2020-03-31
+B|2020|Electronics and Innovative Products, Reportable segments [member]|68028000000|12423000000|2020-03-31
+B|2020|Life Science and Environment Products, Reportable segments [member]|36973000000|109000000|2020-03-31
+B|2020|Life Innovation, Reportable segment [member]|35510000000|6964000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36163000000|1033000000|2020-03-31
+B|2021|Elastomers and Performance Plastics, Reportable segments [member]|124301000000|4424000000|2021-03-31
+B|2021|Infrastructure and Social Solutions, Reportable segment [member]|50547000000|-540000000|2021-03-31
+B|2021|Electronics and Innovative Products, Reportable segments [member]|71195000000|14006000000|2021-03-31
+B|2021|Life Science and Environment Products, Reportable segments [member]|33441000000|1164000000|2021-03-31
+B|2021|Life Innovation, Reportable segment [member]|42947000000|14836000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31958000000|718000000|2021-03-31
+B|2022|Electronics and Innovative Products|90152000000|18656000000|2022-03-31
+B|2022|Life Innovation, Reportable segment [member]|46098000000|15495000000|2022-03-31
+B|2022|Elastomers and Infrastructure Solutions|106879000000|-3473000000|2022-03-31
+B|2022|Polymer Solutions, Reportable segment [member]|126578000000|7905000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15140000000|1904000000|2022-03-31
+B|2023|Electronics and Innovative Products|93541000000|17975000000|2023-03-31
+B|2023|Life Innovation, Reportable segment [member]|47525000000|14378000000|2023-03-31
+B|2023|Elastomers and Infrastructure Solutions|123827000000|-1100000000|2023-03-31
+B|2023|Polymer Solutions, Reportable segment [member]|127569000000|-1228000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15094000000|2512000000|2023-03-31
+B|2024|Electronics and Innovative Products|87839000000|9022000000|2024-03-31
+B|2024|Life Innovation, Reportable segment [member]|47078000000|11733000000|2024-03-31
+B|2024|Elastomers and Infrastructure Solutions, Reportable segment [member]|111354000000|-9295000000|2024-03-31
+B|2024|Polymer Solutions, Reportable segment [member]|124240000000|-102000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18750000000|1896000000|2024-03-31
+B|2025|Electronics and Innovative Products|92203000000|9168000000|2025-03-31
+B|2025|Life Innovation|43262000000|9602000000|2025-03-31
+B|2025|Elastomers and Infrastructure Solutions|111673000000|-7962000000|2025-03-31
+B|2025|Polymer Solutions, Reportable segment [member]|135365000000|1154000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17746000000|2395000000|2025-03-31
+B|2026|Electronics and Innovative Products|104430000000|13886000000|2026-03-31
+B|2026|Life Innovation|40520000000|6247000000|2026-03-31
+B|2026|Elastomers and Infrastructure Solutions|97583000000|68000000|2026-03-31
+B|2026|Polymer Solutions|124161000000|3574000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17552000000|2427000000|2026-03-31

@@ -1,0 +1,37 @@
+#|3315|日本コークス工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Coke Business|73081000000|1369000000|2018-03-31
+B|2018|Fuel Sales Business|22169000000|1519000000|2018-03-31
+B|2018|Comprehensive Engineering Business|10587000000|1473000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4316000000|609000000|2018-03-31
+B|2019|Comprehensive Engineering Business|10464000000|1458000000|2019-03-31
+B|2019|Coke Business|80274000000|4618000000|2019-03-31
+B|2019|Fuel Sales Business|26109000000|1712000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4398000000|457000000|2019-03-31
+B|2020|Comprehensive Engineering Business|11113000000|1590000000|2020-03-31
+B|2020|Coke Business|68460000000|-811000000|2020-03-31
+B|2020|Fuel Sales Business|23090000000|1656000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4744000000|633000000|2020-03-31
+B|2021|Comprehensive Engineering Business|10219000000|1435000000|2021-03-31
+B|2021|Coke Business|55950000000|5411000000|2021-03-31
+B|2021|Fuel Sales Business|17494000000|1307000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4220000000|377000000|2021-03-31
+B|2022|Comprehensive Engineering Business|6971000000|910000000|2022-03-31
+B|2022|Coke Business|84249000000|10308000000|2022-03-31
+B|2022|Fuel Resource recycling Business|29726000000|2256000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3763000000|452000000|2022-03-31
+B|2023|Comprehensive Engineering Business|8159000000|1275000000|2023-03-31
+B|2023|Coke Business|110243000000|-3880000000|2023-03-31
+B|2023|Fuel Resource recycling Business|51768000000|3243000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3891000000|598000000|2023-03-31
+B|2024|Comprehensive Engineering Business|8830000000|1645000000|2024-03-31
+B|2024|Coke Business|83841000000|101000000|2024-03-31
+B|2024|Fuel Resource recycling Business|38798000000|3725000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3682000000|565000000|2024-03-31
+B|2025|Coke Business|58714000000|-12357000000|2025-03-31
+B|2025|Comprehensive Engineering Business|9296000000|2072000000|2025-03-31
+B|2025|Fuel Resource recycling Business|27240000000|2775000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3793000000|593000000|2025-03-31
+B|2026|Coke Business|56134000000|-2328000000|2026-03-31
+B|2026|Comprehensive Engineering Business|7917000000|1477000000|2026-03-31
+B|2026|Fuel Resource recycling Business|23343000000|2630000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3991000000|579000000|2026-03-31

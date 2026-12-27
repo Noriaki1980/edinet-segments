@@ -1,0 +1,36 @@
+#|4245|株式会社ダイキアクシス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Environmental facilities, Reportable segments[member]|16445884000|1356993000|2017-12-31
+B|2017|Housing facilities, Reportable segments[member]|15584756000|578859000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1530601000|13430000|2017-12-31
+B|2018|Environmental facilities, Reportable segments[member]|18513064000|1394827000|2018-12-31
+B|2018|Housing facilities, Reportable segments[member]|15812131000|569072000|2018-12-31
+B|2018|Renewable energy, Reportable segment [member]|287382000|-65637000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1611725000|97598000|2018-12-31
+B|2019|Environmental facilities, Reportable segments[member]|18570052000|1068088000|2019-12-31
+B|2019|Housing facilities, Reportable segments[member]|14642137000|366912000|2019-12-31
+B|2019|Renewable energy, Reportable segment [member]|699133000|256171000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1837802000|152791000|2019-12-31
+B|2020|Environmental facilities, Reportable segments[member]|17687762000|1199602000|2020-12-31
+B|2020|Housing facilities, Reportable segments[member]|14742726000|313424000|2020-12-31
+B|2020|Renewable energy, Reportable segment [member]|904833000|347618000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1312615000|171767000|2020-12-31
+B|2021|Environmental facilities, Reportable segments[member]|20130098000|1688005000|2021-12-31
+B|2021|Housing facilities, Reportable segments[member]|15875532000|370411000|2021-12-31
+B|2021|Renewable energy, Reportable segment [member]|1141138000|179418000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|677391000|120536000|2021-12-31
+B|2022|Environmental facilities|20477000000|1497000000|2022-12-31
+B|2022|Housing facilities|16421000000|321000000|2022-12-31
+B|2022|Renewable energy|1938000000|197000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|642000000|48000000|2022-12-31
+B|2023|Environmental facilities|21010000000|1424000000|2023-12-31
+B|2023|Housing facilities|18302000000|278000000|2023-12-31
+B|2023|Renewable energy|2746000000|259000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|622000000|38000000|2023-12-31
+B|2024|Environmental facilities|23649000000|2029000000|2024-12-31
+B|2024|Housing facilities, Reportable segments[member]|19844000000|451000000|2024-12-31
+B|2024|Renewable energy|2708000000|123000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|616000000|-29000000|2024-12-31
+B|2025|Environmental facilities|24681000000|1898000000|2025-12-31
+B|2025|Housing facilities|20631000000|715000000|2025-12-31
+B|2025|Renewable energy, Reportable segment [member]|2430000000|117000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|578000000|-22000000|2025-12-31

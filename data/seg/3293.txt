@@ -1,0 +1,46 @@
+#|3293|アズマハウス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Real estate and construction, Reportable segments [member]|8846609000|624896000|2018-03-31
+B|2018|Leasing, Reportable segments [member]|2019523000|844393000|2018-03-31
+B|2018|Land effective utilization, Reportable segments [member]|582350000|79878000|2018-03-31
+B|2018|Hotel, Reportable segments [member]|752319000|127952000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|41585000|9390000|2018-03-31
+B|2019|Real estate and construction, Reportable segments [member]|9384391000|620453000|2019-03-31
+B|2019|Leasing, Reportable segments [member]|2141227000|836099000|2019-03-31
+B|2019|Land effective utilization, Reportable segments [member]|853892000|152820000|2019-03-31
+B|2019|Hotel, Reportable segments [member]|758655000|123637000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|71004000|815000|2019-03-31
+B|2020|Real estate and construction, Reportable segments [member]|9588070000|467884000|2020-03-31
+B|2020|Leasing, Reportable segments [member]|2271093000|896601000|2020-03-31
+B|2020|Land effective utilization, Reportable segments [member]|875668000|88899000|2020-03-31
+B|2020|Hotel, Reportable segments [member]|737118000|95157000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|83771000|12989000|2020-03-31
+B|2021|Real estate and construction, Reportable segments [member]|10357508000|548731000|2021-03-31
+B|2021|Leasing, Reportable segments [member]|2552639000|820843000|2021-03-31
+B|2021|Land effective utilization, Reportable segments [member]|851206000|99154000|2021-03-31
+B|2021|Hotel, Reportable segments [member]|457712000|-49906000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|67077000|13827000|2021-03-31
+B|2022|Real estate and construction, Reportable segments [member]|9395902000|413879000|2022-03-31
+B|2022|Leasing, Reportable segments [member]|2676545000|958029000|2022-03-31
+B|2022|Land effective utilization, Reportable segments [member]|1219025000|136891000|2022-03-31
+B|2022|Hotel, Reportable segments [member]|556322000|-8622000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|62758000|9062000|2022-03-31
+B|2023|Real estate and construction, Reportable segments [member]|9678437000|432702000|2023-03-31
+B|2023|Leasing, Reportable segments [member]|2766851000|898803000|2023-03-31
+B|2023|Land effective utilization, Reportable segments [member]|943371000|99511000|2023-03-31
+B|2023|Hotel|710317000|65717000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|64128000|9690000|2023-03-31
+B|2024|Real estate and construction|8345472000|209562000|2024-03-31
+B|2024|Leasing, Reportable segments [member]|2886747000|895393000|2024-03-31
+B|2024|Land effective utilization, Reportable segments [member]|1034605000|120048000|2024-03-31
+B|2024|Hotel|751423000|117145000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|69375000|16218000|2024-03-31
+B|2025|Real estate and construction|7820809000|316953000|2025-03-31
+B|2025|Leasing, Reportable segments [member]|3821071000|1061998000|2025-03-31
+B|2025|Asset utilization business|848299000|87768000|2025-03-31
+B|2025|Hotel|723954000|89085000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|65158000|15030000|2025-03-31
+B|2026|Real estate and construction|6296049000|106151000|2026-03-31
+B|2026|Leasing|3880220000|1123591000|2026-03-31
+B|2026|Asset utilization business|661447000|42574000|2026-03-31
+B|2026|Hotel|738461000|50198000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|46194000|1018000|2026-03-31

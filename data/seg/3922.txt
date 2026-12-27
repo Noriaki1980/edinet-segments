@@ -1,0 +1,9 @@
+#|3922|株式会社ＰＲ ＴＩＭＥＳ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 4 FYs
+B|2024|Press release distribution business|6568057000|1774084000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|268909000|-27503000|2024-02-28
+B|2024|Press release distribution business|6568057000|1774084000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|268909000|-27503000|2024-02-29
+B|2025|Press release distribution business|7320312000|1874777000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|683123000|2551000|2025-02-28
+B|2026|Press release distribution business|8589765000|3436762000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|956531000|186172000|2026-02-28

@@ -1,0 +1,22 @@
+#|3937|株式会社Ubicomホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Global business, Reportable segment [member]|2038729000|271016000|2018-03-31
+B|2018|Medical business, Reportable segment [member]|1169613000|371312000|2018-03-31
+B|2019|Global business, Reportable segment [member]|2272692000|457556000|2019-03-31
+B|2019|Medical business, Reportable segment [member]|1282321000|446946000|2019-03-31
+B|2020|Global business, Reportable segment [member]|2736908000|477906000|2020-03-31
+B|2020|Medical business, Reportable segment [member]|1301345000|590804000|2020-03-31
+B|2021|Global business, Reportable segment [member]|2761138000|492796000|2021-03-31
+B|2021|Medical business, Reportable segment [member]|1435377000|734063000|2021-03-31
+B|2021|Other|1600000|800000|2021-03-31
+B|2022|Global business|3241610000|495567000|2022-03-31
+B|2022|Medical business, Reportable segment [member]|1484748000|846976000|2022-03-31
+B|2023|Global business, Reportable segment [member]|3725387000|446086000|2023-03-31
+B|2023|Medical business|1520084000|895576000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1200000|600000|2023-03-31
+B|2024|Global business|4295772000|420514000|2024-03-31
+B|2024|Medical business|1646270000|1010474000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|600000|300000|2024-03-31
+B|2025|Medical business, Reportable segment [member]|1723673000|1128432000|2025-03-31
+B|2025|Technology consulting|4617315000|562017000|2025-03-31
+B|2026|Technology consulting|4043465000|430780000|2026-03-31
+B|2026|Medical business|1949099000|1226759000|2026-03-31

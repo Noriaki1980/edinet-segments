@@ -1,0 +1,37 @@
+#|4234|株式会社サンエー化研|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Flexible packaging|13114795000|598560000|2018-03-31
+B|2018|Industrial materials|7269807000|-789543000|2018-03-31
+B|2018|Functional materials|11690565000|1306813000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|678820000|83777000|2018-03-31
+B|2019|Flexible packaging|12632983000|384528000|2019-03-31
+B|2019|Industrial materials|7045891000|-827361000|2019-03-31
+B|2019|Functional materials|10873748000|767947000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|643260000|1059000|2019-03-31
+B|2020|Flexible packaging|11760033000|253983000|2020-03-31
+B|2020|Industrial materials|7300590000|-547181000|2020-03-31
+B|2020|Functional materials|10040396000|487307000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|596992000|-12700000|2020-03-31
+B|2021|Flexible packaging|12000561000|397002000|2021-03-31
+B|2021|Industrial materials|8967485000|-236030000|2021-03-31
+B|2021|Functional materials|8581056000|466636000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|437118000|-14325000|2021-03-31
+B|2022|Flexible packaging|11285819000|338649000|2022-03-31
+B|2022|Industrial materials|9464977000|-84050000|2022-03-31
+B|2022|Functional materials|7639927000|484531000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|283443000|2788000|2022-03-31
+B|2023|Flexible packaging|12049639000|213180000|2023-03-31
+B|2023|Industrial materials|9904988000|-364971000|2023-03-31
+B|2023|Functional materials|5588456000|-353896000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|327357000|37217000|2023-03-31
+B|2024|Flexible packaging|11880915000|176622000|2024-03-31
+B|2024|Industrial materials|9738691000|-233930000|2024-03-31
+B|2024|Functional materials|5557278000|-153432000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|344501000|15726000|2024-03-31
+B|2025|Flexible packaging|12559807000|158988000|2025-03-31
+B|2025|Industrial materials|10169971000|-151463000|2025-03-31
+B|2025|Functional materials|6141546000|-96040000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|558822000|54120000|2025-03-31
+B|2026|Flexible packaging|12322246000|289991000|2026-03-31
+B|2026|Industrial materials|10217140000|265078000|2026-03-31
+B|2026|Functional materials|7345415000|220986000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|473279000|61295000|2026-03-31

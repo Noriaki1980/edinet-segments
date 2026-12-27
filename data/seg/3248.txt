@@ -1,0 +1,22 @@
+#|3248|株式会社アールエイジ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-10-31 · 9 FYs
+B|2017|Real estate management and operation|2880076000|517283000|2017-10-31
+B|2017|Real estate development and sales|957079000|140965000|2017-10-31
+B|2017|Real estate brokerage and consulting|102971000|8060000|2017-10-31
+B|2018|Real estate management and operation|2819062000|493254000|2018-10-31
+B|2018|Real estate development and sales|1278909000|270161000|2018-10-31
+B|2018|Real estate brokerage and consulting|99362000|8910000|2018-10-31
+B|2019|Real estate management and operation|2862254000|503739000|2019-10-31
+B|2019|Real estate development and sales|541897000|200113000|2019-10-31
+B|2019|Real estate brokerage and consulting|94101000|5881000|2019-10-31
+B|2020|Real estate management and operation|2894403000|555971000|2020-10-31
+B|2020|Real estate development and sales|671759000|108041000|2020-10-31
+B|2021|Real estate management and operation|2849981000|536585000|2021-10-31
+B|2021|Real estate development and sales|491898000|69800000|2021-10-31
+B|2022|Real estate management and operation|2850082000|564863000|2022-10-31
+B|2022|Real estate development and sales|849467000|220021000|2022-10-31
+B|2023|Real estate management and operation|2826219000|565469000|2023-10-31
+B|2023|Real estate development and sales|614333000|139596000|2023-10-31
+B|2024|Real estate management and operation|2833327000|557206000|2024-10-31
+B|2024|Real estate development and sales|1892195000|523297000|2024-10-31
+B|2025|Real estate management and operation|2880482000|588984000|2025-10-31
+B|2025|Real estate development and sales|409440000|95346000|2025-10-31

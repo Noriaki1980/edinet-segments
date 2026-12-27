@@ -1,0 +1,28 @@
+#|3950|ザ・パック株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Paper products business, Reportable segments [member]|55577000000|5492000000|2017-12-31
+B|2017|Chemical products business, Reportable segments [member]|19557000000|1202000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15178000000|1389000000|2017-12-31
+B|2018|Paper products business, Reportable segments [member]|57972000000|5244000000|2018-12-31
+B|2018|Chemical products business, Reportable segments [member]|19641000000|996000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15512000000|1511000000|2018-12-31
+B|2019|Paper products business, Reportable segments [member]|60353000000|5265000000|2019-12-31
+B|2019|Chemical products business, Reportable segments [member]|19666000000|1042000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15483000000|1492000000|2019-12-31
+B|2020|Paper products business|51386000000|3124000000|2020-12-31
+B|2020|Chemical products business|13484000000|511000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13574000000|748000000|2020-12-31
+B|2021|Paper products business|55511000000|3958000000|2021-12-31
+B|2021|Chemical products business|11184000000|397000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13481000000|882000000|2021-12-31
+B|2022|Paper products business|62932000000|5333000000|2022-12-31
+B|2022|Chemical products business|11988000000|583000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14138000000|1059000000|2022-12-31
+B|2023|Paper products business|69399000000|6858000000|2023-12-31
+B|2023|Chemical products business|13798000000|856000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14516000000|1267000000|2023-12-31
+B|2024|Paper products business|73114000000|7168000000|2024-12-31
+B|2024|Chemical products business|13499000000|933000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14846000000|1261000000|2024-12-31
+B|2025|Paper products business|75754000000|6567000000|2025-12-31
+B|2025|Chemical products business|13322000000|829000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14048000000|1199000000|2025-12-31

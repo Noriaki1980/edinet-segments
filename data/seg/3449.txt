@@ -1,0 +1,41 @@
+#|3449|株式会社テクノフレックス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 8 FYs
+B|2018|Care service business|1620529000|173333000|2018-12-31
+B|2018|Pipes and fittings business|12171317000|2532311000|2018-12-31
+B|2018|Pipes and fittings related business|3527750000|178602000|2018-12-31
+B|2018|Metal plastic processing business|2441927000|142025000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|97464000|22349000|2018-12-31
+B|2019|Pipes and fittings business|10962633000|2092104000|2019-12-31
+B|2019|Pipes and fittings related business|4393364000|579870000|2019-12-31
+B|2019|Metal plastic processing business|1866158000|-10039000|2019-12-31
+B|2019|Care service business|1678770000|189353000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|98834000|30972000|2019-12-31
+B|2020|Fitting Business|10871190000|2021872000|2020-12-31
+B|2020|Disaster prevention and construction business|4461440000|288644000|2020-12-31
+B|2020|Automobile and Robot Business|1644241000|-36340000|2020-12-31
+B|2020|Care service business|1658506000|189127000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|98889000|35700000|2020-12-31
+B|2021|Fitting Business|11842011000|2216302000|2021-12-31
+B|2021|Disaster prevention and construction business|3944390000|582374000|2021-12-31
+B|2021|Automobile and Robot Business|2101180000|127100000|2021-12-31
+B|2021|Care service business|1645267000|191455000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|100153000|33828000|2021-12-31
+B|2022|Fitting Business|13846967000|2209369000|2022-12-31
+B|2022|Automobile and Robot Business|2368326000|143951000|2022-12-31
+B|2022|Care service business|1716434000|65660000|2022-12-31
+B|2022|Disaster prevention and construction business|4140640000|832372000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|101657000|40153000|2022-12-31
+B|2023|Fitting Business|11632864000|1390082000|2023-12-31
+B|2023|Automobile and Robot Business|2377150000|56444000|2023-12-31
+B|2023|Care service business|1770206000|61261000|2023-12-31
+B|2023|Disaster prevention and construction business|5360942000|435535000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|101587000|38784000|2023-12-31
+B|2024|Fitting Business|13263841000|2082268000|2024-12-31
+B|2024|Automobile and Robot Business|1855000000|-52507000|2024-12-31
+B|2024|Care service business|1778640000|105771000|2024-12-31
+B|2024|Disaster prevention and construction business|5042346000|638107000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|101410000|35938000|2024-12-31
+B|2025|Fitting Business|15125913000|2830891000|2025-12-31
+B|2025|Automobile and Robot Business|2092291000|97913000|2025-12-31
+B|2025|Care service business|1906300000|126189000|2025-12-31
+B|2025|Disaster prevention and construction business|6799116000|1512072000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|101380000|42631000|2025-12-31

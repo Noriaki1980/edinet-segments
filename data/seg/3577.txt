@@ -1,0 +1,59 @@
+#|3577|東海染工株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Dyeing Division|11352131000|760155000|2018-03-31
+B|2018|Garment Division|718698000|18053000|2018-03-31
+B|2018|Nursery Service Division|2440022000|57052000|2018-03-31
+B|2018|Warehouse Division|12009000|11009000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|335384000|56289000|2018-03-31
+B|2019|Dyeing Division|11028344000|656939000|2019-03-31
+B|2019|Garment Division|606794000|-2126000|2019-03-31
+B|2019|Nursery Service Division|2560820000|18214000|2019-03-31
+B|2019|Warehouse Division|16398000|11961000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|294672000|146160000|2019-03-31
+B|2020|Machine Sales Division|67341000|30852000|2020-03-31
+B|2020|Dyeing Division|10542697000|442010000|2020-03-31
+B|2020|Garment Division|500572000|15678000|2020-03-31
+B|2020|Nursery Service Division|2650750000|99645000|2020-03-31
+B|2020|Warehouse Division|41481000|3557000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|207437000|73074000|2020-03-31
+B|2021|Machine Sales Division|75034000|20881000|2021-03-31
+B|2021|Dyeing Division|7195583000|-260699000|2021-03-31
+B|2021|Garment Division|584650000|16374000|2021-03-31
+B|2021|Nursery Service Division|2611207000|62772000|2021-03-31
+B|2021|Warehouse Division|21448000|10314000|2021-03-31
+B|2021|Laundry service division|64500000|-48606000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|72139000|79274000|2021-03-31
+B|2022|Machine Sales Division|31311000|-17708000|2022-03-31
+B|2022|Dyeing Division|7943184000|-71093000|2022-03-31
+B|2022|Garment Division|201061000|-13989000|2022-03-31
+B|2022|Nursery Service Division|2755194000|82635000|2022-03-31
+B|2022|Warehouse Division|48113000|30243000|2022-03-31
+B|2022|Laundry service division|91553000|-6337000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|72381000|69255000|2022-03-31
+B|2023|Machine Sales Division|42556000|-3992000|2023-03-31
+B|2023|Dyeing Division|9118780000|-265390000|2023-03-31
+B|2023|Garment Division|323947000|14807000|2023-03-31
+B|2023|Nursery Service Division|3334730000|206904000|2023-03-31
+B|2023|Warehouse Division|44483000|16945000|2023-03-31
+B|2023|Laundry service division|119067000|6711000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|73885000|73718000|2023-03-31
+B|2024|Machine Sales Division|85760000|2208000|2024-03-31
+B|2024|Dyeing Division|8918562000|-274938000|2024-03-31
+B|2024|Garment Division|415884000|42667000|2024-03-31
+B|2024|Child Care Support Services Division|3533350000|178026000|2024-03-31
+B|2024|Warehouse Division|44002000|-699000|2024-03-31
+B|2024|Laundry service division|141350000|16160000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|76501000|77072000|2024-03-31
+B|2025|Machine Sales Division|83275000|9839000|2025-03-31
+B|2025|Dyeing Division|9758894000|136545000|2025-03-31
+B|2025|Garment Division|354373000|28442000|2025-03-31
+B|2025|Child Care Support Services Division|3869583000|137961000|2025-03-31
+B|2025|Warehouse Division|43621000|18069000|2025-03-31
+B|2025|Laundry service division|164797000|11071000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|72817000|74803000|2025-03-31
+B|2026|Machine Sales Division|66176000|1232000|2026-03-31
+B|2026|Dyeing Division|8849974000|-114771000|2026-03-31
+B|2026|Garment Division|320843000|25328000|2026-03-31
+B|2026|Child Care Support Services Division|4245083000|138930000|2026-03-31
+B|2026|Warehouse Division|42391000|8130000|2026-03-31
+B|2026|Laundry service division|185748000|25047000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|73535000|77046000|2026-03-31

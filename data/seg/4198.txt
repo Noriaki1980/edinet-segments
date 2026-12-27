@@ -1,0 +1,24 @@
+#|4198|株式会社テンダ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 7 FYs
+B|2020|IT solution, Reportable segment [member]|1999118000|432526000|2020-05-31
+B|2020|Business products, Reportable segment [member]|561937000|219345000|2020-05-31
+B|2020|Online game, Reportable segment [member]|632744000|143233000|2020-05-31
+B|2021|Business products, Reportable segment [member]|534468000|167599000|2021-05-31
+B|2021|IT solution, Reportable segment [member]|1866252000|563285000|2021-05-31
+B|2021|Online game, Reportable segment [member]|584470000|94520000|2021-05-31
+B|2022|Business products, Reportable segment [member]|575898000|114461000|2022-05-31
+B|2022|IT solution, Reportable segment [member]|2501788000|778365000|2022-05-31
+B|2022|Game contents, Reportable segment [member]|431336000|28399000|2022-05-31
+B|2023|Business products, Reportable segment [member]|572452000|174599000|2023-05-31
+B|2023|IT solution, Reportable segment [member]|3357828000|828533000|2023-05-31
+B|2023|Game contents, Reportable segment [member]|304924000|18123000|2023-05-31
+B|2024|Business products|539028000|139353000|2024-05-31
+B|2024|IT solution|3954843000|1032576000|2024-05-31
+B|2024|Game contents|642741000|51286000|2024-05-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38877000|-16672000|2024-05-31
+B|2025|TechwiseconsultingReportableSegment|946709000|253836000|2025-05-31
+B|2025|DXSolutionReportableSegment|3609805000|885177000|2025-05-31
+B|2025|Game contents|1005084000|49881000|2025-05-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13351000|-6996000|2025-05-31
+B|2026|TechwiseconsultingReportableSegment|1024498000|248655000|2026-05-31
+B|2026|DXSolutionReportableSegment|3056390000|572931000|2026-05-31
+B|2026|Game contents|1050389000|12570000|2026-05-31

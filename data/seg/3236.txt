@@ -1,0 +1,5 @@
+#|3236|株式会社プロパスト|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 1 FYs
+B|2026|leasing property development business|19779000000|3709000000|2026-05-31
+B|2026|revitalization business|1872000000|216000000|2026-05-31
+B|2026|construction business|7801000000|772000000|2026-05-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12000000|12000000|2026-05-31

@@ -1,0 +1,46 @@
+#|3941|レンゴー株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Paperboard and packaging-related business, Reportable segments [member]|397118000000|7156000000|2018-03-31
+B|2018|Flexible packaging-related business, Reportable segments [member]|68299000000|3724000000|2018-03-31
+B|2018|Heavy duty packaging-related business, Reportable segments [member]|39273000000|1818000000|2018-03-31
+B|2018|Overseas business, Reportable segments [member]|67236000000|2301000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33784000000|1931000000|2018-03-31
+B|2019|Paperboard and packaging-related business, Reportable segments [member]|431927000000|15591000000|2019-03-31
+B|2019|Flexible packaging-related business, Reportable segments [member]|73079000000|1917000000|2019-03-31
+B|2019|Heavy duty packaging-related business, Reportable segments [member]|40871000000|1647000000|2019-03-31
+B|2019|Overseas business, Reportable segments [member]|73271000000|3395000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33957000000|2528000000|2019-03-31
+B|2020|Paperboard and packaging-related business, Reportable segments [member]|449695000000|30208000000|2020-03-31
+B|2020|Flexible packaging-related business, Reportable segments [member]|75903000000|3461000000|2020-03-31
+B|2020|Heavy duty packaging-related business, Reportable segments [member]|42742000000|1583000000|2020-03-31
+B|2020|Overseas business, Reportable segments [member]|80465000000|3351000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34973000000|2436000000|2020-03-31
+B|2021|Paperboard and packaging-related business, Reportable segments [member]|432711000000|28380000000|2021-03-31
+B|2021|Flexible packaging-related business, Reportable segments [member]|83303000000|3977000000|2021-03-31
+B|2021|Heavy duty packaging-related business, Reportable segments [member]|43280000000|2085000000|2021-03-31
+B|2021|Overseas business, Reportable segments [member]|87849000000|3328000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33568000000|2022000000|2021-03-31
+B|2022|Paperboard and packaging-related business, Reportable segments [member]|448838000000|22657000000|2022-03-31
+B|2022|Flexible packaging-related business|93979000000|2064000000|2022-03-31
+B|2022|Heavy duty packaging-related business|42380000000|1621000000|2022-03-31
+B|2022|Overseas business|126518000000|4880000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35210000000|1943000000|2022-03-31
+B|2023|Paperboard and packaging-related business, Reportable segments [member]|483851000000|14314000000|2023-03-31
+B|2023|Flexible packaging-related business|115512000000|2987000000|2023-03-31
+B|2023|Heavy duty packaging-related business|45059000000|1124000000|2023-03-31
+B|2023|Overseas business|166312000000|6009000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35345000000|1330000000|2023-03-31
+B|2024|Paperboard and packaging-related business|510945000000|34966000000|2024-03-31
+B|2024|Flexible packaging-related business|121278000000|4770000000|2024-03-31
+B|2024|Heavy duty packaging-related business|44348000000|906000000|2024-03-31
+B|2024|Overseas business|189177000000|6781000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35041000000|1162000000|2024-03-31
+B|2025|Paperboard and packaging-related business|514720000000|23443000000|2025-03-31
+B|2025|Flexible packaging-related business|181614000000|5062000000|2025-03-31
+B|2025|Heavy duty packaging-related business|44977000000|1684000000|2025-03-31
+B|2025|Overseas business|213094000000|4931000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38844000000|1963000000|2025-03-31
+B|2026|Paperboard and packaging-related business|521869000000|25676000000|2026-03-31
+B|2026|Flexible packaging-related business|191529000000|9372000000|2026-03-31
+B|2026|Heavy duty packaging-related business|46419000000|1897000000|2026-03-31
+B|2026|Overseas business|209092000000|-1628000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|39425000000|1367000000|2026-03-31

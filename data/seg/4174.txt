@@ -1,0 +1,15 @@
+#|4174|株式会社アピリッツ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-01-31 · 5 FYs
+B|2022|Web solution business|2184831000|556805000|2022-01-31
+B|2022|Online Game business, Reportable segment [member]|2610877000|209353000|2022-01-31
+B|2023|Web solution business|2876925000|837253000|2023-01-31
+B|2023|Online Game business, Reportable segment [member]|3218695000|145240000|2023-01-31
+B|2023|DigitalHumanResourcesDevelopmentBusinessReportableSegmentMember|1227459000|94618000|2023-01-31
+B|2024|Web solution business|3457847000|967036000|2024-01-31
+B|2024|Digital Human Resources Development Business|1885275000|111073000|2024-01-31
+B|2024|Online Game business|3084818000|189694000|2024-01-31
+B|2025|Web solution business|3524363000|437882000|2025-01-31
+B|2025|Digital Human Resources Development Business|2114369000|156679000|2025-01-31
+B|2025|Online Game business|3370078000|366647000|2025-01-31
+B|2026|Web Solutions business|3510447000|98181000|2026-01-31
+B|2026|Digital Talent and Staffing|1777697000|-11925000|2026-01-31
+B|2026|OSHI Culture and Gaming, Reportable segment [member]|4667061000|341646000|2026-01-31

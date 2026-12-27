@@ -1,0 +1,25 @@
+#|3048|株式会社ビックカメラ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-08-31 · 8 FYs
+B|2019|Merchandise sales|880590000000|24118000000|2019-08-31
+B|2019|BS Digital Broadcasting|11713000000|1621000000|2019-08-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1717000000|131000000|2019-08-31
+B|2020|Merchandise sales|835593000000|12378000000|2020-08-31
+B|2020|BS Digital Broadcasting|10568000000|2150000000|2020-08-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1743000000|161000000|2020-08-31
+B|2021|Merchandise sales|821164000000|18758000000|2021-08-31
+B|2021|BS Digital Broadcasting|11188000000|2704000000|2021-08-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1707000000|166000000|2021-08-31
+B|2022|Merchandise sales|779172000000|18209000000|2022-08-31
+B|2022|BS Digital Broadcasting|11478000000|2406000000|2022-08-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1717000000|191000000|2022-08-31
+B|2023|Merchandise sales|802395000000|14463000000|2023-08-31
+B|2023|BS Digital Broadcasting|11537000000|1974000000|2023-08-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1627000000|128000000|2023-08-31
+B|2024|Merchandise sales|909694000000|24490000000|2024-08-31
+B|2024|BS Digital Broadcasting|11296000000|2073000000|2024-08-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1581000000|109000000|2024-08-31
+B|2025|Merchandise sales|961978000000|29842000000|2025-08-31
+B|2025|BS Digital Broadcasting|10971000000|2043000000|2025-08-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1533000000|42000000|2025-08-31
+B|2026|Merchandise sales|1028605000000|36926000000|2026-08-31
+B|2026|BS Digital Broadcasting|11097000000|1924000000|2026-08-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1462000000|59000000|2026-08-31

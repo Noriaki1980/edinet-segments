@@ -1,0 +1,28 @@
+#|3816|株式会社大和コンピューター|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-07-31 · 9 FYs
+B|2018|Software development allied enterprise|1772991000|163137000|2018-07-31
+B|2018|Service integration business|540869000|149436000|2018-07-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|100000000|-2102000|2018-07-31
+B|2019|Software development allied enterprise|2052825000|298309000|2019-07-31
+B|2019|Service integration business|542723000|126647000|2019-07-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|42730000|-13502000|2019-07-31
+B|2020|Software development allied enterprise|2157484000|300797000|2020-07-31
+B|2020|Service integration business|558373000|169109000|2020-07-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50711000|-17834000|2020-07-31
+B|2021|Software development allied enterprise|1954239000|291262000|2021-07-31
+B|2021|Service integration business|611086000|193924000|2021-07-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45813000|-15134000|2021-07-31
+B|2022|Software development allied enterprise|2224812000|299870000|2022-07-31
+B|2022|Service integration business|592410000|178031000|2022-07-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|59886000|1770000|2022-07-31
+B|2023|Software development allied enterprise|2320299000|373767000|2023-07-31
+B|2023|Service integration business|610786000|170065000|2023-07-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|73983000|-36846000|2023-07-31
+B|2024|Software development allied enterprise|2525989000|441932000|2024-07-31
+B|2024|Service integration business|609515000|164061000|2024-07-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|155834000|-38812000|2024-07-31
+B|2025|Software development allied enterprise|2397518000|457340000|2025-07-31
+B|2025|Service integration business|580386000|130169000|2025-07-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|226858000|-15992000|2025-07-31
+B|2026|Software development allied enterprise|2467124000|277117000|2026-07-31
+B|2026|Service integration business|594134000|29226000|2026-07-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|177845000|-47115000|2026-07-31

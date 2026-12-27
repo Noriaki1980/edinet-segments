@@ -1,0 +1,9 @@
+#|3682|エンカレッジ・テクノロジ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Package software|1656428000|803951000|2017-03-31
+B|2017|System development service|215205000|23473000|2017-03-31
+B|2018|Package software|1740127000|780284000|2018-03-31
+B|2018|System development service|157066000|25103000|2018-03-31
+B|2019|Package software|2122833000|1060517000|2019-03-31
+B|2019|System development service|145223000|11653000|2019-03-31
+B|2020|Package software|1885708000|646355000|2020-03-31
+B|2020|System development service|43144000|-18834000|2020-03-31

@@ -1,0 +1,9 @@
+#|3191|株式会社ジョイフル本田|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2019-06-20 · 4 FYs
+B|2016|Home center, Reportable segments[member]|156999000000|7255000000|2016-06-20
+B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1737000000|448000000|2016-06-20
+B|2017|Home center, Reportable segments[member]|153150000000|6906000000|2017-06-20
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1784000000|486000000|2017-06-20
+B|2018|Home center, Reportable segments[member]|146923000000|7546000000|2018-06-20
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1752000000|432000000|2018-06-20
+B|2019|Home center, Reportable segments[member]|146571000000|8159000000|2019-06-20
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1654000000|238000000|2019-06-20

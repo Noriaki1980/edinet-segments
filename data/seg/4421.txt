@@ -1,0 +1,19 @@
+#|4421|株式会社ディ・アイ・システム|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
+B|2018|System integration business|3143339000|665292000|2018-09-30
+B|2018|Educational business|212532000|92469000|2018-09-30
+B|2019|System integration business|3673416000|776124000|2019-09-30
+B|2019|Educational business|182880000|98015000|2019-09-30
+B|2020|System integration business|4071024000|702375000|2020-09-30
+B|2020|Educational business|212272000|115581000|2020-09-30
+B|2021|System integration business|4408427000|857300000|2021-09-30
+B|2021|Educational business|247990000|113190000|2021-09-30
+B|2022|System integration business|5102648000|995706000|2022-09-30
+B|2022|Education and Security solution business|395592000|212501000|2022-09-30
+B|2023|System integration business|5669592000|1145957000|2023-09-30
+B|2023|Education and Security solution business|571427000|230161000|2023-09-30
+B|2024|System integration business|6182868000|1147655000|2024-09-30
+B|2024|Education and Security solution business|648298000|235138000|2024-09-30
+B|2025|System integration business|6463029000|1283141000|2025-09-30
+B|2025|Education and Security solution business|759955000|260586000|2025-09-30
+B|2026|System integration business|6962697000|1461961000|2026-09-30
+B|2026|Education and Security solution business|779345000|284895000|2026-09-30

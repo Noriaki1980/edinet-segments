@@ -1,0 +1,9 @@
+#|3484|株式会社イノベーションホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Store sublease business|12193868000|961656000|2023-03-31
+B|2023|Real estate trading business|876533000|250519000|2023-03-31
+B|2024|Store sublease business|13553637000|809829000|2024-03-31
+B|2024|Real estate trading business|710205000|164469000|2024-03-31
+B|2025|Store sublease business|15162389000|1238244000|2025-03-31
+B|2025|Real estate trading business|1497042000|143367000|2025-03-31
+B|2026|Store sublease business|17803265000|1548480000|2026-03-31
+B|2026|Real estate trading business|2209154000|492841000|2026-03-31

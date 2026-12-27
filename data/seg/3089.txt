@@ -1,0 +1,37 @@
+#|3089|テクノアルファ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Electronics|1874644000|116602000|2017-11-30
+B|2017|Marine and environmental equipments|262957000|19307000|2017-11-30
+B|2017|SI|567253000|33756000|2017-11-30
+B|2017|Science|114281000|-10591000|2017-11-30
+B|2018|Electronics, Reportable segments [member]|2514921000|346903000|2018-11-30
+B|2018|Marine and environmental equipments, Reportable segments [member]|296394000|13801000|2018-11-30
+B|2018|SI, Reportable segments [member]|636373000|38349000|2018-11-30
+B|2018|Science, Reportable segments [member]|137271000|-16747000|2018-11-30
+B|2019|Electronics, Reportable segments [member]|2024014000|212360000|2019-11-30
+B|2019|Marine and environmental equipments, Reportable segments [member]|452450000|77770000|2019-11-30
+B|2019|SI, Reportable segments [member]|744863000|75632000|2019-11-30
+B|2019|Science, Reportable segments [member]|201202000|-1930000|2019-11-30
+B|2020|Electronics, Reportable segments [member]|1180147000|3761000|2020-11-30
+B|2020|Marine and environmental equipments, Reportable segments [member]|467905000|102862000|2020-11-30
+B|2020|SI, Reportable segments [member]|523279000|-71213000|2020-11-30
+B|2020|Science, Reportable segments [member]|158276000|7830000|2020-11-30
+B|2021|Electronics, Reportable segments [member]|1879338000|245376000|2021-11-30
+B|2021|Marine and environmental equipments, Reportable segments [member]|518555000|13220000|2021-11-30
+B|2021|SI, Reportable segments [member]|588643000|-37113000|2021-11-30
+B|2021|Science, Reportable segments [member]|161550000|8092000|2021-11-30
+B|2022|Electronics|3073685000|329769000|2022-11-30
+B|2022|Marine and environmental equipments|237098000|43697000|2022-11-30
+B|2022|SI|758066000|55269000|2022-11-30
+B|2022|Science|199565000|4274000|2022-11-30
+B|2023|Electronics|3040716000|228155000|2023-11-30
+B|2023|SI|856208000|13507000|2023-11-30
+B|2023|Science|93146000|-15731000|2023-11-30
+B|2023|Marine and environmental equipments, Reportable segments [member]|379587000|59681000|2023-11-30
+B|2024|Electronics|2563936000|291935000|2024-11-30
+B|2024|Marine and environmental equipments|645643000|182902000|2024-11-30
+B|2024|SI|621912000|-27227000|2024-11-30
+B|2024|Science|138442000|4396000|2024-11-30
+B|2025|Science|166281000|-16531000|2025-11-30
+B|2025|Electronics|2604448000|285913000|2025-11-30
+B|2025|Marine and environmental equipments, Reportable segments [member]|1056867000|438031000|2025-11-30
+B|2025|SI|694835000|74474000|2025-11-30

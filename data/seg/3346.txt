@@ -1,0 +1,11 @@
+#|3346|ヒロタグループホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 5 FYs
+B|2017|HIROTA, Reportable segments [member]|1908926000|70333000|2017-03-31
+B|2017|ILLUMS, Reportable segments [member]|827458000|6296000|2017-03-31
+B|2018|HIROTA, Reportable segments [member]|1888198000|82505000|2018-03-31
+B|2018|ILLUMS, Reportable segments [member]|669066000|-19308000|2018-03-31
+B|2019|HIROTA, Reportable segments [member]|2017865000|19160000|2019-03-31
+B|2019|ILLUMS, Reportable segments [member]|502083000|-51873000|2019-03-31
+B|2025|Sweets, Reportable segment [member]|2162788000|-304066000|2025-03-31
+B|2025|Beauty and Healthcare|177322000|165356000|2025-03-31
+B|2026|Sweets|1565325000|-68007000|2026-03-31
+B|2026|Beauty and Healthcare|127259000|117322000|2026-03-31

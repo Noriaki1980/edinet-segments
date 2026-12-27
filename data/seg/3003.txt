@@ -1,0 +1,36 @@
+#|3003|ヒューリック株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Real estate business|258597000000|69208000000|2017-12-31
+B|2017|Insurance agency business|3479000000|1077000000|2017-12-31
+B|2017|Human resource related business|18620000000|335000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8921000000|790000000|2017-12-31
+B|2018|Real estate business|256322000000|81065000000|2018-12-31
+B|2018|Insurance agency business|4056000000|1596000000|2018-12-31
+B|2018|Human resource related business|17955000000|360000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9178000000|356000000|2018-12-31
+B|2019|Real estate business|332564000000|95711000000|2019-12-31
+B|2019|Insurance agency business|2989000000|619000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21718000000|596000000|2019-12-31
+B|2020|Real estate business|311695000000|115374000000|2020-12-31
+B|2020|Insurance agency business|2966000000|667000000|2020-12-31
+B|2020|Hotel,ryokan business|17653000000|-7492000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7330000000|1157000000|2020-12-31
+B|2021|Real estate business|422340000000|131245000000|2021-12-31
+B|2021|Insurance agency business|3159000000|792000000|2021-12-31
+B|2021|Hotel,ryokan business|16349000000|-7995000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5229000000|809000000|2021-12-31
+B|2022|Real estate business|487627000000|139779000000|2022-12-31
+B|2022|Insurance agency business|3616000000|1040000000|2022-12-31
+B|2022|Hotel,ryokan business|27332000000|-5099000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4847000000|607000000|2022-12-31
+B|2023|Real estate business|401428000000|154432000000|2023-12-31
+B|2023|Insurance agency business|3646000000|1087000000|2023-12-31
+B|2023|Hotel,ryokan business|37127000000|1026000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4182000000|511000000|2023-12-31
+B|2024|Real estate business|517262000000|170428000000|2024-12-31
+B|2024|Insurance agency business|3699000000|997000000|2024-12-31
+B|2024|Hotel,ryokan business|48770000000|1675000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21883000000|2233000000|2024-12-31
+B|2025|Real estate business|628049000000|198111000000|2025-12-31
+B|2025|Insurance agency business|3929000000|1090000000|2025-12-31
+B|2025|Hotel,ryokan business|53854000000|1670000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|41612000000|2137000000|2025-12-31

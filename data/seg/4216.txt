@@ -1,0 +1,28 @@
+#|4216|旭有機材株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Valve and Piping Systems|27585000000|2354000000|2018-03-31
+B|2018|Resin|15254000000|874000000|2018-03-31
+B|2018|Water Treatment and Natural Resources Exploitation|7335000000|172000000|2018-03-31
+B|2019|Valve and Piping Systems|33544000000|3545000000|2019-03-31
+B|2019|Resin|16254000000|672000000|2019-03-31
+B|2019|Water Treatment and Natural Resources Exploitation|6285000000|39000000|2019-03-31
+B|2020|Valve and Piping Systems|32169000000|2552000000|2020-03-31
+B|2020|Resin|17215000000|1151000000|2020-03-31
+B|2020|Water Treatment and Natural Resources Exploitation|7197000000|502000000|2020-03-31
+B|2021|Valve and Piping Systems, Reportable segment [member]|30823000000|2136000000|2021-03-31
+B|2021|Resin, Reportable segment [member]|15891000000|930000000|2021-03-31
+B|2021|Water Treatment and Natural Resources Exploitation, Reportable segment [member]|6837000000|205000000|2021-03-31
+B|2022|Valve and Piping Systems, Reportable segment [member]|37725000000|4897000000|2022-03-31
+B|2022|Resin, Reportable segment [member]|18608000000|819000000|2022-03-31
+B|2022|Water Treatment and Natural Resources Exploitation, Reportable segment [member]|8398000000|724000000|2022-03-31
+B|2023|Valve and Piping Systems, Reportable segment [member]|48532000000|10669000000|2023-03-31
+B|2023|Resin, Reportable segment [member]|20550000000|801000000|2023-03-31
+B|2023|Water Treatment and Natural Resources Exploitation, Reportable segment [member]|8017000000|472000000|2023-03-31
+B|2024|Valve and Piping Systems, Reportable segment [member]|57464000000|13691000000|2024-03-31
+B|2024|Resin, Reportable segment [member]|22267000000|1528000000|2024-03-31
+B|2024|Water Treatment and Natural Resources Exploitation, Reportable segment [member]|7695000000|492000000|2024-03-31
+B|2025|Valve and Piping Systems|52292000000|9051000000|2025-03-31
+B|2025|Resin, Reportable segment [member]|23045000000|1118000000|2025-03-31
+B|2025|Water Treatment and Natural Resources Exploitation|9825000000|768000000|2025-03-31
+B|2026|Valve and Piping Systems|48117000000|6285000000|2026-03-31
+B|2026|Resin|22977000000|918000000|2026-03-31
+B|2026|Water Treatment and Natural Resources Exploitation|8987000000|575000000|2026-03-31

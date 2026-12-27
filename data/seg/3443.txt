@@ -1,0 +1,42 @@
+#|3443|川田テクノロジーズ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Steel structure|52274000000|3771000000|2018-03-31
+B|2018|Engineering|30870000000|1871000000|2018-03-31
+B|2018|Architecture|12116000000|825000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11988000000|-26000000|2018-03-31
+B|2019|Steel structure|52410000000|4567000000|2019-03-31
+B|2019|Engineering|32706000000|1789000000|2019-03-31
+B|2019|Architecture|21481000000|1555000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11770000000|414000000|2019-03-31
+B|2020|Steel structure|60830000000|4307000000|2020-03-31
+B|2020|Engineering|34406000000|2968000000|2020-03-31
+B|2020|Architecture|19769000000|1376000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12041000000|668000000|2020-03-31
+B|2021|Steel structure|60555000000|4406000000|2021-03-31
+B|2021|Engineering|33803000000|2524000000|2021-03-31
+B|2021|Architecture|10198000000|648000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10987000000|431000000|2021-03-31
+B|2022|Steel structure|49341000000|5425000000|2022-03-31
+B|2022|Engineering|32805000000|2380000000|2022-03-31
+B|2022|Architecture|9557000000|56000000|2022-03-31
+B|2022|Solution|5195000000|1252000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6860000000|-297000000|2022-03-31
+B|2023|Steel structure|55464000000|4097000000|2023-03-31
+B|2023|Engineering|34737000000|2067000000|2023-03-31
+B|2023|Architecture|14158000000|-423000000|2023-03-31
+B|2023|Solution|5995000000|2047000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7730000000|-162000000|2023-03-31
+B|2024|Steel structure|60827000000|4648000000|2024-03-31
+B|2024|Engineering|35007000000|2891000000|2024-03-31
+B|2024|Architecture|17601000000|1574000000|2024-03-31
+B|2024|Solution|7168000000|2919000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8522000000|-436000000|2024-03-31
+B|2025|Steel structure|62053000000|6274000000|2025-03-31
+B|2025|Engineering|38316000000|2106000000|2025-03-31
+B|2025|Architecture|15463000000|1444000000|2025-03-31
+B|2025|Solution|7579000000|2982000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9493000000|-172000000|2025-03-31
+B|2026|Steel structure|48693000000|6320000000|2026-03-31
+B|2026|Engineering|32599000000|1654000000|2026-03-31
+B|2026|Architecture|16594000000|1308000000|2026-03-31
+B|2026|Solution|7853000000|3098000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9284000000|-388000000|2026-03-31

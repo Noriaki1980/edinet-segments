@@ -1,0 +1,29 @@
+#|3109|シキボウ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Textile, Reportable segments [member]|23586000000|55000000|2018-03-31
+B|2018|Industrial materials, Reportable segments [member]|12329000000|1165000000|2018-03-31
+B|2018|Real estate and service, Reportable segments [member]|5440000000|2056000000|2018-03-31
+B|2019|Textile, Reportable segment [member]|22681000000|-76000000|2019-03-31
+B|2019|Industrial materials, Reportable segment [member]|12671000000|1130000000|2019-03-31
+B|2019|Real estate and service, Reportable segment [member]|5451000000|1945000000|2019-03-31
+B|2020|Textile, Reportable segment [member]|20321000000|-272000000|2020-03-31
+B|2020|Industrial materials, Reportable segment [member]|12295000000|890000000|2020-03-31
+B|2020|Real estate and service, Reportable segment [member]|5421000000|1904000000|2020-03-31
+B|2021|Textile, Reportable segment [member]|17908000000|-192000000|2021-03-31
+B|2021|Industrial materials, Reportable segment [member]|10803000000|247000000|2021-03-31
+B|2021|Real estate and service, Reportable segment [member]|4807000000|1702000000|2021-03-31
+B|2022|Textile|18616000000|-480000000|2022-03-31
+B|2022|Industrial materials|12022000000|679000000|2022-03-31
+B|2022|Real estate and service, Reportable segment [member]|5031000000|1827000000|2022-03-31
+B|2023|Textile|19925000000|-609000000|2023-03-31
+B|2023|Industrial materials|12628000000|520000000|2023-03-31
+B|2023|Real estate and service, Reportable segment [member]|5338000000|2004000000|2023-03-31
+B|2024|Textile|19892000000|-277000000|2024-03-31
+B|2024|Industrial materials|13500000000|555000000|2024-03-31
+B|2024|Real estate and service|5288000000|1978000000|2024-03-31
+B|2025|Textile|20179000000|242000000|2025-03-31
+B|2025|Industrial materials|13468000000|189000000|2025-03-31
+B|2025|Real estate and service|5439000000|1980000000|2025-03-31
+B|2026|Textile|24644000000|474000000|2026-03-31
+B|2026|Industrial materials|7529000000|199000000|2026-03-31
+B|2026|Functional materials|6888000000|-150000000|2026-03-31
+B|2026|Real estate business and service industry|5492000000|1896000000|2026-03-31

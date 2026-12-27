@@ -1,0 +1,29 @@
+#|3744|サイオス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Open systems infrastructure business, Reportable segments[member]|6834028000|143339000|2017-12-31
+B|2017|Application business, Reportable segment [member]|5636154000|177401000|2017-12-31
+B|2017|Adjustments|120000|120000|2017-12-31
+B|2018|Open systems infrastructure business, Reportable segments[member]|7231026000|115632000|2018-12-31
+B|2018|Application business, Reportable segment [member]|5568514000|174966000|2018-12-31
+B|2018|Adjustments|210000|210000|2018-12-31
+B|2019|Open systems infrastructure business, Reportable segments[member]|7695447000|58918000|2019-12-31
+B|2019|Application business, Reportable segment [member]|5991227000|-4221000|2019-12-31
+B|2019|Adjustments|240000|240000|2019-12-31
+B|2020|Open systems infrastructure business, Reportable segments[member]|8883868000|244046000|2020-12-31
+B|2020|Application business, Reportable segment [member]|5957630000|-8115000|2020-12-31
+B|2020|Adjustments|240000|240000|2020-12-31
+B|2021|Open systems infrastructure business|9588328000|352955000|2021-12-31
+B|2021|Application business|6136443000|4738000|2021-12-31
+B|2021|Adjustments|600000|600000|2021-12-31
+B|2022|Open systems infrastructure business|8716945000|-13792000|2022-12-31
+B|2022|Application business|5691612000|-570802000|2022-12-31
+B|2022|Adjustments|11711000|11711000|2022-12-31
+B|2023|Open systems infrastructure business|9909414000|90085000|2023-12-31
+B|2023|Application business|5967473000|-311399000|2023-12-31
+B|2023|Adjustments|12600000|12600000|2023-12-31
+B|2024|Open systems infrastructure business|14573839000|238510000|2024-12-31
+B|2024|Application business|5986143000|-205018000|2024-12-31
+B|2024|Adjustments|1600000|1600000|2024-12-31
+B|2025|Products and Services|5750058000|726235000|2025-12-31
+B|2025|Consulting and Integration|3448353000|343526000|2025-12-31
+B|2025|Software Sales and Solution|9860806000|142271000|2025-12-31
+B|2025|Adjustments|600000|-810514000|2025-12-31

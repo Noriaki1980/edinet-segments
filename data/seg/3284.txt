@@ -1,0 +1,46 @@
+#|3284|株式会社フージャースホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Condominium apartments for families and singles|21861000000|1909000000|2018-03-31
+B|2018|Continuing Care Retirement Community|14639000000|1775000000|2018-03-31
+B|2018|Houses and flats|9188000000|916000000|2018-03-31
+B|2018|Asset management|11074000000|2771000000|2018-03-31
+B|2018|Property management and related services|6555000000|-4000000|2018-03-31
+B|2018|Other|45000000|8000000|2018-03-31
+B|2019|Condominium apartments for families and singles|53107000000|5992000000|2019-03-31
+B|2019|Continuing Care Retirement Community|5823000000|89000000|2019-03-31
+B|2019|Houses and flats|10623000000|681000000|2019-03-31
+B|2019|Asset management|11990000000|2711000000|2019-03-31
+B|2019|Property management and related services|8278000000|10000000|2019-03-31
+B|2019|Other|59000000|0|2019-03-31
+B|2020|Continuing Care Retirement Community|8947000000|259000000|2020-03-31
+B|2020|Houses and flats|12020000000|-136000000|2020-03-31
+B|2020|Asset management|20415000000|3496000000|2020-03-31
+B|2020|Property management and related services|7857000000|300000000|2020-03-31
+B|2020|Condominium apartments for families and singles|35898000000|2489000000|2020-03-31
+B|2020|Other|90000000|11000000|2020-03-31
+B|2021|Continuing Care Retirement Community|11466000000|351000000|2021-03-31
+B|2021|Asset management|7409000000|402000000|2021-03-31
+B|2021|Property management and related services|5959000000|-71000000|2021-03-31
+B|2021|Condominium apartments for families and singles|55315000000|4671000000|2021-03-31
+B|2021|Other|72000000|8000000|2021-03-31
+B|2022|Continuing Care Retirement Community|20539000000|2510000000|2022-03-31
+B|2022|Asset management|16143000000|1052000000|2022-03-31
+B|2022|Property management and related services|6353000000|259000000|2022-03-31
+B|2022|Condominium apartments for families and singles|36436000000|2686000000|2022-03-31
+B|2022|Other|68000000|20000000|2022-03-31
+B|2023|Condominium apartments for families and singles, Reportable segment [member]|49916000000|6410000000|2023-03-31
+B|2023|Continuing Care Retirement Community|13166000000|1559000000|2023-03-31
+B|2023|Asset management|9295000000|55000000|2023-03-31
+B|2023|Property management and related services|6857000000|387000000|2023-03-31
+B|2023|Other|50000000|8000000|2023-03-31
+B|2024|Condominium apartments for families and singles, Reportable segment [member]|50862000000|4152000000|2024-03-31
+B|2024|Continuing Care Retirement Community|12083000000|2193000000|2024-03-31
+B|2024|Asset management|15665000000|2251000000|2024-03-31
+B|2024|Property management and related services|7806000000|334000000|2024-03-31
+B|2025|Condominium apartments for families and singles, Reportable segment [member]|53605000000|4849000000|2025-03-31
+B|2025|Continuing Care Retirement Community|3725000000|-355000000|2025-03-31
+B|2025|Asset management|26449000000|4404000000|2025-03-31
+B|2025|Property management and related services, Reportable segment [member]|8373000000|403000000|2025-03-31
+B|2026|Condominium apartments for families and singles|63303000000|2695000000|2026-03-31
+B|2026|Continuing Care Retirement Community|14235000000|706000000|2026-03-31
+B|2026|Asset management|52639000000|9505000000|2026-03-31
+B|2026|Property management and related services|8399000000|541000000|2026-03-31

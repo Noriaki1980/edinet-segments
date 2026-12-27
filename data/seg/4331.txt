@@ -1,0 +1,22 @@
+#|4331|株式会社 テイクアンドギヴ・ニーズ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2019|Domestic wedding, Reportable segments[member]|54259000000|5846000000|2019-03-31
+B|2019|Overseas and resort wedding, Reportable segments[member]|11174000000|389000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1437000000|214000000|2019-03-31
+B|2020|Domestic wedding, Reportable segments[member]|51145000000|5709000000|2020-03-31
+B|2020|Overseas and resort wedding, Reportable segments[member]|11106000000|-256000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1426000000|264000000|2020-03-31
+B|2021|Domestic wedding, Reportable segments[member]|17478000000|-8241000000|2021-03-31
+B|2021|Overseas and resort wedding, Reportable segments[member]|2066000000|-1316000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|499000000|74000000|2021-03-31
+B|2022|Domestic wedding, Reportable segments[member]|39046000000|3770000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|435000000|31000000|2022-03-31
+B|2023|Domestic wedding|44853000000|5548000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|679000000|137000000|2023-03-31
+B|2024|Domestic wedding|45886000000|5977000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1133000000|266000000|2024-03-31
+B|2024|Domestic wedding|46294000000|5844000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1374000000|370000000|2024-12-31
+B|2025|Domestic wedding|46294000000|5844000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1374000000|370000000|2025-03-31
+B|2025|Domestic wedding|34522000000|3004000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1186000000|356000000|2025-12-31

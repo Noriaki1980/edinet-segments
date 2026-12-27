@@ -1,0 +1,22 @@
+#|4098|チタン工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Titanium dioxide|6712000000|642000000|2020-03-31
+B|2020|Iron dioxide|2003000000|-147000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45000000|13000000|2020-03-31
+B|2021|Titanium dioxide|4420000000|184000000|2021-03-31
+B|2021|Iron dioxide|1820000000|-266000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43000000|6000000|2021-03-31
+B|2022|Titanium dioxide|5464000000|408000000|2022-03-31
+B|2022|Iron dioxide|2622000000|-76000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|63000000|30000000|2022-03-31
+B|2023|Titanium dioxide|5338000000|368000000|2023-03-31
+B|2023|Iron dioxide|2674000000|-20000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56000000|26000000|2023-03-31
+B|2024|Titanium dioxide|5151000000|-371000000|2024-03-31
+B|2024|Iron dioxide|2800000000|-369000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000000|2000000|2024-03-31
+B|2025|Titanium dioxide|4609000000|1000000|2025-03-31
+B|2025|Iron dioxide|3183000000|153000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000000|0|2025-03-31
+B|2026|Titanium dioxide|4981000000|108000000|2026-03-31
+B|2026|Iron dioxide|3156000000|180000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000000|-1000000|2026-03-31

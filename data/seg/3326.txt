@@ -1,0 +1,38 @@
+#|3326|株式会社ランシステム|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2019|Direct management store business segment|5988902000|317633000|2019-06-30
+B|2019|External sales business segment|1652796000|221209000|2019-06-30
+B|2019|real estate business segment|402523000|112958000|2019-06-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|239934000|-26473000|2019-06-30
+B|2020|Direct management store business segment|4733141000|-10965000|2020-06-30
+B|2020|External sales business segment|1522055000|231462000|2020-06-30
+B|2020|real estate business segment|336173000|95277000|2020-06-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|367440000|-4156000|2020-06-30
+B|2021|Direct management store business segment|3017441000|-604912000|2021-06-30
+B|2021|External sales business segment|1219304000|114614000|2021-06-30
+B|2021|real estate business segment|235776000|92732000|2021-06-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|445638000|55463000|2021-06-30
+B|2022|Direct management store business segment|2933918000|-462626000|2022-03-31
+B|2022|child development support segment|470541000|66428000|2022-03-31
+B|2022|External sales business segment|824515000|-32274000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4853000|-6865000|2022-03-31
+B|2022|real estate business segment|112615000|86530000|2022-03-31
+B|2022|Direct management store business segment|2933918000|-462626000|2022-06-30
+B|2022|child development support segment|470541000|66428000|2022-06-30
+B|2022|External sales business segment|824515000|-32274000|2022-06-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4853000|-6865000|2022-06-30
+B|2022|real estate business segment|112615000|86530000|2022-06-30
+B|2023|Direct management store business segment|2346013000|-175995000|2023-03-31
+B|2023|child development support segment|381436000|46068000|2023-03-31
+B|2023|External sales business segment|910586000|111110000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2883000|-5738000|2023-03-31
+B|2023|real estate business segment|61415000|44107000|2023-03-31
+B|2024|Entertainment Business|3621995000|115047000|2024-03-31
+B|2024|Child development support segment|549312000|58572000|2024-03-31
+B|2024|System business|3113579000|168918000|2024-03-31
+B|2024|Real estate business segment|81585000|60548000|2024-03-31
+B|2025|Entertainment Business|3220533000|188199000|2025-03-31
+B|2025|System business|2102712000|148453000|2025-03-31
+B|2025|Real estate business segment|85169000|59643000|2025-03-31
+B|2026|Entertainment Business|3138446000|267267000|2026-03-31
+B|2026|System business|2207524000|184628000|2026-03-31
+B|2026|Real estate business segment Reportable segment [member]|84326000|54644000|2026-03-31

@@ -1,0 +1,33 @@
+#|3107|ダイワボウホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|IT Infrastructure Distribution Business|582700000000|9927000000|2018-03-31
+B|2018|Fiber Business|71021000000|3309000000|2018-03-31
+B|2018|Machine Tool And Automatic Packaging Machine Business|11972000000|931000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3902000000|135000000|2018-03-31
+B|2019|Fiber Business|75088000000|3230000000|2019-03-31
+B|2019|Industrial Machinery Business|13900000000|1231000000|2019-03-31
+B|2019|IT Infrastructure Distribution Business|693957000000|18128000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2608000000|116000000|2019-03-31
+B|2020|Fiber Business|71670000000|3737000000|2020-03-31
+B|2020|Industrial Machinery Business|12988000000|753000000|2020-03-31
+B|2020|IT Infrastructure Distribution Business|857008000000|28161000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2385000000|186000000|2020-03-31
+B|2021|Fiber Business|61033000000|1350000000|2021-03-31
+B|2021|Industrial Machinery Business|11582000000|537000000|2021-03-31
+B|2021|IT Infrastructure Distribution Business|969748000000|33226000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1169000000|-87000000|2021-03-31
+B|2022|Fiber Business|58289000000|1617000000|2022-03-31
+B|2022|Industrial Machinery Business|11610000000|656000000|2022-03-31
+B|2022|IT Infrastructure Distribution Business|691281000000|21651000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2657000000|130000000|2022-03-31
+B|2023|Fiber Business|61980000000|1499000000|2023-03-31
+B|2023|Industrial Machinery Business|12170000000|886000000|2023-03-31
+B|2023|IT Infrastructure Distribution Business|828997000000|25394000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|770000000|115000000|2023-03-31
+B|2024|Fiber Business|59210000000|1580000000|2024-03-31
+B|2024|Industrial Machinery Business|13213000000|1032000000|2024-03-31
+B|2024|IT Infrastructure Distribution Business|894693000000|28244000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|642000000|63000000|2024-03-31
+B|2025|Industrial Machinery Business|12895000000|852000000|2025-03-31
+B|2025|IT Infrastructure Distribution Business|1123922000000|34045000000|2025-03-31
+B|2026|Industrial Machinery Business|14400000000|1127000000|2026-03-31
+B|2026|IT Infrastructure Distribution Business|1336479000000|43030000000|2026-03-31

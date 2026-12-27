@@ -1,0 +1,6 @@
+#|3848|株式会社データ・アプリケーション|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 2 FYs
+B|2025|Software Development|2526788000|388003000|2025-03-31
+B|2025|Artificial Intelligence|80282000|-58803000|2025-03-31
+B|2026|Software Development|2426270000|213685000|2026-03-31
+B|2026|System Integration|1328216000|57814000|2026-03-31
+B|2026|Artificial Intelligence|567878000|5475000|2026-03-31

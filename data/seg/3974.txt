@@ -1,0 +1,37 @@
+#|3974|ＳＣＡＴ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-10-31 · 9 FYs
+B|2017|ICT business for beauty salons, Reportable segment [member]|1474867000|62145000|2017-10-31
+B|2017|Business service business for small and medium-sized enterprises, Reportable segment [member]|352492000|9854000|2017-10-31
+B|2017|Nursing care service business, Reportable segment [member]|724720000|64226000|2017-10-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20702000|14961000|2017-10-31
+B|2018|ICT business for beauty salons, Reportable segment [member]|1537256000|85936000|2018-10-31
+B|2018|Business service business for small and medium-sized enterprises, Reportable segment [member]|339716000|8425000|2018-10-31
+B|2018|Nursing care service business, Reportable segment [member]|742320000|70230000|2018-10-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20685000|12821000|2018-10-31
+B|2019|ICT business for beauty salons, Reportable segment [member]|1665845000|149244000|2019-10-31
+B|2019|Nursing care service business, Reportable segment [member]|742345000|61410000|2019-10-31
+B|2019|Business service business for small and medium-sized enterprises, Reportable segment [member]|338157000|17809000|2019-10-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20670000|11319000|2019-10-31
+B|2020|ICT business for beauty salons, Reportable segment [member]|1355766000|37386000|2020-10-31
+B|2020|Business service business for small and medium-sized enterprises, Reportable segment [member]|321256000|11027000|2020-10-31
+B|2020|Nursing care service business, Reportable segment [member]|765379000|67301000|2020-10-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19845000|13641000|2020-10-31
+B|2021|ICT business for beauty salons, Reportable segment [member]|1395916000|90216000|2021-10-31
+B|2021|Nursing care service business, Reportable segment [member]|753084000|66943000|2021-10-31
+B|2021|Business service business for small and medium-sized enterprises, Reportable segment [member]|315640000|10629000|2021-10-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18995000|13098000|2021-10-31
+B|2022|ICT business for beauty salons, Reportable segment [member]|1492420000|144776000|2022-10-31
+B|2022|Nursing care service business, Reportable segment [member]|759454000|69132000|2022-10-31
+B|2022|Business service business for small and medium-sized enterprises, Reportable segment [member]|316504000|-753000|2022-10-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19371000|11006000|2022-10-31
+B|2023|ICT business for beauty salons, Reportable segment [member]|1684035000|164186000|2023-10-31
+B|2023|Business service business for small and medium-sized enterprises|313059000|11838000|2023-10-31
+B|2023|Nursing care service business|726021000|42427000|2023-10-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19303000|9413000|2023-10-31
+B|2024|BeautyICTBusiness|1518948000|62033000|2024-10-31
+B|2024|BusinessServiceBusiness|318194000|29982000|2024-10-31
+B|2024|Nursing care service business, Reportable segment [member]|739806000|44739000|2024-10-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17985000|11056000|2024-10-31
+B|2025|BeautyICTBusiness|1550116000|129502000|2025-10-31
+B|2025|Nursing care service business|718718000|22093000|2025-10-31
+B|2025|BusinessServiceBusiness|322293000|30612000|2025-10-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14143000|10831000|2025-10-31

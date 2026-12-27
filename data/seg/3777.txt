@@ -1,0 +1,30 @@
+#|3777|株式会社環境フレンドリーホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|IT-related business|80693000|14729000|2017-12-31
+B|2017|Environment business|75758000|-2911000|2017-12-31
+B|2017|Renewable energy business|1141134000|221348000|2017-12-31
+B|2018|IT-related business|87996000|18554000|2018-12-31
+B|2018|Environment business|79623000|465000|2018-12-31
+B|2018|Renewable energy business|1711424000|175116000|2018-12-31
+B|2019|IT-related business|117124000|26914000|2019-12-31
+B|2019|Environment business|90567000|-1448000|2019-12-31
+B|2019|Renewable energy business|462723000|-70596000|2019-12-31
+B|2020|IT-related business|73618000|23845000|2020-12-31
+B|2020|Environment business|92368000|-1266000|2020-12-31
+B|2020|Renewable energy business|154871000|15990000|2020-12-31
+B|2020|Healthcare business|33456000|-111529000|2020-12-31
+B|2021|IT-related business|81283000|29187000|2021-12-31
+B|2021|Environment business|93403000|-4264000|2021-12-31
+B|2021|Renewable energy business|89035000|7923000|2021-12-31
+B|2022|IT-related business|101063000|19253000|2022-12-31
+B|2022|Environment business|398554000|13461000|2022-12-31
+B|2022|Resources and energy business|254474000|61151000|2022-12-31
+B|2023|Resources and energy business|1387568000|215908000|2023-12-31
+B|2023|Environment business|415971000|28376000|2023-12-31
+B|2023|IT-related business|15195736000|151472000|2023-12-31
+B|2024|Resources and energy business|791927000|-16399000|2024-12-31
+B|2024|Reuse business|15938977000|54451000|2024-12-31
+B|2024|Environment business|462629000|21742000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43473000|43473000|2024-12-31
+B|2025|Resources and energy business|588065000|150687000|2025-12-31
+B|2025|Reuse business|329916000|119973000|2025-12-31
+B|2025|Environment business|453127000|4455000|2025-12-31

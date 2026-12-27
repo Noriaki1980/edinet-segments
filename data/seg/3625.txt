@@ -1,0 +1,22 @@
+#|3625|テックファームホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+B|2018|customized development of software|4351867000|905240000|2018-06-30
+B|2018|automotive aftermarket|1470317000|126627000|2018-06-30
+B|2019|customized development of software|5025153000|1300029000|2019-06-30
+B|2019|automotive aftermarket|1568772000|45480000|2019-06-30
+B|2020|ICT Solution|4617942000|1050110000|2020-06-30
+B|2020|automotive aftermarket|1336979000|-13346000|2020-06-30
+B|2020|Agriculture and marine products export solution|356583000|-224876000|2020-06-30
+B|2021|ICT Solution|4731027000|872201000|2021-06-30
+B|2021|automotive aftermarket|602506000|-108893000|2021-06-30
+B|2021|Agriculture and marine products export solution|662469000|-87258000|2021-06-30
+B|2021|Adjustments|7500000|-498326000|2021-06-30
+B|2022|ICT Solution|5167115000|388824000|2022-06-30
+B|2022|Agriculture and marine products export solution|351944000|-64222000|2022-06-30
+B|2023|ICT Solution|5428256000|810723000|2023-06-30
+B|2023|Agriculture and marine products export solution|342059000|-50761000|2023-06-30
+B|2024|ICT Solution|4763214000|789256000|2024-06-30
+B|2024|Cross border distribution platform|309294000|-58102000|2024-06-30
+B|2025|ICT Solution|6197071000|1320343000|2025-06-30
+B|2025|Cross border distribution platform|508625000|-50401000|2025-06-30
+B|2026|ICT Solution|6681954000|1246848000|2026-06-30
+B|2026|Cross border distribution platform|377640000|-64252000|2026-06-30

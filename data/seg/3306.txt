@@ -1,0 +1,37 @@
+#|3306|日本製麻株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Industrial materials, Reportable segments [member]|736126000|20027000|2017-03-31
+B|2017|Automobile Floor Mats, Reportable segments [member]|1969459000|236431000|2017-03-31
+B|2017|Volcano Foods, Reportable segments [member]|1281057000|206000|2017-03-31
+B|2017|Real Estate, Reportable segments [member]|5958000|3092000|2017-03-31
+B|2018|Industrial materials, Reportable segments [member]|736343000|20031000|2018-03-31
+B|2018|Automobile Floor Mats, Reportable segments [member]|1909929000|47408000|2018-03-31
+B|2018|Volcano Foods, Reportable segments [member]|1237375000|3657000|2018-03-31
+B|2018|Real Estate, Reportable segments [member]|5143000|3736000|2018-03-31
+B|2019|Industrial materials, Reportable segments [member]|719521000|15161000|2019-03-31
+B|2019|Automobile Floor Mats, Reportable segments [member]|1875230000|-10042000|2019-03-31
+B|2019|Volcano Foods, Reportable segments [member]|1258298000|18641000|2019-03-31
+B|2019|Real Estate, Reportable segments [member]|3418000|2082000|2019-03-31
+B|2020|Industrial materials, Reportable segments [member]|691580000|18006000|2020-03-31
+B|2020|Automobile Floor Mats, Reportable segments [member]|1836078000|-99002000|2020-03-31
+B|2020|Volcano Foods, Reportable segments [member]|1236716000|43224000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3243000|2574000|2020-03-31
+B|2021|Industrial materials, Reportable segments [member]|651139000|14916000|2021-03-31
+B|2021|Automobile Floor Mats, Reportable segments [member]|1300631000|-103529000|2021-03-31
+B|2021|Volcano Foods, Reportable segments [member]|1320083000|96930000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3318000|2685000|2021-03-31
+B|2022|Industrial materials|625964000|27010000|2022-03-31
+B|2022|Automobile Floor Mats|1387977000|4635000|2022-03-31
+B|2022|Volcano Foods|1133934000|23286000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3135000|2491000|2022-03-31
+B|2023|Industrial materials|637042000|15349000|2023-03-31
+B|2023|Automobile Floor Mats|1789385000|87285000|2023-03-31
+B|2023|Volcano Foods|1303833000|59752000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3049000|2413000|2023-03-31
+B|2024|Industrial materials|540307000|-20064000|2024-03-31
+B|2024|Automobile Floor Mats|2470583000|271397000|2024-03-31
+B|2024|Volcano Foods|1320670000|52265000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2895000|2219000|2024-03-31
+B|2025|Industrial materials|539658000|-28287000|2025-03-31
+B|2025|Automobile Floor Mats|2526845000|214596000|2025-03-31
+B|2025|Volcano Foods|1353109000|76344000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2777000|-4717000|2025-03-31

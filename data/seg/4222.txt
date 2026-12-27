@@ -1,0 +1,28 @@
+#|4222|児玉化学工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automobile parts, Reportable segments [member]|11390407000|220616000|2018-03-31
+B|2018|Housing equipment and refrigerator parts, Reportable segments [member]|7696965000|82185000|2018-03-31
+B|2018|Entertainment, Reportable segments [member]|879267000||2018-03-31
+B|2019|Automobile parts, Reportable segments [member]|11655484000||2019-03-31
+B|2019|Housing equipment and refrigerator parts, Reportable segments [member]|6421677000||2019-03-31
+B|2019|Entertainment, Reportable segments [member]|722197000||2019-03-31
+B|2020|Automobile parts, Reportable segments [member]|10669571000||2020-03-31
+B|2020|Housing equipment and refrigerator parts, Reportable segments [member]|6320560000||2020-03-31
+B|2020|Entertainment, Reportable segments [member]|877257000||2020-03-31
+B|2021|Automobile parts, Reportable segments [member]|7794482000||2021-03-31
+B|2021|Housing equipment and refrigerator parts, Reportable segments [member]|5053382000||2021-03-31
+B|2021|Entertainment, Reportable segments [member]|920339000||2021-03-31
+B|2022|Automobile parts|8450638000||2022-03-31
+B|2022|Housing equipment and refrigerator parts|5291760000||2022-03-31
+B|2022|Advanced|1142365000||2022-03-31
+B|2023|Mobility|9355988000||2023-03-31
+B|2023|LivingSpace|5192149000||2023-03-31
+B|2023|Advanced and Essential|841631000||2023-03-31
+B|2024|Mobility|9617913000||2024-03-31
+B|2024|LivingSpace|4536814000||2024-03-31
+B|2024|Advanced and Essential|541845000||2024-03-31
+B|2025|Mobility|11090193000||2025-03-31
+B|2025|LivingSpace|4263591000||2025-03-31
+B|2025|Advanced and Essential|488230000||2025-03-31
+B|2026|Resin molding parts|16567828000|1155047000|2026-03-31
+B|2026|Casting and forging parts|48641604000|1579168000|2026-03-31
+B|2026|Powder metallargy parts, Reportable segment [member]|17498342000|489120000|2026-03-31

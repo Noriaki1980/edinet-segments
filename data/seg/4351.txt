@@ -1,0 +1,36 @@
+#|4351|株式会社山田再生系債権回収総合事務所|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Servicing Business|625921000|337186000|2017-12-31
+B|2017|Temporary Personnel Business|1166848000|176397000|2017-12-31
+B|2017|Realty Solution Business|294678000|17954000|2017-12-31
+B|2017|Surveying Business|600000|-3640000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|587000|-8007000|2017-12-31
+B|2018|Servicing Business|487459000|111131000|2018-12-31
+B|2018|Temporary Personnel Business|1249087000|170728000|2018-12-31
+B|2018|Realty Solution Business|295633000|2217000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6404000|467000|2018-12-31
+B|2019|Servicing Business|393872000|16707000|2019-12-31
+B|2019|Temporary Personnel Business|1290405000|182448000|2019-12-31
+B|2019|Realty Solution Business|459050000|20995000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11032000|998000|2019-12-31
+B|2020|Servicing Business|399235000|57766000|2020-12-31
+B|2020|Temporary Personnel Business|1218434000|127306000|2020-12-31
+B|2020|Realty Solution Business|478019000|92888000|2020-12-31
+B|2021|Servicing Business|769261000|402031000|2021-12-31
+B|2021|Temporary Personnel Business|1336068000|214085000|2021-12-31
+B|2021|Realty Solution Business|81778000|-24946000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1814000|-3195000|2021-12-31
+B|2022|Servicing Business|772840000|336638000|2022-12-31
+B|2022|Temporary Personnel Business|1323058000|176305000|2022-12-31
+B|2022|Realty Solution Business|282995000|31193000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10092000|617000|2022-12-31
+B|2023|Servicing Business|748963000|258040000|2023-12-31
+B|2023|Temporary Personnel Business|1343411000|190417000|2023-12-31
+B|2023|Realty Solution Business|386187000|113378000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4572000|-2567000|2023-12-31
+B|2024|Servicing Business|738940000|258278000|2024-12-31
+B|2024|Temporary Personnel Business|1291322000|188432000|2024-12-31
+B|2024|Realty Solution Business|259943000|90387000|2024-12-31
+B|2025|Servicing Business|727951000|353857000|2025-12-31
+B|2025|Temporary Personnel Business|1305285000|190351000|2025-12-31
+B|2025|Realty Solution Business|246547000|47787000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|769000|-4059000|2025-12-31

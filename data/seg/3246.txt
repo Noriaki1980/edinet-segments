@@ -1,0 +1,46 @@
+#|3246|株式会社コーセーアールイー|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Condominiums Business for residence|5604302000|904012000|2018-01-31
+B|2018|Condominiums Business for Asset management|6678935000|1004400000|2018-01-31
+B|2018|Real estate rental and management business|367728000|139869000|2018-01-31
+B|2018|Building maintenance business|160306000|18830000|2018-01-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|77729000|63029000|2018-01-31
+B|2019|Condominiums Business for residence|5106840000|712847000|2019-01-31
+B|2019|Condominiums Business for Asset management|5523746000|723173000|2019-01-31
+B|2019|Real estate rental and management business|375851000|141006000|2019-01-31
+B|2019|Building maintenance business|188311000|17038000|2019-01-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|955697000|252804000|2019-01-31
+B|2020|Condominiums Business for residence|2777104000|-29963000|2020-01-31
+B|2020|Condominiums Business for Asset management|4798759000|581851000|2020-01-31
+B|2020|Real estate rental and management business|412394000|163165000|2020-01-31
+B|2020|Building maintenance business|200026000|16714000|2020-01-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|866784000|194188000|2020-01-31
+B|2021|Condominiums Business for residence|4152586000|234772000|2021-01-31
+B|2021|Condominiums Business for Asset management|4328226000|611071000|2021-01-31
+B|2021|Real estate rental and management business|418233000|148593000|2021-01-31
+B|2021|Building maintenance business|221137000|21428000|2021-01-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|254984000|76878000|2021-01-31
+B|2022|Condominiums Business for residence|2508651000|-32424000|2022-01-31
+B|2022|Condominiums Business for Asset management|8008646000|1305729000|2022-01-31
+B|2022|Real estate rental and management business|432942000|129767000|2022-01-31
+B|2022|Building maintenance business|257131000|26100000|2022-01-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|81524000|58896000|2022-01-31
+B|2023|Condominiums Business for residence|6158014000|889923000|2023-01-31
+B|2023|Condominiums Business for Asset management|4172554000|906633000|2023-01-31
+B|2023|Real estate rental and management business|323411000|111660000|2023-01-31
+B|2023|Building maintenance business|267038000|27123000|2023-01-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|74703000|60434000|2023-01-31
+B|2024|Condominiums Business for residence|3084258000|249901000|2024-01-31
+B|2024|Condominiums Business for Asset management|6373032000|1584256000|2024-01-31
+B|2024|Real estate rental and management business|338317000|89881000|2024-01-31
+B|2024|Building maintenance business|319057000|50049000|2024-01-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|48193000|30420000|2024-01-31
+B|2025|Condominiums Business for residence|3652668000|128179000|2025-01-31
+B|2025|Condominiums Business for Asset management|2292241000|16339000|2025-01-31
+B|2025|Real estate rental and management business|324364000|63833000|2025-01-31
+B|2025|Building maintenance business|344036000|55257000|2025-01-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1035523000|442461000|2025-01-31
+B|2026|Condominiums Business for residence|6287001000|712428000|2026-01-31
+B|2026|Condominiums Business for Asset management|3018792000|239314000|2026-01-31
+B|2026|Real estate rental and management business|316001000|63253000|2026-01-31
+B|2026|Building maintenance business|354700000|64079000|2026-01-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|69125000|47373000|2026-01-31

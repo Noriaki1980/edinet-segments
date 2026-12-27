@@ -1,0 +1,37 @@
+#|3004|神栄株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Apparel and textiles related reportable segment [member]|8348000000|-146000000|2018-03-31
+B|2018|Foodstuffs related reportable segment [member]|26347000000|1566000000|2018-03-31
+B|2018|Materials related reportable segment [member]|3339000000|199000000|2018-03-31
+B|2018|Electronics related reportable segment [member]|5347000000|529000000|2018-03-31
+B|2019|Apparel and textiles related reportable segment [member]|5831000000|-385000000|2019-03-31
+B|2019|Foodstuffs related reportable segment [member]|28301000000|1405000000|2019-03-31
+B|2019|Materials related reportable segment [member]|4182000000|311000000|2019-03-31
+B|2019|Electronics related reportable segment [member]|4425000000|178000000|2019-03-31
+B|2020|Apparel and textiles related reportable segment [member]|4518000000|-170000000|2020-03-31
+B|2020|Foodstuffs related reportable segment [member]|28110000000|1440000000|2020-03-31
+B|2020|Materials related reportable segment [member]|4534000000|276000000|2020-03-31
+B|2020|Electronics related reportable segment [member]|4002000000|109000000|2020-03-31
+B|2021|Foodstuffs related reportable segment [member]|25110000000|1304000000|2021-03-31
+B|2021|Materials related reportable segment [member]|4246000000|276000000|2021-03-31
+B|2021|Electronics related reportable segment [member]|4574000000|368000000|2021-03-31
+B|2021|Apparel and textiles related reportable segment [member]|3333000000|30000000|2021-03-31
+B|2022|Foodstuffs related reportable segment [member]|26412000000|1072000000|2022-03-31
+B|2022|Materials related reportable segment [member]|3370000000|377000000|2022-03-31
+B|2022|Electronics related reportable segment [member]|4511000000|449000000|2022-03-31
+B|2022|Apparel and textiles related reportable segment [member]|3391000000|-57000000|2022-03-31
+B|2023|Foodstuffs related reportable segment [member]|29772000000|1667000000|2023-03-31
+B|2023|Materials related reportable segment [member]|4028000000|597000000|2023-03-31
+B|2023|Electronics related reportable segment [member]|3897000000|308000000|2023-03-31
+B|2023|Apparel and textiles related reportable segment [member]|2194000000|-101000000|2023-03-31
+B|2024|Foodstuffs related|31622000000|2103000000|2024-03-31
+B|2024|Materials related|4151000000|627000000|2024-03-31
+B|2024|Electronics related|3652000000|241000000|2024-03-31
+B|2024|Apparel and textiles related|778000000|-23000000|2024-03-31
+B|2025|Foodstuffs related reportable segment [member]|32019000000|1883000000|2025-03-31
+B|2025|Materials related|3809000000|437000000|2025-03-31
+B|2025|Electronics related|3760000000|243000000|2025-03-31
+B|2025|Business development related,Reportable segment|568000000|-5000000|2025-03-31
+B|2026|Foodstuffs related|34870000000|2148000000|2026-03-31
+B|2026|Materials related reportable segment [member]|3894000000|461000000|2026-03-31
+B|2026|Electronics related|3892000000|306000000|2026-03-31
+B|2026|Business development related,Reportable segment|609000000|-56000000|2026-03-31

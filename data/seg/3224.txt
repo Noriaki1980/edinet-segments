@@ -1,0 +1,39 @@
+#|3224|株式会社ゼネラル・オイスター|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Store business, Reportable segment [member]|3582979000|310054000|2018-03-31
+B|2018|Wholesale business, Reportable segments [member]|252838000|105169000|2018-03-31
+B|2018|Purification and logistics business, Reportable segment [member]|7865000|-176013000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10665000|-136095000|2018-03-31
+B|2019|Store business, Reportable segment [member]|3424195000|412078000|2019-03-31
+B|2019|Wholesale business, Reportable segments [member]|252168000|102935000|2019-03-31
+B|2019|Purification and logistics business, Reportable segment [member]|2130000|-198069000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28495000|-153254000|2019-03-31
+B|2020|Store business, Reportable segment [member]|3271337000|318791000|2020-03-31
+B|2020|Wholesale business, Reportable segments [member]|280177000|116262000|2020-03-31
+B|2020|Purification and logistics business, Reportable segment [member]|2110000|-221306000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25627000|-186256000|2020-03-31
+B|2021|Store business, Reportable segment [member]|2152172000|6907000|2021-03-31
+B|2021|Wholesale business, Reportable segments [member]|168770000|51241000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17852000|564000|2021-03-31
+B|2022|Store business, Reportable segment [member]|2197554000|60189000|2022-03-31
+B|2022|Wholesale business, Reportable segments [member]|172664000|60279000|2022-03-31
+B|2022|Processing business, Reportable segment [member]|117862000|-41224000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51143000|6650000|2022-03-31
+B|2023|Store business|3082986000|444790000|2023-03-31
+B|2023|Wholesale business|336137000|110951000|2023-03-31
+B|2023|Processing business|279854000|-38782000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|65028000|-2974000|2023-03-31
+B|2024|Store business|3199965000|366517000|2024-03-31
+B|2024|Wholesale business|442854000|140448000|2024-03-31
+B|2024|Processing business|70296000|-59046000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|76899000|5033000|2024-03-31
+B|2025|Store business|3324291000|262894000|2025-03-31
+B|2025|Processing business|73051000|-59252000|2025-03-31
+B|2025|Purification and logistics business|1995000|-33507000|2025-03-31
+B|2025|Wholesale business|457110000|114922000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|69778000|-7454000|2025-03-31
+B|2026|Store business|3173855000|87864000|2026-03-31
+B|2026|Processing business|10355000|-16057000|2026-03-31
+B|2026|Purification business|2110000|-28025000|2026-03-31
+B|2026|Wholesale business|443312000|107047000|2026-03-31
+B|2026|Renewable Energy Business|613649000|23092000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|61644000|-416000|2026-03-31

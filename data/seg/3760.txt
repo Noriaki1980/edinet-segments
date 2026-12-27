@@ -1,0 +1,15 @@
+#|3760|株式会社ケイブ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 7 FYs
+B|2020|Game Business, Reportable segment [member]|1641051000|-200309000|2020-05-31
+B|2020|Live distribution related business, Reportable segment [member]|37882000|-71522000|2020-05-31
+B|2021|Game Business, Reportable segment [member]|1361246000|-105040000|2021-05-31
+B|2021|Live distribution related business, Reportable segment [member]|342843000|-120738000|2021-05-31
+B|2022|Game Business|718728000|-626774000|2022-05-31
+B|2022|Live distribution related business|690642000|-186588000|2022-05-31
+B|2023|Game Business, Reportable segment [member]|6599273000|309143000|2023-05-31
+B|2023|Live distribution related business|364163000|-65414000|2023-05-31
+B|2024|Game Business|12026567000|1938159000|2024-05-31
+B|2024|Live distribution related business, Reportable segment [member]|247633000|-67694000|2024-05-31
+B|2025|Game Business|12824240000|1115333000|2025-05-31
+B|2025|Live distribution related business|1144915000|18351000|2025-05-31
+B|2026|Game Business|11021087000|-626370000|2026-05-31
+B|2026|Live distribution related business, Reportable segment [member]|981860000|18076000|2026-05-31

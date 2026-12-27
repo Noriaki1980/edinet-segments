@@ -1,0 +1,21 @@
+#|3657|ポールトゥウィンホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2022-01-31 · 6 FYs
+B|2017|Testing/Verification and Evaluation Business|16039724000|2499760000|2017-01-31
+B|2017|Internet Suppport Business|3261359000|-27616000|2017-01-31
+B|2017|Medical staffing services|288093000|-59659000|2017-01-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44220000|-30561000|2017-01-31
+B|2018|Testing/Verification and Evaluation Business|18367789000|2480202000|2018-01-31
+B|2018|Internet Suppport Business|3678748000|155961000|2018-01-31
+B|2018|Medical staffing services|115611000|-422185000|2018-01-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|104164000|-2821000|2018-01-31
+B|2019|Testing/Verification and Evaluation Business|18309895000|3071901000|2019-01-31
+B|2019|Internet Suppporting Business|5175890000|266273000|2019-01-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|278174000|-213041000|2019-01-31
+B|2020|Testing/Verification and Evaluation Business|19874824000|3216249000|2020-01-31
+B|2020|Internet Suppporting Business|6043025000|292806000|2020-01-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|202602000|-105857000|2020-01-31
+B|2021|Testing/Verification and Evaluation Business|20129809000|2647865000|2021-01-31
+B|2021|Internet Suppporting Business|6441040000|611603000|2021-01-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|158546000|-139666000|2021-01-31
+B|2022|Testing/Verification and Evaluation Business|26439240000|2461133000|2022-01-31
+B|2022|Internet Suppporting Business|7580748000|819736000|2022-01-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|232387000|-15902000|2022-01-31

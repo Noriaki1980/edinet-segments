@@ -1,0 +1,27 @@
+#|3153|八洲電機株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Plant Systems, Reportable segments[member]|18741000000|1301000000|2018-03-31
+B|2018|Industrial systems, Reportable segments[member]|32628000000|1783000000|2018-03-31
+B|2018|Social Systems, Reportable segments[member]|13288000000|792000000|2018-03-31
+B|2018|Electric device and component, Reportable segments[member]|8864000000|184000000|2018-03-31
+B|2019|Plant Systems, Reportable segments[member]|17407000000|1342000000|2019-03-31
+B|2019|Industry Transportation, Reportable segment [member]|44720000000|2590000000|2019-03-31
+B|2019|Electric device and component, Reportable segments[member]|7700000000|251000000|2019-03-31
+B|2020|Plant Systems, Reportable segments[member]|19497000000|1484000000|2020-03-31
+B|2020|Industry Transportation, Reportable segment [member]|43826000000|2773000000|2020-03-31
+B|2020|Electric device and component, Reportable segments[member]|6866000000|191000000|2020-03-31
+B|2021|Plant Systems, Reportable segments[member]|16790000000|1221000000|2021-03-31
+B|2021|Industry Transportation, Reportable segment [member]|42404000000|2913000000|2021-03-31
+B|2022|Plant Systems, Reportable segments[member]|15792000000|1064000000|2022-03-31
+B|2022|Industry Transportation, Reportable segment [member]|44246000000|2952000000|2022-03-31
+B|2023|Plant Systems|15653000000|1831000000|2023-03-31
+B|2023|Industry Facility|31140000000|1995000000|2023-03-31
+B|2023|Transportation|13477000000|1105000000|2023-03-31
+B|2024|Plant Systems, Reportable segments[member]|19359000000|2901000000|2024-03-31
+B|2024|Industry Facility|33036000000|2707000000|2024-03-31
+B|2024|Transportation|12466000000|815000000|2024-03-31
+B|2025|Plant Systems|21387000000|3870000000|2025-03-31
+B|2025|Industry Facility|30176000000|2725000000|2025-03-31
+B|2025|Transportation|14511000000|1345000000|2025-03-31
+B|2026|Plant Systems|26341000000|5014000000|2026-03-31
+B|2026|PublicFacility|32137000000|3734000000|2026-03-31
+B|2026|Transportation|16089000000|1573000000|2026-03-31

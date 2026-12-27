@@ -1,0 +1,46 @@
+#|4047|関東電化工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Fundamental Chemicals Division, Reportable segments [member]|6019000000|-44000000|2018-03-31
+B|2018|Fine Chemicals Division, Reportable segments [member]|37933000000|8456000000|2018-03-31
+B|2018|Ferro-Chemicals Division, Reportable segments [member]|2513000000|547000000|2018-03-31
+B|2018|Trading Division, Reportable segments [member]|2315000000|94000000|2018-03-31
+B|2018|Facilities Division, Reportable segments [member]|2527000000|106000000|2018-03-31
+B|2019|Fundamental Chemicals Division, Reportable segments [member]|6818000000|271000000|2019-03-31
+B|2019|Fine Chemicals Division, Reportable segments [member]|41400000000|8352000000|2019-03-31
+B|2019|Ferro-Chemicals Division, Reportable segments [member]|2483000000|463000000|2019-03-31
+B|2019|Trading Division, Reportable segments [member]|2341000000|126000000|2019-03-31
+B|2019|Facilities Division, Reportable segments [member]|2155000000|342000000|2019-03-31
+B|2020|Fundamental Chemicals Division, Reportable segments [member]|6655000000|129000000|2020-03-31
+B|2020|Fine Chemicals Division, Reportable segments [member]|39953000000|6850000000|2020-03-31
+B|2020|Ferro-Chemicals Division, Reportable segments [member]|2393000000|397000000|2020-03-31
+B|2020|Trading Division, Reportable segments [member]|2421000000|137000000|2020-03-31
+B|2020|Facilities Division, Reportable segments [member]|2255000000|551000000|2020-03-31
+B|2021|Fundamental Chemicals Division, Reportable segments [member]|5776000000|-240000000|2021-03-31
+B|2021|Fine Chemicals Division, Reportable segments [member]|40333000000|5371000000|2021-03-31
+B|2021|Ferro-Chemicals Division, Reportable segments [member]|1827000000|206000000|2021-03-31
+B|2021|Trading Division, Reportable segments [member]|2413000000|152000000|2021-03-31
+B|2021|Facilities Division, Reportable segments [member]|1575000000|244000000|2021-03-31
+B|2022|Fundamental Chemicals Division, Reportable segments [member]|7966000000|-69000000|2022-03-31
+B|2022|Fine Chemicals Division, Reportable segments [member]|49000000000|10042000000|2022-03-31
+B|2022|Ferro-Chemicals Division, Reportable segments [member]|2580000000|539000000|2022-03-31
+B|2022|Trading Division, Reportable segments [member]|837000000|194000000|2022-03-31
+B|2022|Facilities Division, Reportable segments [member]|1901000000|379000000|2022-03-31
+B|2023|Fundamental Chemicals Division, Reportable segments [member]|9409000000|325000000|2023-03-31
+B|2023|Fine Chemicals Division, Reportable segments [member]|63943000000|11450000000|2023-03-31
+B|2023|Ferro-Chemicals Division|2666000000|685000000|2023-03-31
+B|2023|Trading Division|746000000|199000000|2023-03-31
+B|2023|Facilities Division|1908000000|602000000|2023-03-31
+B|2024|Fundamental Chemicals Division, Reportable segments [member]|8836000000|-139000000|2024-03-31
+B|2024|Fine Chemicals Division|51253000000|-2824000000|2024-03-31
+B|2024|Ferro-Chemicals Division|1813000000|172000000|2024-03-31
+B|2024|Trading Division|698000000|190000000|2024-03-31
+B|2024|Facilities Division|2165000000|668000000|2024-03-31
+B|2025|Fundamental Chemicals Division, Reportable segments [member]|7995000000|-578000000|2025-03-31
+B|2025|Fine Chemicals Division|49482000000|3998000000|2025-03-31
+B|2025|Ferro-Chemicals Division|2301000000|356000000|2025-03-31
+B|2025|Trading Division, Reportable segments [member]|662000000|131000000|2025-03-31
+B|2025|Facilities Division|1908000000|338000000|2025-03-31
+B|2026|Fundamental Chemicals Division|8010000000|109000000|2026-03-31
+B|2026|Fine Chemicals Division, Reportable segments [member]|52536000000|4903000000|2026-03-31
+B|2026|Ferro-Chemicals Division|1915000000|161000000|2026-03-31
+B|2026|Trading Division, Reportable segments [member]|767000000|114000000|2026-03-31
+B|2026|Facilities Division|2169000000|336000000|2026-03-31

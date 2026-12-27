@@ -1,0 +1,7 @@
+#|336A|ダイナミックマッププラットフォーム株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 3 FYs
+B|2024|Domestic business|1654000000|-1430000000|2024-03-31
+B|2024|Global business|3913000000|-1085000000|2024-03-31
+B|2025|Domestic business|2693000000|-956000000|2025-03-31
+B|2025|Global business|4771000000|-266000000|2025-03-31
+B|2026|Domestic business, Reportable segment [member]|1456000000|-974000000|2026-03-31
+B|2026|Global business|4229000000|-917000000|2026-03-31

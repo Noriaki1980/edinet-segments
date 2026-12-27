@@ -1,0 +1,59 @@
+#|3231|野村不動産ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Residential Development Business|357774000000|24516000000|2018-03-31
+B|2018|Leasing Business|132501000000|35232000000|2018-03-31
+B|2018|Investment Management Business|9378000000|5911000000|2018-03-31
+B|2018|Property Brokerage and CRE Business|33521000000|8452000000|2018-03-31
+B|2018|Property and Facility Management Business|90479000000|7076000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|107000000|-10000000|2018-03-31
+B|2019|Residential Development Business|361863000000|23180000000|2019-03-31
+B|2019|Leasing Business|165190000000|38858000000|2019-03-31
+B|2019|Investment Management Business|9639000000|5943000000|2019-03-31
+B|2019|Property Brokerage and CRE Business|35157000000|8170000000|2019-03-31
+B|2019|Property and Facility Management Business|96565000000|8067000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|94000000|-43000000|2019-03-31
+B|2020|Residential Development Business|333914000000|24925000000|2020-03-31
+B|2020|Investment Management Business|12058000000|6853000000|2020-03-31
+B|2020|Property Brokerage and CRE Business|37229000000|9117000000|2020-03-31
+B|2020|Property and Facility Management Business|80589000000|8089000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|168000000|-106000000|2020-03-31
+B|2020|Commercial Real Estate Business|212534000000|38669000000|2020-03-31
+B|2021|Residential Development Business|271767000000|22421000000|2021-03-31
+B|2021|Investment Management Business|12456000000|7296000000|2021-03-31
+B|2021|Property Brokerage and CRE Business|36611000000|8962000000|2021-03-31
+B|2021|Property and Facility Management Business|83929000000|9089000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2043000000|-798000000|2021-03-31
+B|2021|Commercial Real Estate Business|173851000000|35138000000|2021-03-31
+B|2022|Residential Development Business|308214000000|32519000000|2022-03-31
+B|2022|Investment Management Business|12724000000|7515000000|2022-03-31
+B|2022|Property Brokerage and CRE Business|40564000000|11713000000|2022-03-31
+B|2022|Property and Facility Management Business|85334000000|9114000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2687000000|-711000000|2022-03-31
+B|2022|Commercial Real Estate Business|195524000000|38286000000|2022-03-31
+B|2023|Residential Development Business|301496000000|33323000000|2023-03-31
+B|2023|Commercial Real Estate Business|196844000000|39231000000|2023-03-31
+B|2023|Overseas Business|6769000000|2414000000|2023-03-31
+B|2023|Investment Management Business|13444000000|7796000000|2023-03-31
+B|2023|Property Brokerage and CRE Business|45419000000|13785000000|2023-03-31
+B|2023|Property and Facility Management Business|90482000000|9816000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|277000000|147000000|2023-03-31
+B|2024|Residential Development Business|350622000000|40803000000|2024-03-31
+B|2024|Commercial Real Estate Business|221236000000|49668000000|2024-03-31
+B|2024|Overseas Business|4616000000|-1248000000|2024-03-31
+B|2024|Investment Management Business|14157000000|8303000000|2024-03-31
+B|2024|Property Brokerage and CRE Business|48252000000|13444000000|2024-03-31
+B|2024|Property and Facility Management Business|95554000000|10050000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|275000000|161000000|2024-03-31
+B|2025|Residential Development Business|367087000000|47894000000|2025-03-31
+B|2025|Commercial Real Estate Business|210447000000|41326000000|2025-03-31
+B|2025|Overseas Business|9401000000|1736000000|2025-03-31
+B|2025|Investment Management Business|15354000000|9757000000|2025-03-31
+B|2025|Property Brokerage and CRE Business|55840000000|16575000000|2025-03-31
+B|2025|Property and Facility Management Business|99230000000|11952000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|276000000|136000000|2025-03-31
+B|2026|Residential Development Business|431723000000|60588000000|2026-03-31
+B|2026|Commercial Real Estate Business|318711000000|53710000000|2026-03-31
+B|2026|Overseas Business|3718000000|-4723000000|2026-03-31
+B|2026|Investment Management Business|16102000000|10421000000|2026-03-31
+B|2026|Property Brokerage and CRE Business|62322000000|18982000000|2026-03-31
+B|2026|Property and Facility Management Business|109653000000|13493000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|275000000|94000000|2026-03-31

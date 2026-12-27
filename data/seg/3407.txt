@@ -1,0 +1,37 @@
+#|3407|旭化成株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Material, Reportable segments [member]|1087720000000|121925000000|2018-03-31
+B|2018|Homes, Reportable segments[member]|640988000000|64357000000|2018-03-31
+B|2018|Health Care, Reportable segments [member]|296258000000|39464000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17251000000|1870000000|2018-03-31
+B|2019|Material, Reportable segments [member]|1176217000000|129565000000|2019-03-31
+B|2019|Homes, Reportable segments[member]|659754000000|68161000000|2019-03-31
+B|2019|Health Care, Reportable segments [member]|316166000000|41825000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18265000000|2411000000|2019-03-31
+B|2020|Material, Reportable segments [member]|1093145000000|92365000000|2020-03-31
+B|2020|Homes, Reportable segments[member]|704423000000|72711000000|2020-03-31
+B|2020|Health Care, Reportable segments [member]|337788000000|43506000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16290000000|3177000000|2020-03-31
+B|2021|Material, Reportable segments [member]|991227000000|66461000000|2021-03-31
+B|2021|Homes, Reportable segments[member]|692639000000|63548000000|2021-03-31
+B|2021|Health Care, Reportable segments [member]|407904000000|67603000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14281000000|3800000000|2021-03-31
+B|2022|Material, Reportable segments [member]|1198246000000|110274000000|2022-03-31
+B|2022|Homes, Reportable segments[member]|833351000000|73159000000|2022-03-31
+B|2022|Health Care, Reportable segments [member]|415883000000|52159000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13838000000|3247000000|2022-03-31
+B|2023|Material, Reportable segments [member]|1316615000000|41016000000|2023-03-31
+B|2023|Homes, Reportable segments[member]|898971000000|76018000000|2023-03-31
+B|2023|Health Care, Reportable segments [member]|496881000000|41860000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14019000000|4250000000|2023-03-31
+B|2024|Material, Reportable segments [member]|1261729000000|42561000000|2024-03-31
+B|2024|Homes, Reportable segments[member]|954405000000|82953000000|2024-03-31
+B|2024|Health Care, Reportable segments [member]|553786000000|48494000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14958000000|3161000000|2024-03-31
+B|2025|Material|1368770000000|87382000000|2025-03-31
+B|2025|Homes|1035860000000|95912000000|2025-03-31
+B|2025|Health Care|615901000000|64026000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16781000000|2929000000|2025-03-31
+B|2026|Health Care|664146000000|83452000000|2026-03-31
+B|2026|Homes, Reportable segments[member]|1077394000000|99781000000|2026-03-31
+B|2026|Material|1306240000000|68321000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26725000000|3932000000|2026-03-31

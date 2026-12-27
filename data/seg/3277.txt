@@ -1,0 +1,15 @@
+#|3277|株式会社サンセイランディック|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2022-12-31 · 7 FYs
+B|2016|Real estate sales business, Reportable segments [member]|10959115000|2251270000|2016-12-31
+B|2016|Construction business, Reportable segments [member]|1341020000|-56169000|2016-12-31
+B|2017|Real estate sales business, Reportable segments [member]|11968830000|2742295000|2017-12-31
+B|2017|Construction business, Reportable segments [member]|1129801000|-44100000|2017-12-31
+B|2018|Real estate sales business, Reportable segments [member]|16049629000|2881384000|2018-12-31
+B|2018|Construction business, Reportable segments [member]|783772000|-173858000|2018-12-31
+B|2019|Real estate sales business, Reportable segments [member]|16266923000|2953755000|2019-12-31
+B|2019|Construction business, Reportable segments [member]|1753356000|-44395000|2019-12-31
+B|2020|Real estate sales business, Reportable segments [member]|16111690000|1935072000|2020-12-31
+B|2020|Construction business, Reportable segments [member]|1662865000|-4729000|2020-12-31
+B|2021|Real estate sales business|15529561000|2333370000|2021-12-31
+B|2021|Construction business|1306556000|-145657000|2021-12-31
+B|2022|Real estate sales business|15311250000|2797364000|2022-12-31
+B|2022|Construction business|222037000|-16824000|2022-12-31

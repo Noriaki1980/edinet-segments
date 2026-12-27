@@ -1,0 +1,29 @@
+#|3931|株式会社バリューゴルフ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Golf Business|2912782000|415713000|2018-01-31
+B|2018|Advertisement Production Business|121707000|17552000|2018-01-31
+B|2018|Medical Business|75910000|4590000|2018-01-31
+B|2019|Golf Business|2879337000|417478000|2019-01-31
+B|2019|Travel business|1596407000|35507000|2019-01-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|110035000|1414000|2019-01-31
+B|2020|Golf Business, Reportable segments [member]|3166609000|423512000|2020-01-31
+B|2020|Travel business, Reportable segments [member]|2508660000|-40375000|2020-01-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|87924000|10373000|2020-01-31
+B|2021|Golf Business, Reportable segments [member]|3589096000|492914000|2021-01-31
+B|2021|Travel business, Reportable segments [member]|843446000|-83985000|2021-01-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37575000|2806000|2021-01-31
+B|2022|Golf Business, Reportable segments [member]|3814399000|571087000|2022-01-31
+B|2022|Travel business, Reportable segments [member]|838685000|-740000|2022-01-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32030000|5376000|2022-01-31
+B|2023|Golf Business|4080751000|584014000|2023-01-31
+B|2023|Travel business|328194000|15401000|2023-01-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35037000|13511000|2023-01-31
+B|2024|Golf Business|3320144000|424133000|2024-01-31
+B|2024|Travel business|306255000|21564000|2024-01-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|29951000|15971000|2024-01-31
+B|2025|Golf Business|3423249000|504578000|2025-01-31
+B|2025|Travel business|503904000|38692000|2025-01-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|200421000|5285000|2025-01-31
+B|2026|Golf Business|3502627000|492530000|2026-01-31
+B|2026|Travel business|662917000|41930000|2026-01-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|261164000|14661000|2026-01-31
+B|2026|Adjustments|12000|-495991000|2026-01-31

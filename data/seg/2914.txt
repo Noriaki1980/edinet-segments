@@ -1,0 +1,36 @@
+#|2914|日本たばこ産業株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 8 FYs
+B|2018|Domestic Tobacco|621426000000|208977000000|2018-12-31
+B|2018|International Tobacco|1312342000000|384524000000|2018-12-31
+B|2018|Pharmaceuticals|113992000000|28438000000|2018-12-31
+B|2018|Processed Food|161387000000|4123000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6815000000|-30440000000|2018-12-31
+B|2019|Domestic Tobacco|611494000000|187180000000|2019-12-31
+B|2019|International Tobacco|1310877000000|340752000000|2019-12-31
+B|2019|Pharmaceuticals|88528000000|15943000000|2019-12-31
+B|2019|Processed Food|158586000000|5432000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6140000000|-33478000000|2019-12-31
+B|2020|Domestic Tobacco|555568000000|168069000000|2020-12-31
+B|2020|International Tobacco|1306233000000|340867000000|2020-12-31
+B|2020|Pharmaceuticals|78957000000|17161000000|2020-12-31
+B|2020|Processed Food|149329000000|-793000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2474000000|-38201000000|2020-12-31
+B|2021|Domestic Tobacco|559449000000|182448000000|2021-12-31
+B|2021|International Tobacco|1535674000000|454352000000|2021-12-31
+B|2021|Pharmaceuticals|80392000000|11093000000|2021-12-31
+B|2021|Processed Food|147245000000|3956000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2078000000|-41869000000|2021-12-31
+B|2022|Tobacco|2417409000000|753996000000|2022-12-31
+B|2022|Pharmaceuticals|82908000000|11146000000|2022-12-31
+B|2022|Processed Food|155539000000|3509000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1976000000|-40821000000|2022-12-31
+B|2023|Tobacco|2590910000000|749757000000|2023-12-31
+B|2023|Pharmaceuticals|94875000000|17409000000|2023-12-31
+B|2023|Processed Food|153854000000|6848000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1439000000|-46136000000|2023-12-31
+B|2024|Tobacco|2896555000000|791773000000|2024-12-31
+B|2024|Pharmaceuticals|94464000000|9233000000|2024-12-31
+B|2024|Processed Food|157183000000|8071000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1556000000|-57214000000|2024-12-31
+B|2025|Tobacco|3305407000000|952161000000|2025-12-31
+B|2025|Processed Food|159513000000|8589000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2756000000|-58569000000|2025-12-31

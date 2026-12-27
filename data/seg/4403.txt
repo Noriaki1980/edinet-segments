@@ -1,0 +1,37 @@
+#|4403|日油株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Functional chemicals|120636000000|18785000000|2018-03-31
+B|2018|Life science|27424000000|7216000000|2018-03-31
+B|2018|Explosive and propulsion|30301000000|1057000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1573000000|212000000|2018-03-31
+B|2019|Functional chemicals|127512000000|20297000000|2019-03-31
+B|2019|Life science|27814000000|7388000000|2019-03-31
+B|2019|Explosive and propulsion|32202000000|1967000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1622000000|247000000|2019-03-31
+B|2020|Functional chemicals|117270000000|17562000000|2020-03-31
+B|2020|Life science|30369000000|8456000000|2020-03-31
+B|2020|Explosive and propulsion|31838000000|1916000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1438000000|207000000|2020-03-31
+B|2021|Functional chemicals|109822000000|15655000000|2021-03-31
+B|2021|Life science|31232000000|10310000000|2021-03-31
+B|2021|Explosive and propulsion|30078000000|2036000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1511000000|228000000|2021-03-31
+B|2022|Functional chemicals|128416000000|21460000000|2022-03-31
+B|2022|Life science|33745000000|14109000000|2022-03-31
+B|2022|Explosive and propulsion|30012000000|1764000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|468000000|291000000|2022-03-31
+B|2023|Functional chemicals|146422000000|22901000000|2023-03-31
+B|2023|Life science|40907000000|18003000000|2023-03-31
+B|2023|Explosive and propulsion|29871000000|1751000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|509000000|209000000|2023-03-31
+B|2024|Functional chemicals|133556000000|21972000000|2024-03-31
+B|2024|Pharmaceuticals, Medicals and Health|53998000000|20558000000|2024-03-31
+B|2024|Explosive and propulsion|34138000000|2628000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|559000000|196000000|2024-03-31
+B|2025|Functional chemicals|150915000000|29797000000|2025-03-31
+B|2025|Pharmaceuticals, Medicals and Health|48033000000|15697000000|2025-03-31
+B|2025|Explosive and propulsion|38775000000|3130000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|585000000|348000000|2025-03-31
+B|2026|Functional chemicals|145751000000|26846000000|2026-03-31
+B|2026|Pharmaceuticals, Medicals and Health|49931000000|15816000000|2026-03-31
+B|2026|Explosive and propulsion|61675000000|7979000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|608000000|434000000|2026-03-31

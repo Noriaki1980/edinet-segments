@@ -1,0 +1,28 @@
+#|2974|大英産業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Condominiums|14639465000|1241405000|2018-09-30
+B|2018|Housing business|13133875000|867932000|2018-09-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|58631000|28347000|2018-09-30
+B|2019|Condominiums|16049537000|1855904000|2019-09-30
+B|2019|Housing business|14112876000|1137391000|2019-09-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|58022000|27236000|2019-09-30
+B|2020|Condominiums|14304275000|1378106000|2020-09-30
+B|2020|Housing business|14518543000|741244000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56918000|16381000|2020-09-30
+B|2021|Condominiums|15790259000|914872000|2021-09-30
+B|2021|Housing business|15877147000|900033000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|58720000|24082000|2021-09-30
+B|2022|Condominiums|16460913000|1279250000|2022-09-30
+B|2022|Housing business|17473187000|896665000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|65319000|19536000|2022-09-30
+B|2023|Condominiums|15815527000|1405507000|2023-09-30
+B|2023|Housing business|19870008000|713486000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|73522000|30035000|2023-09-30
+B|2024|Condominiums|16080571000|1498282000|2024-09-30
+B|2024|Housing business|20938197000|398665000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|78911000|8480000|2024-09-30
+B|2025|Condominiums|20420339000|1671313000|2025-09-30
+B|2025|Housing business|18561867000|753664000|2025-09-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|110922000|25891000|2025-09-30
+B|2026|Condominiums|17373968000|1299469000|2026-09-30
+B|2026|Housing business|16358013000|598082000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|165828000|32260000|2026-09-30

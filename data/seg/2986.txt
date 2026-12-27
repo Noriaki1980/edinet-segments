@@ -1,0 +1,26 @@
+#|2986|株式会社ＬＡホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 6 FYs
+B|2020|New-built real estate sales department|10121018000|1424931000|2020-12-31
+B|2020|Reproducing real estate sales department|2871216000|60249000|2020-12-31
+B|2020|Real Estate Leasing Division business department|688453000|252675000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|76751000|183087000|2020-12-31
+B|2021|New-built real estate sales department|5717910000|1266966000|2021-12-31
+B|2021|Reproducing real estate sales department|8122035000|2470623000|2021-12-31
+B|2021|Real Estate Leasing Division business department|834781000|227885000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2700000|174971000|2021-12-31
+B|2022|New-built real estate sales department|11159525000|3942619000|2022-12-31
+B|2022|Reproducing real estate sales department|6067512000|640172000|2022-12-31
+B|2022|Real Estate Leasing Division business department|897020000|353530000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|129050000|307141000|2022-12-31
+B|2023|New-built real estate sales department|15301430000|4408843000|2023-12-31
+B|2023|Reproducing real estate sales department|15142615000|1922423000|2023-12-31
+B|2023|Real Estate Leasing Division business department|1014213000|458835000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|41056000|404224000|2023-12-31
+B|2024|New-built real estate sales department|26434896000|5985312000|2024-12-31
+B|2024|Reproducing real estate sales department|17219899000|2778419000|2024-12-31
+B|2024|Real Estate Leasing Division business department|983859000|472433000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|68635000|525947000|2024-12-31
+B|2025|DX New Real Estate Business|20226516000|7662196000|2025-12-31
+B|2025|DX Revitalized Real Estate Business|13240403000|1339079000|2025-12-31
+B|2025|DX Real Estate Value up business|11931204000|1958937000|2025-12-31
+B|2025|Real Estate Leasing business|1118218000|494188000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27997000|424229000|2025-12-31

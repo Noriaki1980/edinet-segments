@@ -1,0 +1,45 @@
+#|4093|東邦アセチレン株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Gas related, Reportable segments[member]|19634639000|1723050000|2018-03-31
+B|2018|Equipment and materials related, Reportable segments[member]|10844644000|250800000|2018-03-31
+B|2018|Automobile machinery related equipment, Reportable segments [member]|5046132000|327462000|2018-03-31
+B|2018|Other|1712225000|268074000|2018-03-31
+B|2019|Gas related, Reportable segments[member]|19619432000|1664026000|2019-03-31
+B|2019|Other|1928554000|278216000|2019-03-31
+B|2019|Equipment and materials related, Reportable segments[member]|11321229000|276945000|2019-03-31
+B|2019|Automobile machinery related equipment, Reportable segments [member]|3695767000|182335000|2019-03-31
+B|2020|Gas related, Reportable segments[member]|18792038000|1731799000|2020-03-31
+B|2020|Other|1758261000|224800000|2020-03-31
+B|2020|Equipment and materials related, Reportable segments[member]|10508935000|235006000|2020-03-31
+B|2020|Automobile machinery related equipment, Reportable segments [member]|2502174000|62333000|2020-03-31
+B|2021|Gas related, Reportable segments[member]|17352976000|1644976000|2021-03-31
+B|2021|Equipment and materials related, Reportable segments[member]|9698523000|164043000|2021-03-31
+B|2021|Other|1770737000|221466000|2021-03-31
+B|2021|Automobile machinery related equipment, Reportable segments [member]|1003772000|-25183000|2021-03-31
+B|2022|Gas related|20197129000|1712605000|2022-03-31
+B|2022|Equipment and materials related|8974220000|267811000|2022-03-31
+B|2022|Ice machinery related equipment|1176513000|15819000|2022-03-31
+B|2022|Automobile machinery related equipment|584227000|-27781000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|353663000|53951000|2022-03-31
+B|2023|Gas related|22083821000|2003211000|2023-03-31
+B|2023|Equipment and materials related|9686234000|353102000|2023-03-31
+B|2023|Ice machinery related equipment|864979000|42861000|2023-03-31
+B|2023|Automobile machinery related equipment|1170735000|46032000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|281865000|47097000|2023-03-31
+B|2024|Gas related|21035678000|2091628000|2024-03-31
+B|2024|Espuma related|1791050000|483517000|2024-03-31
+B|2024|Equipment and materials related|10524056000|501635000|2024-03-31
+B|2024|Ice machinery related equipment|1192654000|119591000|2024-03-31
+B|2024|Automobile machinery related equipment|642476000|-7312000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|237808000|48919000|2024-03-31
+B|2025|Gas related|21160357000|1917552000|2025-03-31
+B|2025|Espuma related|1760687000|536071000|2025-03-31
+B|2025|Equipment and materials related|9513360000|332432000|2025-03-31
+B|2025|Ice machinery related equipment|1102736000|207519000|2025-03-31
+B|2025|Automobile machinery related equipment|997262000|22423000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|269964000|56197000|2025-03-31
+B|2026|Gas related|20638231000|1909307000|2026-03-31
+B|2026|Espuma related, Reportable segment [member]|1786695000|521509000|2026-03-31
+B|2026|Equipment and materials related|9227048000|262449000|2026-03-31
+B|2026|Ice machinery related equipment|1706449000|321129000|2026-03-31
+B|2026|Automobile machinery related equipment|953012000|13113000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|265382000|53256000|2026-03-31

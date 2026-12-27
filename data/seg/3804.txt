@@ -1,0 +1,19 @@
+#|3804|株式会社システム ディ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-10-31 · 9 FYs
+B|2017|Siftware business|3784743000|521012000|2017-10-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23127000|17675000|2017-10-31
+B|2018|Siftware business|3377665000|691473000|2018-10-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21704000|19253000|2018-10-31
+B|2019|Siftware business|3544925000|799727000|2019-10-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21717000|15222000|2019-10-31
+B|2020|Siftware business|3830989000|988984000|2020-10-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23546000|15928000|2020-10-31
+B|2021|Siftware business|3818006000|1101137000|2021-10-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24074000|16102000|2021-10-31
+B|2022|Siftware business|4208693000|1220080000|2022-10-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23810000|15205000|2022-10-31
+B|2023|Siftware business|4685169000|1237030000|2023-10-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51674000|18671000|2023-10-31
+B|2024|Siftware business|4423028000|1206069000|2024-10-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|208549000|24554000|2024-10-31
+B|2025|Siftware business|4834869000|1383988000|2025-10-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|197423000|16585000|2025-10-31

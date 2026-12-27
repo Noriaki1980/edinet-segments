@@ -1,0 +1,42 @@
+#|4092|日本化学工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|chemical materials|16137000000|767000000|2018-03-31
+B|2018|electronics materials|14971000000|2260000000|2018-03-31
+B|2018|other materials|874000000|540000000|2018-03-31
+B|2018|various air conditioning equipment design, manufacture and installation|3834000000|455000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|980000000|39000000|2018-03-31
+B|2019|chemical materials|15584000000|661000000|2019-03-31
+B|2019|electronics materials|14849000000|1423000000|2019-03-31
+B|2019|various air conditioning equipment design, manufacture and installation|3869000000|350000000|2019-03-31
+B|2019|other materials|893000000|548000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|959000000|81000000|2019-03-31
+B|2020|chemical materials|15509000000|492000000|2020-03-31
+B|2020|electronics materials|15470000000|1280000000|2020-03-31
+B|2020|various air conditioning equipment design, manufacture and installation|3418000000|139000000|2020-03-31
+B|2020|other materials|912000000|532000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|931000000|62000000|2020-03-31
+B|2021|chemical materials|14257000000|434000000|2021-03-31
+B|2021|electronics materials|15151000000|1517000000|2021-03-31
+B|2021|various air conditioning equipment design, manufacture and installation|3399000000|182000000|2021-03-31
+B|2021|other materials|913000000|535000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|921000000|68000000|2021-03-31
+B|2022|chemical materials|16110000000|950000000|2022-03-31
+B|2022|electronics materials|17426000000|2075000000|2022-03-31
+B|2022|various air conditioning equipment design, manufacture and installation|1926000000|258000000|2022-03-31
+B|2022|other materials|913000000|537000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|898000000|95000000|2022-03-31
+B|2023|chemical materials|20327000000|1130000000|2023-03-31
+B|2023|electronics materials|15983000000|-437000000|2023-03-31
+B|2023|other materials|915000000|541000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|849000000|81000000|2023-03-31
+B|2024|chemical materials|17777000000|1069000000|2024-03-31
+B|2024|electronics materials|19061000000|589000000|2024-03-31
+B|2024|other materials|915000000|528000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|784000000|49000000|2024-03-31
+B|2025|Inorganic Chemicals|18285000000|1542000000|2025-03-31
+B|2025|Specialty Chemicals|18876000000|1213000000|2025-03-31
+B|2025|Leasing Business|917000000|545000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|763000000|31000000|2025-03-31
+B|2026|Inorganic Chemicals|17916000000|1281000000|2026-03-31
+B|2026|Specialty Chemicals|21010000000|513000000|2026-03-31
+B|2026|Leasing Business|940000000|559000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|315000000|32000000|2026-03-31

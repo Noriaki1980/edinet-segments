@@ -1,0 +1,43 @@
+#|4318|株式会社クイック|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Human resource business|9915233000|1735060000|2018-03-31
+B|2018|Recruiting business|3693440000|881467000|2018-03-31
+B|2018|Information publishing business|1762265000|3407000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1404138000|198416000|2018-03-31
+B|2019|Human resource business|11499956000|1984025000|2019-03-31
+B|2019|Recruiting business|3960734000|1003386000|2019-03-31
+B|2019|Information publishing business|1980252000|178430000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1732198000|219751000|2019-03-31
+B|2020|Human resource business|13217957000|2487474000|2020-03-31
+B|2020|Recruiting business|3734389000|901728000|2020-03-31
+B|2020|Information publishing business|2093330000|196954000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1990036000|179137000|2020-03-31
+B|2021|Human resource business|13258686000|2215937000|2021-03-31
+B|2021|Recruiting business|2862073000|188725000|2021-03-31
+B|2021|Information publishing business|1935296000|90239000|2021-03-31
+B|2021|It and internet-related business|1268983000|300941000|2021-03-31
+B|2021|Overseas business|764716000|-108546000|2021-03-31
+B|2022|Human resource business|16174339000|3020615000|2022-03-31
+B|2022|Recruiting business|2788715000|557682000|2022-03-31
+B|2022|Information publishing business|2139869000|187640000|2022-03-31
+B|2022|It and internet-related business|1548613000|488688000|2022-03-31
+B|2022|Overseas business|939361000|-6922000|2022-03-31
+B|2023|Human resource business|19080498000|3876938000|2023-03-31
+B|2023|Recruiting business|3373551000|645732000|2023-03-31
+B|2023|Information publishing business|2320078000|193599000|2023-03-31
+B|2023|It and internet-related business|1662613000|765888000|2023-03-31
+B|2023|Overseas business|1358153000|104854000|2023-03-31
+B|2024|Human resource business|20631273000|4435237000|2024-03-31
+B|2024|Recruiting business|3242138000|559093000|2024-03-31
+B|2024|Information publishing business|2491027000|343554000|2024-03-31
+B|2024|HR platform business|1321055000|680966000|2024-03-31
+B|2024|Overseas business|1801687000|170543000|2024-03-31
+B|2025|Human resource business|22744267000|3924529000|2025-03-31
+B|2025|Recruiting business|3430314000|884268000|2025-03-31
+B|2025|Local information service business|2670290000|362577000|2025-03-31
+B|2025|HR platform business|1247145000|588314000|2025-03-31
+B|2025|Overseas business|2408999000|134955000|2025-03-31
+B|2026|Human resource business|23478473000|3640424000|2026-03-31
+B|2026|Recruiting business|3708054000|1145607000|2026-03-31
+B|2026|Local information service business|3054075000|490505000|2026-03-31
+B|2026|HR platform business|1127096000|476006000|2026-03-31
+B|2026|Overseas business|2557050000|169283000|2026-03-31

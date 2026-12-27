@@ -1,0 +1,20 @@
+#|4392|ＦＩＧ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 8 FYs
+B|2018|Information Technology Communications, Reportable segment [member]|4272776000|76681000|2018-12-31
+B|2018|The equipment segment, Reportable segment [member]|4329584000|511901000|2018-12-31
+B|2019|Information Technology Communications, Reportable segment [member]|4955619000|325903000|2019-12-31
+B|2019|The equipment segment, Reportable segment [member]|4548996000|162876000|2019-12-31
+B|2020|Information Technology Communications, Reportable segment [member]|6680000000|887000000|2020-12-31
+B|2020|The equipment segment, Reportable segment [member]|3652000000|-695000000|2020-12-31
+B|2021|Information Technology Communications, Reportable segment [member]|7452000000|961000000|2021-12-31
+B|2021|The equipment segment|4812000000|290000000|2021-12-31
+B|2022|Internet of Things, Reportable segment [member]|8672000000|1410000000|2022-12-31
+B|2022|Machine|4020000000|259000000|2022-12-31
+B|2022|Smart city|220000000|115000000|2022-12-31
+B|2023|Internet of Things, Reportable segment [member]|8361000000|1181000000|2023-12-31
+B|2023|Machine|4925000000|534000000|2023-12-31
+B|2023|Smart city|247000000|116000000|2023-12-31
+B|2024|Internet of Things, Reportable segment [member]|8407000000|1070000000|2024-12-31
+B|2024|Machine, Reportable segment [member]|3546000000|322000000|2024-12-31
+B|2024|Adjustments|62000000|-1029000000|2024-12-31
+B|2025|Internet of Things|9282000000|1527000000|2025-12-31
+B|2025|Machine|4035000000|410000000|2025-12-31

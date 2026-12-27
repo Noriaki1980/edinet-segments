@@ -1,0 +1,11 @@
+#|3169|株式会社ミサワ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2021-01-31 · 5 FYs
+B|2017|unico, Reportable segments [member]|8003712000|-160492000|2017-01-31
+B|2017|food, Reportable segments [member]|144025000|-18669000|2017-01-31
+B|2018|unico, Reportable segments [member]|8956941000|-39553000|2018-01-31
+B|2018|food, Reportable segments [member]|238070000|-43518000|2018-01-31
+B|2019|unico, Reportable segments [member]|9982886000|421779000|2019-01-31
+B|2019|food, Reportable segments [member]|203754000|-19682000|2019-01-31
+B|2020|unico, Reportable segments [member]|11015274000|824069000|2020-01-31
+B|2020|food, Reportable segments [member]|159725000|-7688000|2020-01-31
+B|2021|unico, Reportable segments [member]|10843747000|861858000|2021-01-31
+B|2021|food, Reportable segments [member]|80352000|-35886000|2021-01-31

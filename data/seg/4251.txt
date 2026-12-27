@@ -1,0 +1,20 @@
+#|4251|恵和株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 8 FYs
+B|2018|Optical sheets, Reportable segment [member]|9392379000|1922725000|2018-12-31
+B|2018|Functional products, Reportable segment [member]|6366286000|53812000|2018-12-31
+B|2019|Optical sheets, Reportable segment [member]|9864351000|2427428000|2019-12-31
+B|2019|Functional products, Reportable segment [member]|5958996000|2576000|2019-12-31
+B|2020|Optical sheets, Reportable segment [member]|9770402000|2839186000|2020-12-31
+B|2020|Functional products, Reportable segment [member]|4965534000|55394000|2020-12-31
+B|2021|Optical sheets, Reportable segment [member]|13951984000|5389846000|2021-12-31
+B|2021|Functional products, Reportable segment [member]|4178749000|136287000|2021-12-31
+B|2022|Optical sheets, Reportable segment [member]|17462417000|8700194000|2022-12-31
+B|2022|Life and Environment Innovation Segment, Reportable segment [member]|3615176000|-93836000|2022-12-31
+B|2022|The Plaster Tape to Rescue the Earth Segment, Reportable segment [member]|25171000|-97868000|2022-12-31
+B|2023|Optical sheets, Reportable segment [member]|13440171000|5590313000|2023-12-31
+B|2023|Life and Environment Innovation Segment, Reportable segment [member]|3995953000|338067000|2023-12-31
+B|2023|The Plaster Tape to Rescue the Earth Segment, Reportable segment [member]|133927000|-440485000|2023-12-31
+B|2024|Optical Products Segment|17146675000|8340708000|2024-12-31
+B|2024|Functional Products, Reportable segment [member]|3829947000|193242000|2024-12-31
+B|2024|The Plaster Tape to Rescue the Earth Segment|153817000|-365862000|2024-12-31
+B|2025|Optical Products Segment|16766062000|7085520000|2025-12-31
+B|2025|Functional Products, Reportable segment [member]|3707263000|295026000|2025-12-31

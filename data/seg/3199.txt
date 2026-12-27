@@ -1,0 +1,37 @@
+#|3199|綿半ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Retail|66992934000|1339197000|2018-03-31
+B|2018|Construction|30283657000|1496246000|2018-03-31
+B|2018|Trading|4814462000|617637000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|273627000|84795000|2018-03-31
+B|2019|Construction|34156065000|1588049000|2019-03-31
+B|2019|Trading|4686321000|717093000|2019-03-31
+B|2019|Retail|67356975000|1079554000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|262701000|103897000|2019-03-31
+B|2020|Construction|36855833000|1093491000|2020-03-31
+B|2020|Trading|5388188000|914183000|2020-03-31
+B|2020|Retail|77668660000|1623213000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|274989000|125286000|2020-03-31
+B|2021|Construction|27830651000|940387000|2021-03-31
+B|2021|Trading|6078887000|926790000|2021-03-31
+B|2021|Retail|80609698000|2567716000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|271137000|122789000|2021-03-31
+B|2022|Retail|76574209000|1815581000|2022-03-31
+B|2022|Construction|31828411000|847902000|2022-03-31
+B|2022|Trading|5816608000|697846000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|281435000|143775000|2022-03-31
+B|2023|Retail|77611000000|762000000|2023-03-31
+B|2023|Construction|49602000000|1888000000|2023-03-31
+B|2023|Trading|6001000000|576000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1083000000|168000000|2023-03-31
+B|2024|Retail|78868000000|1360000000|2024-03-31
+B|2024|Construction|40324000000|1154000000|2024-03-31
+B|2024|Trading|7669000000|1147000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1209000000|111000000|2024-03-31
+B|2025|Retail|79269000000|1761000000|2025-03-31
+B|2025|Construction|44762000000|1799000000|2025-03-31
+B|2025|Trading|7836000000|857000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1726000000|163000000|2025-03-31
+B|2026|Retail|77034000000|1563000000|2026-03-31
+B|2026|Construction|49902000000|2207000000|2026-03-31
+B|2026|Trading|6502000000|666000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2011000000|176000000|2026-03-31

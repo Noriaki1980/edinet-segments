@@ -1,0 +1,30 @@
+#|3934|株式会社ベネフィットジャパン|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|MVNO business|4144003000|751749000|2018-03-31
+B|2018|Brokered bussiness of subscription contract|224943000|79713000|2018-03-31
+B|2018|Natural water delivery business|474140000|140560000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|329604000|11501000|2018-03-31
+B|2019|MVNO business|5462485000|967215000|2019-03-31
+B|2019|Natural water delivery business|385341000|128847000|2019-03-31
+B|2019|Brokered bussiness of subscription contract|19062000|15641000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|326006000|10107000|2019-03-31
+B|2020|MVNO business|7039096000|1306529000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|662183000|145902000|2020-03-31
+B|2021|MVNO business|9358929000|1525049000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|586188000|120664000|2021-03-31
+B|2022|mobilewifibusiness|9145570000|2069827000|2022-03-31
+B|2022|robotbusiness|1947452000|-269898000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|474910000|104014000|2022-03-31
+B|2023|mobilewifibusiness|9622343000|2067606000|2023-03-31
+B|2023|robotbusiness|2671802000|-668426000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|262993000|64758000|2023-03-31
+B|2024|robotbusiness|2824916000|-126044000|2024-03-31
+B|2024|Internet communication services business|10011791000|1421194000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|229286000|52330000|2024-03-31
+B|2025|robotbusiness|2535200000|-191242000|2025-03-31
+B|2025|Internet communication services business|9884083000|1862832000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|325825000|73829000|2025-03-31
+B|2026|Internet communication services business|11109767000|1319184000|2026-03-31
+B|2026|robotbusiness|2730119000|243242000|2026-03-31
+B|2026|waterserverbusinss|1940597000|279291000|2026-03-31
+B|2026|reusebusiness|2451410000|95254000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|162064000|26069000|2026-03-31

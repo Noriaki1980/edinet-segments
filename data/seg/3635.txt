@@ -1,0 +1,39 @@
+#|3635|株式会社コーエーテクモホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Entertainment|35180000000|10938000000|2018-03-31
+B|2018|SP|944000000|289000000|2018-03-31
+B|2018|Amusement Facilities|1536000000|-362000000|2018-03-31
+B|2018|real estate|784000000|348000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|480000000|496000000|2018-03-31
+B|2019|Entertainment|34979000000|11078000000|2019-03-31
+B|2019|SP|1638000000|587000000|2019-03-31
+B|2019|Amusement Facilities|1516000000|99000000|2019-03-31
+B|2019|real estate|768000000|273000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|64000000|52000000|2019-03-31
+B|2020|Entertainment|39062000000|13366000000|2020-03-31
+B|2020|Amusement|2859000000|519000000|2020-03-31
+B|2020|real estate|671000000|199000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52000000|17000000|2020-03-31
+B|2021|Entertainment|56603000000|23974000000|2021-03-31
+B|2021|Amusement|2973000000|368000000|2021-03-31
+B|2021|real estate|782000000|99000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10000000|-44000000|2021-03-31
+B|2022|Entertainment|68716000000|33827000000|2022-03-31
+B|2022|Amusement|2797000000|281000000|2022-03-31
+B|2022|real estate|1059000000|224000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|186000000|193000000|2022-03-31
+B|2023|Entertainment|73682000000|38475000000|2023-03-31
+B|2023|Amusement|3386000000|594000000|2023-03-31
+B|2023|Real estate|1280000000|236000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|67000000|-173000000|2023-03-31
+B|2024|Entertainment|79387000000|28304000000|2024-03-31
+B|2024|Amusement|3918000000|673000000|2024-03-31
+B|2024|Real estate|1201000000|151000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|76000000|-635000000|2024-03-31
+B|2025|Entertainment|77738000000|31479000000|2025-03-31
+B|2025|Amusement|4150000000|500000000|2025-03-31
+B|2025|Real estate|1232000000|304000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|29000000|-164000000|2025-03-31
+B|2026|Entertainment|82239000000|36642000000|2026-03-31
+B|2026|Amusement|4782000000|802000000|2026-03-31
+B|2026|Real estate|1296000000|327000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|75000000|-604000000|2026-03-31

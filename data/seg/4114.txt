@@ -1,0 +1,24 @@
+#|4114|株式会社日本触媒|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Basic chemical products, Reportable segments[member]|120025000000|12912000000|2018-03-31
+B|2018|Functional chemical products, Reportable segments[member]|173965000000|13935000000|2018-03-31
+B|2018|Environment and catalyst, Reportable segments[member]|28811000000|268000000|2018-03-31
+B|2019|Basic chemical products, Reportable segment [member]|139210000000|10709000000|2019-03-31
+B|2019|Functional chemical products, Reportable segment [member]|189642000000|13394000000|2019-03-31
+B|2019|Environment and catalyst, Reportable segment [member]|10017000000|916000000|2019-03-31
+B|2020|Basic chemical products, Reportable segment [member]|120068000000|6248000000|2020-03-31
+B|2020|Functional chemical products, Reportable segment [member]|170389000000|4839000000|2020-03-31
+B|2020|Environment and catalyst, Reportable segment [member]|11693000000|844000000|2020-03-31
+B|2021|Basic chemical products, Reportable segment [member]|110261000000|4535000000|2021-03-31
+B|2021|Functional chemical products, Reportable segment [member]|155272000000|-19119000000|2021-03-31
+B|2021|Environment and catalyst, Reportable segment [member]|7629000000|203000000|2021-03-31
+B|2022|Basic chemical products, Reportable segment [member]|158896000000|21042000000|2022-03-31
+B|2022|Functional chemical products, Reportable segment [member]|200004000000|8669000000|2022-03-31
+B|2022|Environment and catalyst, Reportable segment [member]|10393000000|-941000000|2022-03-31
+B|2023|Materials, Reportable segment [member]|305689000000|20949000000|2023-03-31
+B|2023|Solutions, Reportable segment [member]|113879000000|1503000000|2023-03-31
+B|2024|Materials|283808000000|12732000000|2024-03-31
+B|2024|Solutions|108201000000|2732000000|2024-03-31
+B|2025|Materials|294092000000|12900000000|2025-03-31
+B|2025|Solutions|115254000000|5114000000|2025-03-31
+B|2026|Materials|278810000000|11943000000|2026-03-31
+B|2026|Solutions|121088000000|5996000000|2026-03-31

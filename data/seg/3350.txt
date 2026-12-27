@@ -1,0 +1,5 @@
+#|3350|株式会社メタプラネット|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 2 FYs
+B|2024|Bitcoin treasury operations business|691577000|622085000|2024-12-31
+B|2024|Hotel|370705000|-91349000|2024-12-31
+B|2025|Bitcoin related projects business|8468000000|7191000000|2025-12-31
+B|2025|Hotel|436000000|169000000|2025-12-31

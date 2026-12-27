@@ -1,0 +1,28 @@
+#|3877|中越パルプ工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Paper pulp and paper manufacturing, Reportable segments [member]|80217000000|-3153000000|2018-03-31
+B|2018|Electric utility industry, Reportable segments[member]|6027000000|1417000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8579000000|404000000|2018-03-31
+B|2019|Paper pulp and paper manufacturing, Reportable segments [member]|81653000000|-1982000000|2019-03-31
+B|2019|Electric utility industry, Reportable segments[member]|6926000000|1315000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8136000000|162000000|2019-03-31
+B|2020|Paper pulp and paper manufacturing, Reportable segments [member]|79996000000|518000000|2020-03-31
+B|2020|Electric utility industry, Reportable segments[member]|6983000000|1295000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8160000000|159000000|2020-03-31
+B|2021|Paper pulp and paper manufacturing, Reportable segments [member]|67360000000|-2150000000|2021-03-31
+B|2021|Electric utility industry, Reportable segments[member]|7131000000|1562000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7446000000|139000000|2021-03-31
+B|2022|Paper pulp and paper manufacturing|75429000000|1301000000|2022-03-31
+B|2022|Electric utility industry|6450000000|717000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8224000000|246000000|2022-03-31
+B|2023|Paper pulp and paper manufacturing|93754000000|1559000000|2023-03-31
+B|2023|Electric utility industry, Reportable segments[member]|7340000000|806000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4572000000|100000000|2023-03-31
+B|2024|Paper pulp and paper manufacturing, Reportable segments [member]|96826000000|5512000000|2024-03-31
+B|2024|Electric utility industry|7039000000|410000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3959000000|279000000|2024-03-31
+B|2025|Paper pulp and paper manufacturing|101407000000|3663000000|2025-03-31
+B|2025|Electric utility industry|5622000000|547000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3979000000|544000000|2025-03-31
+B|2026|Paper pulp and paper manufacturing|100504000000|1692000000|2026-03-31
+B|2026|Electric utility industry|5660000000|509000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4221000000|491000000|2026-03-31

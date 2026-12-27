@@ -1,0 +1,55 @@
+#|3434|株式会社アルファ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automobile Parts (Japan)|9040000000|-142000000|2018-03-31
+B|2018|Automobile Parts (North America)|13877000000|1271000000|2018-03-31
+B|2018|Automobile Parts (Asia)|19060000000|986000000|2018-03-31
+B|2018|Automobile Parts (Europe)|7871000000|-89000000|2018-03-31
+B|2018|Security Equipment (Japan)|8452000000|915000000|2018-03-31
+B|2018|Security Equipment (Overseas), Reportable segments [member]|757000000|236000000|2018-03-31
+B|2019|Automobile Parts (Japan)|7977000000|-156000000|2019-03-31
+B|2019|Automobile Parts (North America)|15004000000|949000000|2019-03-31
+B|2019|Automobile Parts (Asia)|20255000000|1203000000|2019-03-31
+B|2019|Automobile Parts (Europe)|7196000000|-26000000|2019-03-31
+B|2019|Security Equipment (Japan)|9034000000|976000000|2019-03-31
+B|2019|Security Equipment (Overseas), Reportable segments [member]|875000000|356000000|2019-03-31
+B|2020|Automobile Parts (Japan)|6759000000|-260000000|2020-03-31
+B|2020|Automobile Parts (North America)|13470000000|606000000|2020-03-31
+B|2020|Automobile Parts (Asia)|18766000000|856000000|2020-03-31
+B|2020|Automobile Parts (Europe)|11225000000|-153000000|2020-03-31
+B|2020|Security Equipment (Japan)|8989000000|1216000000|2020-03-31
+B|2020|Security Equipment (Overseas), Reportable segments [member]|984000000|389000000|2020-03-31
+B|2021|Automobile Parts (Japan)|5437000000|-220000000|2021-03-31
+B|2021|Automobile Parts (North America)|9032000000|258000000|2021-03-31
+B|2021|Automobile Parts (Asia)|14763000000|584000000|2021-03-31
+B|2021|Automobile Parts (Europe)|9256000000|-198000000|2021-03-31
+B|2021|Security Equipment (Japan)|8035000000|753000000|2021-03-31
+B|2021|Security Equipment (Overseas), Reportable segments [member]|1088000000|389000000|2021-03-31
+B|2022|Automobile Parts (Japan)|5615000000|-225000000|2022-03-31
+B|2022|Automobile Parts (North America)|10387000000|-124000000|2022-03-31
+B|2022|Automobile Parts (Asia)|16323000000|247000000|2022-03-31
+B|2022|Automobile Parts (Europe)|9897000000|-183000000|2022-03-31
+B|2022|Security Equipment (Japan)|10096000000|1172000000|2022-03-31
+B|2022|Security Equipment (Overseas), Reportable segments [member]|1447000000|417000000|2022-03-31
+B|2023|Automobile Parts (Japan)|6996000000|-5000000|2023-03-31
+B|2023|Automobile Parts (North America)|12133000000|-543000000|2023-03-31
+B|2023|Automobile Parts (Asia)|17072000000|-2000000|2023-03-31
+B|2023|Automobile Parts (Europe)|11101000000|-345000000|2023-03-31
+B|2023|Security Equipment (Japan)|13318000000|1837000000|2023-03-31
+B|2023|Security Equipment (Overseas)|2261000000|538000000|2023-03-31
+B|2024|Automobile Parts (Japan)|8264000000|562000000|2024-03-31
+B|2024|Automobile Parts (North America)|16924000000|378000000|2024-03-31
+B|2024|Automobile Parts (Asia)|15891000000|-651000000|2024-03-31
+B|2024|Automobile Parts (Europe)|15888000000|60000000|2024-03-31
+B|2024|Security Equipment (Japan)|15149000000|1924000000|2024-03-31
+B|2024|Security Equipment (Overseas)|2426000000|1144000000|2024-03-31
+B|2025|Automobile Parts (Japan)|8144000000|310000000|2025-03-31
+B|2025|Automobile Parts (North America)|17764000000|-97000000|2025-03-31
+B|2025|Automobile Parts (Asia)|14493000000|-923000000|2025-03-31
+B|2025|Automobile Parts (Europe)|16901000000|173000000|2025-03-31
+B|2025|Security Equipment (Japan)|13647000000|1616000000|2025-03-31
+B|2025|Security Equipment (Overseas)|2560000000|902000000|2025-03-31
+B|2026|Automobile Parts (Japan)|8152000000|752000000|2026-03-31
+B|2026|Automobile Parts (North America)|15623000000|-472000000|2026-03-31
+B|2026|Automobile Parts (Asia)|15274000000|-922000000|2026-03-31
+B|2026|Automobile Parts (Europe)|18379000000|421000000|2026-03-31
+B|2026|Security Equipment (Japan)|12347000000|1340000000|2026-03-31
+B|2026|Security Equipment (Overseas)|2921000000|705000000|2026-03-31

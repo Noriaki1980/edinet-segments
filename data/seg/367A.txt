@@ -1,0 +1,7 @@
+#|367A|プリモグローバルホールディングス株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-08-31 · 3 FYs
+B|2024|Domestic business|15300000000|1809000000|2024-08-31
+B|2024|Overseas business|9600000000|437000000|2024-08-31
+B|2025|Domestic business|17542000000|2491000000|2025-08-31
+B|2025|Overseas business|10460000000|641000000|2025-08-31
+B|2026|Domestic business, Reportable segment [member]|20234000000|2916000000|2026-08-31
+B|2026|Overseas business|11336000000|986000000|2026-08-31

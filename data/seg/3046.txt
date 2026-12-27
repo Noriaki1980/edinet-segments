@@ -1,0 +1,23 @@
+#|3046|株式会社ジンズホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Domestic eyewear business, Reportable segments [member]|45067000000|6235000000|2018-08-31
+B|2018|Overseas eyewear business, Reportable segments [member]|7213000000|70000000|2018-08-31
+B|2018|Miscellaneous goods, Reportable segment [member]|2589000000|-235000000|2018-08-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|0|2018-08-31
+B|2019|Domestic eyewear business, Reportable segments [member]|48155000000|7242000000|2019-08-31
+B|2019|Overseas eyewear business, Reportable segments [member]|11095000000|360000000|2019-08-31
+B|2019|Miscellaneous goods, Reportable segment [member]|2642000000|-144000000|2019-08-31
+B|2020|Domestic eyewear business, Reportable segments [member]|47324000000|5942000000|2020-08-31
+B|2020|Overseas eyewear business, Reportable segments [member]|10856000000|-9000000|2020-08-31
+B|2020|Miscellaneous goods, Reportable segment [member]|2078000000|-316000000|2020-08-31
+B|2021|Domestic eyewear business, Reportable segments [member]|51160000000|4886000000|2021-08-31
+B|2021|Overseas eyewear business, Reportable segments [member]|12737000000|162000000|2021-08-31
+B|2022|Domestic eyewear business|53303000000|3967000000|2022-08-31
+B|2022|Overseas eyewear business, Reportable segments [member]|13597000000|-651000000|2022-08-31
+B|2023|Domestic eyewear business, Reportable segments [member]|56144000000|4464000000|2023-08-31
+B|2023|Overseas eyewear business|17119000000|382000000|2023-08-31
+B|2024|Domestic eyewear business|64293000000|7791000000|2024-08-31
+B|2024|Overseas eyewear business|18705000000|44000000|2024-08-31
+B|2025|Domestic eyewear business|76659000000|11348000000|2025-08-31
+B|2025|Overseas eyewear business|20556000000|745000000|2025-08-31
+B|2026|Domestic eyewear business, Reportable segments [member]|84707000000|9235000000|2026-08-31
+B|2026|Overseas eyewear business|26512000000|2219000000|2026-08-31

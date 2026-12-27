@@ -1,0 +1,37 @@
+#|4246|ダイキョーニシカワ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan, Reportable segments [member]|134633000000|13079000000|2018-03-31
+B|2018|China and Korea, Reportable segments [member]|8176000000|1456000000|2018-03-31
+B|2018|ASEAN, Reportable segments [member]|10407000000|1138000000|2018-03-31
+B|2018|Central America and North America, Reportable segments [member]|18750000000|2854000000|2018-03-31
+B|2019|Japan, Reportable segments [member]|145132000000|11789000000|2019-03-31
+B|2019|China and Korea, Reportable segments [member]|8428000000|708000000|2019-03-31
+B|2019|ASEAN, Reportable segments [member]|13224000000|1404000000|2019-03-31
+B|2019|Central America and North America, Reportable segments [member]|17528000000|765000000|2019-03-31
+B|2020|Japan, Reportable segments [member]|145491000000|7745000000|2020-03-31
+B|2020|China and Korea, Reportable segments [member]|5975000000|422000000|2020-03-31
+B|2020|ASEAN, Reportable segments [member]|13334000000|1393000000|2020-03-31
+B|2020|Central America and North America, Reportable segments [member]|17417000000|-515000000|2020-03-31
+B|2021|Japan, Reportable segments [member]|113774000000|2176000000|2021-03-31
+B|2021|China and Korea, Reportable segments [member]|5380000000|385000000|2021-03-31
+B|2021|ASEAN, Reportable segments [member]|8221000000|397000000|2021-03-31
+B|2021|Central America and North America, Reportable segments [member]|22857000000|1382000000|2021-03-31
+B|2022|Japan, Reportable segments [member]|87211000000|806000000|2022-03-31
+B|2022|China and Korea, Reportable segments [member]|5789000000|283000000|2022-03-31
+B|2022|ASEAN, Reportable segments [member]|9066000000|177000000|2022-03-31
+B|2022|Central America and North America, Reportable segments [member]|14602000000|-2871000000|2022-03-31
+B|2023|Japan, Reportable segments [member]|102957000000|4098000000|2023-03-31
+B|2023|China and Korea, Reportable segments [member]|4464000000|-81000000|2023-03-31
+B|2023|ASEAN, Reportable segments [member]|12287000000|1034000000|2023-03-31
+B|2023|Central America and North America, Reportable segments [member]|26036000000|-2750000000|2023-03-31
+B|2024|Japan|103292000000|4713000000|2024-03-31
+B|2024|Central America and North America|38181000000|3697000000|2024-03-31
+B|2024|ASEAN|11965000000|742000000|2024-03-31
+B|2024|China and Korea|5580000000|-352000000|2024-03-31
+B|2025|Japan|103791000000|6797000000|2025-03-31
+B|2025|Central America and North America|46308000000|2957000000|2025-03-31
+B|2025|ASEAN|10807000000|544000000|2025-03-31
+B|2025|China and Korea|7654000000|-98000000|2025-03-31
+B|2026|Japan|101305000000|3429000000|2026-03-31
+B|2026|North America, Reportable segment [member]|46859000000|5607000000|2026-03-31
+B|2026|ASEAN|10878000000|546000000|2026-03-31
+B|2026|China and Korea|6663000000|77000000|2026-03-31

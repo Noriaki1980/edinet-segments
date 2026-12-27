@@ -1,0 +1,28 @@
+#|3020|アプライド株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Personal computer and Game Business|26850000000|1166000000|2018-03-31
+B|2018|Cosmetic and Accessory Business|3585000000|-50000000|2018-03-31
+B|2018|Publishing and Advertising Business|361000000|4000000|2018-03-31
+B|2019|Personal computer and Game Business|25230000000|1326000000|2019-03-31
+B|2019|Cosmetic and Accessory Business|4639000000|-53000000|2019-03-31
+B|2019|Publishing and Advertising Business|431000000|29000000|2019-03-31
+B|2020|Personal computer and Game Business|24306000000|1823000000|2020-03-31
+B|2020|Cosmetic and Accessory Business|7483000000|43000000|2020-03-31
+B|2020|Publishing and Advertising Business|424000000|76000000|2020-03-31
+B|2021|Personal computer and Game Business|26036000000|2202000000|2021-03-31
+B|2021|Cosmetic and Accessory Business|13328000000|96000000|2021-03-31
+B|2021|Publishing and Advertising Business|305000000|35000000|2021-03-31
+B|2022|Personal computer and Game Business|26829000000|2224000000|2022-03-31
+B|2022|Cosmetic and Accessory Business|16788000000|47000000|2022-03-31
+B|2022|Publishing and Advertising Business|338000000|54000000|2022-03-31
+B|2023|Personal computer and Game Business|30471000000|1627000000|2023-03-31
+B|2023|Cosmetic and Accessory Business|7789000000|-44000000|2023-03-31
+B|2023|Publishing and Advertising Business|345000000|58000000|2023-03-31
+B|2024|Personal computer and Game Business|31718000000|1936000000|2024-03-31
+B|2024|Cosmetic and Accessory Business|10724000000|-43000000|2024-03-31
+B|2024|Publishing and Advertising Business|377000000|61000000|2024-03-31
+B|2025|Personal computer and Game Business|34565000000|2434000000|2025-03-31
+B|2025|Cosmetic and Accessory Business|12302000000|0|2025-03-31
+B|2025|Publishing and Advertising Business|420000000|63000000|2025-03-31
+B|2026|Personal computer and Game Business|37384000000|3253000000|2026-03-31
+B|2026|Cosmetic and Accessory Business|10263000000|-36000000|2026-03-31
+B|2026|Publishing and Advertising Business|362000000|39000000|2026-03-31

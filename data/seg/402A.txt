@@ -1,0 +1,7 @@
+#|402A|株式会社アクセルスペースホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 3 FYs
+B|2024|AxelLinerBusinessReportableSegmentsMember|1719164000|-1233831000|2024-05-31
+B|2024|AxelGloberBusinessReportableSegmentsMember|391511000|-614153000|2024-05-31
+B|2025|AxelLinerBusinessReportableSegmentsMember|1326339000|-208598000|2025-05-31
+B|2025|AxelGloberBusinessReportableSegmentsMember|260496000|-701058000|2025-05-31
+B|2026|AxelLinerBusinessReportableSegmentsMember|1522238000|-277974000|2026-05-31
+B|2026|AxelGloberBusinessReportableSegmentsMember|986124000|-1595223000|2026-05-31

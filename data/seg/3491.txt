@@ -1,0 +1,16 @@
+#|3491|株式会社ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ|IFRS|JPY|updated 2026-12-26 · latest FYE 2025-10-31 · 5 FYs
+B|2021|RENOSY Marketplace|73095000000|2879000000|2021-10-31
+B|2021|ITANDI|1165000000|1000000|2021-10-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|607000000|-82000000|2021-10-31
+B|2022|RENOSY Marketplace|110843000000|4947000000|2022-10-31
+B|2022|ITANDI|2032000000|281000000|2022-10-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|693000000|-223000000|2022-10-31
+B|2023|RENOSY Marketplace|143009000000|6564000000|2023-10-31
+B|2023|ITANDI|3188000000|702000000|2023-10-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|449000000|-84000000|2023-10-31
+B|2024|RENOSY Marketplace|184784000000|8885000000|2024-10-31
+B|2024|ITANDI|4489000000|1316000000|2024-10-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|609000000|26000000|2024-10-31
+B|2025|RENOSY Marketplace|241331000000|12714000000|2025-10-31
+B|2025|ITANDI|6538000000|1367000000|2025-10-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1077000000|126000000|2025-10-31

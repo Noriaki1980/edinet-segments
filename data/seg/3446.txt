@@ -1,0 +1,16 @@
+#|3446|株式会社ジェイテックコーポレーション|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 5 FYs
+B|2022|Optical Business|779892000|245422000|2022-06-30
+B|2022|Development of Automatic System for Life-Science Devices|262552000|5795000|2022-06-30
+B|2022|Other|108537000|-60973000|2022-06-30
+B|2023|Optical Business|1195387000|501175000|2023-06-30
+B|2023|Development of Automatic System for Life-Science Devices|324885000|1533000|2023-06-30
+B|2023|Other|388102000|86696000|2023-06-30
+B|2024|Optical Business|1240241000|595237000|2024-06-30
+B|2024|Development of Automatic System for Life-Science Devices|322153000|-25659000|2024-06-30
+B|2024|Other|447945000|51567000|2024-06-30
+B|2025|Optical Business|1234131000|526759000|2025-06-30
+B|2025|Development of Automatic System for Life-Science Devices|220642000|-52055000|2025-06-30
+B|2025|Other|470818000|41111000|2025-06-30
+B|2026|Optical Business|1426661000|641733000|2026-06-30
+B|2026|Development of Automatic System for Life-Science Devices|284392000|-36679000|2026-06-30
+B|2026|Other|244882000|-68467000|2026-06-30

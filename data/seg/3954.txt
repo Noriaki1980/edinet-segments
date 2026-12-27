@@ -1,0 +1,46 @@
+#|3954|昭和パックス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Heavy Duty Packaging|13451190000|1271856000|2018-03-31
+B|2018|Plastic Film Product|3657507000|207739000|2018-03-31
+B|2018|Container|1708597000|20017000|2018-03-31
+B|2018|Real Estate and Renting|263185000|153239000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1690565000|125449000|2018-03-31
+B|2019|Heavy Duty Packaging|13679000000|1353015000|2019-03-31
+B|2019|Plastic Film Product|3941173000|224428000|2019-03-31
+B|2019|Container|2048750000|26440000|2019-03-31
+B|2019|Real Estate and Renting|263076000|154309000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1887119000|121616000|2019-03-31
+B|2020|Heavy Duty Packaging|13451257000|1222655000|2020-03-31
+B|2020|Plastic Film Product|3862276000|239152000|2020-03-31
+B|2020|Container|1887381000|5787000|2020-03-31
+B|2020|Real Estate and Renting|258135000|141451000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1975817000|127345000|2020-03-31
+B|2021|Heavy Duty Packaging|12396943000|982376000|2021-03-31
+B|2021|Plastic Film Product|3590839000|293925000|2021-03-31
+B|2021|Container|1797576000|-13189000|2021-03-31
+B|2021|Real Estate and Renting|260676000|159821000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1892413000|114976000|2021-03-31
+B|2022|Heavy Duty Packaging|13266423000|1215151000|2022-03-31
+B|2022|Plastic Film Product|3917940000|260974000|2022-03-31
+B|2022|Container|1925131000|29535000|2022-03-31
+B|2022|Real Estate and Renting|256341000|160462000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2232740000|165414000|2022-03-31
+B|2023|Heavy Duty Packaging|13512254000|1071384000|2023-03-31
+B|2023|Plastic Film Product|4326658000|92341000|2023-03-31
+B|2023|Container|2035180000|15128000|2023-03-31
+B|2023|Real Estate and Renting|244750000|149721000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2158301000|187588000|2023-03-31
+B|2024|Heavy Duty Packaging|13824301000|1068125000|2024-03-31
+B|2024|Plastic Film Product|4105785000|178138000|2024-03-31
+B|2024|Container|2077467000|18309000|2024-03-31
+B|2024|Real Estate and Renting|222546000|126583000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1421564000|52922000|2024-03-31
+B|2025|Heavy Duty Packaging|15294702000|1345553000|2025-03-31
+B|2025|Plastic Film Product|4278367000|172766000|2025-03-31
+B|2025|Container|1884641000|42066000|2025-03-31
+B|2025|Real Estate and Renting|227170000|116239000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1631776000|141986000|2025-03-31
+B|2026|Heavy Duty Packaging|15431260000|1227987000|2026-03-31
+B|2026|Plastic Film Product|4380310000|405681000|2026-03-31
+B|2026|Container|1783551000|43361000|2026-03-31
+B|2026|Real Estate and Renting|249585000|145692000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1719177000|235330000|2026-03-31

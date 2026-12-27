@@ -1,0 +1,20 @@
+#|4376|株式会社くふうカンパニーホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 5 FYs
+B|2022|Everyday life business|4379265000|1278846000|2022-09-30
+B|2022|Life event business|13643687000|1048914000|2022-09-30
+B|2022|investment|560126000|181637000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|41883000|-124282000|2022-09-30
+B|2022|Adjustments|105000|-826989000|2022-09-30
+B|2023|Life event business|13148000000|986000000|2023-09-30
+B|2023|Everyday life business|4313000000|955000000|2023-09-30
+B|2023|investment|2962000000|1112000000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|61000000|-143000000|2023-09-30
+B|2023|Adjustments|0|-1027000000|2023-09-30
+B|2024|Life event business|9147000000|669000000|2024-09-30
+B|2024|investment|3634000000|525000000|2024-09-30
+B|2024|Everyday life business|2762000000|603000000|2024-09-30
+B|2025|Life event business|8516000000|786000000|2025-09-30
+B|2025|investment|2905000000|422000000|2025-09-30
+B|2025|Everyday life business|2687000000|740000000|2025-09-30
+B|2026|Everyday life business|2749000000|996000000|2026-09-30
+B|2026|Life event business|8645000000|700000000|2026-09-30
+B|2026|investment|4750000000|341000000|2026-09-30

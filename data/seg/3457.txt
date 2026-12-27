@@ -1,0 +1,62 @@
+#|3457|株式会社And Doホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Franchise business|2413286000|1481039000|2018-06-30
+B|2018|House-Leaseback Bussiness|5719006000|769948000|2018-06-30
+B|2018|Real Estate Finance Business|529047000|142706000|2018-06-30
+B|2018|Real estate business|8909380000|827993000|2018-06-30
+B|2018|Real estate brokerage|1856986000|478084000|2018-06-30
+B|2018|Renovation Business|3090024000|289912000|2018-06-30
+B|2019|House-leaseback bussiness|13989206000|2074968000|2019-06-30
+B|2019|Franchise business|2762295000|1677838000|2019-06-30
+B|2019|Finance business|757125000|16910000|2019-06-30
+B|2019|Real estate business|9040040000|778855000|2019-06-30
+B|2019|Real estate brokerage|1867284000|491663000|2019-06-30
+B|2019|Renovation business|3099344000|309963000|2019-06-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30811000|-27281000|2019-06-30
+B|2020|House-leaseback bussiness|15201382000|1968050000|2020-06-30
+B|2020|Franchise business|2877130000|1801224000|2020-06-30
+B|2020|Finance business|980040000|29739000|2020-06-30
+B|2020|Real estate business|7099411000|336591000|2020-06-30
+B|2020|Real estate brokerage|2002769000|574902000|2020-06-30
+B|2020|Renovation business|2631343000|115668000|2020-06-30
+B|2020|Koyama construction group|2072757000|104197000|2020-06-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13783000|-10520000|2020-06-30
+B|2021|Franchise business|3236680000|2226135000|2021-06-30
+B|2021|House-leaseback bussiness|13323385000|1653406000|2021-06-30
+B|2021|Finance business|1084981000|76118000|2021-06-30
+B|2021|Real estate business|14624969000|1082008000|2021-06-30
+B|2021|Real estate brokerage|1914151000|596469000|2021-06-30
+B|2021|Renovation business|2715337000|171552000|2021-06-30
+B|2021|Koyama construction group|2127449000|127805000|2021-06-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10752000|-5297000|2021-06-30
+B|2022|Franchise business|3304594000|2301700000|2022-06-30
+B|2022|House-leaseback bussiness|14455309000|1717929000|2022-06-30
+B|2022|Finance business|750104000|137829000|2022-06-30
+B|2022|Real estate business|18431520000|1691475000|2022-06-30
+B|2022|Real estate brokerage|1790399000|730524000|2022-06-30
+B|2022|Renovation business|2658166000|195785000|2022-06-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5371000|-11407000|2022-06-30
+B|2023|Franchise business|3137000000|2054000000|2023-06-30
+B|2023|House-leaseback bussiness|22226000000|3250000000|2023-06-30
+B|2023|Finance business|513000000|116000000|2023-06-30
+B|2023|Real estate business|19869000000|1782000000|2023-06-30
+B|2023|Real estate brokerage|1273000000|546000000|2023-06-30
+B|2023|Renovation business|2529000000|218000000|2023-06-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2000000|-10000000|2023-06-30
+B|2024|Franchise business|3148000000|2011000000|2024-06-30
+B|2024|House-leaseback bussiness|26005000000|3208000000|2024-06-30
+B|2024|Finance business|467000000|105000000|2024-06-30
+B|2024|Real estate business|34416000000|2386000000|2024-06-30
+B|2024|Real estate brokerage|1099000000|578000000|2024-06-30
+B|2024|Renovation business|2440000000|234000000|2024-06-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000000|-9000000|2024-06-30
+B|2025|Franchise business|3121000000|1920000000|2025-06-30
+B|2025|House-leaseback bussiness|19400000000|2264000000|2025-06-30
+B|2025|Finance business|558000000|179000000|2025-06-30
+B|2025|Real estate business|38396000000|2031000000|2025-06-30
+B|2025|Real estate brokerage|1057000000|511000000|2025-06-30
+B|2025|Renovation business|2200000000|257000000|2025-06-30
+B|2026|Franchise business|3234000000|1928000000|2026-06-30
+B|2026|House-leaseback bussiness|9521000000|889000000|2026-06-30
+B|2026|Finance business|630000000|262000000|2026-06-30
+B|2026|Real estate business|35219000000|1713000000|2026-06-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1011000000|5000000|2026-06-30

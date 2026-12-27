@@ -1,0 +1,35 @@
+#|4345|株式会社シーティーエス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|System|3280733000|764290000|2018-03-31
+B|2018|Measurement|3459017000|547448000|2018-03-31
+B|2018|Housing equipment|1145632000|160238000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|692851000|36187000|2018-03-31
+B|2019|System|3563000000|900000000|2019-03-31
+B|2019|Measurement|3320000000|500000000|2019-03-31
+B|2019|Housing equipment|1108000000|170000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|620000000|18000000|2019-03-31
+B|2020|System|4142000000|1064000000|2020-03-31
+B|2020|Measurement|3382000000|550000000|2020-03-31
+B|2020|Housing equipment|1097000000|184000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|550000000|52000000|2020-03-31
+B|2021|System|4798000000|1374000000|2021-03-31
+B|2021|Measurement|3422000000|617000000|2021-03-31
+B|2021|Housing equipment|1144000000|186000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|602000000|50000000|2021-03-31
+B|2022|Digital data service|5328000000|1614000000|2022-03-31
+B|2022|Surveying measurement system|3594000000|720000000|2022-03-31
+B|2022|Smart House|1144000000|230000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|474000000|62000000|2022-03-31
+B|2023|Digital data service|5689000000|1732000000|2023-03-31
+B|2023|Surveying measurement system|3642000000|678000000|2023-03-31
+B|2023|Smart House|1078000000|219000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|387000000|61000000|2023-03-31
+B|2024|Digital data service|6348000000|1954000000|2024-03-31
+B|2024|Surveying measurement system|3266000000|586000000|2024-03-31
+B|2024|Smart House|1065000000|245000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|410000000|77000000|2024-03-31
+B|2025|Digital data service|6896000000|2144000000|2025-03-31
+B|2025|Surveying measurement system|3506000000|655000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1419000000|276000000|2025-03-31
+B|2026|Digital data service|7510000000|2403000000|2026-03-31
+B|2026|Surveying measurement system|3870000000|751000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1367000000|214000000|2026-03-31

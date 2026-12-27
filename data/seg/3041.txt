@@ -1,0 +1,37 @@
+#|3041|株式会社ビューティカダンホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Memorial flowers and floral decorating, Reportable segments[member]|3366565000|600704000|2018-06-30
+B|2018|Floral wholesale, Reportable segments[member]|1414685000|24246000|2018-06-30
+B|2018|Bridal flowers and floral decorating, Reportable segments[member]|408733000|15769000|2018-06-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|430493000|-18631000|2018-06-30
+B|2019|Memorial flowers and floral decorating, Reportable segments[member]|3369857000|478373000|2019-06-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|459728000|-23664000|2019-06-30
+B|2019|Floral wholesale, Reportable segments[member]|1649424000|19627000|2019-06-30
+B|2019|Bridal flowers and floral decorating, Reportable segments[member]|395855000|-2051000|2019-06-30
+B|2020|Memorial flowers and floral decorating, Reportable segments[member]|3035625000|250551000|2020-06-30
+B|2020|Bridal flowers and floral decorating, Reportable segments[member]|334160000|-26966000|2020-06-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|451836000|-15741000|2020-06-30
+B|2020|Floral wholesale, Reportable segments[member]|1522460000|18180000|2020-06-30
+B|2021|Memorial flowers and floral decorating, Reportable segments[member]|3060606000|243283000|2021-06-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|451519000|-8072000|2021-06-30
+B|2021|Floral wholesale, Reportable segments[member]|1593539000|30573000|2021-06-30
+B|2021|Bridal flowers and floral decorating, Reportable segments[member]|242850000|-62871000|2021-06-30
+B|2022|Memorial flowers and floral decorating|3245908000|322723000|2022-06-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|453102000|14806000|2022-06-30
+B|2022|Floral wholesale|1828704000|15951000|2022-06-30
+B|2022|Bridal flowers and floral decorating|330136000|-6468000|2022-06-30
+B|2023|Memorial flowers and floral decorating|3464493000|321987000|2023-06-30
+B|2023|Floral wholesale|2064434000|31954000|2023-06-30
+B|2023|Bridal flowers and floral decorating|374686000|18546000|2023-06-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|509449000|18448000|2023-06-30
+B|2024|Memorial flowers and floral decorating|3864156000|332613000|2024-06-30
+B|2024|Floral wholesale|2239843000|32842000|2024-06-30
+B|2024|Bridal flowers and floral decorating|353380000|-2629000|2024-06-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|525522000|-2795000|2024-06-30
+B|2025|Memorial flowers and floral decorating|4077478000|218368000|2025-06-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|634373000|-29949000|2025-06-30
+B|2025|Floral wholesale|2554872000|58414000|2025-06-30
+B|2025|Bridal flowers and floral decorating|335890000|-21407000|2025-06-30
+B|2026|Memorial flowers and floral decorating|4015577000|98498000|2026-06-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|452317000|-53585000|2026-06-30
+B|2026|Floral wholesale, Reportable segments[member]|2516924000|-213000|2026-06-30
+B|2026|Bridal flowers and floral decorating|317787000|6397000|2026-06-30

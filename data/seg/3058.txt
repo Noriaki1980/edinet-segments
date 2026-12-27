@@ -1,0 +1,13 @@
+#|3058|株式会社三洋堂ホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Individual customer business|21894005000|374239000|2017-03-31
+B|2017|Service sales business|227624000|168625000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2597000|1855000|2017-03-31
+B|2018|Individual customer business|21067393000|309752000|2018-03-31
+B|2018|Service sales business|258351000|194405000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2085000|1332000|2018-03-31
+B|2019|Individual customer business|20137785000|98537000|2019-03-31
+B|2019|Service sales business|259952000|186027000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2320000|1457000|2019-03-31
+B|2020|Individual customer business|19664024000|199772000|2020-03-31
+B|2020|Service sales business|298085000|208475000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3084000|1091000|2020-03-31

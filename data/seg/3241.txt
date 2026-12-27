@@ -1,0 +1,55 @@
+#|3241|株式会社ウィル|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Sale on brokerage fee business|886000000|298000000|2017-12-31
+B|2017|Sale on construction work business|1465000000|303000000|2017-12-31
+B|2017|Sale on development business|2491000000|196000000|2017-12-31
+B|2017|Sale on consignment business|46000000|28000000|2017-12-31
+B|2017|Sale on businesses derived from real-estate deal|158000000|79000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|174000000|48000000|2017-12-31
+B|2018|Sale on brokerage fee business|942000000|271000000|2018-12-31
+B|2018|Sale on construction work business|1524000000|317000000|2018-12-31
+B|2018|Sale on development business|3244000000|164000000|2018-12-31
+B|2018|Sale on consignment business|42000000|54000000|2018-12-31
+B|2018|Sale on businesses derived from real-estate deal|146000000|71000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|152000000|19000000|2018-12-31
+B|2019|Sale on brokerage fee business|1257000000|429000000|2019-12-31
+B|2019|Rental|135000000|5000000|2019-12-31
+B|2019|Sale on construction work business|1786000000|386000000|2019-12-31
+B|2019|Sale on development business|2773000000|162000000|2019-12-31
+B|2019|Sale on businesses derived from real-estate deal|143000000|84000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|164000000|26000000|2019-12-31
+B|2020|Sale on brokerage fee business|1373000000|444000000|2020-12-31
+B|2020|Rental|171000000|17000000|2020-12-31
+B|2020|Sale on construction work business|1484000000|256000000|2020-12-31
+B|2020|Sale on development business|4643000000|321000000|2020-12-31
+B|2020|Sale on businesses derived from real-estate deal|160000000|97000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|124000000|-11000000|2020-12-31
+B|2021|Sale on brokerage fee business|1730000000|538000000|2021-12-31
+B|2021|Rental|158000000|-52000000|2021-12-31
+B|2021|Sale on construction work business|1600000000|311000000|2021-12-31
+B|2021|Sale on development business|4848000000|493000000|2021-12-31
+B|2021|Sale on businesses derived from real-estate deal|161000000|89000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|182000000|15000000|2021-12-31
+B|2022|Sale on brokerage fee business|2022000000|595000000|2022-12-31
+B|2022|Rental|231000000|5000000|2022-12-31
+B|2022|Sale on construction work business|1812000000|342000000|2022-12-31
+B|2022|Sale on development business|5018000000|349000000|2022-12-31
+B|2022|Sale on businesses derived from real-estate deal|167000000|80000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|216000000|57000000|2022-12-31
+B|2023|Sale on brokerage fee business|2444000000|674000000|2023-12-31
+B|2023|Sale on construction work business|2072000000|377000000|2023-12-31
+B|2023|Sale on development business|6355000000|334000000|2023-12-31
+B|2023|Rental|250000000|7000000|2023-12-31
+B|2023|Sale on businesses derived from real-estate deal|171000000|80000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|258000000|78000000|2023-12-31
+B|2024|Sale on brokerage fee business|3059000000|878000000|2024-12-31
+B|2024|Rental|227000000|-26000000|2024-12-31
+B|2024|Sale on construction work business|2136000000|423000000|2024-12-31
+B|2024|Sale on development business|7307000000|397000000|2024-12-31
+B|2024|Sale on businesses derived from real-estate deal|194000000|88000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|288000000|105000000|2024-12-31
+B|2025|Sale on brokerage fee business|3664000000|1212000000|2025-12-31
+B|2025|Rental|233000000|-22000000|2025-12-31
+B|2025|Sale on construction work business|2372000000|465000000|2025-12-31
+B|2025|Sale on development business|8089000000|261000000|2025-12-31
+B|2025|Sale on businesses derived from real-estate deal|270000000|142000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|250000000|73000000|2025-12-31

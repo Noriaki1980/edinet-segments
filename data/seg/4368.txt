@@ -1,0 +1,19 @@
+#|4368|扶桑化学工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Life Science Business Unit|24318883000|3382197000|2018-03-31
+B|2018|Electronic Materials and Functional Chemicals Business Unit|15902736000|8280033000|2018-03-31
+B|2019|Life Science Business Unit|25205107000|3513555000|2019-03-31
+B|2019|Electronic Materials and Functional Chemicals Business Unit|16869613000|6963406000|2019-03-31
+B|2020|Life Science Business Unit|24120684000|4328711000|2020-03-31
+B|2020|Electronic Materials and Functional Chemicals Business Unit|17190005000|5748979000|2020-03-31
+B|2021|Life Science Business Unit|23418822000|3312263000|2021-03-31
+B|2021|Electronic Materials and Functional Chemicals Business Unit|18790558000|7645207000|2021-03-31
+B|2022|Life Science Business Unit|31430947000|4940194000|2022-03-31
+B|2022|Electronic Materials and Functional Chemicals Business Unit|24329534000|11612139000|2022-03-31
+B|2023|Life Science Business Unit|37803853000|7403811000|2023-03-31
+B|2023|Electronic Materials and Functional Chemicals Business Unit|30655539000|13394529000|2023-03-31
+B|2024|Life Science Business Unit|34142983000|5637071000|2024-03-31
+B|2024|Electronic Materials and Functional Chemicals Business Unit|24827289000|7533188000|2024-03-31
+B|2025|Life Science Business Unit|36287718000|5289489000|2025-03-31
+B|2025|Electronic Materials and Functional Chemicals Business Unit|33213808000|13171128000|2025-03-31
+B|2026|Life Science Business Unit|35411140000|5308248000|2026-03-31
+B|2026|Electronic Materials Business Unit|41514883000|15926679000|2026-03-31

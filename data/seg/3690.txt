@@ -1,0 +1,19 @@
+#|3690|株式会社イルグルム|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Marketing platform, Reportable segments [member]|1530402000|-120894000|2018-09-30
+B|2018|Commercial distribution platform, Reportable segments [member]|274483000|22433000|2018-09-30
+B|2019|Marketing platform|1951112000|46051000|2019-09-30
+B|2019|Commercial distribution platform|253269000|38885000|2019-09-30
+B|2020|Marketing platform|2317866000|198548000|2020-09-30
+B|2020|Commercial distribution platform|300766000|78403000|2020-09-30
+B|2021|Marketing platform|2599254000|246649000|2021-09-30
+B|2021|Commercial distribution platform|358417000|118807000|2021-09-30
+B|2022|Marketing platform|2923972000|279530000|2022-09-30
+B|2022|Commercial distribution platform|410170000|108124000|2022-09-30
+B|2023|Marketing platform|2923339000|255736000|2023-09-30
+B|2023|Commercial distribution platform|702937000|66629000|2023-09-30
+B|2024|Marketing DX support business|2857651000|150969000|2024-09-30
+B|2024|Commerce Support business|778481000|7482000|2024-09-30
+B|2025|Marketing DX support business|2918792000|272683000|2025-09-30
+B|2025|Commerce Support business|2015940000|6209000|2025-09-30
+B|2026|Marketing AI business|3037082000|218699000|2026-09-30
+B|2026|Commerce AI business|2862699000|134219000|2026-09-30

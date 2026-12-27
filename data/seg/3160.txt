@@ -1,0 +1,37 @@
+#|3160|株式会社大光|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Wholesale|40444430000|365083000|2018-05-31
+B|2018|Retail|18484445000|1434781000|2018-05-31
+B|2018|Seafood wholesale|1618686000|65385000|2018-05-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16606000|2477000|2018-05-31
+B|2019|Wholesale|41518865000|128877000|2019-05-31
+B|2019|Retail|19304917000|1408462000|2019-05-31
+B|2019|Seafood wholesale|2071702000|51837000|2019-05-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16423000|3652000|2019-05-31
+B|2020|Wholesale|38025353000|-509514000|2020-05-31
+B|2020|Retail|20745133000|1834951000|2020-05-31
+B|2020|Seafood wholesale|1872795000|12947000|2020-05-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16221000|4941000|2020-05-31
+B|2021|Wholesale|31749695000|-565699000|2021-05-31
+B|2021|Retail|20565315000|1726198000|2021-05-31
+B|2021|Seafood wholesale|1802814000|19181000|2021-05-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15655000|5483000|2021-05-31
+B|2022|Wholesale|33038147000|-442845000|2022-05-31
+B|2022|Retail|19960578000|1376050000|2022-05-31
+B|2022|Seafood wholesale|2678690000|154662000|2022-05-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15197000|5468000|2022-05-31
+B|2023|Wholesale|40104441000|165714000|2023-05-31
+B|2023|Retail|21596678000|1651255000|2023-05-31
+B|2023|Seafood wholesale|3107965000|105879000|2023-05-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16432000|7787000|2023-05-31
+B|2024|Wholesale|45611112000|593926000|2024-05-31
+B|2024|Retail|23112616000|1870518000|2024-05-31
+B|2024|Seafood wholesale|1766040000|-316996000|2024-05-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15828000|8195000|2024-05-31
+B|2025|Wholesale|49454356000|668204000|2025-05-31
+B|2025|Retail|23222580000|1280706000|2025-05-31
+B|2025|Seafood wholesale|2187496000|32369000|2025-05-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16097000|9190000|2025-05-31
+B|2026|Wholesale|53217418000|603064000|2026-05-31
+B|2026|Retail|23434348000|970716000|2026-05-31
+B|2026|Seafood wholesale|2881488000|-294475000|2026-05-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16089000|9423000|2026-05-31

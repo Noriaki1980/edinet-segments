@@ -1,0 +1,54 @@
+#|3909|株式会社ショーケース|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Cloud business, Reportable segment [member]|1343773000|757222000|2018-12-31
+B|2018|Content business, Reportable segment [member]|307614000|-64558000|2018-12-31
+B|2018|Investment business, Reportable segment [member]|351186000|238004000|2018-12-31
+B|2019|Marketing SaaS, Reportable segment [member]|1041237000|709537000|2019-12-31
+B|2019|AdMediaService, Reportable segment [member]|377033000|118009000|2019-12-31
+B|2019|Human resources business, Reportable segment [member]|31607000|-4024000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|58833000|31762000|2019-12-31
+B|2020|Marketing SaaS, Reportable segment [member]|881105000|592560000|2020-12-31
+B|2020|AdMediaService, Reportable segment [member]|434913000|65109000|2020-12-31
+B|2020|Cloud Integration, Reportable segment [member]|119103000|-1314000|2020-12-31
+B|2020|Investment business, Reportable segment [member]|93761000|19032000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1185000|7659000|2020-12-31
+B|2021|SaaS, Reportable segment [member]|940648000|600346000|2021-12-31
+B|2021|AdMediaService|455520000|68668000|2021-12-31
+B|2021|Cloud Integration|177836000|53875000|2021-12-31
+B|2021|Investment business|19942000|-9226000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|493000|19093000|2021-12-31
+B|2022|SaaS|970243000|291352000|2022-12-31
+B|2022|AdMediaService|437016000|69441000|2022-12-31
+B|2022|Cloud Integration|198337000|50887000|2022-12-31
+B|2022|Investment business|73282000|-19295000|2022-12-31
+B|2022|Reuse mobile related business|1979009000||2022-12-31
+B|2022|Mobile network agency business, Reportable segment [member]|964293000||2022-12-31
+B|2022|Other business|8580000||2022-12-31
+B|2022|Telecommunications|2951883000|-193115000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|880000|9330000|2022-12-31
+B|2023|DXcloud|1251303000|494072000|2023-12-31
+B|2023|AdMediaService|337831000|66207000|2023-12-31
+B|2023|Investment business|13053000|-43241000|2023-12-31
+B|2023|Reuse mobile related business|3737284000||2023-12-31
+B|2023|Mobile network agency business|329700000||2023-12-31
+B|2023|Other business|13774000||2023-12-31
+B|2023|Telecommunications|4080760000|-244624000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|720000|51120000|2023-12-31
+B|2024|DXcloud|1154944000|343635000|2024-12-31
+B|2024|Telecommunications|4718874000|-116963000|2024-12-31
+B|2024|AdMediaService|308052000|60064000|2024-12-31
+B|2024|Investment business|29550000|-16777000|2024-12-31
+B|2024|Reuse mobile related business|4664515000||2024-12-31
+B|2024|Other business|54358000||2024-12-31
+B|2025|DXcloud|1154944000|343635000|2025-03-31
+B|2025|AdMediaService|308052000|60064000|2025-03-31
+B|2025|Investment business|29550000|-16777000|2025-03-31
+B|2025|Reuse mobile related business|4664515000||2025-03-31
+B|2025|Other business|54358000||2025-03-31
+B|2025|Telecommunications|4718874000|-116963000|2025-03-31
+B|2026|DXcloud|1368345000|533957000|2026-03-31
+B|2026|Telecommunications|1379904000|-10495000|2026-03-31
+B|2026|AdMediaService|303811000|61710000|2026-03-31
+B|2026|Investment business|179537000|74904000|2026-03-31
+B|2026|Reuse mobile related business|1358553000||2026-03-31
+B|2026|Other business|21350000||2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|29742000|14432000|2026-03-31

@@ -1,0 +1,25 @@
+#|2984|ヤマイチエステート株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Real estate development and leasing, Reportable segment [member]|2483073000|734433000|2021-03-31
+B|2021|Real estate development and sales, Reportable segment [member]|5673906000|1135683000|2021-03-31
+B|2021|Condominiums, Reportable segment [member]|6606362000|481138000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|261216000|72107000|2021-03-31
+B|2022|Real estate development and leasing, Reportable segment [member]|2412308000|804894000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|269761000|83714000|2022-03-31
+B|2022|Real estate development and sales, Reportable segment [member]|5982440000|1888029000|2022-03-31
+B|2022|Condominiums, Reportable segment [member]|10513232000|684621000|2022-03-31
+B|2023|Real estate development and leasing|2466090000|824055000|2023-03-31
+B|2023|Real estate development and sales|5609457000|1318252000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|268038000|66252000|2023-03-31
+B|2023|Condominiums|10282740000|1089991000|2023-03-31
+B|2024|Real estate development and leasing|2885740000|800750000|2024-03-31
+B|2024|Real estate development and sales|5799727000|1205123000|2024-03-31
+B|2024|Condominiums|11107553000|1172481000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|290599000|92761000|2024-03-31
+B|2025|Real estate development and leasing|3151602000|980264000|2025-03-31
+B|2025|Real estate development and sales|5508009000|584466000|2025-03-31
+B|2025|Condominiums|11963311000|1194040000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|286763000|54580000|2025-03-31
+B|2026|Real estate development and leasing|3273561000|1037823000|2026-03-31
+B|2026|Real estate development and sales|8288941000|2115440000|2026-03-31
+B|2026|Condominiums|5770527000|93388000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|305499000|60015000|2026-03-31

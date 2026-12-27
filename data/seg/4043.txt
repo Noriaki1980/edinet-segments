@@ -1,0 +1,51 @@
+#|4043|株式会社トクヤマ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Chemicals|92512000000|16175000000|2018-03-31
+B|2018|Specialty Products|47640000000|11003000000|2018-03-31
+B|2018|Cement|87058000000|4568000000|2018-03-31
+B|2018|Life and Amenity|49586000000|3728000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31263000000|6214000000|2018-03-31
+B|2019|Chemicals|97471000000|16850000000|2019-03-31
+B|2019|Specialty Products|47193000000|9934000000|2019-03-31
+B|2019|Cement|91491000000|3204000000|2019-03-31
+B|2019|Life and Amenity|52338000000|3238000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36165000000|4335000000|2019-03-31
+B|2020|Chemicals, Reportable segment [member]|92755000000|15366000000|2020-03-31
+B|2020|Specialty Products, Reportable segment [member]|43726000000|7058000000|2020-03-31
+B|2020|Cement, Reportable segment [member]|86616000000|3835000000|2020-03-31
+B|2020|Life and Amenity, Reportable segment [member]|54347000000|2885000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38651000000|6935000000|2020-03-31
+B|2021|Chemicals, Reportable segment [member]|84590000000|14118000000|2021-03-31
+B|2021|Specialty Products, Reportable segment [member]|45693000000|6572000000|2021-03-31
+B|2021|Cement, Reportable segment [member]|90236000000|4580000000|2021-03-31
+B|2021|Life and Amenity, Reportable segment [member]|44206000000|3107000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37679000000|5623000000|2021-03-31
+B|2022|Chemicals, Reportable segment [member]|101093000000|14225000000|2022-03-31
+B|2022|Cement, Reportable segment [member]|49679000000|-1912000000|2022-03-31
+B|2022|Electronic Materials, Reportable segment [member]|74332000000|7232000000|2022-03-31
+B|2022|Life Science, Reportable segment [member]|33439000000|6036000000|2022-03-31
+B|2022|Eco Business, Reportable segment [member]|9935000000|-468000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25349000000|3851000000|2022-03-31
+B|2023|Chemicals, Reportable segment [member]|115866000000|6887000000|2023-03-31
+B|2023|Cement, Reportable segment [member]|57785000000|-3718000000|2023-03-31
+B|2023|Electronic Materials, Reportable segment [member]|90876000000|7011000000|2023-03-31
+B|2023|Life Science, Reportable segment [member]|37543000000|7377000000|2023-03-31
+B|2023|Eco Business, Reportable segment [member]|13597000000|46000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36121000000|2036000000|2023-03-31
+B|2024|Chemicals|115401000000|11530000000|2024-03-31
+B|2024|Cement|66308000000|6710000000|2024-03-31
+B|2024|Life Science|41404000000|8476000000|2024-03-31
+B|2024|Eco Business|7024000000|-102000000|2024-03-31
+B|2024|Electronic and Advanced Materials|77316000000|3341000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34534000000|1476000000|2024-03-31
+B|2025|Chemicals|114925000000|10832000000|2025-03-31
+B|2025|Cement|64312000000|7453000000|2025-03-31
+B|2025|Electronic and Advanced Materials|86218000000|9583000000|2025-03-31
+B|2025|Life Science|41933000000|7816000000|2025-03-31
+B|2025|Eco Business|4935000000|52000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30748000000|2163000000|2025-03-31
+B|2026|Chemicals|106124000000|9701000000|2026-03-31
+B|2026|Cement|66120000000|9536000000|2026-03-31
+B|2026|Electronic and Advanced Materials|90892000000|15681000000|2026-03-31
+B|2026|Life Science|49370000000|7828000000|2026-03-31
+B|2026|Eco Business, Reportable segment [member]|5943000000|655000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31024000000|2029000000|2026-03-31

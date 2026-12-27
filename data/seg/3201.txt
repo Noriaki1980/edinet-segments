@@ -1,0 +1,45 @@
+#|3201|日本毛織株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Textile and Clothing Materials|35957000000|2017000000|2017-11-30
+B|2017|Industrial Machinery and Materials|20545000000|1657000000|2017-11-30
+B|2017|Human and Future Development|34470000000|5485000000|2017-11-30
+B|2017|Consumer Goods and Services|12523000000|656000000|2017-11-30
+B|2017|Adjustments|0|-1469000000|2017-11-30
+B|2018|Textile and Clothing Materials|35806000000|1882000000|2018-11-30
+B|2018|Industrial Machinery and Materials|22213000000|1562000000|2018-11-30
+B|2018|Human and Future Development|38688000000|5770000000|2018-11-30
+B|2018|Consumer Goods and Services|13830000000|715000000|2018-11-30
+B|2019|Textile and Clothing Materials|34826000000|2506000000|2019-11-30
+B|2019|Industrial Machinery and Materials|25784000000|1820000000|2019-11-30
+B|2019|Human and Future Development|47101000000|6907000000|2019-11-30
+B|2019|Consumer Goods and Services|16568000000|950000000|2019-11-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2120000000|-12000000|2019-11-30
+B|2020|Textile and Clothing Materials|31399000000|2216000000|2020-11-30
+B|2020|Industrial Machinery and Materials|19057000000|1289000000|2020-11-30
+B|2020|Human and Future Development|34468000000|5949000000|2020-11-30
+B|2020|Consumer Goods and Services|16783000000|1168000000|2020-11-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3205000000|-51000000|2020-11-30
+B|2021|Textile and Clothing Materials|29872000000|2749000000|2021-11-30
+B|2021|Industrial Machinery and Materials|20390000000|1235000000|2021-11-30
+B|2021|Human and Future Development|34059000000|6115000000|2021-11-30
+B|2021|Consumer Goods and Services|18685000000|1410000000|2021-11-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3612000000|11000000|2021-11-30
+B|2022|Textile and Clothing Materials|29735000000|3234000000|2022-11-30
+B|2022|Industrial Machinery and Materials, Reportable segment [member]|23853000000|1952000000|2022-11-30
+B|2022|Human and Future Development|34938000000|6151000000|2022-11-30
+B|2022|Consumer Goods and Services|16802000000|953000000|2022-11-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3720000000|23000000|2022-11-30
+B|2023|Textile and Clothing Materials|31359000000|3323000000|2023-11-30
+B|2023|Industrial Machinery and Materials|24713000000|1586000000|2023-11-30
+B|2023|Human and Future Development, Reportable segment [member]|32870000000|7086000000|2023-11-30
+B|2023|Consumer Goods and Services|20799000000|555000000|2023-11-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3755000000|98000000|2023-11-30
+B|2024|Textile and Clothing Materials|31557000000|3455000000|2024-11-30
+B|2024|Industrial Machinery and Materials|30836000000|1972000000|2024-11-30
+B|2024|Human and Future Development|26488000000|6977000000|2024-11-30
+B|2024|Consumer Goods and Services|22527000000|847000000|2024-11-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4028000000|173000000|2024-11-30
+B|2025|Textile and Clothing Materials|30282000000|2645000000|2025-11-30
+B|2025|Industrial Machinery and Materials, Reportable segment [member]|35177000000|2875000000|2025-11-30
+B|2025|Human and Future Development|26679000000|6772000000|2025-11-30
+B|2025|Consumer Goods and Services|23199000000|1051000000|2025-11-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4038000000|300000000|2025-11-30

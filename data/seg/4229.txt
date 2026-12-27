@@ -1,0 +1,28 @@
+#|4229|群栄化学工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Chemicals, Reportable segments [member]|21636000000|2379000000|2018-03-31
+B|2018|Grocery, Reportable segments [member]|4511000000|-84000000|2018-03-31
+B|2018|Real estate utilization, Reportable segments [member]|245000000|164000000|2018-03-31
+B|2019|Chemicals, Reportable segments [member]|22824000000|1813000000|2019-03-31
+B|2019|Grocery, Reportable segments [member]|4565000000|-353000000|2019-03-31
+B|2019|Real estate utilization, Reportable segments [member]|245000000|153000000|2019-03-31
+B|2020|Chemicals, Reportable segments [member]|21981000000|1992000000|2020-03-31
+B|2020|Grocery, Reportable segments [member]|4755000000|-212000000|2020-03-31
+B|2020|Real estate utilization, Reportable segments [member]|246000000|156000000|2020-03-31
+B|2021|Chemicals, Reportable segments [member]|20724000000|2191000000|2021-03-31
+B|2021|Grocery, Reportable segments [member]|4223000000|-138000000|2021-03-31
+B|2021|Real estate utilization, Reportable segments [member]|246000000|164000000|2021-03-31
+B|2022|Chemicals, Reportable segments [member]|24462000000|2326000000|2022-03-31
+B|2022|Grocery, Reportable segments [member]|4697000000|0|2022-03-31
+B|2022|Real estate utilization, Reportable segments [member]|247000000|163000000|2022-03-31
+B|2023|Chemicals|25645000000|1722000000|2023-03-31
+B|2023|Grocery|5499000000|-211000000|2023-03-31
+B|2023|Real estate utilization|246000000|148000000|2023-03-31
+B|2024|Chemicals|24796000000|2563000000|2024-03-31
+B|2024|Grocery|5265000000|9000000|2024-03-31
+B|2024|Real estate utilization|247000000|156000000|2024-03-31
+B|2025|Chemicals|25459000000|2098000000|2025-03-31
+B|2025|Grocery|4840000000|34000000|2025-03-31
+B|2025|Real estate utilization, Reportable segments [member]|245000000|160000000|2025-03-31
+B|2026|Chemicals, Reportable segments [member]|26496000000|2376000000|2026-03-31
+B|2026|Grocery|4564000000|35000000|2026-03-31
+B|2026|Real estate utilization|247000000|155000000|2026-03-31

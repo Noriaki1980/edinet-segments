@@ -1,0 +1,22 @@
+#|3143|オーウイル株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Wholesale business|30072271000|433212000|2018-03-31
+B|2018|Manufacturing business|182734000|2620000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|778841000|3544000|2018-03-31
+B|2019|Wholesale business|30301726000|578394000|2019-03-31
+B|2019|Manufacturing business|263916000|7334000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|809906000|11126000|2019-03-31
+B|2020|Wholesale business|31977958000|663688000|2020-03-31
+B|2020|Manufacturing business|210672000|921000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|496597000|7862000|2020-03-31
+B|2021|Wholesale business|29356824000|629200000|2021-03-31
+B|2021|Manufacturing business|170548000|-91224000|2021-03-31
+B|2022|Wholesale business|28019488000|845291000|2022-03-31
+B|2022|Manufacturing business|293495000|-10822000|2022-03-31
+B|2023|Wholesale business|30878184000|986351000|2023-03-31
+B|2023|Manufacturing business|377331000|-42351000|2023-03-31
+B|2024|Wholesale business|31339172000|954908000|2024-03-31
+B|2024|Manufacturing business|436067000|8857000|2024-03-31
+B|2025|Wholesale business|34503903000|1005592000|2025-03-31
+B|2025|Manufacturing business|4652110000|220645000|2025-03-31
+B|2026|Wholesale business|35306539000|1029376000|2026-03-31
+B|2026|Manufacturing business|6602673000|420721000|2026-03-31

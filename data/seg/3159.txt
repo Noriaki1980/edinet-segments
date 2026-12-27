@@ -1,0 +1,46 @@
+#|3159|丸善ＣＨＩホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Higher Education and Library Solution|60655000000|3123000000|2018-01-31
+B|2018|Retail Store Chain and Online Store Management|75683000000|-326000000|2018-01-31
+B|2018|Library Supplies and Support Business|25155000000|1628000000|2018-01-31
+B|2018|Publishing|4318000000|40000000|2018-01-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12535000000|379000000|2018-01-31
+B|2019|Higher Education and Library Solution|59335000000|3239000000|2019-01-31
+B|2019|Retail Store Chain and Online Store Management|74046000000|33000000|2019-01-31
+B|2019|Library Supplies and Support Business|26486000000|2046000000|2019-01-31
+B|2019|Publishing|4300000000|0|2019-01-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12872000000|623000000|2019-01-31
+B|2020|Higher Education and Library Solution|56345000000|2876000000|2020-01-31
+B|2020|Retail Store Chain and Online Store Management|73788000000|238000000|2020-01-31
+B|2020|Library Supplies and Support Business|27865000000|2189000000|2020-01-31
+B|2020|Publishing|3864000000|18000000|2020-01-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14393000000|913000000|2020-01-31
+B|2021|Higher Education and Library Solution|56487000000|2998000000|2021-01-31
+B|2021|Retail Store Chain and Online Store Management|67004000000|121000000|2021-01-31
+B|2021|Library Supplies and Support Business|30375000000|2669000000|2021-01-31
+B|2021|Publishing|4265000000|285000000|2021-01-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13487000000|601000000|2021-01-31
+B|2022|Higher Education and Library Solution|56519000000|3705000000|2022-01-31
+B|2022|Retail Store Chain and Online Store Management|69824000000|307000000|2022-01-31
+B|2022|Library Supplies and Support Business|31744000000|2517000000|2022-01-31
+B|2022|Publishing|4251000000|248000000|2022-01-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12015000000|321000000|2022-01-31
+B|2023|Higher Education and Library Solution|47976000000|3313000000|2023-01-31
+B|2023|Retail Store Chain and Online Store Management|66310000000|19000000|2023-01-31
+B|2023|Library Supplies and Support Business|33688000000|2427000000|2023-01-31
+B|2023|Publishing|4121000000|265000000|2023-01-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10703000000|204000000|2023-01-31
+B|2024|Higher Education and Library Solution|46477000000|3230000000|2024-01-31
+B|2024|Retail Store Chain and Online Store Management|66243000000|354000000|2024-01-31
+B|2024|Library Supplies and Support Business|35666000000|3075000000|2024-01-31
+B|2024|Publishing|3868000000|114000000|2024-01-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10672000000|128000000|2024-01-31
+B|2025|Higher Education and Library Solution|46819000000|3250000000|2025-01-31
+B|2025|Retail Store Chain and Online Store Management|66085000000|378000000|2025-01-31
+B|2025|Library Supplies and Support Business|37682000000|2923000000|2025-01-31
+B|2025|Publishing|3641000000|-107000000|2025-01-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11328000000|354000000|2025-01-31
+B|2026|Higher Education and Library Solution|49196000000|3491000000|2026-01-31
+B|2026|Retail Store Chain and Online Store Management|81776000000|2051000000|2026-01-31
+B|2026|Library Supplies and Support Business|39272000000|3019000000|2026-01-31
+B|2026|Publishing|3696000000|-105000000|2026-01-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11111000000|634000000|2026-01-31

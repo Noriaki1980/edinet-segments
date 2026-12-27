@@ -1,0 +1,13 @@
+#|4178|株式会社Sharing Innovations|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 6 FYs
+B|2020|Digital transformation business|3385746000|361479000|2020-12-31
+B|2020|Platform business|396259000|47267000|2020-12-31
+B|2021|Digital transformation business|4087566000|523866000|2021-12-31
+B|2021|Platform business|389818000|52770000|2021-12-31
+B|2022|Digital transformation business|4786408000|368311000|2022-12-31
+B|2022|Platform business|402739000|59079000|2022-12-31
+B|2023|Digital transformation business|4642791000|328630000|2023-12-31
+B|2023|Platform business|414825000|57693000|2023-12-31
+B|2024|Digital transformation business|4747508000|493429000|2024-12-31
+B|2024|Platform business|421527000|46215000|2024-12-31
+B|2025|Digital transformation business|4061621000|368796000|2025-12-31
+B|2025|Platform business|396432000|52396000|2025-12-31

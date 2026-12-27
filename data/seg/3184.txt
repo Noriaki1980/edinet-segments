@@ -1,0 +1,19 @@
+#|3184|ＩＣＤＡホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automobile selling related, Reportable segments[member]|25276796000|1001022000|2018-03-31
+B|2018|Automobile recycle, Reportable segments[member]|724575000|142333000|2018-03-31
+B|2019|Automobile selling related, Reportable segments[member]|27413192000|1249629000|2019-03-31
+B|2019|Automobile recycle, Reportable segments[member]|768525000|143675000|2019-03-31
+B|2020|Automobile selling related, Reportable segments[member]|26236489000|1221027000|2020-03-31
+B|2020|Automobile recycle, Reportable segments[member]|829413000|126369000|2020-03-31
+B|2021|Automobile selling related, Reportable segments[member]|25804734000|1496655000|2021-03-31
+B|2021|Automobile recycle, Reportable segments[member]|912596000|185691000|2021-03-31
+B|2022|Automobile selling related, Reportable segments[member]|27365041000|1522606000|2022-03-31
+B|2022|Automobile recycle, Reportable segments[member]|1088273000|259687000|2022-03-31
+B|2023|Automobile selling related, Reportable segments[member]|29109488000|1414311000|2023-03-31
+B|2023|Automobile recycle, Reportable segments[member]|1386827000|180295000|2023-03-31
+B|2024|Automobile selling related|31517880000|1842208000|2024-03-31
+B|2024|Automobile recycle|1584022000|182383000|2024-03-31
+B|2025|Automobile selling related|35930299000|1886547000|2025-03-31
+B|2025|Automobile recycle|2251010000|161873000|2025-03-31
+B|2026|Automobile selling related|37513967000|2017052000|2026-03-31
+B|2026|Automobile recycle|1424711000|169505000|2026-03-31

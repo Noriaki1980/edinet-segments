@@ -1,0 +1,19 @@
+#|2922|株式会社なとり|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Grocery manufacturing and selling business, Reportable segments [member]|45176074000|1100369000|2018-03-31
+B|2018|Real estate rent business, Reportable segments [member]|305689000|196011000|2018-03-31
+B|2019|Grocery manufacturing and selling business, Reportable segments [member]|46057380000|1342364000|2019-03-31
+B|2019|Real estate rent business, Reportable segments [member]|313608000|208121000|2019-03-31
+B|2020|Grocery manufacturing and selling business, Reportable segments [member]|47656312000|1333277000|2020-03-31
+B|2020|Real estate rent business, Reportable segments [member]|317908000|217028000|2020-03-31
+B|2021|Grocery manufacturing and selling business, Reportable segments [member]|48719506000|2031892000|2021-03-31
+B|2021|Real estate rent business, Reportable segments [member]|321502000|221747000|2021-03-31
+B|2022|Grocery manufacturing and selling business|44720344000|2022072000|2022-03-31
+B|2022|Real estate rent business|374569000|250357000|2022-03-31
+B|2023|Grocery manufacturing and selling business|44673160000|344969000|2023-03-31
+B|2023|Real estate rent business, Reportable segments [member]|420651000|277264000|2023-03-31
+B|2024|Grocery manufacturing and selling business|47155524000|1860956000|2024-03-31
+B|2024|Real estate rent business|423102000|264487000|2024-03-31
+B|2025|Grocery manufacturing and selling business, Reportable segments [member]|48463728000|1669648000|2025-03-31
+B|2025|Real estate rent business|428782000|299112000|2025-03-31
+B|2026|Grocery manufacturing and selling business|48154664000|1587156000|2026-03-31
+B|2026|Real estate rent business|430144000|303391000|2026-03-31

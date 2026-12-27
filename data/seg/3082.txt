@@ -1,0 +1,7 @@
+#|3082|株式会社きちりホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 3 FYs
+B|2024|restaurant business|13348561000|653757000|2024-06-30
+B|2024|DX consulting business|398488000|131189000|2024-06-30
+B|2025|restaurant business|14583350000|467434000|2025-06-30
+B|2025|DX consulting business|473177000|114393000|2025-06-30
+B|2026|restaurant business|16102422000|463866000|2026-06-30
+B|2026|DX consulting business|628284000|174932000|2026-06-30

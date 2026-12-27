@@ -1,0 +1,24 @@
+#|3556|リネットジャパングループ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Internet reuse business|4193758000|25230000|2018-09-30
+B|2018|Internet recycle business|342112000|-17161000|2018-09-30
+B|2019|Internet reuse business|3491278000|340869000|2019-09-30
+B|2019|Internet recycle business|595552000|30141000|2019-09-30
+B|2019|Cambodia segment|4482671000|518271000|2019-09-30
+B|2020|Overseas business|1760816000|-129373000|2020-09-30
+B|2020|Home appliance recycling business|1161893000|325325000|2020-09-30
+B|2020|Reuse business|3913475000|544825000|2020-09-30
+B|2021|Re business - Reuse and Recycle|6790946000|1315652000|2021-09-30
+B|2021|Overseas Business - Finance and HR|959212000|-175493000|2021-09-30
+B|2022|Re business - Reuse and Recycle|7352015000|1241086000|2022-09-30
+B|2022|Overseas Business - Finance and HR|1235729000|-68725000|2022-09-30
+B|2023|Re business - Reuse and Recycle|9516843000|1040571000|2023-09-30
+B|2023|Overseas Business - Finance and HR|1538786000|-240191000|2023-09-30
+B|2024|Reuse and Recycle|7817951000|862718000|2024-09-30
+B|2024|Social Care|2818694000|-575234000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1040319000|-671194000|2024-09-30
+B|2025|Reuse and Recycle|8450864000|1082808000|2025-09-30
+B|2025|Social Care|1958138000|97347000|2025-09-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3145000|-33018000|2025-09-30
+B|2026|Reuse and Recycle|13616564000|2759204000|2026-09-30
+B|2026|Social Care|1616003000|-63065000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|259000|-17724000|2026-09-30

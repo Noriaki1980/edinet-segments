@@ -1,0 +1,25 @@
+#|3480|株式会社ジェイ・エス・ビー|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2023-10-31 · 8 FYs
+B|2016|Real estate rental management business|32026536000|3804719000|2016-10-31
+B|2016|Senior housing business|1670884000|-236488000|2016-10-31
+B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|366276000|-86675000|2016-10-31
+B|2017|Real estate rental management business|34074090000|4098066000|2017-10-31
+B|2017|Senior housing business|1670879000|147130000|2017-10-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|683371000|-3949000|2017-10-31
+B|2018|Real estate rental management business|36613730000|4231366000|2018-10-31
+B|2018|Senior housing business|1848756000|107814000|2018-10-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|477652000|-7313000|2018-10-31
+B|2019|Real estate rental management business|39848653000|4439815000|2019-10-31
+B|2019|Senior housing business|2319940000|153628000|2019-10-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|499100000|-5177000|2019-10-31
+B|2020|Real estate rental management business|44932997000|5464358000|2020-10-31
+B|2020|Senior housing business|2714125000|306273000|2020-10-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|411158000|-106177000|2020-10-31
+B|2021|Real estate rental management business|49519310000|6642937000|2021-10-31
+B|2021|Senior housing business|2802188000|353642000|2021-10-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|466479000|-172150000|2021-10-31
+B|2022|Real estate rental management business|54433312000|7780023000|2022-10-31
+B|2022|Senior housing business|2866999000|260787000|2022-10-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|622646000|-59591000|2022-10-31
+B|2023|Real estate rental management business|60183753000|8767561000|2023-10-31
+B|2023|Senior housing business|2980644000|310704000|2023-10-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|616936000|-19701000|2023-10-31

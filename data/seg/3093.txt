@@ -1,0 +1,19 @@
+#|3093|株式会社トレジャー・ファクトリー|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Element|18556217000|1997649000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|566970000|70699000|2020-02-28
+B|2020|Element|18556217000|1997649000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|566970000|70699000|2020-02-29
+B|2021|Element|18274712000|1393046000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|461181000|-52877000|2021-02-28
+B|2022|Element|22690117000|2476108000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|622986000|26240000|2022-02-28
+B|2023|Element|27499166000|3925419000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|713777000|187403000|2023-02-28
+B|2024|Element|33658000000|4840000000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|795000000|135000000|2024-02-28
+B|2024|Element|33658000000|4840000000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|795000000|135000000|2024-02-29
+B|2025|Element|41172000000|6050000000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1034000000|18000000|2025-02-28
+B|2026|Element|47415000000|6788000000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1182000000|62000000|2026-02-28

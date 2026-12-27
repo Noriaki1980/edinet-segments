@@ -1,0 +1,11 @@
+#|3712|株式会社情報企画|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 5 FYs
+B|2022|System development business|3043991000|1164422000|2022-09-30
+B|2022|Real estate business|186945000|77596000|2022-09-30
+B|2023|System development business|3337900000|1409026000|2023-09-30
+B|2023|Real estate business|190483000|4666000|2023-09-30
+B|2024|System development business|3397469000|1405834000|2024-09-30
+B|2024|Real estate business|215055000|22567000|2024-09-30
+B|2025|System development business|3595569000|1484518000|2025-09-30
+B|2025|Real estate business|247930000|52314000|2025-09-30
+B|2026|System development business|4005935000|1625332000|2026-09-30
+B|2026|Real estate business|271452000|42773000|2026-09-30

@@ -1,0 +1,19 @@
+#|3321|ミタチ産業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Domestic business department|28164720000|1471717000|2018-05-31
+B|2018|Overseas business department|14081764000|474145000|2018-05-31
+B|2019|Domestic business department|25856009000|1366440000|2019-05-31
+B|2019|Overseas business department|12656552000|463589000|2019-05-31
+B|2020|Domestic business department|23281223000|1075274000|2020-05-31
+B|2020|Overseas business department|10578536000|173391000|2020-05-31
+B|2021|Domestic business department|23986005000|1098612000|2021-05-31
+B|2021|Overseas business department|9894612000|288804000|2021-05-31
+B|2022|Domestic business department|28760794000|1753166000|2022-05-31
+B|2022|Overseas business department|13758696000|732377000|2022-05-31
+B|2023|Domestic business department|27513577000|2166539000|2023-05-31
+B|2023|Overseas business department|15758274000|888680000|2023-05-31
+B|2024|Domestic business department|24486913000|1698877000|2024-05-31
+B|2024|Overseas business department|14412871000|448972000|2024-05-31
+B|2025|Domestic business department|82272608000|2164850000|2025-05-31
+B|2025|Overseas business department|15903781000|599399000|2025-05-31
+B|2026|Domestic business department|102390509000|2512026000|2026-05-31
+B|2026|Overseas business department|17937330000|903451000|2026-05-31

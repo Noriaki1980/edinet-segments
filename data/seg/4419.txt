@@ -1,0 +1,19 @@
+#|4419|株式会社Ｆｉｎａｔｅｘｔホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Financial infrastructure business|946776000|-673489000|2021-03-31
+B|2021|FinTech solutions business|1237897000|-24622000|2021-03-31
+B|2021|Big data analytics business|566701000|91361000|2021-03-31
+B|2022|Financial infrastructure business|1127366000|-784286000|2022-03-31
+B|2022|FinTech solutions business|832736000|112748000|2022-03-31
+B|2022|Big data analytics business|763994000|144775000|2022-03-31
+B|2023|Financial infrastructure business|1766288000|-691852000|2023-03-31
+B|2023|FinTech solutions business, Reportable segment [member]|1026936000|136813000|2023-03-31
+B|2023|Big data analytics business|1027747000|221645000|2023-03-31
+B|2024|Financial infrastructure business|2957487000|-106192000|2024-03-31
+B|2024|FinTech solutions business|1115235000|63438000|2024-03-31
+B|2024|Big data analytics business|1302589000|256884000|2024-03-31
+B|2025|Financial infrastructure business|4529228000|470381000|2025-03-31
+B|2025|FinTech solutions business, Reportable segment [member]|1345533000|140174000|2025-03-31
+B|2025|Big data analytics business|1827594000|399814000|2025-03-31
+B|2026|Financial infrastructure business|6635453000|929504000|2026-03-31
+B|2026|FinTech shift business|1507911000|6223000|2026-03-31
+B|2026|Big data analytics business|2909178000|835819000|2026-03-31

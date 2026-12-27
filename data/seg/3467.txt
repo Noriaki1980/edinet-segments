@@ -1,0 +1,10 @@
+#|3467|アグレ都市デザイン株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 3 FYs
+B|2024|Housing, Reportable segment [member]|23106757000|1420914000|2024-03-31
+B|2024|Asset solution business, Reportable segment [member]|4450688000|666047000|2024-03-31
+B|2024|Vacation rental, Reportable segment [member]|48277000|792000|2024-03-31
+B|2025|Housing|27051534000|2800012000|2025-03-31
+B|2025|Asset solution business|3588379000|358217000|2025-03-31
+B|2025|Vacation rental|103723000|-28067000|2025-03-31
+B|2026|Housing|30368151000|3283413000|2026-03-31
+B|2026|Asset solution business|6216957000|610389000|2026-03-31
+B|2026|Vacation rental|390130000|-28705000|2026-03-31

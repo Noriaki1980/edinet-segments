@@ -1,0 +1,28 @@
+#|3452|株式会社ビーロット|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Real Estate Investment and Development Business|10980952000|2316258000|2017-12-31
+B|2017|Real Estate Brokerage Business|1277645000|408001000|2017-12-31
+B|2017|Property Management Business|838785000|443078000|2017-12-31
+B|2018|Real Estate Investment and Development Business|17208360000|3039625000|2018-12-31
+B|2018|Real Estate Brokerage Business|1037927000|282864000|2018-12-31
+B|2018|Property Management Business|2021690000|901730000|2018-12-31
+B|2019|Real Estate Investment and Development Business|21185413000|3896532000|2019-12-31
+B|2019|Real Estate Brokerage Business|1249571000|577960000|2019-12-31
+B|2019|Property Management Business|2695900000|679443000|2019-12-31
+B|2020|Real Estate Investment and Development Business, Reportable segment [member]|22668000000|1465000000|2020-12-31
+B|2020|Real Estate Brokerage Business, Reportable segment [member]|1257000000|455000000|2020-12-31
+B|2020|Property Management Business, Reportable segment [member]|2555000000|916000000|2020-12-31
+B|2021|Real Estate Investment and Development Business, Reportable segment [member]|11093000000|1864000000|2021-12-31
+B|2021|Real Estate Brokerage Business, Reportable segment [member]|1571000000|580000000|2021-12-31
+B|2021|Property Management Business, Reportable segment [member]|2087000000|573000000|2021-12-31
+B|2022|Real Estate Investment and Development Business, Reportable segment [member]|14597000000|1471000000|2022-12-31
+B|2022|Real Estate Brokerage Business, Reportable segment [member]|2468000000|1365000000|2022-12-31
+B|2022|Property Management Business, Reportable segment [member]|2846000000|1096000000|2022-12-31
+B|2023|Real Estate Investment and Development Business|17557000000|4021000000|2023-12-31
+B|2023|Real Estate Brokerage Business|1924000000|840000000|2023-12-31
+B|2023|Property Management Business, Reportable segment [member]|4028000000|1906000000|2023-12-31
+B|2024|Real Estate Investment and Development Business|24492000000|4692000000|2024-12-31
+B|2024|Real Estate Brokerage Business|2044000000|1055000000|2024-12-31
+B|2024|Property Management Business|4396000000|2206000000|2024-12-31
+B|2025|Real Estate Investment and Development Business|31218000000|6529000000|2025-12-31
+B|2025|Real Estate Brokerage Business|1609000000|701000000|2025-12-31
+B|2025|Property Management Business|4950000000|2494000000|2025-12-31
