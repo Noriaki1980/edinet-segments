@@ -1,0 +1,32 @@
+#|6197|株式会社ソラスト|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Medical support services|53601346000|5601099000|2018-03-31
+B|2018|Nursing care and child care services|20095442000|1046572000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|632471000|-328625000|2018-03-31
+B|2019|Medical support services|55640000000|6105000000|2019-03-31
+B|2019|Nursing care and child care services|28058000000|1869000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|552000000|89000000|2019-03-31
+B|2020|Medical support services|58263000000|6581000000|2020-03-31
+B|2020|Nursing care and child care services|37011000000|2246000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|445000000|6000000|2020-03-31
+B|2021|Medical support services|60926000000|7720000000|2021-03-31
+B|2021|Nursing care and child care services|44730000000|2288000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|524000000|44000000|2021-03-31
+B|2022|Medical support services|66042000000|8450000000|2022-03-31
+B|2022|Nursing care and child care services|50681000000|2797000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|516000000|-352000000|2022-03-31
+B|2023|Medical support services|72029000000|8960000000|2023-03-31
+B|2023|Elderly Care Business|48536000000|2521000000|2023-03-31
+B|2023|Children Business|9930000000|504000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|591000000|-607000000|2023-03-31
+B|2024|Medical support services|70464000000|8204000000|2024-03-31
+B|2024|Elderly Care Business|53895000000|2777000000|2024-03-31
+B|2024|Children Business|10174000000|546000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|604000000|-542000000|2024-03-31
+B|2025|Medical business|70981000000|4418000000|2025-03-31
+B|2025|Elderly Care Business|55337000000|2218000000|2025-03-31
+B|2025|Children Business|10836000000|401000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|279000000|-20000000|2025-03-31
+B|2026|Medical business|73834000000|4173000000|2026-03-31
+B|2026|Elderly Care Business|55979000000|2750000000|2026-03-31
+B|2026|Children Business|11286000000|411000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44000000|10000000|2026-03-31

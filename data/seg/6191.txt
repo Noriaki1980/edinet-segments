@@ -1,0 +1,36 @@
+#|6191|株式会社エアトリ|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Online travel, Reportable segment [member]|10112000000|269000000|2018-09-30
+B|2018|IT offshore development, Reportable segment [member]|2153000000|148000000|2018-09-30
+B|2018|Investment, Reportable segment [member]|161000000|1305000000|2018-09-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|0|2018-09-30
+B|2019|Online travel, Reportable segment [member]|21505000000|1113000000|2019-09-30
+B|2019|IT offshore development, Reportable segment [member]|2455000000|172000000|2019-09-30
+B|2019|Investment, Reportable segment [member]|345000000|332000000|2019-09-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|0|2019-09-30
+B|2020|Online travel, Reportable segment [member]|18794000000|-7544000000|2020-09-30
+B|2020|IT offshore development, Reportable segment [member]|1888000000|0|2020-09-30
+B|2020|Investment, Reportable segment [member]|558000000|-247000000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|0|2020-09-30
+B|2021|Online travel, Reportable segment [member]|15518000000|2680000000|2021-09-30
+B|2021|IT offshore development, Reportable segment [member]|1262000000|572000000|2021-09-30
+B|2021|Investment, Reportable segment [member]|738000000|731000000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4000000|4000000|2021-09-30
+B|2022|Online travel, Reportable segment [member]|12586000000|2539000000|2022-09-30
+B|2022|IT offshore development, Reportable segment [member]|545000000|388000000|2022-09-30
+B|2022|Investment, Reportable segment [member]|454000000|462000000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2000000|2000000|2022-09-30
+B|2023|Online travel|23025000000|3180000000|2023-09-30
+B|2023|IT offshore development|314000000|-283000000|2023-09-30
+B|2023|Investment|46000000|-87000000|2023-09-30
+B|2024|Online travel|24624000000|4149000000|2024-09-30
+B|2024|IT offshore development|154000000|-228000000|2024-09-30
+B|2024|Investment|1792000000|-36000000|2024-09-30
+B|2025|Online travel, Reportable segment [member]|27744000000|4477000000|2025-09-30
+B|2025|IT offshore development|14000000|-106000000|2025-09-30
+B|2025|Investment|345000000|104000000|2025-09-30
+B|2026|Online travel|19208000000|3404000000|2026-09-30
+B|2026|Inbound segment|3784000000|381000000|2026-09-30
+B|2026|IT development|6806000000|-852000000|2026-09-30
+B|2026|Investment|694000000|177000000|2026-09-30
+B|2026|Other within the Airtrip economic zone|7238000000|589000000|2026-09-30
+B|2026|Adjustments|0|-960000000|2026-09-30

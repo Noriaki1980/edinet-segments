@@ -1,0 +1,20 @@
+#|6176|株式会社ブランジスタ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 5 FYs
+B|2022|Media|2137445000|205502000|2022-09-30
+B|2022|Solution|1021355000|148677000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|201636000|81036000|2022-09-30
+B|2023|Promotional support|1073917000|368456000|2023-09-30
+B|2023|Media|2258993000|214582000|2023-09-30
+B|2023|Solution|969485000|159283000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|256479000|71277000|2023-09-30
+B|2024|Promotional support|1667639000|657506000|2024-09-30
+B|2024|Media|2109973000|260640000|2024-09-30
+B|2024|Solution|972811000|197355000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|72026000|49237000|2024-09-30
+B|2025|Promotional support, Reportable segment [member]|2055535000|909226000|2025-09-30
+B|2025|Media|2060194000|296756000|2025-09-30
+B|2025|Solution|998407000|142417000|2025-09-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|82567000|49841000|2025-09-30
+B|2026|Promotional support|2274102000|1000795000|2026-09-30
+B|2026|Media|2244937000|521801000|2026-09-30
+B|2026|Solution|790597000|104663000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|74733000|61900000|2026-09-30

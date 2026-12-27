@@ -1,0 +1,40 @@
+#|6282|オイレス工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Bearing Division|44956000000|4777000000|2018-03-31
+B|2018|Structural Division|6880000000|-11000000|2018-03-31
+B|2018|Architectural Division|5894000000|48000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1318000000|14000000|2018-03-31
+B|2019|Bearing Division|45060000000|3844000000|2019-03-31
+B|2019|Structural Division|9054000000|1108000000|2019-03-31
+B|2019|Architectural Division|5778000000|52000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1467000000|27000000|2019-03-31
+B|2020|Bearing Division|41538000000|2665000000|2020-03-31
+B|2020|Structural Division|11352000000|1859000000|2020-03-31
+B|2020|Architectural Division|5899000000|196000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1374000000|21000000|2020-03-31
+B|2021|Bearing Division|35174000000|1100000000|2021-03-31
+B|2021|Structural Division|10519000000|1675000000|2021-03-31
+B|2021|Architectural Division|6045000000|357000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1237000000|-2000000|2021-03-31
+B|2022|Bearing Division|40261000000|2975000000|2022-03-31
+B|2022|Structural Division|12307000000|2519000000|2022-03-31
+B|2022|Architectural Division|5792000000|342000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1492000000|26000000|2022-03-31
+B|2023|Bearing Division|43881000000|3008000000|2023-03-31
+B|2023|Structural Division|11375000000|1512000000|2023-03-31
+B|2023|Architectural Division|6132000000|487000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1491000000|45000000|2023-03-31
+B|2024|General Industrial Bearing Division|14158000000|999000000|2024-03-31
+B|2024|Automotive Bearing Division|32374000000|2540000000|2024-03-31
+B|2024|Structural Division|13283000000|3097000000|2024-03-31
+B|2024|Architectural Division|6389000000|554000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2558000000|101000000|2024-03-31
+B|2025|General Industrial Bearing Division|14830000000|1133000000|2025-03-31
+B|2025|Automotive Bearing Division|33804000000|3363000000|2025-03-31
+B|2025|Structural Division|11311000000|1956000000|2025-03-31
+B|2025|Architectural Division|5938000000|391000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1719000000|93000000|2025-03-31
+B|2026|General Industrial Bearing Division|15949000000|1668000000|2026-03-31
+B|2026|Automotive Bearing Division|34221000000|3394000000|2026-03-31
+B|2026|Structural Division|11235000000|1306000000|2026-03-31
+B|2026|Architectural Division|5765000000|464000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1791000000|121000000|2026-03-31

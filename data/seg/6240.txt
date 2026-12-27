@@ -1,0 +1,17 @@
+#|6240|ヤマシンフィルタ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Constraction segment, Reportable segment [member]|11296755000|654548000|2020-03-31
+B|2020|Air, Reportable segment [member]|1377460000|122953000|2020-03-31
+B|2021|Constraction segment, Reportable segment [member]|10970075000|1289812000|2021-03-31
+B|2021|Air, Reportable segment [member]|2607505000|123533000|2021-03-31
+B|2021|Health care segment, Reportable segment [member]|1009744000|-150375000|2021-03-31
+B|2022|Constraction segment, Reportable segment [member]|15592895000|3115666000|2022-03-31
+B|2022|Air, Reportable segment [member]|2577178000|70403000|2022-03-31
+B|2022|Health care segment, Reportable segment [member]|651876000|-329578000|2022-03-31
+B|2023|Constraction segment, Reportable segment [member]|15945996000|1150453000|2023-03-31
+B|2023|Air, Reportable segment [member]|2659521000|84737000|2023-03-31
+B|2024|Constraction filter segment|15382645000|1320087000|2024-03-31
+B|2024|Air filter segment|2642087000|91295000|2024-03-31
+B|2025|Constraction filter segment|17489256000|2554837000|2025-03-31
+B|2025|Air filter segment|2615122000|75525000|2025-03-31
+B|2026|Constraction filter segment|18654220000|2713352000|2026-03-31
+B|2026|Air filter segment|2286962000|-120674000|2026-03-31

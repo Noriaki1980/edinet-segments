@@ -1,0 +1,22 @@
+#|6227|AIメカテック株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 7 FYs
+B|2020|IJP solutions business, Reportable segment [member]|558951000|-139720000|2020-06-30
+B|2020|Semiconductor-related business, Reportable segment [member]|1657650000|353422000|2020-06-30
+B|2020|LCD business, Reportable segment [member]|12304722000|1088617000|2020-06-30
+B|2021|IJP solutions business, Reportable segment [member]|2352078000|30653000|2021-06-30
+B|2021|Semiconductor-related business, Reportable segment [member]|3714140000|901615000|2021-06-30
+B|2021|LCD business, Reportable segment [member]|10038977000|1024811000|2021-06-30
+B|2022|IJP solutions business, Reportable segment [member]|2846027000|171418000|2022-06-30
+B|2022|Semiconductor-related business, Reportable segment [member]|3152282000|651663000|2022-06-30
+B|2022|LCD business, Reportable segment [member]|8685783000|894198000|2022-06-30
+B|2023|IJP solutions business, Reportable segment [member]|3847826000|177758000|2023-06-30
+B|2023|Semiconductor-related business, Reportable segment [member]|7033547000|1358922000|2023-06-30
+B|2023|LCD business, Reportable segment [member]|4580095000|213106000|2023-06-30
+B|2024|IJP solutions business|1943778000|155883000|2024-06-30
+B|2024|Semiconductor-related business|11446222000|1602105000|2024-06-30
+B|2024|LCD business|2031652000|-60296000|2024-06-30
+B|2025|IJP solutions business|573396000|-222310000|2025-06-30
+B|2025|Semiconductor-related business|19520806000|3759962000|2025-06-30
+B|2025|LCD business|911374000|140934000|2025-06-30
+B|2026|IJP solutions business|1853716000|-689100000|2026-06-30
+B|2026|Semiconductor-related business|31212042000|8752544000|2026-06-30
+B|2026|LCD business|2178471000|-379625000|2026-06-30

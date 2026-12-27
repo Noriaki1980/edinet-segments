@@ -1,0 +1,33 @@
+#|6268|ナブテスコ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 8 FYs
+B|2018|Component Solutions, Reportable segment [member]|119280000000|20197000000|2018-12-31
+B|2018|Transport Solutions, Reportable segment [member]|81863000000|2007000000|2018-12-31
+B|2018|Accessibility Solutions, Reportable segment [member]|75957000000|4625000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17527000000|2458000000|2018-12-31
+B|2019|Component Solutions, Reportable segment [member]|107188000000|15897000000|2019-12-31
+B|2019|Transport Solutions, Reportable segment [member]|83994000000|5778000000|2019-12-31
+B|2019|Accessibility Solutions, Reportable segment [member]|79971000000|8565000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18654000000|2551000000|2019-12-31
+B|2020|Component Solutions, Reportable segment [member]|109855000000|17673000000|2020-12-31
+B|2020|Transport Solutions, Reportable segment [member]|78090000000|3338000000|2020-12-31
+B|2020|Accessibility Solutions, Reportable segment [member]|73665000000|7733000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17747000000|2329000000|2020-12-31
+B|2021|Component Solutions, Reportable segment [member]|138130000000|22903000000|2021-12-31
+B|2021|Transport Solutions, Reportable segment [member]|67744000000|5617000000|2021-12-31
+B|2021|Accessibility Solutions, Reportable segment [member]|75108000000|7642000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18820000000|2736000000|2021-12-31
+B|2022|Component Solutions, Reportable segment [member]|140629000000|15919000000|2022-12-31
+B|2022|Transport Solutions, Reportable segment [member]|70950000000|6714000000|2022-12-31
+B|2022|Accessibility Solutions, Reportable segment [member]|78561000000|2830000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18551000000|1484000000|2022-12-31
+B|2023|Component Solutions|138089000000|10376000000|2023-12-31
+B|2023|Transport Solutions|80787000000|7828000000|2023-12-31
+B|2023|Accessibility Solutions|96275000000|6167000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18480000000|3385000000|2023-12-31
+B|2024|Component Solutions|110571000000|4523000000|2024-12-31
+B|2024|Transport Solutions|88727000000|12502000000|2024-12-31
+B|2024|Accessibility Solutions|106771000000|9003000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17315000000|1043000000|2024-12-31
+B|2025|Component Solutions|79325000000|5420000000|2025-12-31
+B|2025|Transport Solutions, Reportable segment [member]|100473000000|13586000000|2025-12-31
+B|2025|Accessibility Solutions|110668000000|9085000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17445000000|2194000000|2025-12-31

@@ -1,0 +1,35 @@
+#|6265|コンバム株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Japan, Reportable segments[member]|1797505000|335767000|2017-12-31
+B|2017|Korea, Reportable segments[member]|473408000|85682000|2017-12-31
+B|2017|China, Reportable segment[member]|225040000|35408000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|118565000|-10595000|2017-12-31
+B|2018|Japan, Reportable segments[member]|1906605000|287567000|2018-12-31
+B|2018|Korea, Reportable segments[member]|483965000|75973000|2018-12-31
+B|2018|China, Reportable segment[member]|194261000|33302000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|167232000|12737000|2018-12-31
+B|2019|Japan, Reportable segments[member]|1610058000|229755000|2019-12-31
+B|2019|Korea, Reportable segments[member]|405482000|-42598000|2019-12-31
+B|2019|China, Reportable segment[member]|137579000|22274000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|141507000|4754000|2019-12-31
+B|2020|Japan, Reportable segments[member]|1585705000|334103000|2020-12-31
+B|2020|Korea, Reportable segments[member]|334124000|-19783000|2020-12-31
+B|2020|China, Reportable segments[member]|143593000|19737000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|120057000|6168000|2020-12-31
+B|2021|Japan|1751541000|505213000|2021-12-31
+B|2021|Korea|455843000|19880000|2021-12-31
+B|2021|China|131413000|11174000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|131030000|10578000|2021-12-31
+B|2022|Japan|1691419000|540268000|2022-12-31
+B|2022|Korea|407129000|30049000|2022-12-31
+B|2022|China|115910000|8245000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|166195000|35567000|2022-12-31
+B|2023|Japan|1436266000|299193000|2023-12-31
+B|2023|Korea|346114000|22246000|2023-12-31
+B|2023|China|88669000|83000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|53001000|-1693000|2023-12-31
+B|2024|Japan|1478034000|300176000|2024-12-31
+B|2024|Korea|334600000|17551000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38069000|-14120000|2024-12-31
+B|2025|Japan|1563126000|280005000|2025-12-31
+B|2025|Korea|366265000|15536000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52836000|-842000|2025-12-31

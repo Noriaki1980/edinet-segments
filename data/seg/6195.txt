@@ -1,0 +1,25 @@
+#|6195|株式会社ホープ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 7 FYs
+B|2021|Advertising|1719457000|328200000|2021-03-31
+B|2021|Energy|32663973000|-6924860000|2021-03-31
+B|2021|Jititaiworks|228944000|58425000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3191000|-47821000|2021-03-31
+B|2021|Energy|32663973000|-6924860000|2021-06-30
+B|2021|Advertising|1719457000|328200000|2021-06-30
+B|2021|Media|228944000|58425000|2021-06-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3191000|-47821000|2021-06-30
+B|2022|Advertising|935638000|101059000|2022-03-31
+B|2022|Energy|34459655000|-16416083000|2022-03-31
+B|2022|Jititaiworks|223125000|37439000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12230000|-69014000|2022-03-31
+B|2023|Advertising|1463057000|341390000|2023-03-31
+B|2023|Jititaiworks|629076000|221782000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|65094000|-17506000|2023-03-31
+B|2024|Advertising|1660185000|346981000|2024-03-31
+B|2024|Jititaiworks|755787000|241015000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|137727000|5206000|2024-03-31
+B|2025|Jititaiworks|1079294000|310563000|2025-03-31
+B|2025|Advertising|1856767000|419075000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|204629000|-5538000|2025-03-31
+B|2026|Jititaiworks|1541101000|447691000|2026-03-31
+B|2026|Advertising|1784367000|422313000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|306104000|-26708000|2026-03-31

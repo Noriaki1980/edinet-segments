@@ -1,0 +1,37 @@
+#|6258|平田機工株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan|73942708000|8388922000|2018-03-31
+B|2018|Asia|9156458000|637361000|2018-03-31
+B|2018|North America|10189815000|376409000|2018-03-31
+B|2018|Europe|874578000|10649000|2018-03-31
+B|2019|Japan|58150826000|5085281000|2019-03-31
+B|2019|Asia|8030234000|1106513000|2019-03-31
+B|2019|North America|7790519000|-169500000|2019-03-31
+B|2019|Europe|3331165000|129837000|2019-03-31
+B|2020|Japan|53509836000|3082736000|2020-03-31
+B|2020|Asia|7461544000|866605000|2020-03-31
+B|2020|North America|4014818000|-1047980000|2020-03-31
+B|2020|Europe|626106000|-125823000|2020-03-31
+B|2021|Japan|54773673000|4784556000|2021-03-31
+B|2021|Asia|5375466000|273788000|2021-03-31
+B|2021|North America|4050331000|31839000|2021-03-31
+B|2021|Europe|1056447000|-106589000|2021-03-31
+B|2022|Japan|56635853000|3259578000|2022-03-31
+B|2022|Asia|6364221000|273927000|2022-03-31
+B|2022|North America|3169037000|454517000|2022-03-31
+B|2022|Europe|918320000|-53434000|2022-03-31
+B|2023|Automobile-related production equipment|30298855000|1559306000|2023-03-31
+B|2023|Semiconductor-related production equipment|28954490000|3445127000|2023-03-31
+B|2023|Other automatic labor-saving equipment|16952481000|930868000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2238018000|-19654000|2023-03-31
+B|2024|Automobile-related production equipment|36984975000|1651177000|2024-03-31
+B|2024|Semiconductor-related production equipment|27390046000|4450124000|2024-03-31
+B|2024|Other automatic labor-saving equipment|16083337000|119884000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2381098000|-177836000|2024-03-31
+B|2025|Automobile-related production equipment|43059382000|4194565000|2025-03-31
+B|2025|Semiconductor-related production equipment|30186537000|2857689000|2025-03-31
+B|2025|Other automatic labor-saving equipment|13096551000|-101704000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2141320000|-56958000|2025-03-31
+B|2026|Automobile-related production equipment|43478578000|5142688000|2026-03-31
+B|2026|Semiconductor-related production equipment|36106069000|2418943000|2026-03-31
+B|2026|Other automatic labor-saving equipment|12572104000|669579000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2749888000|79610000|2026-03-31

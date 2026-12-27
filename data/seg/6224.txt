@@ -1,0 +1,14 @@
+#|6224|株式会社ＪＲＣ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 5 FYs
+B|2023|Conveyor business|8457397000|1264341000|2023-02-28
+B|2023|Robot SI business|503767000|-12013000|2023-02-28
+B|2024|Conveyor business, Reportable segment [member]|7233097000|1669947000|2024-02-28
+B|2024|Environmental Plants, Reportable segment [member]|1523323000|258061000|2024-02-28
+B|2024|Robot SI business|716871000|5359000|2024-02-28
+B|2024|Conveyor business|8756421000|1285184000|2024-02-29
+B|2024|Robot SI business|716871000|1548000|2024-02-29
+B|2025|Conveyor business, Reportable segment [member]|7917230000|1699866000|2025-02-28
+B|2025|Environmental Plants, Reportable segment [member]|2150042000|451862000|2025-02-28
+B|2025|Robot SI business|997298000|25634000|2025-02-28
+B|2026|Conveyor business|10185985000|2577029000|2026-02-28
+B|2026|Environmental Plants, Reportable segment [member]|2141079000|195920000|2026-02-28
+B|2026|Robot SI business|1419820000|78608000|2026-02-28

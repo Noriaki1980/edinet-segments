@@ -1,0 +1,37 @@
+#|6250|株式会社やまびこ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Small outdoor operating machine|74448000000|11423000000|2017-12-31
+B|2017|agriculture operating machine|16745000000|-210000000|2017-12-31
+B|2017|General industrial machinery|10081000000|-36000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1672000000|254000000|2017-12-31
+B|2018|Small outdoor operating machine|79231000000|11204000000|2018-12-31
+B|2018|agriculture operating machine|21206000000|-100000000|2018-12-31
+B|2018|General industrial machinery|15248000000|756000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2362000000|399000000|2018-12-31
+B|2019|Small outdoor operating machine|79840000000|10769000000|2019-12-31
+B|2019|agriculture operating machine|20390000000|-144000000|2019-12-31
+B|2019|General industrial machinery|18681000000|1397000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2011000000|350000000|2019-12-31
+B|2020|Small outdoor operating machine|90954000000|14546000000|2020-12-31
+B|2020|agriculture operating machine|21629000000|86000000|2020-12-31
+B|2020|General industrial machinery|17108000000|860000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2280000000|441000000|2020-12-31
+B|2021|Small outdoor operating machine|100485000000|15001000000|2021-12-31
+B|2021|agriculture operating machine|24276000000|296000000|2021-12-31
+B|2021|General industrial machinery|15159000000|449000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2408000000|462000000|2021-12-31
+B|2022|Small outdoor operating machine|113946000000|14897000000|2022-12-31
+B|2022|agriculture operating machine|23877000000|555000000|2022-12-31
+B|2022|General industrial machinery|16257000000|1381000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2077000000|268000000|2022-12-31
+B|2023|Small outdoor operating machine|107978000000|20496000000|2023-12-31
+B|2023|agriculture operating machine|23878000000|1407000000|2023-12-31
+B|2023|General industrial machinery|17296000000|1943000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2246000000|357000000|2023-12-31
+B|2024|Small outdoor operating machine|121418000000|27668000000|2024-12-31
+B|2024|agriculture operating machine|24683000000|789000000|2024-12-31
+B|2024|General industrial machinery|16676000000|2006000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2061000000|298000000|2024-12-31
+B|2025|Small outdoor operating machine|131989000000|28204000000|2025-12-31
+B|2025|agriculture operating machine|24110000000|313000000|2025-12-31
+B|2025|General industrial machinery|15583000000|1193000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2337000000|507000000|2025-12-31

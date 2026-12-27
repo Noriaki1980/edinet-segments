@@ -1,0 +1,70 @@
+#|6203|豊和工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Machine tool and Accessories|8616000000|-393000000|2018-03-31
+B|2018|Firearms|3067000000|-175000000|2018-03-31
+B|2018|Sweepers|2145000000|140000000|2018-03-31
+B|2018|Windows and Doors|2009000000|-112000000|2018-03-31
+B|2018|Lease of immovable property|442000000|338000000|2018-03-31
+B|2018|Domestic-sales subsidiary|2154000000|67000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1028000000|120000000|2018-03-31
+B|2019|Machine tool and Accessories|10345000000|436000000|2019-03-31
+B|2019|Firearms|3190000000|9000000|2019-03-31
+B|2019|Sweepers|2147000000|59000000|2019-03-31
+B|2019|Windows and Doors|2665000000|4000000|2019-03-31
+B|2019|Lease of immovable property|407000000|322000000|2019-03-31
+B|2019|Domestic-sales subsidiary|2435000000|121000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1131000000|81000000|2019-03-31
+B|2020|Machine tool and Accessories|7912000000|29000000|2020-03-31
+B|2020|Firearms|3012000000|-64000000|2020-03-31
+B|2020|Sweepers|2394000000|92000000|2020-03-31
+B|2020|Windows and Doors|3267000000|192000000|2020-03-31
+B|2020|Lease of immovable property|423000000|324000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1055000000|94000000|2020-03-31
+B|2020|Domestic-sales subsidiary|2254000000|106000000|2020-03-31
+B|2021|Machine tool and Accessories|6687000000|-223000000|2021-03-31
+B|2021|Firearms|2907000000|-75000000|2021-03-31
+B|2021|Sweepers|2865000000|248000000|2021-03-31
+B|2021|Windows and Doors|3022000000|95000000|2021-03-31
+B|2021|Lease of immovable property|465000000|365000000|2021-03-31
+B|2021|Domestic-transportation subsidiary|688000000|-8000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|197000000|77000000|2021-03-31
+B|2021|Domestic-sales subsidiary|1930000000|73000000|2021-03-31
+B|2022|Machine tool and Accessories|7013000000|138000000|2022-03-31
+B|2022|Firearms|3042000000|-1000000|2022-03-31
+B|2022|Sweepers|2863000000|259000000|2022-03-31
+B|2022|Windows and Doors|2963000000|-16000000|2022-03-31
+B|2022|Lease of immovable property|494000000|377000000|2022-03-31
+B|2022|Domestic-sales subsidiary|2347000000|128000000|2022-03-31
+B|2022|Domestic-transportation subsidiary|754000000|28000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|218000000|72000000|2022-03-31
+B|2023|Machine tool and Accessories|6459000000|-247000000|2023-03-31
+B|2023|Firearms|3947000000|274000000|2023-03-31
+B|2023|Sweepers|2644000000|134000000|2023-03-31
+B|2023|Windows and Doors|2719000000|-379000000|2023-03-31
+B|2023|Domestic-transportation subsidiary|841000000|36000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|225000000|127000000|2023-03-31
+B|2023|Lease of immovable property|495000000|379000000|2023-03-31
+B|2023|Domestic-sales subsidiary|2404000000|124000000|2023-03-31
+B|2024|Machine tool and Accessories|6656000000|-367000000|2024-03-31
+B|2024|Firearms|4465000000|382000000|2024-03-31
+B|2024|Sweepers|1874000000|-133000000|2024-03-31
+B|2024|Windows and Doors|3165000000|-40000000|2024-03-31
+B|2024|Domestic-transportation subsidiary|846000000|23000000|2024-03-31
+B|2024|Lease of immovable property|493000000|396000000|2024-03-31
+B|2024|Domestic-sales subsidiary|2133000000|73000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|152000000|52000000|2024-03-31
+B|2025|Machine tool and Accessories|6962000000|-457000000|2025-03-31
+B|2025|Firearms|7903000000|911000000|2025-03-31
+B|2025|Sweepers|3328000000|129000000|2025-03-31
+B|2025|Windows and Doors|3014000000|39000000|2025-03-31
+B|2025|Domestic-transportation subsidiary|776000000|40000000|2025-03-31
+B|2025|Lease of immovable property|494000000|396000000|2025-03-31
+B|2025|Domestic-sales subsidiary|2196000000|137000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|150000000|52000000|2025-03-31
+B|2026|Machine tool and Accessories|5421000000|-1017000000|2026-03-31
+B|2026|Firearms|8965000000|1255000000|2026-03-31
+B|2026|Sweepers|2922000000|37000000|2026-03-31
+B|2026|Windows and Doors|3232000000|276000000|2026-03-31
+B|2026|Domestic-transportation subsidiary|742000000|48000000|2026-03-31
+B|2026|Lease of immovable property|508000000|411000000|2026-03-31
+B|2026|Domestic-sales subsidiary|2144000000|102000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|126000000|67000000|2026-03-31

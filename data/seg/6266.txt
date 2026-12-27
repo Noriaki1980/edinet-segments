@@ -1,0 +1,28 @@
+#|6266|タツモ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Process Equipment Business|12383138000|1399102000|2017-12-31
+B|2017|Precision Molding Dies and Plastic Moldings Business|1712659000|71808000|2017-12-31
+B|2017|Surface Treatment Equipment Business|3074117000|201634000|2017-12-31
+B|2018|Process Equipment Business|14215098000|1270692000|2018-12-31
+B|2018|Precision Molding Dies and Plastic Moldings Business|1731689000|35557000|2018-12-31
+B|2018|Surface Treatment Equipment Business|3089992000|300325000|2018-12-31
+B|2019|Process Equipment Business|12600208000|689947000|2019-12-31
+B|2019|Precision Molding Dies and Plastic Moldings Business|1437398000|30975000|2019-12-31
+B|2019|Surface Treatment Equipment Business|4185447000|236497000|2019-12-31
+B|2020|Process Equipment Business|14675154000|1735931000|2020-12-31
+B|2020|Precision Molding Dies and Plastic Moldings Business|1352333000|39588000|2020-12-31
+B|2020|Surface Treatment Equipment Business|3489165000|102371000|2020-12-31
+B|2021|Process Equipment Business|17528395000|1992904000|2021-12-31
+B|2021|Precision Molding Dies and Plastic Moldings Business|1572629000|87058000|2021-12-31
+B|2021|Surface Treatment Equipment Business|2900785000|13596000|2021-12-31
+B|2022|Process Equipment Business|19192709000|2635919000|2022-12-31
+B|2022|Precision Molding Dies and Plastic Moldings Business|1400275000|11475000|2022-12-31
+B|2022|Surface Treatment Equipment Business|3763252000|175616000|2022-12-31
+B|2023|Process Equipment Business|22437594000|3715496000|2023-12-31
+B|2023|Precision Molding Dies and Plastic Moldings Business|1456778000|-29682000|2023-12-31
+B|2023|Surface Treatment Equipment Business|4267046000|-22193000|2023-12-31
+B|2024|Process Equipment Business|28733764000|5484222000|2024-12-31
+B|2024|Precision Molding Dies and Plastic Moldings Business|779057000|-128059000|2024-12-31
+B|2024|Surface Treatment Equipment Business|6352262000|578683000|2024-12-31
+B|2025|Process Equipment Business|27475899000|4089859000|2025-12-31
+B|2025|Precision Molding Dies and Plastic Moldings Business|1198004000|56511000|2025-12-31
+B|2025|Surface Treatment Equipment Business|6754736000|602653000|2025-12-31

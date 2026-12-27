@@ -1,0 +1,7 @@
+#|624A|かがやきホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 2 FYs
+B|2025|Consulting business|1124212000|208133000|2025-06-30
+B|2025|Temporary employee placement|866754000|74442000|2025-06-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17292000|23841000|2025-06-30
+B|2026|Consulting business|1068246000|121231000|2026-06-30
+B|2026|Temporary employee placement|920483000|75518000|2026-06-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17292000|22641000|2026-06-30

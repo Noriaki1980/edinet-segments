@@ -1,0 +1,37 @@
+#|6222|株式会社島精機製作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Flat knitting machine, Reportable segments[member]|59369000000|19423000000|2018-03-31
+B|2018|Design system related, Reportable segments[member]|3936000000|1165000000|2018-03-31
+B|2018|Gloves and socks knitting machine, Reportable segments[member]|2373000000|475000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6179000000|105000000|2018-03-31
+B|2019|Flat knitting machine, Reportable segments[member]|38806000000|8767000000|2019-03-31
+B|2019|Design system related, Reportable segments[member]|4380000000|944000000|2019-03-31
+B|2019|Gloves and socks knitting machine, Reportable segments[member]|1555000000|237000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6609000000|999000000|2019-03-31
+B|2020|Flat knitting machine, Reportable segments[member]|22877000000|348000000|2020-03-31
+B|2020|Design system related, Reportable segments[member]|3611000000|307000000|2020-03-31
+B|2020|Gloves and socks knitting machine, Reportable segments[member]|1054000000|-48000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5663000000|317000000|2020-03-31
+B|2021|Flat knitting machine, Reportable segments[member]|15547000000|-3281000000|2021-03-31
+B|2021|Design system related, Reportable segments[member]|2508000000|113000000|2021-03-31
+B|2021|Gloves and socks knitting machine, Reportable segments[member]|1969000000|-242000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4463000000|12000000|2021-03-31
+B|2022|Flat knitting machine|20692000000|588000000|2022-03-31
+B|2022|Design system related|2869000000|732000000|2022-03-31
+B|2022|Gloves and socks knitting machine|2446000000|14000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4989000000|528000000|2022-03-31
+B|2023|Flat knitting machine|27395000000|2693000000|2023-03-31
+B|2023|Design system related|3538000000|773000000|2023-03-31
+B|2023|Gloves and socks knitting machine, Reportable segments[member]|913000000|100000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6038000000|1014000000|2023-03-31
+B|2024|Flat knitting machine|25884000000|4421000000|2024-03-31
+B|2024|Design system related|3466000000|860000000|2024-03-31
+B|2024|Gloves and socks knitting machine|447000000|60000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6112000000|1317000000|2024-03-31
+B|2025|Flat knitting machine|23229000000|-5019000000|2025-03-31
+B|2025|Design system related|2817000000|113000000|2025-03-31
+B|2025|Gloves and socks knitting machine|756000000|25000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5716000000|-133000000|2025-03-31
+B|2026|Flat knitting machine, Reportable segments[member]|23866000000|2559000000|2026-03-31
+B|2026|Design system related|3036000000|671000000|2026-03-31
+B|2026|Gloves and socks knitting machine|521000000|76000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6084000000|1048000000|2026-03-31

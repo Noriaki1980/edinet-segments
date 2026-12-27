@@ -1,0 +1,13 @@
+#|6180|ＧＭＯメディア株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 6 FYs
+B|2020|Media business, Reportable segments [member]|3882597000|-214028000|2020-12-31
+B|2020|Media support business, Reportable segments [member]|1116731000|-2866000|2020-12-31
+B|2021|Media business|6420231000|-111816000|2021-12-31
+B|2021|Media support business|2155457000|160676000|2021-12-31
+B|2022|Media business, Reportable segments [member]|4808313000|148224000|2022-12-31
+B|2022|Solution business|779447000|162112000|2022-12-31
+B|2023|Media business|5446794000|385231000|2023-12-31
+B|2023|Solution business|819293000|148672000|2023-12-31
+B|2024|Media business|5851628000|662104000|2024-12-31
+B|2024|Solution business|754618000|100454000|2024-12-31
+B|2025|Media business, Reportable segments [member]|6435238000|814746000|2025-12-31
+B|2025|Solution business|679787000|86640000|2025-12-31

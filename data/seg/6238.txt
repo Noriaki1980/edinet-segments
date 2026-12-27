@@ -1,0 +1,33 @@
+#|6238|フリュー株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 8 FYs
+B|2017|photo sticker machines business|9090629000|1284321000|2017-03-31
+B|2017|Media/Content business|7950306000|4304871000|2017-03-31
+B|2017|amusement prizes business|5189874000|398278000|2017-03-31
+B|2017|Game business|2101418000|-876617000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|558733000|99859000|2017-03-31
+B|2018|photo sticker machines business|9075463000|1097731000|2018-03-31
+B|2018|Media/Content business|8396924000|4150684000|2018-03-31
+B|2018|amusement prizes business|4861160000|128330000|2018-03-31
+B|2018|Game business|2641960000|-1556370000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|407783000|36967000|2018-03-31
+B|2019|photo sticker machines business|9602002000|1488989000|2019-03-31
+B|2019|Game business|3318305000|-782285000|2019-03-31
+B|2019|Media/Content business|8616274000|4070253000|2019-03-31
+B|2019|amusement prizes business|5282026000|365777000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|316115000|6528000|2019-03-31
+B|2022|photo sticker machines business|7576908000|-252955000|2022-03-31
+B|2022|amusement prizes business|15175504000|2408548000|2022-03-31
+B|2022|Game business|2980830000|26942000|2022-03-31
+B|2022|Media/Content business|8324940000|3173093000|2022-03-31
+B|2023|photo sticker machines business|8689105000|506690000|2023-03-31
+B|2023|amusement prizes business|16347545000|-155728000|2023-03-31
+B|2023|Game business|2794743000|196810000|2023-03-31
+B|2023|Media/Content business|8569135000|3290474000|2023-03-31
+B|2024|Sekaikan Business|23317239000|1710860000|2024-03-31
+B|2024|Girl's Trend Business|15910999000|4421598000|2024-03-31
+B|2024|FURYU New business|3540754000|-574205000|2024-03-31
+B|2025|Sekaikan Business|25338241000|1768917000|2025-03-31
+B|2025|Girl's Trend Business|14818823000|3147517000|2025-03-31
+B|2025|FURYU New business|4148920000|-430426000|2025-03-31
+B|2026|Sekaikan Business|27706211000|2337473000|2026-03-31
+B|2026|Girl's Trend Business|14388649000|3589558000|2026-03-31
+B|2026|FURYU New business|2672623000|-454787000|2026-03-31

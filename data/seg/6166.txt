@@ -1,0 +1,36 @@
+#|6166|株式会社中村超硬|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electronic material slice periphery business, Reportable segments [member]|9974617000|1439026000|2018-03-31
+B|2018|High-precision equipment business, Reportable segments [member]|841637000|201598000|2018-03-31
+B|2018|Chemical fiber spinning nozzle business, Reportable segments [member]|1324611000|198515000|2018-03-31
+B|2019|Electronic material slice periphery business, Reportable segments [member]|2193605000|-4327383000|2019-03-31
+B|2019|Chemical fiber spinning nozzle business, Reportable segments [member]|1711096000|393183000|2019-03-31
+B|2019|High-precision equipment business, Reportable segments [member]|897538000|122611000|2019-03-31
+B|2019|Other|7185000|-403219000|2019-03-31
+B|2020|Electronic material slice periphery business, Reportable segments [member]|697615000|-624650000|2020-03-31
+B|2020|Chemical fiber spinning nozzle business, Reportable segments [member]|1242043000|149758000|2020-03-31
+B|2020|High-precision equipment business, Reportable segments [member]|845283000|31990000|2020-03-31
+B|2020|Other|12370000|-157762000|2020-03-31
+B|2021|Electronic material slice periphery business, Reportable segments [member]|5092000|-410057000|2021-03-31
+B|2021|Chemical fiber spinning nozzle business, Reportable segments [member]|3023831000|644274000|2021-03-31
+B|2021|Materials science business, Reportable segment [member]|8216000|-155567000|2021-03-31
+B|2021|High-precision equipment business, Reportable segments [member]|768920000|42151000|2021-03-31
+B|2022|High-precision equipment business, Reportable segments [member]|922862000|115194000|2022-03-31
+B|2022|Chemical fiber spinning nozzle business, Reportable segments [member]|3003573000|678185000|2022-03-31
+B|2022|Electronic material slice periphery business, Reportable segments [member]|69831000|-383065000|2022-03-31
+B|2022|Materials science business, Reportable segment [member]|42122000|-142486000|2022-03-31
+B|2023|High-precision equipment business|818174000|40673000|2023-03-31
+B|2023|Chemical fiber spinning nozzle business|2257968000|376897000|2023-03-31
+B|2023|Electronic material slice periphery business, Reportable segments [member]|169650000|-162470000|2023-03-31
+B|2023|Materials science business|76363000|-136776000|2023-03-31
+B|2024|High-precision equipment business|715762000|-11970000|2024-03-31
+B|2024|Chemical fiber spinning nozzle business|1570847000|-55939000|2024-03-31
+B|2024|DNextBusiness, Reportable segment [member]|121304000|-316807000|2024-03-31
+B|2024|Materials science business|5173000|-156212000|2024-03-31
+B|2025|Chemical fiber spinning nozzle business|1679856000|146022000|2025-03-31
+B|2025|DNextBusiness|243744000|-91616000|2025-03-31
+B|2025|Materials science business|9828000|-96101000|2025-03-31
+B|2025|High-precision equipment business, Reportable segments [member]|707530000|29409000|2025-03-31
+B|2026|Chemical fiber spinning nozzle business|1782522000|51036000|2026-03-31
+B|2026|DNextBusiness|230933000|-111955000|2026-03-31
+B|2026|Materials science business|12837000|-83127000|2026-03-31
+B|2026|High-precision equipment business, Reportable segments [member]|741792000|-38828000|2026-03-31

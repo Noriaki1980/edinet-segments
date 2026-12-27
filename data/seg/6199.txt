@@ -1,0 +1,34 @@
+#|6199|株式会社セラク|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Information technology infrastructure, Reportable segment [member]|5067450000|543565000|2018-08-31
+B|2018|Web marketing communication, Reportable segment [member]|1848136000|216110000|2018-08-31
+B|2018|Smart solution, Reportable segment [member]|1762937000|229856000|2018-08-31
+B|2018|Greencloud [member]|67325000|-139057000|2018-08-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|271268000|-32879000|2018-08-31
+B|2019|System, Reportable segment [member]|9933784000|790678000|2019-08-31
+B|2019|Digitaltransformation, Reportable segment [member]|1222217000|1046000|2019-08-31
+B|2019|Mechanical design engineering, Reportable segment [member]|243210000|-36878000|2019-08-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11002000|-25873000|2019-08-31
+B|2020|Systemintegration|10914039000|1021026000|2020-08-31
+B|2020|Digitaltransformation|2421604000|160152000|2020-08-31
+B|2020|Mechanical design engineering|426299000|-32780000|2020-08-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9677000|-13926000|2020-08-31
+B|2021|Systemintegration|10799029000|891101000|2021-08-31
+B|2021|Digitaltransformation|4000058000|418708000|2021-08-31
+B|2021|Mechanical design engineering|462318000|48276000|2021-08-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2035000|-1872000|2021-08-31
+B|2022|Systemintegration|12958462000|641080000|2022-08-31
+B|2022|Digitaltransformation|4024308000|312158000|2022-08-31
+B|2022|Midori cloud|340590000|-63362000|2022-08-31
+B|2022|Mechanical design engineering|535739000|641000|2022-08-31
+B|2023|Digitalintegration|19920430000|1913900000|2023-08-31
+B|2023|Midori cloud|371718000|-31828000|2023-08-31
+B|2023|Mechanical design engineering|566708000|53354000|2023-08-31
+B|2024|Digitalintegration|21342828000|2320428000|2024-08-31
+B|2024|Midori cloud|238238000|-109172000|2024-08-31
+B|2024|Mechanical design engineering|640528000|44887000|2024-08-31
+B|2025|Digitalintegration|23881016000|2611933000|2025-08-31
+B|2025|Midori cloud|235062000|-118810000|2025-08-31
+B|2025|Mechanical design engineering|660416000|37018000|2025-08-31
+B|2026|Digitalintegration|24620634000|2881833000|2026-08-31
+B|2026|Midori cloud|239297000|-95921000|2026-08-31
+B|2026|Mechanical design engineering|657706000|59439000|2026-08-31

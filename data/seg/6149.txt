@@ -1,0 +1,19 @@
+#|6149|株式会社小田原エンジニアリング|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Coil winding machine, Reportable segments[member]|8335316000|1475987000|2017-12-31
+B|2017|Blower and housing equipment, Reportable segments[member]|4487810000|135164000|2017-12-31
+B|2018|Coil winding machine, Reportable segments[member]|8432701000|1416132000|2018-12-31
+B|2018|Blower and housing equipment, Reportable segments[member]|4281300000|37284000|2018-12-31
+B|2019|Coil winding machine, Reportable segments[member]|9067626000|1692791000|2019-12-31
+B|2019|Blower and housing equipment, Reportable segments[member]|4206751000|-49281000|2019-12-31
+B|2020|Coil winding machine, Reportable segments[member]|7277691000|1040432000|2020-12-31
+B|2020|Blower and housing equipment, Reportable segments[member]|3931222000|-96621000|2020-12-31
+B|2021|Coil winding machine|8605454000|1220087000|2021-12-31
+B|2021|Blower and housing equipment|4950265000|178427000|2021-12-31
+B|2022|Coil winding machine|8519070000|987422000|2022-12-31
+B|2022|Blower and housing equipment|5567844000|262198000|2022-12-31
+B|2023|Coil winding machine|9799037000|2246796000|2023-12-31
+B|2023|Blower and housing equipment|4904309000|67942000|2023-12-31
+B|2024|Coil winding machine|9093642000|1535621000|2024-12-31
+B|2024|Blower and housing equipment|4082040000|2911000|2024-12-31
+B|2025|Coil winding machine|13583178000|3331869000|2025-12-31
+B|2025|Blower and housing equipment|4655093000|136484000|2025-12-31

@@ -1,0 +1,19 @@
+#|6186|株式会社一蔵|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japanese style related|11364629000|928118000|2018-03-31
+B|2018|Wedding related|5018080000|659961000|2018-03-31
+B|2019|Japanese style related|12275264000|994902000|2019-03-31
+B|2019|Wedding related|4564639000|336931000|2019-03-31
+B|2020|Japanese style related|13550253000|1009236000|2020-03-31
+B|2020|Wedding related|4697361000|151098000|2020-03-31
+B|2021|Japanese style related, Reportable segment [member]|11698093000|-66785000|2021-03-31
+B|2021|Wedding related, Reportable segment [member]|2455553000|-1089269000|2021-03-31
+B|2022|Japanese style related, Reportable segment [member]|14356695000|1055645000|2022-03-31
+B|2022|Wedding related, Reportable segment [member]|4210718000|149173000|2022-03-31
+B|2023|Japanese style related, Reportable segment [member]|14819262000|847176000|2023-03-31
+B|2023|Wedding related, Reportable segment [member]|4928086000|427251000|2023-03-31
+B|2024|Japanese style related, Reportable segment [member]|15050089000|660075000|2024-03-31
+B|2024|Wedding related, Reportable segment [member]|5379214000|348368000|2024-03-31
+B|2025|Japanese style related|15270448000|1014356000|2025-03-31
+B|2025|Wedding related|4662324000|-124010000|2025-03-31
+B|2026|Japanese style related, Reportable segment [member]|14984306000|764998000|2026-03-31
+B|2026|Wedding related, Reportable segment [member]|4462016000|-154770000|2026-03-31

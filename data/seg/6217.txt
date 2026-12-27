@@ -1,0 +1,19 @@
+#|6217|津田駒工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Textile machinery, Reportable segments [member]|31100000000|994000000|2017-11-30
+B|2017|Machine tool, Reportable segments [member]|8586000000|781000000|2017-11-30
+B|2018|Textile machinery, Reportable segments [member]|33313000000|1298000000|2018-11-30
+B|2018|Machine tool, Reportable segments [member]|8888000000|899000000|2018-11-30
+B|2019|Textile machinery, Reportable segments [member]|29648000000|353000000|2019-11-30
+B|2019|Machine tool, Reportable segments [member]|8050000000|736000000|2019-11-30
+B|2020|Textile machinery, Reportable segments [member]|15554000000|-2856000000|2020-11-30
+B|2020|Machine tool, Reportable segments [member]|5297000000|-407000000|2020-11-30
+B|2021|Textile machinery, Reportable segments [member]|22293000000|-2504000000|2021-11-30
+B|2021|Machine tool, Reportable segments [member]|5502000000|29000000|2021-11-30
+B|2022|Textile machinery|24395000000|-2179000000|2022-11-30
+B|2022|Machine tool|6793000000|825000000|2022-11-30
+B|2023|Textile machinery|33544000000|-810000000|2023-11-30
+B|2023|Machine tool|5734000000|657000000|2023-11-30
+B|2024|Textile machinery|30867000000|911000000|2024-11-30
+B|2024|Machine tool|5577000000|555000000|2024-11-30
+B|2025|Textile machinery|30199000000|667000000|2025-11-30
+B|2025|Machine tool, Reportable segments [member]|5247000000|316000000|2025-11-30

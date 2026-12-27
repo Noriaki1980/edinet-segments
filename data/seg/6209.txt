@@ -1,0 +1,11 @@
+#|6209|リケンＮＰＲ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 3 FYs
+B|2024|AutomobileIndustrialMachineryPartsBusiness|108048000000|6507000000|2024-03-31
+B|2024|PipingProductsProductsForConstructionBusiness|17443000000|558000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13093000000|1208000000|2024-03-31
+B|2025|AutomobileIndustrialMachineryPartsBusiness|127710000000|9050000000|2025-03-31
+B|2025|PipingProductsProductsForConstructionBusiness|18676000000|1197000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23952000000|2056000000|2025-03-31
+B|2026|AutomobileIndustrialMachineryPartsBusiness|123118000000|10405000000|2026-03-31
+B|2026|PipingProductsProductsForConstructionBusiness|17241000000|644000000|2026-03-31
+B|2026|Thermal Engineering business|9204000000|879000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13549000000|1497000000|2026-03-31
