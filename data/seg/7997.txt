@@ -1,0 +1,19 @@
+#|7997|株式会社くろがね工作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Furniture related, Reportable segments[member]|7050810000|369630000|2017-11-30
+B|2017|Interior installations related, Reportable segments [member]|3173482000|49490000|2017-11-30
+B|2018|Furniture related, Reportable segments[member]|7992270000|315745000|2018-11-30
+B|2018|Interior installations related, Reportable segments [member]|3049838000|-62605000|2018-11-30
+B|2019|Furniture related, Reportable segments[member]|6486347000|154933000|2019-11-30
+B|2019|Interior installations related, Reportable segments [member]|3064330000|-69692000|2019-11-30
+B|2020|Furniture related, Reportable segments[member]|5649284000|67686000|2020-11-30
+B|2020|Interior installations related, Reportable segments [member]|2568695000|-21373000|2020-11-30
+B|2021|Furniture related, Reportable segments[member]|6194254000|263860000|2021-11-30
+B|2021|Interior installations related, Reportable segments [member]|2179325000|-83903000|2021-11-30
+B|2022|Furniture related|4569943000|277241000|2022-11-30
+B|2022|Interior installations related|2350960000|-293263000|2022-11-30
+B|2023|Furniture related, Reportable segments[member]|4669935000|289217000|2023-11-30
+B|2023|Interior installations related|2511008000|-169145000|2023-11-30
+B|2024|Furniture related|5287696000|336371000|2024-11-30
+B|2024|Interior installations related|1916099000|-123953000|2024-11-30
+B|2025|Furniture related|4721127000|295451000|2025-11-30
+B|2025|Interior installations related|1621142000|-150316000|2025-11-30

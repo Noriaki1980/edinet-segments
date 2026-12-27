@@ -1,0 +1,45 @@
+#|7984|コクヨ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Stationery Segment|79639000000|7486000000|2017-12-31
+B|2017|Furniture Segment|128730000000|12007000000|2017-12-31
+B|2017|Online and Catalog Sales and Retail Segment|107252000000|4215000000|2017-12-31
+B|2018|Stationery Segment|78241000000|6658000000|2018-12-31
+B|2018|Furniture Segment|130082000000|14773000000|2018-12-31
+B|2018|Online and Catalog Sales and Retail Segment|106831000000|3648000000|2018-12-31
+B|2019|Spatial value domain|149550000000|15361000000|2019-12-31
+B|2019|Business supplies domain|111916000000|2318000000|2019-12-31
+B|2019|Global stationery domain|58295000000|6017000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|437000000|139000000|2019-12-31
+B|2020|Spatial value domain|142204000000|13859000000|2020-12-31
+B|2020|Business supplies domain|107578000000|2502000000|2020-12-31
+B|2020|Global stationery domain|50493000000|4810000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|367000000|54000000|2020-12-31
+B|2021|Spatial value domain|154875000000|18606000000|2021-12-31
+B|2021|Business supplies domain|109897000000|2494000000|2021-12-31
+B|2021|Global stationery domain|54934000000|6205000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|463000000|117000000|2021-12-31
+B|2022|Furniture businesses|132702000000|16716000000|2022-12-31
+B|2022|Business supply distribution|88526000000|3269000000|2022-12-31
+B|2022|Stationery businesses|59815000000|6786000000|2022-12-31
+B|2022|Interior retail businesses|19670000000|1087000000|2022-12-31
+B|2022|Workstyle Field|221228000000|19986000000|2022-12-31
+B|2022|Lifestyle Field|79486000000|7873000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|214000000|-133000000|2022-12-31
+B|2023|Furniture businesses|152487000000|22458000000|2023-12-31
+B|2023|Business supply distribution|91303000000|3892000000|2023-12-31
+B|2023|Stationery businesses|64428000000|6802000000|2023-12-31
+B|2023|Interior retail businesses|20303000000|698000000|2023-12-31
+B|2023|Workstyle Field|243791000000|26351000000|2023-12-31
+B|2023|Lifestyle Field|84731000000|7501000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|230000000|-370000000|2023-12-31
+B|2024|Furniture businesses|159896000000|22956000000|2024-12-31
+B|2024|Business supply distribution|93157000000|4471000000|2024-12-31
+B|2024|Stationery businesses|63752000000|5993000000|2024-12-31
+B|2024|Interior retail businesses|21178000000|521000000|2024-12-31
+B|2024|Workstyle Field|253053000000|27427000000|2024-12-31
+B|2024|Lifestyle Field|84931000000|6515000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|242000000|-479000000|2024-12-31
+B|2025|Furniture businesses|170635000000|26175000000|2025-12-31
+B|2025|Business supply distribution|102618000000|5463000000|2025-12-31
+B|2025|Stationery businesses|62770000000|7092000000|2025-12-31
+B|2025|Interior retail businesses|23609000000|718000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|242000000|-457000000|2025-12-31

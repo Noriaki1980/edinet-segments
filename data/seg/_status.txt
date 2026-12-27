@@ -1,5 +1,5 @@
 updated 2026-12-27
-companies built: 2366/4462 (ok 1543, single segment 823); currently listed: 2277/3832; this run: 891 built, 1475 up to date, 2096 deferred to the next run
+companies built: 3196/4462 (ok 2145, single segment 1051); currently listed: 3107/3832; this run: 832 built, 2364 up to date, 1266 deferred to the next run
 6758|ok|41 rows
 436A|none|0 rows
 8085|ok|40 rows
