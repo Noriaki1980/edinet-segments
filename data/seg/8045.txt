@@ -1,0 +1,37 @@
+#|8045|横浜丸魚株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|wholesale business of fisheries products|40345964000|60649000|2018-03-31
+B|2018|sale business of fisheries products|10145111000|64335000|2018-03-31
+B|2018|property lease business|98241000|52912000|2018-03-31
+B|2018|transportation business|225090000|20643000|2018-03-31
+B|2019|wholesale business of fisheries products|39247887000|-16598000|2019-03-31
+B|2019|sale business of fisheries products|10030239000|98246000|2019-03-31
+B|2019|property lease business|123330000|87200000|2019-03-31
+B|2019|transportation business|232861000|16091000|2019-03-31
+B|2020|wholesale business of fisheries products|37225353000|-209029000|2020-03-31
+B|2020|sale business of fisheries products|9222168000|54155000|2020-03-31
+B|2020|property lease business|122540000|87111000|2020-03-31
+B|2020|transportation business|242480000|18894000|2020-03-31
+B|2021|wholesale business of fisheries products|34095987000|-25374000|2021-03-31
+B|2021|sale business of fisheries products|6829836000|-158452000|2021-03-31
+B|2021|property lease business|120432000|86336000|2021-03-31
+B|2021|transportation business|240716000|11194000|2021-03-31
+B|2022|wholesale business of fisheries products|29942059000|-102823000|2022-03-31
+B|2022|sale business of fisheries products|7284786000|-113182000|2022-03-31
+B|2022|property lease business|114557000|52923000|2022-03-31
+B|2022|transportation business|250835000|12181000|2022-03-31
+B|2023|wholesale business of fisheries products|31769958000|22975000|2023-03-31
+B|2023|sale business of fisheries products|8452146000|2481000|2023-03-31
+B|2023|property lease business|143650000|72171000|2023-03-31
+B|2023|transportation business|305030000|23556000|2023-03-31
+B|2024|wholesale business of fisheries products|30275359000|92183000|2024-03-31
+B|2024|sale business of fisheries products|7860660000|50131000|2024-03-31
+B|2024|property lease business|168101000|111612000|2024-03-31
+B|2024|transportation business|310046000|22498000|2024-03-31
+B|2025|wholesale business of fisheries products|31774086000|199086000|2025-03-31
+B|2025|sale business of fisheries products|7555536000|-7169000|2025-03-31
+B|2025|property lease business|182887000|127961000|2025-03-31
+B|2025|transportation business|329385000|35151000|2025-03-31
+B|2026|wholesale business of fisheries products|32599831000|282263000|2026-03-31
+B|2026|sale business of fisheries products|7469617000|15265000|2026-03-31
+B|2026|property lease business|186757000|126427000|2026-03-31
+B|2026|transportation business|387422000|39042000|2026-03-31

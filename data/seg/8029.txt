@@ -1,0 +1,69 @@
+#|8029|株式会社ルックホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Japan|27353000000|821000000|2017-12-31
+B|2017|Korea|14739000000|488000000|2017-12-31
+B|2017|Other abroad|222000000|23000000|2017-12-31
+B|2017|Apparel|42315000000|1332000000|2017-12-31
+B|2017|Producing and OEM|483000000|3000000|2017-12-31
+B|2017|Distribution|103000000|69000000|2017-12-31
+B|2017|Food and beverage|138000000|-24000000|2017-12-31
+B|2018|Japan, Reportable segments [member]|27227000000|1041000000|2018-12-31
+B|2018|Korea, Reportable segments [member]|15942000000|807000000|2018-12-31
+B|2018|Other abroad, Reportable segments [member]|231000000|16000000|2018-12-31
+B|2018|Apparel, Reportable segments [member]|43401000000|1866000000|2018-12-31
+B|2018|Producing and OEM, Reportable segments [member]|499000000|31000000|2018-12-31
+B|2018|Distribution, Reportable segments [member]|17000000|24000000|2018-12-31
+B|2018|Food and beverage, Reportable segments [member]|97000000|-41000000|2018-12-31
+B|2019|Apparel, Reportable segments [member]|43237000000|2369000000|2019-12-31
+B|2019|Producing and OEM, Reportable segments [member]|585000000|30000000|2019-12-31
+B|2019|Distribution, Reportable segments [member]|26000000|12000000|2019-12-31
+B|2019|Japan, Reportable segments [member]|25192000000|1073000000|2019-12-31
+B|2019|Korea, Reportable segments [member]|16730000000|1092000000|2019-12-31
+B|2019|Europe, Reportable segments [member]|907000000|249000000|2019-12-31
+B|2019|Other abroad, Reportable segments [member]|407000000|-45000000|2019-12-31
+B|2019|Food and beverage, Reportable segments [member]|59000000|-24000000|2019-12-31
+B|2020|Apparel, Reportable segments [member]|36392000000|1455000000|2020-12-31
+B|2020|Distribution, Reportable segments [member]|90000000|43000000|2020-12-31
+B|2020|Japan, Reportable segments [member]|20052000000|457000000|2020-12-31
+B|2020|Korea, Reportable segments [member]|14977000000|697000000|2020-12-31
+B|2020|Europe, Reportable segments [member]|967000000|428000000|2020-12-31
+B|2020|Other abroad, Reportable segments [member]|394000000|-127000000|2020-12-31
+B|2020|Producing and OEM, Reportable segments [member]|487000000|-65000000|2020-12-31
+B|2020|Food and beverage, Reportable segments [member]|44000000|-30000000|2020-12-31
+B|2021|Apparel, Reportable segments [member]|40559000000|3019000000|2021-12-31
+B|2021|Distribution, Reportable segments [member]|47000000|81000000|2021-12-31
+B|2021|Japan, Reportable segments [member]|21045000000|1135000000|2021-12-31
+B|2021|Korea, Reportable segments [member]|17729000000|1893000000|2021-12-31
+B|2021|Europe, Reportable segments [member]|1368000000|168000000|2021-12-31
+B|2021|Other abroad, Reportable segments [member]|416000000|-177000000|2021-12-31
+B|2021|Producing and OEM, Reportable segments [member]|402000000|-20000000|2021-12-31
+B|2021|Food and beverage, Reportable segments [member]|56000000|-25000000|2021-12-31
+B|2022|Apparel, Reportable segments [member]|54159000000|4554000000|2022-12-31
+B|2022|Distribution, Reportable segments [member]|4000000|47000000|2022-12-31
+B|2022|Japan, Reportable segments [member]|23975000000|1772000000|2022-12-31
+B|2022|Korea, Reportable segments [member]|28346000000|2753000000|2022-12-31
+B|2022|Europe, Reportable segments [member]|1385000000|127000000|2022-12-31
+B|2022|Other abroad, Reportable segments [member]|452000000|-99000000|2022-12-31
+B|2022|Producing and OEM, Reportable segments [member]|471000000|24000000|2022-12-31
+B|2022|Food and beverage, Reportable segments [member]|52000000|-27000000|2022-12-31
+B|2023|Apparel|54947000000|3806000000|2023-12-31
+B|2023|Distribution|13000000|22000000|2023-12-31
+B|2023|Japan|23772000000|1818000000|2023-12-31
+B|2023|Korea|29103000000|1894000000|2023-12-31
+B|2023|Europe|1732000000|142000000|2023-12-31
+B|2023|Other abroad|340000000|-49000000|2023-12-31
+B|2023|Producing and OEM|508000000|68000000|2023-12-31
+B|2023|Food and beverage|5000000|-6000000|2023-12-31
+B|2024|Apparel|53947000000|3147000000|2024-12-31
+B|2024|Distribution|63000000|15000000|2024-12-31
+B|2024|Japan|24245000000|1805000000|2024-12-31
+B|2024|Korea|28333000000|1635000000|2024-12-31
+B|2024|Europe|958000000|-236000000|2024-12-31
+B|2024|Other abroad|410000000|-57000000|2024-12-31
+B|2024|Producing and OEM, Reportable segments [member]|728000000|40000000|2024-12-31
+B|2025|Apparel|51504000000|2431000000|2025-12-31
+B|2025|Producing and OEM, Reportable segments [member]|510000000|28000000|2025-12-31
+B|2025|Distribution|102000000|37000000|2025-12-31
+B|2025|Japan|24295000000|1738000000|2025-12-31
+B|2025|Korea|25740000000|902000000|2025-12-31
+B|2025|Europe|1008000000|-183000000|2025-12-31
+B|2025|Other abroad|459000000|-26000000|2025-12-31

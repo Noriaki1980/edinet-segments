@@ -1,0 +1,37 @@
+#|8119|株式会社三栄コーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|furniture and houseware|23053894000|1306611000|2018-03-31
+B|2018|Fashion Accessories|13683640000|607338000|2018-03-31
+B|2018|Home Appliance|5668594000|258744000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2286663000|51050000|2018-03-31
+B|2019|furniture and houseware|19820939000|451968000|2019-03-31
+B|2019|Fashion Accessories|14801024000|595177000|2019-03-31
+B|2019|Home Appliance|5820470000|436954000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2070587000|2423000|2019-03-31
+B|2020|furniture and houseware|18502032000|1036238000|2020-03-31
+B|2020|Fashion Accessories|14488030000|573736000|2020-03-31
+B|2020|Home Appliance|6032108000|531871000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2195383000|25575000|2020-03-31
+B|2021|furniture and houseware|17705506000|863692000|2021-03-31
+B|2021|Fashion Accessories|8725085000|-1134465000|2021-03-31
+B|2021|Home Appliance|4748022000|188125000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1872272000|67468000|2021-03-31
+B|2022|furniture and houseware|21002082000|750747000|2022-03-31
+B|2022|Fashion Accessories|7738911000|-724276000|2022-03-31
+B|2022|Home Appliance|3673987000|-257289000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1561094000|73523000|2022-03-31
+B|2023|furniture and houseware|22074557000|865800000|2023-03-31
+B|2023|Fashion Accessories|11016409000|460634000|2023-03-31
+B|2023|Home Appliance|3870537000|-376075000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1692710000|149489000|2023-03-31
+B|2024|furniture and houseware|17299539000|653171000|2024-03-31
+B|2024|Fashion Accessories|14039835000|1384280000|2024-03-31
+B|2024|Home Appliance|3685349000|-221238000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1663841000|129958000|2024-03-31
+B|2025|furniture and houseware|18584274000|1204012000|2025-03-31
+B|2025|Fashion Accessories|16236446000|1966460000|2025-03-31
+B|2025|Home Appliance|3199928000|-460900000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1841074000|157043000|2025-03-31
+B|2026|furniture and houseware|19212696000|1148970000|2026-03-31
+B|2026|Fashion Accessories|11898046000|862416000|2026-03-31
+B|2026|Home Appliance|3024304000|-261828000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2197143000|63797000|2026-03-31

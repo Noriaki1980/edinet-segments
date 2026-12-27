@@ -1,0 +1,61 @@
+#|8075|神鋼商事株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Iron and Steel, Reportable segments[member]|338628000000|4048000000|2018-03-31
+B|2018|Steel's raw material, Reportable segments [member]|303069000000|1394000000|2018-03-31
+B|2018|Nonferrous metal, Reportable segments [member]|242648000000|2175000000|2018-03-31
+B|2018|Machinery and IT, Reportable segments [member]|66933000000|967000000|2018-03-31
+B|2018|Welding, Reportable segments[member]|42064000000|94000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|356000000|-31000000|2018-03-31
+B|2018|Adjustments|-64232000000|-25000000|2018-03-31
+B|2019|Iron and Steel, Reportable segments[member]|369002000000|4325000000|2019-03-31
+B|2019|Steel's raw material, Reportable segments [member]|294619000000|1237000000|2019-03-31
+B|2019|Nonferrous metal, Reportable segments [member]|242516000000|1694000000|2019-03-31
+B|2019|Machinery and IT, Reportable segments [member]|66923000000|1271000000|2019-03-31
+B|2019|Welding, Reportable segments[member]|46225000000|342000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|397000000|-330000000|2019-03-31
+B|2019|Adjustments|-67177000000|-524000000|2019-03-31
+B|2020|Iron and Steel, Reportable segments[member]|320672000000|263000000|2020-03-31
+B|2020|Steel's raw material, Reportable segments [member]|297787000000|666000000|2020-03-31
+B|2020|Nonferrous metal, Reportable segments [member]|204851000000|1395000000|2020-03-31
+B|2020|Machinery and IT, Reportable segments [member]|67980000000|1290000000|2020-03-31
+B|2020|Welding, Reportable segments[member]|44505000000|375000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|233000000|-48000000|2020-03-31
+B|2021|Iron and Steel, Reportable segments[member]|264226000000|621000000|2021-03-31
+B|2021|Steel's raw material, Reportable segments [member]|233521000000|316000000|2021-03-31
+B|2021|Nonferrous metal, Reportable segments [member]|185554000000|1853000000|2021-03-31
+B|2021|Machinery and IT, Reportable segments [member]|64836000000|1225000000|2021-03-31
+B|2021|Welding, Reportable segments[member]|35841000000|143000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|179000000|-93000000|2021-03-31
+B|2022|Iron and Steel|201619000000|4132000000|2022-03-31
+B|2022|Nonferrous metal|168545000000|3033000000|2022-03-31
+B|2022|Steel's raw material, Reportable segments [member]|45265000000|718000000|2022-03-31
+B|2022|Machinery and IT|55430000000|1582000000|2022-03-31
+B|2022|Welding|23327000000|324000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|163000000|-65000000|2022-03-31
+B|2023|Iron and Steel|238585000000|5140000000|2023-03-31
+B|2023|Nonferrous metal|194480000000|2675000000|2023-03-31
+B|2023|Steel's raw material, Reportable segments [member]|64535000000|1498000000|2023-03-31
+B|2023|Machinery and IT, Reportable segments [member]|58143000000|2170000000|2023-03-31
+B|2023|Welding|28870000000|804000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|240000000|378000000|2023-03-31
+B|2024|Iron and Steel, Reportable segments[member]|257839000000|6634000000|2024-03-31
+B|2024|Steel's raw material|72626000000|1514000000|2024-03-31
+B|2024|Nonferrous metal|171847000000|1635000000|2024-03-31
+B|2024|Machinery and IT, Reportable segments [member]|59898000000|2312000000|2024-03-31
+B|2024|Welding|28918000000|744000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|299000000|-27000000|2024-03-31
+B|2025|Steel|257791000000|5602000000|2025-03-31
+B|2025|Non-Ferrous|188126000000|3094000000|2025-03-31
+B|2025|Ferrous and Recycling Materials|80676000000|173000000|2025-03-31
+B|2025|Metars segments|526594000000|8871000000|2025-03-31
+B|2025|Machinery, Reportable segment [member]|61131000000|2285000000|2025-03-31
+B|2025|Welding|29195000000|703000000|2025-03-31
+B|2025|Machinery Welding segments|90326000000|2989000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|255000000|-97000000|2025-03-31
+B|2026|Steel|250092000000|4738000000|2026-03-31
+B|2026|Non-Ferrous|187946000000|2836000000|2026-03-31
+B|2026|Ferrous and Recycling Materials|77652000000|-61000000|2026-03-31
+B|2026|Metars segments|515691000000|7513000000|2026-03-31
+B|2026|Machinery, Reportable segment [member]|63726000000|3046000000|2026-03-31
+B|2026|Welding|28524000000|638000000|2026-03-31
+B|2026|Machinery Welding segments, Reportable segment [member]|92250000000|3685000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|199000000|-176000000|2026-03-31

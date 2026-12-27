@@ -1,0 +1,64 @@
+#|8074|株式会社ＹＵＡＳＡ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Industrial equipment and tools|70418000000|2123000000|2018-03-31
+B|2018|Machine tools|114843000000|5213000000|2018-03-31
+B|2018|Housing, air and fluidic control|144820000000|4905000000|2018-03-31
+B|2018|Building supplies and exterior|51652000000|1684000000|2018-03-31
+B|2018|Construction machines|33350000000|942000000|2018-03-31
+B|2018|Energy|25534000000|188000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21129000000|-112000000|2018-03-31
+B|2019|Industrial equipment and tools|73043000000|2294000000|2019-03-31
+B|2019|Machine tools|130555000000|5905000000|2019-03-31
+B|2019|Housing, air and fluidic control|152105000000|5012000000|2019-03-31
+B|2019|Building supplies and exterior|56233000000|1686000000|2019-03-31
+B|2019|Construction machines|34355000000|854000000|2019-03-31
+B|2019|Energy|23435000000|315000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23898000000|194000000|2019-03-31
+B|2020|Industrial equipment and tools|70056000000|1329000000|2020-03-31
+B|2020|Machine tools|122426000000|5300000000|2020-03-31
+B|2020|Housing, air and fluidic control|162419000000|5463000000|2020-03-31
+B|2020|Building supplies and exterior|58259000000|1885000000|2020-03-31
+B|2020|Construction machines|37275000000|915000000|2020-03-31
+B|2020|Energy|20584000000|319000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20328000000|157000000|2020-03-31
+B|2021|Industrial equipment and tools|61520000000|1073000000|2021-03-31
+B|2021|Machine tools|82723000000|2525000000|2021-03-31
+B|2021|Housing, air and fluidic control|158970000000|5434000000|2021-03-31
+B|2021|Building supplies and exterior|56624000000|1827000000|2021-03-31
+B|2021|Construction machines|36102000000|948000000|2021-03-31
+B|2021|Energy|15555000000|343000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20687000000|274000000|2021-03-31
+B|2022|Industrial equipment and tools|74115000000|1824000000|2022-03-31
+B|2022|Machine tools|102258000000|4354000000|2022-03-31
+B|2022|Housing, air and fluidic control|162038000000|5634000000|2022-03-31
+B|2022|Building supplies and exterior|48734000000|1948000000|2022-03-31
+B|2022|Construction machines|33528000000|846000000|2022-03-31
+B|2022|Energy|18888000000|280000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23161000000|156000000|2022-03-31
+B|2023|Industrial equipment and tools|77440000000|2161000000|2023-03-31
+B|2023|Machine tools|118515000000|5755000000|2023-03-31
+B|2023|Housing, air and fluidic control|177915000000|6348000000|2023-03-31
+B|2023|Building supplies and exterior|51638000000|2385000000|2023-03-31
+B|2023|Construction machines|36533000000|1212000000|2023-03-31
+B|2023|Energy|19109000000|222000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23654000000|101000000|2023-03-31
+B|2024|Industrial equipment and tools|79742000000|2168000000|2024-03-31
+B|2024|Machine tools|118301000000|5438000000|2024-03-31
+B|2024|Housing, air and fluidic control|197688000000|7841000000|2024-03-31
+B|2024|Building supplies and exterior|54404000000|2001000000|2024-03-31
+B|2024|Construction machines|37286000000|1022000000|2024-03-31
+B|2024|Energy|19164000000|204000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19981000000|328000000|2024-03-31
+B|2025|Industrial equipment and tools|77767000000|2564000000|2025-03-31
+B|2025|Machine tools|107403000000|4304000000|2025-03-31
+B|2025|Housing, air and fluidic control|209688000000|9891000000|2025-03-31
+B|2025|Building supplies and exterior|57342000000|2211000000|2025-03-31
+B|2025|Construction machines|36868000000|1041000000|2025-03-31
+B|2025|Energy|18607000000|240000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20709000000|277000000|2025-03-31
+B|2026|Industrial equipment and tools|77739000000|2798000000|2026-03-31
+B|2026|Machine tools|105444000000|3711000000|2026-03-31
+B|2026|Housing, air and fluidic control|223492000000|11084000000|2026-03-31
+B|2026|Building supplies and exterior|63809000000|2125000000|2026-03-31
+B|2026|Construction machines|37076000000|1374000000|2026-03-31
+B|2026|Energy|17496000000|243000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19968000000|130000000|2026-03-31

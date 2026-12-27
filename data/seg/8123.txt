@@ -1,0 +1,19 @@
+#|8123|川辺株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Apparel accessories, Reportable segments [member]|14186398000|829564000|2018-03-31
+B|2018|Fragrance, Reportable segments [member]|2095005000|-141401000|2018-03-31
+B|2019|Apparel accessories, Reportable segments [member]|13985997000|638752000|2019-03-31
+B|2019|Fragrance, Reportable segments [member]|2247782000|-99496000|2019-03-31
+B|2020|Apparel accessories, Reportable segments [member]|12915713000|251532000|2020-03-31
+B|2020|Fragrance, Reportable segments [member]|1943993000|-37426000|2020-03-31
+B|2021|Apparel accessories, Reportable segments [member]|9729026000|-33628000|2021-03-31
+B|2021|Fragrance, Reportable segments [member]|1564117000|-165486000|2021-03-31
+B|2022|Apparel accessories|9341223000|147671000|2022-03-31
+B|2022|Fragrance|1445550000|-103081000|2022-03-31
+B|2023|Apparel accessories|10726603000|386181000|2023-03-31
+B|2023|Fragrance, Reportable segments [member]|1824599000|-24698000|2023-03-31
+B|2024|Apparel accessories|10980427000|573424000|2024-03-31
+B|2024|Fragrance|2088389000|7826000|2024-03-31
+B|2025|Apparel accessories|10642206000|584892000|2025-03-31
+B|2025|Fragrance|2127020000|12237000|2025-03-31
+B|2026|Apparel accessories|10936840000|610118000|2026-03-31
+B|2026|Fragrance, Reportable segments [member]|2099564000|-159476000|2026-03-31

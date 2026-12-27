@@ -1,0 +1,43 @@
+#|8104|クワザワホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction materials|59879000000|806000000|2018-03-31
+B|2018|Construction work|26313000000|1009000000|2018-03-31
+B|2018|Material transportation|3755000000|113000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|423000000|173000000|2018-03-31
+B|2019|Construction materials|60601000000|761000000|2019-03-31
+B|2019|Construction work|28063000000|853000000|2019-03-31
+B|2019|Material transportation|3739000000|103000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|430000000|128000000|2019-03-31
+B|2020|Construction materials|59933000000|881000000|2020-03-31
+B|2020|Construction work|28362000000|1061000000|2020-03-31
+B|2020|Material transportation|3663000000|124000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|430000000|146000000|2020-03-31
+B|2021|Construction materials|62262000000|528000000|2021-03-31
+B|2021|Construction work|27686000000|507000000|2021-03-31
+B|2021|Material transportation|3437000000|79000000|2021-03-31
+B|2021|Real estate leasing|273000000|205000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|282000000|45000000|2021-03-31
+B|2022|Construction materials|33161000000|245000000|2022-03-31
+B|2022|Construction work|25056000000|186000000|2022-03-31
+B|2022|Material transportation|4202000000|88000000|2022-03-31
+B|2022|Real estate leasing|256000000|184000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|270000000|52000000|2022-03-31
+B|2023|Construction materials|33678000000|506000000|2023-03-31
+B|2023|Construction work|26530000000|240000000|2023-03-31
+B|2023|Material transportation|3553000000|6000000|2023-03-31
+B|2023|Real estate leasing|260000000|168000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|284000000|60000000|2023-03-31
+B|2024|Construction materials|33479000000|636000000|2024-03-31
+B|2024|Construction work|27385000000|520000000|2024-03-31
+B|2024|Material transportation|3407000000|34000000|2024-03-31
+B|2024|Real estate leasing|264000000|183000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|296000000|59000000|2024-03-31
+B|2025|Construction work|26997000000|458000000|2025-03-31
+B|2025|Material transportation|3556000000|45000000|2025-03-31
+B|2025|Construction materials|34280000000|704000000|2025-03-31
+B|2025|Real estate leasing|263000000|200000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|308000000|45000000|2025-03-31
+B|2026|Construction materials|34926000000|673000000|2026-03-31
+B|2026|Construction work|25725000000|453000000|2026-03-31
+B|2026|Material transportation|3546000000|-28000000|2026-03-31
+B|2026|Real estate leasing|265000000|205000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|339000000|50000000|2026-03-31

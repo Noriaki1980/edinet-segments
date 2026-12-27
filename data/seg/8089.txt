@@ -1,0 +1,28 @@
+#|8089|ナイス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction materials, Reportable segments[member]|167132000000|3024000000|2018-03-31
+B|2018|Housing, Reportable segments[member]|65354000000|-340000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7048000000|268000000|2018-03-31
+B|2019|Construction materials, Reportable segments[member]|171498000000|2831000000|2019-03-31
+B|2019|Housing, Reportable segments[member]|63732000000|300000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7695000000|16000000|2019-03-31
+B|2020|Construction materials, Reportable segments[member]|171843000000|2954000000|2020-03-31
+B|2020|Housing, Reportable segments[member]|70564000000|-625000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9067000000|488000000|2020-03-31
+B|2021|Construction materials, Reportable segments[member]|156190000000|3144000000|2021-03-31
+B|2021|Housing, Reportable segments[member]|48010000000|2201000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9867000000|859000000|2021-03-31
+B|2022|Construction materials, Reportable segments[member]|181512000000|10615000000|2022-03-31
+B|2022|Housing, Reportable segments[member]|37578000000|306000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10423000000|1249000000|2022-03-31
+B|2023|Construction materials|184632000000|4068000000|2023-03-31
+B|2023|Housing|41530000000|1756000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10166000000|1329000000|2023-03-31
+B|2024|Construction materials|169949000000|2869000000|2024-03-31
+B|2024|Housing|45593000000|2900000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10326000000|432000000|2024-03-31
+B|2025|Construction materials|183082000000|2257000000|2025-03-31
+B|2025|Housing|50796000000|3582000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9174000000|617000000|2025-03-31
+B|2026|Construction materials, Reportable segments[member]|193532000000|1747000000|2026-03-31
+B|2026|Housing, Reportable segments[member]|54931000000|3892000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10690000000|1352000000|2026-03-31

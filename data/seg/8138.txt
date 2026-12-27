@@ -1,0 +1,19 @@
+#|8138|三京化成株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Science, Reportable segments [member]|18631820000|368840000|2018-03-31
+B|2018|Building materials, Reportable segments [member]|4024312000|59179000|2018-03-31
+B|2019|Science, Reportable segments [member]|19415023000|370182000|2019-03-31
+B|2019|Building materials, Reportable segments [member]|4411953000|84456000|2019-03-31
+B|2020|Science, Reportable segments [member]|20029926000|287662000|2020-03-31
+B|2020|Building materials, Reportable segments [member]|4326489000|-30277000|2020-03-31
+B|2021|Science, Reportable segments [member]|17805150000|294971000|2021-03-31
+B|2021|Building materials, Reportable segments [member]|3807917000|-54646000|2021-03-31
+B|2022|Science|20018528000|389562000|2022-03-31
+B|2022|Building materials|4221212000|-14342000|2022-03-31
+B|2023|Science|21750064000|450540000|2023-03-31
+B|2023|Building materials|4988475000|99793000|2023-03-31
+B|2024|Science|20959635000|420346000|2024-03-31
+B|2024|Building materials|5267592000|181596000|2024-03-31
+B|2025|Science|22770379000|484212000|2025-03-31
+B|2025|Building materials|4347264000|209978000|2025-03-31
+B|2026|Science|23521746000|616900000|2026-03-31
+B|2026|Building materials|3678155000|109928000|2026-03-31

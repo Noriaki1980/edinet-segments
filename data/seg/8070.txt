@@ -1,0 +1,30 @@
+#|8070|東京産業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Electric power business, Reportable segment [member]|65833000000|672000000|2019-03-31
+B|2019|Chemical and environment business, Reportable segment [member]|43039000000|1195000000|2019-03-31
+B|2019|Electric precision machinery business, Reportable segment [member]|10083000000|127000000|2019-03-31
+B|2019|Lifestyle business, Reportable segment [member]|6172000000|216000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|134000000|68000000|2019-03-31
+B|2020|Electric power business, Reportable segment [member]|52458000000|916000000|2020-03-31
+B|2020|Chemical and environment business, Reportable segment [member]|26987000000|1135000000|2020-03-31
+B|2020|Electric precision machinery business, Reportable segment [member]|12782000000|428000000|2020-03-31
+B|2020|Lifestyle business, Reportable segment [member]|6241000000|148000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|134000000|67000000|2020-03-31
+B|2021|Electric power business, Reportable segment [member]|64480000000|745000000|2021-03-31
+B|2021|Environment and chemical machinery business, Reportable segment [member]|43539000000|1076000000|2021-03-31
+B|2021|Lifestyle business, Reportable segment [member]|5554000000|75000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|94000000|44000000|2021-03-31
+B|2022|Electric power business, Reportable segment [member]|8517000000|1239000000|2022-03-31
+B|2022|Environment and chemical machinery business, Reportable segment [member]|46294000000|1244000000|2022-03-31
+B|2022|Lifestyle business, Reportable segment [member]|4060000000|-49000000|2022-03-31
+B|2023|Electric power business|9340000000|1551000000|2023-03-31
+B|2023|Environment and chemical machinery business, Reportable segment [member]|49701000000|1451000000|2023-03-31
+B|2023|Lifestyle business|4845000000|103000000|2023-03-31
+B|2024|Electric power business|13205000000|1258000000|2024-03-31
+B|2024|Environment and chemical machinery business|47004000000|-5894000000|2024-03-31
+B|2024|Lifestyle business|4819000000|95000000|2024-03-31
+B|2025|Electric power business|15752000000|1489000000|2025-03-31
+B|2025|Environment and chemical machinery business, Reportable segment [member]|49849000000|564000000|2025-03-31
+B|2025|Lifestyle business|5113000000|212000000|2025-03-31
+B|2026|Electric power business|23874000000|2181000000|2026-03-31
+B|2026|Environment and chemical machinery business|33423000000|973000000|2026-03-31
+B|2026|Lifestyle business|5937000000|271000000|2026-03-31

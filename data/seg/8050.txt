@@ -1,0 +1,41 @@
+#|8050|セイコーグループ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Watch Business|138812000000|7902000000|2018-03-31
+B|2018|Electronic Device Business|78171000000|5793000000|2018-03-31
+B|2018|Systems Solutions Business|26765000000|1605000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24779000000|551000000|2018-03-31
+B|2019|Electronic Device Business|52248000000|1414000000|2019-03-31
+B|2019|Watch Business|140346000000|10391000000|2019-03-31
+B|2019|Systems Solutions Business|29435000000|2401000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25263000000|697000000|2019-03-31
+B|2020|Electronic Device Business|47986000000|614000000|2020-03-31
+B|2020|Watch Business|133759000000|10158000000|2020-03-31
+B|2020|Systems Solutions Business|31230000000|3010000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26173000000|326000000|2020-03-31
+B|2021|Electronic Device Business, Reportable segment [member]|45075000000|1302000000|2021-03-31
+B|2021|Watch Business, Reportable segment [member]|103136000000|5600000000|2021-03-31
+B|2021|Systems Solutions Business, Reportable segment [member]|32486000000|3538000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21972000000|-40000000|2021-03-31
+B|2022|Electronic Device Business, Reportable segment [member]|58168000000|5828000000|2022-03-31
+B|2022|Watch Business, Reportable segment [member]|123074000000|7638000000|2022-03-31
+B|2022|Systems Solutions Business, Reportable segment [member]|32511000000|3946000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23627000000|705000000|2022-03-31
+B|2023|Devices Solutions Business|58428000000|5059000000|2023-03-31
+B|2023|Emotional Value Solutions Business|167742000000|11575000000|2023-03-31
+B|2023|Systems Solutions Business|33554000000|4367000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|367000000|171000000|2023-03-31
+B|2023|Adjustments|411000000|-9940000000|2023-03-31
+B|2024|Devices Solutions Business|53239000000|2117000000|2024-03-31
+B|2024|Emotional Value Solutions Business|185409000000|17262000000|2024-03-31
+B|2024|Systems Solutions Business|37312000000|4715000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|381000000|219000000|2024-03-31
+B|2024|Adjustments|464000000|-9577000000|2024-03-31
+B|2025|Devices Solutions Business|57416000000|2940000000|2025-03-31
+B|2025|Emotional Value Solutions Business|201247000000|22355000000|2025-03-31
+B|2025|Systems Solutions Business|45235000000|5056000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|377000000|180000000|2025-03-31
+B|2025|Adjustments|467000000|-9292000000|2025-03-31
+B|2026|Devices Solutions Business, Reportable segment [member]|59846000000|3816000000|2026-03-31
+B|2026|Emotional Value Solutions Business|218009000000|28590000000|2026-03-31
+B|2026|Systems Solutions Business, Reportable segment [member]|55063000000|5500000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2202000000|249000000|2026-03-31
+B|2026|Adjustments|564000000|-7284000000|2026-03-31

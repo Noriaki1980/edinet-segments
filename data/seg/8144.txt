@@ -1,0 +1,31 @@
+#|8144|株式会社デンキョーグループホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Home appliance wholesale business|36591000000|13000000|2018-03-31
+B|2018|Household products wholesale business|6555000000|-144000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1566000000|44000000|2018-03-31
+B|2019|Home appliance wholesale business|39308000000|181000000|2019-03-31
+B|2019|Household products wholesale business|6249000000|-123000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1700000000|86000000|2019-03-31
+B|2020|Home appliance wholesale business|39136000000|55000000|2020-03-31
+B|2020|Household products wholesale business|10860000000|-17000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1582000000|88000000|2020-03-31
+B|2021|Home appliance wholesale business|44508000000|1041000000|2021-03-31
+B|2021|Household products wholesale business|11883000000|79000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1513000000|86000000|2021-03-31
+B|2022|Home appliance wholesale business|40832000000|531000000|2022-03-31
+B|2022|Household products wholesale business|11037000000|-73000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1878000000|140000000|2022-03-31
+B|2023|Home appliance wholesale business|40117000000|-58000000|2023-03-31
+B|2023|Household products wholesale business|10211000000|-147000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2112000000|125000000|2023-03-31
+B|2024|Home appliance sales business|43074000000|-592000000|2024-03-31
+B|2024|Daily necessities sales business|9365000000|92000000|2024-03-31
+B|2024|Real estate leasing business|368000000|257000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1794000000|85000000|2024-03-31
+B|2025|Home appliance sales business|42967000000|62000000|2025-03-31
+B|2025|Daily necessities sales business|9259000000|180000000|2025-03-31
+B|2025|Real estate leasing business|380000000|253000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1718000000|118000000|2025-03-31
+B|2026|Home appliance sales business|40577000000|-51000000|2026-03-31
+B|2026|Daily necessities sales business|9498000000|247000000|2026-03-31
+B|2026|Real estate leasing business|411000000|283000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1610000000|95000000|2026-03-31

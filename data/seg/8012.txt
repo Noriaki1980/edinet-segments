@@ -1,0 +1,55 @@
+#|8012|長瀬産業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Functional Materials|176068000000|5170000000|2018-03-31
+B|2018|Advanced Materials and Processing|262831000000|6700000000|2018-03-31
+B|2018|Electronics|129324000000|8917000000|2018-03-31
+B|2018|Automotive and Energy|129708000000|2415000000|2018-03-31
+B|2018|Life and Healthcare|85371000000|4216000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|629000000|207000000|2018-03-31
+B|2019|Functional Materials|179627000000|5494000000|2019-03-31
+B|2019|Advanced Materials and Processing|275203000000|8093000000|2019-03-31
+B|2019|Electronics|122319000000|7400000000|2019-03-31
+B|2019|Automotive and Energy|139235000000|3051000000|2019-03-31
+B|2019|Life and Healthcare|90794000000|4648000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|574000000|284000000|2019-03-31
+B|2020|Functional Materials|169318000000|5364000000|2020-03-31
+B|2020|Advanced Materials and Processing|267078000000|8526000000|2020-03-31
+B|2020|Electronics|115123000000|5396000000|2020-03-31
+B|2020|Automotive and Energy|126000000000|1890000000|2020-03-31
+B|2020|Life and Healthcare|121545000000|3973000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|492000000|180000000|2020-03-31
+B|2021|Functional Materials|155166000000|4888000000|2021-03-31
+B|2021|Advanced Materials and Processing|269151000000|7311000000|2021-03-31
+B|2021|Electronics|119590000000|8746000000|2021-03-31
+B|2021|Automotive and Energy|111530000000|1543000000|2021-03-31
+B|2021|Life and Healthcare|174452000000|6512000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|349000000|157000000|2021-03-31
+B|2022|Functional Materials|99874000000|7823000000|2022-03-31
+B|2022|Advanced Materials and Processing|257283000000|10858000000|2022-03-31
+B|2022|Electronics and Energy|128131000000|10278000000|2022-03-31
+B|2022|Mobility|103389000000|4131000000|2022-03-31
+B|2022|Life and Healthcare|191634000000|9429000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|244000000|100000000|2022-03-31
+B|2023|Functional Materials|112092000000|8810000000|2023-03-31
+B|2023|Advanced Materials and Processing|265024000000|9342000000|2023-03-31
+B|2023|Electronics and Energy|136975000000|9273000000|2023-03-31
+B|2023|Mobility|125560000000|4794000000|2023-03-31
+B|2023|Life and Healthcare|273161000000|10581000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|81000000|108000000|2023-03-31
+B|2024|Functional Materials|146804000000|8629000000|2024-03-31
+B|2024|Advanced Materials and Processing|198543000000|6804000000|2024-03-31
+B|2024|Electronics and Energy|144758000000|11327000000|2024-03-31
+B|2024|Mobility|132117000000|4933000000|2024-03-31
+B|2024|Life and Healthcare|277779000000|10321000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|146000000|79000000|2024-03-31
+B|2025|Functional Materials|153746000000|9213000000|2025-03-31
+B|2025|Advanced Materials and Processing|210627000000|6684000000|2025-03-31
+B|2025|Electronics and Energy|161315000000|12302000000|2025-03-31
+B|2025|Mobility|132091000000|4238000000|2025-03-31
+B|2025|Life and Healthcare|287079000000|3423000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|101000000|239000000|2025-03-31
+B|2026|Functional Materials|153642000000|9305000000|2026-03-31
+B|2026|Advanced Materials and Processing|206690000000|7650000000|2026-03-31
+B|2026|Electronics and Energy|172891000000|14859000000|2026-03-31
+B|2026|Mobility|130256000000|3785000000|2026-03-31
+B|2026|Life and Healthcare|309207000000|9832000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|94000000|282000000|2026-03-31

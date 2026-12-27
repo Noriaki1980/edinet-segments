@@ -1,0 +1,43 @@
+#|8088|岩谷産業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Energy, Reportable segments [member]|317457000000|13524000000|2018-03-31
+B|2018|Industrial Gases and Machinery, Reportable segments [member]|179115000000|9988000000|2018-03-31
+B|2018|Materials, Reportable segments [member]|135163000000|4352000000|2018-03-31
+B|2018|Agri-bio and Foods, Reportable segments [member]|30371000000|1319000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8683000000|1189000000|2018-03-31
+B|2019|Energy, Reportable segments [member]|335962000000|10871000000|2019-03-31
+B|2019|Industrial Gases and Machinery, Reportable segments [member]|186027000000|11141000000|2019-03-31
+B|2019|Materials, Reportable segments [member]|159102000000|5740000000|2019-03-31
+B|2019|Agri-bio and Foods, Reportable segments [member]|28741000000|1115000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5251000000|976000000|2019-03-31
+B|2020|Energy, Reportable segments [member]|313506000000|13990000000|2020-03-31
+B|2020|Industrial Gases and Machinery, Reportable segments [member]|190520000000|11986000000|2020-03-31
+B|2020|Materials, Reportable segments [member]|149565000000|4505000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5866000000|862000000|2020-03-31
+B|2020|Agri-bio and Foods, Reportable segments [member]|27313000000|1184000000|2020-03-31
+B|2021|Energy, Reportable segments [member]|296149000000|17326000000|2021-03-31
+B|2021|Industrial Gases and Machinery, Reportable segments [member]|174641000000|9956000000|2021-03-31
+B|2021|Materials, Reportable segments [member]|136467000000|4787000000|2021-03-31
+B|2021|Agri-bio and Foods, Reportable segments [member]|23985000000|831000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4345000000|1481000000|2021-03-31
+B|2022|Energy, Reportable segments [member]|327175000000|22655000000|2022-03-31
+B|2022|Industrial Gases and Machinery, Reportable segments [member]|184332000000|12467000000|2022-03-31
+B|2022|Materials, Reportable segments [member]|150974000000|7255000000|2022-03-31
+B|2022|Agri-bio and Foods, Reportable segments [member]|23376000000|675000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4534000000|1469000000|2022-03-31
+B|2023|Energy, Reportable segments [member]|393720000000|14434000000|2023-03-31
+B|2023|Industrial Gases and Machinery, Reportable segments [member]|240403000000|16561000000|2023-03-31
+B|2023|Materials, Reportable segments [member]|238453000000|12536000000|2023-03-31
+B|2023|Agri-bio and Foods, Reportable segments [member]|28986000000|567000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4697000000|1364000000|2023-03-31
+B|2024|Energy|357133000000|20173000000|2024-03-31
+B|2024|Industrial Gases and Machinery|262169000000|21705000000|2024-03-31
+B|2024|Materials|198243000000|12305000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30341000000|2776000000|2024-03-31
+B|2025|Energy|378782000000|19526000000|2025-03-31
+B|2025|Industrial Gases and Machinery|271449000000|17572000000|2025-03-31
+B|2025|Materials|201685000000|11748000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31093000000|3306000000|2025-03-31
+B|2026|Energy|367732000000|13498000000|2026-03-31
+B|2026|Industrial Gases and Machinery|288730000000|15414000000|2026-03-31
+B|2026|Materials|218377000000|11613000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33681000000|3517000000|2026-03-31

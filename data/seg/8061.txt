@@ -1,0 +1,37 @@
+#|8061|西華産業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Power plant business, Reportable segments [member]|49720000000|1977000000|2018-03-31
+B|2018|Chemical and energy plant business, Reportable segments [member]|24890000000|691000000|2018-03-31
+B|2018|Industrial machinery business, Reportable segments [member]|76142000000|1774000000|2018-03-31
+B|2018|Advanced materials and measuring instruments business, Reportable segments [member]|2359000000|-209000000|2018-03-31
+B|2018|Global business, Reportable segments [member]|12472000000|-91000000|2018-03-31
+B|2019|Power plant business, Reportable segments [member]|47633000000|1407000000|2019-03-31
+B|2019|Chemical and energy plant business, Reportable segments [member]|53682000000|761000000|2019-03-31
+B|2019|Industrial machinery business, Reportable segments [member]|42667000000|1363000000|2019-03-31
+B|2019|Advanced materials and measuring instruments business, Reportable segments [member]|1519000000|-174000000|2019-03-31
+B|2019|Global business, Reportable segments [member]|11642000000|402000000|2019-03-31
+B|2020|Power plant business, Reportable segments [member]|39965000000|1617000000|2020-03-31
+B|2020|Chemical and energy plant business, Reportable segments [member]|42970000000|895000000|2020-03-31
+B|2020|Industrial machinery business, Reportable segments [member]|44902000000|1556000000|2020-03-31
+B|2020|Advanced materials and measuring instruments business, Reportable segments [member]|1410000000|63000000|2020-03-31
+B|2020|Global business, Reportable segments [member]|11428000000|317000000|2020-03-31
+B|2021|Power plant business, Reportable segments [member]|52494000000|1325000000|2021-03-31
+B|2021|Chemical and energy plant business, Reportable segments [member]|28494000000|84000000|2021-03-31
+B|2021|Industrial machinery business, Reportable segments [member]|43677000000|1179000000|2021-03-31
+B|2021|Global business, Reportable segments [member]|11608000000|-7000000|2021-03-31
+B|2022|Power plant business, Reportable segments [member]|11363000000|1192000000|2022-03-31
+B|2022|Chemical and energy plant business|22261000000|745000000|2022-03-31
+B|2022|Industrial machinery business|35191000000|1143000000|2022-03-31
+B|2022|Global business|16490000000|733000000|2022-03-31
+B|2023|Power plant business|15469000000|1319000000|2023-03-31
+B|2023|Chemical and energy plant business|26425000000|1183000000|2023-03-31
+B|2023|Industrial machinery business, Reportable segments [member]|39629000000|1691000000|2023-03-31
+B|2023|Global business|11787000000|489000000|2023-03-31
+B|2024|Energy business|29701000000|1984000000|2024-03-31
+B|2024|Industrial machinery business, Reportable segments [member]|27604000000|150000000|2024-03-31
+B|2024|Product business|29478000000|3378000000|2024-03-31
+B|2025|Energy business|35158000000|3289000000|2025-03-31
+B|2025|Industrial machinery business, Reportable segments [member]|24818000000|-325000000|2025-03-31
+B|2025|Product business, Reportable segments [member]|33757000000|3491000000|2025-03-31
+B|2026|Energy business|38492000000|4011000000|2026-03-31
+B|2026|Industrial machinery business, Reportable segments [member]|35595000000|146000000|2026-03-31
+B|2026|Product business|34397000000|4452000000|2026-03-31

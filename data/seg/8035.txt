@@ -1,0 +1,22 @@
+#|8035|東京エレクトロン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2023-03-31 · 7 FYs
+B|2017|Semiconductor Production Equipment|749893000000||2017-03-31
+B|2017|Flat Panel Display Production Equipment|49387000000||2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|438000000||2017-03-31
+B|2018|Semiconductor Production Equipment|1055234000000||2018-03-31
+B|2018|Flat Panel Display Production Equipment|75068000000||2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|425000000||2018-03-31
+B|2019|Semiconductor Production Equipment|1166781000000||2019-03-31
+B|2019|Flat Panel Display Production Equipment|111261000000||2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|197000000||2019-03-31
+B|2020|Semiconductor Production Equipment|1060997000000||2020-03-31
+B|2020|Flat Panel Display Production Equipment|66092000000||2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|197000000||2020-03-31
+B|2021|Semiconductor Production Equipment|1315200000000||2021-03-31
+B|2021|Flat Panel Display Production Equipment|83772000000||2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|129000000||2021-03-31
+B|2022|Semiconductor Production Equipment|1943843000000||2022-03-31
+B|2022|Flat Panel Display Production Equipment|59830000000||2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|131000000||2022-03-31
+B|2023|Semiconductor Production Equipment|2155206000000||2023-03-31
+B|2023|Flat Panel Display Production Equipment|53674000000||2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|144000000||2023-03-31

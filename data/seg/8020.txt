@@ -1,0 +1,47 @@
+#|8020|兼松株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electronics and Devices|263310000000|17556000000|2018-03-31
+B|2018|Foods and Grain|231260000000|2149000000|2018-03-31
+B|2018|Steel, Materials and Plant|153075000000|3930000000|2018-03-31
+B|2018|Motor Vehicles and Aerospace|54453000000|2541000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12691000000|-20000000|2018-03-31
+B|2019|Electronics and Devices|265530000000|18533000000|2019-03-31
+B|2019|Foods and Grain|244859000000|3951000000|2019-03-31
+B|2019|Steel, Materials and Plant|139436000000|4437000000|2019-03-31
+B|2019|Motor Vehicles and Aerospace|62063000000|2549000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11960000000|850000000|2019-03-31
+B|2020|Electronics and Devices|254516000000|18963000000|2020-03-31
+B|2020|Foods and Grain|251403000000|2381000000|2020-03-31
+B|2020|Steel, Materials and Plant|129858000000|3819000000|2020-03-31
+B|2020|Motor Vehicles and Aerospace|74605000000|2383000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11418000000|819000000|2020-03-31
+B|2021|Electronics and Devices|226109000000|17575000000|2021-03-31
+B|2021|Foods and Grain|244617000000|1498000000|2021-03-31
+B|2021|Steel, Materials and Plant|96831000000|1840000000|2021-03-31
+B|2021|Motor Vehicles and Aerospace|71086000000|2055000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10497000000|696000000|2021-03-31
+B|2022|Electronics and Devices|255463000000|19064000000|2022-03-31
+B|2022|Foods and Grain|285284000000|3541000000|2022-03-31
+B|2022|Steel, Materials and Plant|147993000000|4052000000|2022-03-31
+B|2022|Motor Vehicles and Aerospace|65827000000|1663000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13395000000|1009000000|2022-03-31
+B|2023|Electronics and Devices|282513000000|20331000000|2023-03-31
+B|2023|Foods and Grain|340448000000|4063000000|2023-03-31
+B|2023|Steel, Materials and Plant|193393000000|12339000000|2023-03-31
+B|2023|Motor Vehicles and Aerospace|81344000000|1485000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13707000000|662000000|2023-03-31
+B|2024|Electronics and Devices|328582000000|22817000000|2024-03-31
+B|2024|Foods and Grain|341696000000|7968000000|2024-03-31
+B|2024|Steel, Materials and Plant|213668000000|9424000000|2024-03-31
+B|2024|Motor Vehicles and Aerospace|90486000000|3088000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11560000000|551000000|2024-03-31
+B|2025|Electronics and Devices|271373000000|11395000000|2025-03-31
+B|2025|Foods and Grain|357536000000|7842000000|2025-03-31
+B|2025|Steel, Materials and Plant|198408000000|3524000000|2025-03-31
+B|2025|Motor Vehicles and Aerospace|121912000000|4802000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2177000000|-206000000|2025-03-31
+B|2026|ICT SOLUTION|110771000000|15174000000|2026-03-31
+B|2026|Electronics and Devices|306895000000|16129000000|2026-03-31
+B|2026|Foods and Grain|358866000000|8844000000|2026-03-31
+B|2026|Steel, Materials and Plant|169386000000|3521000000|2026-03-31
+B|2026|Motor Vehicles and Aerospace|119845000000|5335000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1899000000|-319000000|2026-03-31

@@ -1,0 +1,28 @@
+#|8139|株式会社ナガホリ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Jewellery division|21085270000|32414000|2018-03-31
+B|2018|Building for rent buisiness|66064000|17588000|2018-03-31
+B|2018|solar photovoltaic power project|48085000|23042000|2018-03-31
+B|2019|Jewellery division|19952321000|25373000|2019-03-31
+B|2019|Building for rent buisiness|64082000|29589000|2019-03-31
+B|2019|solar photovoltaic power project|48087000|23144000|2019-03-31
+B|2020|Jewellery division|20570205000|46164000|2020-03-31
+B|2020|Building for rent buisiness|72667000|37863000|2020-03-31
+B|2020|solar photovoltaic power project|47659000|23146000|2020-03-31
+B|2021|Jewellery division|16169304000|-63558000|2021-03-31
+B|2021|Building for rent buisiness|79387000|42682000|2021-03-31
+B|2021|solar photovoltaic power project|46502000|21726000|2021-03-31
+B|2022|Jewellery division|16798658000|207673000|2022-03-31
+B|2022|Building for rent buisiness|81132000|57550000|2022-03-31
+B|2022|solar photovoltaic power project|47226000|22996000|2022-03-31
+B|2023|Jewellery division|17548743000|469299000|2023-03-31
+B|2023|Building for rent buisiness|81082000|58502000|2023-03-31
+B|2023|solar photovoltaic power project|43737000|19437000|2023-03-31
+B|2024|Jewellery division|21691240000|938571000|2024-03-31
+B|2024|Building for rent buisiness|79863000|59281000|2024-03-31
+B|2024|solar photovoltaic power project|49360000|24349000|2024-03-31
+B|2025|Jewellery division|22768831000|658189000|2025-03-31
+B|2025|Building for rent buisiness|74926000|54601000|2025-03-31
+B|2025|solar photovoltaic power project|47678000|10238000|2025-03-31
+B|2026|Jewellery division|29227199000|1647875000|2026-03-31
+B|2026|Building for rent buisiness|107315000|53679000|2026-03-31
+B|2026|solar photovoltaic power project|45617000|21112000|2026-03-31

@@ -1,0 +1,45 @@
+#|8095|アステナホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Medical products/Fine chemical|21519071000|1425335000|2017-11-30
+B|2017|Health and beauty care|23591212000|104298000|2017-11-30
+B|2017|Chemical products|6283653000|28689000|2017-11-30
+B|2017|Food products|3967033000|-22427000|2017-11-30
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2026628000|34278000|2017-11-30
+B|2018|Medical products/Fine chemical|22281745000|1530507000|2018-11-30
+B|2018|Health and beauty care|24611459000|234235000|2018-11-30
+B|2018|Chemical products|6874905000|92076000|2018-11-30
+B|2018|Food products|4257875000|-40136000|2018-11-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2057773000|33523000|2018-11-30
+B|2019|Medical products/Fine chemical|24491208000|2081683000|2019-11-30
+B|2019|Chemical products|7339116000|85653000|2019-11-30
+B|2019|Health and beauty care|24138727000|-680000|2019-11-30
+B|2019|Food products|4236642000|-44134000|2019-11-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1441895000|-1643000|2019-11-30
+B|2020|Fine Chemicals|21456357000|1203908000|2020-11-30
+B|2020|Medical|10647756000|998027000|2020-11-30
+B|2020|Industrial Chemicals|7425410000|328389000|2020-11-30
+B|2020|Health and Beauty Care, Food|25811934000|-490988000|2020-11-30
+B|2021|Fine Chemicals|22933762000|1386425000|2021-11-30
+B|2021|Medical|12452847000|908450000|2021-11-30
+B|2021|Industrial Chemicals|8697268000|383759000|2021-11-30
+B|2021|Health and Beauty Care, Food|28238282000|-343242000|2021-11-30
+B|2021|Adjustments|72000|-102328000|2021-11-30
+B|2022|Fine Chemicals|14630215000|248343000|2022-11-30
+B|2022|Medical|11754561000|392765000|2022-11-30
+B|2022|Industrial Chemicals|9278531000|-156791000|2022-11-30
+B|2022|Health and Beauty Care, Food|13970550000|141647000|2022-11-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2154000|-42016000|2022-11-30
+B|2023|Fine Chemicals|16055000000|159975000|2023-11-30
+B|2023|Medical|13259952000|573656000|2023-11-30
+B|2023|Industrial Chemicals|8593160000|74194000|2023-11-30
+B|2023|Health and Beauty Care, Food|14059355000|324958000|2023-11-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16957000|-103534000|2023-11-30
+B|2024|Fine Chemicals|21127182000|242641000|2024-11-30
+B|2024|Medical|11469710000|1316050000|2024-11-30
+B|2024|Industrial Chemicals|10195404000|712743000|2024-11-30
+B|2024|Health and Beauty Care, Food|15162971000|742130000|2024-11-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38106000|-136997000|2024-11-30
+B|2025|Fine Chemicals|22333000000|909000000|2025-11-30
+B|2025|Medical|12429000000|1118000000|2025-11-30
+B|2025|Industrial Chemicals|9732000000|733000000|2025-11-30
+B|2025|Health and Beauty Care, Food|18190000000|700000000|2025-11-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|57000000|-363000000|2025-11-30

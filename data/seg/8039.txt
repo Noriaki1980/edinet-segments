@@ -1,0 +1,28 @@
+#|8039|築地魚市場株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Marine product wholesale business|78230000000|-364000000|2018-03-31
+B|2018|Stock freezer business|415000000|36000000|2018-03-31
+B|2018|Lease of immovable property business|156000000|92000000|2018-03-31
+B|2019|Marine product wholesale business|75920000000|-310000000|2019-03-31
+B|2019|Stock freezer business|732000000|100000000|2019-03-31
+B|2019|Lease of immovable property business|155000000|89000000|2019-03-31
+B|2020|Marine product wholesale business|70367000000|-1010000000|2020-03-31
+B|2020|Stock freezer business|1134000000|228000000|2020-03-31
+B|2020|Lease of immovable property business|157000000|91000000|2020-03-31
+B|2021|Marine product wholesale business|65330000000|-164000000|2021-03-31
+B|2021|Stock freezer business|1135000000|208000000|2021-03-31
+B|2021|Lease of immovable property business|155000000|87000000|2021-03-31
+B|2022|Marine product wholesale business|53698000000|-143000000|2022-03-31
+B|2022|Stock freezer business|1166000000|201000000|2022-03-31
+B|2022|Lease of immovable property business|154000000|83000000|2022-03-31
+B|2023|Marine product wholesale business|56626000000|-57000000|2023-03-31
+B|2023|Stock freezer business|1200000000|157000000|2023-03-31
+B|2023|Lease of immovable property business|154000000|84000000|2023-03-31
+B|2024|Marine product wholesale business|57176000000|-378000000|2024-03-31
+B|2024|Stock freezer business|1367000000|330000000|2024-03-31
+B|2024|Lease of immovable property business|157000000|83000000|2024-03-31
+B|2025|Marine product wholesale business|60853000000|-189000000|2025-03-31
+B|2025|Stock freezer business|1403000000|409000000|2025-03-31
+B|2025|Lease of immovable property business|157000000|83000000|2025-03-31
+B|2026|Marine product wholesale business|65833000000|-372000000|2026-03-31
+B|2026|Stock freezer business|1466000000|466000000|2026-03-31
+B|2026|Lease of immovable property business|151000000|72000000|2026-03-31

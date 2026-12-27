@@ -1,0 +1,37 @@
+#|8051|株式会社山善|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Production equipments-related business|348810000000|13010000000|2018-03-31
+B|2018|Housing equipment and materials|58415000000|1422000000|2018-03-31
+B|2018|Home products|82156000000|2677000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8581000000|-1777000000|2018-03-31
+B|2019|Production equipments-related business|370676000000|15543000000|2019-03-31
+B|2019|Housing equipment and materials|58965000000|1532000000|2019-03-31
+B|2019|Home products|87095000000|3002000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9627000000|-1988000000|2019-03-31
+B|2020|Production equipments-related business|315210000000|9673000000|2020-03-31
+B|2020|Housing equipment and materials|60054000000|1655000000|2020-03-31
+B|2020|Home products|87521000000|2284000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9404000000|-1706000000|2020-03-31
+B|2021|Production equipments-related business|265059000000|6593000000|2021-03-31
+B|2021|Housing equipment and materials|58741000000|1759000000|2021-03-31
+B|2021|Home products|103379000000|6052000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7563000000|-3265000000|2021-03-31
+B|2022|Production equipments-related business|328174000000|13494000000|2022-03-31
+B|2022|Housing equipment and materials|62169000000|2250000000|2022-03-31
+B|2022|Home products|104866000000|5801000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6661000000|-4309000000|2022-03-31
+B|2023|Production equipments-related business|353203000000|13965000000|2023-03-31
+B|2023|Housing equipment and materials|68031000000|2341000000|2023-03-31
+B|2023|Home products|100711000000|4960000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5317000000|-4712000000|2023-03-31
+B|2024|Production equipments-related business|328662000000|8219000000|2024-03-31
+B|2024|Housing equipment and materials|71842000000|2653000000|2024-03-31
+B|2024|Home products|101119000000|5274000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5241000000|-6278000000|2024-03-31
+B|2025|Production Equipment Business|333205000000|8291000000|2025-03-31
+B|2025|Building Materials|78623000000|3192000000|2025-03-31
+B|2025|Home Products|100883000000|4449000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3414000000|-6405000000|2025-03-31
+B|2026|Production Equipment Business|349218000000|10423000000|2026-03-31
+B|2026|Building Materials|87403000000|3662000000|2026-03-31
+B|2026|Home Products|101560000000|4810000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3702000000|-6891000000|2026-03-31

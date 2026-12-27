@@ -1,0 +1,19 @@
+#|8013|株式会社ナイガイ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Wholesales Business|14138000000|408000000|2018-01-31
+B|2018|Home shopping(mail-order)Business|2813000000|-40000000|2018-01-31
+B|2019|Wholesales Business|14966000000|355000000|2019-01-31
+B|2019|Home shopping(mail-order)Business|2415000000|60000000|2019-01-31
+B|2020|Wholesales Business|14880000000|-90000000|2020-01-31
+B|2020|Home shopping(mail-order)Business|1860000000|-164000000|2020-01-31
+B|2021|Wholesales Business|10002000000|-1668000000|2021-01-31
+B|2021|Home shopping(mail-order)Business|1686000000|-144000000|2021-01-31
+B|2022|Wholesales Business|11512000000|-28000000|2022-01-31
+B|2022|Home shopping(mail-order)Business|1953000000|-61000000|2022-01-31
+B|2023|Wholesales Business|10644000000|-1116000000|2023-01-31
+B|2023|Home shopping(mail-order)Business|2070000000|-67000000|2023-01-31
+B|2024|Wholesales Business|10883000000|22000000|2024-01-31
+B|2024|Home shopping(mail-order)Business|2137000000|0|2024-01-31
+B|2025|Wholesales Business|10925000000|31000000|2025-01-31
+B|2025|Home shopping(mail-order)Business|2236000000|26000000|2025-01-31
+B|2026|Wholesales Business|10839000000|-224000000|2026-01-31
+B|2026|Home shopping(mail-order)Business|2517000000|87000000|2026-01-31

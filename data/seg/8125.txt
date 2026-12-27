@@ -1,0 +1,28 @@
+#|8125|株式会社ワキタ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Construction machinery business, Reportable segments [member]|61378000000|3968000000|2020-02-28
+B|2020|Commercial business, Reportable segments [member]|15577000000|470000000|2020-02-28
+B|2020|Real estate business, Reportable segments [member]|5319000000|1449000000|2020-02-28
+B|2020|Real estate business, Reportable segments [member]|5319000000|1449000000|2020-02-29
+B|2020|Construction machinery business, Reportable segments [member]|61378000000|3968000000|2020-02-29
+B|2020|Commercial business, Reportable segments [member]|15577000000|470000000|2020-02-29
+B|2021|Real estate business, Reportable segments [member]|4997000000|1422000000|2021-02-28
+B|2021|Construction machinery business, Reportable segments [member]|58893000000|3522000000|2021-02-28
+B|2021|Commercial business, Reportable segments [member]|10124000000|476000000|2021-02-28
+B|2022|Construction machinery business, Reportable segments [member]|63548000000|3930000000|2022-02-28
+B|2022|Real estate business, Reportable segments [member]|5318000000|1216000000|2022-02-28
+B|2022|Commercial business, Reportable segments [member]|6122000000|359000000|2022-02-28
+B|2023|Construction machinery business, Reportable segments [member]|69049000000|3794000000|2023-02-28
+B|2023|Real estate business, Reportable segments [member]|5817000000|1585000000|2023-02-28
+B|2023|Commercial business, Reportable segments [member]|4003000000|385000000|2023-02-28
+B|2024|Construction machinery business, Reportable segments [member]|72682000000|3046000000|2024-02-28
+B|2024|Commercial business|8933000000|422000000|2024-02-28
+B|2024|Real estate business|7038000000|2072000000|2024-02-28
+B|2024|Construction machinery business|72682000000|3046000000|2024-02-29
+B|2024|Commercial business|8933000000|422000000|2024-02-29
+B|2024|Real estate business|7038000000|2072000000|2024-02-29
+B|2025|Construction machinery business, Reportable segments [member]|74258000000|3314000000|2025-02-28
+B|2025|Real estate business|7483000000|2503000000|2025-02-28
+B|2025|Commercial business|10579000000|572000000|2025-02-28
+B|2026|Construction machinery business|76838000000|2796000000|2026-02-28
+B|2026|Real estate business, Reportable segments [member]|5597000000|1843000000|2026-02-28
+B|2026|Commercial business|10787000000|639000000|2026-02-28

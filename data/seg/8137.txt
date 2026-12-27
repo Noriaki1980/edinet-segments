@@ -1,0 +1,37 @@
+#|8137|サンワテクノス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan|104132000000|2333000000|2018-03-31
+B|2018|Asia|35786000000|1489000000|2018-03-31
+B|2018|Europe and the United States|6056000000|310000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|784000000|-20000000|2018-03-31
+B|2019|Japan|104427000000|1939000000|2019-03-31
+B|2019|Asia|34050000000|1208000000|2019-03-31
+B|2019|Europe and the United States|6051000000|254000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|881000000|3000000|2019-03-31
+B|2020|Japan|100938000000|1285000000|2020-03-31
+B|2020|Asia|30511000000|592000000|2020-03-31
+B|2020|Europe and the United States|5524000000|-84000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|967000000|7000000|2020-03-31
+B|2021|Japan|98011000000|1197000000|2021-03-31
+B|2021|Asia|32017000000|917000000|2021-03-31
+B|2021|Europe and the United States|3849000000|-1000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|890000000|16000000|2021-03-31
+B|2022|Japan|101074000000|3049000000|2022-03-31
+B|2022|Asia|47188000000|1924000000|2022-03-31
+B|2022|Europe and the United States|5429000000|-108000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|721000000|-16000000|2022-03-31
+B|2023|Japan|115891000000|5354000000|2023-03-31
+B|2023|Asia|58475000000|2581000000|2023-03-31
+B|2023|Europe and the United States|5821000000|-48000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|825000000|-3000000|2023-03-31
+B|2024|Japan|102854000000|3638000000|2024-03-31
+B|2024|Asia|56450000000|2344000000|2024-03-31
+B|2024|Europe and the United States|6096000000|147000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|736000000|-10000000|2024-03-31
+B|2025|Japan|90843000000|2172000000|2025-03-31
+B|2025|Asia|42278000000|1125000000|2025-03-31
+B|2025|Europe and the United States|5631000000|46000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|827000000|10000000|2025-03-31
+B|2026|Japan|101705000000|2912000000|2026-03-31
+B|2026|Asia|40005000000|1012000000|2026-03-31
+B|2026|Europe and the United States|5788000000|50000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|829000000|32000000|2026-03-31
