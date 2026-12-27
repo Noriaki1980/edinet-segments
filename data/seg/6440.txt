@@ -1,0 +1,28 @@
+#|6440|JUKI株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Sewing machinery and systems, Reportable segments [member]|69055000000|5881000000|2017-12-31
+B|2017|Industrial products and systems, Reportable segments [member]|34280000000|2820000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|324000000|47000000|2017-12-31
+B|2018|Sewing machinery and systems, Reportable segments [member]|73615000000|5186000000|2018-12-31
+B|2018|Industrial products and systems, Reportable segments [member]|38182000000|4156000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|266000000|64000000|2018-12-31
+B|2019|Sewing machinery and systems, Reportable segments [member]|64260000000|2680000000|2019-12-31
+B|2019|Industrial products and systems, Reportable segments [member]|34671000000|1853000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|237000000|86000000|2019-12-31
+B|2020|Sewing machinery and systems, Reportable segments [member]|42732000000|-2201000000|2020-12-31
+B|2020|Industrial products and systems, Reportable segments [member]|27447000000|-42000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|221000000|90000000|2020-12-31
+B|2021|Sewing machinery and systems|63213000000|1517000000|2021-12-31
+B|2021|Industrial products and systems|37834000000|2865000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|244000000|75000000|2021-12-31
+B|2022|Sewing machinery and systems|79937000000|119000000|2022-12-31
+B|2022|Industrial products and systems|37253000000|1942000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|263000000|45000000|2022-12-31
+B|2023|Sewing machinery and systems|58204000000|-3300000000|2023-12-31
+B|2023|Industrial products and systems|36231000000|392000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|314000000|82000000|2023-12-31
+B|2024|Sewing machinery and systems|62496000000|-2439000000|2024-12-31
+B|2024|Industrial products and systems|32385000000|757000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|304000000|-2000000|2024-12-31
+B|2025|Sewing Machinery Business|66616000000|3231000000|2025-12-31
+B|2025|Industrial Equipment Business|21847000000|-534000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|297000000|-42000000|2025-12-31

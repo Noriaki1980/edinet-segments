@@ -1,0 +1,28 @@
+#|6419|株式会社マースグループホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Amusement-related business|14318815000|2979667000|2018-03-31
+B|2018|Automatic identification system-related business|7406745000|960610000|2018-03-31
+B|2018|Hotel-related business|1702129000|-429643000|2018-03-31
+B|2019|Amusement-related business|16227618000|4100279000|2019-03-31
+B|2019|Automatic identification system-related business|6090715000|826830000|2019-03-31
+B|2019|Hotel-related business|2027318000|-106756000|2019-03-31
+B|2020|Amusement-related business|14266024000|3407160000|2020-03-31
+B|2020|Automatic identification system-related business|6186767000|766291000|2020-03-31
+B|2020|Hotel-related business|2110035000|-141913000|2020-03-31
+B|2021|Amusement-related business|8782367000|1572243000|2021-03-31
+B|2021|Automatic identification system-related business|4746557000|437242000|2021-03-31
+B|2021|Hotel-related business|1231900000|-624316000|2021-03-31
+B|2022|Automatic identification system-related business|4915442000|573506000|2022-03-31
+B|2022|Amusement-related business|9001975000|1837664000|2022-03-31
+B|2022|Hotel-related business|1186029000|-574815000|2022-03-31
+B|2023|Amusement-related business|13395587000|3963117000|2023-03-31
+B|2023|Automatic identification system-related business|5126923000|626896000|2023-03-31
+B|2023|Hotel-related business|1824148000|-240587000|2023-03-31
+B|2024|Amusement-related business|29380562000|11575199000|2024-03-31
+B|2024|Automatic identification system-related business|4943242000|450298000|2024-03-31
+B|2024|Hotel-related business|2251335000|-102161000|2024-03-31
+B|2025|Amusement-related business|33511554000|11942873000|2025-03-31
+B|2025|smart solution system-related business|6118427000|712784000|2025-03-31
+B|2025|Hotel-related business|2620789000|75187000|2025-03-31
+B|2026|Amusement-related business|23503777000|8494052000|2026-03-31
+B|2026|smart solution system-related business|6022688000|726988000|2026-03-31
+B|2026|Hotel-related business|2754691000|87493000|2026-03-31

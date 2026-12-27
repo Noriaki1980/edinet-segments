@@ -1,0 +1,25 @@
+#|6413|理想科学工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Printing equipment business|84293000000|3489000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1213000000|380000000|2018-03-31
+B|2019|Printing equipment business|82556000000|3268000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1343000000|503000000|2019-03-31
+B|2020|Printing equipment business|76704000000|2021000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1361000000|521000000|2020-03-31
+B|2021|Printing equipment business|67063000000|817000000|2021-03-31
+B|2021|Real estate business|1014000000|702000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|355000000|-124000000|2021-03-31
+B|2022|Printing equipment business|67834000000|3560000000|2022-03-31
+B|2022|Real estate business|1094000000|794000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|384000000|-190000000|2022-03-31
+B|2023|Printing equipment business|73030000000|5323000000|2023-03-31
+B|2023|Real estate business|1095000000|796000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|528000000|-165000000|2023-03-31
+B|2024|Printing equipment business|72874000000|4646000000|2024-03-31
+B|2024|Real estate business|1094000000|761000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|633000000|-152000000|2024-03-31
+B|2025|Printing equipment related business|77042000000|5906000000|2025-03-31
+B|2025|Real estate business|1025000000|622000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|656000000|-345000000|2025-03-31
+B|2026|Printing equipment related business|77317000000|4838000000|2026-03-31
+B|2026|Real estate business|1061000000|642000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|611000000|-369000000|2026-03-31

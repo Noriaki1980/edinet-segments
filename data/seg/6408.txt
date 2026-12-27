@@ -1,0 +1,28 @@
+#|6408|小倉クラッチ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Transportation Products, Reportable segments [member]|28042000000|878000000|2018-03-31
+B|2018|Industrial Products, Reportable segments [member]|11206000000|285000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1232000000|113000000|2018-03-31
+B|2019|Transportation Products, Reportable segments [member]|28743000000|761000000|2019-03-31
+B|2019|Industrial Products, Reportable segments [member]|11153000000|134000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1127000000|106000000|2019-03-31
+B|2020|Transportation Products, Reportable segments [member]|29852000000|966000000|2020-03-31
+B|2020|Industrial Products, Reportable segments [member]|9455000000|-339000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1349000000|90000000|2020-03-31
+B|2021|Transportation Products, Reportable segments [member]|23791000000|-345000000|2021-03-31
+B|2021|Industrial Products, Reportable segments [member]|8779000000|-170000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1037000000|37000000|2021-03-31
+B|2022|Transportation Products, Reportable segments [member]|26835000000|-1108000000|2022-03-31
+B|2022|Industrial Products, Reportable segments [member]|11148000000|91000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|930000000|15000000|2022-03-31
+B|2023|Transportation Products, Reportable segments [member]|29866000000|-39000000|2023-03-31
+B|2023|Industrial Products, Reportable segments [member]|13777000000|530000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|558000000|6000000|2023-03-31
+B|2024|Transportation Products|30891000000|-330000000|2024-03-31
+B|2024|Industrial Products|12116000000|30000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|483000000|-21000000|2024-03-31
+B|2025|Transportation Products|31648000000|287000000|2025-03-31
+B|2025|Industrial Products, Reportable segments [member]|11822000000|178000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|436000000|-1000000|2025-03-31
+B|2026|Transportation Products, Reportable segments [member]|28866000000|789000000|2026-03-31
+B|2026|Industrial Products|12308000000|574000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|490000000|17000000|2026-03-31

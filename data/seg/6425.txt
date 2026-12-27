@@ -1,0 +1,28 @@
+#|6425|株式会社ユニバーサルエンターテインメント|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Pachislot and Pachinko Business|50346000000|9343000000|2017-12-31
+B|2017|Casino Resort Business|16051000000|-9024000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1918000000|331000000|2017-12-31
+B|2018|Amusement Equipments Business|42368000000|-1705000000|2018-12-31
+B|2018|Integrated Resort Business|48939000000|-6206000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1722000000|972000000|2018-12-31
+B|2019|Amusement Equipments Business|51687000000|10811000000|2019-12-31
+B|2019|Integrated Resort Business|71408000000|-1391000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1509000000|531000000|2019-12-31
+B|2020|Amusement Equipments Business|61792000000|20382000000|2020-12-31
+B|2020|Integrated Resort Business|27699000000|-9034000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1200000000|276000000|2020-12-31
+B|2021|Amusement Equipments Business|54186000000|13311000000|2021-12-31
+B|2021|Integrated Resort Business|35234000000|-1865000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|854000000|-153000000|2021-12-31
+B|2022|Amusement Equipments Business|68268000000|19818000000|2022-12-31
+B|2022|Integrated Resort Business|71771000000|3780000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|785000000|30000000|2022-12-31
+B|2023|Amusement Equipments Business|80980000000|24082000000|2023-12-31
+B|2023|Integrated Resort Business|96947000000|14367000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|831000000|285000000|2023-12-31
+B|2024|Amusement Equipments Business|43504000000|7312000000|2024-12-31
+B|2024|Integrated Resort Business|81981000000|2871000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|476000000|349000000|2024-12-31
+B|2025|Amusement Equipments Business|56708000000|10662000000|2025-12-31
+B|2025|Integrated Resort Business|65409000000|-7114000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|534000000|615000000|2025-12-31
