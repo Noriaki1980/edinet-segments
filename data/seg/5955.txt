@@ -1,0 +1,45 @@
+#|5955|株式会社ワイズホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Metal products, Reportable segments[member]|7218264000|613457000|2018-03-31
+B|2018|Electric wire and cable, Reportable segments[member]|1397897000|20428000|2018-03-31
+B|2018|Real estate, Reportable segments[member]|197559000|110883000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|82848000|-9753000|2018-03-31
+B|2019|Metal products, Reportable segments[member]|7173535000|516306000|2019-03-31
+B|2019|Electric wire and cable, Reportable segments[member]|1402202000|34606000|2019-03-31
+B|2019|Real estate, Reportable segments[member]|204865000|118965000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|549248000|11477000|2019-03-31
+B|2020|Metal products, Reportable segments[member]|7153965000|405326000|2020-03-31
+B|2020|Electric wire and cable, Reportable segments[member]|1197583000|-586000|2020-03-31
+B|2020|Real estate, Reportable segments[member]|265949000|148875000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|909028000|53792000|2020-03-31
+B|2021|Metal products, Reportable segments[member]|6481454000|445095000|2021-03-31
+B|2021|Electric wire and cable, Reportable segments[member]|1173603000|46434000|2021-03-31
+B|2021|Real estate, Reportable segments[member]|244444000|122626000|2021-03-31
+B|2021|Aaa, Reportable segment [member]|1386983000|104877000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|46223000|12092000|2021-03-31
+B|2022|Metal products|7501573000|635725000|2022-03-31
+B|2022|Electric wire and cable|1494401000|78407000|2022-03-31
+B|2022|Real estate|236889000|117244000|2022-03-31
+B|2022|Chemical products|1752271000|141677000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45120000|13009000|2022-03-31
+B|2023|Metal products|7909964000|507761000|2023-03-31
+B|2023|Electric wire and cable, Reportable segments[member]|1621012000|97624000|2023-03-31
+B|2023|Real estate|235654000|100518000|2023-03-31
+B|2023|Chemical products|2091906000|168467000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|55491000|15310000|2023-03-31
+B|2024|Metal products|7891236000|269604000|2024-03-31
+B|2024|Electric Components|1646120000|31398000|2024-03-31
+B|2024|Real estate|243292000|114297000|2024-03-31
+B|2024|Chemical products|2299879000|170956000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|72473000|2163000|2024-03-31
+B|2025|Metal products, Reportable segments[member]|7859797000|351251000|2025-03-31
+B|2025|Electric Components|1457108000|-1166000|2025-03-31
+B|2025|Real estate|247487000|121179000|2025-03-31
+B|2025|Chemical products|2162401000|149316000|2025-03-31
+B|2025|Solar power business|74716000|8638000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1140000|16566000|2025-03-31
+B|2026|Metal products|8273712000|408352000|2026-03-31
+B|2026|Electric Components, Reportable segment [member]|1787940000|40504000|2026-03-31
+B|2026|Real estate|251119000|122701000|2026-03-31
+B|2026|Chemical products|2337427000|122756000|2026-03-31
+B|2026|Solar power business|73030000|12616000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2280000|49124000|2026-03-31

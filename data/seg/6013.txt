@@ -1,0 +1,37 @@
+#|6013|株式会社タクマ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Domestic environment and energy, Reportable segments [member]|89849000000|10487000000|2018-03-31
+B|2018|Overseas environment and energy, Reportable segments [member]|3401000000|78000000|2018-03-31
+B|2018|Package boiler, Reportable segments [member]|17266000000|1015000000|2018-03-31
+B|2018|Equipment and system business, Reportable segments [member]|7681000000|228000000|2018-03-31
+B|2019|Domestic environment and energy, Reportable segments [member]|93557000000|12405000000|2019-03-31
+B|2019|Package boiler, Reportable segments [member]|16867000000|904000000|2019-03-31
+B|2019|Equipment and system business, Reportable segments [member]|8467000000|361000000|2019-03-31
+B|2019|Overseas environment and energy, Reportable segments [member]|3057000000|163000000|2019-03-31
+B|2020|Domestic environment and energy, Reportable segments [member]|107898000000|10619000000|2020-03-31
+B|2020|Package boiler, Reportable segments [member]|17821000000|966000000|2020-03-31
+B|2020|Equipment and system business, Reportable segments [member]|7607000000|384000000|2020-03-31
+B|2020|Overseas environment and energy, Reportable segments [member]|1126000000|-202000000|2020-03-31
+B|2021|Domestic environment and energy, Reportable segments [member]|120453000000|11475000000|2021-03-31
+B|2021|Package boiler, Reportable segments [member]|16891000000|640000000|2021-03-31
+B|2021|Equipment and system business, Reportable segments [member]|8195000000|876000000|2021-03-31
+B|2021|Overseas environment and energy, Reportable segments [member]|1186000000|-140000000|2021-03-31
+B|2022|Domestic environment and energy, Reportable segments [member]|108126000000|10906000000|2022-03-31
+B|2022|Package boiler, Reportable segments [member]|16467000000|672000000|2022-03-31
+B|2022|Equipment and system business, Reportable segments [member]|8567000000|656000000|2022-03-31
+B|2022|Overseas environment and energy, Reportable segments [member]|931000000|-218000000|2022-03-31
+B|2023|Domestic environment and energy|115693000000|14875000000|2023-03-31
+B|2023|Package boiler|17285000000|915000000|2023-03-31
+B|2023|Equipment and system business|8344000000|826000000|2023-03-31
+B|2023|Overseas environment and energy|1327000000|-172000000|2023-03-31
+B|2024|Domestic environment and energy|118886000000|11228000000|2024-03-31
+B|2024|Package boiler|18440000000|1177000000|2024-03-31
+B|2024|Equipment and system business|9434000000|341000000|2024-03-31
+B|2024|Overseas environment and energy, Reportable segments [member]|2405000000|184000000|2024-03-31
+B|2025|Domestic environment and energy|113251000000|13081000000|2025-03-31
+B|2025|Package boiler|19813000000|1394000000|2025-03-31
+B|2025|Equipment and system business|12554000000|890000000|2025-03-31
+B|2025|Overseas environment and energy, Reportable segments [member]|5541000000|1069000000|2025-03-31
+B|2026|Domestic environment and energy|126668000000|15624000000|2026-03-31
+B|2026|Package boiler, Reportable segments [member]|26803000000|1844000000|2026-03-31
+B|2026|Equipment and system business|8520000000|1048000000|2026-03-31
+B|2026|Overseas environment and energy|3627000000|102000000|2026-03-31

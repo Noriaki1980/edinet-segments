@@ -1,0 +1,37 @@
+#|5942|日本フイルコン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Industrial functional filter and conveyer, Reportable segments[member]|18105552000|1661055000|2017-11-30
+B|2017|Electronic component materials and photo masks, Reportable segments [member]|7186338000|606675000|2017-11-30
+B|2017|Environment and water processing related, Reportable segments[member]|2046428000|143104000|2017-11-30
+B|2017|Real estate leasing business, Reportable segments[member]|1040792000|779915000|2017-11-30
+B|2018|Industrial functional filter and conveyer, Reportable segments[member]|18493913000|1481571000|2018-11-30
+B|2018|Electronic component materials and photo masks, Reportable segments [member]|5568712000|318417000|2018-11-30
+B|2018|Environment and water processing related, Reportable segments[member]|1944105000|102868000|2018-11-30
+B|2018|Real estate leasing business, Reportable segments[member]|1047893000|782570000|2018-11-30
+B|2019|Industrial functional filter and conveyer, Reportable segments[member]|17726252000|1264828000|2019-11-30
+B|2019|Electronic component materials and photo masks, Reportable segments [member]|4015459000|-187546000|2019-11-30
+B|2019|Environment and water processing related, Reportable segments[member]|1906847000|113199000|2019-11-30
+B|2019|Real estate leasing business, Reportable segments[member]|1053858000|793144000|2019-11-30
+B|2020|Industrial functional filter and conveyer, Reportable segments[member]|15859342000|740831000|2020-11-30
+B|2020|Electronic component materials and photo masks, Reportable segments [member]|3376588000|-71830000|2020-11-30
+B|2020|Environment and water processing related, Reportable segments[member]|1453542000|-87582000|2020-11-30
+B|2020|Real estate leasing business, Reportable segments[member]|1052110000|793420000|2020-11-30
+B|2021|Industrial functional filter and conveyer, Reportable segments[member]|16838548000|973931000|2021-11-30
+B|2021|Electronic component materials and photo masks, Reportable segments [member]|4172559000|372906000|2021-11-30
+B|2021|Environment and water processing related, Reportable segments[member]|2746989000|254338000|2021-11-30
+B|2021|Real estate leasing business, Reportable segments[member]|1023783000|770127000|2021-11-30
+B|2022|Industrial functional filter and conveyer|18775100000|1038693000|2022-11-30
+B|2022|Electronic component materials and photo masks|3926882000|449589000|2022-11-30
+B|2022|Environment and water processing related|2214539000|64304000|2022-11-30
+B|2022|Real estate leasing business|1033915000|779167000|2022-11-30
+B|2023|Industrial functional filter and conveyer|18497272000|769010000|2023-11-30
+B|2023|Electronic component materials and photo masks|4162905000|369918000|2023-11-30
+B|2023|Environment and water processing related|4291760000|26821000|2023-11-30
+B|2023|Real estate leasing business|1034385000|787315000|2023-11-30
+B|2024|Industrial functional filter and conveyer|20088115000|1134842000|2024-11-30
+B|2024|Electronic component materials and photo masks|4365082000|499916000|2024-11-30
+B|2024|Environment and water processing related|3153246000|-62936000|2024-11-30
+B|2024|Real estate leasing business|1032658000|780617000|2024-11-30
+B|2025|Industrial functional filter and conveyer|20030658000|786074000|2025-11-30
+B|2025|Electronic component materials and photo masks|4556913000|368599000|2025-11-30
+B|2025|Environment and water processing related|2223071000|64020000|2025-11-30
+B|2025|Real estate leasing business, Reportable segments[member]|1031501000|779016000|2025-11-30

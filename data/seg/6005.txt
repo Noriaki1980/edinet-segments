@@ -1,0 +1,50 @@
+#|6005|三浦工業株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Boiler sales business|58194000000|4539000000|2018-03-31
+B|2018|Maintenance business|29609000000|7896000000|2018-03-31
+B|2018|Laundry business|13880000000|55000000|2018-03-31
+B|2018|Overseas boiler sales business|18065000000|1104000000|2018-03-31
+B|2018|Overseas maintenance business|5075000000|292000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|59000000|39000000|2018-03-31
+B|2019|Boiler sales business|61490000000|4899000000|2019-03-31
+B|2019|Laundry business|20005000000|1306000000|2019-03-31
+B|2019|Maintenance business|31562000000|8278000000|2019-03-31
+B|2019|Overseas boiler sales business|20251000000|1651000000|2019-03-31
+B|2019|Overseas maintenance business|5503000000|384000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|66000000|62000000|2019-03-31
+B|2020|Boiler sales business|64345000000|5194000000|2020-03-31
+B|2020|Laundry business|19040000000|1073000000|2020-03-31
+B|2020|Maintenance business|33000000000|9414000000|2020-03-31
+B|2020|Overseas boiler sales business|20717000000|2105000000|2020-03-31
+B|2020|Overseas maintenance business|6484000000|784000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56000000|31000000|2020-03-31
+B|2021|Boiler sales business|60416000000|4882000000|2021-03-31
+B|2021|Laundry business|12583000000|178000000|2021-03-31
+B|2021|Maintenance business|34797000000|9524000000|2021-03-31
+B|2021|Overseas boiler sales business|19707000000|2054000000|2021-03-31
+B|2021|Overseas maintenance business|7173000000|1236000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54000000|54000000|2021-03-31
+B|2022|Boiler sales business|63122000000|5831000000|2022-03-31
+B|2022|Laundry business|13112000000|322000000|2022-03-31
+B|2022|Maintenance business|37012000000|9637000000|2022-03-31
+B|2022|Overseas boiler sales business|22476000000|2357000000|2022-03-31
+B|2022|Overseas maintenance business|7761000000|1310000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|58000000|68000000|2022-03-31
+B|2023|Boiler sales business|66199000000|6803000000|2023-03-31
+B|2023|Laundry business|17421000000|701000000|2023-03-31
+B|2023|Maintenance business|38605000000|10164000000|2023-03-31
+B|2023|Overseas boiler sales business|26517000000|2972000000|2023-03-31
+B|2023|Overseas maintenance business|9573000000|1394000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|59000000|45000000|2023-03-31
+B|2024|Boiler sales business|77358000000|7560000000|2024-03-31
+B|2024|Maintenance business|41439000000|11392000000|2024-03-31
+B|2024|Overseas boiler sales business|29672000000|2803000000|2024-03-31
+B|2024|Overseas maintenance business|11167000000|1439000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56000000|43000000|2024-03-31
+B|2025|Boiler sales business|84156000000|7492000000|2025-03-31
+B|2025|Maintenance business|44604000000|12382000000|2025-03-31
+B|2025|Overseas boiler sales business|79742000000|8159000000|2025-03-31
+B|2025|Overseas maintenance business|42755000000|7549000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|81000000|98000000|2025-03-31
+B|2026|Japan|138818000000|21530000000|2026-03-31
+B|2026|Americas|91264000000|10344000000|2026-03-31
+B|2026|Asia and others|38617000000|3851000000|2026-03-31

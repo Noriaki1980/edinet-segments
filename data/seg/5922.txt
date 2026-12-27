@@ -1,0 +1,24 @@
+#|5922|那須電機鉄工株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electric and communication related, Reportable segments [member]|10660027000|903335000|2018-03-31
+B|2018|Construction and road related, Reportable segments [member]|5009766000|182197000|2018-03-31
+B|2018|Glass and plastic related, Reportable segments [member]|2570052000|112118000|2018-03-31
+B|2019|Electric and communication related, Reportable segments [member]|11321753000|898768000|2019-03-31
+B|2019|Construction and road related, Reportable segments [member]|4787585000|262572000|2019-03-31
+B|2019|Glass and plastic related, Reportable segments [member]|2721403000|274529000|2019-03-31
+B|2020|Electric and communication related, Reportable segments [member]|13715444000|2321677000|2020-03-31
+B|2020|Construction and road related, Reportable segments [member]|5397578000|415731000|2020-03-31
+B|2020|Glass and plastic related, Reportable segments [member]|2567803000|230044000|2020-03-31
+B|2021|Electric and communication related, Reportable segments [member]|13099692000|2275288000|2021-03-31
+B|2021|Construction and road related, Reportable segments [member]|4513531000|-34247000|2021-03-31
+B|2021|Glass and plastic related, Reportable segments [member]|3974813000|193087000|2021-03-31
+B|2022|Electric and communication related, Reportable segments [member]|15235853000|3038626000|2022-03-31
+B|2022|Construction and road related|4061499000|165547000|2022-03-31
+B|2022|Glass and plastic related|3660496000|137779000|2022-03-31
+B|2023|Electric and communication infrastructure related|18132887000|2818804000|2023-03-31
+B|2023|Transportation infrastructure related|3923542000|165525000|2023-03-31
+B|2024|Electric and communication infrastructure related|18810281000|2569131000|2024-03-31
+B|2024|Transportation infrastructure related|4524427000|631647000|2024-03-31
+B|2025|Electric and communication infrastructure related|18775402000|2877131000|2025-03-31
+B|2025|Transportation infrastructure related|4164468000|370441000|2025-03-31
+B|2026|Electric and communication infrastructure related|19589265000|3069357000|2026-03-31
+B|2026|Transportation infrastructure related|4158034000|488773000|2026-03-31

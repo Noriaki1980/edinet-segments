@@ -1,0 +1,46 @@
+#|5930|文化シヤッター株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Shutters|51922000000|5604000000|2018-03-31
+B|2018|Construction related materials|71892000000|1727000000|2018-03-31
+B|2018|Service|19711000000|2285000000|2018-03-31
+B|2018|Refurbishments|8072000000|207000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3916000000|191000000|2018-03-31
+B|2019|Shutters|64608000000|7872000000|2019-03-31
+B|2019|Construction related materials|75551000000|1155000000|2019-03-31
+B|2019|Service|23477000000|3843000000|2019-03-31
+B|2019|Refurbishments|6955000000|86000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4069000000|231000000|2019-03-31
+B|2020|Shutters|66983000000|7165000000|2020-03-31
+B|2020|Construction related materials|79401000000|804000000|2020-03-31
+B|2020|Service|25249000000|4466000000|2020-03-31
+B|2020|Refurbishments|7099000000|90000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5505000000|718000000|2020-03-31
+B|2021|Shutters|63987000000|7582000000|2021-03-31
+B|2021|Construction related materials|73093000000|2276000000|2021-03-31
+B|2021|Service|24287000000|3706000000|2021-03-31
+B|2021|Refurbishments|5220000000|-179000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6554000000|1101000000|2021-03-31
+B|2022|Shutters|70019000000|6687000000|2022-03-31
+B|2022|Construction related materials|74874000000|1742000000|2022-03-31
+B|2022|Service|25179000000|4039000000|2022-03-31
+B|2022|Refurbishments|5733000000|-135000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6506000000|906000000|2022-03-31
+B|2023|Shutters|78891000000|6233000000|2023-03-31
+B|2023|Construction related materials|80481000000|2645000000|2023-03-31
+B|2023|Service|26774000000|4539000000|2023-03-31
+B|2023|Refurbishments|6367000000|62000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6665000000|940000000|2023-03-31
+B|2024|Shutters|91094000000|8718000000|2024-03-31
+B|2024|Construction related materials|87870000000|4427000000|2024-03-31
+B|2024|Service|29115000000|5280000000|2024-03-31
+B|2024|Refurbishments|5973000000|-17000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7022000000|1095000000|2024-03-31
+B|2025|Shutters|93196000000|9705000000|2025-03-31
+B|2025|Construction related materials|89979000000|3420000000|2025-03-31
+B|2025|Service|31122000000|5643000000|2025-03-31
+B|2025|Refurbishments|6506000000|47000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7615000000|1263000000|2025-03-31
+B|2026|Shutters|94193000000|10117000000|2026-03-31
+B|2026|Construction related materials|93511000000|3605000000|2026-03-31
+B|2026|Service|32596000000|5713000000|2026-03-31
+B|2026|Refurbishments|6940000000|115000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9040000000|1560000000|2026-03-31

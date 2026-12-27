@@ -1,0 +1,37 @@
+#|5851|リョービ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2018|Die castings|196377000000|10561000000|2018-03-31
+B|2018|Power tools and builders' hardware|23113000000|1466000000|2018-03-31
+B|2018|Printing equipment|27473000000|1177000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|227000000|7000000|2018-03-31
+B|2018|Die castings|188403000000|12580000000|2018-12-31
+B|2018|Power tools and builders' hardware|7885000000|372000000|2018-12-31
+B|2018|Printing equipment|19704000000|603000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|193000000|22000000|2018-12-31
+B|2019|Die castings|185938000000|7659000000|2019-12-31
+B|2019|Power tools and builders' hardware|10712000000|697000000|2019-12-31
+B|2019|Printing equipment|23661000000|144000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|207000000|-5000000|2019-12-31
+B|2020|Die castings|145869000000|-1612000000|2020-12-31
+B|2020|Power tools and builders' hardware|9406000000|799000000|2020-12-31
+B|2020|Printing equipment|15513000000|-944000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|183000000|-31000000|2020-12-31
+B|2021|Die castings|169898000000|-1449000000|2021-12-31
+B|2021|Power tools and builders' hardware|9574000000|362000000|2021-12-31
+B|2021|Printing equipment|18393000000|-417000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|205000000|-18000000|2021-12-31
+B|2022|Die castings|215726000000|5232000000|2022-12-31
+B|2022|Power tools and builders' hardware|10145000000|226000000|2022-12-31
+B|2022|Printing equipment|23417000000|1506000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|232000000|4000000|2022-12-31
+B|2023|Die castings|247551000000|10916000000|2023-12-31
+B|2023|Power tools and builders' hardware|10823000000|172000000|2023-12-31
+B|2023|Printing equipment|24094000000|1136000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|223000000|-10000000|2023-12-31
+B|2024|Die castings|257909000000|8994000000|2024-12-31
+B|2024|Power tools and builders' hardware|11040000000|-413000000|2024-12-31
+B|2024|Printing equipment|24120000000|934000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|243000000|-20000000|2024-12-31
+B|2025|Die castings|274310000000|11257000000|2025-12-31
+B|2025|Power tools and builders' hardware|10874000000|119000000|2025-12-31
+B|2025|Printing equipment|23667000000|1321000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|260000000|-32000000|2025-12-31

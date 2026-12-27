@@ -1,0 +1,41 @@
+#|5902|ホッカンホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Container Business, Reportable segments [member]|40236000000|998000000|2018-03-31
+B|2018|Filling Business, Reportable segments [member]|69841000000|5198000000|2018-03-31
+B|2018|Machinery Production Business, Reportable segments [member]|3279000000|246000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5916000000|-124000000|2018-03-31
+B|2019|Container Business, Reportable segments [member]|42088000000|220000000|2019-03-31
+B|2019|Filling Business, Reportable segments [member]|76370000000|6634000000|2019-03-31
+B|2019|Machinery Production Business, Reportable segments [member]|3313000000|359000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6984000000|433000000|2019-03-31
+B|2020|Container Business, Reportable segments [member]|40535000000|429000000|2020-03-31
+B|2020|Filling Business, Reportable segments [member]|71540000000|6416000000|2020-03-31
+B|2020|Machinery Production Business, Reportable segments [member]|3127000000|299000000|2020-03-31
+B|2020|Global business, Reportable segment [member]|10033000000|400000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2503000000|-15000000|2020-03-31
+B|2021|Container Business, Reportable segments [member]|35237000000|-224000000|2021-03-31
+B|2021|Filling Business, Reportable segments [member]|60587000000|2458000000|2021-03-31
+B|2021|Machinery Production Business, Reportable segments [member]|2914000000|51000000|2021-03-31
+B|2021|Global business, Reportable segment [member]|8547000000|23000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2079000000|-48000000|2021-03-31
+B|2022|Container Business, Reportable segments [member]|33334000000|-631000000|2022-03-31
+B|2022|Filling Business, Reportable segments [member]|35187000000|3011000000|2022-03-31
+B|2022|Machinery Production Business, Reportable segments [member]|3470000000|-142000000|2022-03-31
+B|2022|Global business, Reportable segment [member]|12742000000|791000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1593000000|-46000000|2022-03-31
+B|2023|Container Business, Reportable segments [member]|35635000000|-1289000000|2023-03-31
+B|2023|Filling Business, Reportable segments [member]|37565000000|1652000000|2023-03-31
+B|2023|Machinery Production Business, Reportable segments [member]|3273000000|-27000000|2023-03-31
+B|2023|Global business, Reportable segment [member]|15455000000|774000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1730000000|92000000|2023-03-31
+B|2024|Container Business|31650000000|1674000000|2024-03-31
+B|2024|Filling Business|38158000000|2908000000|2024-03-31
+B|2024|Global business|17004000000|1277000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4120000000|368000000|2024-03-31
+B|2025|Container Business, Reportable segments [member]|31359000000|1091000000|2025-03-31
+B|2025|Filling Business|39442000000|3523000000|2025-03-31
+B|2025|Global business, Reportable segment [member]|17979000000|1289000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3638000000|656000000|2025-03-31
+B|2026|Container Business|31738000000|1678000000|2026-03-31
+B|2026|Filling Business|39780000000|3816000000|2026-03-31
+B|2026|Global business|15378000000|25000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3660000000|362000000|2026-03-31

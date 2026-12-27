@@ -1,0 +1,23 @@
+#|5857|ＡＲＥホールディングス株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Precious metals|74593000000|11137000000|2018-03-31
+B|2018|Environmental preservation|16168000000|3504000000|2018-03-31
+B|2018|Life and health|25035000000|1588000000|2018-03-31
+B|2019|Precious metals|87804000000|11992000000|2019-03-31
+B|2019|Environmental preservation|17156000000|3530000000|2019-03-31
+B|2019|Life and health|23708000000|1512000000|2019-03-31
+B|2020|Precious metals|113755000000|18022000000|2020-03-31
+B|2020|Environmental preservation|20713000000|4355000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1094000000|3000000|2020-03-31
+B|2021|Precious metals|144795000000|24037000000|2021-03-31
+B|2021|Environmental preservation|19981000000|3833000000|2021-03-31
+B|2022|Precious metals|173875000000|26596000000|2022-03-31
+B|2022|Environmental preservation|18566000000|3738000000|2022-03-31
+B|2023|Precious metals|274205000000|19797000000|2023-03-31
+B|2023|Environmental preservation|18240000000|3841000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3000000|-786000000|2023-03-31
+B|2024|Precious metals|322218000000|12716000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34000000|-348000000|2024-03-31
+B|2025|Precious metals|506130000000|18339000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|80000000|-273000000|2025-03-31
+B|2026|Precious metals|569863000000|35424000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|129000000|-181000000|2026-03-31

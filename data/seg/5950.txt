@@ -1,0 +1,19 @@
+#|5950|日本パワーファスニング株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-12-31 · 6 FYs
+B|2016|fastener for construction, and tool associated business|7532873000|190499000|2016-12-31
+B|2016|Part associated business, such as a car and a household appliance|558839000|33088000|2016-12-31
+B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11144000|6228000|2016-12-31
+B|2017|fastener for construction, and tool associated business|7203661000|129833000|2017-12-31
+B|2017|Part associated business, such as a car and a household appliance|584946000|41589000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10976000|5970000|2017-12-31
+B|2018|fastener for construction, and tool associated business|6789378000|-106400000|2018-12-31
+B|2018|Part associated business, such as a car and a household appliance|600349000|33079000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10913000|5290000|2018-12-31
+B|2019|fastener for construction, and tool associated business|6661854000|-182560000|2019-12-31
+B|2019|Part associated business, such as a car and a household appliance|421450000|6699000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10520000|5105000|2019-12-31
+B|2020|fastener for construction, and tool associated business|5266885000|-44799000|2020-12-31
+B|2020|Part associated business, such as a car and a household appliance|39234000|-20843000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3681000|1696000|2020-12-31
+B|2021|fastener for construction, and tool associated business|5328517000|171272000|2021-12-31
+B|2021|Part associated business, such as a car and a household appliance|1519000|-439000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1140000|-118000|2021-12-31

@@ -1,0 +1,13 @@
+#|5831|株式会社しずおかフィナンシャルグループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Banking|242547000000|70506000000|2023-03-31
+B|2023|Leasing|35069000000|1566000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9769000000|2108000000|2023-03-31
+B|2024|Banking|295180000000|89605000000|2024-03-31
+B|2024|Leasing|32370000000|1711000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18975000000|60558000000|2024-03-31
+B|2025|Banking|294698000000|94983000000|2025-03-31
+B|2025|Leasing|32527000000|1747000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14051000000|41492000000|2025-03-31
+B|2026|Banking|389685000000|122758000000|2026-03-31
+B|2026|Leasing|32318000000|1621000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16542000000|63135000000|2026-03-31

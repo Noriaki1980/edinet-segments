@@ -1,0 +1,17 @@
+#|5832|株式会社ちゅうぎんフィナンシャルグループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Banking|164419000000|30360000000|2023-03-31
+B|2023|Leasing|14019000000|3640000000|2023-03-31
+B|2023|Securities|2903000000|239000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2242000000|11970000000|2023-03-31
+B|2024|Banking|166215000000|28749000000|2024-03-31
+B|2024|Leasing|11918000000|821000000|2024-03-31
+B|2024|Securities|3895000000|809000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2631000000|7749000000|2024-03-31
+B|2025|Banking|190249000000|35796000000|2025-03-31
+B|2025|Leasing|14552000000|685000000|2025-03-31
+B|2025|Securities|3878000000|868000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3053000000|19482000000|2025-03-31
+B|2026|Banking|226071000000|52480000000|2026-03-31
+B|2026|Leasing|14415000000|550000000|2026-03-31
+B|2026|Securities|4950000000|1360000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3636000000|38285000000|2026-03-31

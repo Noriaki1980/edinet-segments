@@ -1,0 +1,19 @@
+#|5956|トーソー株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Interior decoration associated business, Reportable segments [member]|22136164000|775386000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|335473000|20050000|2018-03-31
+B|2019|Interior decoration associated business, Reportable segments [member]|22275875000|675437000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|375662000|12579000|2019-03-31
+B|2020|Interior decoration associated business, Reportable segments [member]|22332074000|891014000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|355829000|9560000|2020-03-31
+B|2021|Interior decoration associated business, Reportable segments [member]|21109432000|1089743000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|312009000|7820000|2021-03-31
+B|2022|Interior decoration associated business|20466428000|769070000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|394985000|16234000|2022-03-31
+B|2023|Interior decoration associated business|20860695000|702231000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|437662000|17730000|2023-03-31
+B|2024|Interior decoration associated business|21140646000|446299000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|464922000|36943000|2024-03-31
+B|2025|Interior decoration associated business|22308317000|715132000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|481456000|31618000|2025-03-31
+B|2026|Interior decoration associated business|22770628000|938413000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|482987000|17094000|2026-03-31

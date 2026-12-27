@@ -1,0 +1,44 @@
+#|5940|不二サッシ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction Material|70904000000|2555000000|2018-03-31
+B|2018|Aluminium Extrusion and Processed Products|21845000000|398000000|2018-03-31
+B|2018|Environmental Engineering|3353000000|204000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2033000000|50000000|2018-03-31
+B|2019|Construction Material|70290000000|2107000000|2019-03-31
+B|2019|Aluminium Extrusion and Processed Products|22519000000|53000000|2019-03-31
+B|2019|Environmental Engineering|3130000000|106000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2314000000|101000000|2019-03-31
+B|2020|Construction Material|75323000000|1571000000|2020-03-31
+B|2020|Aluminium Extrusion and Processed Products|21001000000|25000000|2020-03-31
+B|2020|Environmental Engineering|3144000000|161000000|2020-03-31
+B|2020|Transportation Business|1864000000|302000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|454000000|61000000|2020-03-31
+B|2021|Construction Material|68509000000|1969000000|2021-03-31
+B|2021|Aluminium Extrusion and Processed Products|18491000000|-741000000|2021-03-31
+B|2021|Environmental Engineering|3214000000|251000000|2021-03-31
+B|2021|Transportation Business|1813000000|337000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|367000000|154000000|2021-03-31
+B|2022|Construction Material|65097000000|2077000000|2022-03-31
+B|2022|Aluminium Extrusion and Processed Products|20045000000|-597000000|2022-03-31
+B|2022|Environmental Engineering|2809000000|280000000|2022-03-31
+B|2022|Transportation Business|2222000000|373000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|254000000|116000000|2022-03-31
+B|2023|Construction Material|75178000000|2037000000|2023-03-31
+B|2023|Aluminium Extrusion and Processed Products|21189000000|-566000000|2023-03-31
+B|2023|Environmental Engineering|2651000000|211000000|2023-03-31
+B|2023|Transportation Business|2418000000|340000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|262000000|140000000|2023-03-31
+B|2024|Construction Material|73990000000|2600000000|2024-03-31
+B|2024|Aluminium Extrusion and Processed Products|21332000000|313000000|2024-03-31
+B|2024|Environmental Engineering|2677000000|151000000|2024-03-31
+B|2024|Transportation Business|2978000000|312000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|281000000|162000000|2024-03-31
+B|2025|Construction Material|75365000000|3455000000|2025-03-31
+B|2025|Aluminium Extrusion and Processed Products|23254000000|366000000|2025-03-31
+B|2025|Environmental Engineering|2744000000|161000000|2025-03-31
+B|2025|Transportation Business|3086000000|402000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|303000000|182000000|2025-03-31
+B|2026|Construction Material|71639000000|3752000000|2026-03-31
+B|2026|Aluminium Extrusion and Processed Products|22522000000|262000000|2026-03-31
+B|2026|Environmental Engineering|3323000000|285000000|2026-03-31
+B|2026|Transportation Business|3318000000|395000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|666000000|369000000|2026-03-31

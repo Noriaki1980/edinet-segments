@@ -1,0 +1,54 @@
+#|5918|瀧上工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Steel structure production business|13309000000|706000000|2018-03-31
+B|2018|Real estate lease business|708000000|397000000|2018-03-31
+B|2018|Materials sale business|1658000000|86000000|2018-03-31
+B|2018|Transport business|127000000|8000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35000000|11000000|2018-03-31
+B|2019|Steel structure production business|12333000000|123000000|2019-03-31
+B|2019|Real estate lease business|823000000|483000000|2019-03-31
+B|2019|Materials sale business|1884000000|-7000000|2019-03-31
+B|2019|Transport business|277000000|32000000|2019-03-31
+B|2019|Machine manufacturing business|136000000|1000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33000000|12000000|2019-03-31
+B|2020|Steel structure production business|12986000000|-58000000|2020-03-31
+B|2020|Materials sale business|1600000000|1000000|2020-03-31
+B|2020|Machine manufacturing business|442000000|29000000|2020-03-31
+B|2020|Real estate lease business|864000000|452000000|2020-03-31
+B|2020|Transport business|389000000|14000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33000000|12000000|2020-03-31
+B|2021|Steel structure production business|13081000000|708000000|2021-03-31
+B|2021|Real estate lease business|897000000|541000000|2021-03-31
+B|2021|Materials sale business|1734000000|-62000000|2021-03-31
+B|2021|Transport business|266000000|-15000000|2021-03-31
+B|2021|Machine manufacturing business|157000000|-12000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33000000|16000000|2021-03-31
+B|2022|Steel structure production business|11620000000|-386000000|2022-03-31
+B|2022|Real estate lease business|951000000|551000000|2022-03-31
+B|2022|Materials sale business|1705000000|-41000000|2022-03-31
+B|2022|Transport business|233000000|-33000000|2022-03-31
+B|2022|Machine manufacturing business|135000000|-15000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32000000|17000000|2022-03-31
+B|2023|Steel structure production business|15036000000|60000000|2023-03-31
+B|2023|Real estate lease business|957000000|599000000|2023-03-31
+B|2023|Materials sale business|2342000000|42000000|2023-03-31
+B|2023|Transport business|129000000|-17000000|2023-03-31
+B|2023|Machine manufacturing business|120000000|-10000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30000000|15000000|2023-03-31
+B|2024|Steel structure production business|19593000000|423000000|2024-03-31
+B|2024|Real estate lease business|898000000|511000000|2024-03-31
+B|2024|Materials sale business|2541000000|-32000000|2024-03-31
+B|2024|Machine manufacturing business|108000000|-17000000|2024-03-31
+B|2024|Transport business|153000000|1000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31000000|17000000|2024-03-31
+B|2025|Steel structure production business|20679000000|-545000000|2025-03-31
+B|2025|Real estate lease business|958000000|479000000|2025-03-31
+B|2025|Materials sale business|1812000000|-27000000|2025-03-31
+B|2025|Machine manufacturing business|239000000|-45000000|2025-03-31
+B|2025|Transport business|116000000|28000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33000000|18000000|2025-03-31
+B|2026|Steel structure production business|20697000000|320000000|2026-03-31
+B|2026|Real estate lease business|1044000000|553000000|2026-03-31
+B|2026|Materials sale business|1449000000|-99000000|2026-03-31
+B|2026|Transport business|148000000|46000000|2026-03-31
+B|2026|Machine manufacturing business|62000000|-8000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32000000|18000000|2026-03-31

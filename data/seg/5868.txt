@@ -1,0 +1,13 @@
+#|5868|株式会社ロココ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 4 FYs
+B|2022|ITO and BPO business|4733280000|526857000|2022-12-31
+B|2022|Cloud and solution business|2093381000|134066000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|102364000|26829000|2022-12-31
+B|2023|ITO and BPO business|4516946000|329637000|2023-12-31
+B|2023|Cloud and solution business|2524522000|147869000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|133748000|1543000|2023-12-31
+B|2024|ITO and BPO business, Reportable segment [member]|5123526000|260342000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|142918000|25421000|2024-12-31
+B|2024|Cloud and solution business|2536568000|141220000|2024-12-31
+B|2025|ITO and BPO business, Reportable segment [member]|6166120000|338088000|2025-12-31
+B|2025|Cloud and solution business|2897155000|171457000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|126457000|15629000|2025-12-31

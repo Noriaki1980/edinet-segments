@@ -1,0 +1,13 @@
+#|5830|株式会社いよぎんホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Banking|154880000000|42292000000|2023-03-31
+B|2023|Leasing|16013000000|4155000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2060000000|10076000000|2023-03-31
+B|2024|Banking|173802000000|57464000000|2024-03-31
+B|2024|Leasing|16613000000|801000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2342000000|7015000000|2024-03-31
+B|2025|Banking|210981000000|74266000000|2025-03-31
+B|2025|Leasing|18504000000|570000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2402000000|20651000000|2025-03-31
+B|2026|Banking|242018000000|98160000000|2026-03-31
+B|2026|Leasing|21463000000|524000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2636000000|37957000000|2026-03-31

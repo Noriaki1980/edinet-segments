@@ -1,0 +1,28 @@
+#|5975|東プレ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Press-Related Products Businesses|130106000000|14937000000|2018-03-31
+B|2018|Constant Temperature Logistics Businesses|51985000000|7773000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9097000000|1028000000|2018-03-31
+B|2019|Press-Related Products Businesses|142424000000|12702000000|2019-03-31
+B|2019|Constant Temperature Logistics Businesses|48847000000|6030000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10092000000|1220000000|2019-03-31
+B|2020|Press-Related Products Businesses|157417000000|6419000000|2020-03-31
+B|2020|Constant Temperature Logistics Businesses|46701000000|6383000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9473000000|1024000000|2020-03-31
+B|2021|Press-Related Products Businesses|160602000000|3036000000|2021-03-31
+B|2021|Constant Temperature Logistics Businesses|44744000000|6802000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9197000000|994000000|2021-03-31
+B|2022|Press-Related Products Businesses|180469000000|673000000|2022-03-31
+B|2022|Constant Temperature Logistics Businesses|43718000000|5273000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9413000000|905000000|2022-03-31
+B|2023|Press-Related Products Businesses|239555000000|3465000000|2023-03-31
+B|2023|Constant Temperature Logistics Businesses|40522000000|2808000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10339000000|1057000000|2023-03-31
+B|2024|Press-Related Products Businesses|294505000000|16313000000|2024-03-31
+B|2024|Constant Temperature Logistics Businesses|45187000000|4556000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15230000000|1527000000|2024-03-31
+B|2025|Press-Related Products Businesses|299982000000|19133000000|2025-03-31
+B|2025|Constant Temperature Logistics Businesses|58362000000|7869000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15223000000|1637000000|2025-03-31
+B|2026|Press-Related Products Businesses|297486000000|16695000000|2026-03-31
+B|2026|Constant Temperature Logistics Businesses|65855000000|9772000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15473000000|1580000000|2026-03-31

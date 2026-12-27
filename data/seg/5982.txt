@@ -1,0 +1,28 @@
+#|5982|株式会社マルゼン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Manufacturing and Sales of General Commercial Kitchen Equipment and Appliance|50701426000|5210351000|2020-02-28
+B|2020|Manufacturing and Sales of Bakery Equipment and Appliance|2286787000|29958000|2020-02-28
+B|2020|Building Rental Business|592554000|407076000|2020-02-28
+B|2020|Manufacturing and Sales of General Commercial Kitchen Equipment and Appliance|50701426000|5210351000|2020-02-29
+B|2020|Manufacturing and Sales of Bakery Equipment and Appliance|2286787000|29958000|2020-02-29
+B|2020|Building Rental Business|592554000|407076000|2020-02-29
+B|2021|Manufacturing and Sales of General Commercial Kitchen Equipment and Appliance|42600098000|3401966000|2021-02-28
+B|2021|Manufacturing and Sales of Bakery Equipment and Appliance|2268743000|316372000|2021-02-28
+B|2021|Building Rental Business|541801000|364586000|2021-02-28
+B|2022|Manufacturing and Sales of General Commercial Kitchen Equipment and Appliance|50387448000|4133978000|2022-02-28
+B|2022|Manufacturing and Sales of Bakery Equipment and Appliance|1840135000|-4236000|2022-02-28
+B|2022|Building Rental Business|597816000|424854000|2022-02-28
+B|2023|Manufacturing and Sales of General Commercial Kitchen Equipment and Appliance|54769329000|4059587000|2023-02-28
+B|2023|Manufacturing and Sales of Large Baking Machinery|2174024000|-118405000|2023-02-28
+B|2023|Building Rental Business|588919000|406735000|2023-02-28
+B|2024|Manufacturing and Sales of General Commercial Kitchen Equipment and Appliance|57373729000|5173950000|2024-02-28
+B|2024|Manufacturing and Sales of Large Baking Machinery|2636854000|108467000|2024-02-28
+B|2024|Building Rental Business|586163000|398590000|2024-02-28
+B|2024|Manufacturing and Sales of General Commercial Kitchen Equipment and Appliance|57373729000|5173950000|2024-02-29
+B|2024|Manufacturing and Sales of Large Baking Machinery|2636854000|108467000|2024-02-29
+B|2024|Building Rental Business|586163000|398590000|2024-02-29
+B|2025|Manufacturing and Sales of General Commercial Kitchen Equipment and Appliance|60290618000|6262043000|2025-02-28
+B|2025|Manufacturing and Sales of Large Baking Machinery|3415344000|338359000|2025-02-28
+B|2025|Building Rental Business|547295000|363586000|2025-02-28
+B|2026|Manufacturing and Sales of General Commercial Kitchen Equipment and Appliance|63159737000|6581181000|2026-02-28
+B|2026|Manufacturing and Sales of Large Baking Machinery|3131319000|642812000|2026-02-28
+B|2026|Building Rental Business|491366000|309066000|2026-02-28
