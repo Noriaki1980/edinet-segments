@@ -1,0 +1,25 @@
+#|6557|AIAIグループ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2023-03-31 · 6 FYs
+B|2018|Nurturing service|3233214000|166753000|2018-12-31
+B|2018|Care service|418496000|-111021000|2018-12-31
+B|2018|ICT service|90868000|5588000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45284000|20924000|2018-12-31
+B|2019|Nurturing service|5002026000|178925000|2019-12-31
+B|2019|Care service|745136000|19927000|2019-12-31
+B|2019|ICT service|96193000|-9179000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|72107000|80218000|2019-12-31
+B|2020|Nurturing service|7468839000|-64721000|2020-12-31
+B|2020|Care service|688006000|-44738000|2020-12-31
+B|2020|ICT service|122454000|14933000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38889000|4000|2020-12-31
+B|2021|Child Care Service|7821063000|-340417000|2021-03-31
+B|2021|Life Care Service|336286000|-19808000|2021-03-31
+B|2021|Tech Service|152157000|-59121000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8682000|-9676000|2021-03-31
+B|2022|Child Care Service|11273785000|186746000|2022-03-31
+B|2022|Life Care Service|487217000|-25856000|2022-03-31
+B|2022|Tech Service|213233000|-50196000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|895000|895000|2022-03-31
+B|2023|Child Care Service|10180335000|392275000|2023-03-31
+B|2023|Life Care Service|432358000|-18400000|2023-03-31
+B|2023|Tech Service|202791000|46533000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6969000|6969000|2023-03-31

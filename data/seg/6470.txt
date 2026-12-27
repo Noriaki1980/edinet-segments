@@ -1,0 +1,28 @@
+#|6470|大豊工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Components for automotive-related applications|95262000000|10281000000|2018-03-31
+B|2018|Equipment and Tools for automotive-related applications|19186000000|2506000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|215000000|124000000|2018-03-31
+B|2019|Components for automotive-related applications|95903000000|9910000000|2019-03-31
+B|2019|Equipment and Tools for automotive-related applications|17311000000|1529000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|204000000|90000000|2019-03-31
+B|2020|Components for automotive-related applications|89562000000|6849000000|2020-03-31
+B|2020|Equipment and Tools for automotive-related applications|14376000000|1410000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|209000000|15000000|2020-03-31
+B|2021|Components for automotive-related applications|78902000000|4660000000|2021-03-31
+B|2021|Equipment and Tools for automotive-related applications|13864000000|1219000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|179000000|-2000000|2021-03-31
+B|2022|Components for automotive-related applications|86390000000|5398000000|2022-03-31
+B|2022|Equipment and Tools for automotive-related applications|12258000000|1143000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|172000000|2000000|2022-03-31
+B|2023|Components for automotive-related applications|91692000000|4779000000|2023-03-31
+B|2023|Equipment and Tools for automotive-related applications|13294000000|1320000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|175000000|0|2023-03-31
+B|2024|Components for automotive-related applications|100843000000|6856000000|2024-03-31
+B|2024|Equipment and Tools for automotive-related applications|11027000000|1053000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|172000000|0|2024-03-31
+B|2025|Components for automotive-related applications|100152000000|4756000000|2025-03-31
+B|2025|Equipment and Tools for automotive-related applications|12467000000|1272000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|170000000|-24000000|2025-03-31
+B|2026|Components for automotive-related applications|106066000000|2109000000|2026-03-31
+B|2026|Equipment and Tools for automotive-related applications|13147000000|501000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|164000000|-50000000|2026-03-31

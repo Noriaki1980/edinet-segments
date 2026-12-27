@@ -1,0 +1,52 @@
+#|6504|富士電機株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Power Electronics Systems - Energy Solutions|217861000000|14662000000|2018-03-31
+B|2018|Power Electronics Systems - Industrial Solutions|306754000000|18273000000|2018-03-31
+B|2018|Power and New Energy|96757000000|5521000000|2018-03-31
+B|2018|Electronic Devices|123502000000|13699000000|2018-03-31
+B|2018|Food and Beverage Distribution|117485000000|6234000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31089000000|2859000000|2018-03-31
+B|2019|Power Electronics Systems - Energy Solutions|220409000000|16854000000|2019-03-31
+B|2019|Power Electronics Systems - Industrial Solutions|308921000000|19393000000|2019-03-31
+B|2019|Power and New Energy|106921000000|4750000000|2019-03-31
+B|2019|Electronic Devices|133828000000|15623000000|2019-03-31
+B|2019|Food and Beverage Distribution|113345000000|5756000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31488000000|2765000000|2019-03-31
+B|2020|Electronic Devices|134384000000|9718000000|2020-03-31
+B|2020|Food and Beverage Distribution|104052000000|3842000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31024000000|2694000000|2020-03-31
+B|2020|Power Electronics Systems Energy|214851000000|12322000000|2020-03-31
+B|2020|Power Electronics Systems Industry|307013000000|16547000000|2020-03-31
+B|2020|Power Generation|109278000000|2298000000|2020-03-31
+B|2021|Electronic Devices|154033000000|17652000000|2021-03-31
+B|2021|Food and Beverage Distribution|76300000000|-5280000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26624000000|2216000000|2021-03-31
+B|2021|Power Electronics Systems Energy|206559000000|14018000000|2021-03-31
+B|2021|Power Electronics Systems Industry|332294000000|21781000000|2021-03-31
+B|2021|Power Generation|80114000000|2517000000|2021-03-31
+B|2022|Power Electronics Energy|237773000000|21365000000|2022-03-31
+B|2022|Power Electronics Industry|298267000000|23676000000|2022-03-31
+B|2022|Semiconductors|174249000000|27136000000|2022-03-31
+B|2022|Power Generation|78487000000|3124000000|2022-03-31
+B|2022|Food and Beverage Distribution|90191000000|3007000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31256000000|2837000000|2022-03-31
+B|2023|Power Electronics Energy|258936000000|26884000000|2023-03-31
+B|2023|Power Electronics Industry|333704000000|24882000000|2023-03-31
+B|2023|Semiconductors|201581000000|32186000000|2023-03-31
+B|2023|Power Generation|87169000000|3550000000|2023-03-31
+B|2023|Food and Beverage Distribution|94274000000|4350000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33780000000|3749000000|2023-03-31
+B|2024|Energy|338932000000|30146000000|2024-03-31
+B|2024|Industry|400999000000|34264000000|2024-03-31
+B|2024|Semiconductors|222659000000|36164000000|2024-03-31
+B|2024|Food and Beverage Distribution|105536000000|8803000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35085000000|4311000000|2024-03-31
+B|2025|Energy|347694000000|32125000000|2025-03-31
+B|2025|Industry|396702000000|38164000000|2025-03-31
+B|2025|Semiconductors|233524000000|37081000000|2025-03-31
+B|2025|Food and Beverage Distribution|109261000000|13902000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36223000000|3762000000|2025-03-31
+B|2026|Energy|385260000000|59506000000|2026-03-31
+B|2026|Industry|464353000000|44383000000|2026-03-31
+B|2026|Semiconductors|234253000000|23520000000|2026-03-31
+B|2026|Food and Beverage Distribution|105573000000|13132000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38154000000|3865000000|2026-03-31

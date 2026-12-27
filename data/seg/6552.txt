@@ -1,0 +1,17 @@
+#|6552|株式会社GameWith|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-05-31 · 5 FYs
+B|2022|Media|2399833000|784058000|2022-05-31
+B|2022|ESports entertainment|612446000|-189812000|2022-05-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|108465000|-42341000|2022-05-31
+B|2023|Media|2440436000|1059848000|2023-05-31
+B|2023|ESports entertainment|870956000|-200628000|2023-05-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|200965000|-207120000|2023-05-31
+B|2024|ESports entertainment|828878000|-254870000|2024-05-31
+B|2024|Media, Reportable segment [member]|2275315000|907406000|2024-05-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|393655000|-202728000|2024-05-31
+B|2025|ESports entertainment|759692000|-222077000|2025-05-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|567712000|-247253000|2025-05-31
+B|2025|Media, Reportable segment [member]|2124508000|637184000|2025-05-31
+B|2026|ESports entertainment, Reportable segment [member]|1162162000|-16464000|2026-05-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|140562000|-96805000|2026-05-31
+B|2026|Media|2312880000|622636000|2026-05-31
+B|2026|ISP, Reportable segment [member]|431459000|-12242000|2026-05-31

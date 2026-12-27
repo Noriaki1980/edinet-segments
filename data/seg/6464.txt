@@ -1,0 +1,23 @@
+#|6464|株式会社ツバキ・ナカシマ|IFRS|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 8 FYs
+B|2018|Precision Components Business, Reportable segment [member]|68864000000|8899000000|2018-12-31
+B|2018|Linear Business, Reportable segment [member]|5595000000|713000000|2018-12-31
+B|2018|Other|373000000|330000000|2018-12-31
+B|2019|Precision Components Business, Reportable segment [member]|58615000000|4463000000|2019-12-31
+B|2019|Linear Business, Reportable segment [member]|5705000000|734000000|2019-12-31
+B|2019|Other|243000000|2989000000|2019-12-31
+B|2020|Precision Components Business, Reportable segment [member]|48329000000|3429000000|2020-12-31
+B|2020|Linear Business, Reportable segment [member]|3694000000|161000000|2020-12-31
+B|2020|Other|1000000|21000000|2020-12-31
+B|2021|Precision Components Business, Reportable segment [member]|62843000000|5136000000|2021-12-31
+B|2021|Linear Business, Reportable segment [member]|5082000000|662000000|2021-12-31
+B|2021|Other|1000000|18000000|2021-12-31
+B|2022|Precision Components Business, Reportable segment [member]|73671000000|-5457000000|2022-12-31
+B|2022|Linear Business, Reportable segment [member]|5364000000|-3628000000|2022-12-31
+B|2022|Other|1000000|20000000|2022-12-31
+B|2023|Precision Components Business, Reportable segment [member]|75929000000|4804000000|2023-12-31
+B|2023|Linear Business, Reportable segment [member]|4407000000|-3972000000|2023-12-31
+B|2023|Other|1000000|21000000|2023-12-31
+B|2024|Precision Components Business, Reportable segment [member]|75102000000|632000000|2024-12-31
+B|2024|Blower and Real Estate Business|819000000|181000000|2024-12-31
+B|2025|Precision Components Business|68925000000|-22501000000|2025-12-31
+B|2025|Blower and Real Estate Business|912000000|165000000|2025-12-31

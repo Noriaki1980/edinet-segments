@@ -1,0 +1,23 @@
+#|6494|株式会社ＮＦＫホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Industrial furnace and combustion equipment, Reportable segments [member]|2367403000|-118056000|2018-03-31
+B|2018|Other|1800000|265314000|2018-03-31
+B|2019|Industrial furnace and combustion equipment|2500818000|42811000|2019-03-31
+B|2019|Other|1800000|244592000|2019-03-31
+B|2020|Industrial furnace and combustion equipment|2666152000|-33131000|2020-03-31
+B|2020|Other|1800000|250944000|2020-03-31
+B|2021|Industrial furnace and combustion equipment|2307658000|51946000|2021-03-31
+B|2021|Other|1800000|249898000|2021-03-31
+B|2022|Industrial furnace and combustion equipment|1945094000|-23329000|2022-03-31
+B|2022|Other|900000|255509000|2022-03-31
+B|2023|Industrial furnace and combustion equipment|2157306000|39637000|2023-03-31
+B|2023|Other|279000000|257466000|2023-03-31
+B|2023|Adjustments|-279000000|-144676000|2023-03-31
+B|2024|Industrial furnace and combustion equipment|2127566000|1451000|2024-03-31
+B|2024|Other|282000000|261573000|2024-03-31
+B|2024|Adjustments|-282000000|-135767000|2024-03-31
+B|2025|Industrial furnace and combustion equipment|2082243000|803000|2025-03-31
+B|2025|Other|282000000|262773000|2025-03-31
+B|2025|Adjustments|-282000000|-126469000|2025-03-31
+B|2026|Industrial furnace and combustion equipment business|1887640000|37058000|2026-03-31
+B|2026|Electronics business|1791204000|115184000|2026-03-31
+B|2026|Other|4600000|242346000|2026-03-31

@@ -1,0 +1,44 @@
+#|6479|ミネベアミツミ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Machined components business|176391000000|42727000000|2018-03-31
+B|2018|Electronic devices and components business|451460000000|31189000000|2018-03-31
+B|2018|MITSUMI headquarters business|250592000000|21512000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|695000000|-125000000|2018-03-31
+B|2019|Machined components|188324000000|47750000000|2019-03-31
+B|2019|Electronic devices and components|387293000000|16922000000|2019-03-31
+B|2019|MITSUMI business|308423000000|22282000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|683000000|-386000000|2019-03-31
+B|2020|Machined components|180885000000|39874000000|2020-03-31
+B|2020|Electronic devices and components|379422000000|17552000000|2020-03-31
+B|2020|MITSUMI business|292243000000|18656000000|2020-03-31
+B|2020|U-Shin business|125145000000|2598000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|750000000|-1502000000|2020-03-31
+B|2021|Machined components|157411000000|31218000000|2021-03-31
+B|2021|Electronic devices and components|363847000000|17634000000|2021-03-31
+B|2021|MITSUMI business|361004000000|19761000000|2021-03-31
+B|2021|U-Shin business|105133000000|-1850000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1029000000|-1909000000|2021-03-31
+B|2022|Machined components|177470000000|45717000000|2022-03-31
+B|2022|Electronic devices and components|371023000000|21561000000|2022-03-31
+B|2022|MITSUMI business|429116000000|41846000000|2022-03-31
+B|2022|U-Shin business|145577000000|732000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|954000000|-1429000000|2022-03-31
+B|2023|Machined components|197300000000|42951000000|2023-03-31
+B|2023|Electronic devices and components|366275000000|922000000|2023-03-31
+B|2023|MITSUMI business|530464000000|42740000000|2023-03-31
+B|2023|U-Shin business|194699000000|22302000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3465000000|-1290000000|2023-03-31
+B|2024|Precision Technologies|211406000000|38035000000|2024-03-31
+B|2024|Motor, Lighting and Sensing|369388000000|11867000000|2024-03-31
+B|2024|Semiconductor and Electronics|494717000000|35450000000|2024-03-31
+B|2024|Access Solutions|322108000000|10601000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4508000000|-728000000|2024-03-31
+B|2025|Precision Technologies|255702000000|55696000000|2025-03-31
+B|2025|Motor, Lighting and Sensing|407743000000|22984000000|2025-03-31
+B|2025|Semiconductor and Electronics|527646000000|22003000000|2025-03-31
+B|2025|Access Solutions|328081000000|15924000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3531000000|-1194000000|2025-03-31
+B|2026|Precision Technologies|281151000000|62245000000|2026-03-31
+B|2026|Motor, Lighting and Sensing|456517000000|26929000000|2026-03-31
+B|2026|Semiconductor and Electronics|590263000000|26669000000|2026-03-31
+B|2026|Access Solutions|332249000000|17087000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4207000000|-2657000000|2026-03-31

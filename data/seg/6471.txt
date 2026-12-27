@@ -1,0 +1,29 @@
+#|6471|日本精工株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Industrial machinery business, Reportable segment [member]|266249000000|28333000000|2018-03-31
+B|2018|Automotive business, Reportable segment [member]|723564000000|65963000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30524000000|5672000000|2018-03-31
+B|2019|Industrial machinery business, Reportable segment [member]|269974000000|32887000000|2019-03-31
+B|2019|Automotive business, Reportable segment [member]|689658000000|44949000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31732000000|5607000000|2019-03-31
+B|2020|Industrial machinery business, Reportable segment [member]|232470000000|14102000000|2020-03-31
+B|2020|Automotive business, Reportable segment [member]|573814000000|9804000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24750000000|1365000000|2020-03-31
+B|2021|Industrial machinery business, Reportable segment [member]|275226000000|7697000000|2021-03-31
+B|2021|Automotive business, Reportable segment [member]|449722000000|-4018000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22611000000|979000000|2021-03-31
+B|2022|Industrial machinery business, Reportable segment [member]|345785000000|30943000000|2022-03-31
+B|2022|Automotive business, Reportable segment [member]|482547000000|-13762000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36833000000|2282000000|2022-03-31
+B|2023|Industrial machinery business, Reportable segment [member]|385103000000|35541000000|2023-03-31
+B|2023|Automotive business, Reportable segment [member]|520711000000|-3951000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32283000000|2159000000|2023-03-31
+B|2024|Industrial machinery business|344846000000|8007000000|2024-03-31
+B|2024|Automotive business|408821000000|18576000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35199000000|2350000000|2024-03-31
+B|2025|Industrial machinery business|361478000000|13944000000|2025-03-31
+B|2025|Automotive business|401677000000|16096000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33511000000|2266000000|2025-03-31
+B|2026|Industrial machinery business, Reportable segment [member]|377491000000|12565000000|2026-03-31
+B|2026|Automotive business|403304000000|17366000000|2026-03-31
+B|2026|Steering Systems business|100554000000|7730000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30294000000|484000000|2026-03-31

@@ -1,0 +1,35 @@
+#|6466|株式会社TVE|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
+B|2018|The valve business|6674275000|1334382000|2018-09-30
+B|2018|The cast steel business.|854996000|-209275000|2018-09-30
+B|2018|The radioactive decontamination business|575956000|43421000|2018-09-30
+B|2019|The valve business|6694805000|1540254000|2019-09-30
+B|2019|The cast steel business.|1052679000|-212746000|2019-09-30
+B|2019|The radioactive decontamination business|491574000|-49005000|2019-09-30
+B|2020|The valve business|7035937000|1858391000|2020-09-30
+B|2020|The cast steel business.|1164245000|-148647000|2020-09-30
+B|2020|The radioactive decontamination business|596444000|26290000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28065000|-28849000|2020-09-30
+B|2021|The valve business|9015127000|1788262000|2021-09-30
+B|2021|The cast steel business.|900412000|-231948000|2021-09-30
+B|2021|The radioactive decontamination business|314139000|-47784000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|221700000|-52823000|2021-09-30
+B|2022|The valve business|6198126000|1096271000|2022-09-30
+B|2022|The cast steel business.|1046914000|-341919000|2022-09-30
+B|2022|The electric installation business|1032058000|86395000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|237192000|-38215000|2022-09-30
+B|2023|The valve business|6579182000|1385461000|2023-09-30
+B|2023|The cast steel business.|1158657000|-181743000|2023-09-30
+B|2023|The electric installation business|1432220000|175144000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|226258000|-71847000|2023-09-30
+B|2024|The valve business|7987851000|1935710000|2024-09-30
+B|2024|The cast steel business.|1215071000|-177974000|2024-09-30
+B|2024|The electric installation business|1764840000|321817000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|252851000|-27642000|2024-09-30
+B|2025|The valve business|6780350000|1237197000|2025-09-30
+B|2025|The cast steel business.|1465984000|-41062000|2025-09-30
+B|2025|The electric installation business|1744955000|302143000|2025-09-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|192456000|13152000|2025-09-30
+B|2026|The valve business|7925406000|1852858000|2026-09-30
+B|2026|The cast steel business.|1429426000|-100996000|2026-09-30
+B|2026|The electric installation business|1955642000|470000000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|213886000|32944000|2026-09-30

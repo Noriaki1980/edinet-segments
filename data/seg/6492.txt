@@ -1,0 +1,11 @@
+#|6492|岡野バルブ製造株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2020-11-30 · 5 FYs
+B|2016|Valve manufacturing business|4770076000|417787000|2016-11-30
+B|2016|Valve maintenance business|2730925000|272926000|2016-11-30
+B|2017|Valve manufacturing business|4882094000|396935000|2017-11-30
+B|2017|Valve maintenance business|3422870000|465415000|2017-11-30
+B|2018|Valve manufacturing business|4983825000|233205000|2018-11-30
+B|2018|Valve maintenance business|2593568000|344593000|2018-11-30
+B|2019|Valve manufacturing business|4357870000|-300471000|2019-11-30
+B|2019|Valve maintenance business|2306033000|115928000|2019-11-30
+B|2020|Valve manufacturing business|3379217000|-92393000|2020-11-30
+B|2020|Valve maintenance business|2983722000|766735000|2020-11-30

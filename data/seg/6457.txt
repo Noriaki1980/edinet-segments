@@ -1,0 +1,46 @@
+#|6457|グローリー株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Financial market|53970000000|4043000000|2018-03-31
+B|2018|Retail and transportation market|43216000000|3476000000|2018-03-31
+B|2018|Amusement market|20570000000|1331000000|2018-03-31
+B|2018|Overseas market|106758000000|11167000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2845000000|-403000000|2018-03-31
+B|2019|Financial market|56636000000|6764000000|2019-03-31
+B|2019|Retail and transportation market|51985000000|4611000000|2019-03-31
+B|2019|Amusement market|20511000000|1959000000|2019-03-31
+B|2019|Overseas market|103287000000|8761000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3341000000|-1521000000|2019-03-31
+B|2020|Financial market|42262000000|3314000000|2020-03-31
+B|2020|Retail and transportation market|52487000000|5198000000|2020-03-31
+B|2020|Amusement market|20753000000|1998000000|2020-03-31
+B|2020|Overseas market|103621000000|9780000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5045000000|-2364000000|2020-03-31
+B|2021|Financial market|49877000000|9861000000|2021-03-31
+B|2021|Retail and transportation market|48789000000|2883000000|2021-03-31
+B|2021|Amusement market|11020000000|-290000000|2021-03-31
+B|2021|Overseas market|104765000000|3836000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2969000000|-2089000000|2021-03-31
+B|2022|Financial market|36079000000|4644000000|2022-03-31
+B|2022|Retail and transportation market|47859000000|2543000000|2022-03-31
+B|2022|Amusement market|12131000000|-366000000|2022-03-31
+B|2022|Overseas market|127803000000|4884000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2688000000|-1408000000|2022-03-31
+B|2023|Financial market|36248000000|152000000|2023-03-31
+B|2023|Retail and transportation market|45595000000|-571000000|2023-03-31
+B|2023|Amusement market|15139000000|1624000000|2023-03-31
+B|2023|Overseas market|155902000000|436000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2971000000|-1118000000|2023-03-31
+B|2024|Financial market|78422000000|24179000000|2024-03-31
+B|2024|Retail and transportation market|74774000000|10593000000|2024-03-31
+B|2024|Amusement market|28201000000|10030000000|2024-03-31
+B|2024|Overseas market|185239000000|6645000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5840000000|-173000000|2024-03-31
+B|2025|Financial market|54432000000|8664000000|2025-03-31
+B|2025|Retail and transportation market|69791000000|9808000000|2025-03-31
+B|2025|Amusement market|27737000000|8503000000|2025-03-31
+B|2025|Overseas market|210051000000|8486000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7004000000|-288000000|2025-03-31
+B|2026|Financial market|37062000000|3909000000|2026-03-31
+B|2026|Retail and transportation market, Reportable segment [member]|57637000000|0|2026-03-31
+B|2026|Amusement market|21088000000|5123000000|2026-03-31
+B|2026|Overseas market|216091000000|21107000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7703000000|-388000000|2026-03-31

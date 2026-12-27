@@ -1,0 +1,28 @@
+#|6498|株式会社キッツ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2019|Valve manufacturing business|109969000000|14938000000|2019-03-31
+B|2019|Brass bar manufacturing business|23643000000|287000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3025000000|90000000|2019-03-31
+B|2019|Valve manufacturing business|103114000000|10627000000|2019-12-31
+B|2019|Brass bar manufacturing business|21061000000|-6000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2914000000|-11000000|2019-12-31
+B|2020|Valve manufacturing business|103114000000|10627000000|2020-03-31
+B|2020|Brass bar manufacturing business|21061000000|-6000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2914000000|-11000000|2020-03-31
+B|2020|Valve manufacturing business|70129000000|6708000000|2020-12-31
+B|2020|Brass bar manufacturing business|12952000000|-146000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1163000000|-254000000|2020-12-31
+B|2021|Valve manufacturing business|106754000000|12088000000|2021-12-31
+B|2021|Brass bar manufacturing business|27366000000|665000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1668000000|-243000000|2021-12-31
+B|2022|Valve manufacturing business|125189000000|14980000000|2022-12-31
+B|2022|Brass bar manufacturing business|32513000000|222000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2212000000|68000000|2022-12-31
+B|2023|Valve manufacturing business|136016000000|17626000000|2023-12-31
+B|2023|Brass bar manufacturing business|28425000000|512000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2499000000|105000000|2023-12-31
+B|2024|Valve manufacturing business|139556000000|17419000000|2024-12-31
+B|2024|Brass bar manufacturing business|29838000000|886000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2647000000|146000000|2024-12-31
+B|2025|Valve manufacturing business|141415000000|18886000000|2025-12-31
+B|2025|Brass bar manufacturing business|32514000000|865000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2752000000|171000000|2025-12-31

@@ -1,0 +1,28 @@
+#|6454|マックス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Office equipment, Reportable segments [member]|22566000000|4266000000|2018-03-31
+B|2018|Industrial equipment, Reportable segments [member]|42313000000|1829000000|2018-03-31
+B|2018|HCR equipment, Reportable segments [member]|3257000000|43000000|2018-03-31
+B|2019|Office equipment, Reportable segments [member]|22606000000|4999000000|2019-03-31
+B|2019|Industrial equipment, Reportable segments [member]|44763000000|4684000000|2019-03-31
+B|2019|HCR equipment, Reportable segments [member]|2748000000|-310000000|2019-03-31
+B|2020|Office equipment, Reportable segments [member]|21515000000|4797000000|2020-03-31
+B|2020|Industrial equipment, Reportable segments [member]|45409000000|5262000000|2020-03-31
+B|2020|HCR equipment, Reportable segments [member]|2746000000|-224000000|2020-03-31
+B|2021|Office equipment, Reportable segments [member]|17061000000|2738000000|2021-03-31
+B|2021|Industrial equipment, Reportable segments [member]|44300000000|6652000000|2021-03-31
+B|2021|HCR equipment, Reportable segments [member]|2667000000|36000000|2021-03-31
+B|2022|Office equipment|18513000000|3034000000|2022-03-31
+B|2022|Industrial equipment|52569000000|7739000000|2022-03-31
+B|2022|HCR equipment|2875000000|-126000000|2022-03-31
+B|2023|Office equipment, Reportable segments [member]|21482000000|4287000000|2023-03-31
+B|2023|Industrial equipment|59719000000|9433000000|2023-03-31
+B|2023|HCR equipment|3113000000|-201000000|2023-03-31
+B|2024|Office equipment|21006000000|3965000000|2024-03-31
+B|2024|Industrial equipment|62392000000|12691000000|2024-03-31
+B|2024|HCR equipment|3239000000|-7000000|2024-03-31
+B|2025|Office equipment|21878000000|4477000000|2025-03-31
+B|2025|Industrial equipment|66707000000|14595000000|2025-03-31
+B|2025|HCR equipment|3253000000|-82000000|2025-03-31
+B|2026|Office equipment|21438000000|3587000000|2026-03-31
+B|2026|Industrial equipment, Reportable segments [member]|75156000000|18955000000|2026-03-31
+B|2026|HCR equipment|3012000000|-42000000|2026-03-31

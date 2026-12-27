@@ -1,0 +1,40 @@
+#|6493|株式会社ＮＩＴＴＡＮ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Miniature engine valves, Reportable segments [member]|36016920000|2690458000|2018-03-31
+B|2018|Vessel parts, Reportable segments [member]|3294208000|102665000|2018-03-31
+B|2018|Variable valve actuation, cogwheel and PBW, Reportable segments [member]|4051751000|-393759000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2130064000|-28035000|2018-03-31
+B|2019|Miniature engine valves, Reportable segments [member]|35169217000|2497641000|2019-03-31
+B|2019|Vessel parts, Reportable segments [member]|3486091000|169407000|2019-03-31
+B|2019|Variable valve actuation, cogwheel and PBW, Reportable segments [member]|5167056000|-198754000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2149709000|82781000|2019-03-31
+B|2020|Miniature engine valves, Reportable segments [member]|32797641000|1128825000|2020-03-31
+B|2020|Vessel parts, Reportable segments [member]|3272356000|10640000|2020-03-31
+B|2020|Variable valve actuation, cogwheel and PBW, Reportable segments [member]|4618831000|23138000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1776516000|130228000|2020-03-31
+B|2021|Miniature engine valves, Reportable segments [member]|27256353000|565388000|2021-03-31
+B|2021|Vessel parts, Reportable segments [member]|2739980000|-179851000|2021-03-31
+B|2021|Variable valve actuation, cogwheel and PBW, Reportable segments [member]|3540797000|-415747000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1168184000|-39553000|2021-03-31
+B|2022|Miniature engine valve|30567763000|1868470000|2022-03-31
+B|2022|Vessel parts|3183618000|89464000|2022-03-31
+B|2022|Cogwheel|2781488000|-63461000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|874566000|-10496000|2022-03-31
+B|2022|PBW|1262455000|67863000|2022-03-31
+B|2023|Miniature engine valve|33971829000|1295040000|2023-03-31
+B|2023|Vessel parts|3761900000|90783000|2023-03-31
+B|2023|Cogwheel|2446667000|-308978000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|637454000|49932000|2023-03-31
+B|2023|PBW|1058895000|113511000|2023-03-31
+B|2024|Miniature engine valves, Reportable segments [member]|41677094000|1813354000|2024-03-31
+B|2024|Vessel parts|3564894000|-169599000|2024-03-31
+B|2024|Cogwheel|2494468000|-109400000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|737157000|137632000|2024-03-31
+B|2024|PBW|1004956000|156073000|2024-03-31
+B|2025|Miniature engine valve|44643982000|2354063000|2025-03-31
+B|2025|Vessel parts|3761938000|-453159000|2025-03-31
+B|2025|Cogwheel|2296665000|-219279000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|743894000|-239772000|2025-03-31
+B|2026|Miniature engine valve|41476216000|3840782000|2026-03-31
+B|2026|Vessel parts|5045066000|352390000|2026-03-31
+B|2026|Cogwheel [member]|1830595000|-162578000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3324684000|-204906000|2026-03-31

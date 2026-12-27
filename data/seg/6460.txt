@@ -1,0 +1,37 @@
+#|6460|セガサミーホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Pachislot and pachinko machines, Reportable segments[member]|105649000000|11923000000|2018-03-31
+B|2018|Entertainment contents business, Reportable segments [member]|208081000000|14841000000|2018-03-31
+B|2018|Resort business, Reportable segments [member]|9932000000|-2502000000|2018-03-31
+B|2018|Adjustments|1000000|-6541000000|2018-03-31
+B|2019|Pachislot and pachinko machines, Reportable segments[member]|101425000000|13490000000|2019-03-31
+B|2019|Entertainment contents business, Reportable segments [member]|219631000000|9857000000|2019-03-31
+B|2019|Resort business, Reportable segments [member]|10589000000|-2412000000|2019-03-31
+B|2019|Adjustments|1000000|-7855000000|2019-03-31
+B|2020|Pachislot and pachinko machines, Reportable segments[member]|108364000000|24929000000|2020-03-31
+B|2020|Entertainment contents business, Reportable segments [member]|247749000000|14874000000|2020-03-31
+B|2020|Resort business, Reportable segments [member]|10478000000|-3667000000|2020-03-31
+B|2020|Adjustments|1000000|-8492000000|2020-03-31
+B|2021|Entertainment contents business, Reportable segments [member]|217810000000|27917000000|2021-03-31
+B|2021|Pachislot and pachinko machines, Reportable segments[member]|53198000000|-11332000000|2021-03-31
+B|2021|Resort business, Reportable segments [member]|6320000000|-8979000000|2021-03-31
+B|2021|Adjustments|418000000|-5889000000|2021-03-31
+B|2022|Entertainment contents business, Reportable segments [member]|235937000000|36861000000|2022-03-31
+B|2022|Pachislot and pachinko machines, Reportable segments[member]|75868000000|10282000000|2022-03-31
+B|2022|Resort business, Reportable segments [member]|8663000000|-6738000000|2022-03-31
+B|2022|Adjustments|480000000|-7061000000|2022-03-31
+B|2023|Entertainment contents business, Reportable segments [member]|282881000000|41181000000|2023-03-31
+B|2023|Pachislot and pachinko machines, Reportable segments[member]|94253000000|20713000000|2023-03-31
+B|2023|Resort business, Reportable segments [member]|11540000000|-3217000000|2023-03-31
+B|2023|Adjustments|960000000|-9202000000|2023-03-31
+B|2024|Entertainment contents business|318005000000|30781000000|2024-03-31
+B|2024|Pachislot and pachinko machines|135969000000|41877000000|2024-03-31
+B|2024|Resort business|12356000000|18000000|2024-03-31
+B|2024|Adjustments|1564000000|-12899000000|2024-03-31
+B|2025|Entertainment contents business|321575000000|41886000000|2025-03-31
+B|2025|Pachislot and pachinko machines, Reportable segments[member]|97105000000|20977000000|2025-03-31
+B|2025|Gaming Business|5451000000|2186000000|2025-03-31
+B|2025|Adjustments|4816000000|-11935000000|2025-03-31
+B|2026|Entertainment contents business|326639000000|34447000000|2026-03-31
+B|2026|Pachislot and pachinko machines|132063000000|33301000000|2026-03-31
+B|2026|Gaming Business|25312000000|-842000000|2026-03-31
+B|2026|Adjustments|3526000000|-12700000000|2026-03-31

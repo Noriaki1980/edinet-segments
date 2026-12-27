@@ -1,0 +1,19 @@
+#|6497|株式会社ハマイ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|ValveBusiness Reportable Segments[member]|7776117000|193813000|2017-12-31
+B|2017|RealEstateRentBusiness Reportable Segments[member]|539233000|342907000|2017-12-31
+B|2018|ValveBusiness Reportable Segments[member]|7876253000|117878000|2018-12-31
+B|2018|RealEstateRentBusiness Reportable Segments[member]|576669000|363258000|2018-12-31
+B|2019|ValveBusiness Reportable Segments[member]|7567621000|-74169000|2019-12-31
+B|2019|RealEstateRentBusiness Reportable Segments[member]|574662000|382412000|2019-12-31
+B|2020|ValveBusiness Reportable Segments[member]|7700453000|107999000|2020-12-31
+B|2020|RealEstateRentBusiness Reportable Segments[member]|575655000|383112000|2020-12-31
+B|2021|ValveBusiness Reportable Segments[member]|8880420000|122212000|2021-12-31
+B|2021|RealEstateRentBusiness Reportable Segments[member]|577806000|388504000|2021-12-31
+B|2022|ValveBusiness|10618336000|713543000|2022-12-31
+B|2022|RealEstateRentBusiness|576931000|383315000|2022-12-31
+B|2023|ValveBusiness|10554010000|636669000|2023-12-31
+B|2023|RealEstateRentBusiness Reportable Segments[member]|578032000|384528000|2023-12-31
+B|2024|ValveBusiness|11515266000|734073000|2024-12-31
+B|2024|RealEstateRentBusiness|577635000|383574000|2024-12-31
+B|2025|ValveBusiness|12137866000|838719000|2025-12-31
+B|2025|RealEstateRentBusiness|577137000|384250000|2025-12-31

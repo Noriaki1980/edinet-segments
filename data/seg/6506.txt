@@ -1,0 +1,37 @@
+#|6506|株式会社安川電機|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Motion Control|180446000000|20554000000|2020-02-28
+B|2020|Robotics|152170000000|6503000000|2020-02-28
+B|2020|System Engineering|55535000000|469000000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22804000000|-20000000|2020-02-28
+B|2020|Motion Control|177893000000|19227000000|2020-02-29
+B|2020|Robotics|152170000000|5639000000|2020-02-29
+B|2020|System Engineering|58089000000|919000000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22804000000|-20000000|2020-02-29
+B|2021|Motion Control|176014000000|24576000000|2021-02-28
+B|2021|Robotics|139494000000|6907000000|2021-02-28
+B|2021|System Engineering|50763000000|-1030000000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23440000000|301000000|2021-02-28
+B|2022|Motion Control|227260000000|38161000000|2022-02-28
+B|2022|Robotics|178670000000|17248000000|2022-02-28
+B|2022|System Engineering|52265000000|2126000000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20886000000|384000000|2022-02-28
+B|2023|Motion Control|252126000000|36193000000|2023-02-28
+B|2023|Robotics|223829000000|26126000000|2023-02-28
+B|2023|System Engineering|51111000000|2574000000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28888000000|1787000000|2023-02-28
+B|2024|Motion Control|269416000000|38975000000|2024-02-28
+B|2024|Robotics|234680000000|25149000000|2024-02-28
+B|2024|System Engineering|46074000000|4857000000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25486000000|416000000|2024-02-28
+B|2024|Motion Control|260035000000|38198000000|2024-02-29
+B|2024|Robotics|234680000000|25149000000|2024-02-29
+B|2024|System Engineering|55455000000|5637000000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25486000000|416000000|2024-02-29
+B|2025|Motion Control|238752000000|23005000000|2025-02-28
+B|2025|Robotics|237413000000|23751000000|2025-02-28
+B|2025|System Engineering|38352000000|4605000000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23164000000|1591000000|2025-02-28
+B|2026|Motion Control|236053000000|24384000000|2026-02-28
+B|2026|Robotics|247012000000|20418000000|2026-02-28
+B|2026|System Engineering|38744000000|4989000000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20311000000|1988000000|2026-02-28

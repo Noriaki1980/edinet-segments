@@ -1,0 +1,22 @@
+#|6535|株式会社アイモバイル|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-07-31 · 9 FYs
+B|2018|Internet advertising business, Reportable segment [member]|15573803000|1394589000|2018-07-31
+B|2018|Consumer, Reportable segment [member]|2407642000|680835000|2018-07-31
+B|2019|Consumer, Reportable segment [member]|8010470000|2313669000|2019-07-31
+B|2019|Internet advertising business, Reportable segment [member]|13128480000|770932000|2019-07-31
+B|2020|Consumer, Reportable segment [member]|4510033000|1325641000|2020-07-31
+B|2020|Internet advertising business, Reportable segment [member]|10391555000|866755000|2020-07-31
+B|2021|Consumer, Reportable segment [member]|7701526000|1962015000|2021-07-31
+B|2021|Internet advertising business, Reportable segment [member]|10132016000|1420367000|2021-07-31
+B|2022|Consumer, Reportable segment [member]|9916000000|2495000000|2022-07-31
+B|2022|Internet advertising business, Reportable segment [member]|4016000000|1415000000|2022-07-31
+B|2023|Consumer|13285000000|2976000000|2023-07-31
+B|2023|Internet advertising business|3141000000|667000000|2023-07-31
+B|2024|Consumer|15950000000|3446000000|2024-07-31
+B|2024|Internet advertising business|2750000000|333000000|2024-07-31
+B|2024|Adjustments|34000000|-230000000|2024-07-31
+B|2025|Consumer|19059000000|4021000000|2025-07-31
+B|2025|Internet advertising business, Reportable segment [member]|2406000000|153000000|2025-07-31
+B|2025|Adjustments|63000000|-41000000|2025-07-31
+B|2026|Consumer|19538000000|4101000000|2026-07-31
+B|2026|Internet advertising business|2303000000|74000000|2026-07-31
+B|2026|Adjustments|304000000|1000000|2026-07-31

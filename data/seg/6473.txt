@@ -1,0 +1,24 @@
+#|6473|株式会社ジェイテクト|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Machine equipment parts, Reportable segments [member]|1279572000000|68284000000|2018-03-31
+B|2018|Machine tools, Reportable segments [member]|161597000000|12849000000|2018-03-31
+B|2019|Machine equipment parts, Reportable segments [member]|1345822000000|49078000000|2019-03-31
+B|2019|Machine tools, Reportable segments [member]|175070000000|16845000000|2019-03-31
+B|2020|Machine equipment parts, Reportable segment [member]|1257486000000|24248000000|2020-03-31
+B|2020|Machine tools, Reportable segment [member]|161409000000|12256000000|2020-03-31
+B|2021|Machine equipment parts, Reportable segment [member]|1115999000000|12635000000|2021-03-31
+B|2021|Machine tools, Reportable segment [member]|130286000000|2177000000|2021-03-31
+B|2022|Mobilities, Reportable segment [member]|965363000000|14776000000|2022-03-31
+B|2022|Industrial machine and Bearing, Reportable segment [member]|311588000000|16391000000|2022-03-31
+B|2022|Machine tools, Reportable segment [member]|151474000000|9936000000|2022-03-31
+B|2023|Mobilities, Reportable segment [member]|1142693000000|30992000000|2023-03-31
+B|2023|Industrial machine and Bearing, Reportable segment [member]|351507000000|17040000000|2023-03-31
+B|2023|Machine tools, Reportable segment [member]|183945000000|13758000000|2023-03-31
+B|2024|Mobilities|1344438000000|45039000000|2024-03-31
+B|2024|Industrial machine and Bearing|358077000000|12686000000|2024-03-31
+B|2024|Machine tools|188989000000|14736000000|2024-03-31
+B|2025|Mobilities|1333150000000|38344000000|2025-03-31
+B|2025|Industrial machine and Bearing|352268000000|8649000000|2025-03-31
+B|2025|Machine tools, Reportable segment [member]|198978000000|17410000000|2025-03-31
+B|2026|Mobilities|1367005000000|46717000000|2026-03-31
+B|2026|Industrial machine and Bearing|347067000000|11210000000|2026-03-31
+B|2026|Machine tools|210877000000|17440000000|2026-03-31

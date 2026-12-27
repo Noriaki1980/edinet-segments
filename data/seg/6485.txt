@@ -1,0 +1,34 @@
+#|6485|前澤給装工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-03-31 · 9 FYs
+B|2017|water supply equipment buisiness|13927000000|4383000000|2017-03-31
+B|2017|residential plumbing products buisiness|5042000000|1130000000|2017-03-31
+B|2017|merchandise sales business|4415000000|482000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|585000000|298000000|2017-03-31
+B|2018|water supply equipment buisiness|14464000000|4512000000|2018-03-31
+B|2018|residential plumbing products buisiness|4833000000|993000000|2018-03-31
+B|2018|merchandise sales business|4658000000|451000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|807000000|258000000|2018-03-31
+B|2019|water supply equipment buisiness|14380000000|4224000000|2019-03-31
+B|2019|residential plumbing products buisiness|4772000000|981000000|2019-03-31
+B|2019|merchandise sales business|4732000000|432000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|848000000|313000000|2019-03-31
+B|2020|water supply equipment buisiness|14119000000|4588000000|2020-03-31
+B|2020|residential plumbing products buisiness|4696000000|997000000|2020-03-31
+B|2020|merchandise sales business|4495000000|456000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|766000000|274000000|2020-03-31
+B|2021|water supply equipment buisiness|15743000000|4891000000|2021-03-31
+B|2021|residential plumbing products buisiness|11046000000|2084000000|2021-03-31
+B|2021|merchandise sales business|2359000000|23000000|2021-03-31
+B|2021|Adjustments|-1636000000|-4399000000|2021-03-31
+B|2022|water supply equipment buisiness|16838000000|4333000000|2022-03-31
+B|2022|residential plumbing products buisiness|13361000000|1956000000|2022-03-31
+B|2022|merchandise sales business|2452000000|120000000|2022-03-31
+B|2022|Adjustments|-3862000000|-4270000000|2022-03-31
+B|2023|water supply equipment buisiness|16250000000|4331000000|2023-03-31
+B|2023|resident/building equipment products buisiness|12273000000|1990000000|2023-03-31
+B|2023|merchandise sales business|2484000000|231000000|2023-03-31
+B|2024|water supply equipment buisiness|17006000000|5090000000|2024-03-31
+B|2024|resident/building equipment products buisiness|12350000000|1959000000|2024-03-31
+B|2024|merchandise sales business|2651000000|259000000|2024-03-31
+B|2025|water supply equipment buisiness|17070000000|5381000000|2025-03-31
+B|2025|resident/building equipment products buisiness|12316000000|2128000000|2025-03-31
+B|2025|merchandise sales business|2570000000|311000000|2025-03-31

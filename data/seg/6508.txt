@@ -1,0 +1,51 @@
+#|6508|株式会社明電舎|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Social infrastructure systems, Reportable[member] [member]|144136000000|4080000000|2018-03-31
+B|2018|Industrial systems, Reportable segments [member]|51783000000|4384000000|2018-03-31
+B|2018|Maintenance and Servicing, Reportable segments[member] [member]|32869000000|3587000000|2018-03-31
+B|2018|Real estate, Reportable segments [member]|3199000000|1337000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9843000000|497000000|2018-03-31
+B|2019|Industrial systems, Reportable segments [member]|61376000000|5622000000|2019-03-31
+B|2019|Maintenance and Servicing, Reportable segments[member] [member]|35701000000|4343000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9967000000|797000000|2019-03-31
+B|2019|Social infrastructure systems, Reportable[member] [member]|134769000000|-107000000|2019-03-31
+B|2019|Real estate, Reportable segments [member]|3218000000|1419000000|2019-03-31
+B|2020|Industrial systems, Reportable segments [member]|62485000000|3272000000|2020-03-31
+B|2020|Maintenance and Servicing, Reportable segments[member] [member]|36977000000|5654000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10087000000|891000000|2020-03-31
+B|2020|Social infrastructure systems, Reportable[member] [member]|142979000000|3654000000|2020-03-31
+B|2020|Real estate, Reportable segments [member]|3219000000|1353000000|2020-03-31
+B|2021|Industrial systems, Reportable segments [member]|50141000000|-286000000|2021-03-31
+B|2021|Maintenance and Servicing, Reportable segments[member] [member]|37358000000|5778000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8899000000|135000000|2021-03-31
+B|2021|Social infrastructure systems, Reportable[member] [member]|131662000000|3177000000|2021-03-31
+B|2021|Real estate, Reportable segments [member]|3192000000|1349000000|2021-03-31
+B|2022|Power infrastrucuture business, Reportable segment [member]|51421000000|-1899000000|2022-03-31
+B|2022|Public,industrial and commercial sector business, Reportable segment [member]|90623000000|6103000000|2022-03-31
+B|2022|Field service engineering business, Reportable segment [member]|38110000000|5937000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10519000000|104000000|2022-03-31
+B|2022|Mobility and electrical components business, Reportable segment [member]|61199000000|-248000000|2022-03-31
+B|2022|Real estate, Reportable segments [member]|3171000000|1153000000|2022-03-31
+B|2023|Power infrastrucuture business|59132000000|-515000000|2023-03-31
+B|2023|Public,industrial and commercial sector business|87464000000|2396000000|2023-03-31
+B|2023|Mobility and electrical components business|75136000000|1683000000|2023-03-31
+B|2023|Field service engineering business|38105000000|5260000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9544000000|231000000|2023-03-31
+B|2023|Real estate|3195000000|1321000000|2023-03-31
+B|2024|Power infrastrucuture business|77111000000|6404000000|2024-03-31
+B|2024|Public,industrial and commercial sector business|83058000000|-453000000|2024-03-31
+B|2024|Mobility and electrical components business|75561000000|155000000|2024-03-31
+B|2024|Field service engineering business|40659000000|6650000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8298000000|328000000|2024-03-31
+B|2024|Real estate|3190000000|1432000000|2024-03-31
+B|2025|Power infrastrucuture business|85417000000|7988000000|2025-03-31
+B|2025|Public,industrial and commercial sector business|90617000000|3034000000|2025-03-31
+B|2025|Mobility and electrical components business|70473000000|1132000000|2025-03-31
+B|2025|Field service engineering business|47679000000|9931000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3716000000|477000000|2025-03-31
+B|2025|Real estate|3197000000|1443000000|2025-03-31
+B|2026|Power infrastrucuture business|100295000000|12584000000|2026-03-31
+B|2026|Public,industrial and commercial sector business|96602000000|4092000000|2026-03-31
+B|2026|Mobility and electrical components business|67833000000|21000000|2026-03-31
+B|2026|Field service engineering business|54501000000|12673000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3766000000|91000000|2026-03-31
+B|2026|Real estate|3195000000|1413000000|2026-03-31

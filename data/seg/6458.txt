@@ -1,0 +1,19 @@
+#|6458|新晃工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan, Reportable segments [member]|34095000000|5420000000|2018-03-31
+B|2018|Asia, Reportable segments [member]|6321000000|25000000|2018-03-31
+B|2019|Japan, Reportable segments [member]|36813000000|6233000000|2019-03-31
+B|2019|Asia, Reportable segments [member]|4160000000|-894000000|2019-03-31
+B|2020|Japan, Reportable segments [member]|38900000000|9036000000|2020-03-31
+B|2020|Asia, Reportable segments [member]|5362000000|-59000000|2020-03-31
+B|2021|Japan, Reportable segments [member]|33913000000|6608000000|2021-03-31
+B|2021|Asia, Reportable segments [member]|5263000000|-89000000|2021-03-31
+B|2022|Japan, Reportable segments [member]|35787000000|5587000000|2022-03-31
+B|2022|Asia, Reportable segments [member]|6177000000|78000000|2022-03-31
+B|2023|Japan|38634000000|6018000000|2023-03-31
+B|2023|Asia|6170000000|-68000000|2023-03-31
+B|2024|Japan, Reportable segments [member]|44426000000|8448000000|2024-03-31
+B|2024|Asia|7517000000|135000000|2024-03-31
+B|2025|Japan, Reportable segments [member]|49768000000|10228000000|2025-03-31
+B|2025|Asia|7237000000|-283000000|2025-03-31
+B|2026|Japan, Reportable segments [member]|51332000000|9535000000|2026-03-31
+B|2026|Asia|8006000000|-116000000|2026-03-31

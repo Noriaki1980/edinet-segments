@@ -1,0 +1,19 @@
+#|6543|株式会社 日宣|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Advertising Business|4946830000|280989000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|134946000|5842000|2020-02-28
+B|2020|Advertising Business|4946830000|280989000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|134946000|5842000|2020-02-29
+B|2021|Advertising Business|4692432000|282582000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|136965000|5979000|2021-02-28
+B|2022|Advertising Business|4695873000|314351000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|141428000|5123000|2022-02-28
+B|2023|Advertising Business|4907021000|310482000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|151473000|5335000|2023-02-28
+B|2024|Advertising Business|5073545000|301126000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|151111000|-5457000|2024-02-28
+B|2024|Advertising Business|5073545000|301126000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|151111000|-5457000|2024-02-29
+B|2025|Advertising Business|5383268000|375277000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|150383000|12422000|2025-02-28
+B|2026|Advertising Business|6314844000|479747000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|166425000|3550000|2026-02-28
