@@ -1,0 +1,39 @@
+#|3791|株式会社ＩＧポート|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Picture production business|4596639000|-686368000|2018-05-31
+B|2018|Publishing business|1734896000|385701000|2018-05-31
+B|2018|Copyright business|1780657000|687168000|2018-05-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|313969000|14677000|2018-05-31
+B|2019|Picture production business|5925935000|-538566000|2019-05-31
+B|2019|Publishing business|1266879000|131924000|2019-05-31
+B|2019|Copyright business|1451990000|190175000|2019-05-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|227507000|2214000|2019-05-31
+B|2020|Picture production business|5498393000|35339000|2020-05-31
+B|2020|Publishing business|1581442000|128340000|2020-05-31
+B|2020|Copyright business|1746167000|272393000|2020-05-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|236982000|-43128000|2020-05-31
+B|2021|Picture production business|5349846000|-127285000|2021-05-31
+B|2021|Publishing business|2160718000|410499000|2021-05-31
+B|2021|Copyright business|2131559000|495272000|2021-05-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|291956000|35725000|2021-05-31
+B|2022|Picture production business|5956841000|-402799000|2022-05-31
+B|2022|Publishing business|2646940000|541427000|2022-05-31
+B|2022|Copyright business|2932015000|590384000|2022-05-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|336560000|-43788000|2022-05-31
+B|2023|Picture production business|6106968000|87161000|2023-05-31
+B|2023|Publishing business|2903457000|562175000|2023-05-31
+B|2023|Copyright business|1853606000|476785000|2023-05-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|299667000|5933000|2023-05-31
+B|2024|Picture production business|6206567000|-940050000|2024-05-31
+B|2024|Publishing business|2335841000|482388000|2024-05-31
+B|2024|Copyright business|3004008000|1823004000|2024-05-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|294941000|-18277000|2024-05-31
+B|2025|Picture production business|7318833000|-1101625000|2025-05-31
+B|2025|Publishing business|2224827000|348635000|2025-05-31
+B|2025|Copyright business|3956166000|1934069000|2025-05-31
+B|2025|Product sales business|870437000|377867000|2025-05-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|228005000|-948000|2025-05-31
+B|2026|Picture production business|8105517000|-1341582000|2026-05-31
+B|2026|Publishing business|2313462000|256555000|2026-05-31
+B|2026|Copyright business|2235625000|1426738000|2026-05-31
+B|2026|Product sales business|1144560000|621685000|2026-05-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|265360000|228000|2026-05-31

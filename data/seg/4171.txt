@@ -1,0 +1,13 @@
+#|4171|株式会社グローバルインフォメーション|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 6 FYs
+B|2020|Provision of information on market and technology trends business, Reportable segment [member]|2141429000|337053000|2020-12-31
+B|2020|Other|12431000|-23692000|2020-12-31
+B|2021|Provision of information on market and technology trends business, Reportable segment [member]|2599101000|541728000|2021-12-31
+B|2021|Other|54961000|-31406000|2021-12-31
+B|2022|Provision of information on market and technology trends business|2921569000|638298000|2022-12-31
+B|2022|Other|63222000|-12756000|2022-12-31
+B|2023|Provision of information on market and technology trends business|2874095000|550797000|2023-12-31
+B|2023|Other|43697000|-25750000|2023-12-31
+B|2024|Provision of information on market and technology trends business|2702385000|455612000|2024-12-31
+B|2024|Other|46874000|-19144000|2024-12-31
+B|2025|Provision of information on market and technology trends business|2517749000|319379000|2025-12-31
+B|2025|Other|49875000|-2645000|2025-12-31

@@ -1,0 +1,20 @@
+#|3042|株式会社セキュアヴェイル|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Information security business|830242000|131368000|2018-03-31
+B|2018|Worker dispatch business|6100000|-11311000|2018-03-31
+B|2018|Adjustments|-6100000|-108857000|2018-03-31
+B|2019|Information system business|923424000|138966000|2019-03-31
+B|2019|Worker dispatch business|46057000|4335000|2019-03-31
+B|2020|Information system business|1061604000|164419000|2020-03-31
+B|2020|Worker dispatch business|128438000|10050000|2020-03-31
+B|2021|Information system business|1078510000|113855000|2021-03-31
+B|2021|Worker dispatch business|121833000|1910000|2021-03-31
+B|2022|Information security business|825500000|17955000|2022-03-31
+B|2022|Human resources service business|131538000|-962000|2022-03-31
+B|2023|Information security business|880877000|77022000|2023-03-31
+B|2023|Human resources service business|148331000|17721000|2023-03-31
+B|2024|Information security business|928767000|78761000|2024-03-31
+B|2024|Human resources service business|170190000|18133000|2024-03-31
+B|2025|Information security business|939801000|148236000|2025-03-31
+B|2025|Human resources service business|209274000|10203000|2025-03-31
+B|2026|Information security business|1030792000|258049000|2026-03-31
+B|2026|Human resources service business|249078000|25893000|2026-03-31

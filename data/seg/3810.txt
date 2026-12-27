@@ -1,0 +1,10 @@
+#|3810|サイバーステップホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 4 FYs
+B|2023|Online Game Business|3949000000|-512000000|2023-05-31
+B|2023|Entertainment Business|107000000|-8000000|2023-05-31
+B|2024|Online Game Business|2804000000|-538000000|2024-05-31
+B|2024|Entertainment Business|181000000|-19000000|2024-05-31
+B|2025|Online Game Business|2198000000|-604000000|2025-05-31
+B|2025|Entertainment Business|306000000|-635000000|2025-05-31
+B|2026|Online Game Business|2080000000|-435000000|2026-05-31
+B|2026|Entertainment Business|45000000|-23000000|2026-05-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16000000|-88000000|2026-05-31

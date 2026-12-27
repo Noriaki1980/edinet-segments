@@ -1,0 +1,36 @@
+#|4182|三菱瓦斯化学株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Natural gas chemicals|167035000000|14928000000|2018-03-31
+B|2018|Aromatic chemicals|212050000000|25106000000|2018-03-31
+B|2018|Specialty chemicals|203561000000|38633000000|2018-03-31
+B|2018|Information and advanced materials|52735000000|6349000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|526000000|261000000|2018-03-31
+B|2019|Natural gas chemicals|180554000000|22665000000|2019-03-31
+B|2019|Aromatic chemicals|211123000000|13961000000|2019-03-31
+B|2019|Specialty chemicals|204634000000|28206000000|2019-03-31
+B|2019|Information and advanced materials|51986000000|4480000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|686000000|480000000|2019-03-31
+B|2020|Natural gas chemicals|157158000000|-5711000000|2020-03-31
+B|2020|Aromatic chemicals|200174000000|10470000000|2020-03-31
+B|2020|Specialty chemicals|200396000000|22329000000|2020-03-31
+B|2020|Information and advanced materials|54716000000|5846000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|898000000|8000000|2020-03-31
+B|2021|Basic Chemicals Business Sector|315034000000|11001000000|2021-03-31
+B|2021|Specialty Chemicals Business Sector|267457000000|37552000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13226000000|3297000000|2021-03-31
+B|2022|Basic Chemicals Business Sector|419959000000|30083000000|2022-03-31
+B|2022|Specialty Chemicals Business Sector|285419000000|45433000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|277000000|22000000|2022-03-31
+B|2022|Adjustments|0|-1387000000|2022-03-31
+B|2023|Basic Chemicals Business Sector|472167000000|30558000000|2023-03-31
+B|2023|Specialty Chemicals Business Sector|308904000000|38745000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|138000000|-13000000|2023-03-31
+B|2024|Basic Chemicals Business Sector|404562000000|10138000000|2024-03-31
+B|2024|Specialty Chemicals Business Sector|408724000000|38689000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|130000000|110000000|2024-03-31
+B|2024|Adjustments|0|-2898000000|2024-03-31
+B|2025|Green Energy and Chemicals Business Sector|313392000000|20516000000|2025-03-31
+B|2025|Specialty Chemicals Business Sector|443728000000|43922000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16470000000|1125000000|2025-03-31
+B|2026|Green Energy and Chemicals Business Sector|277904000000|3857000000|2026-03-31
+B|2026|Specialty Chemicals Business Sector|447999000000|49118000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12339000000|1324000000|2026-03-31

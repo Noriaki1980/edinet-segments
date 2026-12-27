@@ -1,0 +1,36 @@
+#|3302|帝国繊維株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Disaster Prevention and Preparedness|19870120000|4266393000|2017-12-31
+B|2017|Textile|5225869000|584296000|2017-12-31
+B|2017|Real Estate|492996000|365827000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40373000|18964000|2017-12-31
+B|2018|Disaster Prevention and Preparedness|21486445000|4826581000|2018-12-31
+B|2018|Textile|7645756000|841188000|2018-12-31
+B|2018|Real Estate|474690000|347900000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49409000|26424000|2018-12-31
+B|2019|Disaster Prevention and Preparedness|28235920000|6401910000|2019-12-31
+B|2019|Textile|6598629000|736581000|2019-12-31
+B|2019|Real Estate|523671000|374590000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35555000|12708000|2019-12-31
+B|2020|Disaster Prevention and Preparedness|25297624000|4477410000|2020-12-31
+B|2020|Textile|6468179000|709705000|2020-12-31
+B|2020|Real Estate|533422000|379772000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33269000|9303000|2020-12-31
+B|2021|Disaster Prevention and Preparedness|27170653000|5446593000|2021-12-31
+B|2021|Textile|5255125000|525778000|2021-12-31
+B|2021|Real Estate|532850000|372753000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34587000|9832000|2021-12-31
+B|2022|Disaster Prevention and Preparedness|24732196000|4979643000|2022-12-31
+B|2022|Textile|4606577000|526146000|2022-12-31
+B|2022|Real Estate|530082000|380432000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35802000|11144000|2022-12-31
+B|2023|Disaster Prevention and Preparedness|22659760000|2905435000|2023-12-31
+B|2023|Textile|4804690000|682705000|2023-12-31
+B|2023|Real Estate|529553000|400645000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38709000|13563000|2023-12-31
+B|2024|Disaster Prevention and Preparedness|24988534000|3673340000|2024-12-31
+B|2024|Textile|5923221000|867132000|2024-12-31
+B|2024|Real Estate|529548000|398409000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40259000|19890000|2024-12-31
+B|2025|Disaster Prevention and Preparedness|27257578000|4296423000|2025-12-31
+B|2025|Textile|5835460000|991969000|2025-12-31
+B|2025|Real Estate|546849000|411263000|2025-12-31

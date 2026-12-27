@@ -1,0 +1,19 @@
+#|4237|フジプレアム株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Precision lamination and high-functional composite material department|8821816000|435557000|2018-03-31
+B|2018|Ecology business department|1460884000|-39636000|2018-03-31
+B|2019|Precision lamination and high-functional composite material department|9949055000|320717000|2019-03-31
+B|2019|Ecology business department|1487698000|74265000|2019-03-31
+B|2020|Precision lamination and high-functional composite material department|10757800000|389269000|2020-03-31
+B|2020|Ecology business department|1412434000|-49761000|2020-03-31
+B|2021|Precision lamination and high-functional composite material department|9885502000|321837000|2021-03-31
+B|2021|Ecology and Living Space and Engineering Department|2699924000|-17530000|2021-03-31
+B|2022|Precision lamination and high-functional composite material department|14852927000|400482000|2022-03-31
+B|2022|Ecology and Living Space and Engineering Department|4382185000|299207000|2022-03-31
+B|2023|Precision lamination and high-functional composite material department|11401827000|258828000|2023-03-31
+B|2023|Ecology and Living Space and Engineering Department|5018060000|591112000|2023-03-31
+B|2024|Precision lamination and high-functional composite material department|8295641000|135917000|2024-03-31
+B|2024|Ecology and Living Space and Engineering Department|4952621000|545335000|2024-03-31
+B|2025|Precision lamination and high-functional composite material department|7288793000|-24907000|2025-03-31
+B|2025|Ecology and Living Space and Engineering Department|3332078000|232835000|2025-03-31
+B|2026|Precision lamination and high-functional composite material department|5081942000|-149913000|2026-03-31
+B|2026|Ecology and Living Space and Engineering Department|3033067000|71781000|2026-03-31

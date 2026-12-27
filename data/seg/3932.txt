@@ -1,0 +1,14 @@
+#|3932|株式会社アカツキ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Game Segments|23843000000|7887000000|2023-03-31
+B|2023|Comic segments|261000000|-988000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|232000000|-565000000|2023-03-31
+B|2024|Game Segments|22485000000|4058000000|2024-03-31
+B|2024|Comic segments|759000000|-415000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|727000000|-135000000|2024-03-31
+B|2025|Game Segments|21237000000|4033000000|2025-03-31
+B|2025|Comic segments|1136000000|98000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1278000000|178000000|2025-03-31
+B|2026|Game,Comic|22134000000|7972000000|2026-03-31
+B|2026|Entertainment,Lifestyle|2560000000|474000000|2026-03-31
+B|2026|AI and DX Solutions|1143000000|-241000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18000000|-64000000|2026-03-31

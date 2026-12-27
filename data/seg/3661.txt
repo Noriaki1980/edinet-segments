@@ -1,0 +1,32 @@
+#|3661|株式会社エムアップホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Mobile phone business|2784805000|772918000|2018-03-31
+B|2018|Personal computer business|149408000|-14918000|2018-03-31
+B|2018|E-commerce|227866000|24659000|2018-03-31
+B|2018|Application buisiness|304387000|-87106000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|217299000|15093000|2018-03-31
+B|2019|Mobile phone business|5726215000|630207000|2019-03-31
+B|2019|E-commerce|596717000|205173000|2019-03-31
+B|2019|Electronic ticket|496625000|123783000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|99445000|-27495000|2019-03-31
+B|2020|Mobile phone business|9165846000|1294842000|2020-03-31
+B|2020|E-commerce|734534000|433707000|2020-03-31
+B|2020|Electronic ticket|1093427000|-254598000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|68043000|-48147000|2020-03-31
+B|2021|Mobile phone business|10870423000|1810289000|2021-03-31
+B|2021|Electronic ticket|1369875000|-140147000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|85213000|2245000|2021-03-31
+B|2022|Mobile phone business|11394725000|1911099000|2022-03-31
+B|2022|Electronic ticket|2110341000|301161000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|69228000|-973000|2022-03-31
+B|2023|Mobile phone business|13343000000|2113000000|2023-03-31
+B|2023|Electronic ticket|2566000000|572000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26000000|-35000000|2023-03-31
+B|2024|Mobile phone business|15515000000|2619000000|2024-03-31
+B|2024|Electronic ticket|3028000000|904000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30000000|-38000000|2024-03-31
+B|2025|Mobile phone business|21838000000|3635000000|2025-03-31
+B|2025|Electronic ticket|3921000000|1055000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23000000|-36000000|2025-03-31
+B|2026|Mobile phone business|27272000000|4515000000|2026-03-31
+B|2026|Electronic ticket|4399000000|1353000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43000000|-23000000|2026-03-31

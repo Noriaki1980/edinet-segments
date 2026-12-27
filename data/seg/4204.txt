@@ -1,0 +1,44 @@
+#|4204|積水化学工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Housing|497320000000|37935000000|2018-03-31
+B|2018|Urban infrastructure and environmental products|225753000000|14791000000|2018-03-31
+B|2018|High performance plastics|378676000000|57821000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5679000000|-9764000000|2018-03-31
+B|2019|Housing|506614000000|39002000000|2019-03-31
+B|2019|Urban infrastructure and environmental products|226112000000|15007000000|2019-03-31
+B|2019|High performance plastics|404134000000|54478000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5851000000|-11099000000|2019-03-31
+B|2020|Housing|512836000000|37792000000|2020-03-31
+B|2020|Urban infrastructure and environmental products|223707000000|15480000000|2020-03-31
+B|2020|High performance plastics|315294000000|37169000000|2020-03-31
+B|2020|Medical|72587000000|9204000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4828000000|-9721000000|2020-03-31
+B|2021|Housing|485124000000|30546000000|2021-03-31
+B|2021|Urban infrastructure and environmental products|192069000000|11251000000|2021-03-31
+B|2021|High performance plastics|303559000000|28935000000|2021-03-31
+B|2021|Medical|72341000000|7010000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3465000000|-8746000000|2021-03-31
+B|2022|Housing|515038000000|35318000000|2022-03-31
+B|2022|Urban infrastructure and environmental products|198840000000|14061000000|2022-03-31
+B|2022|High performance plastics|352365000000|42351000000|2022-03-31
+B|2022|Medical|88516000000|11180000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3183000000|-10316000000|2022-03-31
+B|2023|Housing|537067000000|32831000000|2023-03-31
+B|2023|Urban infrastructure and environmental products|221305000000|21192000000|2023-03-31
+B|2023|High performance plastics|390812000000|40091000000|2023-03-31
+B|2023|Medical|89680000000|12511000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3654000000|-10894000000|2023-03-31
+B|2024|Housing|529416000000|27729000000|2024-03-31
+B|2024|Urban infrastructure and environmental products|221949000000|22129000000|2024-03-31
+B|2024|High performance plastics|407894000000|50931000000|2024-03-31
+B|2024|Medical|92620000000|10952000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4657000000|-10821000000|2024-03-31
+B|2025|Housing|523912000000|31498000000|2025-03-31
+B|2025|Urban infrastructure and environmental products|227401000000|22958000000|2025-03-31
+B|2025|High performance plastics|442366000000|61235000000|2025-03-31
+B|2025|Medical|99175000000|12788000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4897000000|-11589000000|2025-03-31
+B|2026|Housing|535944000000|37150000000|2026-03-31
+B|2026|Urban infrastructure and environmental products|225061000000|23247000000|2026-03-31
+B|2026|High performance plastics|451722000000|59325000000|2026-03-31
+B|2026|Medical|93721000000|11130000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2831000000|-12710000000|2026-03-31

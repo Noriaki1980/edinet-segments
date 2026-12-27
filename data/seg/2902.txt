@@ -1,0 +1,37 @@
+#|2902|太陽化学株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Nutrition Division|7014274000|1301117000|2018-03-31
+B|2018|Interface Solution Division|8732844000|1553499000|2018-03-31
+B|2018|Agri-Food Division|22791666000|916104000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|151058000|31451000|2018-03-31
+B|2019|Nutrition Division|7745939000|1541831000|2019-03-31
+B|2019|Interface Solution Division|9772352000|1783602000|2019-03-31
+B|2019|Agri-Food Division|22480411000|841832000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|131778000|22573000|2019-03-31
+B|2020|Nutrition Division|7944336000|1468137000|2020-03-31
+B|2020|Interface Solution Division|10266648000|1948325000|2020-03-31
+B|2020|Agri-Food Division|22012193000|1185103000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|141586000|28773000|2020-03-31
+B|2021|Nutrition Division|8570606000|2215416000|2021-03-31
+B|2021|Interface Solution Division|10047944000|1853798000|2021-03-31
+B|2021|Agri-Food Division|20485188000|1007753000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|95615000|911000|2021-03-31
+B|2022|Nutrition Division|10523408000|2119787000|2022-03-31
+B|2022|Interface Solution Division|11396189000|2208146000|2022-03-31
+B|2022|Natural Ingredient Division|17934930000|449771000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|108803000|21610000|2022-03-31
+B|2023|Nutrition Division|10640418000|1752759000|2023-03-31
+B|2023|Interface Solution Division|12179835000|1578294000|2023-03-31
+B|2023|Natural Ingredient Division|20004279000|629715000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|145977000|43696000|2023-03-31
+B|2024|Nutrition Division|11855276000|1889301000|2024-03-31
+B|2024|Interface Solution Division|12981623000|1651755000|2024-03-31
+B|2024|Natural Ingredient Division|22667311000|923626000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|161772000|47923000|2024-03-31
+B|2025|Nutrition Division|15093804000|2941593000|2025-03-31
+B|2025|Interface Solution Division|14009683000|2034749000|2025-03-31
+B|2025|Natural Ingredient Division|20769592000|1186649000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|170983000|49061000|2025-03-31
+B|2026|Nutrition Division|17146242000|3756581000|2026-03-31
+B|2026|Interface Solution Division|14102211000|2040930000|2026-03-31
+B|2026|Natural Ingredient Division|21083990000|1235653000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|151796000|45458000|2026-03-31

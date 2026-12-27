@@ -1,0 +1,19 @@
+#|4320|株式会社ＣＥホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Medical system business|8977502000|559803000|2018-09-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|69070000|-34598000|2018-09-30
+B|2019|Medical system business|11578525000|1011778000|2019-09-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|73127000|-31285000|2019-09-30
+B|2020|Medical solution business|10504504000|575621000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|99383000|-10075000|2020-09-30
+B|2021|Medical solution business|12133035000|888128000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|151562000|-11629000|2021-09-30
+B|2022|Medical solution business|13322411000|1148224000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|380160000|-6248000|2022-09-30
+B|2023|Marketing solution business|464088000|-15742000|2023-09-30
+B|2023|Health care solution business|13168016000|1396830000|2023-09-30
+B|2024|Health care solution business|14143666000|1246894000|2024-09-30
+B|2024|Marketing solution business|410495000|-54918000|2024-09-30
+B|2025|Marketing solution business|502367000|-8140000|2025-09-30
+B|2025|Health care solution business|15328770000|1454461000|2025-09-30
+B|2026|Marketing solution business|488889000|17161000|2026-09-30
+B|2026|Health care solution business|15684881000|1608590000|2026-09-30

@@ -1,0 +1,7 @@
+#|4258|株式会社網屋|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 3 FYs
+B|2023|Data security business unit|1291236000|575384000|2023-12-31
+B|2023|Network security business unit|2268001000|532251000|2023-12-31
+B|2024|Data security business unit|1915952000|708503000|2024-12-31
+B|2024|Network security business unit, Reportable segment [member]|2851566000|667014000|2024-12-31
+B|2025|Data security business unit|2480738000|1023511000|2025-12-31
+B|2025|Network security business unit, Reportable segment [member]|3455691000|1007783000|2025-12-31

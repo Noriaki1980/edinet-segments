@@ -1,0 +1,13 @@
+#|3844|コムチュア株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Solution service related, Reportable segments[member]|9384151000|1007645000|2017-03-31
+B|2017|Products sales related, Reportable segments[member]|54789000|56474000|2017-03-31
+B|2017|Network service related, Reportable segments[member]|4458338000|458543000|2017-03-31
+B|2018|Solution service related, Reportable segments[member]|10712972000|1199634000|2018-03-31
+B|2018|Products sales related, Reportable segments[member]|48572000|92064000|2018-03-31
+B|2018|Network service related, Reportable segments[member]|5621544000|676672000|2018-03-31
+B|2019|Solution service related, Reportable segments[member]|11898567000|1894393000|2019-03-31
+B|2019|Network service related, Reportable segments[member]|6123245000|673642000|2019-03-31
+B|2019|Products sales related, Reportable segments[member]|48297000|2558000|2019-03-31
+B|2020|Solution service related, Reportable segments[member]|13781411000|1904340000|2020-03-31
+B|2020|Network service related, Reportable segments[member]|7078433000|925868000|2020-03-31
+B|2020|Products sales related, Reportable segments[member]|72499000|8120000|2020-03-31

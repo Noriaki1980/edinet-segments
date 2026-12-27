@@ -1,0 +1,48 @@
+#|3173|株式会社Ｃｏｍｉｎｉｘ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Cutting tool, Reportable segments [member]|14993243000|446338000|2018-03-31
+B|2018|Wear-resisting tool, Reportable segments [member]|2823569000|292473000|2018-03-31
+B|2018|Overseas, Reportable segments [member]|4630778000|62675000|2018-03-31
+B|2018|Light products, Reportable segments [member]|1147469000|39887000|2018-03-31
+B|2019|Cutting tool, Reportable segments [member]|16019400000|612768000|2019-03-31
+B|2019|Wear-resisting tool, Reportable segments [member]|3063161000|325455000|2019-03-31
+B|2019|Overseas, Reportable segments [member]|5173271000|140944000|2019-03-31
+B|2019|Light products, Reportable segments [member]|1255265000|53947000|2019-03-31
+B|2020|Cutting tool, Reportable segments [member]|14785433000|347389000|2020-03-31
+B|2020|Wear-resisting tool, Reportable segments [member]|2525879000|230655000|2020-03-31
+B|2020|Overseas, Reportable segments [member]|4833793000|28458000|2020-03-31
+B|2020|Light products, Reportable segments [member]|1173691000|76174000|2020-03-31
+B|2021|Cutting tool, Reportable segments [member]|13316582000|-154214000|2021-03-31
+B|2021|Wear-resisting tool, Reportable segments [member]|2598169000|259133000|2021-03-31
+B|2021|Overseas, Reportable segments [member]|3907935000|-107681000|2021-03-31
+B|2021|Light products, Reportable segments [member]|1171925000|77296000|2021-03-31
+B|2022|Cutting tool, Reportable segments [member]|16724594000|206288000|2022-03-31
+B|2022|Wear-resisting tool, Reportable segments [member]|2566738000|159089000|2022-03-31
+B|2022|Overseas, Reportable segments [member]|5616505000|293329000|2022-03-31
+B|2022|Light products, Reportable segments [member]|1232216000|75684000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|788947000|-63718000|2022-03-31
+B|2023|Cutting tool, Reportable segments [member]|16499000000|318000000|2023-03-31
+B|2023|Wear-resisting tool, Reportable segments [member]|2571000000|107000000|2023-03-31
+B|2023|Overseas, Reportable segments [member]|7345000000|442000000|2023-03-31
+B|2023|Light products, Reportable segments [member]|1728000000|145000000|2023-03-31
+B|2023|E-commerce, Reportable segment [member]|25000000|-86000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|683000000|-35000000|2023-03-31
+B|2024|Cutting tool, Reportable segments [member]|16419000000|141000000|2024-03-31
+B|2024|Wear-resisting tool, Reportable segments [member]|2673000000|219000000|2024-03-31
+B|2024|Overseas, Reportable segments [member]|7380000000|284000000|2024-03-31
+B|2024|Light products, Reportable segments [member]|1348000000|52000000|2024-03-31
+B|2024|E-commerce, Reportable segment [member]|50000000|-71000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|773000000|53000000|2024-03-31
+B|2025|Cutting tool|16760000000|118000000|2025-03-31
+B|2025|Wear-resisting tool|2182000000|162000000|2025-03-31
+B|2025|Overseas|7291000000|192000000|2025-03-31
+B|2025|Light products, Reportable segments [member]|1458000000|95000000|2025-03-31
+B|2025|E-commerce|88000000|-72000000|2025-03-31
+B|2025|Kamogawa manufacturing solutions business|1561000000|-26000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|784000000|34000000|2025-03-31
+B|2026|Cutting tool, Reportable segments [member]|17461000000|354000000|2026-03-31
+B|2026|Wear-resisting tool|2259000000|78000000|2026-03-31
+B|2026|Overseas|8983000000|161000000|2026-03-31
+B|2026|Light products|1393000000|108000000|2026-03-31
+B|2026|E-commerce, Reportable segment [member]|133000000|-65000000|2026-03-31
+B|2026|Kamogawa manufacturing solutions business|10140000000|219000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|741000000|49000000|2026-03-31

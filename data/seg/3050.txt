@@ -1,0 +1,30 @@
+#|3050|ＤＣＭホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
+B|2020|DCMKahma|124743000000|6518000000|2020-02-28
+B|2020|DCMDAIKI|83940000000|3682000000|2020-02-28
+B|2020|DCMHomac|178439000000|9191000000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50248000000|9430000000|2020-02-28
+B|2020|DCMKahma|124743000000|6518000000|2020-02-29
+B|2020|DCMDAIKI|83940000000|3682000000|2020-02-29
+B|2020|DCMHomac|178439000000|9191000000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50248000000|9430000000|2020-02-29
+B|2021|DCMKahma|136668000000|9683000000|2021-02-28
+B|2021|DCMDAIKI|91309000000|5152000000|2021-02-28
+B|2021|DCMHomac|193997000000|13323000000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49217000000|19305000000|2021-02-28
+B|2022|Home center business|444488000000|30430000000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|262000000|17287000000|2022-02-28
+B|2023|Home center business|425073000000|30400000000|2023-02-28
+B|2023|xprice business|51423000000|-559000000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|324000000|45913000000|2023-02-28
+B|2024|Home center business|426966000000|29592000000|2024-02-28
+B|2024|xprice business|61258000000|9000000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|388000000|28110000000|2024-02-28
+B|2024|Home center business|426966000000|29592000000|2024-02-29
+B|2024|xprice business|61258000000|9000000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|388000000|28110000000|2024-02-29
+B|2025|Home center business|480704000000|34110000000|2025-02-28
+B|2025|xprice business|63649000000|517000000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|248000000|17256000000|2025-02-28
+B|2026|Home center business|476272000000|31530000000|2026-02-28
+B|2026|xprice business|65789000000|839000000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|255000000|17330000000|2026-02-28

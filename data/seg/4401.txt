@@ -1,0 +1,36 @@
+#|4401|株式会社ＡＤＥＫＡ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Chemicals|158596000000|19716000000|2018-03-31
+B|2018|Food products|69872000000|1387000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11143000000|717000000|2018-03-31
+B|2019|Chemicals,Reportable segments [member]|180784000000|21594000000|2019-03-31
+B|2019|Food products,Reportable segments [member]|71752000000|1258000000|2019-03-31
+B|2019|Lifesciemce, Reportable segment [member]|34418000000|3324000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12399000000|1147000000|2019-03-31
+B|2020|Chemicals,Reportable segments [member]|164176000000|17530000000|2020-03-31
+B|2020|Food products,Reportable segments [member]|71006000000|1571000000|2020-03-31
+B|2020|Lifesciemce, Reportable segment [member]|60403000000|2620000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8545000000|1024000000|2020-03-31
+B|2021|Chemicals,Reportable segments [member]|175823000000|20349000000|2021-03-31
+B|2021|Food products,Reportable segments [member]|70043000000|1397000000|2021-03-31
+B|2021|Lifesciemce, Reportable segment [member]|71482000000|6038000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9731000000|1088000000|2021-03-31
+B|2022|Chemicals,Reportable segments [member]|200119000000|29347000000|2022-03-31
+B|2022|Food products,Reportable segments [member]|73337000000|-686000000|2022-03-31
+B|2022|Lifesciemce, Reportable segment [member]|81899000000|5695000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7677000000|429000000|2022-03-31
+B|2023|Chemicals,Reportable segments [member]|211720000000|26260000000|2023-03-31
+B|2023|Food products,Reportable segments [member]|82525000000|-2403000000|2023-03-31
+B|2023|Lifesciemce, Reportable segment [member]|102082000000|7793000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7015000000|759000000|2023-03-31
+B|2024|Chemicals|204130000000|23699000000|2024-03-31
+B|2024|Food products|84012000000|4111000000|2024-03-31
+B|2024|Lifesciemce|103021000000|5907000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8606000000|1768000000|2024-03-31
+B|2025|Chemicals|218426000000|28028000000|2025-03-31
+B|2025|Food products,Reportable segments [member]|82540000000|4390000000|2025-03-31
+B|2025|Lifesciemce|99954000000|7770000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6222000000|714000000|2025-03-31
+B|2026|Chemicals|214810000000|26353000000|2026-03-31
+B|2026|Food products|83003000000|4363000000|2026-03-31
+B|2026|Lifesciemce|111797000000|9823000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6951000000|1046000000|2026-03-31

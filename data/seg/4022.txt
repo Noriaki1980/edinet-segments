@@ -1,0 +1,37 @@
+#|4022|ラサ工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Chemicals|19459000000|1988000000|2018-03-31
+B|2018|Machinery|5104000000|563000000|2018-03-31
+B|2018|Electronic Materials|1641000000|368000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1220000000|784000000|2018-03-31
+B|2019|Chemicals|22127000000|1795000000|2019-03-31
+B|2019|Machinery|5441000000|370000000|2019-03-31
+B|2019|Electronic Materials|2234000000|575000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1196000000|728000000|2019-03-31
+B|2020|Chemicals|21089000000|1420000000|2020-03-31
+B|2020|Machinery|6131000000|630000000|2020-03-31
+B|2020|Electronic Materials|1364000000|24000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1172000000|754000000|2020-03-31
+B|2021|Chemicals|21750000000|2192000000|2021-03-31
+B|2021|Machinery|4409000000|294000000|2021-03-31
+B|2021|Electronic Materials|1706000000|400000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1112000000|701000000|2021-03-31
+B|2022|Chemicals|27585000000|2980000000|2022-03-31
+B|2022|Machinery|4766000000|405000000|2022-03-31
+B|2022|Electronic Materials|1997000000|424000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1063000000|688000000|2022-03-31
+B|2023|Chemicals|41918000000|4115000000|2023-03-31
+B|2023|Machinery|4739000000|410000000|2023-03-31
+B|2023|Electronic Materials|1830000000|565000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1112000000|681000000|2023-03-31
+B|2024|Chemicals|34391000000|3028000000|2024-03-31
+B|2024|Machinery|5584000000|579000000|2024-03-31
+B|2024|Electronic Materials|1635000000|368000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1177000000|760000000|2024-03-31
+B|2025|Chemicals|38168000000|4840000000|2025-03-31
+B|2025|Machinery|4491000000|119000000|2025-03-31
+B|2025|Electronic Materials|1574000000|244000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1186000000|764000000|2025-03-31
+B|2026|Chemicals|39956000000|5531000000|2026-03-31
+B|2026|Machinery, Reportable segment [member]|4197000000|405000000|2026-03-31
+B|2026|Electronic Materials|2395000000|696000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1176000000|746000000|2026-03-31

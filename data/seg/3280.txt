@@ -1,0 +1,37 @@
+#|3280|株式会社エストラスト|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Real estate sale in lots business, Reportable segments[member]|13843000000|1225000000|2020-02-28
+B|2020|Real estate management business, Reportable segments[member]|471000000|89000000|2020-02-28
+B|2020|Real estate lease business, Reportable segments[member]|207000000|109000000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|710000000|56000000|2020-02-28
+B|2020|Real estate sale in lots business, Reportable segments[member]|13843000000|1225000000|2020-02-29
+B|2020|Real estate management business, Reportable segments[member]|471000000|89000000|2020-02-29
+B|2020|Real estate lease business, Reportable segments[member]|207000000|109000000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|710000000|56000000|2020-02-29
+B|2021|Real estate sale in lots business, Reportable segments[member]|15736000000|1426000000|2021-02-28
+B|2021|Real estate management business, Reportable segments[member]|526000000|128000000|2021-02-28
+B|2021|Real estate lease business, Reportable segments[member]|215000000|120000000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|191000000|62000000|2021-02-28
+B|2022|Real estate sale in lots business, Reportable segments[member]|15054000000|1434000000|2022-02-28
+B|2022|Real estate management business, Reportable segments[member]|585000000|113000000|2022-02-28
+B|2022|Real estate lease business, Reportable segments[member]|213000000|119000000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|182000000|77000000|2022-02-28
+B|2023|Real estate sale in lots business, Reportable segments[member]|13563000000|1693000000|2023-02-28
+B|2023|Real estate management business|614000000|113000000|2023-02-28
+B|2023|Real estate lease business|254000000|131000000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1187000000|184000000|2023-02-28
+B|2024|Real estate sale in lots business|13934000000|1233000000|2024-02-28
+B|2024|Real estate management business|604000000|87000000|2024-02-28
+B|2024|Real estate lease business|358000000|174000000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3147000000|355000000|2024-02-28
+B|2024|Real estate sale in lots business|13934000000|1233000000|2024-02-29
+B|2024|Real estate management business, Reportable segments[member]|604000000|87000000|2024-02-29
+B|2024|Real estate lease business|358000000|174000000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3147000000|355000000|2024-02-29
+B|2025|Real estate sale in lots business|17137000000|2289000000|2025-02-28
+B|2025|Real estate management business|673000000|98000000|2025-02-28
+B|2025|Real estate lease business|440000000|207000000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|967000000|152000000|2025-02-28
+B|2026|Real estate sale in lots business, Reportable segments[member]|18681000000|2142000000|2026-02-28
+B|2026|Real estate management business, Reportable segments[member]|776000000|83000000|2026-02-28
+B|2026|Real estate lease business|494000000|175000000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2361000000|436000000|2026-02-28

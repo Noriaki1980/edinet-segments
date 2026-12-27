@@ -1,0 +1,37 @@
+#|3088|株式会社マツキヨココカラ＆カンパニー|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Retail business of matsumotokiyoshi co., Ltd., Reportable segment [member]|351101000000|24230000000|2018-03-31
+B|2018|Retail business of other subsidiaries, Reportable segment [member]|187268000000|9252000000|2018-03-31
+B|2018|Wholesale business of Matsumotokiyoshi holdings Co., Ltd, Reportable segment [member]|60000000|1494000000|2018-03-31
+B|2018|Wholesale business of other subsidiaries, Reportable segment [member]|17377000000|272000000|2018-03-31
+B|2018|Management business, Reportable segment [member]|3071000000|-854000000|2018-03-31
+B|2019|Retail business of matsumotokiyoshi co., Ltd., Reportable segment [member]|365672000000|26031000000|2019-03-31
+B|2019|Retail business of other subsidiaries, Reportable segment [member]|188883000000|9699000000|2019-03-31
+B|2019|Wholesale business of Matsumotokiyoshi holdings Co., Ltd, Reportable segment [member]|163000000|1809000000|2019-03-31
+B|2019|Wholesale business of other subsidiaries, Reportable segment [member]|18122000000|319000000|2019-03-31
+B|2019|Management business, Reportable segment [member]|3149000000|-1214000000|2019-03-31
+B|2020|Retail business of matsumotokiyoshi co., Ltd., Reportable segment [member]|369956000000|25148000000|2020-03-31
+B|2020|Retail business of other subsidiaries, Reportable segment [member]|197864000000|11972000000|2020-03-31
+B|2020|Wholesale business of Matsumotokiyoshi holdings Co., Ltd, Reportable segment [member]|158000000|1688000000|2020-03-31
+B|2020|Wholesale business of other subsidiaries, Reportable segment [member]|19327000000|375000000|2020-03-31
+B|2020|Management business, Reportable segment [member]|3286000000|-984000000|2020-03-31
+B|2021|Retail business of matsumotokiyoshi co., Ltd., Reportable segment [member]|331295000000|17938000000|2021-03-31
+B|2021|Retail business of other subsidiaries, Reportable segment [member]|196378000000|13734000000|2021-03-31
+B|2021|Wholesale business of Matsumotokiyoshi holdings Co., Ltd, Reportable segment [member]|5062000000|1674000000|2021-03-31
+B|2021|Wholesale business of other subsidiaries, Reportable segment [member]|20599000000|458000000|2021-03-31
+B|2021|Management business, Reportable segment [member]|3571000000|-1731000000|2021-03-31
+B|2022|Matsumoto Kiyoshi Group, Reportable segments [member]|539850000000|36169000000|2022-03-31
+B|2022|Cocokara Fine Group, Reportable segments [member]|182621000000|5312000000|2022-03-31
+B|2022|Management business, Reportable segment [member]|7498000000|-131000000|2022-03-31
+B|2023|Matsumoto Kiyoshi Group, Reportable segments [member]|572049000000|41797000000|2023-03-31
+B|2023|Cocokara Fine Group, Reportable segments [member]|375995000000|19347000000|2023-03-31
+B|2023|Management business, Reportable segment [member]|3202000000|5099000000|2023-03-31
+B|2024|Matsumoto Kiyoshi Group, Reportable segments [member]|632676000000|51741000000|2024-03-31
+B|2024|Cocokara Fine Group|386818000000|21795000000|2024-03-31
+B|2024|Management business|3036000000|30259000000|2024-03-31
+B|2025|Matsumoto Kiyoshi Group|666958000000|57952000000|2025-03-31
+B|2025|Cocokara Fine Group|390979000000|23805000000|2025-03-31
+B|2025|Management business|3688000000|20185000000|2025-03-31
+B|2026|Matsumoto Kiyoshi Group|711030000000|60818000000|2026-03-31
+B|2026|Cocokara Fine Group, Reportable segments [member]|389926000000|23456000000|2026-03-31
+B|2026|And Company|12947000000|200000000|2026-03-31
+B|2026|Management business|3534000000|17137000000|2026-03-31

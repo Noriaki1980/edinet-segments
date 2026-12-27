@@ -1,0 +1,21 @@
+#|3175|株式会社エー・ピーホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Production and distribution businesses, Reportable segments [member]|1108325000|65641000|2018-03-31
+B|2018|Sales business, Reportable segments [member]|24615377000|270812000|2018-03-31
+B|2019|Production and distribution businesses, Reportable segments [member]|1230404000|41679000|2019-03-31
+B|2019|Sales business, Reportable segments [member]|23347561000|-328899000|2019-03-31
+B|2020|Production and distribution businesses, Reportable segments [member]|1032082000|56103000|2020-03-31
+B|2020|Sales business, Reportable segments [member]|22040330000|-32202000|2020-03-31
+B|2021|Production and distribution businesses, Reportable segments [member]|591027000|-231857000|2021-03-31
+B|2021|Sales business, Reportable segments [member]|8350770000|-3379816000|2021-03-31
+B|2022|Production and distribution businesses, Reportable segments [member]|413449000|-202142000|2022-03-31
+B|2022|Sales business, Reportable segments [member]|7584433000|-3567796000|2022-03-31
+B|2023|Production and distribution businesses|632357000|-12107000|2023-03-31
+B|2023|Sales business|16543307000|-1722118000|2023-03-31
+B|2024|Production and distribution businesses|736281000|95508000|2024-03-31
+B|2024|Sales business|19862287000|-207386000|2024-03-31
+B|2025|Production and distribution businesses|790310000|144774000|2025-03-31
+B|2025|Sales business|20282159000|118007000|2025-03-31
+B|2026|Domestic restaurant business|15269323000|445034000|2026-03-31
+B|2026|Overseas restaurant business|2054345000|-17922000|2026-03-31
+B|2026|Ready-made meal Business|3668119000|244799000|2026-03-31
+B|2026|Production and distribution businesses|829993000|173853000|2026-03-31

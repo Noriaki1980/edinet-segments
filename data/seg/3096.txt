@@ -1,0 +1,46 @@
+#|3096|株式会社オーシャンシステム|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Supermarket business|22544299000|549188000|2018-03-31
+B|2018|Supermarket for retailer business|16430511000|386927000|2018-03-31
+B|2018|Box lunch and food service business|7562002000|354764000|2018-03-31
+B|2018|Ingredients delivery to home business|4593435000|211920000|2018-03-31
+B|2018|Hotel business and other business sales|836906000|-138751000|2018-03-31
+B|2019|Supermarket business|22720964000|486455000|2019-03-31
+B|2019|Box lunch and food service business|7850621000|313150000|2019-03-31
+B|2019|Supermarket for retailer business|21473363000|518080000|2019-03-31
+B|2019|Ingredients delivery to home business|4523236000|264376000|2019-03-31
+B|2019|Hotel business and other business sales|787604000|-120673000|2019-03-31
+B|2020|Supermarket for retailer business|25820343000|889792000|2020-03-31
+B|2020|Supermarket business|23332546000|506235000|2020-03-31
+B|2020|Box lunch and food service business|7853835000|326771000|2020-03-31
+B|2020|Ingredients delivery to home business|4386524000|156456000|2020-03-31
+B|2020|Hotel business and other business sales|606652000|-83174000|2020-03-31
+B|2021|Supermarket for retailer business|29668719000|1039048000|2021-03-31
+B|2021|Supermarket business|24412675000|717908000|2021-03-31
+B|2021|Box lunch and food service business|7784961000|262113000|2021-03-31
+B|2021|Ingredients delivery to home business|4733206000|175835000|2021-03-31
+B|2021|Hotel business and other business sales|306767000|-186087000|2021-03-31
+B|2022|Supermarket for retailer business|34885389000|996182000|2022-03-31
+B|2022|Supermarket business|24445154000|583254000|2022-03-31
+B|2022|Box lunch and food service business|8338954000|369232000|2022-03-31
+B|2022|Ingredients delivery to home business|4695934000|180884000|2022-03-31
+B|2022|Hotel business and other business sales|334846000|-102873000|2022-03-31
+B|2023|Supermarket business|24628942000|531676000|2023-03-31
+B|2023|Supermarket for retailer business|39429572000|1014023000|2023-03-31
+B|2023|Box lunch and food service business|8694837000|182115000|2023-03-31
+B|2023|Ingredients delivery to home business|4544028000|87810000|2023-03-31
+B|2023|Hotel business and other business sales|413211000|-83395000|2023-03-31
+B|2024|Supermarket business|26846171000|911344000|2024-03-31
+B|2024|Supermarket for retailer business|44599834000|1529967000|2024-03-31
+B|2024|Box lunch and food service business|9225736000|343146000|2024-03-31
+B|2024|Ingredients delivery to home business|4809467000|-59501000|2024-03-31
+B|2024|Hotel business and other business sales|418470000|-101126000|2024-03-31
+B|2025|Supermarket for retailer business|48465444000|1726043000|2025-03-31
+B|2025|Supermarket business|27265104000|786984000|2025-03-31
+B|2025|Box lunch and food service business|9945097000|199087000|2025-03-31
+B|2025|Ingredients delivery to home business|4906985000|-86320000|2025-03-31
+B|2025|Hotel business and other business sales|479233000|-111159000|2025-03-31
+B|2026|Supermarket business|27472315000|761493000|2026-03-31
+B|2026|Supermarket for retailer business|52267392000|1774763000|2026-03-31
+B|2026|Hotel business and other business sales|526030000|-143950000|2026-03-31
+B|2026|Box lunch and food service business|10828866000|228314000|2026-03-31
+B|2026|Ingredients delivery to home business|4960507000|-7230000|2026-03-31

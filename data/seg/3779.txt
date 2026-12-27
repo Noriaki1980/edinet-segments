@@ -1,0 +1,41 @@
+#|3779|ジェイ・エスコムホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|the hair dressing business|272435000|12938000|2018-03-31
+B|2018|the education consulting business|77458000|49726000|2018-03-31
+B|2018|the publishing business|21233000|-30571000|2018-03-31
+B|2018|the mail order business|1139428000|31297000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|916000|1208000|2018-03-31
+B|2019|the hair dressing business|225220000|2079000|2019-03-31
+B|2019|the education consulting business|55700000|21375000|2019-03-31
+B|2019|the publishing business|31000|-7284000|2019-03-31
+B|2019|the mail order business|1052074000|36838000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|885000|229000|2019-03-31
+B|2020|the hair dressing business|217614000|-4732000|2020-03-31
+B|2020|the education consulting business|45600000|26898000|2020-03-31
+B|2020|the publishing business|12000|-4142000|2020-03-31
+B|2020|the mail order business|1003275000|29577000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|813000|800000|2020-03-31
+B|2021|the hair dressing business|172132000|-21946000|2021-03-31
+B|2021|the consulting business|51710000|32158000|2021-03-31
+B|2021|the mail order business|828150000|12421000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|958000|817000|2021-03-31
+B|2022|the hair dressing business|223920000|-14147000|2022-03-31
+B|2022|the consulting business|47593000|27420000|2022-03-31
+B|2022|the mail order business|664941000|10432000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|829000|754000|2022-03-31
+B|2023|digital marketing business|748070000|-9170000|2023-03-31
+B|2023|the hair dressing business|180756000|-32689000|2023-03-31
+B|2023|the consulting business|16862000|16597000|2023-03-31
+B|2023|the mail order business|670527000|-14221000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|787000|-8565000|2023-03-31
+B|2024|the hair dressing business|90749000|-7621000|2024-03-31
+B|2024|the consulting business|2400000|26319000|2024-03-31
+B|2024|the mail order business|411446000|-22625000|2024-03-31
+B|2024|digital marketing business|1082150000|-243607000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1042000|-2588000|2024-03-31
+B|2025|the mail order business|367554000|158000|2025-03-31
+B|2025|digital marketing business|946175000|-149268000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5049000|66968000|2025-03-31
+B|2026|the mail order business|570080000|54539000|2026-03-31
+B|2026|digital marketing business|777637000|-52614000|2026-03-31
+B|2026|advertising agency business|32917000|30567000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31562000|2996000|2026-03-31

@@ -1,0 +1,28 @@
+#|3943|大石産業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Cushioning functional materials|7886455000|707516000|2018-03-31
+B|2018|Packing materials|10069428000|1186581000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|411476000|8394000|2018-03-31
+B|2019|Cushioning functional materials|8459101000|700602000|2019-03-31
+B|2019|Packing materials|9768588000|889269000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|558219000|47405000|2019-03-31
+B|2020|Cushioning functional materials|8722786000|962275000|2020-03-31
+B|2020|Packing materials|9920436000|917004000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|501960000|52393000|2020-03-31
+B|2021|Cushioning functional materials|8656136000|1059909000|2021-03-31
+B|2021|Packing materials|9555841000|973597000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|383375000|18158000|2021-03-31
+B|2022|Cushioning functional materials|9126441000|984366000|2022-03-31
+B|2022|Packing materials|10246149000|1032619000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|380402000|33986000|2022-03-31
+B|2023|Cushioning functional materials|10137000000|880000000|2023-03-31
+B|2023|Packing materials|11333000000|959000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|317000000|32000000|2023-03-31
+B|2024|Cushioning functional materials|10691000000|1007000000|2024-03-31
+B|2024|Packing materials|10892000000|859000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|380000000|29000000|2024-03-31
+B|2025|Cushioning functional materials|11056000000|876000000|2025-03-31
+B|2025|Packing materials|11985000000|930000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|443000000|23000000|2025-03-31
+B|2026|Cushioning functional materials|11638000000|1181000000|2026-03-31
+B|2026|Packing materials|11401000000|626000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|447000000|-33000000|2026-03-31

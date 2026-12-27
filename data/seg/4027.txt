@@ -1,0 +1,25 @@
+#|4027|テイカ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Titanium dioxide and its derivatives|22883000000|4319000000|2018-03-31
+B|2018|Other|19637000000|1739000000|2018-03-31
+B|2019|Titanium dioxide and its derivatives|24495000000|3584000000|2019-03-31
+B|2019|Other|22890000000|2254000000|2019-03-31
+B|2020|Titanium dioxide and its derivatives|24564000000|3331000000|2020-03-31
+B|2020|Other|20870000000|2500000000|2020-03-31
+B|2021|Functional chemical|19442000000|912000000|2021-03-31
+B|2021|Electronic material and Basic chemical|17713000000|1813000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1245000000|213000000|2021-03-31
+B|2022|Functional chemical|22827000000|998000000|2022-03-31
+B|2022|Electronic material and Basic chemical|22155000000|2325000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1379000000|329000000|2022-03-31
+B|2023|Functional chemical|27130000000|2221000000|2023-03-31
+B|2023|Electronic material and Basic chemical|26286000000|1686000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1355000000|321000000|2023-03-31
+B|2024|Functional chemical|28074000000|562000000|2024-03-31
+B|2024|Electronic material and Basic chemical|23663000000|1461000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1255000000|327000000|2024-03-31
+B|2025|Functional chemical|28495000000|1461000000|2025-03-31
+B|2025|Electronic material and Basic chemical|26123000000|1784000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1118000000|334000000|2025-03-31
+B|2026|Functional chemical|26213000000|-606000000|2026-03-31
+B|2026|Electronic material and Basic chemical|30007000000|2493000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1152000000|278000000|2026-03-31

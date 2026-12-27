@@ -1,0 +1,48 @@
+#|4188|三菱ケミカルグループ株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Performance products, Reportable segment [member]|1145932000000|93995000000|2018-03-31
+B|2018|Chemicals, Reportable segment [member]|1177352000000|147868000000|2018-03-31
+B|2018|Industrial gases, Reportable segment [member]|638675000000|57467000000|2018-03-31
+B|2018|Health care, Reportable segment [member]|556568000000|81227000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|205879000000|7119000000|2018-03-31
+B|2019|Performance products, Reportable segment [member]|1170119000000|68564000000|2019-03-31
+B|2019|Chemicals, Reportable segment [member]|1270750000000|131132000000|2019-03-31
+B|2019|Industrial gases, Reportable segment [member]|732837000000|63323000000|2019-03-31
+B|2019|Health care, Reportable segment [member]|545666000000|56865000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|204072000000|7553000000|2019-03-31
+B|2020|Performance products, Reportable segment [member]|1081612000000|62668000000|2020-03-31
+B|2020|Chemicals, Reportable segment [member]|1057054000000|30265000000|2020-03-31
+B|2020|Industrial gases, Reportable segment [member]|843340000000|87973000000|2020-03-31
+B|2020|Health care, Reportable segment [member]|413140000000|14638000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|185364000000|12319000000|2020-03-31
+B|2021|Performance products, Reportable segment [member]|1033962000000|61320000000|2021-03-31
+B|2021|Chemicals, Reportable segment [member]|858180000000|14180000000|2021-03-31
+B|2021|Industrial gases, Reportable segment [member]|811756000000|85066000000|2021-03-31
+B|2021|Health care, Reportable segment [member]|390569000000|17911000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|163068000000|11904000000|2021-03-31
+B|2022|Performance products, Reportable segment [member]|1136341000000|78724000000|2022-03-31
+B|2022|Chemicals, Reportable segment [member]|1287915000000|102163000000|2022-03-31
+B|2022|Industrial gases, Reportable segment [member]|950111000000|98921000000|2022-03-31
+B|2022|Health care, Reportable segment [member]|403638000000|-6974000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|198943000000|15048000000|2022-03-31
+B|2023|Performance products|1252695000000|51500000000|2023-03-31
+B|2023|Chemicals|1430156000000|9234000000|2023-03-31
+B|2023|Industrial gases, Reportable segment [member]|1177934000000|121013000000|2023-03-31
+B|2023|Health care|547149000000|141777000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|226598000000|16523000000|2023-03-31
+B|2024|Specialty Materials|1172885000000|5269000000|2024-03-31
+B|2024|Industrial gases|1246877000000|163040000000|2024-03-31
+B|2024|Health care|437230000000|56258000000|2024-03-31
+B|2024|MMA|281584000000|786000000|2024-03-31
+B|2024|Basic Materials|1008615000000|-19253000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|240027000000|14448000000|2024-03-31
+B|2025|Specialty Materials|1081338000000|25111000000|2025-03-31
+B|2025|MMA and Derivatives, Reportable segment [member]|402119000000|35285000000|2025-03-31
+B|2025|Basic Materials and Polymers|972448000000|-15570000000|2025-03-31
+B|2025|Pharma, Reportable segment [member]|460328000000|65402000000|2025-03-31
+B|2025|Industrial gases|1301105000000|186069000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|190067000000|13437000000|2025-03-31
+B|2026|Specialty Materials|1059646000000|32309000000|2026-03-31
+B|2026|MMA and Derivatives|351931000000|-1538000000|2026-03-31
+B|2026|Basic Materials and Polymers|790684000000|-4159000000|2026-03-31
+B|2026|Industrial gases|1352498000000|200706000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|149229000000|13505000000|2026-03-31

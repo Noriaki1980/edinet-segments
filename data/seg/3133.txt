@@ -1,0 +1,16 @@
+#|3133|株式会社海帆|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 6 FYs
+B|2017|Restaurant business|6261279000|21988000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|79383000|6594000|2017-03-31
+B|2018|Restaurant business|5768414000|4807000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|71865000|-12771000|2018-03-31
+B|2019|Restaurant business|4861750000|-248564000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|58498000|-13779000|2019-03-31
+B|2024|Restaurant segment|2438847000|195683000|2024-03-31
+B|2024|Renewable energy segment|3923000|-246215000|2024-03-31
+B|2025|Restaurant segment|2425771000|113201000|2025-03-31
+B|2025|Renewable energy segment|85142000|-35846000|2025-03-31
+B|2025|Medical segment|280439000|107342000|2025-03-31
+B|2026|Restaurant segment|2460783000|-14217000|2026-03-31
+B|2026|Renewable energy segment|194315000|-186203000|2026-03-31
+B|2026|Medical segment|497617000|-212495000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|175000|-256118000|2026-03-31

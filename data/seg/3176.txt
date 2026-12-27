@@ -1,0 +1,47 @@
+#|3176|三洋貿易株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Rubber and chemicals, Reportable segments [member]|28606110000|1726007000|2018-09-30
+B|2018|Machine materials, Reportable segments[member]|25932084000|2913504000|2018-09-30
+B|2018|Overseas corporation, Reportable segments[member]|19610974000|879754000|2018-09-30
+B|2018|Domestic subsidiaries, Reportable segments[member]|4119638000|462733000|2018-09-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|145391000|7499000|2018-09-30
+B|2018|Adjustments|35836000|-726212000|2018-09-30
+B|2019|Rubber and chemicals, Reportable segments [member]|31092653000|1577540000|2019-09-30
+B|2019|Machine materials, Reportable segments[member]|32993587000|4039167000|2019-09-30
+B|2019|Overseas corporation, Reportable segments[member]|18950013000|880469000|2019-09-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|122301000|65040000|2019-09-30
+B|2019|Adjustments|71692000|-690365000|2019-09-30
+B|2020|Rubber and chemicals, Reportable segments [member]|30508912000|1353892000|2020-09-30
+B|2020|Machine materials, Reportable segments[member]|27205136000|3333592000|2020-09-30
+B|2020|Overseas corporation, Reportable segments[member]|18227944000|839502000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|114546000|72868000|2020-09-30
+B|2020|Adjustments|30774000|-808232000|2020-09-30
+B|2021|Rubber and chemicals, Reportable segments [member]|31534367000|2017660000|2021-09-30
+B|2021|Machine materials, Reportable segments[member]|33414708000|3665420000|2021-09-30
+B|2021|Overseas corporation, Reportable segments[member]|24689272000|978204000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|124904000|-124098000|2021-09-30
+B|2021|Adjustments|25724000|-1030759000|2021-09-30
+B|2022|Rubber and chemicals, Reportable segments [member]|37734208000|2510793000|2022-09-30
+B|2022|Machine materials, Reportable segments[member]|36333894000|3172904000|2022-09-30
+B|2022|Overseas corporation, Reportable segments[member]|36992887000|1235799000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|119256000|-242283000|2022-09-30
+B|2022|Adjustments|70350000|-1358073000|2022-09-30
+B|2023|Rubber and chemicals|38298229000|2185780000|2023-09-30
+B|2023|Machine materials|47044781000|4450742000|2023-09-30
+B|2023|Overseas corporation|36039047000|1347613000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1065103000|-297878000|2023-09-30
+B|2023|Adjustments|149596000|-945694000|2023-09-30
+B|2024|Rubber and chemicals, Reportable segments [member]|40865880000|2606400000|2024-09-30
+B|2024|Machine materials|51855922000|4583499000|2024-09-30
+B|2024|Overseas corporation|35050428000|1748486000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1226876000|-131303000|2024-09-30
+B|2024|Adjustments|264046000|-1734181000|2024-09-30
+B|2025|Fine Chemicals|42384910000|2413108000|2025-09-30
+B|2025|Test2, Reportable segment [member]|36812070000|2682389000|2025-09-30
+B|2025|Sustainability|13518005000|1886499000|2025-09-30
+B|2025|Life Science|38670142000|1362769000|2025-09-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1318669000|-308727000|2025-09-30
+B|2026|Fine Chemicals|47464000000|3394000000|2026-09-30
+B|2026|Test2, Reportable segment [member]|42029000000|3556000000|2026-09-30
+B|2026|Test3, Reportable segment [member]|11637000000|1020000000|2026-09-30
+B|2026|Life Science|41820000000|1813000000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1638000000|-490000000|2026-09-30

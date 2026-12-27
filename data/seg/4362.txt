@@ -1,0 +1,28 @@
+#|4362|日本精化株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Industrial products, Reportable segments [member]|19930871000|1956358000|2018-03-31
+B|2018|Household utensils, Reportable segments [member]|6606056000|522370000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1061861000|270945000|2018-03-31
+B|2019|Industrial products|20323323000|2400807000|2019-03-31
+B|2019|Household utensils|6685999000|539751000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1075270000|258538000|2019-03-31
+B|2020|Industrial products|20573439000|2747529000|2020-03-31
+B|2020|Household utensils|7337347000|619617000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1136550000|274065000|2020-03-31
+B|2021|Industrial products|19305514000|2293467000|2021-03-31
+B|2021|Household utensils|10069904000|1423391000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1134170000|223032000|2021-03-31
+B|2022|Industrial products|23600987000|3621695000|2022-03-31
+B|2022|Household utensils|8646258000|927680000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1201403000|332513000|2022-03-31
+B|2023|Industrial products|27183925000|3958652000|2023-03-31
+B|2023|Household utensils|8272102000|674854000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1382384000|423634000|2023-03-31
+B|2024|functional products|26195914000|3603278000|2024-03-31
+B|2024|Environmental Hygiene Products|7083228000|487672000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|252705000|106956000|2024-03-31
+B|2025|functional products|28443575000|4314182000|2025-03-31
+B|2025|Environmental Hygiene Products|6993933000|519317000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|226227000|61882000|2025-03-31
+B|2026|functional products|26351300000|4688992000|2026-03-31
+B|2026|Environmental Hygiene Products|7212066000|572088000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|233000000|80490000|2026-03-31

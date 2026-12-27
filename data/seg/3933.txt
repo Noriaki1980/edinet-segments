@@ -1,0 +1,24 @@
+#|3933|チエル株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Learning System, Reportable segment [member]|1153238000|324083000|2019-03-31
+B|2019|Information Infrastructure, Reportable segment [member]|877150000|246899000|2019-03-31
+B|2020|Learning System, Reportable segment [member]|1178046000|323969000|2020-03-31
+B|2020|Career Counseling, Reportable segment [member]|893124000|11780000|2020-03-31
+B|2020|Information Infrastructure, Reportable segment [member]|1115434000|400842000|2020-03-31
+B|2021|Learning System, Reportable segment [member]|1193291000|284281000|2021-03-31
+B|2021|Career Counseling, Reportable segment [member]|1058824000|63868000|2021-03-31
+B|2021|Information Infrastructure, Reportable segment [member]|1830597000|636899000|2021-03-31
+B|2022|Learning System|1617846000|604409000|2022-03-31
+B|2022|Career Counseling|1277723000|35825000|2022-03-31
+B|2022|Information Infrastructure, Reportable segment [member]|1199928000|436279000|2022-03-31
+B|2023|Learning System|1666118000|618881000|2023-03-31
+B|2023|Career Counseling|1126151000|102386000|2023-03-31
+B|2023|Information Infrastructure, Reportable segment [member]|1074703000|340424000|2023-03-31
+B|2024|Learning System|2261639000|574249000|2024-03-31
+B|2024|Career Counseling|1142080000|76985000|2024-03-31
+B|2024|Information Infrastructure|1217960000|370267000|2024-03-31
+B|2025|Elementary and Junior high school|2033825000|319095000|2025-03-31
+B|2025|High school and Higher education|2492550000|238402000|2025-03-31
+B|2025|Other|2370421000|120431000|2025-03-31
+B|2026|Elementary and Junior high school|3230329000|482462000|2026-03-31
+B|2026|High school and Higher education|3053869000|382851000|2026-03-31
+B|2026|Enterprise|3941876000|203875000|2026-03-31

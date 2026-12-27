@@ -1,0 +1,48 @@
+#|3086|Ｊ.フロント リテイリング株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Department Store Business|263388000000|17625000000|2020-02-28
+B|2020|PARCO Business|111614000000|10823000000|2020-02-28
+B|2020|Real Estate Business|16644000000|6725000000|2020-02-28
+B|2020|Credit Finance Business|6872000000|1908000000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|82101000000|4700000000|2020-02-28
+B|2020|Department Store Business|263388000000|17625000000|2020-02-29
+B|2020|PARCO Business|111614000000|10823000000|2020-02-29
+B|2020|Real Estate Business|16644000000|6725000000|2020-02-29
+B|2020|Credit Finance Business|6872000000|1908000000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|82101000000|4700000000|2020-02-29
+B|2021|Department Store Business|163667000000|-22199000000|2021-02-28
+B|2021|PARCO Business|68307000000|-6895000000|2021-02-28
+B|2021|Real Estate Business|14360000000|1986000000|2021-02-28
+B|2021|Credit Finance Business|5952000000|421000000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|66792000000|2852000000|2021-02-28
+B|2022|Department Store Business|190307000000|-4594000000|2022-02-28
+B|2022|SC Business|51585000000|2055000000|2022-02-28
+B|2022|Developer Business|40698000000|4711000000|2022-02-28
+B|2022|Payment and Finance Business|7273000000|1970000000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|41619000000|1199000000|2022-02-28
+B|2023|Department Store Business|215295000000|7529000000|2023-02-28
+B|2023|SC Business|53308000000|3733000000|2023-02-28
+B|2023|Developer Business|42297000000|3695000000|2023-02-28
+B|2023|Payment and Finance Business|7585000000|3485000000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|41193000000|899000000|2023-02-28
+B|2024|Department Store Business|238747000000|23430000000|2024-02-28
+B|2024|SC Business|57551000000|9463000000|2024-02-28
+B|2024|Developer Business|67165000000|7674000000|2024-02-28
+B|2024|Payment and Finance Business|6148000000|2583000000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37393000000|1248000000|2024-02-28
+B|2024|Department Store Business|238629000000|23587000000|2024-02-29
+B|2024|SC Business|56864000000|9414000000|2024-02-29
+B|2024|Developer Business|66859000000|7437000000|2024-02-29
+B|2024|Payment and Finance Business|6148000000|2583000000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38505000000|1370000000|2024-02-29
+B|2025|Department Store Business|263242000000|29677000000|2025-02-28
+B|2025|SC Business|63251000000|12850000000|2025-02-28
+B|2025|Developer Business|69144000000|8189000000|2025-02-28
+B|2025|Payment and Finance Business|5370000000|1460000000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40859000000|797000000|2025-02-28
+B|2025|Adjustments|9000000|5224000000|2025-02-28
+B|2026|Department Store Business|267744000000|29856000000|2026-02-28
+B|2026|SC Business|66027000000|13669000000|2026-02-28
+B|2026|Developer Business|60198000000|7023000000|2026-02-28
+B|2026|Payment and Finance Business|4276000000|920000000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|46839000000|435000000|2026-02-28
+B|2026|Adjustments|7000000|-2890000000|2026-02-28

@@ -1,0 +1,25 @@
+#|3683|株式会社サイバーリンクス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 7 FYs
+B|2019|IT cloud, Reportable segments [member]|7035744000|306792000|2019-12-31
+B|2019|Mobile for resale, Reportable segments [member]|3413957000|374811000|2019-12-31
+B|2020|IT cloud, Reportable segments [member]|10015159000|869463000|2020-12-31
+B|2020|Mobile for resale, Reportable segments [member]|2762545000|349119000|2020-12-31
+B|2021|Cloud business for distribution industry, Reportable segment [member]|4021658000|565543000|2021-12-31
+B|2021|Cloud business for government offices, Reportable segment [member]|6159691000|596507000|2021-12-31
+B|2021|Trust service business, Reportable segment [member]|95203000|-349731000|2021-12-31
+B|2021|Mobile for resale, Reportable segments [member]|2964492000|381977000|2021-12-31
+B|2022|Cloud business for distribution industry, Reportable segment [member]|4284000000|813000000|2022-12-31
+B|2022|Cloud business for government offices, Reportable segment [member]|5296000000|712000000|2022-12-31
+B|2022|Trust service business, Reportable segment [member]|47000000|-236000000|2022-12-31
+B|2022|Mobile for resale, Reportable segments [member]|2596000000|167000000|2022-12-31
+B|2023|Cloud business for distribution industry|4622000000|958000000|2023-12-31
+B|2023|Cloud business for government offices|6778000000|524000000|2023-12-31
+B|2023|Trust service business|99000000|-235000000|2023-12-31
+B|2023|Mobile for resale, Reportable segments [member]|3523000000|45000000|2023-12-31
+B|2024|Cloud business for distribution industry|4902000000|837000000|2024-12-31
+B|2024|Cloud business for government offices|6822000000|509000000|2024-12-31
+B|2024|Trust service business|81000000|-81000000|2024-12-31
+B|2024|Mobile for resale|4064000000|267000000|2024-12-31
+B|2025|Cloud business for distribution industry|5301000000|778000000|2025-12-31
+B|2025|Cloud business for government offices|8477000000|1202000000|2025-12-31
+B|2025|Trust service business, Reportable segment [member]|147000000|-61000000|2025-12-31
+B|2025|Mobile for resale, Reportable segments [member]|4209000000|377000000|2025-12-31

@@ -1,0 +1,37 @@
+#|4095|日本パーカライジング株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Chemical, Reportable segments[member]|45599000000|9465000000|2018-03-31
+B|2018|Equipment, Reportable segments[member]|20292000000|856000000|2018-03-31
+B|2018|Processing, Reportable segments[member]|44536000000|8682000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4411000000|188000000|2018-03-31
+B|2019|Chemical, Reportable segments[member]|47658000000|8581000000|2019-03-31
+B|2019|Equipment, Reportable segments[member]|30514000000|1125000000|2019-03-31
+B|2019|Processing, Reportable segments[member]|46034000000|8354000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5000000000|237000000|2019-03-31
+B|2020|Chemical, Reportable segments[member]|44854000000|7546000000|2020-03-31
+B|2020|Equipment, Reportable segments[member]|24497000000|595000000|2020-03-31
+B|2020|Processing, Reportable segments[member]|45199000000|7323000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4477000000|-1123000000|2020-03-31
+B|2021|Chemical, Reportable segments[member]|40605000000|6380000000|2021-03-31
+B|2021|Equipment, Reportable segments[member]|17511000000|430000000|2021-03-31
+B|2021|Processing, Reportable segments[member]|39096000000|5206000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2705000000|39000000|2021-03-31
+B|2022|Chemical, Reportable segments[member]|46631000000|7656000000|2022-03-31
+B|2022|Equipment, Reportable segments[member]|23914000000|151000000|2022-03-31
+B|2022|Processing, Reportable segments[member]|44820000000|6781000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2387000000|29000000|2022-03-31
+B|2023|Chemical|52911000000|7672000000|2023-03-31
+B|2023|Equipment|16790000000|-8000000|2023-03-31
+B|2023|Processing|46743000000|6086000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2732000000|113000000|2023-03-31
+B|2024|Chemical|56269000000|10062000000|2024-03-31
+B|2024|Equipment, Reportable segments[member]|19149000000|527000000|2024-03-31
+B|2024|Processing|46822000000|5724000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2843000000|90000000|2024-03-31
+B|2025|Chemical|57616000000|10340000000|2025-03-31
+B|2025|Equipment|24206000000|685000000|2025-03-31
+B|2025|Processing, Reportable segments[member]|47753000000|5016000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2704000000|75000000|2025-03-31
+B|2026|Chemical|58919000000|9363000000|2026-03-31
+B|2026|Equipment|27621000000|2116000000|2026-03-31
+B|2026|Processing|48570000000|4675000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3043000000|-19000000|2026-03-31

@@ -1,0 +1,19 @@
+#|4361|川口化学工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Pharmaceutical products, Reportable segments [member]|6966735000|237102000|2017-11-30
+B|2017|Real estate leasing, Reportable segment [member]|36418000|28217000|2017-11-30
+B|2018|Pharmaceutical products, Reportable segments [member]|7567273000|212777000|2018-11-30
+B|2018|Real estate leasing, Reportable segment [member]|37994000|30384000|2018-11-30
+B|2019|Pharmaceutical products, Reportable segments [member]|7450220000|160457000|2019-11-30
+B|2019|Real estate leasing, Reportable segment [member]|37853000|30243000|2019-11-30
+B|2020|Pharmaceutical products, Reportable segments [member]|6590130000|50413000|2020-11-30
+B|2020|Real estate leasing, Reportable segment [member]|38077000|30467000|2020-11-30
+B|2021|Pharmaceutical products, Reportable segments [member]|7901396000|350410000|2021-11-30
+B|2021|Real estate leasing, Reportable segment [member]|37991000|30383000|2021-11-30
+B|2022|Pharmaceutical products, Reportable segments [member]|8330389000|263439000|2022-11-30
+B|2022|Real estate leasing|38033000|30425000|2022-11-30
+B|2023|Pharmaceutical products|8572121000|323248000|2023-11-30
+B|2023|Real estate leasing|38274000|30666000|2023-11-30
+B|2024|Pharmaceutical products, Reportable segments [member]|8882361000|347358000|2024-11-30
+B|2024|Real estate leasing|38388000|30780000|2024-11-30
+B|2025|Pharmaceutical products|8776078000|395987000|2025-11-30
+B|2025|Real estate leasing|38397000|30657000|2025-11-30

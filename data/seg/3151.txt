@@ -1,0 +1,30 @@
+#|3151|株式会社バイタルケーエスケー・ホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Medical products wholesale, Reportable segments [member]|536839000000|2073000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28750000000|238000000|2018-03-31
+B|2019|Medical products wholesale, Reportable segments [member]|531400000000|2639000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28312000000|118000000|2019-03-31
+B|2020|Medical products wholesale, Reportable segments [member]|533412000000|3164000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|29093000000|334000000|2020-03-31
+B|2021|Veterinary drugs wholesale business, Reportable segment [member]|9811000000|401000000|2021-03-31
+B|2021|Medical products wholesale, Reportable segments [member]|506389000000|-2542000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20829000000|-169000000|2021-03-31
+B|2022|Pharmacy Business, Reportable segment [member]|18397000000|205000000|2022-03-31
+B|2022|Veterinary drugs wholesale business, Reportable segment [member]|10399000000|371000000|2022-03-31
+B|2022|Medical products wholesale, Reportable segments [member]|544249000000|2443000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4201000000|-131000000|2022-03-31
+B|2023|Pharmacy Business, Reportable segment [member]|18361000000|106000000|2023-03-31
+B|2023|Veterinary drugs wholesale business, Reportable segment [member]|10879000000|339000000|2023-03-31
+B|2023|Medical products wholesale, Reportable segments [member]|546058000000|2053000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4473000000|-204000000|2023-03-31
+B|2024|Pharmacy Business, Reportable segment [member]|19115000000|310000000|2024-03-31
+B|2024|Medical products wholesale, Reportable segments [member]|552870000000|4913000000|2024-03-31
+B|2024|Veterinary drugs wholesale business, Reportable segment [member]|11027000000|350000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4468000000|-109000000|2024-03-31
+B|2025|Pharmacy Business|19552000000|251000000|2025-03-31
+B|2025|Veterinary drugs wholesale business|11626000000|314000000|2025-03-31
+B|2025|Medical products wholesale|564614000000|5163000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4577000000|-78000000|2025-03-31
+B|2026|Medicine wholesale|572860000000|4920000000|2026-03-31
+B|2026|Pharmacy Business|19960000000|252000000|2026-03-31
+B|2026|Veterinary drugs wholesale business|12627000000|304000000|2026-03-31
+B|2026|Nursing Care-related Rental and Other Business|5048000000|-102000000|2026-03-31

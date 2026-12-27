@@ -1,0 +1,36 @@
+#|3815|株式会社メディア工房|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Fortune telling contents, Reportable segment [member]|1770016000|540209000|2018-08-31
+B|2018|Game contents, Reportable segment [member]|331862000|29472000|2018-08-31
+B|2018|Media, Reportable segment [member]|64206000|-27280000|2018-08-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5733000|-94231000|2018-08-31
+B|2019|Fortune telling contents, Reportable segment [member]|1647077000|532602000|2019-08-31
+B|2019|Game contents, Reportable segment [member]|212853000|6971000|2019-08-31
+B|2019|Media, Reportable segment [member]|69486000|-26429000|2019-08-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14199000|-106137000|2019-08-31
+B|2020|Fortune telling contents, Reportable segment [member]|1598461000|495388000|2020-08-31
+B|2020|Game contents, Reportable segment [member]|57368000|-17016000|2020-08-31
+B|2020|Media, Reportable segment [member]|137732000|-29773000|2020-08-31
+B|2020|Xr, Reportable segment [member]|40000|-38641000|2020-08-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4947000|-41807000|2020-08-31
+B|2021|Digital contents, Reportable segment [member]|1166878000|388852000|2021-08-31
+B|2021|One to One, Reportable segment [member]|728358000|89316000|2021-08-31
+B|2021|Xr/Sns, Reportable segment [member]|22411000|-92453000|2021-08-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11709000|-46224000|2021-08-31
+B|2022|Digital contents|1378161000|541150000|2022-08-31
+B|2022|One to One|812016000|119361000|2022-08-31
+B|2022|Xr|24000|-13212000|2022-08-31
+B|2022|Sns|8961000|-144188000|2022-08-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4378000|-8384000|2022-08-31
+B|2023|Digital contents|1264756000|444858000|2023-08-31
+B|2023|One to One|801561000|98813000|2023-08-31
+B|2023|Sns|5261000|-122557000|2023-08-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2267000|-14268000|2023-08-31
+B|2024|Fortune telling business|1900668000|487485000|2024-08-31
+B|2024|Enteretainment and Matching service business|109525000|-100359000|2024-08-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2568000|-96702000|2024-08-31
+B|2025|Fortune telling business|1761219000|385581000|2025-08-31
+B|2025|Enteretainment and Matching service business|109014000|-7408000|2025-08-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3261000|-157212000|2025-08-31
+B|2026|Fortune telling business|1491497000|221011000|2026-08-31
+B|2026|Enteretainment and Matching service business, Reportable segment [member]|113228000|-171164000|2026-08-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7475000|-14169000|2026-08-31

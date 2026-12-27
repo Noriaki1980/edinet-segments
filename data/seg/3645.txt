@@ -1,0 +1,41 @@
+#|3645|株式会社メディカルネット|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Mediaplatform|906513000|550788000|2018-05-31
+B|2018|Medical institution management support|692661000|-17433000|2018-05-31
+B|2018|Medical B to B|135939000|-20705000|2018-05-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5580000|3302000|2018-05-31
+B|2019|Mediaplatform|859016000|560435000|2019-05-31
+B|2019|Medical institution management support|1305835000|-9858000|2019-05-31
+B|2019|Medical B to B|66953000|-29053000|2019-05-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4309000|4309000|2019-05-31
+B|2020|Mediaplatform|804264000|535821000|2020-05-31
+B|2020|Medical institution management support|2058162000|8168000|2020-05-31
+B|2020|Medical B to B|51783000|-21505000|2020-05-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3656000|3656000|2020-05-31
+B|2021|Mediaplatform|891266000|589878000|2021-05-31
+B|2021|Medical institution management support|2301652000|82585000|2021-05-31
+B|2021|Medical B to B|133913000|58828000|2021-05-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3708000|3708000|2021-05-31
+B|2022|Mediaplatform|994249000|616219000|2022-05-31
+B|2022|Medical institution management support|2578970000|207743000|2022-05-31
+B|2022|Medical B to B|168912000|58382000|2022-05-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3632000|3632000|2022-05-31
+B|2023|Mediaplatform|1061001000|628838000|2023-05-31
+B|2023|Medical institution management support|3254648000|147684000|2023-05-31
+B|2023|Medical B to B|181572000|49678000|2023-05-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3624000|3624000|2023-05-31
+B|2024|Mediaplatform|1125029000|626989000|2024-05-31
+B|2024|Medical institution management support|3865296000|187918000|2024-05-31
+B|2024|Medical B to B|184773000|20195000|2024-05-31
+B|2024|Cloud Integration|47543000|-6381000|2024-05-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|29418000|-62587000|2024-05-31
+B|2025|Mediaplatform|1083286000|541514000|2025-05-31
+B|2025|Medical institution management support|4419390000|190015000|2025-05-31
+B|2025|Medical B to B|158034000|-13923000|2025-05-31
+B|2025|Cloud Integration|375076000|34280000|2025-05-31
+B|2025|pre-symptomatic and preventive disease platform|41010000|-154410000|2025-05-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|998000|998000|2025-05-31
+B|2026|Mediaplatform|974605000|463202000|2026-05-31
+B|2026|Medical institution management support|5199311000|122060000|2026-05-31
+B|2026|Medical B to B|178482000|42306000|2026-05-31
+B|2026|Cloud Integration|379357000|49909000|2026-05-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|290000|290000|2026-05-31

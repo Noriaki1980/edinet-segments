@@ -1,0 +1,28 @@
+#|3529|アツギ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|textile and apparel business|22736000000|355000000|2018-03-31
+B|2018|real estate business|654000000|455000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|572000000|38000000|2018-03-31
+B|2019|textile and apparel business|20666000000|-1370000000|2019-03-31
+B|2019|real estate business|583000000|410000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|620000000|56000000|2019-03-31
+B|2020|textile and apparel business|18409000000|-690000000|2020-03-31
+B|2020|real estate business|571000000|308000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|640000000|28000000|2020-03-31
+B|2021|textile and apparel business|14972000000|-2922000000|2021-03-31
+B|2021|real estate business|571000000|391000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|683000000|31000000|2021-03-31
+B|2022|textile and apparel business|20174000000|-2614000000|2022-03-31
+B|2022|real estate business|537000000|391000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|733000000|49000000|2022-03-31
+B|2023|textile and apparel business|19260000000|-2474000000|2023-03-31
+B|2023|real estate business|544000000|388000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|699000000|58000000|2023-03-31
+B|2024|textile and apparel business|20004000000|-821000000|2024-03-31
+B|2024|real estate business|580000000|422000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|624000000|60000000|2024-03-31
+B|2025|textile and apparel business|20625000000|-1378000000|2025-03-31
+B|2025|real estate business|638000000|485000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|616000000|81000000|2025-03-31
+B|2026|textile and apparel business|20156000000|-1495000000|2026-03-31
+B|2026|real estate business|697000000|538000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|615000000|75000000|2026-03-31

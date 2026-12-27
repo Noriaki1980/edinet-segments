@@ -1,0 +1,18 @@
+#|3993|株式会社ＰＫＳＨＡ　Ｔｅｃｈｎｏｌｏｇｙ|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 8 FYs
+B|2019|Cloud intelligence, Reportable segment [member]|1908639000|681489000|2019-09-30
+B|2019|Mobility and mobility as a service, Reportable segment [member]|1152830000|210182000|2019-09-30
+B|2020|Cloud intelligence, Reportable segment [member]|2167414000|477493000|2020-09-30
+B|2020|Mobility and mobility as a service, Reportable segment [member]|5226254000|327004000|2020-09-30
+B|2021|Cloud intelligence, Reportable segment [member]|3607933000|785777000|2021-09-30
+B|2021|Mobility and mobility as a service, Reportable segment [member]|5119137000|79424000|2021-09-30
+B|2022|AI Research and Solution Business|6544376000|678743000|2022-09-30
+B|2022|AI SaaS Business|4965550000|1518499000|2022-09-30
+B|2023|AI Research and Solution Business|7838242000|1083878000|2023-09-30
+B|2023|AI SaaS Business|6070675000|1593728000|2023-09-30
+B|2024|AI Research and Solution|9929718000|1956217000|2024-09-30
+B|2024|AI saas|6963467000|2495122000|2024-09-30
+B|2025|AI Research and Solution|12889589000|2451312000|2025-09-30
+B|2025|AI saas|8881802000|3125376000|2025-09-30
+B|2026|AI Research and Solution|13589182000|3346350000|2026-09-30
+B|2026|AI SaaS|11574023000|3749228000|2026-09-30
+B|2026|AI Powered Worker|13533915000|789136000|2026-09-30

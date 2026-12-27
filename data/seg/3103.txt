@@ -1,0 +1,37 @@
+#|3103|ユニチカ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Polymers|58516000000|9401000000|2018-03-31
+B|2018|Advanced Materials|12536000000|1227000000|2018-03-31
+B|2018|Fibers and Textiles|53612000000|1290000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3723000000|-277000000|2018-03-31
+B|2019|Polymers|61963000000|7048000000|2019-03-31
+B|2019|Advanced Materials|12739000000|1219000000|2019-03-31
+B|2019|Fibers and Textiles|52862000000|159000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1532000000|-275000000|2019-03-31
+B|2020|Polymers|56411000000|5288000000|2020-03-31
+B|2020|Advanced Materials|13093000000|1066000000|2020-03-31
+B|2020|Fibers and Textiles|49894000000|-589000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|137000000|-289000000|2020-03-31
+B|2021|Polymers|41436000000|5682000000|2021-03-31
+B|2021|Advanced Materials|29628000000|792000000|2021-03-31
+B|2021|Fibers and Textiles|39278000000|-368000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31000000|-78000000|2021-03-31
+B|2022|Polymers|50837000000|6645000000|2022-03-31
+B|2022|Advanced Materials|34372000000|24000000|2022-03-31
+B|2022|Fibers and Textiles|29446000000|-610000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|58000000|-55000000|2022-03-31
+B|2023|Polymers|51536000000|3475000000|2023-03-31
+B|2023|Advanced Materials|34420000000|-535000000|2023-03-31
+B|2023|Fibers and Textiles|31917000000|-1535000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|68000000|-69000000|2023-03-31
+B|2024|Polymers|51074000000|603000000|2024-03-31
+B|2024|Advanced Materials|34206000000|-2478000000|2024-03-31
+B|2024|Fibers and Textiles|33004000000|-523000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54000000|-87000000|2024-03-31
+B|2025|Polymers|55393000000|6000000000|2025-03-31
+B|2025|Advanced Materials|37037000000|298000000|2025-03-31
+B|2025|Fibers and Textiles|33923000000|-357000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|57000000|-82000000|2025-03-31
+B|2026|Polymers|56395000000|9429000000|2026-03-31
+B|2026|Advanced Materials|33695000000|1603000000|2026-03-31
+B|2026|Fibers and Textiles|28399000000|-515000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|73000000|-18000000|2026-03-31

@@ -1,0 +1,30 @@
+#|3323|レカム株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2025-09-30 · 9 FYs
+B|2017|Information and communication business, Reportable segment [member]|4305726000|155758000|2017-09-30
+B|2017|Business Process Outsourcing, Reportable segments[member]|345092000|54055000|2017-09-30
+B|2017|Overseas Business, Reportable segments [member]|488361000|81858000|2017-09-30
+B|2018|Information and communication business, Reportable segment [member]|5878397000|312155000|2018-09-30
+B|2018|Business Process Outsourcing, Reportable segments[member]|317207000|61238000|2018-09-30
+B|2018|Overseas Business, Reportable segments [member]|1101287000|279732000|2018-09-30
+B|2019|Information and communication business, Reportable segment [member]|4592931000|193538000|2019-09-30
+B|2019|Eco business, Reportable segment [member]|2977640000|28692000|2019-09-30
+B|2019|Business Process Outsourcing, Reportable segments[member]|511368000|82086000|2019-09-30
+B|2019|Overseas Business, Reportable segments [member]|1776379000|235923000|2019-09-30
+B|2020|IT Solution, Reportable segment [member]|4124526000|107178000|2020-09-30
+B|2020|Energy Solution, Reportable segment [member]|2390330000|-93149000|2020-09-30
+B|2020|Business Process Outsourcing, Reportable segments[member]|516970000|118625000|2020-09-30
+B|2020|Overseas Business, Reportable segments [member]|1707374000|-380172000|2020-09-30
+B|2021|Domestic Solution, Reportable segment [member]|4731481000|95020000|2021-09-30
+B|2021|Overseas solution, Reportable segment [member]|1350653000|-66994000|2021-09-30
+B|2021|Business Process Re-engineering, Reportable segment [member]|546294000|153466000|2021-09-30
+B|2022|Domestic Solution|4382276000|98520000|2022-09-30
+B|2022|Overseas solution, Reportable segment [member]|3941449000|252039000|2022-09-30
+B|2022|Business Process Re-engineering|596496000|112685000|2022-09-30
+B|2023|Domestic Solution|4314085000|188560000|2023-09-30
+B|2023|Overseas solution|4633534000|388044000|2023-09-30
+B|2023|Business Process Re-engineering|562776000|85003000|2023-09-30
+B|2024|Domestic Solution|4471018000|423432000|2024-09-30
+B|2024|Overseas solution, Reportable segment [member]|6617616000|342098000|2024-09-30
+B|2024|Business Process Re-engineering|598638000|30289000|2024-09-30
+B|2025|Domestic Solution|4096893000|194059000|2025-09-30
+B|2025|Overseas solution|8417516000|485609000|2025-09-30
+B|2025|Business Process Re-engineering|573921000|11328000|2025-09-30

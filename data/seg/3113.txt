@@ -1,0 +1,27 @@
+#|3113|株式会社ＵＮＩＶＡ・Ｏａｋホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Financial industry|200989000|-387516000|2022-03-31
+B|2022|Clean energy|1774521000|-85147000|2022-03-31
+B|2022|mobile|591492000|-6420000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44993000|-12167000|2022-03-31
+B|2023|Financial industry|299721000|47941000|2023-03-31
+B|2023|Beauty Healthcare|524538000|-7244000|2023-03-31
+B|2023|Clean energy|806394000|-234961000|2023-03-31
+B|2023|mobile|192840000|-17519000|2023-03-31
+B|2023|Degital marketing|178357000|-12747000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45924000|-1139000|2023-03-31
+B|2024|Financial industry|412270000|-57386000|2024-03-31
+B|2024|Beauty Healthcare|2738067000|-661884000|2024-03-31
+B|2024|Clean energy|1568506000|-141649000|2024-03-31
+B|2024|Degital marketing|257008000|-9483000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|59855000|12430000|2024-03-31
+B|2025|Renewable Energy|1178532000|-35583000|2025-03-31
+B|2025|Beauty Healthcare|1162085000|-428931000|2025-03-31
+B|2025|Growth Support|115126000|-32481000|2025-03-31
+B|2025|Degital marketing|301454000|1525000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|124853000|11513000|2025-03-31
+B|2026|Renewable Energy|682238000|-271059000|2026-03-31
+B|2026|Beauty Healthcare|473609000|-178256000|2026-03-31
+B|2026|Trading|570118000|7438000|2026-03-31
+B|2026|Growth Support|110553000|10325000|2026-03-31
+B|2026|Degital marketing|306718000|-18880000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|188645000|-42839000|2026-03-31

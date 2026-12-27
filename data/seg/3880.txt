@@ -1,0 +1,28 @@
+#|3880|大王製紙株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Paper and Paperboard, Reportable segments [member]|313553000000|700000000|2018-03-31
+B|2018|Home and Personal Care, Reportable segments [member]|196970000000|8085000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20788000000|2024000000|2018-03-31
+B|2019|Paper and Paperboard, Reportable segments [member]|316491000000|8130000000|2019-03-31
+B|2019|Home and Personal Care, Reportable segments [member]|195095000000|4272000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22304000000|-331000000|2019-03-31
+B|2020|Paper and Paperboard, Reportable segments [member]|317825000000|19936000000|2020-03-31
+B|2020|Home and Personal Care, Reportable segments [member]|204732000000|7964000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23876000000|2687000000|2020-03-31
+B|2021|Paper and Paperboard, Reportable segments [member]|302453000000|19576000000|2021-03-31
+B|2021|Home and Personal Care, Reportable segments [member]|237990000000|14734000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22484000000|2520000000|2021-03-31
+B|2022|Paper and Paperboard, Reportable segments [member]|327429000000|22328000000|2022-03-31
+B|2022|Home and Personal Care, Reportable segments [member]|257282000000|11924000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27602000000|3295000000|2022-03-31
+B|2023|Paper and Paperboard, Reportable segments [member]|347037000000|-12407000000|2023-03-31
+B|2023|Home and Personal Care, Reportable segments [member]|270308000000|-12570000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28866000000|3500000000|2023-03-31
+B|2024|Paper and Paperboard|355307000000|15974000000|2024-03-31
+B|2024|Home and Personal Care|293064000000|-4087000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23316000000|2420000000|2024-03-31
+B|2025|Paper and Paperboard|351166000000|8887000000|2025-03-31
+B|2025|Home and Personal Care|295188000000|-1367000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22557000000|2221000000|2025-03-31
+B|2026|Paper and Paperboard|350283000000|14073000000|2026-03-31
+B|2026|Home and Personal Care|298857000000|8077000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17629000000|1809000000|2026-03-31

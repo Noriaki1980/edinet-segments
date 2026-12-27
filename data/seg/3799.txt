@@ -1,0 +1,28 @@
+#|3799|キーウェアソリューションズ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|System development business, Reportable segments [member]|10977224000|452268000|2018-03-31
+B|2018|System integration business, Reportable segments [member]|3649396000|74775000|2018-03-31
+B|2018|Other business, Reportable segments [member]|2125962000|19645000|2018-03-31
+B|2019|System development business, Reportable segments [member]|11618627000|167246000|2019-03-31
+B|2019|System integration business, Reportable segments [member]|3551985000|212562000|2019-03-31
+B|2019|Other business, Reportable segments [member]|2391004000|89012000|2019-03-31
+B|2020|System development business, Reportable segments [member]|12284658000|354829000|2020-03-31
+B|2020|System integration business, Reportable segments [member]|4490564000|198018000|2020-03-31
+B|2020|Other business, Reportable segments [member]|1653120000|-16759000|2020-03-31
+B|2021|System development business, Reportable segments [member]|11811654000|642650000|2021-03-31
+B|2021|System integration business, Reportable segments [member]|4819498000|7805000|2021-03-31
+B|2021|Other business, Reportable segments [member]|1996615000|-2886000|2021-03-31
+B|2022|System development business|11882374000|777276000|2022-03-31
+B|2022|System integration business|4686152000|-194730000|2022-03-31
+B|2022|Other business|1859050000|-7829000|2022-03-31
+B|2023|System development business|12350807000|892402000|2023-03-31
+B|2023|System integration business|5102324000|1516000|2023-03-31
+B|2023|Other business, Reportable segments [member]|1720576000|-125444000|2023-03-31
+B|2024|System development business, Reportable segments [member]|13810415000|705590000|2024-03-31
+B|2024|System integration business|5158624000|228180000|2024-03-31
+B|2024|Other business|1542937000|-33692000|2024-03-31
+B|2025|System development business|13822853000|663825000|2025-03-31
+B|2025|System integration business|5410750000|260706000|2025-03-31
+B|2025|Other business|1867593000|14729000|2025-03-31
+B|2026|System development business, Reportable segments [member]|13439475000|476380000|2026-03-31
+B|2026|System integration business|6815536000|596828000|2026-03-31
+B|2026|Other business, Reportable segments [member]|2469895000|83377000|2026-03-31

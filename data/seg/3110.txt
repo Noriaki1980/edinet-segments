@@ -1,0 +1,55 @@
+#|3110|日東紡績株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Textiles, Reportable segments [member]|4945000000|-452000000|2018-03-31
+B|2018|Glass Fiber Yarn, Reportable segments [member]|29172000000|6559000000|2018-03-31
+B|2018|Glass Fiber Cloth, Reportable segments [member]|13750000000|2130000000|2018-03-31
+B|2018|Glass Fiber for Industrial Materials, Reportable segments [member]|21622000000|831000000|2018-03-31
+B|2018|Life sciense, Reportable segment [member]|12992000000|2858000000|2018-03-31
+B|2018|Other|2041000000|-139000000|2018-03-31
+B|2019|Textiles, Reportable segments [member]|4862000000|-373000000|2019-03-31
+B|2019|Glass Fiber Yarn, Reportable segments [member]|26442000000|3937000000|2019-03-31
+B|2019|Glass Fiber Cloth, Reportable segments [member]|14043000000|2031000000|2019-03-31
+B|2019|Glass Fiber for Industrial Materials, Reportable segments [member]|21785000000|629000000|2019-03-31
+B|2019|Life sciense, Reportable segment [member]|13692000000|2644000000|2019-03-31
+B|2019|Other|1466000000|211000000|2019-03-31
+B|2020|Textiles, Reportable segments [member]|3616000000|-221000000|2020-03-31
+B|2020|Glass Fiber Yarn, Reportable segments [member]|25017000000|3091000000|2020-03-31
+B|2020|Glass Fiber Cloth, Reportable segments [member]|19843000000|2919000000|2020-03-31
+B|2020|Glass Fiber for Industrial Materials, Reportable segments [member]|21396000000|444000000|2020-03-31
+B|2020|Life sciense, Reportable segment [member]|15052000000|2878000000|2020-03-31
+B|2020|Other|796000000|467000000|2020-03-31
+B|2021|Textiles, Reportable segments [member]|2254000000|-718000000|2021-03-31
+B|2021|Glass Fiber Yarn, Reportable segments [member]|23124000000|2368000000|2021-03-31
+B|2021|Glass Fiber Cloth, Reportable segments [member]|20371000000|2626000000|2021-03-31
+B|2021|Glass Fiber for Industrial Materials, Reportable segments [member]|18559000000|307000000|2021-03-31
+B|2021|Life sciense, Reportable segment [member]|13500000000|2147000000|2021-03-31
+B|2021|Other|917000000|294000000|2021-03-31
+B|2022|Glass Fiber Yarn, Reportable segments [member]|23345000000|1733000000|2022-03-31
+B|2022|Glass Fiber Cloth, Reportable segments [member]|22948000000|3065000000|2022-03-31
+B|2022|Glass Fiber for Industrial Materials, Reportable segments [member]|18429000000|255000000|2022-03-31
+B|2022|Life sciense, Reportable segment [member]|15890000000|2560000000|2022-03-31
+B|2022|Textiles, Reportable segments [member]|2513000000|-131000000|2022-03-31
+B|2022|Other|924000000|456000000|2022-03-31
+B|2023|Glass Fiber Yarn, Reportable segments [member]|23968000000|-1680000000|2023-03-31
+B|2023|Glass Fiber Cloth, Reportable segments [member]|22866000000|3478000000|2023-03-31
+B|2023|Glass Fiber for Industrial Materials, Reportable segments [member]|20487000000|111000000|2023-03-31
+B|2023|Life sciense, Reportable segment [member]|16759000000|2791000000|2023-03-31
+B|2023|Textiles, Reportable segments [member]|2327000000|95000000|2023-03-31
+B|2023|Other|1121000000|130000000|2023-03-31
+B|2024|Glass Fiber Yarn|26191000000|-458000000|2024-03-31
+B|2024|Glass Fiber Cloth|27528000000|5550000000|2024-03-31
+B|2024|Glass Fiber for Industrial Materials|21637000000|1188000000|2024-03-31
+B|2024|Life science|14436000000|2955000000|2024-03-31
+B|2024|Textiles|2386000000|24000000|2024-03-31
+B|2024|Other|1072000000|182000000|2024-03-31
+B|2025|Electronic Materials Business|40911000000|13880000000|2025-03-31
+B|2025|Medical Business|13603000000|2381000000|2025-03-31
+B|2025|Composite Materials Business|13474000000|-900000000|2025-03-31
+B|2025|Materials and Chemicals Business|9431000000|839000000|2025-03-31
+B|2025|Insulation materials business|15320000000|693000000|2025-03-31
+B|2025|Other Businesses, Reportable segment [member]|16294000000|409000000|2025-03-31
+B|2026|Electronic Materials Business, Reportable segment [member]|49265000000|19391000000|2026-03-31
+B|2026|Medical Business|13850000000|2431000000|2026-03-31
+B|2026|Composite Materials Business|13401000000|-122000000|2026-03-31
+B|2026|Materials and Chemicals Business|9515000000|588000000|2026-03-31
+B|2026|Insulation materials business|15136000000|202000000|2026-03-31
+B|2026|Other Businesses|17059000000|488000000|2026-03-31

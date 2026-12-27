@@ -1,0 +1,13 @@
+#|4308|株式会社Ｊストリーム|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Distribution business|3069194000|998497000|2017-03-31
+B|2017|Production and systems Development Business|2318770000|85599000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|133765000|-47300000|2017-03-31
+B|2018|Distribution business|3455700000|1092745000|2018-03-31
+B|2018|Production and systems Development Business|2297160000|76633000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|348753000|-50771000|2018-03-31
+B|2019|Distribution business|3524917000|925070000|2019-03-31
+B|2019|Production and systems Development Business|2515104000|151234000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|741086000|-45338000|2019-03-31
+B|2020|Distribution business|4230117000|1081570000|2020-03-31
+B|2020|Production and systems Development Business|3443506000|215088000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|768971000|-30110000|2020-03-31

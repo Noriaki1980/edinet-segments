@@ -1,0 +1,28 @@
+#|3238|セントラル総合開発株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Real estate sales operation, Reportable segments [member]|23712206000|1290046000|2018-03-31
+B|2018|Building and condominium lease management operation, Reportable segments [member]|3205529000|570218000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33604000|8465000|2018-03-31
+B|2019|Real estate sales operation, Reportable segments [member]|26482811000|1680066000|2019-03-31
+B|2019|Building and condominium lease management operation, Reportable segments [member]|3156598000|416057000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|39603000|14081000|2019-03-31
+B|2020|Real estate sales operation, Reportable segments [member]|20791556000|2054979000|2020-03-31
+B|2020|Building and condominium lease management operation, Reportable segments [member]|3273428000|443536000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45762000|19486000|2020-03-31
+B|2021|Real estate sales operation, Reportable segments [member]|22653338000|1530467000|2021-03-31
+B|2021|Building and condominium lease management operation, Reportable segments [member]|3338630000|461207000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37703000|15389000|2021-03-31
+B|2022|Real estate sales operation|25715019000|1785318000|2022-03-31
+B|2022|Building and condominium lease management operation|3565920000|486177000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33285000|11546000|2022-03-31
+B|2023|Real estate sales operation|26669931000|2009232000|2023-03-31
+B|2023|Building and condominium lease management operation|3685028000|528377000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36759000|14333000|2023-03-31
+B|2024|Real estate sales operation|28027357000|2300185000|2024-03-31
+B|2024|Building and condominium lease management operation|3845310000|513979000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52402000|29207000|2024-03-31
+B|2025|Real estate sales operation, Reportable segments [member]|26937753000|1856915000|2025-03-31
+B|2025|Building and condominium lease management operation|3903394000|512787000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|42071000|18643000|2025-03-31
+B|2026|Real estate sales operation|34333223000|1591659000|2026-03-31
+B|2026|Building and condominium lease management operation|4074049000|567263000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43422000|11246000|2026-03-31

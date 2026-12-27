@@ -1,0 +1,37 @@
+#|3069|株式会社JFLAホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Sales, Reportable segments [member]|18962035000|1142038000|2018-03-31
+B|2018|Distribution, Reportable segments [member]|4362190000|1898000|2018-03-31
+B|2018|Production, Reportable segments [member]|19621852000|428471000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50881000|45840000|2018-03-31
+B|2019|Sales, Reportable segments [member]|25396408000|509718000|2019-03-31
+B|2019|Distribution, Reportable segments [member]|12105516000|144722000|2019-03-31
+B|2019|Production, Reportable segments [member]|26801829000|648963000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32128000|17566000|2019-03-31
+B|2020|Sales, Reportable segments [member]|23686765000|186536000|2020-03-31
+B|2020|Distribution, Reportable segments [member]|22180155000|303402000|2020-03-31
+B|2020|Production, Reportable segments [member]|34854221000|1229426000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|150219000|27367000|2020-03-31
+B|2021|Sales, Reportable segments [member]|13720304000|-795506000|2021-03-31
+B|2021|Distribution, Reportable segments [member]|16894651000|-296352000|2021-03-31
+B|2021|Production, Reportable segments [member]|38165726000|1178308000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|839263000|-9798000|2021-03-31
+B|2022|Production|39723450000|635593000|2022-03-31
+B|2022|Distribution|16997881000|-156151000|2022-03-31
+B|2022|Sales, Reportable segments [member]|13400587000|-28575000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|252353000|-77764000|2022-03-31
+B|2023|Production|43054771000|378640000|2023-03-31
+B|2023|Distribution|20300763000|314894000|2023-03-31
+B|2023|Sales|13069723000|79282000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|288528000|-52680000|2023-03-31
+B|2024|Production|42072633000|1201878000|2024-03-31
+B|2024|Distribution|13867429000|332193000|2024-03-31
+B|2024|Sales|11630775000|256035000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|331335000|-19817000|2024-03-31
+B|2025|Production|43275431000|1722058000|2025-03-31
+B|2025|Distribution|13176588000|188814000|2025-03-31
+B|2025|Sales, Reportable segments [member]|8318110000|112040000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|437548000|47393000|2025-03-31
+B|2026|Production, Reportable segments [member]|44069599000|2146040000|2026-03-31
+B|2026|Distribution|13847113000|166371000|2026-03-31
+B|2026|Sales|7309350000|13151000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|431062000|50665000|2026-03-31

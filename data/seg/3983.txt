@@ -1,0 +1,19 @@
+#|3983|株式会社オロ|IFRS|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Business solution, Reportable segment [member]|1889810000|684963000|2017-12-31
+B|2017|Communication design, Reportable segment [member]|2020651000|173539000|2017-12-31
+B|2018|Business solution, Reportable segment [member]|2325729000|899395000|2018-12-31
+B|2018|Communication design, Reportable segment [member]|2137949000|275135000|2018-12-31
+B|2019|Cloud solution, Reportable segment [member]|2807009000|1243983000|2019-12-31
+B|2019|Digital transformation, Reportable segment [member]|2215662000|89876000|2019-12-31
+B|2020|Cloud solution, Reportable segment [member]|3058717000|1354242000|2020-12-31
+B|2020|Digital transformation, Reportable segment [member]|2182099000|353248000|2020-12-31
+B|2021|Cloud solution, Reportable segment [member]|3133803000|1485999000|2021-12-31
+B|2021|Digital transformation, Reportable segment [member]|2397094000|519436000|2021-12-31
+B|2022|Cloud solution|3541984000|1615464000|2022-12-31
+B|2022|Digital transformation|2668729000|641475000|2022-12-31
+B|2023|Cloud solution|4299876000|1981120000|2023-12-31
+B|2023|Digital transformation, Reportable segment [member]|2733279000|566364000|2023-12-31
+B|2024|Cloud solution|4929715000|2162269000|2024-12-31
+B|2024|Marketing solutions business|2969590000|557826000|2024-12-31
+B|2025|Cloud solution|5664295000|2498593000|2025-12-31
+B|2025|Marketing solutions business|2643657000|148192000|2025-12-31

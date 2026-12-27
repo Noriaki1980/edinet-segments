@@ -1,0 +1,43 @@
+#|3768|リスクモンスター株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Credit management support services|1752704000|299368000|2018-03-31
+B|2018|Business portal sites|556344000|175900000|2018-03-31
+B|2018|BPO services|314957000|-22750000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|187390000|23853000|2018-03-31
+B|2019|Credit management support services|1892660000|349405000|2019-03-31
+B|2019|Business portal sites|548677000|163603000|2019-03-31
+B|2019|BPO services|323353000|-20758000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|197924000|40694000|2019-03-31
+B|2020|Credit management support services|2040475000|377401000|2020-03-31
+B|2020|Business portal sites|531972000|148255000|2020-03-31
+B|2020|BPO services|331399000|-6992000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|246206000|72374000|2020-03-31
+B|2021|Credit management support services|2155987000|393964000|2021-03-31
+B|2021|Business portal sites|553288000|155884000|2021-03-31
+B|2021|Training Services|266758000|88748000|2021-03-31
+B|2021|BPO services|501592000|91901000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|73506000|5720000|2021-03-31
+B|2022|Credit management support services|2281820000|427807000|2022-03-31
+B|2022|Business portal sites|605001000|239743000|2022-03-31
+B|2022|Training Services|240906000|63736000|2022-03-31
+B|2022|BPO services|528066000|56549000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|89865000|5181000|2022-03-31
+B|2023|Credit management support services|2094892000|381364000|2023-03-31
+B|2023|Business portal sites|611410000|241298000|2023-03-31
+B|2023|Training Services|234657000|44960000|2023-03-31
+B|2023|BPO services|690300000|53691000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|113551000|10422000|2023-03-31
+B|2024|Credit management support services|1980625000|256395000|2024-03-31
+B|2024|Business portal sites|600917000|230489000|2024-03-31
+B|2024|Training Services|226443000|55704000|2024-03-31
+B|2024|BPO services|738145000|4043000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|120349000|12060000|2024-03-31
+B|2025|Credit management support services|1982201000|247959000|2025-03-31
+B|2025|Business portal sites|603096000|205840000|2025-03-31
+B|2025|Training Services|218062000|35354000|2025-03-31
+B|2025|BPO services|808631000|13441000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|116260000|-6654000|2025-03-31
+B|2026|Credit management support services|2047372000|353523000|2026-03-31
+B|2026|Business portal sites|630914000|200163000|2026-03-31
+B|2026|Training Services|180634000|5599000|2026-03-31
+B|2026|BPO services|815031000|9581000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|150086000|-10155000|2026-03-31

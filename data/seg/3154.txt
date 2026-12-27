@@ -1,0 +1,19 @@
+#|3154|メディアスホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Medical equipment sales, Reportable segments[member]|164168279000|4936624000|2018-06-30
+B|2018|NursingWelfare, Reportable segments[member]|3967595000|436790000|2018-06-30
+B|2019|Medical equipment sales, Reportable segments[member]|192898830000|5986928000|2019-06-30
+B|2019|NursingWelfare, Reportable segments[member]|4792651000|544582000|2019-06-30
+B|2020|Medical equipment sales, Reportable segments[member]|205389278000|6805020000|2020-06-30
+B|2020|NursingWelfare, Reportable segments[member]|4998837000|543563000|2020-06-30
+B|2021|Medical equipment sales, Reportable segments[member]|241161598000|8075885000|2021-06-30
+B|2021|NursingWelfare, Reportable segments[member]|5625704000|691684000|2021-06-30
+B|2022|Medical equipment sales|216384707000|9250208000|2022-06-30
+B|2022|NursingWelfare|5309626000|495180000|2022-06-30
+B|2023|Medical equipment sales|233567565000|9254126000|2023-06-30
+B|2023|NursingWelfare|5486855000|404782000|2023-06-30
+B|2024|Medical equipment sales, Reportable segments[member]|253996894000|9186737000|2024-06-30
+B|2024|NursingWelfare|5792106000|436466000|2024-06-30
+B|2025|Medical equipment sales|282688195000|10446731000|2025-06-30
+B|2025|NursingWelfare|6001143000|515881000|2025-06-30
+B|2026|Medical equipment sales, Reportable segments[member]|296023222000|9668095000|2026-06-30
+B|2026|NursingWelfare|6313552000|587475000|2026-06-30

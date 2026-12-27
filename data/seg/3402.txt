@@ -1,0 +1,55 @@
+#|3402|東レ株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Fibers and Textiles, Reportable segments[member]|913610000000|72418000000|2018-03-31
+B|2018|Performance Chemicals, Reportable segment [member]|803310000000|71363000000|2018-03-31
+B|2018|Carbon Fiber Composite Materials, Reportable segments[member]|177949000000|20764000000|2018-03-31
+B|2018|Environment and Engineering, Reportable segments [member]|238256000000|13287000000|2018-03-31
+B|2018|Life Science, Reportable segments[member]|53803000000|1942000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17930000000|2897000000|2018-03-31
+B|2019|Fibers and Textiles, Reportable segments[member]|974265000000|72880000000|2019-03-31
+B|2019|Performance Chemicals, Reportable segment [member]|868847000000|67702000000|2019-03-31
+B|2019|Carbon Fiber Composite Materials, Reportable segments[member]|215913000000|11542000000|2019-03-31
+B|2019|Environment and Engineering, Reportable segments [member]|257673000000|12236000000|2019-03-31
+B|2019|Life Science, Reportable segments[member]|53653000000|1301000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18497000000|3084000000|2019-03-31
+B|2020|Fibers and Textiles, Reportable segments[member]|883137000000|60686000000|2020-03-31
+B|2020|Performance Chemicals, Reportable segment [member]|770814000000|58736000000|2020-03-31
+B|2020|Carbon Fiber Composite Materials, Reportable segments[member]|236922000000|20959000000|2020-03-31
+B|2020|Environment and Engineering, Reportable segments [member]|252282000000|11246000000|2020-03-31
+B|2020|Life Science, Reportable segments[member]|53250000000|1625000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18228000000|3395000000|2020-03-31
+B|2021|Fibers and textiles, Reportable segment [member]|719239000000|36565000000|2021-03-31
+B|2021|Performance Chemicals, Reportable segment [member]|720418000000|66963000000|2021-03-31
+B|2021|Carbon fiber composite materials, Reportable segment [member]|182884000000|-7476000000|2021-03-31
+B|2021|Environment and engineering, Reportable segment [member]|193524000000|14532000000|2021-03-31
+B|2021|Life science, Reportable segment [member]|52965000000|1295000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14570000000|2939000000|2021-03-31
+B|2022|Fibers and textiles|836182000000|42191000000|2022-03-31
+B|2022|Performance Chemicals|910000000000|90961000000|2022-03-31
+B|2022|Carbon fiber composite materials|215215000000|1581000000|2022-03-31
+B|2022|Environment and engineering|199285000000|16549000000|2022-03-31
+B|2022|Life science, Reportable segment [member]|51954000000|1373000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15887000000|3018000000|2022-03-31
+B|2023|Fibers and textiles|999199000000|51246000000|2023-03-31
+B|2023|Performance Chemicals|909416000000|30368000000|2023-03-31
+B|2023|Carbon fiber composite materials|281717000000|15928000000|2023-03-31
+B|2023|Environment and engineering|228814000000|19720000000|2023-03-31
+B|2023|Life science|53763000000|189000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16421000000|2505000000|2023-03-31
+B|2024|Fibers and textiles, Reportable segment [member]|974790000000|54730000000|2024-03-31
+B|2024|Performance Chemicals, Reportable segment [member]|886079000000|36682000000|2024-03-31
+B|2024|Carbon fiber composite materials|290478000000|13193000000|2024-03-31
+B|2024|Environment and engineering|244086000000|23220000000|2024-03-31
+B|2024|Life science|52234000000|-1343000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16929000000|3295000000|2024-03-31
+B|2025|Fibers and textiles|1011099000000|64182000000|2025-03-31
+B|2025|Performance Chemicals|944854000000|60007000000|2025-03-31
+B|2025|Carbon fiber composite materials|299963000000|22515000000|2025-03-31
+B|2025|Environment and engineering|236524000000|25915000000|2025-03-31
+B|2025|Life science|53163000000|-774000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17677000000|2440000000|2025-03-31
+B|2026|Fibers and textiles|1051102000000|68041000000|2026-03-31
+B|2026|Performance Chemicals|894423000000|56285000000|2026-03-31
+B|2026|Carbon fiber composite materials|300071000000|17640000000|2026-03-31
+B|2026|Environment and engineering|266898000000|28824000000|2026-03-31
+B|2026|Life science|52424000000|-114000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20159000000|2466000000|2026-03-31

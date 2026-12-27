@@ -1,0 +1,7 @@
+#|3802|株式会社エコミック|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-03-31 · 3 FYs
+B|2023|BPO business|2031286000|198793000|2023-03-31
+B|2023|software and hardware development|184952000|19542000|2023-03-31
+B|2024|BPO business|2052428000|194441000|2024-03-31
+B|2024|software and hardware development|103683000|-6468000|2024-03-31
+B|2025|BPO business|2110595000|76377000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11148000|13583000|2025-03-31

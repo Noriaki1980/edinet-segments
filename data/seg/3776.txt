@@ -1,0 +1,28 @@
+#|3776|株式会社ブロードバンドタワー|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2018|Computer platform business, Reportable segment [member]|7339375000|136876000|2018-06-30
+B|2018|IoT/AI solution business, Reportable segment [member]|603931000|-366678000|2018-06-30
+B|2018|Media solution business, Reportable segment [member]|2788222000|221745000|2018-06-30
+B|2018|Computer platform business, Reportable segment [member]|3834376000|-282117000|2018-12-31
+B|2018|IoT/AI solution business, Reportable segment [member]|178734000|-298458000|2018-12-31
+B|2018|Media solution business, Reportable segment [member]|2283538000|23373000|2018-12-31
+B|2019|Computer platform business, Reportable segment [member]|8696988000|-508018000|2019-12-31
+B|2019|Media solution business, Reportable segment [member]|5601330000|434509000|2019-12-31
+B|2019|IoT/AI solution business, Reportable segment [member]|362051000|-237605000|2019-12-31
+B|2020|Computer platform business, Reportable segment [member]|9957154000|402098000|2020-12-31
+B|2020|Media solution business, Reportable segment [member]|5725474000|305543000|2020-12-31
+B|2020|IoT/AI solution business, Reportable segment [member]|394370000|-191845000|2020-12-31
+B|2021|Media solution business, Reportable segment [member]|5657959000|288815000|2021-12-31
+B|2021|Computer platform business, Reportable segment [member]|9429216000|-130084000|2021-12-31
+B|2021|IoT/AI solution business, Reportable segment [member]|442254000|-153518000|2021-12-31
+B|2022|Computer platform business, Reportable segment [member]|9213939000|-386151000|2022-12-31
+B|2022|Media solution business, Reportable segment [member]|4891152000|182291000|2022-12-31
+B|2022|Adjustments|21361000|-157874000|2022-12-31
+B|2023|Computer platform business, Reportable segment [member]|9627425000|-15704000|2023-12-31
+B|2023|Media solution business, Reportable segment [member]|3579876000|85335000|2023-12-31
+B|2023|Adjustments|36406000|-154318000|2023-12-31
+B|2024|Computer platform business|9792977000|566964000|2024-12-31
+B|2024|Media solution business|3555213000|227090000|2024-12-31
+B|2024|Adjustments|75289000|-125748000|2024-12-31
+B|2025|Computer platform business|11878243000|562733000|2025-12-31
+B|2025|Media solution business, Reportable segment [member]|3356403000|411456000|2025-12-31
+B|2025|Adjustments|55103000|-163109000|2025-12-31

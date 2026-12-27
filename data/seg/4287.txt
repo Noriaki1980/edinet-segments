@@ -1,0 +1,46 @@
+#|4287|株式会社ジャストプランニング|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Application Service Provider Business, Reportable segments [member]|895318000|688690000|2018-01-31
+B|2018|System solution Business, Reportable segments [member]|103783000|24807000|2018-01-31
+B|2018|Logistics solution Business, Reportable segments [member]|1166264000|129588000|2018-01-31
+B|2018|Solar power business, Reportable segments [member]|106613000|10096000|2018-01-31
+B|2018|Other|118685000|96808000|2018-01-31
+B|2019|Application Service Provider Business, Reportable segments [member]|893671000|625310000|2019-01-31
+B|2019|System solution Business, Reportable segments [member]|165245000|34569000|2019-01-31
+B|2019|Logistics solution Business, Reportable segments [member]|964205000|102231000|2019-01-31
+B|2019|Solar power business, Reportable segments [member]|107384000|30824000|2019-01-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|123585000|98929000|2019-01-31
+B|2020|Application Service Provider Business, Reportable segments [member]|878972000|602042000|2020-01-31
+B|2020|System solution Business, Reportable segments [member]|197082000|32661000|2020-01-31
+B|2020|Logistics solution Business, Reportable segments [member]|1121389000|106005000|2020-01-31
+B|2020|Solar power business, Reportable segments [member]|107318000|39298000|2020-01-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|121986000|97613000|2020-01-31
+B|2021|Application Service Provider Business, Reportable segments [member]|837142000|565995000|2021-01-31
+B|2021|System solution Business, Reportable segments [member]|71039000|15305000|2021-01-31
+B|2021|Logistics solution Business, Reportable segments [member]|1031621000|96747000|2021-01-31
+B|2021|Solar power business, Reportable segments [member]|100250000|40220000|2021-01-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|63099000|50413000|2021-01-31
+B|2022|Application Service Provider Business|899199000|620691000|2022-01-31
+B|2022|System solution Business|92307000|19102000|2022-01-31
+B|2022|Logistics solution Business|958792000|96757000|2022-01-31
+B|2022|Solar power business, Reportable segments [member]|102335000|47860000|2022-01-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|55240000|40709000|2022-01-31
+B|2023|System solution Business|100369000|35130000|2023-01-31
+B|2023|Logistics solution Business|732823000|96071000|2023-01-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|98329000|77956000|2023-01-31
+B|2023|Application Service Provider Business|974176000|714059000|2023-01-31
+B|2023|Solar power business|101541000|47172000|2023-01-31
+B|2024|System solution Business|59465000|20149000|2024-01-31
+B|2024|Logistics solution Business|757366000|107449000|2024-01-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|123254000|93675000|2024-01-31
+B|2024|Application Service Provider Business|1027155000|809900000|2024-01-31
+B|2024|Solar power business|104503000|59814000|2024-01-31
+B|2025|System solution Business|64861000|27028000|2025-01-31
+B|2025|Logistics solution Business|815919000|121907000|2025-01-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|150072000|109753000|2025-01-31
+B|2025|Application Service Provider Business|1088022000|822222000|2025-01-31
+B|2025|Solar power business|84093000|41801000|2025-01-31
+B|2026|System solution Business|83468000|23987000|2026-01-31
+B|2026|Logistics solution Business|995760000|149901000|2026-01-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|132256000|100427000|2026-01-31
+B|2026|Application Service Provider Business|1222976000|924055000|2026-01-31
+B|2026|Solar power business|99322000|59405000|2026-01-31

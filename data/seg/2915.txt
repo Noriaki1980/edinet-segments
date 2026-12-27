@@ -1,0 +1,28 @@
+#|2915|ケンコーマヨネーズ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Seasoning processed food enterprise|60139000000|3400000000|2018-03-31
+B|2018|Daily dish assocliated enterprise|11327000000|811000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1292000000|-98000000|2018-03-31
+B|2019|Seasoning processed food enterprise|59689000000|3219000000|2019-03-31
+B|2019|Daily dish assocliated enterprise|13105000000|-83000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1194000000|6000000|2019-03-31
+B|2020|Seasoning processed food enterprise|59093000000|2532000000|2020-03-31
+B|2020|Daily dish assocliated enterprise|14250000000|396000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1136000000|80000000|2020-03-31
+B|2021|Seasoning processed food enterprise|51611000000|1617000000|2021-03-31
+B|2021|Daily dish assocliated enterprise|16057000000|541000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|832000000|-35000000|2021-03-31
+B|2022|Seasoning processed food enterprise|57552000000|1887000000|2022-03-31
+B|2022|Daily dish assocliated enterprise|17232000000|984000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|861000000|-57000000|2022-03-31
+B|2023|Seasoning processed food enterprise|63678000000|-235000000|2023-03-31
+B|2023|Daily dish assocliated enterprise|17733000000|720000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|951000000|14000000|2023-03-31
+B|2024|Seasoning processed food enterprise|69101000000|2571000000|2024-03-31
+B|2024|Daily dish assocliated enterprise|18714000000|936000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|908000000|41000000|2024-03-31
+B|2025|Seasoning processed food enterprise|71887000000|3894000000|2025-03-31
+B|2025|Daily dish assocliated enterprise|18954000000|862000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|861000000|3000000|2025-03-31
+B|2026|Seasoning processed food enterprise|73434000000|3094000000|2026-03-31
+B|2026|Daily dish assocliated enterprise|18180000000|1004000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|740000000|-35000000|2026-03-31

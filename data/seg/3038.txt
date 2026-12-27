@@ -1,0 +1,41 @@
+#|3038|株式会社神戸物産|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-10-31 · 9 FYs
+B|2017|Gyomu Super division|217040000000|15761000000|2017-10-31
+B|2017|KOBE COOK division|1247000000|-108000000|2017-10-31
+B|2017|Kobe Cook Innoventure Business|32427000000|1075000000|2017-10-31
+B|2017|Eco Renewable Energy Business|529000000|16000000|2017-10-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|257000000|-176000000|2017-10-31
+B|2018|Gyomu Super division|236624000000|17185000000|2018-10-31
+B|2018|KOBE COOK division|1712000000|-43000000|2018-10-31
+B|2018|Kobe Cook Innoventure Business|27454000000|701000000|2018-10-31
+B|2018|Eco Renewable Energy Business|1184000000|166000000|2018-10-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|199000000|-216000000|2018-10-31
+B|2019|Gyomu Super division|264171000000|21038000000|2019-10-31
+B|2019|Eco Renewable Energy Business|2341000000|361000000|2019-10-31
+B|2019|KOBE COOK division|2185000000|124000000|2019-10-31
+B|2019|Kobe Cook Innoventure Business|30466000000|635000000|2019-10-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|451000000|-219000000|2019-10-31
+B|2020|Gyomu Super division|320110000000|26455000000|2020-10-31
+B|2020|Eco Renewable Energy Business|2401000000|304000000|2020-10-31
+B|2020|KOBE COOK division|2054000000|94000000|2020-10-31
+B|2020|Kobe Cook Innoventure Business|15772000000|379000000|2020-10-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|531000000|-258000000|2020-10-31
+B|2021|Gyomu Super division|355466000000|31035000000|2021-10-31
+B|2021|Eco Renewable Energy Business|2668000000|480000000|2021-10-31
+B|2021|KOBE COOK division|3889000000|-455000000|2021-10-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40000000|-52000000|2021-10-31
+B|2022|Gyomu Super division|396296000000|31612000000|2022-10-31
+B|2022|Eco Renewable Energy Business|3152000000|676000000|2022-10-31
+B|2022|KOBE COOK division|7323000000|-119000000|2022-10-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40000000|-39000000|2022-10-31
+B|2023|Gyomu Super division|446908000000|34139000000|2023-10-31
+B|2023|Eco Renewable Energy Business|3646000000|938000000|2023-10-31
+B|2023|KOBE COOK division|10950000000|512000000|2023-10-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40000000|-53000000|2023-10-31
+B|2024|Gyomu Super division|489102000000|37350000000|2024-10-31
+B|2024|Eco Renewable Energy Business|4575000000|1144000000|2024-10-31
+B|2024|KOBE COOK division|14149000000|1038000000|2024-10-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56000000|-29000000|2024-10-31
+B|2025|Gyomu Super division|530509000000|43506000000|2025-10-31
+B|2025|KOBE COOK division|16474000000|1105000000|2025-10-31
+B|2025|Eco Renewable Energy Business|4669000000|1088000000|2025-10-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|48000000|-20000000|2025-10-31

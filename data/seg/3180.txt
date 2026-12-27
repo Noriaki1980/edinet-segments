@@ -1,0 +1,28 @@
+#|3180|株式会社ビューティガレージ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-04-30 · 9 FYs
+B|2018|Goods sales, Reportable segments[member]|8968629000|780177000|2018-04-30
+B|2018|Store design, Reportable segments[member]|2471169000|136566000|2018-04-30
+B|2018|Other related solution, Reportable segments[member]|240670000|2856000|2018-04-30
+B|2019|Goods sales, Reportable segments[member]|10504508000|513507000|2019-04-30
+B|2019|Store design, Reportable segments[member]|2927157000|142026000|2019-04-30
+B|2019|Other related solution, Reportable segments[member]|420435000|22042000|2019-04-30
+B|2020|Goods sales, Reportable segments[member]|11991750000|611974000|2020-04-30
+B|2020|Store design, Reportable segments[member]|3246605000|190755000|2020-04-30
+B|2020|Other related solution, Reportable segments[member]|491938000|45576000|2020-04-30
+B|2021|Goods sales, Reportable segments[member]|15591648000|780801000|2021-04-30
+B|2021|Store design, Reportable segments[member]|3391717000|213608000|2021-04-30
+B|2021|Other related solution, Reportable segments[member]|613698000|81736000|2021-04-30
+B|2022|Goods sales|18518820000|954310000|2022-04-30
+B|2022|Store design|3856743000|269208000|2022-04-30
+B|2022|Other related solution|1025741000|124495000|2022-04-30
+B|2023|Goods sales, Reportable segments[member]|21725440000|1112253000|2023-04-30
+B|2023|Store design, Reportable segments[member]|3119308000|185850000|2023-04-30
+B|2023|Other related solution|1584797000|246684000|2023-04-30
+B|2024|Goods sales|24534541000|1470897000|2024-04-30
+B|2024|Store design|3376555000|197167000|2024-04-30
+B|2024|Other related solution|1929804000|251165000|2024-04-30
+B|2025|Goods sales|27733085000|1243469000|2025-04-30
+B|2025|Store design|3525378000|273292000|2025-04-30
+B|2025|Other related solution|2462882000|326476000|2025-04-30
+B|2026|Goods sales|31193368000|1249403000|2026-04-30
+B|2026|Store design|3924823000|182974000|2026-04-30
+B|2026|Solution|3078813000|314502000|2026-04-30

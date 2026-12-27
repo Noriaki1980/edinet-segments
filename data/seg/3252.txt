@@ -1,0 +1,31 @@
+#|3252|地主株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2019|investment real estate|38676993000|7258864000|2019-03-31
+B|2019|sublease,lease and commission of real estate fund|555744000|303686000|2019-03-31
+B|2019|real estate agent|195498000|195456000|2019-03-31
+B|2019|Other|406093000|295633000|2019-03-31
+B|2019|investment real estate|73533039000|8399529000|2019-12-31
+B|2019|sublease,lease and commission of real estate fund|647543000|419816000|2019-12-31
+B|2019|real estate agent|6635000|6376000|2019-12-31
+B|2020|investment real estate|73533039000|8399529000|2020-03-31
+B|2020|sublease,lease and commission of real estate fund|647543000|419816000|2020-03-31
+B|2020|real estate agent|6635000|6376000|2020-03-31
+B|2020|investment real estate|29455022000|4606556000|2020-12-31
+B|2020|sublease,lease and commission of real estate fund|415554000|250783000|2020-12-31
+B|2020|real estate agent|16409000|6159000|2020-12-31
+B|2021|investment real estate|55157000000|8319000000|2021-12-31
+B|2021|sublease,lease and commission of real estate fund|996000000|656000000|2021-12-31
+B|2021|real estate agent|23000000|15000000|2021-12-31
+B|2022|investment real estate|48236000000|9181000000|2022-12-31
+B|2022|sublease,lease and commission of real estate fund|1457000000|1076000000|2022-12-31
+B|2022|real estate agent|194000000|185000000|2022-12-31
+B|2023|investment real estate|29948000000|9116000000|2023-12-31
+B|2023|sublease,lease and commission of real estate fund|1638000000|1195000000|2023-12-31
+B|2023|real estate agent|10000000|10000000|2023-12-31
+B|2024|investment real estate|54907000000|11281000000|2024-12-31
+B|2024|Real estate leasing|1066000000|602000000|2024-12-31
+B|2024|Asset management|1086000000|489000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7000000|7000000|2024-12-31
+B|2025|investment real estate|73749000000|11635000000|2025-12-31
+B|2025|Real estate leasing|1378000000|746000000|2025-12-31
+B|2025|Asset management|1195000000|527000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4000000|4000000|2025-12-31

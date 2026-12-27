@@ -1,0 +1,5 @@
+#|3538|株式会社ウイルプラスホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 2 FYs
+B|2025|Imported car dealer|54230761000|2515929000|2025-06-30
+B|2025|Used car export business|34383530000|433878000|2025-06-30
+B|2026|Imported car dealer|58110832000|2243598000|2026-06-30
+B|2026|Used car export business|38728843000|376002000|2026-06-30

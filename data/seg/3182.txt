@@ -1,0 +1,41 @@
+#|3182|オイシックス・ラ・大地株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Delivery service (Oisix)|24799279000|3288469000|2018-03-31
+B|2018|Delivery service (Daichi)|11215129000|1746238000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3972814000|725523000|2018-03-31
+B|2019|Delivery service (Oisix)|29619356000|4036252000|2019-03-31
+B|2019|Delivery service (Daichi)|10902455000|1639551000|2019-03-31
+B|2019|Delivery service (Radish)|18028454000|3342442000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5475854000|689131000|2019-03-31
+B|2020|Delivery service (Oisix)|35829784000|4801358000|2020-03-31
+B|2020|Delivery service (Daichi)|10541105000|1539553000|2020-03-31
+B|2020|Delivery service (Radish)|14980914000|2667271000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9689101000|689586000|2020-03-31
+B|2021|Delivery service (Oisix),Reportable segment [member]|49863000000|8984000000|2021-03-31
+B|2021|Delivery service (Daichi),Reportable segment [member]|13978000000|2401000000|2021-03-31
+B|2021|Delivery service (Radish),Reportable segment [member]|17704000000|3023000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18515000000|2087000000|2021-03-31
+B|2022|Delivery service (Oisix),Reportable segment [member]|58546000000|7036000000|2022-03-31
+B|2022|Delivery service (Daichi),Reportable segment [member]|13240000000|2270000000|2022-03-31
+B|2022|Delivery service (Radish),Reportable segment [member]|17432000000|2429000000|2022-03-31
+B|2022|Delivery service (Purple Carrot), Reportable segment [member]|10160000000|387000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14096000000|1416000000|2022-03-31
+B|2023|Delivery service (Oisix),Reportable segment [member]|59413000000|7562000000|2023-03-31
+B|2023|Delivery service (Daichi),Reportable segment [member]|12345000000|2480000000|2023-03-31
+B|2023|Delivery service (Radish),Reportable segment [member]|16939000000|2540000000|2023-03-31
+B|2023|Delivery service (Purple Carrot), Reportable segment [member]|9759000000|-530000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16718000000|1690000000|2023-03-31
+B|2024|BtoC subscription service(Delivery service)|99383000000|8765000000|2024-03-31
+B|2024|BtoB subscription service|14970000000|323000000|2024-03-31
+B|2024|Social service|11372000000|338000000|2024-03-31
+B|2024|Vehicle operation service|6213000000|304000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16467000000|1217000000|2024-03-31
+B|2025|BtoC subscription service(Delivery service)|97152000000|9361000000|2025-03-31
+B|2025|BtoB subscription service|60690000000|407000000|2025-03-31
+B|2025|Social service|52304000000|2158000000|2025-03-31
+B|2025|Vehicle operation service|27114000000|1930000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18746000000|1048000000|2025-03-31
+B|2026|B2C subscription service(Delivery service)|94286000000|8265000000|2026-03-31
+B|2026|B2B subscription service|83223000000|2908000000|2026-03-31
+B|2026|Social service|40349000000|1505000000|2026-03-31
+B|2026|Vehicle operation service|14549000000|1369000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19011000000|656000000|2026-03-31

@@ -1,0 +1,28 @@
+#|2924|イフジ産業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Egg related, Reportable segments [member]|13244700000|634558000|2018-03-31
+B|2018|Seasoning related, Reportable segments [member]|1126171000|48076000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25335000|10619000|2018-03-31
+B|2019|Egg related, Reportable segments [member]|12502870000|745600000|2019-03-31
+B|2019|Seasoning related, Reportable segments [member]|1183464000|47925000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25582000|12921000|2019-03-31
+B|2020|Egg related, Reportable segments [member]|13178000000|900000000|2020-03-31
+B|2020|Seasoning related, Reportable segments [member]|1109000000|15000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23000000|12000000|2020-03-31
+B|2021|Egg related, Reportable segments [member]|12696000000|1140000000|2021-03-31
+B|2021|Seasoning related, Reportable segments [member]|1104000000|30000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24000000|14000000|2021-03-31
+B|2022|Egg related|16319000000|1242000000|2022-03-31
+B|2022|Seasoning related|1085000000|70000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24000000|13000000|2022-03-31
+B|2023|Liquid egg related, Reportable segments|19784000000|1509000000|2023-03-31
+B|2023|Seasoning related|1083000000|54000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24000000|12000000|2023-03-31
+B|2024|Liquid egg related, Reportable segments|23274000000|1686000000|2024-03-31
+B|2024|Seasoning related|1205000000|70000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23000000|9000000|2024-03-31
+B|2025|Liquid egg business|23675000000|2908000000|2025-03-31
+B|2025|Seasoning|1239000000|91000000|2025-03-31
+B|2025|Organic food and E-commerce Business|642000000|39000000|2025-03-31
+B|2026|Organic food and E-commerce Business|877000000|5000000|2026-03-31
+B|2026|Liquid egg business|30482000000|2695000000|2026-03-31
+B|2026|Seasoning|1212000000|89000000|2026-03-31

@@ -1,0 +1,46 @@
+#|3878|株式会社巴川コーポレーション|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Plastic material processing business|22009000000|1078000000|2018-03-31
+B|2018|Functional paper business|12290000000|-155000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|74000000|33000000|2018-03-31
+B|2019|Plastic material processing business|20633000000|1075000000|2019-03-31
+B|2019|Functional paper business|12729000000|-468000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|76000000|45000000|2019-03-31
+B|2020|Plastic material processing business|18922000000|146000000|2020-03-31
+B|2020|Functional paper business|11970000000|-216000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|102000000|7000000|2020-03-31
+B|2021|Toner business|10241000000|-291000000|2021-03-31
+B|2021|Electronic Material business|5621000000|578000000|2021-03-31
+B|2021|Functional paper business|10202000000|-370000000|2021-03-31
+B|2021|Security media business|4475000000|318000000|2021-03-31
+B|2021|New business development|97000000|-350000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|131000000|58000000|2021-03-31
+B|2022|Toner business|12303000000|1198000000|2022-03-31
+B|2022|Electronic Material business|6121000000|970000000|2022-03-31
+B|2022|Functional paper business|10195000000|-162000000|2022-03-31
+B|2022|Security media business|3928000000|257000000|2022-03-31
+B|2022|New business development|97000000|-438000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|139000000|113000000|2022-03-31
+B|2023|Toner business|13531000000|2093000000|2023-03-31
+B|2023|Electronic Material business|5634000000|186000000|2023-03-31
+B|2023|Functional paper business|10769000000|-72000000|2023-03-31
+B|2023|Security media business|3985000000|224000000|2023-03-31
+B|2023|New business development|54000000|-499000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|196000000|84000000|2023-03-31
+B|2024|Toner business|11719000000|815000000|2024-03-31
+B|2024|Semiconductor and Display-related|6518000000|608000000|2024-03-31
+B|2024|Functional Sheet|10770000000|-42000000|2024-03-31
+B|2024|Security media business|4384000000|439000000|2024-03-31
+B|2024|New business development|67000000|-608000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|231000000|78000000|2024-03-31
+B|2025|Toner business|12415000000|849000000|2025-03-31
+B|2025|Semiconductor and Display-related|6530000000|804000000|2025-03-31
+B|2025|Functional Sheet|11209000000|58000000|2025-03-31
+B|2025|Security media business|3987000000|313000000|2025-03-31
+B|2025|New business development|44000000|-820000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|244000000|52000000|2025-03-31
+B|2026|Toner business|11513000000|453000000|2026-03-31
+B|2026|Semiconductor and Display-related|7182000000|1045000000|2026-03-31
+B|2026|Functional Sheet|12283000000|582000000|2026-03-31
+B|2026|Security media business|4236000000|372000000|2026-03-31
+B|2026|New business development|68000000|-941000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|267000000|102000000|2026-03-31

@@ -1,0 +1,32 @@
+#|3561|株式会社力の源ホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Domestic restaurant operation business|15056294000|1000020000|2018-03-31
+B|2018|Overseas restaurant operation business|6243790000|490982000|2018-03-31
+B|2018|Domestic product sales business|2254618000|37581000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|896992000|-20867000|2018-03-31
+B|2019|Domestic restaurant operation business|15795714000|910799000|2019-03-31
+B|2019|Overseas restaurant operation business|8578245000|609892000|2019-03-31
+B|2019|Domestic product sales business|2086677000|50751000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1005810000|-8367000|2019-03-31
+B|2020|Domestic restaurant operation business|16282008000|441211000|2020-03-31
+B|2020|Overseas restaurant operation business|9708411000|687963000|2020-03-31
+B|2020|Domestic product sales business|2074033000|102159000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1042501000|-28062000|2020-03-31
+B|2021|Domestic restaurant operation business|9119567000|-513276000|2021-03-31
+B|2021|Overseas restaurant operation business|5418441000|-386434000|2021-03-31
+B|2021|Domestic product sales business|1849597000|245103000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|151713000|283000|2021-03-31
+B|2022|Domestic restaurant operation business|10387467000|492261000|2022-03-31
+B|2022|Overseas restaurant operation business|6796536000|611188000|2022-03-31
+B|2022|Production and Merchandise|2214055000|269462000|2022-03-31
+B|2023|Domestic restaurant operation business|11489850000|623366000|2023-03-31
+B|2023|Overseas restaurant operation business|11753841000|1489852000|2023-03-31
+B|2023|Production and Merchandise|2872465000|402820000|2023-03-31
+B|2024|Domestic restaurant operation business|13982840000|1416579000|2024-03-31
+B|2024|Overseas restaurant operation business|14322878000|1788474000|2024-03-31
+B|2024|Production and Merchandise|3471211000|459861000|2024-03-31
+B|2025|Domestic restaurant operation business|15556052000|1547911000|2025-03-31
+B|2025|Overseas restaurant operation business|14690445000|1124451000|2025-03-31
+B|2025|Production and Merchandise|3919612000|513120000|2025-03-31
+B|2026|Domestic restaurant operation business|17417052000|1447570000|2026-03-31
+B|2026|Overseas restaurant operation business|14427901000|870711000|2026-03-31
+B|2026|Production and Merchandise|4416849000|562269000|2026-03-31

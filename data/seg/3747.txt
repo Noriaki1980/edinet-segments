@@ -1,0 +1,29 @@
+#|3747|株式会社インタートレード|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Financial Solution Service Division, Reportable segments [member]|1366704000|136076000|2018-09-30
+B|2018|Business solution, Reportable segments [member]|264816000|11110000|2018-09-30
+B|2018|Health care Business Division, Reportable segments [member]|257312000|-176490000|2018-09-30
+B|2018|Investment education, Reportable segments [member]|3372000|-27249000|2018-09-30
+B|2019|Financial Solution Service Division, Reportable segments [member]|1251373000|20116000|2019-09-30
+B|2019|Business solution, Reportable segments [member]|246329000|18959000|2019-09-30
+B|2019|Health care Business Division, Reportable segments [member]|293432000|-167349000|2019-09-30
+B|2020|Financial Solution Service Division, Reportable segments [member]|1609214000|369681000|2020-09-30
+B|2020|Business solution, Reportable segments [member]|393377000|52243000|2020-09-30
+B|2020|Health care Business Division, Reportable segments [member]|193065000|-118586000|2020-09-30
+B|2021|Financial Solution Service Division|1759196000|597037000|2021-09-30
+B|2021|Business solution|267466000|12221000|2021-09-30
+B|2021|Health care Business Division|130595000|-84454000|2021-09-30
+B|2022|Financial Solution Service Division|1646307000|561386000|2022-09-30
+B|2022|Business solution|277635000|22291000|2022-09-30
+B|2022|Health care Business Division|132387000|-51637000|2022-09-30
+B|2023|Financial Solution Service Division|1609789000|518674000|2023-09-30
+B|2023|Business solution|257342000|-1881000|2023-09-30
+B|2023|Health care Business Division|143930000|-37521000|2023-09-30
+B|2024|Financial Solution Service Division|1445043000|417224000|2024-09-30
+B|2024|Business solution|298743000|20110000|2024-09-30
+B|2024|Health care Business Division|105292000|-51581000|2024-09-30
+B|2025|Financial Solution Service Division|1473425000|393712000|2025-09-30
+B|2025|Business solution|258409000|-30598000|2025-09-30
+B|2025|Health care Business Division|104651000|-51055000|2025-09-30
+B|2026|Financial Solution Service Division, Reportable segments [member]|1502793000|467802000|2026-09-30
+B|2026|Business solution|256588000|12645000|2026-09-30
+B|2026|Health care Business Division|91276000|-70212000|2026-09-30

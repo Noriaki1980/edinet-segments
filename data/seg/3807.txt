@@ -1,0 +1,44 @@
+#|3807|株式会社フィスコ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2022-12-31 · 7 FYs
+B|2016|Information Service|1499076000|361636000|2016-12-31
+B|2016|Consulting Business|35590000|-50551000|2016-12-31
+B|2016|Online Travel Agency|1623696000|3275000|2016-12-31
+B|2016|ICT/IOT Device Business|1274595000|-511410000|2016-12-31
+B|2016|Fintech system development business|7720316000|-147303000|2016-12-31
+B|2016|Ad Agency Business|319510000|-50310000|2016-12-31
+B|2016|Brand retail platform|1516846000|-18420000|2016-12-31
+B|2016|Crypto Currency/Blockchain Business|11000|-16521000|2016-12-31
+B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14953000|-121210000|2016-12-31
+B|2017|Information Service|1534972000|450888000|2017-12-31
+B|2017|Consulting Business|74026000|29190000|2017-12-31
+B|2017|Online Travel Agency|2180821000|15628000|2017-12-31
+B|2017|ICT/IOT Device Business|893273000|-359546000|2017-12-31
+B|2017|Fintech system development business|2947201000|-7011000|2017-12-31
+B|2017|Ad Agency Business|137048000|-34802000|2017-12-31
+B|2017|Brand retail platform|5926905000|-14801000|2017-12-31
+B|2017|Crypto Currency/Blockchain Business|900142000|750716000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26291000|-28178000|2017-12-31
+B|2018|Information Service|1245972000|-173401000|2018-12-31
+B|2018|Online Travel Agency|2361242000|38028000|2018-12-31
+B|2018|IoT Device Business|949947000|68654000|2018-12-31
+B|2018|Ad Agency Business|102972000|-3546000|2018-12-31
+B|2018|Brand retail platform|6449983000|-455690000|2018-12-31
+B|2018|Crypto Currency/Blockchain Business|309185000|294060000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35940000|-71730000|2018-12-31
+B|2019|Information Service|1078540000|194896000|2019-12-31
+B|2019|Online Travel Agency|1138304000|12166000|2019-12-31
+B|2019|IoT Device Business|502014000|31035000|2019-12-31
+B|2019|Ad Agency Business|78438000|-10858000|2019-12-31
+B|2019|Brand retail platform|2973702000|-319723000|2019-12-31
+B|2019|Crypto Currency/Blockchain Business|10674000|-1539000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7729000|7379000|2019-12-31
+B|2020|Information Service|1031688000|304267000|2020-12-31
+B|2020|Ad Agency Business|65441000|18782000|2020-12-31
+B|2020|Crypto Currency/Blockchain Business|22353000|20945000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|42000|-901000|2020-12-31
+B|2021|Information Service|1182215000|470032000|2021-12-31
+B|2021|Ad Agency Business|48422000|6361000|2021-12-31
+B|2021|Crypto Currency/Blockchain Business|-73762000|-78071000|2021-12-31
+B|2022|Information Service|1112594000|406855000|2022-12-31
+B|2022|Ad Agency Business|60997000|8359000|2022-12-31
+B|2022|Crypto Currency/Blockchain Business|-137370000|-142553000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35149000|30578000|2022-12-31

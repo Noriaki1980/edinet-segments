@@ -1,0 +1,14 @@
+#|3358|Trailhead Global Holdings株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 3 FYs
+B|2017|Food service business|1644520000|102319000|2017-03-31
+B|2017|Real estate leasing business|65631000|24765000|2017-03-31
+B|2017|External sales business|54930000|-43338000|2017-03-31
+B|2017|Beauty and health businesses|2607000|-56750000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25470000|-2071000|2017-03-31
+B|2018|Food service business|1536222000|66227000|2018-03-31
+B|2018|Real estate leasing business|64445000|32128000|2018-03-31
+B|2018|External sales business|73006000|-59029000|2018-03-31
+B|2018|Beauty and health businesses|12304000|-67025000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27926000|-9711000|2018-03-31
+B|2026|Food service business|1673365000|68479000|2026-03-31
+B|2026|Real estate leasing business|35147000|1618000|2026-03-31
+B|2026|Contracted Management Business|118063000|5776000|2026-03-31

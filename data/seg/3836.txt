@@ -1,0 +1,29 @@
+#|3836|株式会社アバントグループ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Consolidated statement, Reportable segment [member]|7254776000|1030095000|2018-06-30
+B|2018|Business Intelligence, Reportable segment [member]|3869213000|324551000|2018-06-30
+B|2018|Outsourcing, Reportable segment [member]|986805000|213780000|2018-06-30
+B|2019|Consolidated statement, Reportable segment [member]|8003563000|1293140000|2019-06-30
+B|2019|Business Intelligence, Reportable segment [member]|4939485000|636362000|2019-06-30
+B|2019|Outsourcing, Reportable segment [member]|1134927000|318399000|2019-06-30
+B|2020|Consolidated statement, Reportable segment [member]|8464307000|1616772000|2020-06-30
+B|2020|Business Intelligence, Reportable segment [member]|5741190000|692060000|2020-06-30
+B|2020|Outsourcing, Reportable segment [member]|1486035000|364277000|2020-06-30
+B|2021|Consolidated statement, Reportable segment [member]|8127742000|1935419000|2021-06-30
+B|2021|Business Intelligence, Reportable segment [member]|6248132000|811271000|2021-06-30
+B|2021|Outsourcing, Reportable segment [member]|1860254000|523288000|2021-06-30
+B|2022|Group governance business, Reportable segment [member]|9331607000|2060552000|2022-06-30
+B|2022|Digital Transformation promotion business, Reportable segment [member]|6989129000|1244346000|2022-06-30
+B|2022|Outsourcing, Reportable segment [member]|2382650000|661069000|2022-06-30
+B|2023|Group governance business|9965208000|1709876000|2023-06-30
+B|2023|Digital Transformation promotion business|8376964000|1521803000|2023-06-30
+B|2023|Outsourcing, Reportable segment [member]|3082411000|824401000|2023-06-30
+B|2024|Consolidated financial disclosure business|7167034000|1840440000|2024-06-30
+B|2024|Digital Transformation promotion business|8814046000|1633351000|2024-06-30
+B|2024|Management solutions business|8438680000|1407897000|2024-06-30
+B|2025|Consolidated financial disclosure business|8426538000|2160940000|2025-06-30
+B|2025|Digital Transformation promotion business|10300384000|1716053000|2025-06-30
+B|2025|Management solutions business|9500780000|1746812000|2025-06-30
+B|2026|Consolidated financial disclosure business|9345491000|2923682000|2026-06-30
+B|2026|Digital Transformation promotion business|11016014000|1717760000|2026-06-30
+B|2026|Management solutions business|9653197000|1129101000|2026-06-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|466689000|104115000|2026-06-30

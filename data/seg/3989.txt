@@ -1,0 +1,9 @@
+#|3989|シェアリングテクノロジー株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 4 FYs
+B|2018|WEB service business, Reportable segment [member]|3161356000|50393000|2018-09-30
+B|2018|Investment business, Reportable segment [member]|1566312000|975461000|2018-09-30
+B|2019|WEB service business, Reportable segment [member]|5109878000|153249000|2019-09-30
+B|2019|Investment business, Reportable segment [member]|2797586000|82085000|2019-09-30
+B|2025|Platform Business|6423433000|2797141000|2025-09-30
+B|2025|In-house construction business, Reportable segment [member]|2156431000|176277000|2025-09-30
+B|2026|Platform Business|6190112000|2999077000|2026-09-30
+B|2026|In-house construction business, Reportable segment [member]|3509552000|293739000|2026-09-30

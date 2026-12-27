@@ -1,0 +1,16 @@
+#|3963|株式会社シンクロ・フード|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Media Platform, Reportable segment [member]|1042307000|-78635000|2021-03-31
+B|2021|M and A Services, Reportable segment [member]|95771000|-28393000|2021-03-31
+B|2021|Staffing, Reportable segment [member]|50542000|-65373000|2021-03-31
+B|2022|Media Platform, Reportable segment [member]|1814188000|446574000|2022-03-31
+B|2022|M and A Services, Reportable segment [member]|141614000|4469000|2022-03-31
+B|2022|Other, Reportable segment [member]|2535000|-2064000|2022-03-31
+B|2023|Media Platform, Reportable segment [member]|2729044000|823860000|2023-03-31
+B|2023|M and A Services, Reportable segment [member]|201159000|51599000|2023-03-31
+B|2024|Media Platform|3406302000|1045110000|2024-03-31
+B|2024|M and A Services|196333000|-7763000|2024-03-31
+B|2025|Media Platform|3625456000|983507000|2025-03-31
+B|2025|M and A Services|326040000|97773000|2025-03-31
+B|2026|Media Platform|3423662000|582840000|2026-03-31
+B|2026|M and A Services|277188000|67327000|2026-03-31
+B|2026|Property Management Business|1840983000|17556000|2026-03-31

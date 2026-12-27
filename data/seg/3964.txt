@@ -1,0 +1,35 @@
+#|3964|株式会社オークネット|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Automobile business, Reportable segments [member]|11251076000|3412350000|2017-12-31
+B|2017|Digital products business, Reportable segments [member]|4125376000|2036384000|2017-12-31
+B|2017|Other information distribution business, Reportable segments [member]|2606757000|781077000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1426122000|-170650000|2017-12-31
+B|2018|Automobile business, Reportable segments [member]|11646610000|3620486000|2018-12-31
+B|2018|Digital products business, Reportable segments [member]|4040863000|1931579000|2018-12-31
+B|2018|Other information distribution business, Reportable segments [member]|2664954000|631246000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1140251000|-269306000|2018-12-31
+B|2019|Automobile business, Reportable segments [member]|12026408000|3754808000|2019-12-31
+B|2019|Digital products business, Reportable segments [member]|3863092000|915074000|2019-12-31
+B|2019|Other information distribution business, Reportable segments [member]|2719728000|677010000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1062926000|-328331000|2019-12-31
+B|2020|Automobile business, Reportable segments [member]|11537078000|3581482000|2020-12-31
+B|2020|Digital products business, Reportable segments [member]|5877352000|2391900000|2020-12-31
+B|2020|Consumer products, Reportable segment [member]|3940655000|535934000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2723013000|-300459000|2020-12-31
+B|2021|Automobile business, Reportable segments [member]|11970124000|3717069000|2021-12-31
+B|2021|Digital products business, Reportable segments [member]|6832897000|3810782000|2021-12-31
+B|2021|Consumer products, Reportable segment [member]|14506790000|1289287000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3400276000|-252846000|2021-12-31
+B|2022|Automobile business|11315061000|3689140000|2022-12-31
+B|2022|Digital products business|6899918000|4552428000|2022-12-31
+B|2022|Consumer products|18323179000|1678835000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3917590000|-492037000|2022-12-31
+B|2023|Automobile business|12365310000|4020556000|2023-12-31
+B|2023|Digital products business|6732957000|4155196000|2023-12-31
+B|2023|Consumer products|20368774000|1792660000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3836936000|-221751000|2023-12-31
+B|2024|Lifestyle Product, Reportable segment [member]|38486668000|5362723000|2024-12-31
+B|2024|Mobility and Energy|14700816000|3682944000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2722830000|-362368000|2024-12-31
+B|2025|Lifestyle Product, Reportable segment [member]|45208634000|8393795000|2025-12-31
+B|2025|Mobility and Energy|16122770000|3464344000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2808515000|-371759000|2025-12-31

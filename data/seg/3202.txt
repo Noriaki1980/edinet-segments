@@ -1,0 +1,28 @@
+#|3202|ダイトウボウ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Retail Property, Reportable segment [member]|2315705000|817138000|2018-03-31
+B|2018|Health care, Reportable segments[member]|750756000|-51192000|2018-03-31
+B|2018|Fiber and apparel, Reportable segments [member]|1361317000|-2169000|2018-03-31
+B|2019|Retail Property, Reportable segment [member]|2327912000|861967000|2019-03-31
+B|2019|Health care, Reportable segments[member]|832785000|-29882000|2019-03-31
+B|2019|Fiber and apparel, Reportable segments [member]|1336092000|-24968000|2019-03-31
+B|2020|Retail Property, Reportable segment [member]|2306307000|888396000|2020-03-31
+B|2020|Health care, Reportable segment [member]|1399610000|12835000|2020-03-31
+B|2020|Fiber and apparel, Reportable segment [member]|1113183000|4592000|2020-03-31
+B|2021|Retail Property, Reportable segment [member]|2374272000|785162000|2021-03-31
+B|2021|Health care, Reportable segment [member]|1252752000|-26159000|2021-03-31
+B|2021|Fiber and apparel, Reportable segment [member]|990493000|-4610000|2021-03-31
+B|2022|Retail Property|2139221000|773190000|2022-03-31
+B|2022|Health care|1247427000|-10698000|2022-03-31
+B|2022|Fiber and apparel|1115602000|-8366000|2022-03-31
+B|2023|Retail Property|2144934000|779998000|2023-03-31
+B|2023|Health care|1098411000|-34368000|2023-03-31
+B|2023|Fiber and apparel|754120000|-12488000|2023-03-31
+B|2024|Retail Property|2198011000|875152000|2024-03-31
+B|2024|Health care|1210256000|-38537000|2024-03-31
+B|2024|Fiber and apparel|625607000|22358000|2024-03-31
+B|2025|Retail Property|2220096000|897582000|2025-03-31
+B|2025|Health care|1151427000|-13146000|2025-03-31
+B|2025|Fiber and apparel|735299000|36371000|2025-03-31
+B|2026|Retail Property|2304614000|954904000|2026-03-31
+B|2026|Health care|1052377000|-29420000|2026-03-31
+B|2026|Fiber and apparel|655255000|21776000|2026-03-31

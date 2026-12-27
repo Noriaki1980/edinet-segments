@@ -1,0 +1,57 @@
+#|3465|ケイアイスター不動産株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Houses for Sale, Reportable segments [member]|48978370000|5460272000|2018-03-31
+B|2018|Order house business, Reportable segments [member]|3823934000|753713000|2018-03-31
+B|2018|Pre-owned Housing business, Reportable segments [member]|1522284000|63139000|2018-03-31
+B|2018|Yokatown subsidiary company business, Reportable segments [member]|7597581000|583551000|2018-03-31
+B|2018|Asahihousing subsidiary company business, Reportable segment [member]|1679124000|-38570000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|505906000|238512000|2018-03-31
+B|2019|Yokatown subsidiary company business|12231250000|1118805000|2019-03-31
+B|2019|Houses for Sale|73223726000|5755919000|2019-03-31
+B|2019|Order house business|1466040000|271809000|2019-03-31
+B|2019|Pre-owned Housing business|3881809000|120034000|2019-03-31
+B|2019|Asahihousing subsidiary company business|4911837000|100304000|2019-03-31
+B|2019|Fresco subsidiary company business|3517092000|66067000|2019-03-31
+B|2019|Kensin subsidiary company business|2624397000|-1130000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1262733000|621351000|2019-03-31
+B|2020|Houses for Sale|77411742000|6855045000|2020-03-31
+B|2020|Order house business|1218453000|254437000|2020-03-31
+B|2020|Pre-owned Housing business|4272435000|86437000|2020-03-31
+B|2020|Yokatown subsidiary company business|15818722000|1039802000|2020-03-31
+B|2020|Asahihousing subsidiary company business|6533863000|238034000|2020-03-31
+B|2020|Fresco subsidiary company business|6166364000|215092000|2020-03-31
+B|2020|Kensin subsidiary company business|7923215000|221319000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1366065000|326186000|2020-03-31
+B|2021|Houses for Sale|101348847000|12249360000|2021-03-31
+B|2021|Order house business|1245894000|245193000|2021-03-31
+B|2021|Pre-owned Housing business|1825503000|29596000|2021-03-31
+B|2021|Yokatown subsidiary company business|20248766000|1716413000|2021-03-31
+B|2021|Asahihousing subsidiary company business|8480651000|730379000|2021-03-31
+B|2021|Fresco subsidiary company business|7271421000|516695000|2021-03-31
+B|2021|Kensin subsidiary company business|11268780000|418623000|2021-03-31
+B|2021|Tokyo big house subsidiary company business|2096705000|-81607000|2021-03-31
+B|2021|KEIAI Presto subsidiary company business|198736000|-16359000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1768003000|-153700000|2021-03-31
+B|2022|Houses for Sale|124375453000|20676987000|2022-03-31
+B|2022|Order house business|2429474000|110490000|2022-03-31
+B|2022|Yokatown subsidiary company business|25465770000|2676489000|2022-03-31
+B|2022|Asahihousing subsidiary company business|11605853000|1852551000|2022-03-31
+B|2022|Kensin subsidiary company business|14759079000|1141265000|2022-03-31
+B|2022|Tokyo big house subsidiary company business|1730991000|50055000|2022-03-31
+B|2022|KEIAI Presto subsidiary company business|1237622000|95835000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2783812000|575304000|2022-03-31
+B|2023|Houses for Sale|165212634000|17198020000|2023-03-31
+B|2023|Order house business|3751736000|156086000|2023-03-31
+B|2023|Yokatown subsidiary company business|30838309000|1563105000|2023-03-31
+B|2023|Asahihousing subsidiary company business|15166402000|1711177000|2023-03-31
+B|2023|Kensin subsidiary company business|21413647000|1288417000|2023-03-31
+B|2023|KEIAI Presto subsidiary company business|2523568000|147590000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2973112000|892472000|2023-03-31
+B|2024|Houses for Sale|273091718000|14418520000|2024-03-31
+B|2024|Order house business|5479004000|796775000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4513651000|523495000|2024-03-31
+B|2025|Houses for Sale|322844000000|19258000000|2025-03-31
+B|2025|Order house business|6951000000|38000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12758000000|1894000000|2025-03-31
+B|2026|Houses for Sale|365776000000|27559000000|2026-03-31
+B|2026|Order house business|6376000000|105000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21753000000|4103000000|2026-03-31

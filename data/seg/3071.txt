@@ -1,0 +1,28 @@
+#|3071|株式会社ストリーム|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Internet shopping business, Reportable segments [member]|19224489000|127247000|2018-01-31
+B|2018|Beauty and health care business, Reportable segments [member]|2293603000|7588000|2018-01-31
+B|2018|Other|912655000|234512000|2018-01-31
+B|2019|Internet shopping business, Reportable segments [member]|19769499000|-90341000|2019-01-31
+B|2019|Beauty and health care business, Reportable segments [member]|2224230000|166793000|2019-01-31
+B|2019|Other|632283000|212042000|2019-01-31
+B|2020|Internet shopping business, Reportable segments [member]|20895949000|206599000|2020-01-31
+B|2020|Beauty and health care business, Reportable segments [member]|2011321000|120720000|2020-01-31
+B|2020|Other|501791000|115262000|2020-01-31
+B|2021|Internet shopping business, Reportable segments [member]|26203779000|951422000|2021-01-31
+B|2021|Beauty and health care business, Reportable segments [member]|1143307000|-62155000|2021-01-31
+B|2021|Other|720380000|81946000|2021-01-31
+B|2022|Internet shopping business|28849247000|967765000|2022-01-31
+B|2022|Beauty and health care business|954357000|-7095000|2022-01-31
+B|2022|Other|511864000|60758000|2022-01-31
+B|2023|Internet shopping business|28950143000|761341000|2023-01-31
+B|2023|Beauty and health care business|814629000|-95482000|2023-01-31
+B|2023|Other|447855000|70359000|2023-01-31
+B|2024|Internet shopping business|26231257000|488826000|2024-01-31
+B|2024|Beauty and health care business|807744000|6739000|2024-01-31
+B|2024|Other|411974000|54344000|2024-01-31
+B|2025|Internet shopping business|29058868000|566722000|2025-01-31
+B|2025|Beauty and health care business|870479000|77683000|2025-01-31
+B|2025|Other|367626000|-7141000|2025-01-31
+B|2026|Internet shopping business|31583089000|638667000|2026-01-31
+B|2026|Beauty and health care business|823469000|26509000|2026-01-31
+B|2026|Other|368351000|1701000|2026-01-31

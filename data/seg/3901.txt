@@ -1,0 +1,59 @@
+#|3901|マークラインズ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Information platform business, Reportable segment [member]|1397153000|605256000|2017-12-31
+B|2017|Other|283065000|94116000|2017-12-31
+B|2018|Information platform business, Reportable segment [member]|1571696000|691530000|2018-12-31
+B|2018|Consulting Business, Reportable segment [member]|157459000|58451000|2018-12-31
+B|2018|Recruitment Business, Reportable segment [member]|83674000|15268000|2018-12-31
+B|2018|Sales Business of LMC Automotive Ltd. Products, Reportable segment [member]|116002000|31074000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|114639000|45421000|2018-12-31
+B|2019|Information platform business, Reportable segment [member]|1748392000|959546000|2019-12-31
+B|2019|Consulting Business, Reportable segment [member]|203852000|56771000|2019-12-31
+B|2019|Recruitment Business, Reportable segment [member]|119938000|36762000|2019-12-31
+B|2019|Sales Business of LMC Automotive Ltd. Products, Reportable segment [member]|128594000|30825000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|179877000|54113000|2019-12-31
+B|2020|Information platform business, Reportable segment [member]|1925204000|1085369000|2020-12-31
+B|2020|Benchmarking Business, Reportable segment [member]|277138000|65044000|2020-12-31
+B|2020|Sales Business of LMC Automotive Ltd. Products, Reportable segment [member]|138709000|35946000|2020-12-31
+B|2020|Consulting Business, Reportable segment [member]|191512000|33526000|2020-12-31
+B|2020|Promotional Advertising business, Reportable segment [member]|36947000|24987000|2020-12-31
+B|2020|Recruitment Business, Reportable segment [member]|93713000|19918000|2020-12-31
+B|2021|Information platform business, Reportable segment [member]|2225465000|1287725000|2021-12-31
+B|2021|Benchmarking Business, Reportable segment [member]|498610000|114237000|2021-12-31
+B|2021|Consulting Business, Reportable segment [member]|347538000|75353000|2021-12-31
+B|2021|Promotional Advertising business, Reportable segment [member]|68405000|54149000|2021-12-31
+B|2021|Sales Business of LMC Automotive Ltd. Products, Reportable segment [member]|185215000|50707000|2021-12-31
+B|2021|Recruitment Business, Reportable segment [member]|133837000|48351000|2021-12-31
+B|2021|Automotive Fund business, Reportable segment [member]|39615000|-2392000|2021-12-31
+B|2022|Information platform business|2619539000|1595375000|2022-12-31
+B|2022|Benchmarking Business|616623000|158029000|2022-12-31
+B|2022|Promotional Advertising business, Reportable segment [member]|87454000|77303000|2022-12-31
+B|2022|Consulting Business|383717000|74266000|2022-12-31
+B|2022|Sales Business of LMC Automotive Ltd. Products|225739000|69643000|2022-12-31
+B|2022|Recruitment Business|153051000|57735000|2022-12-31
+B|2022|Automotive Fund business|39200000|3077000|2022-12-31
+B|2023|Information platform business|3109374000|1933764000|2023-12-31
+B|2023|Consulting Business|489060000|113348000|2023-12-31
+B|2023|Sales of teardown analysis data|253022000|110130000|2023-12-31
+B|2023|Promotional Advertising business|95470000|83844000|2023-12-31
+B|2023|Automotive forecasting and market intelligence services|233321000|78265000|2023-12-31
+B|2023|Vehicle and parts procurement agent services|456562000|77645000|2023-12-31
+B|2023|Recruitment Business|169201000|71710000|2023-12-31
+B|2023|Automotive Fund business|39200000|2711000|2023-12-31
+B|2024|Information platform business, Reportable segment [member]|3629853000|1869167000|2024-12-31
+B|2024|Sales Business of LMC Automotive Ltd. Products, Reportable segment [member]|113187000|96343000|2024-12-31
+B|2024|Automotive forecasting and market intelligence services|295657000|87729000|2024-12-31
+B|2024|Consulting Business|625920000|65727000|2024-12-31
+B|2024|Sales of teardown analysis data|186591000|64446000|2024-12-31
+B|2024|Vehicle and parts procurement agent services|494756000|50186000|2024-12-31
+B|2024|Vehicle Teardown and Measurement business|98160000|10974000|2024-12-31
+B|2024|Automotive Fund business|39200000|5203000|2024-12-31
+B|2024|Recruitment Business|78776000|-33673000|2024-12-31
+B|2025|Information platform business|3834884000|1897223000|2025-12-31
+B|2025|Promotional Advertising business|136015000|103602000|2025-12-31
+B|2025|Automotive forecasting and market intelligence services|304556000|91371000|2025-12-31
+B|2025|Vehicle and parts procurement agent services|462186000|28090000|2025-12-31
+B|2025|Sales of teardown analysis data, Reportable segment [member]|116029000|28066000|2025-12-31
+B|2025|Automotive Fund business|39200000|17755000|2025-12-31
+B|2025|Consulting Business|486008000|8788000|2025-12-31
+B|2025|Recruitment Business|91317000|-33835000|2025-12-31
+B|2025|Vehicle Teardown and Measurement business|100172000|-36530000|2025-12-31

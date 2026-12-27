@@ -1,0 +1,19 @@
+#|4247|ポバール興業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|General bonding and resin processing|2460351000|281564000|2018-03-31
+B|2018|Machine design and development service|461680000|41120000|2018-03-31
+B|2019|General bonding and resin processing|2699277000|324258000|2019-03-31
+B|2019|Machine design and development service|718580000|105749000|2019-03-31
+B|2020|General bonding and resin processing|2750768000|402128000|2020-03-31
+B|2020|Machine design and development service|714618000|131980000|2020-03-31
+B|2021|General bonding and resin processing|2678993000|315455000|2021-03-31
+B|2021|Machine design and development service|573420000|60751000|2021-03-31
+B|2022|General bonding and resin processing|2918222000|427705000|2022-03-31
+B|2022|Machine design and development service|556868000|-4249000|2022-03-31
+B|2023|General bonding and resin processing|2950910000|457880000|2023-03-31
+B|2023|Machine design and development service|615399000|-22691000|2023-03-31
+B|2024|General bonding and resin processing|2924812000|371646000|2024-03-31
+B|2024|Machine design and development service|664898000|9670000|2024-03-31
+B|2025|General bonding and resin processing|2840595000|268065000|2025-03-31
+B|2025|Machine design and development service|537460000|30429000|2025-03-31
+B|2026|General bonding and resin processing|2958400000|397772000|2026-03-31
+B|2026|Machine design and development service|646775000|59934000|2026-03-31

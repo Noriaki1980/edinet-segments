@@ -1,0 +1,31 @@
+#|4046|株式会社大阪ソーダ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Basic Chemical Products, Reportable segment [member]|44513000000|2221000000|2018-03-31
+B|2018|Functional Chemical Products, Reportable segment [member]|40680000000|6017000000|2018-03-31
+B|2018|Housing Facilities and others, Reportable segment [member]|16038000000|137000000|2018-03-31
+B|2019|Basic Chemical Products, Reportable segment [member]|48955000000|5124000000|2019-03-31
+B|2019|Functional Chemical Products, Reportable segment [member]|43005000000|5459000000|2019-03-31
+B|2019|Housing Facilities and others, Reportable segment [member]|15912000000|169000000|2019-03-31
+B|2020|Basic Chemical Products, Reportable segment [member]|48263000000|4854000000|2020-03-31
+B|2020|Functional Chemical Products, Reportable segment [member]|41639000000|5537000000|2020-03-31
+B|2020|Housing Facilities and others, Reportable segment [member]|15574000000|475000000|2020-03-31
+B|2021|Basic Chemical Products|42416000000|3555000000|2021-03-31
+B|2021|Functional Chemical Products|40744000000|5780000000|2021-03-31
+B|2021|Housing Facilities and others|14106000000|254000000|2021-03-31
+B|2022|Basic Chemical Products|36942000000|4658000000|2022-03-31
+B|2022|Functional Chemical Products|45879000000|8684000000|2022-03-31
+B|2022|Housing Facilities and others|5261000000|332000000|2022-03-31
+B|2023|Basic Chemical Products|44122000000|4753000000|2023-03-31
+B|2023|Functional Chemical Products|53108000000|11554000000|2023-03-31
+B|2023|Housing Facilities and others|6977000000|594000000|2023-03-31
+B|2024|Basic Chemical Products|36272000000|231000000|2024-03-31
+B|2024|Functional Chemical Products|29133000000|4544000000|2024-03-31
+B|2024|Healthcare|11868000000|5715000000|2024-03-31
+B|2024|Trading and Others|17283000000|1217000000|2024-03-31
+B|2025|Basic Chemical Products|37636000000|2275000000|2025-03-31
+B|2025|Functional Chemical Products|29097000000|4327000000|2025-03-31
+B|2025|Healthcare|13684000000|7031000000|2025-03-31
+B|2025|Trading and Others|16015000000|904000000|2025-03-31
+B|2026|Basic Chemical Products|41741000000|6194000000|2026-03-31
+B|2026|Functional Chemical Products|27935000000|4634000000|2026-03-31
+B|2026|Healthcare|14635000000|7156000000|2026-03-31
+B|2026|Trading and Others|15649000000|946000000|2026-03-31

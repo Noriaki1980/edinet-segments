@@ -1,0 +1,35 @@
+#|3633|GMOペパボ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Hosting service, Reportable segments [member]|4487246000|1366508000|2019-12-31
+B|2019|EC support service, Reportable segments [member]|2520291000|876919000|2019-12-31
+B|2019|Handmade service, Reportable segments [member]|1602481000|94681000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|333013000|-135194000|2019-12-31
+B|2020|Hosting service, Reportable segments [member]|4567651000|1361987000|2020-12-31
+B|2020|EC support service, Reportable segments [member]|4069771000|1212092000|2020-12-31
+B|2020|Handmade service, Reportable segments [member]|1990792000|226733000|2020-12-31
+B|2020|Financial support Service, Reportable segment [member]|127796000|-299382000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|258025000|47025000|2020-12-31
+B|2021|Hosting service|4807266000|1474617000|2021-12-31
+B|2021|EC support service|4874103000|1117794000|2021-12-31
+B|2021|Handmade service|1952812000|225412000|2021-12-31
+B|2021|Financial support service|212784000|-139813000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32972000|-12717000|2021-12-31
+B|2022|Hosting service|5153431000|1729952000|2022-12-31
+B|2022|EC support service|3130675000|823597000|2022-12-31
+B|2022|Handmade service, Reportable segments [member]|1650561000|82208000|2022-12-31
+B|2022|Financial support service|593839000|-26245000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2751000|-42592000|2022-12-31
+B|2023|Hosting service|5758488000|1921972000|2023-12-31
+B|2023|EC support service|2997405000|756146000|2023-12-31
+B|2023|Handmade service, Reportable segments [member]|1490486000|63032000|2023-12-31
+B|2023|Financial support service|655796000|-1064650000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1430000|-42591000|2023-12-31
+B|2024|Domain rental server(hosting) service|6096728000|1918696000|2024-12-31
+B|2024|EC support service|2965565000|777799000|2024-12-31
+B|2024|Handmade service, Reportable segments [member]|1401914000|62380000|2024-12-31
+B|2024|Financial support service|452981000|-43493000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5640000|-60407000|2024-12-31
+B|2025|Domain rental server(hosting) service|6205519000|1904279000|2025-12-31
+B|2025|EC support service|3080286000|962847000|2025-12-31
+B|2025|Handmade service|1294335000|91150000|2025-12-31
+B|2025|Financial support Service, Reportable segment [member]|355409000|1080000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23552000|-189500000|2025-12-31

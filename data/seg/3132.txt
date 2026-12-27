@@ -1,0 +1,19 @@
+#|3132|マクニカホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Integrated circuit, electronic device, and other, Reportable segments [member]|465120000000|10769000000|2018-03-31
+B|2018|Network, Reportable segments[member]|38965000000|4225000000|2018-03-31
+B|2019|Integrated circuit, electronic device, and other, Reportable segments [member]|470338000000|9459000000|2019-03-31
+B|2019|Network, Reportable segments[member]|53896000000|5726000000|2019-03-31
+B|2020|Integrated circuit, electronic device, and other, Reportable segments [member]|459972000000|6996000000|2020-03-31
+B|2020|Network, Reportable segments[member]|61220000000|7224000000|2020-03-31
+B|2021|Integrated circuit, electronic device, and other, Reportable segments [member]|481125000000|9658000000|2021-03-31
+B|2021|Network, Reportable segments[member]|72836000000|8879000000|2021-03-31
+B|2022|Integrated circuit, electronic device, and other, Reportable segments [member]|678602000000|27499000000|2022-03-31
+B|2022|Network, Reportable segments[member]|83220000000|9082000000|2022-03-31
+B|2023|Integrated circuit, electronic device, and other, Reportable segments [member]|929020000000|55329000000|2023-03-31
+B|2023|Network, Reportable segments[member]|100242000000|6316000000|2023-03-31
+B|2024|Integrated circuit, electronic device, and other, Reportable segments [member]|907803000000|56655000000|2024-03-31
+B|2024|Network|120914000000|7077000000|2024-03-31
+B|2025|Integrated circuit, electronic device, and other|880242000000|26328000000|2025-03-31
+B|2025|Network|153938000000|13320000000|2025-03-31
+B|2026|Integrated circuit, electronic device, and other|1040045000000|24735000000|2026-03-31
+B|2026|Cybersecurity and Other IT Solutions Business|174150000000|17213000000|2026-03-31

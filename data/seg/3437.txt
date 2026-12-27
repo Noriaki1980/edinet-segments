@@ -1,0 +1,37 @@
+#|3437|特殊電極株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|execution of works|6433663000|802679000|2018-03-31
+B|2018|welding material|1336691000|207682000|2018-03-31
+B|2018|Environment Related Equipment|902717000|149786000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|610470000|18447000|2018-03-31
+B|2019|execution of works|6688021000|831519000|2019-03-31
+B|2019|welding material|1321604000|177822000|2019-03-31
+B|2019|Environment Related Equipment|1788936000|278819000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|835620000|55424000|2019-03-31
+B|2020|execution of works|7403862000|1136207000|2020-03-31
+B|2020|welding material|1279329000|194797000|2020-03-31
+B|2020|Environment Related Equipment|1230060000|182033000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|730338000|45222000|2020-03-31
+B|2021|execution of works|6051350000|816251000|2021-03-31
+B|2021|welding material|1082245000|121587000|2021-03-31
+B|2021|Environment Related Equipment|666502000|112930000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|514446000|15416000|2021-03-31
+B|2022|execution of works|6247782000|891296000|2022-03-31
+B|2022|welding material|1249142000|170230000|2022-03-31
+B|2022|Environment Related Equipment|576866000|81498000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|543678000|21995000|2022-03-31
+B|2023|execution of works|7118385000|1151396000|2023-03-31
+B|2023|welding material|1354428000|186938000|2023-03-31
+B|2023|Environment Related Equipment|644878000|57706000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|581653000|23402000|2023-03-31
+B|2024|execution of works|7138642000|1091200000|2024-03-31
+B|2024|welding material|1398372000|171730000|2024-03-31
+B|2024|Environment Related Equipment|383721000|16241000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|666774000|35152000|2024-03-31
+B|2025|execution of works|7978518000|1184229000|2025-03-31
+B|2025|welding material|1321422000|133851000|2025-03-31
+B|2025|Environment Related Equipment|583153000|56670000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|656779000|31805000|2025-03-31
+B|2026|execution of works|8133685000|1136016000|2026-03-31
+B|2026|welding material|1380857000|141709000|2026-03-31
+B|2026|Environment Related Equipment|671747000|107998000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|729403000|49067000|2026-03-31

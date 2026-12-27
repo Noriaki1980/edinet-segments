@@ -1,0 +1,19 @@
+#|3299|株式会社ムゲンエステート|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Real estate buying and selling business, Reportable segments[member]|61212000000|7792000000|2017-12-31
+B|2017|Other rental business, Reportable segments[member]|2356000000|908000000|2017-12-31
+B|2018|Real estate buying and selling business, Reportable segments[member]|50697000000|6272000000|2018-12-31
+B|2018|Other rental business, Reportable segments[member]|3234000000|1166000000|2018-12-31
+B|2019|Other rental business, Reportable segments[member]|3275000000|1183000000|2019-12-31
+B|2019|Real estate buying and selling business, Reportable segments[member]|36401000000|3296000000|2019-12-31
+B|2020|Real estate buying and selling business, Reportable segments[member]|31866000000|2812000000|2020-12-31
+B|2020|Other rental business, Reportable segments[member]|2992000000|1103000000|2020-12-31
+B|2021|Real estate buying and selling business, Reportable segments[member]|31842000000|3119000000|2021-12-31
+B|2021|Other rental business, Reportable segments[member]|2113000000|736000000|2021-12-31
+B|2022|Real estate buying and selling business, Reportable segments[member]|29016000000|4051000000|2022-12-31
+B|2022|Other rental business, Reportable segments[member]|2226000000|780000000|2022-12-31
+B|2023|Real estate buying and selling business, Reportable segments[member]|49353000000|7194000000|2023-12-31
+B|2023|Other rental business, Reportable segments[member]|2286000000|771000000|2023-12-31
+B|2024|Real estate buying and selling business|59758000000|11267000000|2024-12-31
+B|2024|Other rental business, Reportable segments[member]|2429000000|736000000|2024-12-31
+B|2025|Real estate buying and selling business, Reportable segments[member]|65327000000|13390000000|2025-12-31
+B|2025|Other rental business|2935000000|712000000|2025-12-31

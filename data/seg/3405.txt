@@ -1,0 +1,55 @@
+#|3405|株式会社クラレ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Vinyl acetate, Reportable segments [member]|234711000000|61320000000|2017-12-31
+B|2017|Isoprene, Reportable segments [member]|30037000000|8350000000|2017-12-31
+B|2017|Functional materials, Reportable segments [member]|49706000000|7485000000|2017-12-31
+B|2017|Fibers and textiles, Reportable segments [member]|39526000000|6011000000|2017-12-31
+B|2017|Trading, Reportable segments [member]|125180000000|3911000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|39281000000|3300000000|2017-12-31
+B|2018|Vinyl acetate, Reportable segments [member]|233214000000|54739000000|2018-12-31
+B|2018|Isoprene, Reportable segments [member]|30144000000|7272000000|2018-12-31
+B|2018|Functional materials, Reportable segments [member]|111969000000|4396000000|2018-12-31
+B|2018|Fibers and textiles, Reportable segments [member]|47287000000|6279000000|2018-12-31
+B|2018|Trading, Reportable segments [member]|136109000000|4215000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44269000000|1178000000|2018-12-31
+B|2019|Vinyl acetate, Reportable segments [member]|225127000000|47368000000|2019-12-31
+B|2019|Functional materials, Reportable segments [member]|107020000000|3836000000|2019-12-31
+B|2019|Fibers and textiles, Reportable segments [member]|50816000000|5654000000|2019-12-31
+B|2019|Trading, Reportable segments [member]|128139000000|4224000000|2019-12-31
+B|2019|Isoprene, Reportable segments [member]|29058000000|4232000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35644000000|649000000|2019-12-31
+B|2020|Vinyl acetate, Reportable segments [member]|215702000000|40779000000|2020-12-31
+B|2020|Isoprene, Reportable segments [member]|26943000000|3808000000|2020-12-31
+B|2020|Functional materials, Reportable segments [member]|106650000000|2994000000|2020-12-31
+B|2020|Fibers and textiles, Reportable segments [member]|40872000000|2155000000|2020-12-31
+B|2020|Trading, Reportable segments [member]|122012000000|3606000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|29617000000|214000000|2020-12-31
+B|2021|Vinyl acetate, Reportable segments [member]|254814000000|57726000000|2021-12-31
+B|2021|Isoprene, Reportable segments [member]|31994000000|5694000000|2021-12-31
+B|2021|Functional materials, Reportable segments [member]|118085000000|8189000000|2021-12-31
+B|2021|Fibers and textiles, Reportable segments [member]|46023000000|5302000000|2021-12-31
+B|2021|Trading, Reportable segments [member]|141306000000|4852000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37146000000|908000000|2021-12-31
+B|2022|Vinyl acetate|371214000000|77547000000|2022-12-31
+B|2022|Isoprene|52449000000|4270000000|2022-12-31
+B|2022|Functional materials, Reportable segments [member]|170329000000|8574000000|2022-12-31
+B|2022|Fibers and textiles|63102000000|6736000000|2022-12-31
+B|2022|Trading|57155000000|5121000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|42124000000|2679000000|2022-12-31
+B|2023|Vinyl acetate|391300000000|86344000000|2023-12-31
+B|2023|Functional materials, Reportable segments [member]|185692000000|10323000000|2023-12-31
+B|2023|Fibers and textiles|57875000000|1827000000|2023-12-31
+B|2023|Trading|60281000000|5183000000|2023-12-31
+B|2023|Isoprene|52970000000|-10871000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32818000000|506000000|2023-12-31
+B|2024|Vinyl acetate|397979000000|87630000000|2024-12-31
+B|2024|Functional materials|202949000000|12946000000|2024-12-31
+B|2024|Fibers and textiles, Reportable segments [member]|58079000000|1207000000|2024-12-31
+B|2024|Trading|66381000000|5915000000|2024-12-31
+B|2024|Isoprene|58166000000|-9498000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43339000000|2295000000|2024-12-31
+B|2025|Vinyl acetate|387169000000|62545000000|2025-12-31
+B|2025|Functional materials|202208000000|10826000000|2025-12-31
+B|2025|Fibers and textiles, Reportable segments [member]|56265000000|2633000000|2025-12-31
+B|2025|Trading|67343000000|6039000000|2025-12-31
+B|2025|Isoprene|61057000000|-4864000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34404000000|1795000000|2025-12-31

@@ -1,0 +1,22 @@
+#|3135|株式会社マーケットエンタープライズ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 7 FYs
+B|2020|Web-based reuse business, Reportable segments [member]|6650520000|547290000|2020-06-30
+B|2020|Internet media business, Reportable segment [member]|380488000|481690000|2020-06-30
+B|2020|Mobile business, Reportable segment [member]|3873248000|390082000|2020-06-30
+B|2021|Web-based reuse business, Reportable segments [member]|6580339000|534308000|2021-06-30
+B|2021|Internet media business, Reportable segment [member]|429172000|231545000|2021-06-30
+B|2021|Mobile business, Reportable segment [member]|3866481000|137556000|2021-06-30
+B|2022|Web-based reuse business|6631381000|111364000|2022-06-30
+B|2022|Internet media business|493960000|345552000|2022-06-30
+B|2022|Mobile business|4861418000|134829000|2022-06-30
+B|2023|Web-based reuse business|8392254000|329212000|2023-06-30
+B|2023|Internet media business|660493000|443391000|2023-06-30
+B|2023|Mobile business|6204869000|454151000|2023-06-30
+B|2024|Web-based reuse business|11027419000|554739000|2024-06-30
+B|2024|Internet media business|582361000|342855000|2024-06-30
+B|2024|Mobile business|7398558000|456290000|2024-06-30
+B|2025|Web-based reuse business|12460726000|940652000|2025-06-30
+B|2025|Internet media business|463349000|284394000|2025-06-30
+B|2025|Mobile business|11847813000|552280000|2025-06-30
+B|2026|Web-based reuse business, Reportable segments [member]|13183025000|1353073000|2026-06-30
+B|2026|Mobile business|12953198000|-360034000|2026-06-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|94178000|-19882000|2026-06-30

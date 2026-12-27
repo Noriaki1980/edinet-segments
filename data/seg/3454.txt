@@ -1,0 +1,27 @@
+#|3454|ファーストブラザーズ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Investment management business|10290000|7545000|2017-11-30
+B|2017|Investment banking business|18756182000|4073480000|2017-11-30
+B|2018|Investment management business|43997000|36917000|2018-11-30
+B|2018|Investment banking business|21820177000|5863468000|2018-11-30
+B|2019|Investment management business|94119000|61914000|2019-11-30
+B|2019|Investment banking business|19744298000|4248779000|2019-11-30
+B|2020|Investment management business|550143000|328533000|2020-11-30
+B|2020|Investment banking business|14945576000|3081344000|2020-11-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|146779000|22542000|2020-11-30
+B|2021|Investment management business|1026708000|197165000|2021-11-30
+B|2021|Investment banking business|25392891000|5689961000|2021-11-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|265875000|51624000|2021-11-30
+B|2022|Investment management business|929506000|252622000|2022-11-30
+B|2022|Investment banking business|12112896000|2846993000|2022-11-30
+B|2022|facility management|974391000|-417953000|2022-11-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|267700000|136028000|2022-11-30
+B|2023|Investment management business|161349000|797942000|2023-11-30
+B|2023|Investment banking business|20501689000|4994043000|2023-11-30
+B|2023|facility management|1594510000|-191551000|2023-11-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11347000|9140000|2023-11-30
+B|2024|Investment management business|58682000|113992000|2024-11-30
+B|2024|Investment banking business|15115423000|3787861000|2024-11-30
+B|2024|Facility management|1691686000|-139643000|2024-11-30
+B|2025|Investment management business|39372000|96107000|2025-11-30
+B|2025|Investment banking business|17193388000|6289688000|2025-11-30
+B|2025|Facility management,reportable segment [member]|1794015000|-65649000|2025-11-30

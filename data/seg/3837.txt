@@ -1,0 +1,13 @@
+#|3837|アドソル日進株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Social infrastructure business|8585344000|1786798000|2021-03-31
+B|2021|Advanced Industry business|4933400000|737574000|2021-03-31
+B|2022|Social infrastructure business|7348286000|1346627000|2022-03-31
+B|2022|Advanced Industry business|4899709000|758667000|2022-03-31
+B|2023|Social infrastructure business|7203464000|1447656000|2023-03-31
+B|2023|Advanced Industry business|5638606000|977196000|2023-03-31
+B|2024|Social infrastructure business|8275124000|1669540000|2024-03-31
+B|2024|Advanced Industry business|5803294000|1206876000|2024-03-31
+B|2025|Social infrastructure business|9731066000|2138205000|2025-03-31
+B|2025|Advanced Industry business|5731975000|1278268000|2025-03-31
+B|2026|Social infrastructure business|11183349000|2707967000|2026-03-31
+B|2026|Advanced Industry business|5968066000|1553790000|2026-03-31

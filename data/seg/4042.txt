@@ -1,0 +1,46 @@
+#|4042|東ソー株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Petrochemical, Reportable segments[member]|174768000000|22521000000|2018-03-31
+B|2018|Chlor-alkali, Reportable segments[member]|335023000000|66620000000|2018-03-31
+B|2018|Specialty, Reportable segments[member]|187116000000|33899000000|2018-03-31
+B|2018|Engineering, Reportable segments[member]|84824000000|4868000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|41124000000|2671000000|2018-03-31
+B|2019|Specialty, Reportable segments[member]|197422000000|35348000000|2019-03-31
+B|2019|Engineering, Reportable segments[member]|98918000000|8303000000|2019-03-31
+B|2019|Petrochemical, Reportable segments[member]|183926000000|13392000000|2019-03-31
+B|2019|Chlor-alkali, Reportable segments[member]|337377000000|45996000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43811000000|2698000000|2019-03-31
+B|2020|Petrochemical, Reportable segments[member]|159140000000|10299000000|2020-03-31
+B|2020|Chlor-alkali, Reportable segments[member]|297356000000|28198000000|2020-03-31
+B|2020|Specialty, Reportable segments[member]|185042000000|27885000000|2020-03-31
+B|2020|Engineering, Reportable segments[member]|101496000000|12740000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43047000000|2534000000|2020-03-31
+B|2021|Petrochemical, Reportable segments[member]|131386000000|7703000000|2021-03-31
+B|2021|Chlor-alkali, Reportable segments[member]|274862000000|41519000000|2021-03-31
+B|2021|Specialty, Reportable segments[member]|180593000000|23538000000|2021-03-31
+B|2021|Engineering, Reportable segments[member]|106207000000|11988000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|39801000000|3069000000|2021-03-31
+B|2022|Petrochemical, Reportable segments[member]|177185000000|15655000000|2022-03-31
+B|2022|Chlor-alkali|361623000000|69522000000|2022-03-31
+B|2022|Specialty|226219000000|43535000000|2022-03-31
+B|2022|Engineering, Reportable segments[member]|116294000000|12280000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37257000000|3051000000|2022-03-31
+B|2023|Petrochemical|206101000000|12115000000|2023-03-31
+B|2023|Chlor-alkali, Reportable segments[member]|406388000000|-10661000000|2023-03-31
+B|2023|Specialty|270795000000|52316000000|2023-03-31
+B|2023|Engineering, Reportable segments[member]|138113000000|17962000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|42977000000|2873000000|2023-03-31
+B|2024|Petrochemical|183615000000|10730000000|2024-03-31
+B|2024|Chlor-alkali, Reportable segments[member]|359508000000|3591000000|2024-03-31
+B|2024|Specialty|259642000000|37904000000|2024-03-31
+B|2024|Engineering|156972000000|24722000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45901000000|2896000000|2024-03-31
+B|2025|Petrochemical|204754000000|14280000000|2025-03-31
+B|2025|Chlor-alkali|373439000000|9469000000|2025-03-31
+B|2025|Specialty|270460000000|38628000000|2025-03-31
+B|2025|Engineering|169322000000|33638000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45405000000|2888000000|2025-03-31
+B|2026|Petrochemical|169740000000|9716000000|2026-03-31
+B|2026|Chlor-alkali|345967000000|1915000000|2026-03-31
+B|2026|Specialty|272858000000|39933000000|2026-03-31
+B|2026|Engineering|186412000000|40383000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44938000000|3583000000|2026-03-31

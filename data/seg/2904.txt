@@ -1,0 +1,28 @@
+#|2904|一正蒲鉾株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Fish jelly product and fish dish, Reportable segments [member]|30145071000|537788000|2018-06-30
+B|2018|Mushroom, Reportable segments [member]|4385136000|336241000|2018-06-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|501810000|138567000|2018-06-30
+B|2019|Fish jelly product and fish dish, Reportable segments [member]|29939001000|299312000|2019-06-30
+B|2019|Mushroom, Reportable segments [member]|5156147000|877089000|2019-06-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|493453000|122044000|2019-06-30
+B|2020|Fish jelly product and fish dish, Reportable segments [member]|30530575000|818321000|2020-06-30
+B|2020|Mushroom, Reportable segments [member]|5027057000|952213000|2020-06-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|489431000|108180000|2020-06-30
+B|2021|Fish jelly product and fish dish, Reportable segments [member]|29631396000|924488000|2021-06-30
+B|2021|Mushroom, Reportable segments [member]|4581828000|732341000|2021-06-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|476001000|64607000|2021-06-30
+B|2022|Fish jelly product and fish dish, Reportable segments [member]|27107546000|46570000|2022-06-30
+B|2022|Mushroom, Reportable segments [member]|4037510000|461208000|2022-06-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|491199000|27670000|2022-06-30
+B|2023|Fish jelly product and fish dish, Reportable segments [member]|28447242000|-288062000|2023-06-30
+B|2023|Mushroom, Reportable segments [member]|3947470000|14915000|2023-06-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|419428000|72260000|2023-06-30
+B|2024|Fish jelly product and fish dish|30304705000|1309584000|2024-06-30
+B|2024|Mushroom|3790688000|-157681000|2024-06-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|392012000|110415000|2024-06-30
+B|2025|Fish jelly product and fish dish|30469732000|1007789000|2025-06-30
+B|2025|Mushroom|3769548000|-251561000|2025-06-30
+B|2025|Transportation and warehousing business|339784000|125766000|2025-06-30
+B|2026|Fish jelly product and fish dish|31318040000|751479000|2026-06-30
+B|2026|Mushroom, Reportable segments [member]|3894785000|-247127000|2026-06-30
+B|2026|Transportation and warehousing business|329586000|100154000|2026-06-30

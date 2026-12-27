@@ -1,0 +1,34 @@
+#|4272|日本化薬株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Functional chemicals, Reportable segments[member]|67664000000|8610000000|2018-03-31
+B|2018|Pharmaceuticals, Reportable segments[member]|47485000000|6401000000|2018-03-31
+B|2018|Safety systems, Reportable segments[member]|43937000000|6921000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8800000000|1175000000|2018-03-31
+B|2019|Functional chemicals, Reportable segments[member]|69688000000|7728000000|2019-03-31
+B|2019|Pharmaceuticals, Reportable segments[member]|46231000000|4061000000|2019-03-31
+B|2019|Safety systems, Reportable segments[member]|47218000000|7091000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9500000000|1588000000|2019-03-31
+B|2020|Functional chemicals, Reportable segments[member]|71540000000|6202000000|2020-03-31
+B|2020|Pharmaceuticals, Reportable segments[member]|47774000000|4135000000|2020-03-31
+B|2020|Safety systems, Reportable segments[member]|46990000000|6191000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8817000000|1543000000|2020-03-31
+B|2021|Functional chemicals, Reportable segments[member]|72465000000|7317000000|2021-03-31
+B|2021|Pharmaceuticals, Reportable segments[member]|50441000000|7443000000|2021-03-31
+B|2021|Safety systems, Reportable segments[member]|41997000000|5439000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8477000000|1821000000|2021-03-31
+B|2022|Functional chemicals, Reportable segments[member]|77152000000|11501000000|2022-03-31
+B|2022|Pharmaceuticals, Reportable segments[member]|52083000000|8645000000|2022-03-31
+B|2022|Safety systems, Reportable segments[member]|46112000000|6306000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9456000000|1842000000|2022-03-31
+B|2023|Functional chemicals|81696000000|10586000000|2023-03-31
+B|2023|Pharmaceuticals|51711000000|8696000000|2023-03-31
+B|2023|Safety systems|54220000000|7851000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10751000000|1980000000|2023-03-31
+B|2024|Mobility and Imaging Business Unit,, Reportable segment [member]|81201000000|8028000000|2024-03-31
+B|2024|Fine Chemicals Business Unit|57072000000|5183000000|2024-03-31
+B|2024|Life Science Business Unit|63518000000|2410000000|2024-03-31
+B|2025|Mobility and Imaging Business Unit,, Reportable segment [member]|91376000000|13311000000|2025-03-31
+B|2025|Fine Chemicals Business Unit, Reportable segment [member]|66206000000|9899000000|2025-03-31
+B|2025|Life Science Business Unit|65001000000|6354000000|2025-03-31
+B|2026|Mobility and Imaging Business Unit,|94714000000|10654000000|2026-03-31
+B|2026|Fine Chemicals Business Unit|74142000000|11929000000|2026-03-31
+B|2026|Life Science Business Unit|72994000000|9680000000|2026-03-31

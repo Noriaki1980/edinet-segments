@@ -1,0 +1,20 @@
+#|3727|株式会社アプリックス|IFRS|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2016|Technology enterprise, Reportable segments [member]|492675000|-479522000|2016-12-31
+B|2016|Publishing, Reportable segment [member]|1033965000|38033000|2016-12-31
+B|2017|Technology enterprise, Reportable segments [member]|247938000|-176574000|2017-12-31
+B|2017|Publishing, Reportable segment [member]|309699000|42210000|2017-12-31
+B|2019|Technology enterprise, Reportable segments [member]|589330000|-453000|2019-12-31
+B|2019|Solution enterprise, Reportable segment [member]|254418000|56351000|2019-12-31
+B|2020|Technology enterprise, Reportable segments [member]|699674000|123159000|2020-12-31
+B|2020|Solution enterprise, Reportable segment [member]|2685038000|141425000|2020-12-31
+B|2021|Technology enterprise|512577000|86508000|2021-12-31
+B|2021|Solution enterprise, Reportable segment [member]|2992102000|17224000|2021-12-31
+B|2022|Aplix IoTplatform enterprise|191226000|-8010000|2022-12-31
+B|2022|Engineering service enterprise|431909000|122145000|2022-12-31
+B|2022|MVNO enterprise|2878484000|122121000|2022-12-31
+B|2023|Stock business Enterprise|3124134000|337756000|2023-12-31
+B|2023|System development enterprise, Reportable segment [member]|636904000|128972000|2023-12-31
+B|2024|Stock business Enterprise|3164226000|374331000|2024-12-31
+B|2024|System development enterprise, Reportable segment [member]|543052000|50766000|2024-12-31
+B|2025|Stock business Enterprise, Reportable segment [member]|2505388000|297656000|2025-12-31
+B|2025|System development enterprise|368541000|55041000|2025-12-31

@@ -1,0 +1,7 @@
+#|2917|株式会社大森屋|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2018-09-30 · 3 FYs
+B|2016|Grocery manufacturing and selling business, Reportable segment [member]|16529962000|167472000|2016-09-30
+B|2016|Real estate rent business, Reportable segment [member]|9990000|2996000|2016-09-30
+B|2017|Grocery manufacturing and selling business, Reportable segment [member]|16658718000|197630000|2017-09-30
+B|2017|Real estate rent business, Reportable segment [member]|14122000|7413000|2017-09-30
+B|2018|Grocery manufacturing and selling business, Reportable segment [member]|17777691000|444882000|2018-09-30
+B|2018|Real estate rent business, Reportable segment [member]|9171000|3797000|2018-09-30

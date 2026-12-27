@@ -1,0 +1,17 @@
+#|3696|株式会社セレス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 8 FYs
+B|2018|Mobile Service Business, Reportable segment [member]|10175062000|1443355000|2018-12-31
+B|2018|Financial Service Business, Reportable segment [member]|531397000|310653000|2018-12-31
+B|2019|Mobile Service Business, Reportable segment [member]|16329431000|2005469000|2019-12-31
+B|2019|Financial Service Business, Reportable segment [member]|181311000|-367742000|2019-12-31
+B|2020|Mobile Service Business|20208614000|2677031000|2020-12-31
+B|2020|Financial Service Business|4882000|-343968000|2020-12-31
+B|2021|Mobile Service Business|21918857000|3020456000|2021-12-31
+B|2021|Financial Service Business|1484078000|226930000|2021-12-31
+B|2022|Mobile Service Business|20249241000|3291440000|2022-12-31
+B|2022|Financial Service Business|287078000|-940935000|2022-12-31
+B|2023|Mobile Service Business|23458837000|3187872000|2023-12-31
+B|2023|Financial Service Business|611770000|-897310000|2023-12-31
+B|2024|Mobile Service Business|26173664000|4395708000|2024-12-31
+B|2024|Financial Service Business|1532867000|-991229000|2024-12-31
+B|2025|Mobile Service Business|27971605000|4895012000|2025-12-31
+B|2025|Financial Service Business|1688776000|-1079928000|2025-12-31

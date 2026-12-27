@@ -1,0 +1,30 @@
+#|4109|ステラケミファ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|High purity chemical, Reportable segments [member]|29145000000|2500000000|2018-03-31
+B|2018|Transportation, Reportable segments [member]|4269000000|779000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|207000000|34000000|2018-03-31
+B|2019|High purity chemical, Reportable segments [member]|33776000000|3782000000|2019-03-31
+B|2019|Transportation, Reportable segments [member]|4382000000|726000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|225000000|42000000|2019-03-31
+B|2020|High purity chemical, Reportable segments [member]|29058000000|2897000000|2020-03-31
+B|2020|Transportation, Reportable segments [member]|4429000000|502000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|241000000|36000000|2020-03-31
+B|2021|High purity chemical, Reportable segments [member]|28404000000|4201000000|2021-03-31
+B|2021|Medical, Reportable segments [member]|205000000|-644000000|2021-03-31
+B|2021|Transportation, Reportable segments [member]|4069000000|593000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|213000000|26000000|2021-03-31
+B|2022|High purity chemical, Reportable segments [member]|32330000000|4776000000|2022-03-31
+B|2022|Medical|100000000|-729000000|2022-03-31
+B|2022|Transportation|4676000000|764000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|189000000|20000000|2022-03-31
+B|2023|High purity chemical, Reportable segments [member]|30707000000|2961000000|2023-03-31
+B|2023|Transportation|4504000000|533000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|170000000|30000000|2023-03-31
+B|2024|High purity chemical|26019000000|2167000000|2024-03-31
+B|2024|Transportation|4252000000|548000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|174000000|18000000|2024-03-31
+B|2025|High purity chemical|31535000000|3546000000|2025-03-31
+B|2025|Transportation|4636000000|794000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|116000000|18000000|2025-03-31
+B|2026|High purity chemical|31786000000|3592000000|2026-03-31
+B|2026|Transportation|4892000000|1045000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|120000000|28000000|2026-03-31

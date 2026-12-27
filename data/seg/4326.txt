@@ -1,0 +1,28 @@
+#|4326|株式会社インテージホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+B|2019|Marketing Support(Consumer Goods and Services), Reportable segments[member]|33815047000|2211915000|2019-03-31
+B|2019|Marketing Support(Healthcare), Reportable segments[member]|13086763000|1604437000|2019-03-31
+B|2019|Business Intelligence, Reportable segments[member]|7084387000|452266000|2019-03-31
+B|2019|Marketing Support(Consumer Goods and Services), Reportable segments[member]|33815047000|2211915000|2019-06-30
+B|2019|Marketing Support(Healthcare), Reportable segments[member]|13086763000|1604437000|2019-06-30
+B|2019|Business Intelligence, Reportable segments[member]|7084387000|452266000|2019-06-30
+B|2020|Marketing Support(Consumer Goods and Services), Reportable segments[member]|41435651000|1395226000|2020-06-30
+B|2020|Marketing Support(Healthcare), Reportable segments[member]|16390965000|1687143000|2020-06-30
+B|2020|Business Intelligence, Reportable segments[member]|9054319000|697502000|2020-06-30
+B|2021|Marketing Support(Consumer Goods and Services), Reportable segments[member]|35572433000|1910819000|2021-06-30
+B|2021|Marketing Support(Healthcare), Reportable segments[member]|14714966000|2264403000|2021-06-30
+B|2021|Business Intelligence, Reportable segments[member]|7271595000|245905000|2021-06-30
+B|2022|Marketing Support(Consumer Goods and Services)|38503279000|2300482000|2022-06-30
+B|2022|Marketing Support(Healthcare), Reportable segments[member]|14552429000|2197715000|2022-06-30
+B|2022|Business Intelligence|7177046000|151073000|2022-06-30
+B|2023|Marketing Support(Consumer Goods and Services)|40153223000|1643525000|2023-06-30
+B|2023|Marketing Support(Healthcare)|14153407000|1791783000|2023-06-30
+B|2023|Business Intelligence|7080382000|350013000|2023-06-30
+B|2024|Marketing Support(Consumer Goods and Services)|41176814000|1160400000|2024-06-30
+B|2024|Marketing Support(Healthcare)|14336393000|1698114000|2024-06-30
+B|2024|Business Intelligence|7766010000|431474000|2024-06-30
+B|2025|Marketing Support(Consumer Goods and Services)|45344450000|1435072000|2025-06-30
+B|2025|Marketing Support(Healthcare)|12432050000|2133946000|2025-06-30
+B|2025|Business Intelligence|7794586000|672152000|2025-06-30
+B|2026|Marketing Support(Consumer Goods and Services)|47149287000|2433653000|2026-06-30
+B|2026|Marketing Support(Healthcare)|12593814000|2683513000|2026-06-30
+B|2026|Business Intelligence|7356808000|635554000|2026-06-30

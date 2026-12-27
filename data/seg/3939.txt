@@ -1,0 +1,12 @@
+#|3939|株式会社カナミックネットワーク|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 4 FYs
+B|2023|Cloud Platform Business|3695156000|1089626000|2023-09-30
+B|2023|Solutions Development Business|51304000|6453000|2023-09-30
+B|2024|Medical and Nursing Care Cloud Platform Business|3364605000|1369120000|2024-09-30
+B|2024|Healthy Lifespan Extension Business|1130863000|66126000|2024-09-30
+B|2024|Solutions Development Business|511998000|46788000|2024-09-30
+B|2025|Medical and Nursing Care Cloud Platform Business|3582874000|1499351000|2025-09-30
+B|2025|Healthy Lifespan Extension Business|1187551000|156977000|2025-09-30
+B|2025|Solutions Development Business|730360000|77386000|2025-09-30
+B|2026|Medical and Nursing Care Cloud Platform Business|4092501000|1930249000|2026-09-30
+B|2026|Healthy Lifespan Extension Business|1390700000|221416000|2026-09-30
+B|2026|Solutions Development Business|681337000|9709000|2026-09-30

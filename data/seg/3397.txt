@@ -1,0 +1,34 @@
+#|3397|株式会社　トリドールホールディングス|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Marugame seimen segment|90379000000|13992000000|2018-03-31
+B|2018|TORIDOLL segment|2040000000|76000000|2018-03-31
+B|2018|TONICHI segment|3220000000|-209000000|2018-03-31
+B|2018|Overseas segment|10425000000|792000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10441000000|-882000000|2018-03-31
+B|2019|Marugame seimen segment|89944000000|12438000000|2019-03-31
+B|2019|TORIDOLL segment|1829000000|46000000|2019-03-31
+B|2019|TONICHI segment|3852000000|25000000|2019-03-31
+B|2019|Overseas segment|30242000000|3258000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19155000000|-1473000000|2019-03-31
+B|2020|Marugame seimen segment|95641000000|13810000000|2020-03-31
+B|2020|CAFE segment|5432000000|51000000|2020-03-31
+B|2020|TONICHI segment|3555000000|28000000|2020-03-31
+B|2020|Overseas segment|32899000000|3598000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18950000000|-16000000|2020-03-31
+B|2021|Marugame seimen segment|80995000000|2332000000|2021-03-31
+B|2021|Overseas segment|31273000000|1301000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22493000000|197000000|2021-03-31
+B|2022|Marugame seimen segment|92129000000|10586000000|2022-03-31
+B|2022|Overseas segment|41069000000|1448000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20156000000|836000000|2022-03-31
+B|2023|Marugame seimen segment|102100000000|11624000000|2023-03-31
+B|2023|Overseas segment|61483000000|1809000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24737000000|3044000000|2023-03-31
+B|2024|Marugame seimen segment|114856000000|18351000000|2024-03-31
+B|2024|Others segment, Reportable segment|28460000000|4451000000|2024-03-31
+B|2024|Overseas segment|88637000000|2970000000|2024-03-31
+B|2025|Marugame seimen segment|128142000000|20896000000|2025-03-31
+B|2025|Others segment, Reportable segment|35412000000|4447000000|2025-03-31
+B|2025|Overseas segment|104674000000|2524000000|2025-03-31
+B|2026|Marugame seimen segment|137193000000|21955000000|2026-03-31
+B|2026|Others segment, Reportable segment|39626000000|4152000000|2026-03-31
+B|2026|Overseas segment|101895000000|5285000000|2026-03-31

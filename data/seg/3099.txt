@@ -1,0 +1,38 @@
+#|3099|株式会社三越伊勢丹ホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Department store business, Reportable segments [member]|1141957000000|14484000000|2018-03-31
+B|2018|Credit and finance business/Customer organization management business, Reportable segments [member]|21656000000|5364000000|2018-03-31
+B|2018|Other retail and specialty store business, Reportable segments [member]|42611000000|-1226000000|2018-03-31
+B|2018|Real estate business, Reportable segments [member]|27708000000|6614000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34929000000|-1033000000|2018-03-31
+B|2019|Department store business, Reportable segments [member]|1108536000000|15313000000|2019-03-31
+B|2019|Credit and finance business/Customer organization management business, Reportable segments [member]|22458000000|6422000000|2019-03-31
+B|2019|Real estate business, Reportable segments [member]|31258000000|7786000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34550000000|-302000000|2019-03-31
+B|2020|Department store business, Reportable segments [member]|1032785000000|2203000000|2020-03-31
+B|2020|Credit and finance business/Customer organization management business, Reportable segments [member]|23015000000|5669000000|2020-03-31
+B|2020|Real estate business, Reportable segments [member]|32237000000|5970000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31153000000|1618000000|2020-03-31
+B|2021|Department store business, Reportable segments [member]|749522000000|-30302000000|2021-03-31
+B|2021|Credit and finance business/Customer organization management business, Reportable segments [member]|20464000000|4450000000|2021-03-31
+B|2021|Real estate business, Reportable segments [member]|26505000000|5440000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19517000000|-619000000|2021-03-31
+B|2022|Department store business, Reportable segments [member]|372065000000|-6339000000|2022-03-31
+B|2022|Credit and finance business/Customer organization management business, Reportable segments [member]|17629000000|6070000000|2022-03-31
+B|2022|Real estate business, Reportable segments [member]|16199000000|5579000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12442000000|462000000|2022-03-31
+B|2023|Department store business, Reportable segments [member]|413346000000|20432000000|2023-03-31
+B|2023|Credit and finance business/Customer organization management business, Reportable segments [member]|18115000000|3791000000|2023-03-31
+B|2023|Real estate business, Reportable segments [member]|17608000000|4014000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38337000000|1136000000|2023-03-31
+B|2024|Department store business|445482000000|45159000000|2024-03-31
+B|2024|Credit and finance business/Customer organization management business|19367000000|4050000000|2024-03-31
+B|2024|Real estate business|21119000000|3044000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50472000000|2073000000|2024-03-31
+B|2025|Department store business|458219000000|64563000000|2025-03-31
+B|2025|Credit and finance business/Customer organization management business|19983000000|5743000000|2025-03-31
+B|2025|Real estate business|24319000000|3615000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52994000000|2079000000|2025-03-31
+B|2026|Department store business, Reportable segments [member]|446776000000|65522000000|2026-03-31
+B|2026|Credit and finance business/Customer organization management business|20969000000|6336000000|2026-03-31
+B|2026|Real estate business|22199000000|4681000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|55681000000|3022000000|2026-03-31

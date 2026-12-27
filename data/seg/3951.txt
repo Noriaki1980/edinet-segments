@@ -1,0 +1,28 @@
+#|3951|朝日印刷株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Printed Packaging Materials Business|34493263000|8381180000|2018-03-31
+B|2018|Packaging Machinery Sales Business|3770425000|460030000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|266380000|57649000|2018-03-31
+B|2019|Printed Packaging Materials Business|35767555000|7963007000|2019-03-31
+B|2019|Packaging Machinery Sales Business|3266560000|409349000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|297769000|60435000|2019-03-31
+B|2020|Printed Packaging Materials Business|36730319000|8260468000|2020-03-31
+B|2020|Packaging Machinery Sales Business|3386028000|452578000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|343702000|70453000|2020-03-31
+B|2021|Printed Packaging Materials Business|35921602000|8205689000|2021-03-31
+B|2021|Packaging Machinery Sales Business|3937709000|530214000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|284025000|64515000|2021-03-31
+B|2022|Printed Packaging Materials Business|36611851000|8825702000|2022-03-31
+B|2022|Packaging Machinery Sales Business|1889725000|333663000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|304936000|57708000|2022-03-31
+B|2023|Printed Packaging Materials Business|36981657000|8807509000|2023-03-31
+B|2023|Packaging Machinery Sales Business|2893784000|407808000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|427387000|100403000|2023-03-31
+B|2024|Printed Packaging Materials Business|38744726000|8950981000|2024-03-31
+B|2024|Packaging Machinery Sales Business|2615121000|408585000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|511640000|121901000|2024-03-31
+B|2025|Printed Packaging Materials Business|40260092000|9256572000|2025-03-31
+B|2025|Packaging Machinery Sales Business|3155720000|506718000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|529221000|130707000|2025-03-31
+B|2026|Printed Packaging Materials Business|39995000000|8909000000|2026-03-31
+B|2026|Packaging Machinery Sales Business|4147000000|690000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|499000000|131000000|2026-03-31

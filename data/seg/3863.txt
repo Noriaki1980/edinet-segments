@@ -1,0 +1,45 @@
+#|3863|日本製紙株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Pulp and paper, Reportable segments [member]|868487000000|3254000000|2018-03-31
+B|2018|Paper related, Reportable segments [member]|94666000000|7087000000|2018-03-31
+B|2018|Wood products and construction related, Reportable segments [member]|62777000000|4481000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20567000000|2790000000|2018-03-31
+B|2019|Paper and paperboard, Reportable segments [member]|738467000000|-8057000000|2019-03-31
+B|2019|Lifestyle, Reportable segments [member]|201698000000|11560000000|2019-03-31
+B|2019|Energy project, Reportable segments [member]|36227000000|7920000000|2019-03-31
+B|2019|Wood products and construction related, Reportable segments [member]|59796000000|4896000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32514000000|2693000000|2019-03-31
+B|2020|Paper and paperboard, Reportable segments [member]|706410000000|6499000000|2020-03-31
+B|2020|Lifestyle, Reportable segments [member]|210545000000|12623000000|2020-03-31
+B|2020|Energy project, Reportable segments [member]|33003000000|6795000000|2020-03-31
+B|2020|Wood products and construction related, Reportable segments [member]|61622000000|5904000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32329000000|2845000000|2020-03-31
+B|2021|Paper and paperboard, Reportable segments [member]|568255000000|2482000000|2021-03-31
+B|2021|Lifestyle, Reportable segments [member]|317918000000|7898000000|2021-03-31
+B|2021|Energy project, Reportable segments [member]|33407000000|6876000000|2021-03-31
+B|2021|Wood products and construction related, Reportable segments [member]|59917000000|6499000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27840000000|1887000000|2021-03-31
+B|2022|Paper and paperboard, Reportable segments [member]|532097000000|-5575000000|2022-03-31
+B|2022|Lifestyle, Reportable segments [member]|386465000000|4770000000|2022-03-31
+B|2022|Energy project, Reportable segments [member]|31813000000|1586000000|2022-03-31
+B|2022|Wood products and construction related, Reportable segments [member]|64518000000|7613000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30192000000|2117000000|2022-03-31
+B|2023|Paper and paperboard, Reportable segments [member]|563246000000|-29221000000|2023-03-31
+B|2023|Lifestyle, Reportable segments [member]|440059000000|-7818000000|2023-03-31
+B|2023|Energy project, Reportable segments [member]|49908000000|-1734000000|2023-03-31
+B|2023|Wood products and construction related, Reportable segments [member]|68896000000|8894000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30534000000|2488000000|2023-03-31
+B|2024|Paper and paperboard|570174000000|11685000000|2024-03-31
+B|2024|Lifestyle|436762000000|-8062000000|2024-03-31
+B|2024|Energy project|53717000000|1599000000|2024-03-31
+B|2024|Wood products and construction related|75510000000|9796000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31148000000|2794000000|2024-03-31
+B|2025|Paper and paperboard|565911000000|8268000000|2025-03-31
+B|2025|Lifestyle|457880000000|-6137000000|2025-03-31
+B|2025|Energy project|48295000000|3559000000|2025-03-31
+B|2025|Wood products and construction related|78760000000|9582000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31582000000|3002000000|2025-03-31
+B|2026|Paper and paperboard|557863000000|564000000|2026-03-31
+B|2026|Lifestyle|482017000000|7172000000|2026-03-31
+B|2026|Energy project|43195000000|3332000000|2026-03-31
+B|2026|Wood products and construction related|76530000000|10033000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33000000000|3200000000|2026-03-31

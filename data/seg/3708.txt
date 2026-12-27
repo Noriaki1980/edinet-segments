@@ -1,0 +1,37 @@
+#|3708|特種東海製紙株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Industrial Material Business|37770000000|1075000000|2018-03-31
+B|2018|Special Material Business|21365000000|2316000000|2018-03-31
+B|2018|Households Products Business|16962000000|527000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2987000000|273000000|2018-03-31
+B|2019|Industrial Material Business|38782000000|1104000000|2019-03-31
+B|2019|Special Material Business|21244000000|1636000000|2019-03-31
+B|2019|Households Products Business|17838000000|280000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3906000000|410000000|2019-03-31
+B|2020|Industrial Material Business|37226000000|1039000000|2020-03-31
+B|2020|Special Material Business|21168000000|1271000000|2020-03-31
+B|2020|Households Products Business|17575000000|536000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4633000000|121000000|2020-03-31
+B|2021|Industrial Material Business|35196000000|1177000000|2021-03-31
+B|2021|Special Material Business|18151000000|1302000000|2021-03-31
+B|2021|Households Products Business|16379000000|833000000|2021-03-31
+B|2021|Environment Related Business Group|6676000000|70000000|2021-03-31
+B|2022|Industrial Material Business|37445000000|1154000000|2022-03-31
+B|2022|Special Material Business|20598000000|2643000000|2022-03-31
+B|2022|Households Products Business|16674000000|574000000|2022-03-31
+B|2022|Environment Related Business Group|5992000000|2000000|2022-03-31
+B|2023|Industrial Material Business|41201000000|977000000|2023-03-31
+B|2023|Special Material Business|19587000000|615000000|2023-03-31
+B|2023|Households Products Business|17163000000|-139000000|2023-03-31
+B|2023|Environment Related Business Group|6178000000|84000000|2023-03-31
+B|2024|Industrial Material Business|39899000000|1282000000|2024-03-31
+B|2024|Special Material Business|19644000000|495000000|2024-03-31
+B|2024|Households Products Business|17963000000|567000000|2024-03-31
+B|2024|Environment Related Business Group|9009000000|122000000|2024-03-31
+B|2025|Industrial Material Business|42080000000|1089000000|2025-03-31
+B|2025|Special Material Business|20796000000|1638000000|2025-03-31
+B|2025|Households Products Business|18467000000|532000000|2025-03-31
+B|2025|Environment Related Business Group|13455000000|529000000|2025-03-31
+B|2026|Industrial Material Business|41867000000|1169000000|2026-03-31
+B|2026|Special Material Business|19762000000|1494000000|2026-03-31
+B|2026|Households Products Business|18781000000|798000000|2026-03-31
+B|2026|Environment Related Business Group|15002000000|755000000|2026-03-31

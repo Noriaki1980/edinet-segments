@@ -1,0 +1,30 @@
+#|4062|イビデン株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electronics, Reportable segments[member]|115573000000|853000000|2018-03-31
+B|2018|Ceramics, Reportable segments[member]|113425000000|10525000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|71405000000|5417000000|2018-03-31
+B|2019|Electronics, Reportable segments[member]|115982000000|2533000000|2019-03-31
+B|2019|Ceramics, Reportable segments[member]|102488000000|2966000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|66651000000|3325000000|2019-03-31
+B|2019|Construction, Reportable segment [member]|6003000000|1352000000|2019-03-31
+B|2020|Electronics, Reportable segments[member]|132170000000|14892000000|2020-03-31
+B|2020|Ceramics, Reportable segments[member]|88427000000|-981000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|69703000000|4307000000|2020-03-31
+B|2020|Construction, Reportable segment [member]|5697000000|1519000000|2020-03-31
+B|2021|Electronics, Reportable segments[member]|166070000000|27809000000|2021-03-31
+B|2021|Ceramics, Reportable segments[member]|87355000000|4631000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70036000000|6550000000|2021-03-31
+B|2022|Electronics, Reportable segments[member]|236981000000|55113000000|2022-03-31
+B|2022|Ceramics, Reportable segments[member]|90678000000|8718000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|73479000000|7090000000|2022-03-31
+B|2023|Electronics|250708000000|60647000000|2023-03-31
+B|2023|Ceramics|89930000000|6129000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|76909000000|6136000000|2023-03-31
+B|2024|Electronics, Reportable segments[member]|190700000000|27276000000|2024-03-31
+B|2024|Ceramics|96481000000|13356000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|83329000000|7057000000|2024-03-31
+B|2025|Electronics|197223000000|26847000000|2025-03-31
+B|2025|Ceramics|84068000000|12218000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|88144000000|8706000000|2025-03-31
+B|2026|Electronics|243316000000|45248000000|2026-03-31
+B|2026|Ceramics|82554000000|7646000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|90330000000|8964000000|2026-03-31

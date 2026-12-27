@@ -1,0 +1,57 @@
+#|3286|トラストホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Parking|6890405000|320426000|2018-06-30
+B|2018|Properties Development and Sales|6195847000|772028000|2018-06-30
+B|2018|water|518035000|-27008000|2018-06-30
+B|2018|amusement|710521000|-70547000|2018-06-30
+B|2018|medical|188036000|-6593000|2018-06-30
+B|2018|RV|246852000|-191267000|2018-06-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|249190000|-94974000|2018-06-30
+B|2019|Parking|7129697000|317625000|2019-06-30
+B|2019|Properties Development and Sales|3973586000|277113000|2019-06-30
+B|2019|Securities Retailing Business|1049439000|59952000|2019-06-30
+B|2019|medical|193264000|83281000|2019-06-30
+B|2019|RV|339212000|-143318000|2019-06-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1277811000|-72161000|2019-06-30
+B|2020|Parking|6554516000|-76529000|2020-06-30
+B|2020|Properties Development and Sales|3146031000|184922000|2020-06-30
+B|2020|Securities Retailing Business|2397956000|341836000|2020-06-30
+B|2020|RV|225209000|-152264000|2020-06-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1050021000|-53406000|2020-06-30
+B|2020|medical|186784000|-11229000|2020-06-30
+B|2021|Parking|6466274000|-130269000|2021-06-30
+B|2021|Properties Development and Sales|2397134000|65980000|2021-06-30
+B|2021|medical|206800000|-188749000|2021-06-30
+B|2021|RV|423533000|-169506000|2021-06-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1005986000|-18440000|2021-06-30
+B|2021|Securities Retailing Business|1838182000|387029000|2021-06-30
+B|2022|Parking|6382500000|100721000|2022-06-30
+B|2022|Properties Development and Sales|3688463000|282456000|2022-06-30
+B|2022|Securities Retailing Business|592860000|62883000|2022-06-30
+B|2022|medical|273651000|-5434000|2022-06-30
+B|2022|RV|739168000|-31460000|2022-06-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|991796000|-35506000|2022-06-30
+B|2023|Parking|6766373000|270469000|2023-06-30
+B|2023|Properties Development and Sales|4584051000|332308000|2023-06-30
+B|2023|Securities Retailing Business|358019000|4938000|2023-06-30
+B|2023|RV|445461000|16360000|2023-06-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1006486000|-53127000|2023-06-30
+B|2023|medical|258080000|-35367000|2023-06-30
+B|2024|Parking|6833364000|400234000|2024-06-30
+B|2024|Properties Development and Sales|4653936000|247496000|2024-06-30
+B|2024|Securities Retailing Business|536542000|25507000|2024-06-30
+B|2024|medical|259937000|-64048000|2024-06-30
+B|2024|RV|429296000|29943000|2024-06-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|981033000|-16431000|2024-06-30
+B|2024|Adjustments|-60000|52968000|2024-06-30
+B|2025|Parking|7002314000|263026000|2025-06-30
+B|2025|Properties Development and Sales|3485679000|124763000|2025-06-30
+B|2025|Securities Retailing Business|618920000|37881000|2025-06-30
+B|2025|medical|277342000|83351000|2025-06-30
+B|2025|RV|502068000|27398000|2025-06-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1001198000|6023000|2025-06-30
+B|2026|Parking|7056648000|294099000|2026-06-30
+B|2026|Properties Development and Sales|2523449000|-135305000|2026-06-30
+B|2026|Securities Retailing Business|525423000|25666000|2026-06-30
+B|2026|RV|392735000|-38212000|2026-06-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1046823000|29431000|2026-06-30
+B|2026|medical|259831000|-715890000|2026-06-30

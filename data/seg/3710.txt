@@ -1,0 +1,36 @@
+#|3710|ジョルダン株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-09-30 · 9 FYs
+B|2017|Transfer guide, Reportable segments[member]|4084020000|742320000|2017-09-30
+B|2017|Multimedia, Reportable segments[member]|78843000|-15650000|2017-09-30
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|125448000|11914000|2017-09-30
+B|2018|Transfer guide, Reportable segments[member]|3758299000|546221000|2018-09-30
+B|2018|Multimedia, Reportable segments[member]|109963000|-4372000|2018-09-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|137385000|52763000|2018-09-30
+B|2019|Transfer guide, Reportable segments[member]|3983283000|554782000|2019-09-30
+B|2019|Multimedia, Reportable segments[member]|115626000|-37413000|2019-09-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|233143000|48658000|2019-09-30
+B|2020|Transfer guide, Reportable segments[member]|3194816000|429381000|2020-09-30
+B|2020|Multimedia, Reportable segments[member]|47811000|-52667000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|231886000|61497000|2020-09-30
+B|2021|Transfer guide, Reportable segments[member]|2616305000|331169000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|288186000|44058000|2021-09-30
+B|2021|Multimedia, Reportable segments[member]|9363000|-18184000|2021-09-30
+B|2022|Transfer guide|2226714000|213131000|2022-09-30
+B|2022|Software, Reportable segment [member]|328815000|76285000|2022-09-30
+B|2022|Multimedia|15222000|-13613000|2022-09-30
+B|2022|Hardware|65452000|-24713000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15556000|336000|2022-09-30
+B|2023|Transfer guide|2426225000|305265000|2023-09-30
+B|2023|Software, Reportable segment [member]|294621000|41421000|2023-09-30
+B|2023|Hardware|264185000|-63613000|2023-09-30
+B|2023|Multimedia|9883000|-12845000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10042000|-3509000|2023-09-30
+B|2024|Transfer guide|2396839000|174955000|2024-09-30
+B|2024|Software, Reportable segment [member]|334283000|14531000|2024-09-30
+B|2024|Hardware|175428000|-73708000|2024-09-30
+B|2024|Multimedia|11071000|-5493000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10616000|-1668000|2024-09-30
+B|2025|Transfer guide|2343077000|357719000|2025-09-30
+B|2025|Software|301119000|-26873000|2025-09-30
+B|2025|Multimedia, Reportable segments[member]|2073000|-10409000|2025-09-30
+B|2025|Hardware|176668000|21452000|2025-09-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11317000|-659000|2025-09-30

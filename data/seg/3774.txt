@@ -1,0 +1,20 @@
+#|3774|株式会社インターネットイニシアティブ|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Network services and SI business, Reportable segment [member]|172552792000|5437563000|2018-03-31
+B|2018|ATM operation business, Reportable segment [member]|4030684000|1510176000|2018-03-31
+B|2018|Adjustments|-350155000|-178122000|2018-03-31
+B|2019|Network services and SI business, Reportable segment [member]|188278660000|4599187000|2019-03-31
+B|2019|ATM operation business, Reportable segment [member]|4151525000|1622517000|2019-03-31
+B|2020|Network services and SI business, Reportable segment [member]|200392157000|6728906000|2020-03-31
+B|2020|ATM operation business, Reportable segment [member]|4081358000|1644629000|2020-03-31
+B|2021|Network services and SI business, Reportable segment [member]|210110839000|13541072000|2021-03-31
+B|2021|ATM operation business, Reportable segment [member]|2891041000|826004000|2021-03-31
+B|2022|Network services and SI business, Reportable segment [member]|223551703000|22798740000|2022-03-31
+B|2022|ATM operation business|2783674000|834462000|2022-03-31
+B|2023|Network services and SI business|249866000000|26322000000|2023-03-31
+B|2023|ATM operation business|2842000000|919000000|2023-03-31
+B|2024|Network services and SI business|273166000000|28014000000|2024-03-31
+B|2024|ATM operation business|2914000000|1015000000|2024-03-31
+B|2025|Network services and SI business|313883000000|28932000000|2025-03-31
+B|2025|ATM operation business|2948000000|1172000000|2025-03-31
+B|2026|Network services and SI business|342377000000|33603000000|2026-03-31
+B|2026|ATM operation business|3018000000|1232000000|2026-03-31

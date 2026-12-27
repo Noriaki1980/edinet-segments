@@ -1,0 +1,37 @@
+#|3726|株式会社フォーシーズＨＤ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Communication and sales, Reportable segments [member]|1477398000|-35818000|2018-09-30
+B|2018|Cosmetics wholesale, Reportable segments [member]|770926000|184969000|2018-09-30
+B|2019|Communication and sales, Reportable segments [member]|1284083000|-258283000|2019-09-30
+B|2019|Cosmetics wholesale, Reportable segments [member]|673763000|115231000|2019-09-30
+B|2019|Adjustments|250000|-88518000|2019-09-30
+B|2020|Communication and sales, Reportable segments [member]|1335313000|-330979000|2020-09-30
+B|2020|Cosmetics wholesale, Reportable segments [member]|583249000|-35435000|2020-09-30
+B|2020|Hygiene consulting, Reportable segment [member]|48978000|-43548000|2020-09-30
+B|2021|Communication and sales, Reportable segments [member]|1271154000|-10468000|2021-09-30
+B|2021|Cosmetics wholesale, Reportable segments [member]|541848000|-49185000|2021-09-30
+B|2021|Hygiene consulting, Reportable segment [member]|120156000|-39833000|2021-09-30
+B|2021|Aroma, Reportable segment [member]|532751000|-78447000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3137000|-6642000|2021-09-30
+B|2022|Communication and sales|744062000|53813000|2022-09-30
+B|2022|Cosmetics wholesale|495724000|15751000|2022-09-30
+B|2022|Hygiene consulting|64850000|-47486000|2022-09-30
+B|2022|Aroma|1012214000|-99081000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7739000|-10593000|2022-09-30
+B|2023|Mail order|886892000|204574000|2023-09-30
+B|2023|Wholesale|456470000|150449000|2023-09-30
+B|2023|Retail|735279000|-75845000|2023-09-30
+B|2023|Hygiene consulting|56406000|-26668000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1835000|-25533000|2023-09-30
+B|2024|Mail order|1064784000|197674000|2024-09-30
+B|2024|Wholesale|520391000|212275000|2024-09-30
+B|2024|Retail|635223000|-34975000|2024-09-30
+B|2024|Consulting business|30453000|-12813000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6950000|-23344000|2024-09-30
+B|2025|Mail order|1201097000|183867000|2025-09-30
+B|2025|Wholesale|612339000|182951000|2025-09-30
+B|2025|Retail|483766000|-28145000|2025-09-30
+B|2025|Consulting business|143835000|-29945000|2025-09-30
+B|2026|Mail order|1274015000|115880000|2026-09-30
+B|2026|Wholesale|562785000|15715000|2026-09-30
+B|2026|Retail, Reportable segment [member]|312035000|-94826000|2026-09-30
+B|2026|Consulting business|83445000|-42536000|2026-09-30

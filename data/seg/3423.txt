@@ -1,0 +1,37 @@
+#|3423|株式会社エスイー|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction Material and Equipment Business|8676547000|559418000|2018-03-31
+B|2018|Architectural Construction Material Business|8724061000|426431000|2018-03-31
+B|2018|Construction Consulting Business|678793000|45781000|2018-03-31
+B|2018|Repair and Reinforcement Business|2117751000|255591000|2018-03-31
+B|2019|Construction Material and Equipment Business|9594540000|739097000|2019-03-31
+B|2019|Architectural Construction Material Business|9896115000|291466000|2019-03-31
+B|2019|Construction Consulting Business|875735000|184119000|2019-03-31
+B|2019|Repair and Reinforcement Business|2046333000|235042000|2019-03-31
+B|2020|Construction Material and Equipment Business|10803626000|834136000|2020-03-31
+B|2020|Architectural Construction Material Business|9223133000|433907000|2020-03-31
+B|2020|Construction Consulting Business|620516000|-22219000|2020-03-31
+B|2020|Repair and Reinforcement Business|2191945000|200423000|2020-03-31
+B|2021|Construction Material and Equipment Business|12249112000|1176370000|2021-03-31
+B|2021|Architectural Construction Material Business|8284194000|319335000|2021-03-31
+B|2021|Construction Consulting Business|322851000|-146977000|2021-03-31
+B|2021|Repair and Reinforcement Business|1944861000|230713000|2021-03-31
+B|2022|Construction Material and Equipment Business|13252974000|1631075000|2022-03-31
+B|2022|Architectural Construction Material Business|8186871000|486290000|2022-03-31
+B|2022|Construction Consulting Business|703648000|46238000|2022-03-31
+B|2022|Repair and Reinforcement Business|2006715000|211431000|2022-03-31
+B|2023|Construction Material and Equipment Business|12067947000|905190000|2023-03-31
+B|2023|Architectural Construction Material Business|10427339000|650394000|2023-03-31
+B|2023|Construction Consulting Business|776235000|33812000|2023-03-31
+B|2023|Repair and Reinforcement Business|2180855000|186595000|2023-03-31
+B|2024|Construction Material and Equipment Business|12883385000|1155442000|2024-03-31
+B|2024|Architectural Construction Material Business|10456749000|528992000|2024-03-31
+B|2024|Construction Consulting Business|746806000|-18216000|2024-03-31
+B|2024|Repair and Reinforcement Business|2387892000|266345000|2024-03-31
+B|2025|Construction Material and Equipment Business|12500160000|800329000|2025-03-31
+B|2025|Architectural Construction Material Business|10371703000|541850000|2025-03-31
+B|2025|Construction Consulting Business|636009000|-100933000|2025-03-31
+B|2025|Repair and Reinforcement Business|2379577000|240172000|2025-03-31
+B|2026|Construction Material and Equipment Business|12019559000|717950000|2026-03-31
+B|2026|Architectural Construction Material Business|9860310000|414068000|2026-03-31
+B|2026|Construction Consulting Business|687161000|36202000|2026-03-31
+B|2026|Repair and Reinforcement Business|2834007000|249266000|2026-03-31

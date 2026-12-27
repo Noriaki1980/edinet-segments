@@ -1,0 +1,22 @@
+#|3416|ピクスタ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 6 FYs
+B|2020|PIXTA business|2404553000|717457000|2020-12-31
+B|2020|fotowa business|112793000|-175939000|2020-12-31
+B|2020|Snapmart business|101803000|-11546000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6164000|-66240000|2020-12-31
+B|2021|PIXTA business|2495811000|890841000|2021-12-31
+B|2021|fotowa business|159319000|-325201000|2021-12-31
+B|2021|Snapmart business|139185000|7034000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18843000|-84091000|2021-12-31
+B|2022|PIXTA business|2403834000|931145000|2022-12-31
+B|2022|fotowa business|201093000|-260321000|2022-12-31
+B|2022|Snapmart business|118349000|-17817000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|64133000|-82100000|2022-12-31
+B|2023|PIXTA business|2328226000|887432000|2023-12-31
+B|2023|fotowa business|206737000|-90540000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|86675000|-54938000|2023-12-31
+B|2024|PIXTA business|2564820000|1090154000|2024-12-31
+B|2024|fotowa business|211299000|-58438000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|106262000|-90691000|2024-12-31
+B|2025|PIXTA business|2001141000|727453000|2025-12-31
+B|2025|fotowa business|502629000|-81352000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|159861000|-107314000|2025-12-31

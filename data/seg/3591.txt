@@ -1,0 +1,21 @@
+#|3591|株式会社ワコールホールディングス|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Wacoal Business (Domestic)|88128000000|604000000|2022-03-31
+B|2022|Wacoal Business (Overseas)|59214000000|2055000000|2022-03-31
+B|2022|Peach John Business|12200000000|1650000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12530000000|-1018000000|2022-03-31
+B|2023|Wacoal Business (Domestic)|96746000000|2862000000|2023-03-31
+B|2023|Wacoal Business (Overseas)|66732000000|-7397000000|2023-03-31
+B|2023|Peach John Business|11918000000|915000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13196000000|130000000|2023-03-31
+B|2024|Wacoal Business (Domestic)|94198000000|-4193000000|2024-03-31
+B|2024|Wacoal Business (Overseas)|67757000000|-5145000000|2024-03-31
+B|2024|Peach John Business|10741000000|-239000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14512000000|74000000|2024-03-31
+B|2025|Wacoal Business (Domestic)|87828000000|2970000000|2025-03-31
+B|2025|Wacoal Business (Overseas)|67237000000|459000000|2025-03-31
+B|2025|Peach John Business|10469000000|-266000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8362000000|165000000|2025-03-31
+B|2026|Wacoal Business (Domestic)|87723000000|18791000000|2026-03-31
+B|2026|Wacoal Business (Overseas)|68468000000|488000000|2026-03-31
+B|2026|Peach John Business|11144000000|149000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4175000000|449000000|2026-03-31

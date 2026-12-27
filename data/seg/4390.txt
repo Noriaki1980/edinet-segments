@@ -1,0 +1,39 @@
+#|4390|株式会社アイ・ピー・エス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Overseas telecommunications business, Reportable segment [member]|1596064000|460342000|2018-03-31
+B|2018|Local telecommunications business, Reportable segment [member]|2741829000|255668000|2018-03-31
+B|2018|Filipino resident related business, Reportable segment [member]|404446000|26342000|2018-03-31
+B|2018|Medical care and beauty business, Reportable segment [member]|585203000|160469000|2018-03-31
+B|2019|Overseas telecommunications business, Reportable segment [member]|1503503000|489648000|2019-03-31
+B|2019|Medical care and beauty business, Reportable segment [member]|762848000|240276000|2019-03-31
+B|2019|Phillipin local telecommunications business, Reportable segment [member]|354472000|-12771000|2019-03-31
+B|2019|Local telecommunications business, Reportable segment [member]|2895186000|268821000|2019-03-31
+B|2019|Filipino resident related business, Reportable segment [member]|264102000|-40418000|2019-03-31
+B|2020|Phillipin local telecommunications business, Reportable segment [member]|864441000|73244000|2020-03-31
+B|2020|Medical care and beauty business, Reportable segment [member]|872322000|268147000|2020-03-31
+B|2020|Overseas telecommunications business, Reportable segment [member]|1271647000|479167000|2020-03-31
+B|2020|Local telecommunications business, Reportable segment [member]|3303988000|338873000|2020-03-31
+B|2020|Filipino resident related business, Reportable segment [member]|196504000|-89030000|2020-03-31
+B|2021|Phillipin local telecommunications business, Reportable segment [member]|837126000|251699000|2021-03-31
+B|2021|Medical care and beauty business, Reportable segment [member]|623612000|129855000|2021-03-31
+B|2021|Local telecommunications business, Reportable segment [member]|3718782000|410879000|2021-03-31
+B|2021|Overseas telecommunications business, Reportable segment [member]|4259025000|1201958000|2021-03-31
+B|2021|Filipino resident related business, Reportable segment [member]|77020000|-73227000|2021-03-31
+B|2022|Phillipin local telecommunications business|1784000000|224000000|2022-03-31
+B|2022|Overseas telecommunications business|3684000000|1011000000|2022-03-31
+B|2022|Medical care and beauty business|1244000000|419000000|2022-03-31
+B|2022|Local telecommunications business|3988000000|819000000|2022-03-31
+B|2022|Other|26000000|-19000000|2022-03-31
+B|2023|Philippines Telecommunicationa Business|1181000000|229000000|2023-03-31
+B|2023|Galboal Telecommunications Business|5167000000|1704000000|2023-03-31
+B|2023|Medical Healthcare Business|1690000000|536000000|2023-03-31
+B|2023|Domestic Telecommunications Business|4275000000|919000000|2023-03-31
+B|2023|Other|31000000|-17000000|2023-03-31
+B|2024|Medical Healthcare Business|1561000000|67000000|2024-03-31
+B|2024|Domestic Telecommunications Business|4116000000|925000000|2024-03-31
+B|2024|Global Telecommunications Business|8440000000|2901000000|2024-03-31
+B|2025|Medical Healthcare Business|1555000000|-84000000|2025-03-31
+B|2025|Domestic Telecommunications Business|2489000000|-11000000|2025-03-31
+B|2025|Global Telecommunications Business|11219000000|4500000000|2025-03-31
+B|2026|Medical Healthcare Business|1650000000|80000000|2026-03-31
+B|2026|Domestic Telecommunications Business|2405000000|397000000|2026-03-31
+B|2026|Global Telecommunications Business|12943000000|4901000000|2026-03-31

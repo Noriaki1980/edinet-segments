@@ -1,0 +1,21 @@
+#|3921|株式会社ネオジャパン|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-01-31 · 7 FYs
+B|2020|Software, Reportable segment [member]|3081926000|639381000|2020-01-31
+B|2020|System Development Service, Reportable segment [member]|661057000|59681000|2020-01-31
+B|2021|Software, Reportable segment [member]|3460789000|771108000|2021-01-31
+B|2021|System Development Service, Reportable segment [member]|1861163000|161957000|2021-01-31
+B|2021|Overseas Operations, Reportable segment [member]|3068000|-12328000|2021-01-31
+B|2022|Software, Reportable segment [member]|3925031000|1165699000|2022-01-31
+B|2022|System Development Service, Reportable segment [member]|1992061000|126819000|2022-01-31
+B|2022|Overseas Operations, Reportable segment [member]|2998000|-45306000|2022-01-31
+B|2023|Software|4209972000|1229464000|2023-01-31
+B|2023|Overseas Operations|9822000|-82361000|2023-01-31
+B|2023|System Development Service|1787284000|94088000|2023-01-31
+B|2024|Software|4580329000|1224099000|2024-01-31
+B|2024|Overseas Operations, Reportable segment [member]|23317000|-31922000|2024-01-31
+B|2024|System Development Service, Reportable segment [member]|2012028000|103146000|2024-01-31
+B|2025|Software|5206883000|2011364000|2025-01-31
+B|2025|System Development Service|2020785000|65873000|2025-01-31
+B|2025|Overseas Operations|35802000|-127485000|2025-01-31
+B|2026|Software|6217645000|2516622000|2026-01-31
+B|2026|System Development Service|1935820000|73918000|2026-01-31
+B|2026|Overseas Operations|76764000|-91742000|2026-01-31

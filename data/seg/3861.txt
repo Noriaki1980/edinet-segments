@@ -1,0 +1,46 @@
+#|3861|王子ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Household and Industrial Materials|601987000000||2018-03-31
+B|2018|Functional Materials|203783000000||2018-03-31
+B|2018|Forest Resources and Environmental Marketing|245395000000||2018-03-31
+B|2018|Printing and Communications Media|263811000000||2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|170918000000||2018-03-31
+B|2019|Household and Industrial Materials|627788000000|22408000000|2019-03-31
+B|2019|Functional Materials|209242000000|18357000000|2019-03-31
+B|2019|Forest Resources and Environmental Marketing|270713000000|64644000000|2019-03-31
+B|2019|Printing and Communications Media|257557000000|-4819000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|185689000000|9846000000|2019-03-31
+B|2020|Household and Industrial Materials|631606000000|40937000000|2020-03-31
+B|2020|Functional Materials|200709000000|15354000000|2020-03-31
+B|2020|Forest Resources and Environmental Marketing|239667000000|28847000000|2020-03-31
+B|2020|Printing and Communications Media|251837000000|11326000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|183787000000|8976000000|2020-03-31
+B|2021|Household and Industrial Materials|595554000000|38090000000|2021-03-31
+B|2021|Functional Materials|170020000000|11480000000|2021-03-31
+B|2021|Forest Resources and Environmental Marketing|215049000000|16651000000|2021-03-31
+B|2021|Printing and Communications Media|210531000000|11156000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|167829000000|6752000000|2021-03-31
+B|2022|Household and Industrial Materials, Reportable segment [member]|642402000000|26127000000|2022-03-31
+B|2022|Functional Materials, Reportable segment [member]|171471000000|15264000000|2022-03-31
+B|2022|Forest Resources and Environmental Marketing, Reportable segment [member]|275113000000|55473000000|2022-03-31
+B|2022|Printing and Communications Media, Reportable segment [member]|200126000000|17797000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|181046000000|7009000000|2022-03-31
+B|2023|Household and Industrial Materials, Reportable segment [member]|715320000000|-1234000000|2023-03-31
+B|2023|Functional Materials, Reportable segment [member]|205685000000|15487000000|2023-03-31
+B|2023|Forest Resources and Environmental Marketing, Reportable segment [member]|368487000000|68530000000|2023-03-31
+B|2023|Printing and Communications Media, Reportable segment [member]|219876000000|-4779000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|197272000000|8448000000|2023-03-31
+B|2024|Household and Industrial Materials, Reportable segment [member]|733654000000|21240000000|2024-03-31
+B|2024|Functional Materials, Reportable segment [member]|213396000000|9072000000|2024-03-31
+B|2024|Forest Resources and Environmental Marketing, Reportable segment [member]|311094000000|19575000000|2024-03-31
+B|2024|Printing and Communications Media, Reportable segment [member]|235094000000|16785000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|203028000000|5790000000|2024-03-31
+B|2025|Household and Industrial Materials|761611000000|8467000000|2025-03-31
+B|2025|Functional Materials, Reportable segment [member]|221405000000|9645000000|2025-03-31
+B|2025|Forest Resources and Environmental Marketing|345452000000|30505000000|2025-03-31
+B|2025|Printing and Communications Media|228922000000|8606000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|291871000000|9170000000|2025-03-31
+B|2026|Household and Industrial Materials|874117000000|19694000000|2026-03-31
+B|2026|Functional Materials|220941000000|10756000000|2026-03-31
+B|2026|Forest Resources and Environmental Marketing|346317000000|6726000000|2026-03-31
+B|2026|Printing and Communications Media|213194000000|7511000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|207137000000|-11676000000|2026-03-31

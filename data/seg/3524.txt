@@ -1,0 +1,28 @@
+#|3524|日東製網株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-04-30 · 9 FYs
+B|2018|Fishery related, Reportable segments[member]|15596328000|825903000|2018-04-30
+B|2018|On-land related, Reportable segments[member]|3408254000|173110000|2018-04-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6463000|-1405000|2018-04-30
+B|2019|Fishery related, Reportable segments[member]|15399473000|755852000|2019-04-30
+B|2019|On-land related, Reportable segments[member]|3359079000|106688000|2019-04-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8763000|-648000|2019-04-30
+B|2020|Fishery related, Reportable segments[member]|14816625000|594443000|2020-04-30
+B|2020|On-land related, Reportable segments[member]|3527467000|155119000|2020-04-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3624000|-1028000|2020-04-30
+B|2021|Fishery related, Reportable segments[member]|14023418000|673340000|2021-04-30
+B|2021|On-land related, Reportable segments[member]|3643772000|100611000|2021-04-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13272000|-1337000|2021-04-30
+B|2022|Fishery related|14692738000|232140000|2022-04-30
+B|2022|On-land related|3638987000|138042000|2022-04-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|41754000|-151000|2022-04-30
+B|2023|Fishery related|15528667000|143136000|2023-04-30
+B|2023|On-land related|3767676000|133530000|2023-04-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4067000|-999000|2023-04-30
+B|2024|Fishery related|17018940000|329413000|2024-04-30
+B|2024|On-land related|3874190000|103377000|2024-04-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6517000|-1436000|2024-04-30
+B|2025|Fishery related, Reportable segments[member]|17446620000|383923000|2025-04-30
+B|2025|On-land related|4150378000|296868000|2025-04-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3059000|-725000|2025-04-30
+B|2026|Fishery related|17785814000|312000000|2026-04-30
+B|2026|On-land related|4315806000|242358000|2026-04-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2468000|-304000|2026-04-30

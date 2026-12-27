@@ -1,0 +1,39 @@
+#|3156|株式会社レスター|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Semiconductors and Electronic Parts|282352000000|3954000000|2018-03-31
+B|2018|Electronic Equipment|16386000000|401000000|2018-03-31
+B|2018|System Equipment|2710000000|201000000|2018-03-31
+B|2019|Semiconductors and Electronic Parts|185287000000|3955000000|2019-03-31
+B|2019|Electronic Equipment|17927000000|582000000|2019-03-31
+B|2019|System Equipment|2556000000|156000000|2019-03-31
+B|2020|Semiconductors and Electronic Parts|273530000000|4406000000|2020-03-31
+B|2020|Procurement|73376000000|386000000|2020-03-31
+B|2020|Electronic Equipment|21753000000|1060000000|2020-03-31
+B|2020|Environmental and energy|10883000000|580000000|2020-03-31
+B|2020|Adjustments|4000000|203000000|2020-03-31
+B|2021|Semiconductors and Electronic Parts, Reportable segment [member]|223896000000|6719000000|2021-03-31
+B|2021|Procurement,Reportable segment [member]|71101000000|-127000000|2021-03-31
+B|2021|Electronic Equipment, Reportable segment [member]|19444000000|818000000|2021-03-31
+B|2021|Environmental and energy,Reportable segment [member]|9370000000|-344000000|2021-03-31
+B|2021|Adjustments|2000000|-826000000|2021-03-31
+B|2022|Semiconductors and Electronic Parts, Reportable segment [member]|288078000000|7883000000|2022-03-31
+B|2022|Procurement,Reportable segment [member]|81527000000|798000000|2022-03-31
+B|2022|Electronic Equipment, Reportable segment [member]|20546000000|426000000|2022-03-31
+B|2022|Environmental and energy,Reportable segment [member]|9437000000|236000000|2022-03-31
+B|2023|Semiconductors and Electronic Parts|339544000000|12657000000|2023-03-31
+B|2023|Procurement|108632000000|2447000000|2023-03-31
+B|2023|Electronic Equipment, Reportable segment [member]|23835000000|579000000|2023-03-31
+B|2023|Environmental and energy|15117000000|397000000|2023-03-31
+B|2024|Semiconductors and Electronic Parts|347629000000|9374000000|2024-03-31
+B|2024|Procurement|124270000000|3080000000|2024-03-31
+B|2024|Electronic Equipment|23839000000|586000000|2024-03-31
+B|2024|Environmental and energy,Reportable segment [member]|16744000000|4757000000|2024-03-31
+B|2025|DeviceReportableSegmentMember|476296000000|10484000000|2025-03-31
+B|2025|EMSReportableSegmentMember|28789000000|721000000|2025-03-31
+B|2025|SystemSolutionReportableSegmentMember|22183000000|724000000|2025-03-31
+B|2025|EcoSolutionReportableSegmentMember, Reportable segment [member]|20652000000|3480000000|2025-03-31
+B|2025|ITandSIerBU, Reportable segment [member]|13079000000|468000000|2025-03-31
+B|2026|DeviceReportableSegmentMember, Reportable segment [member]|533805000000|14173000000|2026-03-31
+B|2026|EMSReportableSegmentMember|22057000000|495000000|2026-03-31
+B|2026|SystemSolutionReportableSegmentMember, Reportable segment [member]|31493000000|1222000000|2026-03-31
+B|2026|EcoSolutionReportableSegmentMember|17367000000|1942000000|2026-03-31
+B|2026|ITandSIerBU|26181000000|1245000000|2026-03-31

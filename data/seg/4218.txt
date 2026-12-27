@@ -1,0 +1,19 @@
+#|4218|ニチバン株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Medical business, Reportable segments [member]|20538000000|5935000000|2018-03-31
+B|2018|Tape business, Reportable segments [member]|25696000000|1820000000|2018-03-31
+B|2019|Medical business, Reportable segments [member]|21394000000|5675000000|2019-03-31
+B|2019|Tape business, Reportable segments [member]|26023000000|1395000000|2019-03-31
+B|2020|Medical business, Reportable segments [member]|19717000000|4957000000|2020-03-31
+B|2020|Tape business, Reportable segments [member]|24345000000|1664000000|2020-03-31
+B|2021|Medical business, Reportable segments [member]|17692000000|3629000000|2021-03-31
+B|2021|Tape business, Reportable segments [member]|23835000000|2266000000|2021-03-31
+B|2022|Medical business|18919000000|4327000000|2022-03-31
+B|2022|Tape business|24215000000|2066000000|2022-03-31
+B|2023|Medical business|20992000000|4794000000|2023-03-31
+B|2023|Tape business|24568000000|956000000|2023-03-31
+B|2024|Medical business|22693000000|6207000000|2024-03-31
+B|2024|Tape business|24166000000|179000000|2024-03-31
+B|2025|Medical business|24584000000|6616000000|2025-03-31
+B|2025|Tape business|24873000000|706000000|2025-03-31
+B|2026|Medical business, Reportable segments [member]|24936000000|6325000000|2026-03-31
+B|2026|Tape business|25534000000|828000000|2026-03-31

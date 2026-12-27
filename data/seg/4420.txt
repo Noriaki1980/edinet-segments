@@ -1,0 +1,19 @@
+#|4420|イーソル株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Embedded software business|6666471000|510574000|2017-12-31
+B|2017|Sensing solution business|969722000|3921000|2017-12-31
+B|2018|Embedded software business|7903025000|717322000|2018-12-31
+B|2018|Sensing solution business|818728000|-49224000|2018-12-31
+B|2019|Embedded software business|8922807000|737884000|2019-12-31
+B|2019|Sensing solution business|736714000|25205000|2019-12-31
+B|2020|Embedded software business|8346507000|638544000|2020-12-31
+B|2020|Sensing solution business|676792000|24554000|2020-12-31
+B|2021|Embedded software business|8240880000|40960000|2021-12-31
+B|2021|Sensing solution business|692546000|27272000|2021-12-31
+B|2022|Embedded software business|8429061000|-220439000|2022-12-31
+B|2022|Sensing solution business|556994000|-19722000|2022-12-31
+B|2023|Embedded software business|8981920000|-114736000|2023-12-31
+B|2023|Sensing solution business|638537000|24927000|2023-12-31
+B|2024|Embedded software business|11137078000|910393000|2024-12-31
+B|2024|Sensing solution business|602371000|34437000|2024-12-31
+B|2025|Embedded software business|11525964000|808640000|2025-12-31
+B|2025|Sensing solution business|603858000|6471000|2025-12-31

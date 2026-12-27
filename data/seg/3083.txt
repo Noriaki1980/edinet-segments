@@ -1,0 +1,7 @@
+#|3083|スターシーズ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 2 FYs
+B|2025|Apparel|4744523000|-282772000|2025-02-28
+B|2025|Building maintenance|363485000|830000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2170000|-92000|2025-02-28
+B|2026|Apparel|5246075000|-124765000|2026-02-28
+B|2026|Grid Battery Business|2234080000|477823000|2026-02-28
+B|2026|GPU Server Business|2902260000|61283000|2026-02-28

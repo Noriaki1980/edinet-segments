@@ -1,0 +1,25 @@
+#|3583|オーベクス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Technological products, Reportable segments[member]|3637020000|497604000|2018-03-31
+B|2018|Medical products, Reportable segments[member]|1365394000|60886000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3180000|13759000|2018-03-31
+B|2019|Technological products, Reportable segments[member]|3900326000|644253000|2019-03-31
+B|2019|Medical products, Reportable segments[member]|1390651000|57626000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3678000|10169000|2019-03-31
+B|2020|Technological products, Reportable segments[member]|3661020000|402382000|2020-03-31
+B|2020|Medical products, Reportable segments[member]|1476119000|88954000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3777000|9864000|2020-03-31
+B|2021|Technological products, Reportable segments[member]|3325799000|406532000|2021-03-31
+B|2021|Medical products, Reportable segments[member]|1421751000|141751000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3913000|-10294000|2021-03-31
+B|2022|Technological products|4072852000|886357000|2022-03-31
+B|2022|Medical products|1411516000|146710000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1818000|-19871000|2022-03-31
+B|2023|Technological products|3894027000|831772000|2023-03-31
+B|2023|Medical products|1420847000|102161000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|344000|-7844000|2023-03-31
+B|2024|Technological products|3796313000|741075000|2024-03-31
+B|2024|Medical products|1590697000|150196000|2024-03-31
+B|2025|Technological products|4334964000|1060879000|2025-03-31
+B|2025|Medical products|1701033000|123516000|2025-03-31
+B|2026|Technological products|4236171000|766526000|2026-03-31
+B|2026|Medical products|1779136000|161943000|2026-03-31
