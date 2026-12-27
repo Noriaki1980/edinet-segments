@@ -1,0 +1,37 @@
+#|6137|小池酸素工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Cutting and Welding Solution|17908000000|1159000000|2018-03-31
+B|2018|High-pressure gas|16065000000|781000000|2018-03-31
+B|2018|Welding Supplies|9242000000|306000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1177000000|106000000|2018-03-31
+B|2019|Cutting and Welding Solution|18505000000|955000000|2019-03-31
+B|2019|High-pressure gas|16710000000|695000000|2019-03-31
+B|2019|Welding Supplies|9890000000|300000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1109000000|163000000|2019-03-31
+B|2020|Cutting and Welding Solution|16799000000|788000000|2020-03-31
+B|2020|High-pressure gas|16386000000|529000000|2020-03-31
+B|2020|Welding Supplies|9315000000|316000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|827000000|66000000|2020-03-31
+B|2021|Cutting and Welding Solution|14047000000|437000000|2021-03-31
+B|2021|High-pressure gas|16224000000|932000000|2021-03-31
+B|2021|Welding Supplies|7797000000|391000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1177000000|204000000|2021-03-31
+B|2022|Cutting and Welding Solution|14731000000|882000000|2022-03-31
+B|2022|High-pressure gas|18830000000|1314000000|2022-03-31
+B|2022|Welding Supplies|7906000000|490000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|366000000|20000000|2022-03-31
+B|2023|Cutting and Welding Solution|19333000000|2382000000|2023-03-31
+B|2023|High-pressure gas|19264000000|1454000000|2023-03-31
+B|2023|Welding Supplies|8588000000|574000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|684000000|184000000|2023-03-31
+B|2024|Cutting and Welding Solution|22159000000|3383000000|2024-03-31
+B|2024|High-pressure gas|20103000000|1455000000|2024-03-31
+B|2024|Welding Supplies|8343000000|604000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|780000000|231000000|2024-03-31
+B|2025|Cutting and Welding Solution|25885000000|4931000000|2025-03-31
+B|2025|High-pressure gas|20400000000|1372000000|2025-03-31
+B|2025|Welding Supplies|8164000000|583000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|756000000|192000000|2025-03-31
+B|2026|Cutting and Welding Solution|25851000000|4833000000|2026-03-31
+B|2026|High-pressure gas|19772000000|1309000000|2026-03-31
+B|2026|Welding Supplies|8093000000|315000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1853000000|291000000|2026-03-31

@@ -1,0 +1,10 @@
+#|6085|アーキテクツ・スタジオ・ジャパン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 3 FYs
+B|2025|Lifestyle related business|565121000|67400000|2025-02-28
+B|2025|Housing related business|28294000|7571000|2025-02-28
+B|2025|Investment related business, Reportable segment [member]|304080000|74444000|2025-02-28
+B|2025|Lifestyle related business|565121000|67400000|2025-03-31
+B|2025|Housing related business|28294000|7571000|2025-03-31
+B|2025|Investment related business|304080000|74444000|2025-03-31
+B|2026|Lifestyle related business|435288000|150329000|2026-02-28
+B|2026|Housing related business|220511000|8756000|2026-02-28
+B|2026|Investment related business, Reportable segment [member]|3189000|439000|2026-02-28

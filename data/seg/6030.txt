@@ -1,0 +1,19 @@
+#|6030|株式会社アドベンチャー|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Online business, Reportable segment [member]|14885787000|429060000|2018-06-30
+B|2018|Investment business, Reportable segment [member]|207418000|107809000|2018-06-30
+B|2019|Consumer, Reportable segment [member]|50145925000|539435000|2019-06-30
+B|2019|Investment business, Reportable segment [member]|398972000|145416000|2019-06-30
+B|2020|Consumer, Reportable segment [member]|49451441000|294899000|2020-06-30
+B|2020|Investment business, Reportable segment [member]|175948000|166120000|2020-06-30
+B|2021|Consumer, Reportable segment [member]|36318814000|1062678000|2021-06-30
+B|2021|Investment business, Reportable segment [member]|-79360000|-79360000|2021-06-30
+B|2022|Consumer|11879411000|2135837000|2022-06-30
+B|2022|Investment business|-92477000|-92477000|2022-06-30
+B|2023|Consumer|19936223000|2808774000|2023-06-30
+B|2023|Investment business|91513000|91513000|2023-06-30
+B|2024|Travel business, Reportable segment [member]|22428260000|1583930000|2024-06-30
+B|2024|Investment business|-36535000|-36535000|2024-06-30
+B|2025|Travel business|25082455000|-1127760000|2025-06-30
+B|2025|Investment business|287969000|-28161000|2025-06-30
+B|2026|Travel business|25550573000|1172291000|2026-06-30
+B|2026|Investment business|83619000|-71994000|2026-06-30

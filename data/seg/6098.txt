@@ -1,0 +1,31 @@
+#|6098|株式会社リクルートホールディングス|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|HR Technology, Reportable segment [member]|213260000000|30621000000|2018-03-31
+B|2018|Media and Solutions, Reportable segment [member]|674539000000|156154000000|2018-03-31
+B|2018|Staffing, Reportable segments[member]|1285585000000|72724000000|2018-03-31
+B|2019|HR Technology, Reportable segment [member]|320771000000|47449000000|2019-03-31
+B|2019|Media and Solutions, Reportable segment [member]|714957000000|172431000000|2019-03-31
+B|2019|Staffing, Reportable segments[member]|1275027000000|82952000000|2019-03-31
+B|2020|HR Technology, Reportable segment [member]|417737000000|71263000000|2020-03-31
+B|2020|Media and Solutions, Reportable segment [member]|749364000000|182910000000|2020-03-31
+B|2020|Staffing, Reportable segments[member]|1232363000000|81288000000|2020-03-31
+B|2021|HR Technology, Reportable segment [member]|417831000000|66786000000|2021-03-31
+B|2021|Media and Solutions, Reportable segment [member]|666663000000|106778000000|2021-03-31
+B|2021|Staffing, Reportable segments[member]|1184852000000|76211000000|2021-03-31
+B|2022|HR Technology, Reportable segment [member]|855688000000|293129000000|2022-03-31
+B|2022|Media and Solutions, Reportable segment [member]|654163000000|102454000000|2022-03-31
+B|2022|Staffing, Reportable segments[member]|1361853000000|93170000000|2022-03-31
+B|2023|HR Technology, Reportable segment [member]|1112237000000|342309000000|2023-03-31
+B|2023|Matching and Solutions, Reportable segment [member]|753012000000|109809000000|2023-03-31
+B|2023|Staffing, Reportable segments[member]|1562492000000|102258000000|2023-03-31
+B|2023|Reconciling items|1776000000|-9334000000|2023-03-31
+B|2024|HR Technology|1009421000000|344390000000|2024-03-31
+B|2024|Matching and Solutions|797032000000|163665000000|2024-03-31
+B|2024|Staffing|1607694000000|97947000000|2024-03-31
+B|2024|Reconciling items|2343000000|-7606000000|2024-03-31
+B|2025|HR Technology|1124281000000|404113000000|2025-03-31
+B|2025|Matching and Solutions|783282000000|185957000000|2025-03-31
+B|2025|Staffing, Reportable segments[member]|1641385000000|97460000000|2025-03-31
+B|2025|Reconciling items|8528000000|-8642000000|2025-03-31
+B|2026|HR Technology|1454440000000|549995000000|2026-03-31
+B|2026|Staffing|1679327000000|99744000000|2026-03-31
+B|2026|Marketing Matching Technologies|563584000000|154976000000|2026-03-31

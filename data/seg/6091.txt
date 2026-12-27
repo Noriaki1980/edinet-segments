@@ -1,0 +1,38 @@
+#|6091|株式会社ウエスコホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-07-31 · 9 FYs
+B|2018|civil engineering consultants|10459534000|780681000|2018-07-31
+B|2018|Copy and PostPress|311938000|32405000|2018-07-31
+B|2018|real estate|37089000|4995000|2018-07-31
+B|2018|sports facility operation|599255000|29437000|2018-07-31
+B|2018|designated administrator|656657000|20436000|2018-07-31
+B|2019|civil engineering consultants|11244595000|808220000|2019-07-31
+B|2019|sports facility operation|616844000|16689000|2019-07-31
+B|2019|Aquarium management administrator|941577000|26626000|2019-07-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|367329000|42140000|2019-07-31
+B|2020|civil engineering consultants|11845617000|951509000|2020-07-31
+B|2020|sports facility operation|590070000|-3707000|2020-07-31
+B|2020|Aquarium management administrator|970738000|30185000|2020-07-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|338851000|30569000|2020-07-31
+B|2021|civil engineering consultants|12517812000|1003696000|2021-07-31
+B|2021|sports facility operation|599539000|-31684000|2021-07-31
+B|2021|Aquarium management administrator|325189000|13657000|2021-07-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|331901000|29141000|2021-07-31
+B|2022|civil engineering consultants|12899343000|1017227000|2022-07-31
+B|2022|sports facility operation|608441000|-26341000|2022-07-31
+B|2022|Aquarium management administrator|1857115000|93178000|2022-07-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|307665000|10040000|2022-07-31
+B|2023|civil engineering consultants|12804074000|996130000|2023-07-31
+B|2023|sports facility operation|701968000|-9091000|2023-07-31
+B|2023|Aquarium management administrator|1759750000|76448000|2023-07-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|327676000|40360000|2023-07-31
+B|2024|Civil engineering consultants|13210093000|1084819000|2024-07-31
+B|2024|Sports facility operation|769080000|6160000|2024-07-31
+B|2024|Aquarium management administrator|1434945000|75293000|2024-07-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|311200000|40947000|2024-07-31
+B|2025|Civil engineering consultants|13835917000|1092897000|2025-07-31
+B|2025|Sports facility operation|759042000|7659000|2025-07-31
+B|2025|Aquarium management administrator|1250125000|86265000|2025-07-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|269724000|26533000|2025-07-31
+B|2026|Civil engineering consultants|14207671000|1113887000|2026-07-31
+B|2026|Sports facility operation|774320000|20046000|2026-07-31
+B|2026|Aquarium management administrator|1759566000|97262000|2026-07-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|259913000|12993000|2026-07-31

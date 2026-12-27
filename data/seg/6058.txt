@@ -1,0 +1,56 @@
+#|6058|株式会社ベクトル|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Public relations business|19320148000|2457332000|2020-02-28
+B|2020|Press release distribution business|2713698000|560378000|2020-02-28
+B|2020|Video release distribution business|1572728000|326177000|2020-02-28
+B|2020|Direct marketing business|8508840000|557474000|2020-02-28
+B|2020|Media business|682169000|-223656000|2020-02-28
+B|2020|Human Resource business|3683843000|-686527000|2020-02-28
+B|2020|Fund business|340095000|-96871000|2020-02-28
+B|2020|Public relations business|17647661000|1855019000|2020-02-29
+B|2020|Press release distribution business|2713698000|560378000|2020-02-29
+B|2020|Video release distribution business|1572728000|326177000|2020-02-29
+B|2020|Direct marketing business|8508840000|557474000|2020-02-29
+B|2020|Media business|682169000|-223656000|2020-02-29
+B|2020|Human Resource business|4402637000|-253350000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2012582000|505241000|2020-02-29
+B|2021|Public relations business|17483548000|1159671000|2021-02-28
+B|2021|Press release distribution business|3615109000|1301329000|2021-02-28
+B|2021|Video release distribution business|1093668000|-157757000|2021-02-28
+B|2021|Direct marketing business|11325508000|716955000|2021-02-28
+B|2021|Media business|599337000|103340000|2021-02-28
+B|2021|Human Resource business|2678495000|-905334000|2021-02-28
+B|2021|Fund business|477873000|102477000|2021-02-28
+B|2022|Public relations business|25763000000|2125000000|2022-02-28
+B|2022|Press release distribution business|4695000000|1834000000|2022-02-28
+B|2022|Video release distribution business|1054000000|-72000000|2022-02-28
+B|2022|Direct marketing business|12201000000|774000000|2022-02-28
+B|2022|Media business|660000000|-22000000|2022-02-28
+B|2022|Human Resource business|2513000000|236000000|2022-02-28
+B|2022|Fund business|462000000|376000000|2022-02-28
+B|2023|Public relations and Advertising business|29290000000|2984000000|2023-02-28
+B|2023|Press release distribution business|5569000000|1190000000|2023-02-28
+B|2023|Video release distribution business|1089000000|-34000000|2023-02-28
+B|2023|Direct marketing business|14550000000|984000000|2023-02-28
+B|2023|Media CMS business|754000000|3000000|2023-02-28
+B|2023|Human Resource business|2371000000|352000000|2023-02-28
+B|2023|Investment business|1599000000|775000000|2023-02-28
+B|2024|Public relations and Advertising business|34457000000|2612000000|2024-02-28
+B|2024|Press release distribution business|6707000000|1746000000|2024-02-28
+B|2024|Direct marketing business|12808000000|1157000000|2024-02-28
+B|2024|Human Resource business|2778000000|97000000|2024-02-28
+B|2024|Investment business|2459000000|1326000000|2024-02-28
+B|2024|Public relations and Advertising business|34396000000|2763000000|2024-02-29
+B|2024|Press release distribution business|6707000000|1746000000|2024-02-29
+B|2024|Direct marketing business|12870000000|1006000000|2024-02-29
+B|2024|Human Resource business|2778000000|97000000|2024-02-29
+B|2024|Investment business|2459000000|1326000000|2024-02-29
+B|2025|Public relations and Advertising business|32366000000|3636000000|2025-02-28
+B|2025|Press release distribution business|7879000000|1877000000|2025-02-28
+B|2025|Direct marketing business|13518000000|747000000|2025-02-28
+B|2025|Human Resource business|2949000000|74000000|2025-02-28
+B|2025|Investment business|2540000000|1694000000|2025-02-28
+B|2026|Public relations and Advertising business|34750000000|4898000000|2026-02-28
+B|2026|Press release distribution business|9425000000|3622000000|2026-02-28
+B|2026|Direct marketing business|16348000000|1137000000|2026-02-28
+B|2026|Human Resource business|2980000000|-23000000|2026-02-28
+B|2026|Investment business|288000000|-518000000|2026-02-28

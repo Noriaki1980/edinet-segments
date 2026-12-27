@@ -1,0 +1,19 @@
+#|6038|株式会社イード|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Content marketing platform business, Reportable segments[member]|3890996000|212213000|2018-06-30
+B|2018|Content marketing solution business, Reportable segments[member]|824519000|44670000|2018-06-30
+B|2019|Content marketing platform business, Reportable segments[member]|4397557000|303597000|2019-06-30
+B|2019|Content marketing solution business, Reportable segments[member]|795032000|6981000|2019-06-30
+B|2020|Content marketing platform business, Reportable segments[member]|4433416000|265336000|2020-06-30
+B|2020|Content marketing solution business, Reportable segments[member]|833383000|49972000|2020-06-30
+B|2021|Content marketing platform business, Reportable segments[member]|4676667000|379766000|2021-06-30
+B|2021|Content marketing solution business, Reportable segments[member]|730487000|74697000|2021-06-30
+B|2022|Creator platform business, Reportable segments|4799551000|482720000|2022-06-30
+B|2022|Creator solution business, Reportable segments|774643000|155321000|2022-06-30
+B|2023|Creator platform business, Reportable segments|5431575000|440263000|2023-06-30
+B|2023|Creator solution business, Reportable segments|640615000|128648000|2023-06-30
+B|2024|Creator platform business, Reportable segments, Reportable segment [member]|5501024000|431456000|2024-06-30
+B|2024|Creator solution business, Reportable segments|624080000|92333000|2024-06-30
+B|2025|Creator platform business, Reportable segments|5569372000|439610000|2025-06-30
+B|2025|Creator solution business, Reportable segments|515377000|20287000|2025-06-30
+B|2026|Creator platform business, Reportable segments|5491292000|275491000|2026-06-30
+B|2026|Creator solution business, Reportable segments|461520000|-49175000|2026-06-30

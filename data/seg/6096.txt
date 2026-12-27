@@ -1,0 +1,9 @@
+#|6096|株式会社レアジョブ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Reskilling Business|5316314000|668653000|2023-03-31
+B|2023|Support for Children and Childcare Business|471008000|-98053000|2023-03-31
+B|2024|Reskilling Business|5150409000|788238000|2024-03-31
+B|2024|Support for Children and Childcare Business|5025010000|271631000|2024-03-31
+B|2025|Reskilling Business|4666974000|364898000|2025-03-31
+B|2025|Support for Children and Childcare Business, Reportable segment [member]|5048767000|335943000|2025-03-31
+B|2026|Reskilling Business|3885712000|207451000|2026-03-31
+B|2026|Support for Children and Childcare Business|5714867000|440748000|2026-03-31

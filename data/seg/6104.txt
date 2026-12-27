@@ -1,0 +1,34 @@
+#|6104|芝浦機械株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Molding machinery|80265000000|4659000000|2018-03-31
+B|2018|Machine tools|23700000000|-1130000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12896000000|1005000000|2018-03-31
+B|2019|Molding machinery|79210000000|3510000000|2019-03-31
+B|2019|Machine tools|27362000000|-129000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10832000000|436000000|2019-03-31
+B|2020|Molding machinery|77206000000|3747000000|2020-03-31
+B|2020|Machine tools|29684000000|300000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9869000000|-568000000|2020-03-31
+B|2021|Molding machinery|64308000000|1157000000|2021-03-31
+B|2021|Machine tools|20866000000|-828000000|2021-03-31
+B|2021|Control systems|5838000000|-39000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1620000000|35000000|2021-03-31
+B|2022|Molding machinery, Reportable segment [member]|75554000000|3683000000|2022-03-31
+B|2022|Machine tools, Reportable segment [member]|23572000000|7000000|2022-03-31
+B|2022|Control systems, Reportable segment [member]|7669000000|425000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|981000000|78000000|2022-03-31
+B|2023|Molding machinery, Reportable segment [member]|85957000000|4612000000|2023-03-31
+B|2023|Machine tools|27324000000|535000000|2023-03-31
+B|2023|Control systems|8665000000|486000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1250000000|141000000|2023-03-31
+B|2024|Molding machinery|123521000000|12956000000|2024-03-31
+B|2024|Machine tools|25980000000|508000000|2024-03-31
+B|2024|Control systems|9919000000|333000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1231000000|-223000000|2024-03-31
+B|2025|Molding machinery|137113000000|14148000000|2025-03-31
+B|2025|Machine tools, Reportable segment [member]|21308000000|585000000|2025-03-31
+B|2025|Control systems|8112000000|108000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1655000000|-725000000|2025-03-31
+B|2026|Molding machinery, Reportable segment [member]|98854000000|2739000000|2026-03-31
+B|2026|Machine tools|25278000000|2066000000|2026-03-31
+B|2026|Control systems|6501000000|-488000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2182000000|24000000|2026-03-31

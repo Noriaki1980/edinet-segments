@@ -1,0 +1,37 @@
+#|6144|西部電機株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Distribution equipment business, Reportable segments [member]|7816399000|669514000|2018-03-31
+B|2018|Industrial machine business, Reportable segments [member]|5625701000|372866000|2018-03-31
+B|2018|Precision machine business, Reportable segments [member]|8871751000|866360000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|600851000|40095000|2018-03-31
+B|2019|Distribution equipment business, Reportable segments [member]|14462570000|1638165000|2019-03-31
+B|2019|Industrial machine business, Reportable segments [member]|5658953000|502122000|2019-03-31
+B|2019|Precision machine business, Reportable segments [member]|8698520000|747558000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|479717000|14162000|2019-03-31
+B|2020|Distribution equipment business, Reportable segments [member]|10827262000|939648000|2020-03-31
+B|2020|Industrial machine business, Reportable segments [member]|5981236000|731397000|2020-03-31
+B|2020|Precision machine business, Reportable segments [member]|6388807000|359608000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|547480000|20630000|2020-03-31
+B|2021|Distribution equipment business, Reportable segments [member]|9293062000|826917000|2021-03-31
+B|2021|Industrial machine business, Reportable segments [member]|6413282000|816492000|2021-03-31
+B|2021|Precision machine business, Reportable segments [member]|8439852000|498456000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|502034000|31666000|2021-03-31
+B|2022|Distribution equipment business|8739590000|895998000|2022-03-31
+B|2022|Industrial machine business|6224167000|708063000|2022-03-31
+B|2022|Precision machine business|10898914000|935705000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|461259000|31887000|2022-03-31
+B|2023|Distribution equipment business|9351000000|761000000|2023-03-31
+B|2023|Industrial machine business|6044000000|712000000|2023-03-31
+B|2023|Precision machine business|12472000000|852000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|609000000|60000000|2023-03-31
+B|2024|Distribution equipment business|11333000000|1105000000|2024-03-31
+B|2024|Industrial machine business, Reportable segments [member]|6579000000|852000000|2024-03-31
+B|2024|Precision machine business|13567000000|908000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|464000000|51000000|2024-03-31
+B|2025|Distribution equipment business|11220000000|1035000000|2025-03-31
+B|2025|Industrial machine business|6647000000|965000000|2025-03-31
+B|2025|Precision machine business|15066000000|1121000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|418000000|29000000|2025-03-31
+B|2026|Distribution equipment business|13195000000|1142000000|2026-03-31
+B|2026|Industrial machine business|6993000000|1011000000|2026-03-31
+B|2026|Precision machine business|18300000000|2019000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|776000000|56000000|2026-03-31

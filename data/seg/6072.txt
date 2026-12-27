@@ -1,0 +1,15 @@
+#|6072|地盤ネットホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Ground business|1662845000|116288000|2022-03-31
+B|2022|Bim solution business|198858000|49116000|2022-03-31
+B|2022|Jibangoo business|355276000|-48433000|2022-03-31
+B|2023|Ground business|1701942000|225885000|2023-03-31
+B|2023|Bim solution business|271771000|68004000|2023-03-31
+B|2023|Jibangoo business|334650000|-36762000|2023-03-31
+B|2024|Ground business|1557508000|219843000|2024-03-31
+B|2024|Bim solution business|254955000|-80787000|2024-03-31
+B|2024|Jibangoo business|64889000|10680000|2024-03-31
+B|2025|Ground business|1580018000|339693000|2025-03-31
+B|2025|Bim solution business|296313000|-34958000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1627000|-24000|2025-03-31
+B|2026|Ground business|2924127000|359827000|2026-03-31
+B|2026|Bim solution business|269446000|-4047000|2026-03-31

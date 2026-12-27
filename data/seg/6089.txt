@@ -1,0 +1,42 @@
+#|6089|株式会社ウィルグループ|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Sales Outsourcing Business, Reportable segments [member]|21654000000|1749000000|2018-03-31
+B|2018|Call Center Outsourcing Business, Reportable segments [member]|13178000000|704000000|2018-03-31
+B|2018|Factory Outsourcing Business, Reportable segments [member]|16994000000|891000000|2018-03-31
+B|2018|Care support business, Reportable segment [member]|7140000000|-16000000|2018-03-31
+B|2018|Overseas human resource business, Reportable segment [member]|13170000000|352000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7059000000|246000000|2018-03-31
+B|2019|Sales Outsourcing Business|22207000000|1537000000|2019-03-31
+B|2019|Call Center Outsourcing Business|15724000000|833000000|2019-03-31
+B|2019|Factory Outsourcing Business|20885000000|1038000000|2019-03-31
+B|2019|Care support business|9310000000|182000000|2019-03-31
+B|2019|Overseas human resource business|26275000000|428000000|2019-03-31
+B|2019|HR support business for startups|1049000000|269000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8151000000|143000000|2019-03-31
+B|2019|Ifrs adjustment|-302000000|431000000|2019-03-31
+B|2020|Sales Outsourcing Business|23149000000|1790000000|2020-03-31
+B|2020|Call Center Outsourcing Business|16459000000|994000000|2020-03-31
+B|2020|Factory Outsourcing Business|23745000000|1349000000|2020-03-31
+B|2020|Care support business|11142000000|349000000|2020-03-31
+B|2020|Overseas human resource business|36131000000|964000000|2020-03-31
+B|2020|HR support business for startups|1262000000|308000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10172000000|-87000000|2020-03-31
+B|2020|Ifrs adjustment|-146000000|334000000|2020-03-31
+B|2021|Domestic WORK Business|80050000000|4253000000|2021-03-31
+B|2021|Overseas WORK Business|36920000000|1106000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2121000000|-166000000|2021-03-31
+B|2021|Ifrs adjustment|-843000000|908000000|2021-03-31
+B|2022|Domestic WORK Business|80726000000|4448000000|2022-03-31
+B|2022|Overseas WORK Business|48746000000|3348000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1607000000|-342000000|2022-03-31
+B|2023|Domestic Working Business|84135000000|4451000000|2023-03-31
+B|2023|Overseas Working Business|57537000000|3406000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2258000000|-296000000|2023-03-31
+B|2024|Domestic Working Business|82528000000|5038000000|2024-03-31
+B|2024|Overseas Working Business|55432000000|1946000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|266000000|-225000000|2024-03-31
+B|2025|Domestic Working Business|83099000000|3251000000|2025-03-31
+B|2025|Overseas Working Business|56448000000|1432000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|157000000|-223000000|2025-03-31
+B|2026|Domestic Working Business|88262000000|3579000000|2026-03-31
+B|2026|Overseas Working Business|58501000000|2427000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|92000000|-306000000|2026-03-31

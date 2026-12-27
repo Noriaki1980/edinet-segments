@@ -1,0 +1,28 @@
+#|6092|株式会社エンバイオ・ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Soil and groundwater remediation|5816565000|143109000|2018-03-31
+B|2018|Development and management of Brownfield|1932206000|434125000|2018-03-31
+B|2018|Natural energy|639275000|136397000|2018-03-31
+B|2019|Soil and groundwater remediation|6164154000|133511000|2019-03-31
+B|2019|Development and management of Brownfield|1457105000|231500000|2019-03-31
+B|2019|Natural energy|941793000|130264000|2019-03-31
+B|2020|Soil and groundwater remediation|4627613000|240706000|2020-03-31
+B|2020|Development and management of Brownfield|1522759000|218663000|2020-03-31
+B|2020|Natural energy|1258125000|177716000|2020-03-31
+B|2021|Soil and groundwater remediation|3272431000|57479000|2021-03-31
+B|2021|Development and management of Brownfield|2309308000|368162000|2021-03-31
+B|2021|Natural energy|1258870000|250071000|2021-03-31
+B|2022|Soil and groundwater remediation|4600497000|607619000|2022-03-31
+B|2022|Development and management of Brownfield|3082672000|422533000|2022-03-31
+B|2022|Natural energy|1304695000|236189000|2022-03-31
+B|2023|Soil and groundwater remediation|4178685000|337740000|2023-03-31
+B|2023|Development and management of Brownfield|2536020000|845573000|2023-03-31
+B|2023|Natural energy|1405603000|264681000|2023-03-31
+B|2024|Soil and groundwater remediation|4723964000|418705000|2024-03-31
+B|2024|Development and management of Brownfield|3273843000|394199000|2024-03-31
+B|2024|Natural energy|1577727000|300411000|2024-03-31
+B|2025|Soil and groundwater remediation|5993261000|448536000|2025-03-31
+B|2025|Development and management of Brownfield|2401571000|368179000|2025-03-31
+B|2025|Natural energy|2273246000|90017000|2025-03-31
+B|2026|Soil and groundwater remediation|6913000000|721000000|2026-03-31
+B|2026|Development and management of Brownfield|3248000000|873000000|2026-03-31
+B|2026|Natural energy|2468000000|29000000|2026-03-31

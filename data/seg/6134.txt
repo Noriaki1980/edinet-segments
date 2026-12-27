@@ -1,0 +1,28 @@
+#|6134|株式会社ＦＵＪＩ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Robotic Solutions|104002000000|25184000000|2018-03-31
+B|2018|Machine Tools|13798000000|1017000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2231000000|-236000000|2018-03-31
+B|2019|Robotic Solutions|111536000000|25017000000|2019-03-31
+B|2019|Machine Tools|15660000000|1661000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1907000000|-88000000|2019-03-31
+B|2020|Robotic Solutions|127763000000|23353000000|2020-03-31
+B|2020|Machine Tools|10839000000|-636000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2364000000|0|2020-03-31
+B|2021|Robotic Solutions|125569000000|26307000000|2021-03-31
+B|2021|Machine Tools|7866000000|-1324000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2725000000|-3000000|2021-03-31
+B|2022|Robotic Solutions|136863000000|32617000000|2022-03-31
+B|2022|Machine Tools|8106000000|-852000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3159000000|68000000|2022-03-31
+B|2023|Robotic Solutions|139879000000|31399000000|2023-03-31
+B|2023|Machine Tools|10261000000|-644000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3185000000|-38000000|2023-03-31
+B|2024|Robotic Solutions|114596000000|18321000000|2024-03-31
+B|2024|Machine Tools|10455000000|-786000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2007000000|-102000000|2024-03-31
+B|2025|Robotic Solutions|114157000000|16349000000|2025-03-31
+B|2025|Machine Tools|11093000000|740000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2136000000|-109000000|2025-03-31
+B|2026|Robotic Solutions|168737000000|33623000000|2026-03-31
+B|2026|Machine Tools|9705000000|-107000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2199000000|85000000|2026-03-31

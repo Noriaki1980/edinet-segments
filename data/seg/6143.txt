@@ -1,0 +1,37 @@
+#|6143|株式会社ソディック|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Machine Tool Operations|47559000000|7478000000|2017-12-31
+B|2017|Industrial Machinery Operations|9981000000|976000000|2017-12-31
+B|2017|Food Processing Machinery Operations|3467000000|178000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4596000000|847000000|2017-12-31
+B|2018|Machine Tool Operations|58607000000|9988000000|2018-12-31
+B|2018|Industrial Machinery Operations|11155000000|802000000|2018-12-31
+B|2018|Food Processing Machinery Operations|6560000000|674000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6392000000|1030000000|2018-12-31
+B|2019|Machine Tool Operations|45797000000|4621000000|2019-12-31
+B|2019|Industrial Machinery Operations|9773000000|165000000|2019-12-31
+B|2019|Food Processing Machinery Operations|6283000000|625000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5737000000|311000000|2019-12-31
+B|2020|Machine Tool Operations|38024000000|2896000000|2020-12-31
+B|2020|Industrial Machinery Operations|10931000000|596000000|2020-12-31
+B|2020|Food Processing Machinery Operations|3585000000|65000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5488000000|319000000|2020-12-31
+B|2021|Machine Tool Operations|51485000000|7176000000|2021-12-31
+B|2021|Industrial Machinery Operations|10367000000|503000000|2021-12-31
+B|2021|Food Processing Machinery Operations|6884000000|830000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6437000000|811000000|2021-12-31
+B|2022|Machine Tool Operations|56492000000|7046000000|2022-12-31
+B|2022|Industrial Machinery Operations|10656000000|820000000|2022-12-31
+B|2022|Food Processing Machinery Operations|6813000000|447000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6533000000|313000000|2022-12-31
+B|2023|Machine Tool Operations|46706000000|798000000|2023-12-31
+B|2023|Industrial Machinery Operations|8630000000|-478000000|2023-12-31
+B|2023|Food Processing Machinery Operations|6902000000|876000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4934000000|-954000000|2023-12-31
+B|2024|Machine Tool Operations|51355000000|3447000000|2024-12-31
+B|2024|Industrial Machinery Operations|9560000000|823000000|2024-12-31
+B|2024|Food Processing Machinery Operations|7695000000|969000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5057000000|-323000000|2024-12-31
+B|2025|Machine Tool Operations|58332000000|5465000000|2025-12-31
+B|2025|Industrial Machinery Operations|9730000000|518000000|2025-12-31
+B|2025|Food Processing Machinery Operations|6952000000|981000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5557000000|428000000|2025-12-31

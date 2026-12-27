@@ -1,0 +1,34 @@
+#|6070|キャリアリンク株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2020|Clerical human resources services, Reportable segment [member]|15686586000|637094000|2020-02-28
+B|2020|Manufacturing human resources services, Reportable segment [member]|3194796000|28398000|2020-02-28
+B|2020|Sales human resources services, Reportable segment [member]|1947790000|25482000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|274207000|1254000|2020-02-28
+B|2020|Clerical human resources services, Reportable segment [member]|15686586000|637094000|2020-02-29
+B|2020|Manufacturing human resources services, Reportable segment [member]|3194796000|28398000|2020-02-29
+B|2020|Sales human resources services, Reportable segment [member]|1947790000|25482000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|274207000|1254000|2020-02-29
+B|2021|Clerical human resources services, Reportable segment [member]|25517133000|2628977000|2021-02-28
+B|2021|Sales human resources services, Reportable segment [member]|1251708000|5006000|2021-02-28
+B|2021|Manufacturing human resources services, Reportable segment [member]|3225199000|74077000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|282423000|21548000|2021-02-28
+B|2021|Clerical human resources services, Reportable segment [member]|25517133000|2628977000|2021-03-31
+B|2021|Manufacturing human resources services, Reportable segment [member]|3225199000|74077000|2021-03-31
+B|2021|Sales human resources services, Reportable segment [member]|1251708000|5006000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|282423000|21548000|2021-03-31
+B|2022|Clerical human resources services, Reportable segment [member]|37124209000|4252278000|2022-03-31
+B|2022|Sales human resources services, Reportable segment [member]|1065017000|-8974000|2022-03-31
+B|2022|Manufacturing human resources services, Reportable segment [member]|4590593000|156751000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|320737000|23789000|2022-03-31
+B|2023|Clerical human resources services|45666610000|7381712000|2023-03-31
+B|2023|Manufacturing human resources services|5483175000|202216000|2023-03-31
+B|2023|Sales human resources services, Reportable segment [member]|1092971000|-2196000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|294102000|27673000|2023-03-31
+B|2024|Clerical human resources services|36682526000|2980637000|2024-03-31
+B|2024|Manufacturing human resources services|6818635000|254769000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|290048000|44055000|2024-03-31
+B|2025|Clerical human resources services|32582168000|2398857000|2025-03-31
+B|2025|Manufacturing human resources services, Reportable segment [member]|7531643000|256313000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|283861000|38279000|2025-03-31
+B|2026|Clerical human resources services|35534175000|3517259000|2026-03-31
+B|2026|Manufacturing human resources services|8855388000|353833000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|252923000|24084000|2026-03-31

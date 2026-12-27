@@ -1,0 +1,19 @@
+#|6063|日本エマージェンシーアシスタンス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Medical assistance department|2100682000|359966000|2017-12-31
+B|2017|Life assitance department|466340000|95250000|2017-12-31
+B|2018|Medical assistance department|2369595000|462081000|2018-12-31
+B|2018|Life assitance department|499690000|113148000|2018-12-31
+B|2019|Medical assistance department|2394160000|364538000|2019-12-31
+B|2019|Life assitance department|564737000|137993000|2019-12-31
+B|2020|Medical assistance department|1674085000|62738000|2020-12-31
+B|2020|Life assitance department|577194000|274500000|2020-12-31
+B|2021|Medical assistance department|3842122000|242813000|2021-12-31
+B|2021|Life assitance department|516412000|319025000|2021-12-31
+B|2022|Medical assistance department|5821326000|946489000|2022-12-31
+B|2022|Life assitance department|419892000|160211000|2022-12-31
+B|2023|Medical assistance department|3184587000|564978000|2023-12-31
+B|2023|Life assitance department|414337000|78722000|2023-12-31
+B|2024|Medical assistance department|2459049000|438688000|2024-12-31
+B|2024|Life assitance department|449667000|100935000|2024-12-31
+B|2025|Medical assistance department|3230344000|516480000|2025-12-31
+B|2025|Life assitance department|484330000|114396000|2025-12-31

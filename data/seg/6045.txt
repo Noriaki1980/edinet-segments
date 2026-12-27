@@ -1,0 +1,33 @@
+#|6045|株式会社レントラックス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Affiliate Service Provider Business|7684034000|967821000|2018-03-31
+B|2018|Pay Per Click Advertising Agency|593176000|86456000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56749000|55415000|2018-03-31
+B|2019|Affiliate Service Provider Business|9151832000|1173744000|2019-03-31
+B|2019|Pay Per Click Advertising Agency|1173263000|102670000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|84216000|74320000|2019-03-31
+B|2020|Affiliate Service Provider Business|8917253000|1017013000|2020-03-31
+B|2020|Pay Per Click Advertising Agency|424667000|45709000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|158316000|134150000|2020-03-31
+B|2021|Affiliate Service Provider Business|11614394000|1178304000|2021-03-31
+B|2021|Pay Per Click Advertising Agency|262454000|32031000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|473255000|243584000|2021-03-31
+B|2022|Affiliate Service Provider Business|1544582000|1544582000|2022-03-31
+B|2022|Pay Per Click Advertising Agency|59365000|59365000|2022-03-31
+B|2022|Used Construction Machinery Marketplace Related Business|484819000|95134000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|366820000|209126000|2022-03-31
+B|2023|Affiliate Service Provider Business|1858769000|1858769000|2023-03-31
+B|2023|Pay Per Click Advertising Agency|68586000|68586000|2023-03-31
+B|2023|Used Construction Machinery Marketplace Related Business|919360000|136638000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|450140000|304690000|2023-03-31
+B|2024|Affiliate Service Provider Business|1741834000|1741834000|2024-03-31
+B|2024|Pay Per Click Advertising Agency|56881000|56881000|2024-03-31
+B|2024|Used Construction Machinery Marketplace Related Business|976016000|156071000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|520460000|339143000|2024-03-31
+B|2025|Affiliate Service Provider Business|2196396000|2196396000|2025-03-31
+B|2025|Pay Per Click Advertising Agency|54218000|54218000|2025-03-31
+B|2025|Used Construction Machinery Marketplace Related Business|1198376000|168871000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|413708000|256647000|2025-03-31
+B|2026|Affiliate Service Provider Business|2253028000|2231631000|2026-03-31
+B|2026|Performance Marketing Agency|171341000|72057000|2026-03-31
+B|2026|Used Construction Machinery Marketplace Related Business|1722132000|260722000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|293560000|166389000|2026-03-31

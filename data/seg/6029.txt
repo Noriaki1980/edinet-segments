@@ -1,0 +1,11 @@
+#|6029|アトラグループ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 5 FYs
+B|2021|Acupuncture, moxibustion and Judo therapy clinic support business, Reportable segment [member]|2832794000|-255564000|2021-12-31
+B|2021|Toy sales business, Reportable segment [member]|325446000|32542000|2021-12-31
+B|2022|Acupuncture, moxibustion and Judo therapy clinic support business, Reportable segment [member]|2758437000|-79134000|2022-12-31
+B|2022|Toy sales business, Reportable segment [member]|1913060000|79906000|2022-12-31
+B|2023|Acupuncture, moxibustion and Judo therapy clinic support business|2742942000|91994000|2023-12-31
+B|2023|Toy sales business|1754659000|-33836000|2023-12-31
+B|2024|Acupuncture, moxibustion and Judo therapy clinic support business|2448393000|39730000|2024-12-31
+B|2024|Toy sales business|1786040000|-36486000|2024-12-31
+B|2025|A-COMS Business|2357658000|163864000|2025-12-31
+B|2025|Toy sales business|1569564000|-25047000|2025-12-31
