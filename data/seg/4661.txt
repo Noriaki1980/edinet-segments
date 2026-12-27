@@ -1,0 +1,28 @@
+#|4661|株式会社オリエンタルランド|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Theme Parks|395978000000|91636000000|2018-03-31
+B|2018|Hotel|66447000000|16298000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16854000000|2071000000|2018-03-31
+B|2019|Theme Parks|437495000000|107278000000|2019-03-31
+B|2019|Hotel|72427000000|19218000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15699000000|2527000000|2019-03-31
+B|2020|Theme Parks|384031000000|79660000000|2020-03-31
+B|2020|Hotel|64375000000|14769000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16043000000|2161000000|2020-03-31
+B|2021|Theme Parks|134293000000|-41982000000|2021-03-31
+B|2021|Hotel|28627000000|-1954000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7660000000|-2312000000|2021-03-31
+B|2022|Theme Parks|218564000000|2512000000|2022-03-31
+B|2022|Hotel|47437000000|6202000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9726000000|-1305000000|2022-03-31
+B|2023|Theme Parks|396098000000|93394000000|2023-03-31
+B|2023|Hotel|73861000000|17272000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13162000000|232000000|2023-03-31
+B|2024|Theme Parks|513784000000|139511000000|2024-03-31
+B|2024|Hotel|88383000000|24788000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16325000000|745000000|2024-03-31
+B|2025|Theme Parks|552136000000|140428000000|2025-03-31
+B|2025|Hotel|110483000000|30471000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16754000000|625000000|2025-03-31
+B|2026|Theme Parks|568345000000|130488000000|2026-03-31
+B|2026|Hotel|119049000000|36851000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17144000000|481000000|2026-03-31

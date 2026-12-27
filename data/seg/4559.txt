@@ -1,0 +1,28 @@
+#|4559|ゼリア新薬工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Ethical drug business|34583371000|2575427000|2018-03-31
+B|2018|Consumer Health Care business|29831136000|7150007000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|154172000|251788000|2018-03-31
+B|2019|Ethical drug business|31830862000|1895860000|2019-03-31
+B|2019|Consumer Health Care business|29841059000|6511257000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|159656000|239630000|2019-03-31
+B|2020|Ethical drug business|31768665000|2550209000|2020-03-31
+B|2020|Consumer Health Care business|28502980000|6192132000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|155097000|248743000|2020-03-31
+B|2021|Ethical drug business|30023165000|3495727000|2021-03-31
+B|2021|Consumer Health Care business|25261769000|4659672000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|157137000|262407000|2021-03-31
+B|2022|Ethical drug business|37006163000|6911845000|2022-03-31
+B|2022|Consumer Health Care business|22370061000|4038239000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|156604000|261047000|2022-03-31
+B|2023|Ethical drug business|43145144000|8721162000|2023-03-31
+B|2023|Consumer Health Care business|25085823000|4970801000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|152258000|242317000|2023-03-31
+B|2024|Ethical drug business|49571565000|9246965000|2024-03-31
+B|2024|Consumer Health Care business|25998771000|5260306000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|154738000|251319000|2024-03-31
+B|2025|Ethical drug business|58970905000|10777321000|2025-03-31
+B|2025|Consumer Health Care business|28179566000|6397492000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|160664000|243770000|2025-03-31
+B|2026|Ethical drug business|61625839000|12176084000|2026-03-31
+B|2026|Consumer Health Care business|27382499000|6360219000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|150923000|201029000|2026-03-31

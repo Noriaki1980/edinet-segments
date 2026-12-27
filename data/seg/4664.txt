@@ -1,0 +1,24 @@
+#|4664|株式会社アール・エス・シー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Building total management service, Reportable segments [member]|4459561000|376616000|2018-03-31
+B|2018|Human resource service, Reportable segments [member]|1042874000|20607000|2018-03-31
+B|2018|Care nursing service, Reportable segments [member]|88478000|-4038000|2018-03-31
+B|2019|Building total management service, Reportable segments [member]|4722389000|433398000|2019-03-31
+B|2019|Human resource service, Reportable segments [member]|1171223000|47643000|2019-03-31
+B|2019|Care nursing service, Reportable segments [member]|73932000|-9723000|2019-03-31
+B|2020|Building total management service, Reportable segments [member]|4817720000|407185000|2020-03-31
+B|2020|Human resource service, Reportable segments [member]|1099543000|42643000|2020-03-31
+B|2020|Care nursing service, Reportable segments [member]|70476000|-10562000|2020-03-31
+B|2021|Building total management service, Reportable segments [member]|4847647000|482438000|2021-03-31
+B|2021|Human resource service, Reportable segments [member]|1019632000|48348000|2021-03-31
+B|2021|Care nursing service, Reportable segments [member]|68466000|-6185000|2021-03-31
+B|2022|Building total management service|4632253000|510061000|2022-03-31
+B|2022|Human resource service|1094672000|70844000|2022-03-31
+B|2022|Care nursing service|15937000|-1360000|2022-03-31
+B|2023|Building total management service|5001222000|556052000|2023-03-31
+B|2023|Human resource service|1026510000|39802000|2023-03-31
+B|2024|Building total management service|7179135000|672302000|2024-03-31
+B|2024|Human resource service|917759000|35827000|2024-03-31
+B|2025|Building total management service|6878939000|626143000|2025-03-31
+B|2025|Human resource service|1965837000|118655000|2025-03-31
+B|2026|Building total management service|7569111000|669016000|2026-03-31
+B|2026|Human resource service|662617000|13251000|2026-03-31

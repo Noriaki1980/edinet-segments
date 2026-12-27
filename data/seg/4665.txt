@@ -1,0 +1,28 @@
+#|4665|株式会社ダスキン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|clean care group|111223000000|14201000000|2018-03-31
+B|2018|Food group|37616000000|356000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12191000000|348000000|2018-03-31
+B|2019|Direct Selling Group|110712000000|13406000000|2019-03-31
+B|2019|Food group|35416000000|320000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12570000000|387000000|2019-03-31
+B|2020|Direct Selling Group|110379000000|11603000000|2020-03-31
+B|2020|Food group|36247000000|681000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12475000000|442000000|2020-03-31
+B|2021|Direct Selling Group|104744000000|8779000000|2021-03-31
+B|2021|Food group|36551000000|414000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12474000000|660000000|2021-03-31
+B|2022|Direct Selling Group|106483000000|10539000000|2022-03-31
+B|2022|Food group|43805000000|3619000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12921000000|873000000|2022-03-31
+B|2023|Direct Selling Group|107786000000|8114000000|2023-03-31
+B|2023|Food group|48859000000|5473000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13847000000|702000000|2023-03-31
+B|2024|Direct Selling Group|106821000000|4142000000|2024-03-31
+B|2024|Food group|58426000000|6916000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13534000000|440000000|2024-03-31
+B|2025|Direct Selling Group|107786000000|5721000000|2025-03-31
+B|2025|Food group|66742000000|8556000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14262000000|511000000|2025-03-31
+B|2026|Direct Selling Group|110643000000|5639000000|2026-03-31
+B|2026|Food group|68903000000|10023000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15007000000|579000000|2026-03-31

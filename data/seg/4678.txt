@@ -1,0 +1,28 @@
+#|4678|株式会社秀英予備校|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Elementary and junior high school department, Reportable segments[member]|9487812000|1210209000|2018-03-31
+B|2018|High school department, Reportable segments[member]|1392648000|-146719000|2018-03-31
+B|2018|Other education department, Reportable segments[member]|129929000|-30558000|2018-03-31
+B|2019|Elementary and junior high school department, Reportable segments[member]|9685821000|1166304000|2019-03-31
+B|2019|High school department, Reportable segments[member]|1373666000|-84160000|2019-03-31
+B|2019|Other education department, Reportable segments[member]|108800000|-38709000|2019-03-31
+B|2020|Elementary and junior high school department, Reportable segments[member]|10039684000|1520532000|2020-03-31
+B|2020|High school department, Reportable segments[member]|1337544000|68599000|2020-03-31
+B|2020|Other education department, Reportable segments[member]|102551000|-33847000|2020-03-31
+B|2021|Elementary and junior high school department, Reportable segments[member]|9474346000|1206135000|2021-03-31
+B|2021|High school department, Reportable segments[member]|1271033000|113849000|2021-03-31
+B|2021|Other education department, Reportable segments[member]|71247000|28090000|2021-03-31
+B|2022|Elementary and junior high school department|9460089000|1190884000|2022-03-31
+B|2022|High school department|1366868000|170044000|2022-03-31
+B|2022|Other education department, Reportable segments[member]|79180000|37886000|2022-03-31
+B|2023|Elementary and junior high school department|9285492000|1124892000|2023-03-31
+B|2023|High school department, Reportable segments[member]|1365680000|143818000|2023-03-31
+B|2023|Other education department|73273000|38952000|2023-03-31
+B|2024|Elementary and junior high school department|8979049000|1000301000|2024-03-31
+B|2024|High school department|1275162000|94399000|2024-03-31
+B|2024|Other education department|89998000|-69384000|2024-03-31
+B|2025|Elementary and junior high school department|9351065000|1045119000|2025-03-31
+B|2025|High school department|1295599000|82423000|2025-03-31
+B|2025|Other education department, Reportable segments[member]|46370000|29938000|2025-03-31
+B|2026|Elementary and junior high school department|9349605000|1107255000|2026-03-31
+B|2026|High school department|1322056000|120002000|2026-03-31
+B|2026|Other education department|43493000|25978000|2026-03-31

@@ -1,0 +1,25 @@
+#|4680|株式会社ラウンドワン|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan|84331000000|9335000000|2018-03-31
+B|2018|United States of America|11579000000|932000000|2018-03-31
+B|2019|Japan|84976000000|9769000000|2019-03-31
+B|2019|United States of America|16342000000|1450000000|2019-03-31
+B|2020|Japan|84233000000|8839000000|2020-03-31
+B|2020|United States of America|20545000000|33000000|2020-03-31
+B|2021|Japan|53331000000|-11487000000|2021-03-31
+B|2021|United States of America|7600000000|-7719000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35000000|-604000000|2021-03-31
+B|2022|Japan|63725000000|4382000000|2022-03-31
+B|2022|United States of America|32134000000|3160000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|561000000|-1351000000|2022-03-31
+B|2023|Japan|89808000000|10881000000|2023-03-31
+B|2023|United States of America|51390000000|8816000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|852000000|-1259000000|2023-03-31
+B|2024|Japan|97991000000|16899000000|2024-03-31
+B|2024|United States of America|59575000000|8176000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1613000000|-746000000|2024-03-31
+B|2025|Japan|102488000000|17011000000|2025-03-31
+B|2025|USA|73106000000|11548000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1462000000|-2326000000|2025-03-31
+B|2026|Japan|108689000000|22810000000|2026-03-31
+B|2026|USA|79662000000|8582000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1196000000|-2619000000|2026-03-31

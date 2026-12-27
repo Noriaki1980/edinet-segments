@@ -1,0 +1,28 @@
+#|4628|エスケー化研株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Decorative coatings business|82983000000|12747000000|2018-03-31
+B|2018|Fireproof, insulated business|6509000000|711000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1839000000|184000000|2018-03-31
+B|2019|Decorative coatings business|85830000000|12769000000|2019-03-31
+B|2019|Fireproof, insulated business|7332000000|793000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1906000000|124000000|2019-03-31
+B|2020|Decorative coatings business|86021000000|12338000000|2020-03-31
+B|2020|Fireproof, insulated business|8150000000|894000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1855000000|176000000|2020-03-31
+B|2021|Decorative coatings business|76003000000|11031000000|2021-03-31
+B|2021|Fireproof, insulated business|7493000000|695000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1676000000|234000000|2021-03-31
+B|2022|Decorative coatings business|79810000000|11828000000|2022-03-31
+B|2022|Fireproof, insulated business|6531000000|643000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1940000000|62000000|2022-03-31
+B|2023|Decorative coatings business|85582000000|11131000000|2023-03-31
+B|2023|Fireproof, insulated business|7710000000|892000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2286000000|107000000|2023-03-31
+B|2024|Decorative coatings business|89641000000|13148000000|2024-03-31
+B|2024|Fireproof, insulated business|9461000000|1393000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1780000000|127000000|2024-03-31
+B|2025|Decorative coatings business|93520000000|13408000000|2025-03-31
+B|2025|Fireproof, insulated business|10733000000|1563000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1888000000|159000000|2025-03-31
+B|2026|Decorative coatings business|96168000000|13114000000|2026-03-31
+B|2026|Fireproof, insulated business|11672000000|1786000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1866000000|224000000|2026-03-31

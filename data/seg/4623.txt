@@ -1,0 +1,33 @@
+#|4623|株式会社アサヒペン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Paint|7802708000|509932000|2018-03-31
+B|2018|DIY products|5341196000|58881000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|145962000|35658000|2018-03-31
+B|2019|Paint|7915769000|513739000|2019-03-31
+B|2019|DIY products|5378606000|58215000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|144372000|32490000|2019-03-31
+B|2020|Paint|7993075000|590730000|2020-03-31
+B|2020|DIY products|5641672000|32667000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|126087000|36344000|2020-03-31
+B|2021|Paint|9463978000|786338000|2021-03-31
+B|2021|DIY products|6263897000|207990000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|117327000|30213000|2021-03-31
+B|2022|Paint|8240641000|624253000|2022-03-31
+B|2022|DIY products|5771599000|181525000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|119352000|36571000|2022-03-31
+B|2023|Paint|7912351000|387895000|2023-03-31
+B|2023|DIY products|5580493000|278639000|2023-03-31
+B|2023|pet|3406158000|2994000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|231856000|122628000|2023-03-31
+B|2024|Paint|7604343000|481686000|2024-03-31
+B|2024|DIY products|5224305000|152312000|2024-03-31
+B|2024|pet|4055462000|86985000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|222292000|123812000|2024-03-31
+B|2025|Paint|7638682000|461810000|2025-03-31
+B|2025|DIY products|4905733000|189300000|2025-03-31
+B|2025|pet|4372253000|128662000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|235036000|90684000|2025-03-31
+B|2026|Paint|7318032000|318502000|2026-03-31
+B|2026|DIY products|4821523000|214968000|2026-03-31
+B|2026|Pet|3376778000|54002000|2026-03-31
+B|2026|Watch|1054175000|-70296000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|252239000|112826000|2026-03-31

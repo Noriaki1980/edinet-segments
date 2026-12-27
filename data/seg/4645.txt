@@ -1,0 +1,17 @@
+#|4645|株式会社市進ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 8 FYs
+B|2020|Education related, Reportable segment [member]|15821030000|366528000|2020-02-28
+B|2020|Nursing care public welfare services, Reportable segment [member]|642322000|-57687000|2020-02-28
+B|2021|Education related, Reportable segment [member]|14534686000|448222000|2021-02-28
+B|2021|Nursing care public welfare services, Reportable segment [member]|1472873000|94902000|2021-02-28
+B|2022|Education related, Reportable segment [member]|15472863000|661711000|2022-02-28
+B|2022|Nursing care public welfare services, Reportable segment [member]|1845274000|168455000|2022-02-28
+B|2023|Education related|15293380000|705834000|2023-02-28
+B|2023|Nursing care public welfare services|1998765000|188626000|2023-02-28
+B|2024|Education related|15406525000|667902000|2024-02-28
+B|2024|Nursing care public welfare services|2541903000|273999000|2024-02-28
+B|2024|Education related, Reportable segment [member]|15406525000|667902000|2024-02-29
+B|2024|Nursing care public welfare services|2541903000|273999000|2024-02-29
+B|2025|Education related|15510688000|683256000|2025-02-28
+B|2025|Nursing care public welfare services|2948446000|235017000|2025-02-28
+B|2026|Education related|15614036000|643768000|2026-02-28
+B|2026|Nursing care public welfare services|3039393000|255393000|2026-02-28

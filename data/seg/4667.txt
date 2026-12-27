@@ -1,0 +1,30 @@
+#|4667|アイサンテクノロジー株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Survey solutions|1462369000|412789000|2018-03-31
+B|2018|Geospatial information solutions|2859140000|197872000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11164000|4363000|2018-03-31
+B|2019|Survey solutions|1951109000|514469000|2019-03-31
+B|2019|Geospatial information solutions|2180859000|114790000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11164000|4095000|2019-03-31
+B|2020|Survey solutions|2029088000|513714000|2020-03-31
+B|2020|Geospatial information solutions|1670823000|292875000|2020-03-31
+B|2020|Shinki|589586000|6856000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11164000|4350000|2020-03-31
+B|2021|Survey solutions|1846880000|463122000|2021-03-31
+B|2021|Geospatial information solutions|1147169000|80257000|2021-03-31
+B|2021|Shinki|584327000|-13734000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10710000|5346000|2021-03-31
+B|2022|Survey segment|2925449000|396876000|2022-03-31
+B|2022|Mobility segment|1254540000|77931000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10786000|5197000|2022-03-31
+B|2023|Survey segment|3267674000|495188000|2023-03-31
+B|2023|Mobility segment|1184543000|55723000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11164000|5286000|2023-03-31
+B|2024|Survey segment|3376343000|425640000|2024-03-31
+B|2024|Mobility segment|2091020000|268077000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11164000|5125000|2024-03-31
+B|2025|PUblic|2557286000|352928000|2025-03-31
+B|2025|Mobility DX|3652144000|440863000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11194000|6906000|2025-03-31
+B|2026|PUblic|3250458000|588174000|2026-03-31
+B|2026|Mobility DX|4332993000|537812000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9694000|5324000|2026-03-31

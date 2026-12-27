@@ -1,0 +1,38 @@
+#|4674|株式会社クレスコ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Software development, Reportable segments[member]|27724736000|3431643000|2018-03-31
+B|2018|Embedded software development, Reportable segments[member]|5458221000|905912000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|145519000|11627000|2018-03-31
+B|2019|Software development, Reportable segments[member]|28898044000|3254310000|2019-03-31
+B|2019|Embedded software development, Reportable segments[member]|6285257000|1146571000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|46781000|4480000|2019-03-31
+B|2020|Software development, Reportable segments[member]|32158461000|3502391000|2020-03-31
+B|2020|Embedded software development, Reportable segments[member]|7132652000|1339907000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|46486000|5065000|2020-03-31
+B|2021|Software development, Reportable segments[member]|32965251000|3566567000|2021-03-31
+B|2021|Embedded software development, Reportable segments[member]|6694149000|1131529000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|46743000|-5176000|2021-03-31
+B|2022|IT Service|42342466000|5718970000|2022-03-31
+B|2022|Digtal Solution|2107907000|145193000|2022-03-31
+B|2022|Enterprise|18219847000|2255224000|2022-03-31
+B|2022|Finance|13689402000|1719695000|2022-03-31
+B|2022|Manufacturing|10433216000|1744049000|2022-03-31
+B|2023|IT Service|45612678000|6354810000|2023-03-31
+B|2023|Digtal Solution|2755646000|165998000|2023-03-31
+B|2023|Enterprise|18839593000|2374134000|2023-03-31
+B|2023|Finance|14115577000|1820790000|2023-03-31
+B|2023|Manufacturing, Reportable segment [member]|12657507000|2159885000|2023-03-31
+B|2024|IT Service, Reportable segment [member]|48908550000|6601218000|2024-03-31
+B|2024|Digtal Solution|3847339000|225621000|2024-03-31
+B|2024|Enterprise|20311723000|2073551000|2024-03-31
+B|2024|Finance, Reportable segment [member]|14740973000|2073169000|2024-03-31
+B|2024|Manufacturing|13855853000|2454497000|2024-03-31
+B|2025|IT Service|54082989000|7677488000|2025-03-31
+B|2025|Digtal Solution|4677602000|167071000|2025-03-31
+B|2025|Enterprise|22050907000|2498338000|2025-03-31
+B|2025|Finance|17165646000|2392828000|2025-03-31
+B|2025|Manufacturing|14866436000|2786321000|2025-03-31
+B|2026|IT Service|55364561000|8039566000|2026-03-31
+B|2026|Digtal Solution, Reportable segment [member]|9312382000|815466000|2026-03-31
+B|2026|Enterprise|24008994000|3296241000|2026-03-31
+B|2026|Finance, Reportable segment [member]|17427161000|2208349000|2026-03-31
+B|2026|Manufacturing, Reportable segment [member]|13928405000|2534975000|2026-03-31

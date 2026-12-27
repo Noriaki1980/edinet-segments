@@ -1,0 +1,9 @@
+#|4644|イマジニア株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Contents Business, Reportable segments [member]|4306034000|940689000|2017-03-31
+B|2017|Renewable Energy, Reportable segments[member]|38000|-63053000|2017-03-31
+B|2018|Contents Business, Reportable segments [member]|4567474000|981029000|2018-03-31
+B|2018|Renewable Energy, Reportable segments[member]|2097000|-68020000|2018-03-31
+B|2019|Contents Business, Reportable segments [member]|5162846000|1056628000|2019-03-31
+B|2019|Renewable Energy, Reportable segments[member]|2033000|-57082000|2019-03-31
+B|2020|Contents Business, Reportable segments [member]|5824197000|1514626000|2020-03-31
+B|2020|Renewable Energy, Reportable segments[member]|452000|-10511000|2020-03-31

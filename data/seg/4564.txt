@@ -1,0 +1,19 @@
+#|4564|オンコセラピー・サイエンス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Research and development of pharmaceutical products|205567000|-2475251000|2018-03-31
+B|2018|Cancer Precision Medical Business|5683000|-267532000|2018-03-31
+B|2019|Research and development of pharmaceutical products|205032000|-1786408000|2019-03-31
+B|2019|Cancer Precision Medical Business|75554000|-824859000|2019-03-31
+B|2020|Research and development of pharmaceutical products|114116000|-1451105000|2020-03-31
+B|2020|Cancer Precision Medical Business|202099000|-393847000|2020-03-31
+B|2021|Research and development of pharmaceutical products|110993000|-1130736000|2021-03-31
+B|2021|Cancer Precision Medical Business|221484000|-293129000|2021-03-31
+B|2022|Research and development of pharmaceutical products|7165000|-1635896000|2022-03-31
+B|2022|Cancer Precision Medical Business|1146498000|-48633000|2022-03-31
+B|2023|Research and development of pharmaceutical products|9134000|-690746000|2023-03-31
+B|2023|Cancer Precision Medical Business|1125769000|-34385000|2023-03-31
+B|2024|Research and development of pharmaceutical products|427000|-674559000|2024-03-31
+B|2024|Cancer Precision Medical Business|609690000|-235633000|2024-03-31
+B|2025|Research and development of pharmaceutical products|2991000|-487441000|2025-03-31
+B|2025|Cancer Precision Medical Business|747057000|-90519000|2025-03-31
+B|2026|Research and development of pharmaceutical products|2330000|-531581000|2026-03-31
+B|2026|Cancer Precision Medical Business|806200000|-55863000|2026-03-31

@@ -1,0 +1,37 @@
+#|4668|株式会社明光ネットワークジャパン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Meikogijuku managed directly, Reportable segments[member]|9530928000|865035000|2018-08-31
+B|2018|Meikogijuku franchise, Reportable segments[member]|5242363000|1729641000|2018-08-31
+B|2018|Preparatory school, Reportable segments[member]|443438000|-21274000|2018-08-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3899864000|151944000|2018-08-31
+B|2019|Meikogijuku managed directly, Reportable segments[member]|10639000000|894000000|2019-08-31
+B|2019|Meikogijuku franchise, Reportable segments[member]|5035000000|1993000000|2019-08-31
+B|2019|Preparatory school, Reportable segments[member]|371000000|-29000000|2019-08-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3921000000|186000000|2019-08-31
+B|2020|Meikogijuku managed directly, Reportable segments[member]|10297000000|294000000|2020-08-31
+B|2020|Meikogijuku franchise, Reportable segments[member]|4349000000|1428000000|2020-08-31
+B|2020|Japanese language schools, Reportable segment [member]|1156000000|54000000|2020-08-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2414000000|-276000000|2020-08-31
+B|2021|Meikogijuku managed directly, Reportable segments[member]|11557000000|1338000000|2021-08-31
+B|2021|Meikogijuku franchise, Reportable segments[member]|4505000000|1367000000|2021-08-31
+B|2021|Japanese language schools, Reportable segment [member]|840000000|-176000000|2021-08-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2135000000|-269000000|2021-08-31
+B|2022|Meikogijuku managed directly, Reportable segments[member]|12186000000|1296000000|2022-08-31
+B|2022|Meikogijuku franchise, Reportable segments[member]|4525000000|1703000000|2022-08-31
+B|2022|Japanese language schools, Reportable segment [member]|815000000|-187000000|2022-08-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2147000000|-306000000|2022-08-31
+B|2023|Meikogijuku managed directly|12680000000|1171000000|2023-08-31
+B|2023|Meikogijuku franchise|4266000000|1298000000|2023-08-31
+B|2023|Japanese language schools|1120000000|20000000|2023-08-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2803000000|-59000000|2023-08-31
+B|2024|Meikogijuku managed directly|13355000000|1254000000|2024-08-31
+B|2024|Meikogijuku franchise|4145000000|1116000000|2024-08-31
+B|2024|Japanese language schools|1352000000|79000000|2024-08-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3726000000|57000000|2024-08-31
+B|2025|Meikogijuku managed directly|14504000000|1819000000|2025-08-31
+B|2025|Meikogijuku franchise|4173000000|1111000000|2025-08-31
+B|2025|Japanese language schools|1486000000|168000000|2025-08-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4662000000|468000000|2025-08-31
+B|2026|Meikogijuku managed directly|15272000000|2170000000|2026-08-31
+B|2026|Meikogijuku franchise|4261000000|819000000|2026-08-31
+B|2026|Japanese language schools|1541000000|172000000|2026-08-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4961000000|165000000|2026-08-31

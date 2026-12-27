@@ -1,0 +1,46 @@
+#|4651|株式会社サニックスホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Solar Engineering|17870000000|1668000000|2018-03-31
+B|2018|Home Sanitation (HS) Division|8922000000|1471000000|2018-03-31
+B|2018|Establishment Sanitation (ES) Division|1444000000|179000000|2018-03-31
+B|2018|Environmental Resources Development (ERD) Division|21755000000|972000000|2018-03-31
+B|2019|Solar Engineering|14427000000|1204000000|2019-03-31
+B|2019|Home Sanitation (HS) Division|10752000000|2231000000|2019-03-31
+B|2019|Establishment Sanitation (ES) Division|1926000000|287000000|2019-03-31
+B|2019|Environmental Resources Development (ERD) Division|23612000000|836000000|2019-03-31
+B|2020|Solar Engineering|15195000000|901000000|2020-03-31
+B|2020|Home Sanitation (HS) Division|11235000000|2061000000|2020-03-31
+B|2020|Establishment Sanitation (ES) Division|2261000000|281000000|2020-03-31
+B|2020|Environmental Resources Development (ERD) Division|14706000000|3483000000|2020-03-31
+B|2020|Energy Division|9132000000|-485000000|2020-03-31
+B|2021|Solar Engineering|10584000000|250000000|2021-03-31
+B|2021|Home Sanitation (HS) Division|11549000000|2248000000|2021-03-31
+B|2021|Establishment Sanitation (ES) Division|2351000000|276000000|2021-03-31
+B|2021|Environmental Resources Development (ERD) Division|14467000000|3673000000|2021-03-31
+B|2021|Energy Division|10463000000|-529000000|2021-03-31
+B|2022|Solar Engineering|8780000000|-473000000|2022-03-31
+B|2022|Home Sanitation (HS) Division|12421000000|2382000000|2022-03-31
+B|2022|Establishment Sanitation (ES) Division|2487000000|227000000|2022-03-31
+B|2022|Environmental Resources Development (ERD) Division|16979000000|3158000000|2022-03-31
+B|2022|Energy Division|10268000000|-4435000000|2022-03-31
+B|2023|Photovoltaic|8625000000|22000000|2023-03-31
+B|2023|Solar Engineering|1726000000|-47000000|2023-03-31
+B|2023|Environmental Resources Development (ERD) Division|16518000000|3153000000|2023-03-31
+B|2023|Home Sanitation|11449000000|1337000000|2023-03-31
+B|2023|Establishment Sanitation|2575000000|130000000|2023-03-31
+B|2023|Power Producer and Supplier|5381000000|239000000|2023-03-31
+B|2024|Photovoltaic|9857000000|294000000|2024-03-31
+B|2024|Home Sanitation|11857000000|1716000000|2024-03-31
+B|2024|Establishment Sanitation|2700000000|67000000|2024-03-31
+B|2024|Power Producer and Supplier|2598000000|100000000|2024-03-31
+B|2024|Environmental Resources Development (ERD) Division|18886000000|4722000000|2024-03-31
+B|2024|Solar Engineering|1267000000|-59000000|2024-03-31
+B|2025|Photovoltaic,Reportable segment [member]|9372000000|288000000|2025-03-31
+B|2025|Home Sanitation,Repotable segment [member]|11787000000|1761000000|2025-03-31
+B|2025|Establishment Sanitation|2571000000|103000000|2025-03-31
+B|2025|Power Producer and Supplier,Reportable segment [member]|2697000000|169000000|2025-03-31
+B|2025|Environmental Resources Development (ERD) Division|17729000000|2635000000|2025-03-31
+B|2025|Solar Engineering|1193000000|-41000000|2025-03-31
+B|2026|Energy|8752000000|40000000|2026-03-31
+B|2026|Housing and construction|15104000000|1825000000|2026-03-31
+B|2026|Resource circulation|21025000000|1726000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|409000000|16000000|2026-03-31

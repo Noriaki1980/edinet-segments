@@ -1,0 +1,28 @@
+#|4666|パーク二四株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-10-31 · 9 FYs
+B|2017|Domestic Parking, Reportable segment [member]|148261000000|25359000000|2017-10-31
+B|2017|Overseas parking, Reportable segment [member]|23671000000|115000000|2017-10-31
+B|2017|Mobility, Reportable segments [member]|61023000000|5112000000|2017-10-31
+B|2018|Domestic Parking, Reportable segment [member]|156818000000|26906000000|2018-10-31
+B|2018|Overseas parking, Reportable segment [member]|68290000000|-879000000|2018-10-31
+B|2018|Mobility, Reportable segments [member]|73408000000|6858000000|2018-10-31
+B|2019|Mobility, Reportable segments [member]|85728000000|9112000000|2019-10-31
+B|2019|Domestic Parking, Reportable segment [member]|165733000000|27300000000|2019-10-31
+B|2019|Overseas parking, Reportable segment [member]|65976000000|-992000000|2019-10-31
+B|2020|Mobility, Reportable segments [member]|73347000000|-2595000000|2020-10-31
+B|2020|Domestic Parking, Reportable segment [member]|150386000000|15276000000|2020-10-31
+B|2020|Overseas parking, Reportable segment [member]|45169000000|-14406000000|2020-10-31
+B|2021|Mobility, Reportable segments [member]|66677000000|-41000000|2021-10-31
+B|2021|Domestic Parking, Reportable segment [member]|145925000000|21364000000|2021-10-31
+B|2021|Overseas parking, Reportable segment [member]|38498000000|-16595000000|2021-10-31
+B|2022|Mobility, Reportable segments [member]|78155000000|4772000000|2022-10-31
+B|2022|Domestic Parking|154114000000|34222000000|2022-10-31
+B|2022|Overseas parking, Reportable segment [member]|57983000000|-5049000000|2022-10-31
+B|2023|Domestic Parking|162557000000|36909000000|2023-10-31
+B|2023|Overseas parking|69478000000|-1609000000|2023-10-31
+B|2023|Mobility|98087000000|12655000000|2023-10-31
+B|2024|Domestic Parking|176704000000|39956000000|2024-10-31
+B|2024|Overseas parking|82411000000|-967000000|2024-10-31
+B|2024|Mobility|111796000000|17488000000|2024-10-31
+B|2025|Domestic Parking|193635000000|37548000000|2025-10-31
+B|2025|Overseas parking|84373000000|-1398000000|2025-10-31
+B|2025|Mobility|128158000000|14888000000|2025-10-31

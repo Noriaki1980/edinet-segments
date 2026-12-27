@@ -1,0 +1,37 @@
+#|4681|リゾートトラスト株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Membership fee, Reportable segments[member]|56254000000|16387000000|2018-03-31
+B|2018|Hotel, restaurants, and others, Reportable segments[member]|77715000000|3563000000|2018-03-31
+B|2018|Medical, Reportable segments[member]|30735000000|5236000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|707000000|554000000|2018-03-31
+B|2019|Medical, Reportable segments[member]|34478000000|6144000000|2019-03-31
+B|2019|Membership fee, Reportable segments[member]|64029000000|19004000000|2019-03-31
+B|2019|Hotel, restaurants, and others, Reportable segments[member]|80383000000|2624000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|651000000|572000000|2019-03-31
+B|2020|Medical, Reportable segments[member]|38867000000|5829000000|2020-03-31
+B|2020|Membership fee, Reportable segments[member]|38948000000|13559000000|2020-03-31
+B|2020|Hotel, restaurants, and others, Reportable segments[member]|80659000000|92000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|670000000|663000000|2020-03-31
+B|2021|Medical, Reportable segments[member]|40022000000|6341000000|2021-03-31
+B|2021|Membership fee, Reportable segments[member]|66523000000|22951000000|2021-03-31
+B|2021|Hotel, restaurants, and others, Reportable segments[member]|60322000000|-6165000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|670000000|531000000|2021-03-31
+B|2022|Medical|42432000000|5736000000|2022-03-31
+B|2022|Membership fee|40946000000|11887000000|2022-03-31
+B|2022|Hotel, restaurants, and others, Reportable segments[member]|73699000000|261000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|704000000|766000000|2022-03-31
+B|2023|Medical|44422000000|6053000000|2023-03-31
+B|2023|Membership fee|34945000000|11182000000|2023-03-31
+B|2023|Hotel, restaurants, and others, Reportable segments[member]|89747000000|4167000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|714000000|687000000|2023-03-31
+B|2024|Medical|46899000000|7164000000|2024-03-31
+B|2024|Membership fee, Reportable segments[member]|58701000000|18798000000|2024-03-31
+B|2024|Hotel, restaurants, and others|95492000000|4494000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|710000000|767000000|2024-03-31
+B|2025|Medical|51001000000|7508000000|2025-03-31
+B|2025|Membership fee, Reportable segments[member]|93642000000|27445000000|2025-03-31
+B|2025|Hotel, restaurants, and others, Reportable segments[member]|103978000000|2049000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|711000000|766000000|2025-03-31
+B|2026|Medical|55869000000|8295000000|2026-03-31
+B|2026|Membership fee, Reportable segments[member]|95529000000|25548000000|2026-03-31
+B|2026|Hotel, restaurants, and others|110935000000|5635000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|686000000|722000000|2026-03-31

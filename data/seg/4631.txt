@@ -1,0 +1,41 @@
+#|4631|ＤＩＣ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Printing Inks|373666000000|17447000000|2017-12-31
+B|2017|Fine Chemicals|100878000000|17355000000|2017-12-31
+B|2017|Polymers|193649000000|19608000000|2017-12-31
+B|2017|Compounds004|64605000000|4989000000|2017-12-31
+B|2017|Application Materials|56019000000|2598000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|610000000|58000000|2017-12-31
+B|2018|Printing Inks|380558000000|13783000000|2018-12-31
+B|2018|Fine Chemicals|99659000000|16409000000|2018-12-31
+B|2018|Polymers|201231000000|17532000000|2018-12-31
+B|2018|Compounds004|65111000000|3221000000|2018-12-31
+B|2018|Application Materials|58427000000|3196000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|512000000|95000000|2018-12-31
+B|2019|Packaging and Graphic|416377000000|19178000000|2019-12-31
+B|2019|Color and Display|86500000000|10784000000|2019-12-31
+B|2019|Functional Products|265248000000|19234000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|443000000|433000000|2019-12-31
+B|2020|Packaging and Graphic|388423000000|21766000000|2020-12-31
+B|2020|Color and Display|79404000000|8443000000|2020-12-31
+B|2020|Functional Products|232979000000|17103000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|417000000|427000000|2020-12-31
+B|2021|Packaging and Graphic|439807000000|21624000000|2021-12-31
+B|2021|Color and Display|134970000000|3950000000|2021-12-31
+B|2021|Functional Products|280161000000|26200000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|441000000|408000000|2021-12-31
+B|2022|Packaging and Graphic|533009000000|20327000000|2022-12-31
+B|2022|Color and Display|209056000000|5099000000|2022-12-31
+B|2022|Functional Products|311579000000|23618000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|556000000|397000000|2022-12-31
+B|2023|Packaging and Graphic|541942000000|21970000000|2023-12-31
+B|2023|Color and Display|194094000000|-8889000000|2023-12-31
+B|2023|Functional Products|302096000000|15448000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|604000000|244000000|2023-12-31
+B|2024|Packaging and Graphic|569763000000|33570000000|2024-12-31
+B|2024|Color and Display|218075000000|-268000000|2024-12-31
+B|2024|Functional Products|282644000000|21008000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|646000000|341000000|2024-12-31
+B|2025|Packaging and Graphic|549677000000|31076000000|2025-12-31
+B|2025|Color and Display|215192000000|4991000000|2025-12-31
+B|2025|Functional Products|286802000000|23107000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|524000000|254000000|2025-12-31

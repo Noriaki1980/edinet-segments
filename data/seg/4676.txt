@@ -1,0 +1,32 @@
+#|4676|株式会社フジ・メディア・ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Broadcasting, Reportable segments [member]|281527000000|7393000000|2018-03-31
+B|2018|Producing, Reportable segments [member]|22155000000|1912000000|2018-03-31
+B|2018|Image and music, Reportable segments [member]|48657000000|1441000000|2018-03-31
+B|2018|Lifestyle information, Reportable segments [member]|127784000000|865000000|2018-03-31
+B|2018|Advertisement, Reportable segments [member]|41436000000|521000000|2018-03-31
+B|2018|Urban development, Reportable segments [member]|108389000000|14171000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16586000000|258000000|2018-03-31
+B|2019|Media and content, Reportable segment [member]|525954000000|16987000000|2019-03-31
+B|2019|Urban development hotels and resorts, Reportable segment [member]|136883000000|18029000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6392000000|555000000|2019-03-31
+B|2020|Media and content, Reportable segment [member]|514472000000|13924000000|2020-03-31
+B|2020|Urban development hotels and resorts, Reportable segment [member]|110265000000|13706000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6744000000|595000000|2020-03-31
+B|2021|Media and content, Reportable segment [member]|438875000000|13723000000|2021-03-31
+B|2021|Urban development hotels and resorts, Reportable segment [member]|75673000000|3728000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5392000000|444000000|2021-03-31
+B|2022|Media and content, Reportable segment [member]|414504000000|23072000000|2022-03-31
+B|2022|Urban development hotels and resorts, Reportable segment [member]|105081000000|11153000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5501000000|654000000|2022-03-31
+B|2023|Media and content, Reportable segment [member]|420342000000|17484000000|2023-03-31
+B|2023|Urban development hotels and resorts, Reportable segment [member]|108275000000|15070000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7023000000|931000000|2023-03-31
+B|2024|Media and content|433095000000|15706000000|2024-03-31
+B|2024|Urban development hotels and resorts|127125000000|19537000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6222000000|944000000|2024-03-31
+B|2025|Media and content|403479000000|-4085000000|2025-03-31
+B|2025|Urban development hotels and resorts|140431000000|24490000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6851000000|876000000|2025-03-31
+B|2026|Media and content|349876000000|-30835000000|2026-03-31
+B|2026|Urban development hotels and resorts|192859000000|25185000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9129000000|1424000000|2026-03-31

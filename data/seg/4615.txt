@@ -1,0 +1,11 @@
+#|4615|神東塗料株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Paints, Reportable segments[member]|19872000000|1072000000|2017-03-31
+B|2017|Chemicals, Reportable segments[member]|1550000000|17000000|2017-03-31
+B|2018|Paints, Reportable segments[member]|20471000000|1075000000|2018-03-31
+B|2018|Chemicals, Reportable segments[member]|1519000000|15000000|2018-03-31
+B|2019|Paints, Reportable segments[member]|20542000000|685000000|2019-03-31
+B|2019|Chemicals, Reportable segments[member]|1574000000|-3000000|2019-03-31
+B|2020|Paints, Reportable segments[member]|20743000000|731000000|2020-03-31
+B|2020|Chemicals, Reportable segments[member]|1795000000|28000000|2020-03-31
+B|2021|Paints, Reportable segments[member]|18233000000|157000000|2021-03-31
+B|2021|Chemicals, Reportable segments[member]|1959000000|9000000|2021-03-31

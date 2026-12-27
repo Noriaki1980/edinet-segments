@@ -1,0 +1,46 @@
+#|4611|大日本塗料株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Domestic Paint Coatings|53374000000|3466000000|2018-03-31
+B|2018|Oversea Paint Coatings|7960000000|1405000000|2018-03-31
+B|2018|Lighting|9470000000|1146000000|2018-03-31
+B|2018|Fluorescence Pigment|1275000000|119000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2038000000|213000000|2018-03-31
+B|2019|Domestic Paint Coatings|52972000000|2934000000|2019-03-31
+B|2019|Lighting|9377000000|1238000000|2019-03-31
+B|2019|Fluorescence Pigment|1287000000|74000000|2019-03-31
+B|2019|Oversea Paint Coatings|8063000000|1190000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2041000000|315000000|2019-03-31
+B|2020|Domestic Paint Coatings|51861000000|2464000000|2020-03-31
+B|2020|Lighting|10135000000|1639000000|2020-03-31
+B|2020|Fluorescence Pigment|1337000000|116000000|2020-03-31
+B|2020|Oversea Paint Coatings|7290000000|843000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2084000000|217000000|2020-03-31
+B|2021|Domestic Paint Coatings|46552000000|1631000000|2021-03-31
+B|2021|Lighting|7239000000|479000000|2021-03-31
+B|2021|Fluorescence Pigment|1113000000|54000000|2021-03-31
+B|2021|Oversea Paint Coatings|5486000000|221000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2084000000|257000000|2021-03-31
+B|2022|Domestic Paint Coatings|49622000000|1990000000|2022-03-31
+B|2022|Lighting|7656000000|577000000|2022-03-31
+B|2022|Fluorescence Pigment|1223000000|46000000|2022-03-31
+B|2022|Oversea Paint Coatings|6939000000|236000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1507000000|114000000|2022-03-31
+B|2023|Domestic Paint Coatings|53250000000|1986000000|2023-03-31
+B|2023|Lighting|8557000000|1285000000|2023-03-31
+B|2023|Fluorescence Pigment|1154000000|71000000|2023-03-31
+B|2023|Oversea Paint Coatings|8066000000|203000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1820000000|159000000|2023-03-31
+B|2024|Domestic Paint Coatings|50551000000|2200000000|2024-03-31
+B|2024|Lighting|9686000000|1890000000|2024-03-31
+B|2024|Fluorescence Pigment|1175000000|28000000|2024-03-31
+B|2024|Oversea Paint Coatings|8529000000|416000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1997000000|138000000|2024-03-31
+B|2025|Domestic Paint Coatings|50921000000|1968000000|2025-03-31
+B|2025|Lighting|10418000000|2063000000|2025-03-31
+B|2025|Fluorescence Pigment|1158000000|59000000|2025-03-31
+B|2025|Oversea Paint Coatings|8133000000|238000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1879000000|79000000|2025-03-31
+B|2026|Domestic Paint Coatings|71870000000|1231000000|2026-03-31
+B|2026|Lighting|10424000000|1928000000|2026-03-31
+B|2026|Fluorescence Pigment|1088000000|64000000|2026-03-31
+B|2026|Oversea Paint Coatings|8590000000|368000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1785000000|-37000000|2026-03-31

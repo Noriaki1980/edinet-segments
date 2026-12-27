@@ -1,0 +1,28 @@
+#|4626|太陽ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electronic equipment materials|49854000000|12114000000|2018-03-31
+B|2018|Medical and pharmaceutical|819000000|8000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1567000000|97000000|2018-03-31
+B|2019|Electronic equipment materials|48086000000|10501000000|2019-03-31
+B|2019|Medical and pharmaceutical|7661000000|-351000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3642000000|-175000000|2019-03-31
+B|2020|Electronic equipment materials|48884000000|10441000000|2020-03-31
+B|2020|Medical and pharmaceutical|18215000000|1286000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3527000000|-178000000|2020-03-31
+B|2021|Electronic equipment materials|53096000000|11208000000|2021-03-31
+B|2021|Medical and pharmaceutical|24553000000|3837000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3340000000|32000000|2021-03-31
+B|2022|Electronic equipment materials|71093000000|17082000000|2022-03-31
+B|2022|Medical and pharmaceutical|23467000000|2400000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3405000000|28000000|2022-03-31
+B|2023|Electronics materials|68419000000|15845000000|2023-03-31
+B|2023|Medical and pharmaceutical|25447000000|1906000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3472000000|26000000|2023-03-31
+B|2024|Electronics materials|71415000000|16456000000|2024-03-31
+B|2024|Medical and pharmaceutical|29269000000|3248000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4090000000|78000000|2024-03-31
+B|2025|Electronics materials|81703000000|21458000000|2025-03-31
+B|2025|Medical and pharmaceutical|31558000000|2049000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5749000000|262000000|2025-03-31
+B|2026|Electronics materials|95285000000|29177000000|2026-03-31
+B|2026|Medical and pharmaceutical|36490000000|5063000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6075000000|-95000000|2026-03-31

@@ -1,0 +1,37 @@
+#|4650|ＳＤエンターテイメント株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Game Operation|2257041000|33788000|2018-03-31
+B|2018|Fitness Operation|2069116000|143914000|2018-03-31
+B|2018|Bowling Operation|1118684000|99626000|2018-03-31
+B|2018|Facilities Operation|1201079000|121991000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1294707000|61737000|2018-03-31
+B|2019|Entertainment business|3530205000|252739000|2019-03-31
+B|2019|Well ness business|3118373000|216842000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|389685000|106983000|2019-03-31
+B|2020|Well ness business|3320392000|354960000|2020-03-31
+B|2020|Creation business|531601000|-66743000|2020-03-31
+B|2020|Real estate leasing business|332659000|178660000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|418329000|157537000|2020-03-31
+B|2021|Well ness business|2745033000|-66447000|2021-03-31
+B|2021|Creation business|305197000|-59190000|2021-03-31
+B|2021|Real estate leasing business|327342000|199099000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|284794000|-3920000|2021-03-31
+B|2022|Well ness business|3170342000|-78565000|2022-03-31
+B|2022|Creation business|228574000|-59112000|2022-03-31
+B|2022|Real estate leasing business|326226000|201532000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|261909000|212454000|2022-03-31
+B|2023|Well ness business|3243028000|142030000|2023-03-31
+B|2023|Creation business|142945000|-18428000|2023-03-31
+B|2023|Real estate leasing business|171288000|103868000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|217010000|164096000|2023-03-31
+B|2024|Well ness business|3299786000|145987000|2024-03-31
+B|2024|Creation business|75063000|-12606000|2024-03-31
+B|2024|Real estate leasing business|175137000|114284000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|185048000|155942000|2024-03-31
+B|2025|Well ness business|3623705000|113113000|2025-03-31
+B|2025|Creation business|66416000|2339000|2025-03-31
+B|2025|Real estate leasing business|168040000|110780000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|343666000|180960000|2025-03-31
+B|2026|Well ness business|4267190000|222352000|2026-03-31
+B|2026|Creation business|65410000|4142000|2026-03-31
+B|2026|Real estate leasing business|168711000|112205000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|653792000|120576000|2026-03-31
