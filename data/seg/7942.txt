@@ -1,0 +1,26 @@
+#|7942|株式会社ジェイエスピー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Extrusion|39024000000|2640000000|2018-03-31
+B|2018|Beads|69483000000|7219000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5777000000|138000000|2018-03-31
+B|2019|Extrusion|41388000000|2468000000|2019-03-31
+B|2019|Beads|68449000000|3782000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6295000000|156000000|2019-03-31
+B|2020|Extrusion|39795000000|2293000000|2020-03-31
+B|2020|Beads|67771000000|3783000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5808000000|103000000|2020-03-31
+B|2021|Extrusion|37595000000|2576000000|2021-03-31
+B|2021|Beads|59893000000|3550000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5179000000|96000000|2021-03-31
+B|2022|Extrusion|39076000000|2782000000|2022-03-31
+B|2022|Beads|68513000000|2620000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6536000000|212000000|2022-03-31
+B|2023|Extrusion|42443000000|1767000000|2023-03-31
+B|2023|Beads|82761000000|2038000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6508000000|166000000|2023-03-31
+B|2024|Extrusion|41956000000|2078000000|2024-03-31
+B|2024|Beads|87294000000|6542000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5800000000|82000000|2024-03-31
+B|2025|Extrusion|49385000000|1645000000|2025-03-31
+B|2025|Beads|92865000000|6373000000|2025-03-31
+B|2026|Extrusion|49550000000|2058000000|2026-03-31
+B|2026|Beads|95905000000|6633000000|2026-03-31

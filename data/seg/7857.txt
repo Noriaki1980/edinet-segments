@@ -1,0 +1,47 @@
+#|7857|セキ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Printing related, Reportable segments [member]|8381680000|218070000|2018-03-31
+B|2018|Paper and paperboard sales related, Reportable segments [member]|522427000|2836000|2018-03-31
+B|2018|Publishing and advertisement agency related, Reportable segments [member]|1235886000|5536000|2018-03-31
+B|2018|Art museum related, Reportable segments [member]|2873000|-31489000|2018-03-31
+B|2018|Catalog sales related, Reportable segments [member]|1598334000|63948000|2018-03-31
+B|2019|Printing related, Reportable segments [member]|8769928000|106436000|2019-03-31
+B|2019|Paper and paperboard sales related, Reportable segments [member]|497877000|-2100000|2019-03-31
+B|2019|Publishing and advertisement agency related, Reportable segments [member]|1207679000|14519000|2019-03-31
+B|2019|Art museum related, Reportable segments [member]|3477000|-27516000|2019-03-31
+B|2019|Catalog sales related, Reportable segments [member]|1669046000|74850000|2019-03-31
+B|2020|Printing related, Reportable segments [member]|8845881000|77471000|2020-03-31
+B|2020|Paper and paperboard sales related, Reportable segments [member]|498531000|-9641000|2020-03-31
+B|2020|Publishing and advertisement agency related, Reportable segments [member]|1138787000|3323000|2020-03-31
+B|2020|Art museum related, Reportable segments [member]|3230000|-24927000|2020-03-31
+B|2020|Catalog sales related, Reportable segments [member]|1930156000|76974000|2020-03-31
+B|2021|Printing related, Reportable segments [member]|8374003000|72840000|2021-03-31
+B|2021|Paper and paperboard sales related, Reportable segments [member]|369391000|-7349000|2021-03-31
+B|2021|Publishing and advertisement agency related, Reportable segments [member]|1166265000|13304000|2021-03-31
+B|2021|Art museum related, Reportable segments [member]|2273000|-26489000|2021-03-31
+B|2021|Catalog sales related, Reportable segments [member]|1708881000|60801000|2021-03-31
+B|2022|Printing related, Reportable segments [member]|8190990000|130224000|2022-03-31
+B|2022|Paper and paperboard sales related, Reportable segments [member]|370049000|-14574000|2022-03-31
+B|2022|Publishing and advertisement agency related, Reportable segments [member]|1113596000|31321000|2022-03-31
+B|2022|Art museum related, Reportable segments [member]|2395000|-24741000|2022-03-31
+B|2022|Catalog sales related, Reportable segments [member]|1488239000|66252000|2022-03-31
+B|2023|Printing related|8903987000|374368000|2023-03-31
+B|2023|Paper and paperboard sales related|362161000|-23609000|2023-03-31
+B|2023|Publishing and advertisement agency related, Reportable segments [member]|1189705000|44039000|2023-03-31
+B|2023|Art museum related|2784000|-20885000|2023-03-31
+B|2023|Catalog sales related|1447567000|67096000|2023-03-31
+B|2024|Printing related|8735557000|171320000|2024-03-31
+B|2024|Paper and paperboard sales related|402885000|-10710000|2024-03-31
+B|2024|Publishing and advertisement agency related, Reportable segments [member]|1299669000|50005000|2024-03-31
+B|2024|Art museum related|2775000|-20646000|2024-03-31
+B|2024|Catalog sales related|1547780000|69892000|2024-03-31
+B|2025|Printing related|8953395000|134988000|2025-03-31
+B|2025|Paper and paperboard sales related|353394000|-14050000|2025-03-31
+B|2025|Publishing and advertisement agency related|1345010000|56563000|2025-03-31
+B|2025|Art museum related|2973000|-18573000|2025-03-31
+B|2025|Catalog sales related|1647389000|65132000|2025-03-31
+B|2026|Printing related|8938852000|-97350000|2026-03-31
+B|2026|Paper and paperboard sales related|358117000|954000|2026-03-31
+B|2026|Publishing and advertisement agency related, Reportable segments [member]|1308536000|44588000|2026-03-31
+B|2026|Art museum related|3430000|-17563000|2026-03-31
+B|2026|Catalog sales related|1416152000|51891000|2026-03-31
+B|2026|Electronic commerce consultants related|107764000|-47900000|2026-03-31

@@ -1,0 +1,13 @@
+#|7957|フジコピアン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 6 FYs
+B|2020|Character printing recording media and office consumables related business, Reportable segment [member]|7160119000|1572611000|2020-12-31
+B|2020|Plastic molding business, Reportable segment [member]|384498000|128431000|2020-12-31
+B|2021|Character printing recording media and office consumables related business, Reportable segment [member]|8129659000|2147801000|2021-12-31
+B|2021|Plastic molding business, Reportable segment [member]|468850000|144538000|2021-12-31
+B|2022|Character printing recording media and office consumables related business|9132254000|2430043000|2022-12-31
+B|2022|Plastic molding business|719141000|254277000|2022-12-31
+B|2023|Character printing recording media and office consumables related business|7635802000|1189653000|2023-12-31
+B|2023|Plastic molding business|589231000|171176000|2023-12-31
+B|2024|Character printing recording media and office consumables related business|8616161000|2042051000|2024-12-31
+B|2024|Plastic molding business|367924000|64212000|2024-12-31
+B|2025|Character printing recording media and office consumables related business|8039291000|1699864000|2025-12-31
+B|2025|Plastic molding business|436270000|95743000|2025-12-31

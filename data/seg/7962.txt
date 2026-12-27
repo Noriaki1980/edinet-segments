@@ -1,0 +1,19 @@
+#|7962|株式会社キングジム|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-20 · 9 FYs
+B|2018|Stationery and office supply, Reportable segments [member]|27099735000|1832629000|2018-06-20
+B|2018|Interior life style, Reportable segments [member]|7688322000|53619000|2018-06-20
+B|2019|Stationery and office supply, Reportable segments [member]|26770131000|1356890000|2019-06-20
+B|2019|Interior life style, Reportable segments [member]|7559412000|14918000|2019-06-20
+B|2020|Stationery and office supply, Reportable segments [member]|26735486000|1216414000|2020-06-20
+B|2020|Interior life style, Reportable segments [member]|6719788000|-4744000|2020-06-20
+B|2021|Stationery and office supply, Reportable segments [member]|27690375000|1629254000|2021-06-20
+B|2021|Interior life style, Reportable segments [member]|8628695000|762779000|2021-06-20
+B|2022|Stationery and office supply, Reportable segments [member]|26060742000|526710000|2022-06-20
+B|2022|Interior life style, Reportable segments [member]|10575773000|462797000|2022-06-20
+B|2023|Stationery and office supply|25933563000|-20072000|2023-06-20
+B|2023|Interior life style|13460335000|370771000|2023-06-20
+B|2024|Stationery and office supply|26202284000|-421744000|2024-06-20
+B|2024|Interior life style|13350784000|148327000|2024-06-20
+B|2025|Stationery and office supply|25178093000|382663000|2025-06-20
+B|2025|Life style products|14461407000|131378000|2025-06-20
+B|2026|Stationery and office supply|24902916000|660305000|2026-06-20
+B|2026|Life style products|14231871000|451241000|2026-06-20

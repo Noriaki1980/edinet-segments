@@ -1,0 +1,30 @@
+#|7972|株式会社イトーキ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Office-products business, Reportable segments[member]|55324000000|2655000000|2017-12-31
+B|2017|Facilities equipment business, Reportable segments[member]|50531000000|569000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2829000000|-268000000|2017-12-31
+B|2018|Office-products business, Reportable segments[member]|61759000000|2125000000|2018-12-31
+B|2018|Facilities equipment business, Reportable segments[member]|54158000000|115000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2782000000|-316000000|2018-12-31
+B|2019|Office-products business, Reportable segments[member]|64659000000|703000000|2019-12-31
+B|2019|Facilities equipment business, Reportable segments[member]|55024000000|435000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2490000000|-235000000|2019-12-31
+B|2020|Office-products business, Reportable segments[member]|64633000000|1035000000|2020-12-31
+B|2020|Facilities equipment business, Reportable segments[member]|48952000000|686000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2624000000|76000000|2020-12-31
+B|2021|Workplace business, Reportable segment [member]|80594000000|1947000000|2021-12-31
+B|2021|Facilities equipment / Public business, Reportable segment [member]|33488000000|974000000|2021-12-31
+B|2021|IT / Sharing business, Reportable segment [member]|1757000000|-385000000|2021-12-31
+B|2022|Workplace business, Reportable segment [member]|85945000000|2579000000|2022-12-31
+B|2022|Facilities equipment / Public business|35667000000|1482000000|2022-12-31
+B|2022|IT / Sharing business|1624000000|449000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|87000000|71000000|2022-12-31
+B|2023|Workplace business|94257000000|6128000000|2023-12-31
+B|2023|Facilities equipment / Public business|36839000000|1906000000|2023-12-31
+B|2023|IT / Sharing business|1749000000|444000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|138000000|43000000|2023-12-31
+B|2024|Workplace business|102261000000|8047000000|2024-12-31
+B|2024|Facilities equipment / Public business|34572000000|1857000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1626000000|172000000|2024-12-31
+B|2025|Workplace business|111530000000|10998000000|2025-12-31
+B|2025|Facilities equipment / Public business|40569000000|2493000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1582000000|193000000|2025-12-31

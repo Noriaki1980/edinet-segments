@@ -1,0 +1,19 @@
+#|7898|株式会社ウッドワン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|House building materials and housing equipment|63811000000|1595000000|2018-03-31
+B|2018|Power generation|1147000000|238000000|2018-03-31
+B|2019|House building materials and housing equipment|61860000000|253000000|2019-03-31
+B|2019|Power generation|1152000000|217000000|2019-03-31
+B|2020|House building materials and housing equipment|62360000000|1717000000|2020-03-31
+B|2020|Power generation|1205000000|223000000|2020-03-31
+B|2021|House building materials and housing equipment|57808000000|2077000000|2021-03-31
+B|2021|Power generation|1267000000|265000000|2021-03-31
+B|2022|House building materials and housing equipment|65435000000|2154000000|2022-03-31
+B|2022|Power generation|1146000000|196000000|2022-03-31
+B|2023|House building materials and housing equipment|64734000000|683000000|2023-03-31
+B|2023|Power generation|1094000000|82000000|2023-03-31
+B|2024|House building materials and housing equipment|63714000000|-1012000000|2024-03-31
+B|2024|Power generation|1065000000|73000000|2024-03-31
+B|2025|House building materials and housing equipment|64101000000|1251000000|2025-03-31
+B|2025|Power generation|1055000000|59000000|2025-03-31
+B|2026|House building materials and housing equipment|64945000000|1024000000|2026-03-31
+B|2026|Power generation|1054000000|206000000|2026-03-31

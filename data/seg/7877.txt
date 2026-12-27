@@ -1,0 +1,19 @@
+#|7877|永大化工株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automobile parts related, Reportable segments[member]|6254834000|182682000|2018-03-31
+B|2018|Industrial materials related, Reportable segments[member]|1846828000|88232000|2018-03-31
+B|2019|Automobile parts related, Reportable segments[member]|6358941000|257364000|2019-03-31
+B|2019|Industrial materials related, Reportable segments[member]|1734262000|49053000|2019-03-31
+B|2020|Automobile parts related, Reportable segments[member]|5424151000|117076000|2020-03-31
+B|2020|Industrial materials related, Reportable segments[member]|2673664000|131539000|2020-03-31
+B|2021|Automobile parts related, Reportable segments[member]|4883819000|145608000|2021-03-31
+B|2021|Industrial materials related, Reportable segments[member]|2818001000|86192000|2021-03-31
+B|2022|Automobile parts related|4955313000|-10540000|2022-03-31
+B|2022|Industrial materials related|3333515000|103410000|2022-03-31
+B|2023|Automobile parts related|5084347000|-234655000|2023-03-31
+B|2023|Industrial materials related|3212022000|-77785000|2023-03-31
+B|2024|Automobile parts related|5992133000|155096000|2024-03-31
+B|2024|Industrial materials related|3096415000|-6227000|2024-03-31
+B|2025|Automobile parts related|5885949000|273950000|2025-03-31
+B|2025|Industrial materials related|2971713000|16829000|2025-03-31
+B|2026|Automobile parts related|6076506000|431171000|2026-03-31
+B|2026|Industrial materials related, Reportable segments[member]|3143960000|45918000|2026-03-31

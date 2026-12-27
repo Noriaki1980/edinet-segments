@@ -1,0 +1,19 @@
+#|7943|ニチハ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Exterior building materials business|105852000000|16004000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10291000000|226000000|2018-03-31
+B|2019|Exterior building materials business|108790000000|15256000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10369000000|394000000|2019-03-31
+B|2020|Exterior building materials business|113264000000|15648000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10458000000|460000000|2020-03-31
+B|2021|Exterior building materials business|110117000000|14990000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9825000000|49000000|2021-03-31
+B|2022|Exterior building materials business|119156000000|15469000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9442000000|269000000|2022-03-31
+B|2023|Exterior building materials business|128274000000|14452000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9789000000|108000000|2023-03-31
+B|2024|Exterior building materials business|133153000000|13005000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9637000000|68000000|2024-03-31
+B|2025|Exterior building materials business|138891000000|9685000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9587000000|47000000|2025-03-31
+B|2026|Exterior building materials business|134108000000|11957000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9632000000|166000000|2026-03-31

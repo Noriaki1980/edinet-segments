@@ -1,0 +1,34 @@
+#|7912|大日本印刷株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Information Communication, Reportable segments [member]|774997000000|21757000000|2018-03-31
+B|2018|Lifestyle and Industrial Supplies, Reportable segments [member]|392458000000|12127000000|2018-03-31
+B|2018|Electronics, Reportable segments [member]|188745000000|34100000000|2018-03-31
+B|2018|Beverages, Reportable segments [member]|56049000000|2244000000|2018-03-31
+B|2019|Information Communication, Reportable segments [member]|757902000000|24843000000|2019-03-31
+B|2019|Lifestyle and Industrial Supplies, Reportable segments [member]|395182000000|8378000000|2019-03-31
+B|2019|Electronics, Reportable segments [member]|192436000000|36912000000|2019-03-31
+B|2019|Beverages, Reportable segments [member]|55984000000|2121000000|2019-03-31
+B|2020|Information Communication, Reportable segments [member]|769749000000|30416000000|2020-03-31
+B|2020|Lifestyle and Industrial Supplies, Reportable segments [member]|390271000000|11144000000|2020-03-31
+B|2020|Electronics, Reportable segments [member]|186602000000|34135000000|2020-03-31
+B|2020|Beverages, Reportable segments [member]|55270000000|2047000000|2020-03-31
+B|2021|Information Communication, Reportable segments [member]|719476000000|19185000000|2021-03-31
+B|2021|Lifestyle and Industrial Supplies, Reportable segments [member]|367517000000|13965000000|2021-03-31
+B|2021|Electronics, Reportable segments [member]|197020000000|36690000000|2021-03-31
+B|2021|Beverages, Reportable segment [member]|51425000000|840000000|2021-03-31
+B|2022|Information Communication|696910000000|27616000000|2022-03-31
+B|2022|Lifestyle and Industrial Supplies|386447000000|13625000000|2022-03-31
+B|2022|Electronics|211094000000|46480000000|2022-03-31
+B|2022|Beverages|49694000000|690000000|2022-03-31
+B|2023|Information Communication|718413000000|26731000000|2023-03-31
+B|2023|Lifestyle and Industrial Supplies|399626000000|7380000000|2023-03-31
+B|2023|Electronics|203573000000|46936000000|2023-03-31
+B|2023|Beverages|51595000000|601000000|2023-03-31
+B|2024|Smart communication|717279000000|26162000000|2024-03-31
+B|2024|Life and Healthcare|472240000000|13347000000|2024-03-31
+B|2024|Electronics|235303000000|58152000000|2024-03-31
+B|2025|Smart communication, Reportable segment [member]|713977000000|34667000000|2025-03-31
+B|2025|Life and Healthcare, Reportable segment [member]|495855000000|23789000000|2025-03-31
+B|2025|Electronics|247776000000|57363000000|2025-03-31
+B|2026|Smart communication|748674000000|40002000000|2026-03-31
+B|2026|Life and Healthcare|512092000000|37260000000|2026-03-31
+B|2026|Electronics|251804000000|50702000000|2026-03-31

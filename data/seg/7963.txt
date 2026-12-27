@@ -1,0 +1,23 @@
+#|7963|興研株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Mask respirator business|7584308000|3654795000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|875559000|341458000|2017-12-31
+B|2018|Mask respirator business|7164217000|3338311000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1162439000|463703000|2018-12-31
+B|2019|Mask respirator business|7512544000|3490753000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1092786000|480266000|2019-12-31
+B|2020|Mask respirator business|9149079000|4374958000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1002960000|403949000|2020-12-31
+B|2021|Mask respirator business|8980293000|3979755000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1223026000|565748000|2021-12-31
+B|2022|Mask respirator business|9046055000|4247974000|2022-12-31
+B|2022|Environmental business|1252130000|537906000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|305958000|115429000|2022-12-31
+B|2023|Mask respirator business|9273599000|4160417000|2023-12-31
+B|2023|Environmental business|968182000|442363000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|345344000|131804000|2023-12-31
+B|2024|Mask respirator business|9314617000|4110686000|2024-12-31
+B|2024|Environmental business|1063608000|526974000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|384153000|188583000|2024-12-31
+B|2025|Mask respirator business|9564301000|4177678000|2025-12-31
+B|2025|Environmental business|1939382000|946848000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|353372000|154245000|2025-12-31

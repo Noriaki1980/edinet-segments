@@ -1,0 +1,17 @@
+#|7921|株式会社TAKARA & COMPANY|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-05-31 · 8 FYs
+B|2019|Disclosure-related business, Reportable segment [member]|17796982000|1756251000|2019-05-31
+B|2019|Interpretation and translation business, Reportable segment [member]|460828000|23753000|2019-05-31
+B|2020|Disclosure-related business, Reportable segment [member]|17493960000|1746259000|2020-05-31
+B|2020|Interpretation and translation business, Reportable segment [member]|1622826000|177727000|2020-05-31
+B|2021|Disclosure-related business, Reportable segment [member]|18967190000|2509752000|2021-05-31
+B|2021|Interpretation and translation business, Reportable segment [member]|5810272000|-437983000|2021-05-31
+B|2022|Disclosure-related business, Reportable segment [member]|18640965000|2763694000|2022-05-31
+B|2022|Interpretation and translation business, Reportable segment [member]|6676694000|223905000|2022-05-31
+B|2023|Disclosure-related business|19748714000|2648588000|2023-05-31
+B|2023|Interpretation and translation business|7819419000|544241000|2023-05-31
+B|2024|Disclosure-related business|21071662000|3368951000|2024-05-31
+B|2024|Interpretation and translation business, Reportable segment [member]|8206593000|528416000|2024-05-31
+B|2025|Disclosure-related business|21761376000|3361849000|2025-05-31
+B|2025|Interpretation and translation business|7917408000|388429000|2025-05-31
+B|2026|Disclosure-related business|22851696000|3786388000|2026-05-31
+B|2026|Interpretation and translation business|8303261000|468501000|2026-05-31

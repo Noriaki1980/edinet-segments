@@ -1,0 +1,25 @@
+#|7887|南海プライウッド株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Lumber-related business|16588960000|1120809000|2018-03-31
+B|2018|Electric wire-related business|1381881000|16990000|2018-03-31
+B|2019|Lumber-related business|17756404000|1562741000|2019-03-31
+B|2019|Electric wire-related business|1524116000|5207000|2019-03-31
+B|2020|Lumber-related business|18189355000|1699729000|2020-03-31
+B|2020|Electric wire-related business|1542318000|24424000|2020-03-31
+B|2021|Lumber-related business|17353688000|1537149000|2021-03-31
+B|2021|Electric wire-related business|1633824000|27251000|2021-03-31
+B|2021|Piping work-related business|419562000|55112000|2021-03-31
+B|2022|Lumber-related business|20073636000|2022172000|2022-03-31
+B|2022|Electric wire-related business|1344171000|44103000|2022-03-31
+B|2022|Piping work-related business|516886000|76289000|2022-03-31
+B|2023|Lumber-related business|20986339000|775698000|2023-03-31
+B|2023|Electric wire-related business|1577398000|40816000|2023-03-31
+B|2023|Piping work-related business|498257000|63934000|2023-03-31
+B|2024|Lumber-related business|21583402000|729294000|2024-03-31
+B|2024|Electric wire-related business|1634643000|25633000|2024-03-31
+B|2024|Piping work-related business|556697000|65850000|2024-03-31
+B|2025|Lumber-related business|22263621000|852086000|2025-03-31
+B|2025|Electric wire-related business|2085448000|23976000|2025-03-31
+B|2025|Piping work-related business|572373000|58515000|2025-03-31
+B|2026|Lumber-related business|26442259000|2103870000|2026-03-31
+B|2026|Electric wire-related business|2170970000|33758000|2026-03-31
+B|2026|Piping work-related business|523038000|51875000|2026-03-31

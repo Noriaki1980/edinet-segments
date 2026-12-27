@@ -1,0 +1,28 @@
+#|7966|リンテック株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Publishing material and industrial material, Reportable segments [member]|121691000000|3040000000|2018-03-31
+B|2018|Electronic and optics related, Reportable segments [member]|88882000000|11972000000|2018-03-31
+B|2018|Paper and work timber, Reportable segments [member]|38456000000|4996000000|2018-03-31
+B|2019|Publishing material and industrial material, Reportable segments [member]|122935000000|3761000000|2019-03-31
+B|2019|Electronic and optics related, Reportable segments [member]|90316000000|11150000000|2019-03-31
+B|2019|Paper and work timber, Reportable segments [member]|37689000000|2970000000|2019-03-31
+B|2020|Publishing material and industrial material, Reportable segments [member]|122436000000|928000000|2020-03-31
+B|2020|Electronic and optics related, Reportable segments [member]|81929000000|10981000000|2020-03-31
+B|2020|Paper and work timber, Reportable segments [member]|36361000000|3502000000|2020-03-31
+B|2021|Publishing material and industrial material, Reportable segments [member]|115745000000|-239000000|2021-03-31
+B|2021|Electronic and optics related, Reportable segments [member]|88976000000|14435000000|2021-03-31
+B|2021|Paper and work timber, Reportable segments [member]|31181000000|2740000000|2021-03-31
+B|2022|Publishing material and industrial material, Reportable segments [member]|132421000000|1373000000|2022-03-31
+B|2022|Electronic and optics related|91379000000|19176000000|2022-03-31
+B|2022|Paper and work timber|33035000000|971000000|2022-03-31
+B|2023|Publishing material and industrial material|173324000000|2958000000|2023-03-31
+B|2023|Electronic and optics related|78053000000|12463000000|2023-03-31
+B|2023|Paper and work timber|33225000000|-1688000000|2023-03-31
+B|2024|Publishing material and industrial material|168970000000|-1115000000|2024-03-31
+B|2024|Electronic and optics related|73892000000|11661000000|2024-03-31
+B|2024|Paper and work timber|33458000000|21000000|2024-03-31
+B|2025|Publishing material and industrial material|184647000000|5462000000|2025-03-31
+B|2025|Electronic and optics related|96312000000|18505000000|2025-03-31
+B|2025|Paper and work timber|35019000000|535000000|2025-03-31
+B|2026|Publishing material and industrial material|182644000000|1979000000|2026-03-31
+B|2026|Electronic and optics related|100726000000|22120000000|2026-03-31
+B|2026|Paper and work timber|36014000000|977000000|2026-03-31

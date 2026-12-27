@@ -1,0 +1,47 @@
+#|7860|エイベックス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Music, Reportable segments[member]|128181000000|6322000000|2018-03-31
+B|2018|Anime, Reportable segment [member]|11033000000|1407000000|2018-03-31
+B|2018|Digital, Reportable segment [member]|22674000000|1758000000|2018-03-31
+B|2018|Overseas Business, Reportable segment [member]|1397000000|-1445000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|88000000|156000000|2018-03-31
+B|2019|Music, Reportable segments[member]|129137000000|6749000000|2019-03-31
+B|2019|Anime, Reportable segment [member]|11552000000|-195000000|2019-03-31
+B|2019|Digital, Reportable segment [member]|17443000000|1625000000|2019-03-31
+B|2019|Overseas Business, Reportable segment [member]|1810000000|-1510000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|182000000|422000000|2019-03-31
+B|2020|Music, Reportable segments[member]|105332000000|2654000000|2020-03-31
+B|2020|AnimeandVisualContent, Reportable segment [member]|11444000000|824000000|2020-03-31
+B|2020|Digital, Reportable segment [member]|14167000000|1956000000|2020-03-31
+B|2020|Overseas Business, Reportable segment [member]|2331000000|-673000000|2020-03-31
+B|2020|Technology, Reportable segment [member]|1729000000|-950000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|463000000|214000000|2020-03-31
+B|2021|Music, Reportable segments[member]|42818000000|-2772000000|2021-03-31
+B|2021|AnimeandVisualContent, Reportable segment [member]|7792000000|-219000000|2021-03-31
+B|2021|Digital Platform, Reportable segment [member]|25935000000|-898000000|2021-03-31
+B|2021|Overseas Business, Reportable segment [member]|2190000000|-657000000|2021-03-31
+B|2021|Technology, Reportable segment [member]|1877000000|-1624000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|912000000|-144000000|2021-03-31
+B|2022|Music, Reportable segments[member]|54737000000|4540000000|2022-03-31
+B|2022|AnimeandVisualContent, Reportable segment [member]|9423000000|1259000000|2022-03-31
+B|2022|Digital Platform, Reportable segment [member]|26690000000|-575000000|2022-03-31
+B|2022|Overseas Business, Reportable segment [member]|2976000000|-402000000|2022-03-31
+B|2022|Technology, Reportable segment [member]|2904000000|-1697000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1704000000|-547000000|2022-03-31
+B|2023|Music|90067000000|2800000000|2023-03-31
+B|2023|AnimeandVisualContent|14065000000|609000000|2023-03-31
+B|2023|Digital|11983000000|-546000000|2023-03-31
+B|2023|Overseas Business, Reportable segment [member]|5199000000|470000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|246000000|40000000|2023-03-31
+B|2024|Music|109555000000|1888000000|2024-03-31
+B|2024|AnimeandVisualContent|15403000000|-129000000|2024-03-31
+B|2024|Digital|2720000000|-285000000|2024-03-31
+B|2024|Overseas Business|5657000000|-161000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50000000|-45000000|2024-03-31
+B|2025|Music|110255000000|-1180000000|2025-03-31
+B|2025|AnimeandVisualContent|17948000000|299000000|2025-03-31
+B|2025|Overseas Business|3445000000|-942000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|42000000|3000000|2025-03-31
+B|2026|Music|121438000000|3468000000|2026-03-31
+B|2026|AnimeandVisualContent|21123000000|1062000000|2026-03-31
+B|2026|Overseas Business|3952000000|-466000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|57000000|26000000|2026-03-31

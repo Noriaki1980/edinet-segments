@@ -1,0 +1,19 @@
+#|7976|三菱鉛筆株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Writing Instruments peripheral products business and writing instruments|64696000000|11719000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2550000000|107000000|2017-12-31
+B|2018|Writing Instruments peripheral products business and writing instruments|60086000000|8846000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2412000000|57000000|2018-12-31
+B|2019|Writing Instruments peripheral products business and writing instruments|59694000000|7138000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2340000000|45000000|2019-12-31
+B|2020|Writing Instruments peripheral products business and writing instruments|52861000000|5431000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2319000000|40000000|2020-12-31
+B|2021|Writing Instruments peripheral products business and writing instruments|59628000000|7441000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2265000000|43000000|2021-12-31
+B|2022|Writing Instruments peripheral products business and writing instruments|66722000000|9153000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2275000000|64000000|2022-12-31
+B|2023|Writing Instruments peripheral products business and writing instruments|72516000000|11725000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2285000000|97000000|2023-12-31
+B|2024|Writing Instruments peripheral products business and writing instruments|86490000000|12003000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2329000000|158000000|2024-12-31
+B|2025|Writing Instruments peripheral products business and writing instruments|87355000000|9480000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2458000000|176000000|2025-12-31

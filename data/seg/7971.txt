@@ -1,0 +1,20 @@
+#|7971|東リ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Product business|32167000000|2869000000|2018-03-31
+B|2018|Interior wholesaling and installation business|59123000000|968000000|2018-03-31
+B|2019|Product business|31431000000|1430000000|2019-03-31
+B|2019|Interior wholesaling and installation business|58924000000|942000000|2019-03-31
+B|2020|Product business|33141000000|1651000000|2020-03-31
+B|2020|Interior wholesaling and installation business|61560000000|1124000000|2020-03-31
+B|2021|Product business|28851000000|1353000000|2021-03-31
+B|2021|Interior wholesaling and installation business|57079000000|862000000|2021-03-31
+B|2022|Product business|29693000000|539000000|2022-03-31
+B|2022|Interior wholesaling and installation business|58820000000|876000000|2022-03-31
+B|2023|Product business|33056000000|2344000000|2023-03-31
+B|2023|Interior wholesaling and installation business|62174000000|1487000000|2023-03-31
+B|2024|Product business|36183000000|3540000000|2024-03-31
+B|2024|Interior wholesaling and installation business|66286000000|1952000000|2024-03-31
+B|2025|Product business|38027000000|2942000000|2025-03-31
+B|2025|Interior wholesaling and installation business|67681000000|2241000000|2025-03-31
+B|2026|Interior business|105022000000|5156000000|2026-03-31
+B|2026|Global business|2321000000|-275000000|2026-03-31
+B|2026|Building Materials and Other business|4993000000|219000000|2026-03-31

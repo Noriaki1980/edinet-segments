@@ -1,0 +1,28 @@
+#|7931|未来工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-20 · 9 FYs
+B|2018|electric facility materials and water supply devices|27043000000|3830000000|2018-03-20
+B|2018|wiring devices|5601000000|560000000|2018-03-20
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2529000000|430000000|2018-03-20
+B|2019|electric facility materials and water supply devices|27412000000|3337000000|2019-03-20
+B|2019|wiring devices|5998000000|622000000|2019-03-20
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2623000000|623000000|2019-03-20
+B|2020|electric facility materials and water supply devices|28396000000|3423000000|2020-03-20
+B|2020|wiring devices|6260000000|759000000|2020-03-20
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2916000000|696000000|2020-03-20
+B|2021|electric facility materials and water supply devices|27272000000|3509000000|2021-03-20
+B|2021|wiring devices|5938000000|563000000|2021-03-20
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2858000000|844000000|2021-03-20
+B|2022|electric facility materials and water supply devices|27924000000|3391000000|2022-03-20
+B|2022|wiring devices|6147000000|480000000|2022-03-20
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2832000000|774000000|2022-03-20
+B|2023|electric facility materials and water supply devices|30145000000|3613000000|2023-03-20
+B|2023|wiring devices|6451000000|428000000|2023-03-20
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2971000000|566000000|2023-03-20
+B|2024|electric facility materials and water supply devices|34120000000|6838000000|2024-03-20
+B|2024|wiring devices|6827000000|473000000|2024-03-20
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3143000000|706000000|2024-03-20
+B|2025|electric facility materials and water supply devices|34784000000|6400000000|2025-03-20
+B|2025|wiring devices|7329000000|698000000|2025-03-20
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2999000000|571000000|2025-03-20
+B|2026|electric facility materials and water supply devices|34733000000|5993000000|2026-03-20
+B|2026|wiring devices|8037000000|872000000|2026-03-20
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2902000000|711000000|2026-03-20

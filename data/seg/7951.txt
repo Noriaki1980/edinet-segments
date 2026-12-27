@@ -1,0 +1,28 @@
+#|7951|ヤマハ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Music, Reportable segments[member]|274486000000|34644000000|2018-03-31
+B|2018|Professional and consumer audio, Reportable segments [member]|121788000000|10715000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36692000000|3473000000|2018-03-31
+B|2019|Music, Reportable segments[member]|281993000000|42945000000|2019-03-31
+B|2019|Professional and consumer audio, Reportable segments [member]|120710000000|10618000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34713000000|2466000000|2019-03-31
+B|2020|Music, Reportable segment [member]|269371000000|37750000000|2020-03-31
+B|2020|Professional and consumer audio, Reportable segment [member]|114392000000|8571000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30462000000|30000000|2020-03-31
+B|2021|Music, Reportable segment [member]|238981000000|32417000000|2021-03-31
+B|2021|Professional and consumer audio, Reportable segment [member]|103813000000|7067000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|29836000000|1225000000|2021-03-31
+B|2022|Music, Reportable segment [member]|276153000000|37317000000|2022-03-31
+B|2022|Professional and consumer audio, Reportable segment [member]|96924000000|1536000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35119000000|4158000000|2022-03-31
+B|2023|Music, Reportable segment [member]|302653000000|36200000000|2023-03-31
+B|2023|Professional and consumer audio, Reportable segment [member]|107641000000|3466000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|41115000000|6200000000|2023-03-31
+B|2024|Music, Reportable segment [member]|305195000000|25317000000|2024-03-31
+B|2024|Professional and consumer audio|121108000000|6409000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36562000000|1926000000|2024-03-31
+B|2025|Music|296100000000|22068000000|2025-03-31
+B|2025|Professional and consumer audio|128382000000|11820000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37596000000|2832000000|2025-03-31
+B|2026|Music|304924000000|21218000000|2026-03-31
+B|2026|Professional and consumer audio|142444000000|10774000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17960000000|-113000000|2026-03-31

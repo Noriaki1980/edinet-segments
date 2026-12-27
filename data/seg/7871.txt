@@ -1,0 +1,25 @@
+#|7871|フクビ化学工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction materials, Reportable segments [member]|28926000000|2564000000|2018-03-31
+B|2018|Industrial materials, Reportable segments [member]|11251000000|727000000|2018-03-31
+B|2019|Construction materials, Reportable segments [member]|29556000000|2705000000|2019-03-31
+B|2019|Industrial materials, Reportable segments [member]|11454000000|1043000000|2019-03-31
+B|2020|Construction materials, Reportable segments [member]|30820000000|2801000000|2020-03-31
+B|2020|Industrial materials, Reportable segments [member]|10444000000|281000000|2020-03-31
+B|2021|Construction materials, Reportable segments [member]|27230000000|2352000000|2021-03-31
+B|2021|Industrial materials, Reportable segments [member]|8406000000|-42000000|2021-03-31
+B|2022|Construction materials|28214000000|2815000000|2022-03-31
+B|2022|Industrial materials|8527000000|-160000000|2022-03-31
+B|2023|Construction materials|30379000000|3433000000|2023-03-31
+B|2023|Industrial materials, Reportable segments [member]|9188000000|-348000000|2023-03-31
+B|2024|Construction materials|29671000000|3575000000|2024-03-31
+B|2024|Industrial materials|10065000000|-151000000|2024-03-31
+B|2025|Building Materials|25667000000|3577000000|2025-03-31
+B|2025|CSE, Reportable segment [member]|10059000000|326000000|2025-03-31
+B|2025|Precision Optical Coatings and Polymerization, Reportable segment [member]|1593000000|157000000|2025-03-31
+B|2025|Global business, Reportable segment [member]|2546000000|-122000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|109000000|-311000000|2025-03-31
+B|2026|Building Materials|25226000000|3737000000|2026-03-31
+B|2026|CSE|10160000000|497000000|2026-03-31
+B|2026|Precision Optical Coatings and Polymerization|2071000000|348000000|2026-03-31
+B|2026|Global business|2829000000|-29000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|308000000|-348000000|2026-03-31

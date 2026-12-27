@@ -1,0 +1,19 @@
+#|7981|タカラスタンダード株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Household equipment|188158000000|12237000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|245000000|103000000|2018-03-31
+B|2019|Household equipment|193000000000|11636000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|281000000|165000000|2019-03-31
+B|2020|Household equipment|201241000000|12425000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|279000000|205000000|2020-03-31
+B|2021|Household equipment|191878000000|10725000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|293000000|235000000|2021-03-31
+B|2022|Household equipment|211290000000|14183000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|296000000|244000000|2022-03-31
+B|2023|Household equipment|227158000000|10711000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|264000000|228000000|2023-03-31
+B|2024|Household equipment|234483000000|12199000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|255000000|227000000|2024-03-31
+B|2025|Household equipment|243149000000|15440000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|230000000|194000000|2025-03-31
+B|2026|Household equipment|252493000000|18851000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|262000000|231000000|2026-03-31

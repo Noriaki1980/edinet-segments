@@ -1,0 +1,28 @@
+#|7952|株式会社河合楽器製作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Musical instruments and Education|55536000000|1637000000|2018-03-31
+B|2018|Material processing|10844000000|1194000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4414000000|-4000000|2018-03-31
+B|2019|Musical instruments and Education|58586000000|2578000000|2019-03-31
+B|2019|Material processing|10606000000|1131000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3183000000|7000000|2019-03-31
+B|2020|Musical instruments and Education|57049000000|1814000000|2020-03-31
+B|2020|Material processing|9646000000|1124000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4605000000|142000000|2020-03-31
+B|2021|Musical instruments and Education|55147000000|2241000000|2021-03-31
+B|2021|Material processing|9112000000|1291000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3259000000|49000000|2021-03-31
+B|2022|Musical instruments and Education|69039000000|4862000000|2022-03-31
+B|2022|Material processing|11380000000|1765000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5283000000|115000000|2022-03-31
+B|2023|Musical instruments and Education|72927000000|3857000000|2023-03-31
+B|2023|Material processing|10450000000|1166000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4394000000|143000000|2023-03-31
+B|2024|Musical instruments and Education|65668000000|2353000000|2024-03-31
+B|2024|Material processing|9540000000|753000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4984000000|246000000|2024-03-31
+B|2025|Musical instruments and Education|58379000000|-701000000|2025-03-31
+B|2025|Material processing|9729000000|859000000|2025-03-31
+B|2025|Other Business|4809000000|236000000|2025-03-31
+B|2026|Musical instruments and Education|56492000000|-852000000|2026-03-31
+B|2026|Material processing|10343000000|756000000|2026-03-31
+B|2026|Other Business|5213000000|271000000|2026-03-31
