@@ -1,0 +1,17 @@
+#|4814|ネクストウェア株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Solution business, Reportable segment [member]|2780642000|40207000|2019-03-31
+B|2019|Entertainment business, Reportable segment [member]|209526000|-5337000|2019-03-31
+B|2020|Solution business, Reportable segment [member]|2866911000|-62623000|2020-03-31
+B|2020|Entertainment business, Reportable segment [member]|338066000|-43011000|2020-03-31
+B|2021|Solution business, Reportable segment [member]|2962966000|64500000|2021-03-31
+B|2021|Entertainment business, Reportable segment [member]|193171000|-46229000|2021-03-31
+B|2022|Solution business|2634535000|100086000|2022-03-31
+B|2022|Entertainment business|284455000|-47785000|2022-03-31
+B|2023|Solution business, Reportable segment [member]|2504321000|-2512000|2023-03-31
+B|2023|Entertainment business|386340000|-23027000|2023-03-31
+B|2024|Solution business|2377460000|-121386000|2024-03-31
+B|2024|Entertainment business|442761000|-10254000|2024-03-31
+B|2025|Solution business|2380459000|-78784000|2025-03-31
+B|2025|Entertainment business|629299000|2959000|2025-03-31
+B|2026|Solution business, Reportable segment [member]|2258212000|-208747000|2026-03-31
+B|2026|Entertainment business|617463000|-72669000|2026-03-31

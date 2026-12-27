@@ -1,0 +1,33 @@
+#|4689|LINEヤフー株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Media business, Reportable segment [member]|289285000000|156002000000|2018-03-31
+B|2018|Commerce, Reportable segment [member]|588456000000|82945000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19444000000|3822000000|2018-03-31
+B|2019|Media business, Reportable segment [member]|301880000000|141018000000|2019-03-31
+B|2019|Commerce, Reportable segment [member]|646443000000|55795000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6390000000|10225000000|2019-03-31
+B|2020|Commerce, Reportable segment [member]|740466000000|80739000000|2020-03-31
+B|2020|Media business, Reportable segment [member]|307672000000|154388000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4804000000|-4668000000|2020-03-31
+B|2021|Commerce, Reportable segment [member]|838024000000|111276000000|2021-03-31
+B|2021|Media business, Reportable segment [member]|339685000000|150105000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28137000000|-11068000000|2021-03-31
+B|2022|Media business|632777000000|250196000000|2022-03-31
+B|2022|Commerce, Reportable segment [member]|809130000000|79199000000|2022-03-31
+B|2022|Strategy|110415000000|-22609000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15098000000|-5952000000|2022-03-31
+B|2023|Media business|633914000000|247407000000|2023-03-31
+B|2023|Commerce|834618000000|94136000000|2023-03-31
+B|2023|Stragegy, Reportable segment [member]|189222000000|88706000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14622000000|-5922000000|2023-03-31
+B|2024|Media business|699906000000|187350000000|2024-03-31
+B|2024|Commerce|819663000000|76671000000|2024-03-31
+B|2024|Strategy|288220000000|-31514000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6872000000|-3143000000|2024-03-31
+B|2025|Media business|723768000000|216809000000|2025-03-31
+B|2025|Commerce|846116000000|103817000000|2025-03-31
+B|2025|Strategy|339886000000|34017000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7707000000|-645000000|2025-03-31
+B|2026|Media business|729339000000|210838000000|2026-03-31
+B|2026|Commerce|854892000000|87390000000|2026-03-31
+B|2026|Strategy|442277000000|68424000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9857000000|6154000000|2026-03-31

@@ -1,0 +1,23 @@
+#|4743|株式会社アイティフォー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|System solutions, Reportable segment [member]|6653877000|1765903000|2018-03-31
+B|2018|Service solutions, Reportable segment [member]|3251725000|524491000|2018-03-31
+B|2018|Infrastructure solutions, Reportable segment [member]|1925579000|391402000|2018-03-31
+B|2019|System solutions, Reportable segment [member]|7569552000|1967463000|2019-03-31
+B|2019|Service solutions, Reportable segment [member]|2872901000|509322000|2019-03-31
+B|2019|Infrastructure solutions, Reportable segment [member]|2112412000|384410000|2019-03-31
+B|2020|System solutions, Reportable segment [member]|8988942000|1797678000|2020-03-31
+B|2020|Service solutions, Reportable segment [member]|3475500000|619010000|2020-03-31
+B|2020|Infrastructure solutions, Reportable segment [member]|2775026000|597685000|2020-03-31
+B|2021|System solutions, Reportable segment [member]|8780333000|2282721000|2021-03-31
+B|2021|Service solutions, Reportable segment [member]|3797549000|503808000|2021-03-31
+B|2021|Infrastructure solutions, Reportable segment [member]|3712087000|835223000|2021-03-31
+B|2022|System development and sales|9855310000|1501513000|2022-03-31
+B|2022|Recurring|7166330000|1529876000|2022-03-31
+B|2023|System development and sales|10611902000|1778146000|2023-03-31
+B|2023|Recurring|7710480000|1439421000|2023-03-31
+B|2024|System development and sales|12117864000|1994211000|2024-03-31
+B|2024|Recurring|8534929000|1743470000|2024-03-31
+B|2025|System development and sales|11524496000|1700555000|2025-03-31
+B|2025|Recurring|9027757000|1832543000|2025-03-31
+B|2026|System development and sales|13671989000|1956082000|2026-03-31
+B|2026|Recurring|9429013000|1903683000|2026-03-31

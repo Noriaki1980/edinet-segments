@@ -1,0 +1,32 @@
+#|4732|株式会社ユー・エス・エス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Auto Auction|59521000000|35131000000|2018-03-31
+B|2018|Used Vehicle Sales/Purchases|9827000000|171000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5805000000|665000000|2018-03-31
+B|2019|Auto Auction|64684000000|36323000000|2019-03-31
+B|2019|Used Vehicle Sales/Purchases|9701000000|116000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5522000000|583000000|2019-03-31
+B|2020|Auto Auction|63350000000|35436000000|2020-03-31
+B|2020|Used Vehicle Sales/Purchases|9099000000|103000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5692000000|369000000|2020-03-31
+B|2021|Auto Auction|61048000000|35463000000|2021-03-31
+B|2021|Used Vehicle Sales/Purchases|8646000000|271000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5180000000|400000000|2021-03-31
+B|2022|Auto Auction|64858000000|40217000000|2022-03-31
+B|2022|Used Vehicle Sales/Purchases|9300000000|136000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7323000000|1200000000|2022-03-31
+B|2023|Auto Auction|69304000000|42267000000|2023-03-31
+B|2023|Used Vehicle Sales/Purchases|10391000000|130000000|2023-03-31
+B|2023|Recycling|8982000000|1333000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|99000000|27000000|2023-03-31
+B|2024|Auto Auction|75066000000|47414000000|2024-03-31
+B|2024|Used Vehicle Sales/Purchases|11431000000|331000000|2024-03-31
+B|2024|Recycling|10526000000|1164000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|580000000|-18000000|2024-03-31
+B|2025|Auto Auction|81843000000|53274000000|2025-03-31
+B|2025|Used Vehicle Sales/Purchases|12651000000|276000000|2025-03-31
+B|2025|Recycling|8407000000|542000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1119000000|23000000|2025-03-31
+B|2026|Auto Auction|89702000000|58584000000|2026-03-31
+B|2026|Used Vehicle Sales/Purchases|12470000000|380000000|2026-03-31
+B|2026|Recycling|10292000000|673000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1388000000|61000000|2026-03-31

@@ -1,0 +1,28 @@
+#|4813|株式会社ＡＣＣＥＳＳ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Domestic business, Reportable segment [member]|4267508000|363953000|2018-01-31
+B|2018|Europe and US business, Reportable segment [member]|2997583000|130605000|2018-01-31
+B|2018|Asia business, Reportable segment [member]|665580000|-72627000|2018-01-31
+B|2019|Domestic business, Reportable segment [member]|5025205000|670155000|2019-01-31
+B|2019|Overseas business, Reportable segment [member]|1064916000|84310000|2019-01-31
+B|2019|Network software business, Reportable segments [member]|2050233000|-221761000|2019-01-31
+B|2020|Domestic business, Reportable segment [member]|5884123000|643232000|2020-01-31
+B|2020|Network software business, Reportable segments [member]|2540436000|-171718000|2020-01-31
+B|2020|Overseas business, Reportable segment [member]|998384000|-85442000|2020-01-31
+B|2021|Domestic business, Reportable segment [member]|5257451000|-540096000|2021-01-31
+B|2021|Overseas business, Reportable segment [member]|430525000|-587621000|2021-01-31
+B|2021|Network business, Reportable segment [member]|1828756000|-1506914000|2021-01-31
+B|2022|Domestic business|6886652000|106254000|2022-01-31
+B|2022|Overseas business|499191000|-561024000|2022-01-31
+B|2022|Network business|2467806000|-2778577000|2022-01-31
+B|2023|IoT business|5455135000|66036000|2023-01-31
+B|2023|Network business|5355521000|-1941572000|2023-01-31
+B|2023|Global Web Platform business|2249435000|169750000|2023-01-31
+B|2024|IoT business|5267337000|-27034000|2024-01-31
+B|2024|Network business|9235580000|31633000|2024-01-31
+B|2024|Global Web Platform business, Reportable segment [member]|2070594000|-102836000|2024-01-31
+B|2025|IoT business|5576331000|156299000|2025-01-31
+B|2025|Global Web Platform business|2292974000|49820000|2025-01-31
+B|2025|Network business|8061597000|-2488324000|2025-01-31
+B|2026|IoT business|8469319000|308553000|2026-01-31
+B|2026|Global Web Platform business|2257277000|206078000|2026-01-31
+B|2026|Network business|8488986000|-3149882000|2026-01-31

@@ -1,0 +1,67 @@
+#|4827|ビジネス・ワンホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Real estate business|4756316000|460184000|2018-03-31
+B|2018|Condominium management business|1088669000|-22117000|2018-03-31
+B|2018|Lease business|687154000|235194000|2018-03-31
+B|2018|Software business|150282000|34669000|2018-03-31
+B|2018|Finance business|78820000|29344000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|41607000|8593000|2018-03-31
+B|2019|Real estate business|5825418000|508575000|2019-03-31
+B|2019|Condominium management business|1121734000|-34966000|2019-03-31
+B|2019|Lease business|671862000|305602000|2019-03-31
+B|2019|Hotel business industry|425786000|4016000|2019-03-31
+B|2019|Software business|183242000|61468000|2019-03-31
+B|2019|Finance business|77330000|22297000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32501000|12708000|2019-03-31
+B|2020|Real estate business|6402902000|360146000|2020-03-31
+B|2020|Condominium management business|1210428000|-9165000|2020-03-31
+B|2020|Lease business|724676000|366846000|2020-03-31
+B|2020|Hotel business industry|377769000|-71637000|2020-03-31
+B|2020|Furniture and home appliances rental business|104384000|17562000|2020-03-31
+B|2020|Software business|254515000|114988000|2020-03-31
+B|2020|Finance business|113472000|45828000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|39025000|22700000|2020-03-31
+B|2021|Real estate business|7046821000|523267000|2021-03-31
+B|2021|Condominium management business|1262706000|3212000|2021-03-31
+B|2021|Lease business|823772000|317436000|2021-03-31
+B|2021|Hotel business industry|8743000|-53681000|2021-03-31
+B|2021|Furniture and home appliances rental business|430860000|28001000|2021-03-31
+B|2021|Software business|163603000|28658000|2021-03-31
+B|2021|Finance business|82260000|12714000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44550000|22680000|2021-03-31
+B|2022|Real estate business|6899626000|637664000|2022-03-31
+B|2022|Condominium management business|1296967000|-22291000|2022-03-31
+B|2022|Lease business|1023445000|411629000|2022-03-31
+B|2022|Furniture and home appliances rental business|446934000|11216000|2022-03-31
+B|2022|Software business|154573000|8082000|2022-03-31
+B|2022|Finance business|114789000|44550000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|135046000|-11170000|2022-03-31
+B|2023|Real estate business|8391583000|844392000|2023-03-31
+B|2023|Condominium management business|1461293000|735000|2023-03-31
+B|2023|Lease business|1093830000|402326000|2023-03-31
+B|2023|Furniture and home appliances rental business|518776000|16841000|2023-03-31
+B|2023|Software business|180832000|32262000|2023-03-31
+B|2023|Finance business|224452000|40519000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|340366000|21484000|2023-03-31
+B|2024|Real estate business|9025705000|844435000|2024-03-31
+B|2024|Condominium management business|1649385000|-28472000|2024-03-31
+B|2024|Lease business|1154650000|443127000|2024-03-31
+B|2024|Furniture and home appliances rental business|647175000|25453000|2024-03-31
+B|2024|Software business|200387000|49769000|2024-03-31
+B|2024|Finance business|319632000|162773000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|412286000|2700000|2024-03-31
+B|2025|Real estate business|9905194000|830349000|2025-03-31
+B|2025|Condominium management business|1785808000|9655000|2025-03-31
+B|2025|Lease business|1207580000|478570000|2025-03-31
+B|2025|Furniture and home appliances rental business|727896000|25518000|2025-03-31
+B|2025|Software business|210097000|54661000|2025-03-31
+B|2025|Finance business|335756000|127685000|2025-03-31
+B|2025|Construction business|1590410000|96200000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|331375000|62554000|2025-03-31
+B|2026|Real estate business|9789348000|787846000|2026-03-31
+B|2026|Condominium management business|2000250000|96566000|2026-03-31
+B|2026|Lease business|1309978000|521660000|2026-03-31
+B|2026|Furniture and home appliances rental business|788115000|12335000|2026-03-31
+B|2026|Software business|224903000|56419000|2026-03-31
+B|2026|Finance business|429167000|65322000|2026-03-31
+B|2026|Construction business|2089013000|129626000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|264325000|64369000|2026-03-31

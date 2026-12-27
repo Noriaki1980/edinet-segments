@@ -1,0 +1,28 @@
+#|4746|株式会社東計電算|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Sales of information processing and software development|11919296000|2356216000|2017-12-31
+B|2017|sales of equipment sales|1096663000|151177000|2017-12-31
+B|2017|sales of leases and other|362809000|71649000|2017-12-31
+B|2018|Sales of information processing and software development|12919193000|2605564000|2018-12-31
+B|2018|sales of equipment sales|1634356000|217190000|2018-12-31
+B|2018|sales of leases and other|350880000|71345000|2018-12-31
+B|2019|Sales of information processing and software development|13637554000|2949827000|2019-12-31
+B|2019|sales of equipment sales|1288644000|229155000|2019-12-31
+B|2019|sales of leases and other|374252000|61613000|2019-12-31
+B|2020|Sales of information processing and software development|14282818000|2661615000|2020-12-31
+B|2020|sales of equipment sales|1180647000|175255000|2020-12-31
+B|2020|sales of leases and other|385321000|66660000|2020-12-31
+B|2021|Sales of information processing and software development|15108940000|3446856000|2021-12-31
+B|2021|sales of equipment sales|1302275000|233537000|2021-12-31
+B|2021|sales of leases and other|370981000|62286000|2021-12-31
+B|2022|Sales of information processing and software development|15850995000|4179503000|2022-12-31
+B|2022|sales of equipment sales|1412512000|289610000|2022-12-31
+B|2022|sales of leases and other|341720000|72263000|2022-12-31
+B|2023|Sales of information processing and software development|17127930000|4588641000|2023-12-31
+B|2023|sales of equipment sales|2080163000|399848000|2023-12-31
+B|2023|sales of leases and other|354384000|71562000|2023-12-31
+B|2024|Sales of information processing and software development|17843894000|5120227000|2024-12-31
+B|2024|sales of equipment sales|1459241000|391203000|2024-12-31
+B|2024|sales of leases and other|331107000|65029000|2024-12-31
+B|2025|Sales of information processing and software development|18703350000|5802075000|2025-12-31
+B|2025|sales of equipment sales|1778521000|402296000|2025-12-31
+B|2025|sales of leases and other|353785000|66561000|2025-12-31

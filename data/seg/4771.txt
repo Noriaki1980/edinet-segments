@@ -1,0 +1,49 @@
+#|4771|株式会社エフアンドエム|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Accounting service income|3033869000|826696000|2018-03-31
+B|2018|Consulting income|2534365000|920367000|2018-03-31
+B|2018|Business solution income|483336000|21705000|2018-03-31
+B|2018|Real estate lease income|112261000|50864000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|230950000|22178000|2018-03-31
+B|2019|Accounting service income|3216248000|963315000|2019-03-31
+B|2019|Consulting income|2898041000|998014000|2019-03-31
+B|2019|Business solution income|684869000|90905000|2019-03-31
+B|2019|Real estate lease income|114008000|34603000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|206348000|51842000|2019-03-31
+B|2020|Accounting service income|3322641000|1121594000|2020-03-31
+B|2020|Consulting income|2964904000|981103000|2020-03-31
+B|2020|Business solution income|955674000|-477558000|2020-03-31
+B|2020|Real estate lease income|112920000|33965000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|206922000|74065000|2020-03-31
+B|2021|Accounting service income|3446824000|1232444000|2021-03-31
+B|2021|Consulting income|2972054000|1054082000|2021-03-31
+B|2021|Business solution income|1451053000|-338081000|2021-03-31
+B|2021|Real estate lease income|110057000|33023000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|184731000|109663000|2021-03-31
+B|2022|Accounting service income|3663907000|1113583000|2022-03-31
+B|2022|Business solution income|2032567000|-12166000|2022-03-31
+B|2022|Consulting income|4823138000|2058718000|2022-03-31
+B|2022|Real estate lease income|110101000|34473000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|245361000|22068000|2022-03-31
+B|2023|Accounting service income|3956658000|1275228000|2023-03-31
+B|2023|Consulting income|5419826000|1928158000|2023-03-31
+B|2023|Business solution income|2939895000|323238000|2023-03-31
+B|2023|Real estate lease income|110638000|29189000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|272669000|71327000|2023-03-31
+B|2024|Accounting service income|4392990000|1286013000|2024-03-31
+B|2024|Consulting income|5934866000|1270506000|2024-03-31
+B|2024|Business solution income|4131654000|548993000|2024-03-31
+B|2024|Real estate lease income|106688000|30530000|2024-03-31
+B|2024|System development income|235159000|77832000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|60410000|5033000|2024-03-31
+B|2025|Accounting service income|4921746000|1610382000|2025-03-31
+B|2025|Consulting income|6618842000|1663172000|2025-03-31
+B|2025|Business solution income|5071104000|671382000|2025-03-31
+B|2025|Real estate lease income|108949000|29305000|2025-03-31
+B|2025|System development income|287262000|39542000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|58467000|4762000|2025-03-31
+B|2026|Accounting service income|5504927000|1873486000|2026-03-31
+B|2026|Consulting income|8192101000|2592211000|2026-03-31
+B|2026|Business solution income|6524523000|848512000|2026-03-31
+B|2026|Real estate lease income|108694000|27741000|2026-03-31
+B|2026|System development income|418768000|-353000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|58657000|6075000|2026-03-31

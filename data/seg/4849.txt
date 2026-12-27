@@ -1,0 +1,7 @@
+#|4849|エン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Hiring Business, Reportable segments[member]|30695000000|7052000000|2017-03-31
+B|2017|Education/Evaluation Business, Reportable segments [member]|1023000000|-176000000|2017-03-31
+B|2018|Hiring Business, Reportable segments[member]|39735000000|9691000000|2018-03-31
+B|2018|Education/Evaluation Business, Reportable segments [member]|975000000|30000000|2018-03-31
+B|2019|Hiring Business, Reportable segments[member]|47504000000|11578000000|2019-03-31
+B|2019|Education/Evaluation Business, Reportable segments [member]|1229000000|77000000|2019-03-31

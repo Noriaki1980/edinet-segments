@@ -1,0 +1,24 @@
+#|4725|株式会社CAC Holdings|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Systems development services, Reportable segments[member]|22060000000|-22000000|2017-12-31
+B|2017|Systems operation and maintenance services, Reportable segments[member]|18879000000|372000000|2017-12-31
+B|2017|BPO/BTO services, Reportable segments[member]|12328000000|348000000|2017-12-31
+B|2018|Domestic IT, Reportable segment [member]|29623000000|1041000000|2018-12-31
+B|2018|Overseas IT, Reportable segment [member]|9280000000|-308000000|2018-12-31
+B|2018|CRO, Reportable segment [member]|11002000000|693000000|2018-12-31
+B|2019|Domestic IT, Reportable segment [member]|31653000000|1640000000|2019-12-31
+B|2019|Overseas IT, Reportable segment [member]|10461000000|-46000000|2019-12-31
+B|2019|CRO, Reportable segment [member]|8568000000|-278000000|2019-12-31
+B|2020|Domestic IT, Reportable segment [member]|31852000000|1856000000|2020-12-31
+B|2020|Overseas IT, Reportable segment [member]|9865000000|445000000|2020-12-31
+B|2020|CRO, Reportable segment [member]|6820000000|-353000000|2020-12-31
+B|2021|Domestic IT|33586000000|2581000000|2021-12-31
+B|2021|Overseas IT|9507000000|303000000|2021-12-31
+B|2021|CRO|4841000000|812000000|2021-12-31
+B|2022|Domestic IT|36406000000|2476000000|2022-12-31
+B|2022|Overseas IT, Reportable segment [member]|11565000000|711000000|2022-12-31
+B|2023|Domestic IT|35905000000|3468000000|2023-12-31
+B|2023|Overseas IT|14633000000|1420000000|2023-12-31
+B|2024|Domestic IT|38866000000|3449000000|2024-12-31
+B|2024|Overseas IT, Reportable segment [member]|13196000000|1430000000|2024-12-31
+B|2025|Domestic IT|37282000000|3626000000|2025-12-31
+B|2025|Overseas IT, Reportable segment [member]|13306000000|1343000000|2025-12-31

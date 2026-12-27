@@ -1,0 +1,42 @@
+#|4766|株式会社ピーエイ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Information service business|1851873000|196272000|2017-12-31
+B|2017|Worker dispatch business|361060000|44638000|2017-12-31
+B|2017|Child care business|240394000|-49176000|2017-12-31
+B|2018|Information service business|1770924000|175273000|2018-12-31
+B|2018|Worker dispatch business|409004000|55431000|2018-12-31
+B|2018|Child care business|362404000|41111000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9541000|-25525000|2018-12-31
+B|2019|Information service business|1431374000|159739000|2019-12-31
+B|2019|Worker dispatch business|336198000|44641000|2019-12-31
+B|2019|Child care business|402362000|23670000|2019-12-31
+B|2019|Commercial facility business|57841000|-69976000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36435000|-5321000|2019-12-31
+B|2020|Information service business|906723000|59175000|2020-12-31
+B|2020|Worker dispatch business|290119000|23428000|2020-12-31
+B|2020|Child care business|324435000|16733000|2020-12-31
+B|2020|Commercial facility business|63445000|-105054000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15905000|-1761000|2020-12-31
+B|2021|Information service business|856751000|171500000|2021-12-31
+B|2021|Worker dispatch business|325288000|29941000|2021-12-31
+B|2021|Child care business|310483000|27064000|2021-12-31
+B|2021|Commercial facility business|70030000|-70021000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19529000|-13033000|2021-12-31
+B|2022|Information service business|934665000|262333000|2022-12-31
+B|2022|Worker dispatch business|286921000|17386000|2022-12-31
+B|2022|Child care business|336807000|18101000|2022-12-31
+B|2022|Commercial facility business|87419000|-34402000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20604000|-5671000|2022-12-31
+B|2023|Information service business|1007272000|306704000|2023-12-31
+B|2023|Worker dispatch business|277060000|8221000|2023-12-31
+B|2023|Child care business|394764000|-676000|2023-12-31
+B|2023|Commercial facility business|86675000|-15593000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20722000|-8564000|2023-12-31
+B|2024|Human Resources Solutions business|981608000|269919000|2024-12-31
+B|2024|Worker dispatch business|332029000|20282000|2024-12-31
+B|2024|Child care business|501682000|6370000|2024-12-31
+B|2024|Commercial facility business|61236000|-25290000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|633000|-7024000|2024-12-31
+B|2025|Human Resources Solutions business|950162000|253184000|2025-12-31
+B|2025|Worker dispatch business|369331000|38002000|2025-12-31
+B|2025|Child care business|606554000|23022000|2025-12-31
+B|2025|Commercial facility business|95055000|-13637000|2025-12-31

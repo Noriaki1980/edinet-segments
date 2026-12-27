@@ -1,0 +1,44 @@
+#|4751|株式会社サイバーエージェント|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Media, Reportable segmemts [member]|24728000000|-17764000000|2018-09-30
+B|2018|Game business, Reportable segments [member]|146154000000|25303000000|2018-09-30
+B|2018|Internet advertisement business, Reportable segments [member]|228442000000|21340000000|2018-09-30
+B|2018|Investment development business, Reportable segments [member]|4263000000|2631000000|2018-09-30
+B|2018|Other|15922000000|1819000000|2018-09-30
+B|2019|Media, Reportable segmemts [member]|29736000000|-17838000000|2019-09-30
+B|2019|Game business, Reportable segments [member]|151806000000|26040000000|2019-09-30
+B|2019|Internet advertisement business, Reportable segments [member]|248192000000|20609000000|2019-09-30
+B|2019|Investment development business, Reportable segments [member]|6428000000|4593000000|2019-09-30
+B|2019|Other|17446000000|907000000|2019-09-30
+B|2020|Media, Reportable segmemts [member]|49625000000|-18267000000|2020-09-30
+B|2020|Game business, Reportable segments [member]|155517000000|30337000000|2020-09-30
+B|2020|Internet advertisement business, Reportable segments [member]|251446000000|21071000000|2020-09-30
+B|2020|Investment development business, Reportable segments [member]|4092000000|3068000000|2020-09-30
+B|2020|Other|17885000000|1300000000|2020-09-30
+B|2021|Media, Reportable segmemts [member]|76128000000|-15141000000|2021-09-30
+B|2021|Internet advertisement business, Reportable segments [member]|302083000000|22570000000|2021-09-30
+B|2021|Game business, Reportable segments [member]|262365000000|96445000000|2021-09-30
+B|2021|Investment development business, Reportable segments [member]|6441000000|4408000000|2021-09-30
+B|2021|Other|19441000000|479000000|2021-09-30
+B|2022|Media, Reportable segmemts [member]|102532000000|-12419000000|2022-09-30
+B|2022|Internet advertisement business, Reportable segments [member]|353220000000|24464000000|2022-09-30
+B|2022|Game business, Reportable segments [member]|227987000000|60531000000|2022-09-30
+B|2022|Investment development business, Reportable segments [member]|4438000000|2524000000|2022-09-30
+B|2022|Other|22396000000|-16000000|2022-09-30
+B|2023|Media|132384000000|-11523000000|2023-09-30
+B|2023|Internet advertisement business|381206000000|18317000000|2023-09-30
+B|2023|Game business|178618000000|22708000000|2023-09-30
+B|2023|Investment development business|3198000000|1840000000|2023-09-30
+B|2023|Other|24799000000|358000000|2023-09-30
+B|2024|Media|160555000000|-1927000000|2024-09-30
+B|2024|Internet advertisement business|414781000000|22217000000|2024-09-30
+B|2024|Game business|195648000000|30569000000|2024-09-30
+B|2024|Investment development business|6342000000|426000000|2024-09-30
+B|2024|Other|25668000000|478000000|2024-09-30
+B|2025|Media and IP|217164000000|7291000000|2025-09-30
+B|2025|Internet advertisement business, Reportable segments [member]|438811000000|17602000000|2025-09-30
+B|2025|Game business|216391000000|60063000000|2025-09-30
+B|2025|Investment development business|1663000000|-1515000000|2025-09-30
+B|2026|Media and IP|232290000000|14804000000|2026-09-30
+B|2026|Internet advertisement business|461027000000|18521000000|2026-09-30
+B|2026|Game business|276942000000|60021000000|2026-09-30
+B|2026|Investment development business|358000000|-2007000000|2026-09-30

@@ -1,0 +1,46 @@
+#|4763|株式会社クリーク・アンド・リバー社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Creative field (Japan)|24544808000|1314633000|2020-02-28
+B|2020|Creative field (Korea)|67658000|-66563000|2020-02-28
+B|2020|Medical field|4066151000|740178000|2020-02-28
+B|2020|Accounting And Legal Field|2113152000|232612000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2154636000|-132137000|2020-02-28
+B|2020|Creative field (Japan)|24544808000|1314633000|2020-02-29
+B|2020|Medical field|4066151000|740178000|2020-02-29
+B|2020|Accounting And Legal Field|2113152000|232612000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2222295000|-198700000|2020-02-29
+B|2021|Creative field (Japan)|26025810000|1775207000|2021-02-28
+B|2021|Creative field (Korea)|3269343000|-49829000|2021-02-28
+B|2021|Medical field|3923348000|723786000|2021-02-28
+B|2021|Accounting And Legal Field|1986906000|100478000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2108726000|-104347000|2021-02-28
+B|2022|Creative field (Japan)|29444319000|2478754000|2022-02-28
+B|2022|Creative field (Korea)|3468936000|176000|2022-02-28
+B|2022|Medical field|4406003000|869038000|2022-02-28
+B|2022|Accounting And Legal Field|2109220000|118832000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2371318000|-32903000|2022-02-28
+B|2023|Creative field (Japan)|30359639000|2749239000|2023-02-28
+B|2023|Creative field (Korea)|3458599000|-16646000|2023-02-28
+B|2023|Medical field|5226844000|1339109000|2023-02-28
+B|2023|Accounting And Legal Field|2306554000|159713000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2769561000|-275492000|2023-02-28
+B|2024|Creative field (Japan)|34977704000|2878475000|2024-02-28
+B|2024|Creative field (Korea)|3553167000|-41462000|2024-02-28
+B|2024|Medical field|5417292000|1293591000|2024-02-28
+B|2024|Accounting And Legal Field|2488358000|171182000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3363169000|-200173000|2024-02-28
+B|2024|Creative field (Japan)|34977704000|2878475000|2024-02-29
+B|2024|Creative field (Korea)|3553167000|-41462000|2024-02-29
+B|2024|Medical field|5417292000|1293591000|2024-02-29
+B|2024|Accounting And Legal Field|2488358000|171182000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3363169000|-200173000|2024-02-29
+B|2025|Creative field (Japan)|35217698000|2532992000|2025-02-28
+B|2025|Creative field (Korea)|3078195000|-10245000|2025-02-28
+B|2025|Medical field|5307928000|1083937000|2025-02-28
+B|2025|Accounting And Legal Field|2442608000|116412000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4229370000|-83534000|2025-02-28
+B|2026|Creative field (Japan)|39500438000|2890773000|2026-02-28
+B|2026|Creative field (Korea)|3106317000|-39185000|2026-02-28
+B|2026|Medical field|5782514000|1437871000|2026-02-28
+B|2026|Accounting And Legal Field|2336050000|99908000|2026-02-28
+B|2026|CRES field|6231809000|643560000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4436808000|-106248000|2026-02-28

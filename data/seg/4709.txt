@@ -1,0 +1,10 @@
+#|4709|株式会社ＩＤホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2019-03-31 · 3 FYs
+B|2017|System Operation Management|12070485000|1823555000|2017-03-31
+B|2017|Software Development|8609188000|1216633000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|875200000|-73363000|2017-03-31
+B|2018|System Operation Management|13589583000|2046202000|2018-03-31
+B|2018|Software Development|8499229000|1233346000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1118648000|69430000|2018-03-31
+B|2019|System Operation Management|16108744000|2375492000|2019-03-31
+B|2019|Software Development|9282569000|1662632000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1124005000|86689000|2019-03-31

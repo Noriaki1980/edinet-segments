@@ -1,0 +1,31 @@
+#|4848|株式会社フルキャストホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Short-term operation support business, Reportable segments[member]|26555000000|4881000000|2017-12-31
+B|2017|Sales support business, Reportable segment [member]|3596000000|255000000|2017-12-31
+B|2017|Security business and other, Reportable segment [member]|1915000000|116000000|2017-12-31
+B|2018|Short-term operation support business, Reportable segments[member]|33417000000|6597000000|2018-12-31
+B|2018|Sales support business, Reportable segment [member]|3313000000|137000000|2018-12-31
+B|2018|Security business and other, Reportable segment [member]|2122000000|181000000|2018-12-31
+B|2019|Short-term operation support business, Reportable segments[member]|38662000000|7738000000|2019-12-31
+B|2019|Sales support business, Reportable segment [member]|3473000000|168000000|2019-12-31
+B|2019|Security business and other, Reportable segment [member]|2344000000|252000000|2019-12-31
+B|2020|Short-term operation support business, Reportable segments[member]|36700000000|6264000000|2020-12-31
+B|2020|Sales support business, Reportable segment [member]|4377000000|449000000|2020-12-31
+B|2020|Security business and other, Reportable segment [member]|2149000000|276000000|2020-12-31
+B|2021|Short-term operation support business|46550000000|8181000000|2021-12-31
+B|2021|Sales support business, Reportable segment [member]|3520000000|87000000|2021-12-31
+B|2021|Security business and other|2296000000|319000000|2021-12-31
+B|2022|Short-term operation support business|59439000000|10533000000|2022-12-31
+B|2022|Sales support business, Reportable segment [member]|2882000000|89000000|2022-12-31
+B|2022|Security business and other|2324000000|263000000|2022-12-31
+B|2023|Short-term operation support business|59019000000|9318000000|2023-12-31
+B|2023|Sales support business|3111000000|134000000|2023-12-31
+B|2023|Restaurant business|4475000000|188000000|2023-12-31
+B|2023|Security business and other|2369000000|229000000|2023-12-31
+B|2024|Short-term operation support business|55228000000|8324000000|2024-12-31
+B|2024|Sales support business, Reportable segment [member]|3321000000|222000000|2024-12-31
+B|2024|Restaurant business|7640000000|547000000|2024-12-31
+B|2024|Security business and other|2367000000|196000000|2024-12-31
+B|2025|Short-term operation support business|61097000000|8469000000|2025-12-31
+B|2025|Sales support business|5050000000|247000000|2025-12-31
+B|2025|Restaurant business|7442000000|456000000|2025-12-31
+B|2025|Security business and other|3639000000|530000000|2025-12-31

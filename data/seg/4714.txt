@@ -1,0 +1,55 @@
+#|4714|株式会社リソー教育グループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|The enterprise for an individual juku school|13575133000|1152799000|2020-02-28
+B|2020|The enterprise tutoring professional tutors|5147908000|567842000|2020-02-28
+B|2020|The enterprise which educates a small child|4800859000|772092000|2020-02-28
+B|2020|In-school private education services|1499550000|82788000|2020-02-28
+B|2020|Personality enrichment camp education business|1669283000|79589000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12163000|10727000|2020-02-28
+B|2020|The enterprise for an individual juku school|13575133000|1152799000|2020-02-29
+B|2020|The enterprise tutoring professional tutors|5147908000|567842000|2020-02-29
+B|2020|The enterprise which educates a small child|4800859000|772092000|2020-02-29
+B|2020|In-school private education services|1499550000|82788000|2020-02-29
+B|2020|Personality enrichment camp education business|1669283000|79589000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12163000|10727000|2020-02-29
+B|2021|The enterprise for an individual juku school|13613228000|143674000|2021-02-28
+B|2021|The enterprise tutoring professional tutors|4753694000|358619000|2021-02-28
+B|2021|The enterprise which educates a small child|4843374000|738367000|2021-02-28
+B|2021|In-school private education services|1344812000|-272868000|2021-02-28
+B|2021|Personality enrichment camp education business|635200000|-144402000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11275000|9030000|2021-02-28
+B|2022|The enterprise for an individual juku school|15830671000|1234267000|2022-02-28
+B|2022|The enterprise tutoring professional tutors|5147060000|353640000|2022-02-28
+B|2022|The enterprise which educates a small child|6003505000|1180563000|2022-02-28
+B|2022|In-school private education services|2022280000|36423000|2022-02-28
+B|2022|Personality enrichment camp education business|990535000|-39602000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14822000|28816000|2022-02-28
+B|2023|The enterprise for an individual juku school|16520213000|1114433000|2023-02-28
+B|2023|The enterprise tutoring professional tutors|5067865000|286371000|2023-02-28
+B|2023|The enterprise which educates a small child|5782712000|707700000|2023-02-28
+B|2023|In-school private education services|2570564000|21899000|2023-02-28
+B|2023|Personality enrichment camp education business|1532822000|10888000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14254000|22541000|2023-02-28
+B|2024|The enterprise for an individual juku school|16830293000|843357000|2024-02-28
+B|2024|The enterprise tutoring professional tutors|5028844000|426400000|2024-02-28
+B|2024|The enterprise which educates a small child|5713948000|614448000|2024-02-28
+B|2024|In-school private education services|2925685000|306938000|2024-02-28
+B|2024|Personality enrichment camp education business|1699683000|13728000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16596000|16688000|2024-02-28
+B|2024|The enterprise for an individual juku school|16830293000|837204000|2024-02-29
+B|2024|The enterprise tutoring professional tutors|5028844000|421135000|2024-02-29
+B|2024|The enterprise which educates a small child|5713948000|584552000|2024-02-29
+B|2024|In-school private education services|2925685000|306938000|2024-02-29
+B|2024|Personality enrichment camp education business|1699683000|13728000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16596000|16688000|2024-02-29
+B|2025|The enterprise for an individual juku school|17671386000|1163643000|2025-02-28
+B|2025|The enterprise tutoring professional tutors|4932147000|355658000|2025-02-28
+B|2025|The enterprise which educates a small child|5708989000|454066000|2025-02-28
+B|2025|In-school private education services|3438886000|488374000|2025-02-28
+B|2025|Personality enrichment camp education business|1625808000|47122000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17725000|15323000|2025-02-28
+B|2026|The enterprise for an individual juku school|17855547000|1372311000|2026-02-28
+B|2026|The enterprise tutoring professional tutors|5160192000|397630000|2026-02-28
+B|2026|The enterprise which educates a small child|5746856000|148192000|2026-02-28
+B|2026|In-school private education services|3744557000|388119000|2026-02-28
+B|2026|Personality enrichment camp education business|1712998000|68219000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20775000|13812000|2026-02-28

@@ -1,0 +1,28 @@
+#|4840|株式会社トライアイズ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Construction consulting business|1028456000|-40225000|2017-12-31
+B|2017|Fashion brand business|679899000|-6427000|2017-12-31
+B|2017|investment business|69056000|17353000|2017-12-31
+B|2018|Construction consulting business|853631000|-95174000|2018-12-31
+B|2018|Fashion brand business|533839000|-16674000|2018-12-31
+B|2018|investment business|124866000|51869000|2018-12-31
+B|2019|investment business|192071000|73492000|2019-12-31
+B|2019|Construction consulting business|1106885000|133492000|2019-12-31
+B|2019|Fashion brand business|416233000|25335000|2019-12-31
+B|2020|Construction consulting business|528259000|-47180000|2020-12-31
+B|2020|Fashion brand business|275766000|-48464000|2020-12-31
+B|2020|investment business|200256000|134953000|2020-12-31
+B|2021|investment business|143278000|-6199000|2021-12-31
+B|2021|Construction consulting business|611686000|-41962000|2021-12-31
+B|2021|Fashion brand business|249766000|-147691000|2021-12-31
+B|2022|Construction consulting business|361145000|70597000|2022-12-31
+B|2022|Fashion brand business|224671000|23754000|2022-12-31
+B|2022|investment business|136074000|-100843000|2022-12-31
+B|2023|Construction consulting business|297711000|65099000|2023-12-31
+B|2023|Fashion brand business|236350000|40518000|2023-12-31
+B|2023|investment business|102040000|40507000|2023-12-31
+B|2024|Construction consulting business|286341000|75335000|2024-12-31
+B|2024|Fashion brand business|211627000|15178000|2024-12-31
+B|2024|investment business|463330000|142903000|2024-12-31
+B|2025|Construction consulting business|333652000|53432000|2025-12-31
+B|2025|Fashion brand business|164661000|25371000|2025-12-31
+B|2025|Real Estate Investment business|926111000|-65288000|2025-12-31

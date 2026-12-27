@@ -1,0 +1,36 @@
+#|4754|株式会社トスネット|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Guard, Reportable segments[member]|8853856000|318565000|2018-09-30
+B|2018|Building maintenance, Reportable segments[member]|176616000|5528000|2018-09-30
+B|2018|Mailing service, Reportable segments[member]|645035000|6009000|2018-09-30
+B|2018|Power supply, Reportable segments[member]|694587000|61515000|2018-09-30
+B|2019|Guard, Reportable segments[member]|9199072000|428944000|2019-09-30
+B|2019|Building maintenance, Reportable segments[member]|160662000|432000|2019-09-30
+B|2019|Mailing service, Reportable segments[member]|681300000|-1590000|2019-09-30
+B|2019|Power supply, Reportable segments[member]|720184000|86470000|2019-09-30
+B|2020|Guard, Reportable segments[member]|8879052000|177958000|2020-09-30
+B|2020|Building maintenance, Reportable segments[member]|157349000|5689000|2020-09-30
+B|2020|Mailing service, Reportable segments[member]|541491000|-6175000|2020-09-30
+B|2020|Power supply, Reportable segments[member]|370563000|-196709000|2020-09-30
+B|2021|Guard, Reportable segments[member]|8874588000|413530000|2021-09-30
+B|2021|Building maintenance, Reportable segments[member]|184406000|8452000|2021-09-30
+B|2021|Mailing service, Reportable segments[member]|459810000|-2562000|2021-09-30
+B|2021|Power supply, Reportable segments[member]|400094000|-127750000|2021-09-30
+B|2022|Guard, Reportable segments[member]|8688492000|47896000|2022-09-30
+B|2022|Building maintenance|206401000|3559000|2022-09-30
+B|2022|Mailing service|393229000|-16224000|2022-09-30
+B|2022|Power supply|742090000|164586000|2022-09-30
+B|2023|Guard|9296786000|4651000|2023-09-30
+B|2023|Building maintenance|228004000|-1386000|2023-09-30
+B|2023|Mailing service|435403000|2398000|2023-09-30
+B|2023|Power supply|976906000|288420000|2023-09-30
+B|2024|Guard|9808118000|18437000|2024-09-30
+B|2024|Building maintenance|242295000|-462000|2024-09-30
+B|2024|Mailing service|431838000|7439000|2024-09-30
+B|2024|Power supply|1077493000|324646000|2024-09-30
+B|2025|Guard|10207403000|-29340000|2025-09-30
+B|2025|Building maintenance|187330000|-4823000|2025-09-30
+B|2025|Mailing service|354152000|7335000|2025-09-30
+B|2025|Power supply|1158114000|374037000|2025-09-30
+B|2026|Guard|10167479000|-154647000|2026-09-30
+B|2026|Building maintenance, Reportable segments[member]|79791000|-1969000|2026-09-30
+B|2026|Power supply|1269470000|384919000|2026-09-30

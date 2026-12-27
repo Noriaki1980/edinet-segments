@@ -1,0 +1,25 @@
+#|4722|フューチャー株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|IT consulting and service business|29520022000|4777380000|2017-12-31
+B|2017|Business innovation business|6745755000|-363491000|2017-12-31
+B|2018|IT consulting and service business|32883395000|5651265000|2018-12-31
+B|2018|Business innovation business|7335250000|-146242000|2018-12-31
+B|2019|IT consulting and service business|37340366000|6261524000|2019-12-31
+B|2019|Business innovation business|8049420000|26540000|2019-12-31
+B|2020|IT consulting and service business|35436246000|4900852000|2020-12-31
+B|2020|Business innovation business|8868369000|462481000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6626000|-21088000|2020-12-31
+B|2021|IT consulting and service business|39160621000|8925021000|2021-12-31
+B|2021|Business innovation business|9521722000|413037000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16205000|262630000|2021-12-31
+B|2022|IT consulting and service business|45487000000|12910000000|2022-12-31
+B|2022|Business innovation business|8204000000|-272000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|46000000|-72000000|2022-12-31
+B|2023|IT consulting and service business|50750000000|13705000000|2023-12-31
+B|2023|Business innovation business|8259000000|-144000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|314000000|-123000000|2023-12-31
+B|2024|IT Consulting and Service Business, Reportable segment [member]|60798000000|14538000000|2024-12-31
+B|2024|Business innovation business|8895000000|381000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|185000000|-133000000|2024-12-31
+B|2025|IT Consulting and Service Business|67445000000|16381000000|2025-12-31
+B|2025|Business innovation business|8341000000|178000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|206000000|-84000000|2025-12-31

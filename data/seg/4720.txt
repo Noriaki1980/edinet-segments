@@ -1,0 +1,19 @@
+#|4720|株式会社城南進学研究社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Education business, Reportable segments [member]|6696902000|200597000|2018-03-31
+B|2018|Sports business, Reportable segments [member]|327247000|103468000|2018-03-31
+B|2019|Sports business, Reportable segments [member]|349855000|108099000|2019-03-31
+B|2019|Education business, Reportable segments [member]|6591844000|-492356000|2019-03-31
+B|2020|Sports business, Reportable segments [member]|357636000|109535000|2020-03-31
+B|2020|Education business, Reportable segments [member]|6388560000|-781992000|2020-03-31
+B|2021|Education business, Reportable segments [member]|5473010000|-638838000|2021-03-31
+B|2021|Sports business, Reportable segments [member]|236652000|930000|2021-03-31
+B|2022|Education business|5892342000|297000|2022-03-31
+B|2022|Sports business|362127000|77821000|2022-03-31
+B|2023|Education business|5586605000|-102668000|2023-03-31
+B|2023|Sports business|359218000|69857000|2023-03-31
+B|2024|Education business, Reportable segments [member]|5485435000|-45518000|2024-03-31
+B|2024|Sports business|366490000|75217000|2024-03-31
+B|2025|Education business, Reportable segments [member]|5250786000|-301267000|2025-03-31
+B|2025|Sports business|373213000|70018000|2025-03-31
+B|2026|Education business, Reportable segments [member]|5252961000|33434000|2026-03-31
+B|2026|Sports business|368052000|44330000|2026-03-31

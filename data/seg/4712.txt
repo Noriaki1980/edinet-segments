@@ -1,0 +1,41 @@
+#|4712|株式会社ＫｅｙＨｏｌｄｅｒ|IFRS|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2018|General Entertainment Business|215702000|-33011000|2018-12-31
+B|2018|Video Production Business|1303871000|17514000|2018-12-31
+B|2018|Advertising Agency Business|1283000|8000|2018-12-31
+B|2018|Real Estate Business|6475336000|125665000|2018-12-31
+B|2018|Commercial facility Architecture Business|2615685000|46940000|2018-12-31
+B|2019|General Entertainment Business|1520858000|-15489000|2019-03-31
+B|2019|Real Estate Business|6475336000|125665000|2019-03-31
+B|2019|Commercial facility Architecture Business|2615685000|46940000|2019-03-31
+B|2019|General Entertainment Business|1612203000|-56260000|2019-12-31
+B|2019|Video Production Business|2453174000|-32985000|2019-12-31
+B|2019|Advertising Agency Business|558912000|50087000|2019-12-31
+B|2019|Real Estate Business|4769793000|725688000|2019-12-31
+B|2019|Commercial facility Architecture Business|799209000|-47335000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|197796000|-73270000|2019-12-31
+B|2020|General Entertainment Business|5802493000|2287225000|2020-12-31
+B|2020|Video Production Business|3841614000|137769000|2020-12-31
+B|2020|Advertising Agency Business|661268000|-88551000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|394902000|-41664000|2020-12-31
+B|2021|General Entertainment Business|10096624000|1138512000|2021-12-31
+B|2021|Video Production Business|4421145000|129548000|2021-12-31
+B|2021|Advertising Agency Business|1895849000|207896000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|372582000|-45487000|2021-12-31
+B|2022|General Entertainment Business|10541890000|2205838000|2022-12-31
+B|2022|Video Production Business|5321878000|312233000|2022-12-31
+B|2022|Advertising Agency Business|5897942000|29762000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|300874000|68926000|2022-12-31
+B|2023|General Entertainment Business|11318396000|2125094000|2023-12-31
+B|2023|Video Production Business|6719928000|190431000|2023-12-31
+B|2023|Advertising Agency Business|9371424000|279007000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|104497000|18752000|2023-12-31
+B|2024|General Entertainment Business|14383525000|589054000|2024-12-31
+B|2024|Video Production Business|6738417000|154309000|2024-12-31
+B|2024|Advertising Agency Business|7919325000|174443000|2024-12-31
+B|2024|Logistics Business|1290194000|2689907000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|758960000|90104000|2024-12-31
+B|2025|General Entertainment Business|14550401000|1808871000|2025-12-31
+B|2025|Video Production Business|6445439000|94952000|2025-12-31
+B|2025|Advertising Agency Business|6547948000|-25189000|2025-12-31
+B|2025|Logistics Business|5605568000|421106000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2480992000|114581000|2025-12-31

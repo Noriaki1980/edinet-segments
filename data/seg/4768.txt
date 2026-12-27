@@ -1,0 +1,20 @@
+#|4768|株式会社大塚商会|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|System integration business, Reportable segments [member]|408718000000|38566000000|2017-12-31
+B|2017|Service and support business, Reportable segments [member]|282064000000|13695000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|383000000|63000000|2017-12-31
+B|2018|System integration business, Reportable segments [member]|463293000000|41645000000|2018-12-31
+B|2018|Service and support business, Reportable segments [member]|296577000000|14670000000|2018-12-31
+B|2019|System integration business, Reportable segments [member]|578698000000|55265000000|2019-12-31
+B|2019|Service and support business, Reportable segments [member]|307837000000|15746000000|2019-12-31
+B|2020|System integration business, Reportable segments [member]|526613000000|50965000000|2020-12-31
+B|2020|Service and support business, Reportable segments [member]|309710000000|14443000000|2020-12-31
+B|2021|System integration business, Reportable segments [member]|523609000000|50552000000|2021-12-31
+B|2021|Service and support business, Reportable segments [member]|328284000000|14234000000|2021-12-31
+B|2022|System integration business|541671000000|51791000000|2022-12-31
+B|2022|Service and support business|319350000000|12522000000|2022-12-31
+B|2023|System integration business|630185000000|57581000000|2023-12-31
+B|2023|Service and support business|347185000000|15836000000|2023-12-31
+B|2024|System integration business|731712000000|65900000000|2024-12-31
+B|2024|Service and support business, Reportable segments [member]|375955000000|20382000000|2024-12-31
+B|2025|System integration business|902915000000|73572000000|2025-12-31
+B|2025|Service and support business|419875000000|29497000000|2025-12-31

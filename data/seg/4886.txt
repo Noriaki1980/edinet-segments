@@ -1,0 +1,16 @@
+#|4886|あすか製薬ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 5 FYs
+B|2022|pharmaceutical business|50791000000|5088000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5816000000|360000000|2022-03-31
+B|2023|pharmaceutical business|53579000000|5779000000|2023-03-31
+B|2023|animal health business|6660000000|409000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|220000000|-6000000|2023-03-31
+B|2024|pharmaceutical business|56016000000|7647000000|2024-03-31
+B|2024|animal health business|6664000000|195000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|162000000|-125000000|2024-03-31
+B|2025|pharmaceutical business|56655000000|6349000000|2025-03-31
+B|2025|animal health business|7246000000|300000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|237000000|2000000|2025-03-31
+B|2026|pharmaceutical business|58927000000|7121000000|2026-03-31
+B|2026|animal health business|7334000000|344000000|2026-03-31
+B|2026|Oversea business|4640000000|108000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|225000000|-13000000|2026-03-31

@@ -1,0 +1,29 @@
+#|4750|株式会社ダイサン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-04-20 · 7 FYs
+B|2020|Construction Sales|7142359000|2361764000|2020-04-20
+B|2020|Merchandise and finished goods|1351558000|336681000|2020-04-20
+B|2020|Overseas business|928885000|198432000|2020-04-20
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|76240000|52551000|2020-04-20
+B|2021|Construction Sales|6690312000|1979340000|2021-04-20
+B|2021|Merchandise and finished goods|1006333000|269710000|2021-04-20
+B|2021|Overseas business|887104000|150007000|2021-04-20
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|69852000|51412000|2021-04-20
+B|2022|Construction Sales|6830044000|2059648000|2022-04-20
+B|2022|Merchandise and finished goods|1638365000|502838000|2022-04-20
+B|2022|Overseas business|1162799000|235788000|2022-04-20
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|68998000|51348000|2022-04-20
+B|2023|Construction Sales|7089919000|2020833000|2023-04-20
+B|2023|Merchandise and finished goods|1602035000|501853000|2023-04-20
+B|2023|Overseas business|1752421000|357857000|2023-04-20
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|67907000|53868000|2023-04-20
+B|2024|Construction Sales|7161621000|1900608000|2024-04-20
+B|2024|Merchandise and finished goods|1077084000|305867000|2024-04-20
+B|2024|Overseas business|2099447000|561561000|2024-04-20
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|69470000|53205000|2024-04-20
+B|2025|Construction Sales|7232512000|2133888000|2025-04-20
+B|2025|Merchandise and finished goods|1181277000|301715000|2025-04-20
+B|2025|Overseas business|2363632000|724097000|2025-04-20
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|60111000|50313000|2025-04-20
+B|2026|Construction Sales|7669946000|2118627000|2026-04-20
+B|2026|Merchandise and finished goods|1009760000|275812000|2026-04-20
+B|2026|Overseas business|2399462000|756148000|2026-04-20
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|60170000|53447000|2026-04-20
