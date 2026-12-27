@@ -1,0 +1,28 @@
+#|6336|株式会社石井表記|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Electronic device parts manufacturing equipment|5388463000|888941000|2018-01-31
+B|2018|Displays and electronic parts|7452902000|382296000|2018-01-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11534000|241000|2018-01-31
+B|2019|Electronic device parts manufacturing equipment|6003270000|1021628000|2019-01-31
+B|2019|Displays and electronic parts|7176533000|434838000|2019-01-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12089000|94000|2019-01-31
+B|2020|Electronic device parts manufacturing equipment|3187505000|-38579000|2020-01-31
+B|2020|Displays and electronic parts|7169352000|359642000|2020-01-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11221000|106000|2020-01-31
+B|2021|Electronic device parts manufacturing equipment|4554127000|843904000|2021-01-31
+B|2021|Displays and electronic parts|7025171000|236858000|2021-01-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9191000|-1817000|2021-01-31
+B|2022|Electronic device parts manufacturing equipment|4626508000|915147000|2022-01-31
+B|2022|Displays and electronic parts|9787744000|855679000|2022-01-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9455000|15000|2022-01-31
+B|2023|Electronic device parts manufacturing equipment|5522626000|956103000|2023-01-31
+B|2023|Displays and electronic parts|12688976000|1060236000|2023-01-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10703000|-417000|2023-01-31
+B|2024|Electronic device parts manufacturing equipment|4649777000|646176000|2024-01-31
+B|2024|Displays and electronic parts|12068287000|934080000|2024-01-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11226000|127000|2024-01-31
+B|2025|Electronic device parts manufacturing equipment|4577000000|647000000|2025-01-31
+B|2025|Displays and electronic parts|10233000000|260000000|2025-01-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9000000|0|2025-01-31
+B|2026|Electronic device parts manufacturing equipment|4876000000|806000000|2026-01-31
+B|2026|Displays and electronic parts|10764000000|334000000|2026-01-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9000000|0|2026-01-31

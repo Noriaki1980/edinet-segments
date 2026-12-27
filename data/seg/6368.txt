@@ -1,0 +1,19 @@
+#|6368|オルガノ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Water treatment engineering, Reportable segments [member]|62164000000|2403000000|2018-03-31
+B|2018|Functional products, Reportable segments [member]|17061000000|1418000000|2018-03-31
+B|2019|Water treatment engineering business unit, Reportabel segments [member]|74653000000|5316000000|2019-03-31
+B|2019|Performance products business unit, Reportable segments [member]|17620000000|1242000000|2019-03-31
+B|2020|Water Treatment Engineering Business Unit, Reportabel segments [member]|77921000000|8921000000|2020-03-31
+B|2020|Performance Products Business Unit, Reportable segments [member]|18593000000|986000000|2020-03-31
+B|2021|Water Treatment Engineering Business Unit, Reportabel segments [member]|82424000000|8466000000|2021-03-31
+B|2021|Performance Products Business Unit, Reportable segments [member]|18213000000|1113000000|2021-03-31
+B|2022|Water Treatment Engineering Business Unit|92723000000|9087000000|2022-03-31
+B|2022|Performance Products Business Unit|19346000000|1763000000|2022-03-31
+B|2023|Water Treatment Engineering Business Unit|111601000000|12966000000|2023-03-31
+B|2023|Performance Products Business Unit|20824000000|2246000000|2023-03-31
+B|2024|Water Treatment Engineering Business Unit|127995000000|19582000000|2024-03-31
+B|2024|Performance Products Business Unit|22360000000|2961000000|2024-03-31
+B|2025|Water Treatment Engineering Business Unit|138130000000|27382000000|2025-03-31
+B|2025|Performance Products Business Unit|25139000000|3738000000|2025-03-31
+B|2026|Water Treatment Engineering Business Unit|151961000000|34339000000|2026-03-31
+B|2026|Performance Products Business Unit|25693000000|3309000000|2026-03-31

@@ -1,0 +1,28 @@
+#|6333|株式会社ＴＥＩＫＯＫＵ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Pump unit|16598604000|1517973000|2017-03-31
+B|2017|Electronic parts unit|2180121000|135058000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|498954000|59431000|2017-03-31
+B|2018|Pump unit|18245318000|2058777000|2018-03-31
+B|2018|Electronic parts unit|2057355000|193590000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|489587000|84617000|2018-03-31
+B|2019|Pump unit|20019890000|2004901000|2019-03-31
+B|2019|Electronic parts unit|1738003000|-64439000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|506681000|84808000|2019-03-31
+B|2020|Pump unit|21061631000|3542635000|2020-03-31
+B|2020|Electronic parts unit|1965766000|106505000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|548698000|101624000|2020-03-31
+B|2021|Pump unit|17895057000|2237246000|2021-03-31
+B|2021|Electronic parts unit|1584425000|-41352000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|430538000|67020000|2021-03-31
+B|2022|Pump unit|20365794000|2443332000|2022-03-31
+B|2022|Electronic parts unit|1528316000|19295000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|350386000|32068000|2022-03-31
+B|2023|Pump unit|26451100000|4884893000|2023-03-31
+B|2023|Electronic parts unit|1757075000|115874000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|242507000|22619000|2023-03-31
+B|2024|Pump unit|27300658000|4907284000|2024-03-31
+B|2024|Electronic parts unit|1621105000|-61518000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|296110000|36513000|2024-03-31
+B|2025|Pump unit|29289194000|6103613000|2025-03-31
+B|2025|Electronic parts unit|1004191000|-77828000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|252901000|29950000|2025-03-31

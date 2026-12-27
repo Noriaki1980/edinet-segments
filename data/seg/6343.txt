@@ -1,0 +1,28 @@
+#|6343|フリージア・マクロス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Manufacturing business|2540462000|-90514000|2018-03-31
+B|2018|Housing related business|5421970000|625831000|2018-03-31
+B|2018|Investment retail service business|165071000|84850000|2018-03-31
+B|2019|Manufacturing business|2363183000|1459000|2019-03-31
+B|2019|Housing related business|5246736000|595929000|2019-03-31
+B|2019|Investment retail service business|128566000|82921000|2019-03-31
+B|2020|Manufacturing business|2389147000|39374000|2020-03-31
+B|2020|Housing related business|5364232000|850207000|2020-03-31
+B|2020|Investment retail service business|100142000|26015000|2020-03-31
+B|2021|Manufacturing business|1798043000|-88732000|2021-03-31
+B|2021|Housing related business|4888844000|787514000|2021-03-31
+B|2021|Investment retail service business|101154000|74603000|2021-03-31
+B|2022|Manufacturing business|1808861000|-44167000|2022-03-31
+B|2022|Housing related business|5121134000|1043376000|2022-03-31
+B|2022|Investment retail service business|81133000|67652000|2022-03-31
+B|2023|Manufacturing business|1841501000|-141732000|2023-03-31
+B|2023|Housing related business|5098445000|1007859000|2023-03-31
+B|2023|Investment retail service business|94471000|105639000|2023-03-31
+B|2024|Manufacturing business, Reportable segment [member]|1593341000|-180516000|2024-03-31
+B|2024|Housing related business|5038433000|1111034000|2024-03-31
+B|2024|Investment retail service business|89127000|97992000|2024-03-31
+B|2025|Housing related business|4966206000|1147995000|2025-03-31
+B|2025|Investment retail service business|86621000|89273000|2025-03-31
+B|2025|Manufacturing business|1918891000|108785000|2025-03-31
+B|2026|Manufacturing business|1881456000|53888000|2026-03-31
+B|2026|Housing related business|4855972000|1136189000|2026-03-31
+B|2026|Investment retail service business, Reportable segment [member]|136077000|90480000|2026-03-31

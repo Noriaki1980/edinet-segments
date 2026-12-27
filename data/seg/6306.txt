@@ -1,0 +1,43 @@
+#|6306|日工株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Asphalt related business|17179000000|1348000000|2018-03-31
+B|2018|Concrete related business|9521000000|1015000000|2018-03-31
+B|2018|Environment and Conveyor business|3931000000|308000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4480000000|462000000|2018-03-31
+B|2019|Asphalt related business|16434000000|963000000|2019-03-31
+B|2019|Concrete related business|7893000000|666000000|2019-03-31
+B|2019|Environment and Conveyor business|2775000000|417000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4677000000|502000000|2019-03-31
+B|2020|Asphalt related business|17518000000|1118000000|2020-03-31
+B|2020|Concrete related business|9158000000|761000000|2020-03-31
+B|2020|Environment and Conveyor business|2634000000|562000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5840000000|1020000000|2020-03-31
+B|2021|Asphalt related business|19467000000|1239000000|2021-03-31
+B|2021|Concrete related business|9212000000|879000000|2021-03-31
+B|2021|Environment and Conveyor business|2390000000|482000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6796000000|1170000000|2021-03-31
+B|2022|Asphalt related business|18328000000|562000000|2022-03-31
+B|2022|Concrete related business|10839000000|1123000000|2022-03-31
+B|2022|Environment and Conveyor business|3018000000|587000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6660000000|1073000000|2022-03-31
+B|2023|Asphalt related business|17341000000|49000000|2023-03-31
+B|2023|Concrete related business|11111000000|1017000000|2023-03-31
+B|2023|Environment and Conveyor business|2888000000|522000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8324000000|1044000000|2023-03-31
+B|2024|Asphalt related business|17938000000|331000000|2024-03-31
+B|2024|Concrete related business|11907000000|1341000000|2024-03-31
+B|2024|Environment and Conveyor business|3309000000|793000000|2024-03-31
+B|2024|Crusher business|3198000000|274000000|2024-03-31
+B|2024|Manufacturing outsourcing business|3072000000|270000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4670000000|769000000|2024-03-31
+B|2025|Asphalt related business|19480000000|976000000|2025-03-31
+B|2025|Concrete related business|14266000000|1724000000|2025-03-31
+B|2025|Environment and Conveyor business|3254000000|847000000|2025-03-31
+B|2025|Crusher business|2256000000|40000000|2025-03-31
+B|2025|Manufacturing outsourcing business|4802000000|645000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5101000000|716000000|2025-03-31
+B|2026|Asphalt related business|19327000000|1045000000|2026-03-31
+B|2026|Concrete related business|14361000000|2003000000|2026-03-31
+B|2026|Environment and Conveyor business|4371000000|1216000000|2026-03-31
+B|2026|Crusher business|2448000000|69000000|2026-03-31
+B|2026|Manufacturing outsourcing business|3339000000|543000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5522000000|637000000|2026-03-31

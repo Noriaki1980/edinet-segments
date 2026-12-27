@@ -1,0 +1,28 @@
+#|6367|ダイキン工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Air-conditioning and refrigeration equipment, Reportable segments [member]|2052884000000|223463000000|2018-03-31
+B|2018|Chemicals, Reportable segments [member]|183147000000|25510000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54529000000|4756000000|2018-03-31
+B|2019|Air-conditioning and refrigeration equipment, Reportable segments [member]|2222172000000|237645000000|2019-03-31
+B|2019|Chemicals, Reportable segments [member]|200790000000|32533000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|58145000000|6065000000|2019-03-31
+B|2020|Air-conditioning and refrigeration equipment, Reportable segments [member]|2309116000000|236184000000|2020-03-31
+B|2020|Chemicals, Reportable segments [member]|179883000000|23770000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|61304000000|5548000000|2020-03-31
+B|2021|Air-conditioning and refrigeration equipment, Reportable segments [member]|2273821000000|223110000000|2021-03-31
+B|2021|Chemicals, Reportable segments [member]|164165000000|11371000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|55399000000|4132000000|2021-03-31
+B|2022|Air-conditioning and refrigeration equipment, Reportable segments [member]|2828499000000|282404000000|2022-03-31
+B|2022|Chemicals, Reportable segments [member]|212424000000|27301000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|68182000000|6647000000|2022-03-31
+B|2023|Air-conditioning and refrigeration equipment, Reportable segments [member]|3629766000000|324452000000|2023-03-31
+B|2023|Chemicals, Reportable segments [member]|263416000000|45411000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|88395000000|7182000000|2023-03-31
+B|2024|Air-conditioning and refrigeration equipment|4028823000000|333303000000|2024-03-31
+B|2024|Chemicals|263895000000|51470000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|102598000000|7335000000|2024-03-31
+B|2025|Air-conditioning and refrigeration equipment|4384548000000|350987000000|2025-03-31
+B|2025|Chemicals|263028000000|46119000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|104757000000|4543000000|2025-03-31
+B|2026|Air-conditioning and refrigeration equipment|4621131000000|376991000000|2026-03-31
+B|2026|Chemicals|281469000000|33089000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|112435000000|4925000000|2026-03-31

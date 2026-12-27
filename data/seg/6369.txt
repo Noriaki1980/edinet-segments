@@ -1,0 +1,34 @@
+#|6369|トーヨーカネツ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Plant and machinery business|10030000000|-178000000|2018-03-31
+B|2018|Material handling systems business|25939000000|1931000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5788000000|914000000|2018-03-31
+B|2019|Logistic Solutions Division|29274000000|1907000000|2019-03-31
+B|2019|Plant and machinery business|8421000000|-1221000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7492000000|1108000000|2019-03-31
+B|2020|Logistic Solutions Division|28887000000|2812000000|2020-03-31
+B|2020|Plant and machinery business|9950000000|-305000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7680000000|880000000|2020-03-31
+B|2021|Logistic Solutions Division|27239000000|3140000000|2021-03-31
+B|2021|Plant and machinery business|9800000000|-602000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6577000000|789000000|2021-03-31
+B|2022|Logistic Solutions Division|32987000000|3149000000|2022-03-31
+B|2022|Plant and machinery business|15006000000|108000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11183000000|572000000|2022-03-31
+B|2023|Logistic Solutions Division|28032000000|2605000000|2023-03-31
+B|2023|Next-Generation Energy Development Center|1043000000|-734000000|2023-03-31
+B|2023|Plant Division|8508000000|560000000|2023-03-31
+B|2023|Business Innovation Division|9767000000|1071000000|2023-03-31
+B|2024|Logistic Solutions Division|32491000000|3271000000|2024-03-31
+B|2024|Next-Generation Energy Development Center|1497000000|-481000000|2024-03-31
+B|2024|Plant Division|9420000000|708000000|2024-03-31
+B|2024|Business Innovation Division|9937000000|786000000|2024-03-31
+B|2024|Others|441000000|86000000|2024-03-31
+B|2025|Logistics Solutions Business|37800000000|3722000000|2025-03-31
+B|2025|Next-Generation Energy Development Business|2158000000|-433000000|2025-03-31
+B|2025|Plant Business|10328000000|1041000000|2025-03-31
+B|2025|Business Innovation|9785000000|873000000|2025-03-31
+B|2025|Others|401000000|174000000|2025-03-31
+B|2026|Logistics Solutions Business|34957000000|3425000000|2026-03-31
+B|2026|Others|399000000|162000000|2026-03-31
+B|2026|Plant Business|12799000000|1002000000|2026-03-31
+B|2026|Business Innovation and Incubation|11459000000|466000000|2026-03-31

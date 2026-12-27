@@ -1,0 +1,55 @@
+#|6339|新東工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Foundry|35207000000|1185000000|2018-03-31
+B|2018|Surface treatment|44242000000|3548000000|2018-03-31
+B|2018|Environment Equipment|10697000000|1219000000|2018-03-31
+B|2018|Material Handling|6692000000|248000000|2018-03-31
+B|2018|Special Equipment|7255000000|275000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|135000000|106000000|2018-03-31
+B|2019|Foundry|35193000000|1211000000|2019-03-31
+B|2019|Surface treatment|47346000000|4141000000|2019-03-31
+B|2019|Environment Equipment|11892000000|1276000000|2019-03-31
+B|2019|Material Handling|6780000000|496000000|2019-03-31
+B|2019|Special Equipment|8665000000|-288000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|197000000|112000000|2019-03-31
+B|2020|Foundry|33266000000|985000000|2020-03-31
+B|2020|Surface treatment|42845000000|3594000000|2020-03-31
+B|2020|Environment Equipment|11110000000|1111000000|2020-03-31
+B|2020|Material Handling|6164000000|531000000|2020-03-31
+B|2020|Special Equipment|9092000000|-186000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|224000000|64000000|2020-03-31
+B|2021|Surface treatment|34097000000|2163000000|2021-03-31
+B|2021|Foundry|25028000000|-1079000000|2021-03-31
+B|2021|Environment Equipment|10948000000|1439000000|2021-03-31
+B|2021|Material Handling|6373000000|1040000000|2021-03-31
+B|2021|Special Equipment|5947000000|-820000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|149000000|147000000|2021-03-31
+B|2022|Surface treatment|41292000000|2658000000|2022-03-31
+B|2022|Foundry|33459000000|-17000000|2022-03-31
+B|2022|Environment Equipment|10658000000|901000000|2022-03-31
+B|2022|Material Handling|6045000000|607000000|2022-03-31
+B|2022|Special Equipment|7628000000|-386000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|163000000|116000000|2022-03-31
+B|2023|Surface treatment|46011000000|2893000000|2023-03-31
+B|2023|Foundry|35801000000|-83000000|2023-03-31
+B|2023|Environment Equipment|10453000000|759000000|2023-03-31
+B|2023|Material Handling|6111000000|482000000|2023-03-31
+B|2023|Special Equipment|7832000000|-629000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|170000000|95000000|2023-03-31
+B|2024|Surface treatment|46123000000|3659000000|2024-03-31
+B|2024|Foundry|39937000000|335000000|2024-03-31
+B|2024|Environment Equipment|11521000000|1136000000|2024-03-31
+B|2024|Material Handling|8295000000|1215000000|2024-03-31
+B|2024|Special Equipment|9414000000|368000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|203000000|59000000|2024-03-31
+B|2025|Surface treatment|77775000000|184000000|2025-03-31
+B|2025|Foundry|41714000000|1643000000|2025-03-31
+B|2025|Environment Equipment|11988000000|1643000000|2025-03-31
+B|2025|Material Handling|9224000000|909000000|2025-03-31
+B|2025|Special Equipment|9354000000|-422000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|167000000|83000000|2025-03-31
+B|2026|Surface treatment|96491000000|1098000000|2026-03-31
+B|2026|Foundry|51007000000|1932000000|2026-03-31
+B|2026|Environment Equipment|13196000000|1749000000|2026-03-31
+B|2026|Material Handling|8080000000|894000000|2026-03-31
+B|2026|Special Equipment|7123000000|-995000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|279000000|97000000|2026-03-31

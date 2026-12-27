@@ -1,0 +1,19 @@
+#|6309|巴工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-10-31 · 9 FYs
+B|2017|Machinery manufacturing and sales, Reportable segments[member]|10241914000|528306000|2017-10-31
+B|2017|Chemical industry products sales, Reportable segments[member]|30851273000|1670063000|2017-10-31
+B|2018|Machinery manufacturing and sales, Reportable segments[member]|11172075000|593599000|2018-10-31
+B|2018|Chemical industry products sales, Reportable segments[member]|31186218000|1784011000|2018-10-31
+B|2019|Machinery manufacturing and sales, Reportable segments[member]|11250242000|971674000|2019-10-31
+B|2019|Chemical industry products sales, Reportable segments[member]|30105547000|1404583000|2019-10-31
+B|2020|Machinery manufacturing and sales, Reportable segments[member]|11553455000|926426000|2020-10-31
+B|2020|Chemical industry products sales, Reportable segments[member]|27664962000|1334208000|2020-10-31
+B|2021|Machinery manufacturing and sales, Reportable segments[member]|12322687000|886670000|2021-10-31
+B|2021|Chemical industry products sales, Reportable segments[member]|32809928000|1957011000|2021-10-31
+B|2022|Machinery manufacturing and sales, Reportable segments[member]|11356602000|903091000|2022-10-31
+B|2022|Chemical industry products sales, Reportable segments[member]|34232353000|2396765000|2022-10-31
+B|2023|Machinery manufacturing and sales|13041426000|829244000|2023-10-31
+B|2023|Chemical industry products sales|36587463000|3218791000|2023-10-31
+B|2024|Machinery manufacturing and sales, Reportable segments[member]|13004007000|1187032000|2024-10-31
+B|2024|Chemical industry products sales, Reportable segments[member]|39115429000|3516166000|2024-10-31
+B|2025|Machinery manufacturing and sales, Reportable segments[member]|15238286000|1844070000|2025-10-31
+B|2025|Chemical industry products sales, Reportable segments[member]|44127184000|3508480000|2025-10-31

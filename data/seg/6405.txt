@@ -1,0 +1,7 @@
+#|6405|鈴茂器工株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Rice processing machine related, Reportable segments[member]|8734465000|1388974000|2017-03-31
+B|2017|Hygiene materials related, Reportable segments[member]|677611000|21632000|2017-03-31
+B|2018|Rice processing machine related, Reportable segments[member]|8414582000|1218559000|2018-03-31
+B|2018|Hygiene materials related, Reportable segments[member]|697216000|19487000|2018-03-31
+B|2019|Rice processing machine related, Reportable segments[member]|7431917000|659515000|2019-03-31
+B|2019|Hygiene materials related, Reportable segments[member]|754585000|33405000|2019-03-31

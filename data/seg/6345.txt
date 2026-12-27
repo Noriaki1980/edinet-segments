@@ -1,0 +1,30 @@
+#|6345|株式会社アイチコーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Specially-equipped vehicle, Reportable segments [member]|49628766000|11160669000|2018-03-31
+B|2018|Used car, Reportable segments [member]|528534000|143610000|2018-03-31
+B|2018|Parts and repair, Reportable segments [member]|11014209000|2966005000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|302812000|35432000|2018-03-31
+B|2019|Specially-equipped vehicle, Reportable segments [member]|49890941000|10719708000|2019-03-31
+B|2019|Used car, Reportable segments [member]|441129000|96969000|2019-03-31
+B|2019|Parts and repair, Reportable segments [member]|11190348000|3150856000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|316531000|37734000|2019-03-31
+B|2020|Specially-equipped vehicle, Reportable segments [member]|46458683000|8912034000|2020-03-31
+B|2020|Parts and repair, Reportable segments [member]|11127186000|3261075000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|750522000|101094000|2020-03-31
+B|2021|Specially-equipped vehicle, Reportable segments [member]|47011414000|9170409000|2021-03-31
+B|2021|Parts and repair, Reportable segments [member]|11608141000|3493108000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|711226000|83445000|2021-03-31
+B|2022|Specially-equipped vehicle, Reportable segments [member]|44070561000|8584665000|2022-03-31
+B|2022|Parts and repair, Reportable segments [member]|11779350000|3886879000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|741296000|154071000|2022-03-31
+B|2023|Specially-equipped vehicle, Reportable segments [member]|47313092000|8722700000|2023-03-31
+B|2023|Parts and repair|12709357000|4140714000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|656401000|123364000|2023-03-31
+B|2024|Specially-equipped vehicle|40202618000|7518120000|2024-03-31
+B|2024|Parts and repair|12316273000|4122891000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|610387000|109065000|2024-03-31
+B|2025|Specially-equipped vehicle|46027090000|8620989000|2025-03-31
+B|2025|Parts and repair, Reportable segments [member]|12689203000|4407016000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|590661000|104646000|2025-03-31
+B|2026|Specially-equipped vehicle|44652153000|7607506000|2026-03-31
+B|2026|Parts and repair|14061809000|5199338000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|899771000|343098000|2026-03-31

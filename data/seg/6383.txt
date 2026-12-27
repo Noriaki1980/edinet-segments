@@ -1,0 +1,51 @@
+#|6383|株式会社ダイフク|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2019|DAIFUKU, Reportable segments[member]|202528000000|33760000000|2019-03-31
+B|2019|Contec, Reportable segments[member]|16391000000|1617000000|2019-03-31
+B|2019|DNAHC, Reportable segments [member]|97186000000|432000000|2019-03-31
+B|2019|CFI, Reportable segments [member]|34211000000|2545000000|2019-03-31
+B|2019|Daifukuplusmore, Reportable segments [member]|11611000000|91000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|99280000000|5658000000|2019-03-31
+B|2020|DAIFUKU, Reportable segments[member]|204443000000|298000000|2020-03-31
+B|2020|Contec, Reportable segments[member]|16352000000|693000000|2020-03-31
+B|2020|DNAHC, Reportable segments [member]|102253000000|2000000|2020-03-31
+B|2020|CFI, Reportable segments [member]|32685000000|0|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|93986000000|17000000|2020-03-31
+B|2021|DAIFUKU, Reportable segments[member]|199396000000|920000000|2021-03-31
+B|2021|Contec, Reportable segments[member]|16239000000|0|2021-03-31
+B|2021|DNAHC, Reportable segments [member]|137116000000|2000000|2021-03-31
+B|2021|CFI, Reportable segments [member]|30554000000|6000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|89620000000|6000000|2021-03-31
+B|2022|DAIFUKU, Reportable segments[member]|225057000000|249000000|2022-03-31
+B|2022|Contec, Reportable segments[member]|15798000000|8000000|2022-03-31
+B|2022|DNAHC, Reportable segments [member]|140473000000|217000000|2022-03-31
+B|2022|CFI, Reportable segments [member]|28671000000|0|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|104865000000|285000000|2022-03-31
+B|2023|DAIFUKU, Reportable segments[member]|238855000000|954000000|2023-03-31
+B|2023|Contec, Reportable segments[member]|18604000000|15000000|2023-03-31
+B|2023|DNAHC, Reportable segments [member]|158769000000|125000000|2023-03-31
+B|2023|CFI, Reportable segments [member]|42694000000|0|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|140914000000|41000000|2023-03-31
+B|2023|DAIFUKU, Reportable segments[member]|238877000000|33223000000|2023-12-31
+B|2023|Contec|19080000000|891000000|2023-12-31
+B|2023|DNA|175795000000|11108000000|2023-12-31
+B|2023|CFI|30637000000|1888000000|2023-12-31
+B|2023|DSA|30083000000|5493000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|118698000000|895000000|2023-12-31
+B|2024|DAIFUKU|238877000000|33223000000|2024-03-31
+B|2024|Contec|19080000000|891000000|2024-03-31
+B|2024|DNA|175795000000|11108000000|2024-03-31
+B|2024|CFI|30637000000|1888000000|2024-03-31
+B|2024|DSA|30083000000|5493000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|118698000000|895000000|2024-03-31
+B|2024|DAIFUKU, Reportable segments[member]|188097000000|29250000000|2024-12-31
+B|2024|Contec|16982000000|269000000|2024-12-31
+B|2024|DNA|172484000000|16286000000|2024-12-31
+B|2024|CFI|25886000000|1414000000|2024-12-31
+B|2024|DSA|53379000000|12243000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|102152000000|4051000000|2024-12-31
+B|2025|DAIFUKU|246560000000|55611000000|2025-12-31
+B|2025|Contec|20235000000|1118000000|2025-12-31
+B|2025|DNA, Reportable segment [member]|165894000000|15217000000|2025-12-31
+B|2025|CFI|37587000000|3320000000|2025-12-31
+B|2025|DSA|40952000000|10821000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|149994000000|17379000000|2025-12-31

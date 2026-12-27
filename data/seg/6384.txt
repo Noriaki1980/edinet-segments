@@ -1,0 +1,19 @@
+#|6384|株式会社昭和真空|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Vacuum technology application, Reportable segments [member]|9713313000|2341246000|2018-03-31
+B|2018|Service, Reportable segments [member]|2111619000|523041000|2018-03-31
+B|2019|Vacuum technology application, Reportable segments [member]|7847288000|1545222000|2019-03-31
+B|2019|Service, Reportable segments [member]|2096337000|483999000|2019-03-31
+B|2020|Vacuum technology application, Reportable segments [member]|9260248000|1861680000|2020-03-31
+B|2020|Service, Reportable segments [member]|1673799000|315729000|2020-03-31
+B|2021|Vacuum technology application, Reportable segments [member]|8879186000|2052208000|2021-03-31
+B|2021|Service, Reportable segments [member]|1840567000|463187000|2021-03-31
+B|2022|Vacuum technology application, Reportable segments [member]|10023695000|2450722000|2022-03-31
+B|2022|Service, Reportable segments [member]|1940379000|394610000|2022-03-31
+B|2023|Vacuum technology application|7848467000|1475785000|2023-03-31
+B|2023|Service|2279346000|619093000|2023-03-31
+B|2024|Vacuum technology application|5036247000|533379000|2024-03-31
+B|2024|Service, Reportable segments [member]|2427493000|678728000|2024-03-31
+B|2025|Vacuum technology application|5745502000|995462000|2025-03-31
+B|2025|Service|2734628000|753586000|2025-03-31
+B|2026|Vacuum technology application|7046228000|1661261000|2026-03-31
+B|2026|Service|2278229000|528540000|2026-03-31

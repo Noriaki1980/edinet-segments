@@ -1,0 +1,19 @@
+#|6370|栗田工業株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Water treatment chemicals business, Reportable segments [member]|90361000000|7180000000|2018-03-31
+B|2018|Water treatment equipment business, Reportable segments [member]|146453000000|15312000000|2018-03-31
+B|2019|Water treatment chemicals business, Reportable segments [member]|102088000000|8327000000|2019-03-31
+B|2019|Water treatment equipment business, Reportable segments [member]|157321000000|15932000000|2019-03-31
+B|2020|Water Treatment Chemicals|113632000000|10127000000|2020-03-31
+B|2020|Water Treatment Facilities|151174000000|17390000000|2020-03-31
+B|2021|Water Treatment Chemicals|103231000000|11816000000|2021-03-31
+B|2021|Water Treatment Facilities|164518000000|19634000000|2021-03-31
+B|2022|Water Treatment Chemicals|117672000000|14560000000|2022-03-31
+B|2022|Water Treatment Facilities|170534000000|21169000000|2022-03-31
+B|2023|Water Treatment Chemicals|136139000000|7606000000|2023-03-31
+B|2023|Water Treatment Facilities|208468000000|21526000000|2023-03-31
+B|2024|Electronics Industry|172698000000|20202000000|2024-03-31
+B|2024|General Industry|212127000000|21030000000|2024-03-31
+B|2025|Electronics Industry|181194000000|8945000000|2025-03-31
+B|2025|General Industry|227693000000|22331000000|2025-03-31
+B|2026|Electronics Industry|171797000000|28712000000|2026-03-31
+B|2026|General Industry|231091000000|29592000000|2026-03-31

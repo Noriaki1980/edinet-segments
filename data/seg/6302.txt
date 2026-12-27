@@ -1,0 +1,52 @@
+#|6302|住友重機械工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2019|Machinery components, Reportable segment [member]|133426000000|11069000000|2019-03-31
+B|2019|Precision machinery, Reportable segments[member]|185688000000|17682000000|2019-03-31
+B|2019|Construction machinery, Reportable segments[member]|290472000000|21957000000|2019-03-31
+B|2019|Industrial machinery, Reportable segments[member]|93737000000|8955000000|2019-03-31
+B|2019|Ships, Reportable segment [member]|41443000000|830000000|2019-03-31
+B|2019|Environmental Facilities and Plants, Reportable segment [member]|150951000000|12565000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7335000000|2180000000|2019-03-31
+B|2020|Machinery components, Reportable segment [member]|130501000000|5522000000|2020-03-31
+B|2020|Precision machinery, Reportable segments[member]|185010000000|14931000000|2020-03-31
+B|2020|Construction machinery, Reportable segments[member]|272805000000|17144000000|2020-03-31
+B|2020|Industrial machinery, Reportable segments[member]|86981000000|7073000000|2020-03-31
+B|2020|Ships, Reportable segment [member]|32946000000|-2102000000|2020-03-31
+B|2020|Environmental Facilities and Plants, Reportable segment [member]|149009000000|11862000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7238000000|2391000000|2020-03-31
+B|2021|Machinery components, Reportable segment [member]|122156000000|2228000000|2021-03-31
+B|2021|Precision machinery, Reportable segments[member]|176902000000|17105000000|2021-03-31
+B|2021|Construction machinery, Reportable segments[member]|248701000000|6119000000|2021-03-31
+B|2021|Industrial machinery, Reportable segments[member]|93238000000|8473000000|2021-03-31
+B|2021|Ships, Reportable segment [member]|34045000000|-2737000000|2021-03-31
+B|2021|Environmental Facilities and Plants, Reportable segment [member]|167980000000|18083000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6043000000|1978000000|2021-03-31
+B|2021|Mechatronics|160986000000|6392000000|2021-12-31
+B|2021|Industrial Machinery|230600000000|19314000000|2021-12-31
+B|2021|Logistics and Construction|341360000000|19333000000|2021-12-31
+B|2021|Energy and Lifeline|205061000000|18199000000|2021-12-31
+B|2021|Other|5973000000|2465000000|2021-12-31
+B|2022|Mechatronics|160986000000|6392000000|2022-03-31
+B|2022|Industrial Machinery|230600000000|19314000000|2022-03-31
+B|2022|Logistics and Construction, Reportable segment [member]|341360000000|19333000000|2022-03-31
+B|2022|Energy and Lifeline|205061000000|18199000000|2022-03-31
+B|2022|Other|5973000000|2465000000|2022-03-31
+B|2022|Mechatronics|181431000000|9482000000|2022-12-31
+B|2022|Industrial Machinery|224926000000|21299000000|2022-12-31
+B|2022|Logistics and Construction|300315000000|13008000000|2022-12-31
+B|2022|Energy and Lifeline|143332000000|-475000000|2022-12-31
+B|2022|Other|4089000000|1634000000|2022-12-31
+B|2023|Mechatronics, Reportable segment [member]|220044000000|12408000000|2023-12-31
+B|2023|Industrial Machinery|279830000000|25602000000|2023-12-31
+B|2023|Logistics and Construction|393422000000|28123000000|2023-12-31
+B|2023|Energy and Lifeline|182155000000|6342000000|2023-12-31
+B|2023|Other|6081000000|1880000000|2023-12-31
+B|2024|Mechatronics|206095000000|3787000000|2024-12-31
+B|2024|Industrial Machinery|284277000000|20288000000|2024-12-31
+B|2024|Logistics and Construction, Reportable segment [member]|392549000000|25311000000|2024-12-31
+B|2024|Energy and Lifeline|181976000000|3766000000|2024-12-31
+B|2024|Other|6230000000|2037000000|2024-12-31
+B|2025|Mechatronics|271190000000|19015000000|2025-12-31
+B|2025|Industrial Machinery|222623000000|4243000000|2025-12-31
+B|2025|Logistics and Construction, Reportable segment [member]|388908000000|14020000000|2025-12-31
+B|2025|Energy and Lifeline|177626000000|12080000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6533000000|2081000000|2025-12-31

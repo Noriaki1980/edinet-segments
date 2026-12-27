@@ -1,0 +1,19 @@
+#|6364|株式会社ＡＩＲＭＡＮ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|construction machinery business|27437064000|4538973000|2018-03-31
+B|2018|industrial machinery business|7638524000|1138711000|2018-03-31
+B|2019|construction machinery business|33441216000|5373348000|2019-03-31
+B|2019|industrial machinery business|7581343000|1187571000|2019-03-31
+B|2020|construction machinery business|33430432000|5105052000|2020-03-31
+B|2020|industrial machinery business|8358751000|1424749000|2020-03-31
+B|2021|construction machinery business|24597783000|2168816000|2021-03-31
+B|2021|industrial machinery business|8331690000|1320247000|2021-03-31
+B|2022|construction machinery business|29109317000|3489217000|2022-03-31
+B|2022|industrial machinery business|7541668000|1122618000|2022-03-31
+B|2023|construction machinery business|39835649000|4528810000|2023-03-31
+B|2023|industrial machinery business|9164536000|1431131000|2023-03-31
+B|2024|construction machinery business|41960233000|6112349000|2024-03-31
+B|2024|industrial machinery business|9939972000|1638182000|2024-03-31
+B|2025|construction machinery business|44602844000|6754512000|2025-03-31
+B|2025|industrial machinery business|10225142000|1816748000|2025-03-31
+B|2026|construction machinery business|44552013000|7043283000|2026-03-31
+B|2026|industrial machinery business|11052036000|2221295000|2026-03-31

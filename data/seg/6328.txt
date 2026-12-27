@@ -1,0 +1,28 @@
+#|6328|荏原実業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Environmental related|5468000000|698000000|2017-12-31
+B|2017|Water processing related|11092000000|970000000|2017-12-31
+B|2017|Pneumatic and Hydraulic machinery and air conditioning equipment related|9549000000|767000000|2017-12-31
+B|2018|Environmental related|5397000000|769000000|2018-12-31
+B|2018|Water processing related|14167000000|1494000000|2018-12-31
+B|2018|Pneumatic and Hydraulic machinery and air conditioning equipment related|9729000000|584000000|2018-12-31
+B|2019|Environmental related|5296000000|791000000|2019-12-31
+B|2019|Water processing related|12544000000|1253000000|2019-12-31
+B|2019|Pneumatic and Hydraulic machinery and air conditioning equipment related|10590000000|789000000|2019-12-31
+B|2020|Environmental related|7456000000|1311000000|2020-12-31
+B|2020|Water processing related|13155000000|1888000000|2020-12-31
+B|2020|Pneumatic and Hydraulic machinery and air conditioning equipment related|9639000000|929000000|2020-12-31
+B|2021|Environmental related|8563000000|2036000000|2021-12-31
+B|2021|Water processing related|14683000000|2060000000|2021-12-31
+B|2021|Pneumatic and Hydraulic machinery and air conditioning equipment related|9238000000|932000000|2021-12-31
+B|2022|Environmental related|6288000000|893000000|2022-12-31
+B|2022|Water processing related|14408000000|1764000000|2022-12-31
+B|2022|Pneumatic and Hydraulic machinery and air conditioning equipment related|9532000000|1078000000|2022-12-31
+B|2023|Environmental related|7654000000|1652000000|2023-12-31
+B|2023|Water processing related|17671000000|2182000000|2023-12-31
+B|2023|Pneumatic and Hydraulic machinery and air conditioning equipment related|10954000000|1328000000|2023-12-31
+B|2024|Environmental related|7111000000|1313000000|2024-12-31
+B|2024|Water processing related|18872000000|2450000000|2024-12-31
+B|2024|Pneumatic and Hydraulic machinery and air conditioning equipment related|11520000000|1749000000|2024-12-31
+B|2025|Environmental related|7506000000|1247000000|2025-12-31
+B|2025|Water processing related|22450000000|4332000000|2025-12-31
+B|2025|Pneumatic and Hydraulic machinery and air conditioning equipment related|11254000000|1883000000|2025-12-31

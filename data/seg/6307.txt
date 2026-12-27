@@ -1,0 +1,27 @@
+#|6307|サンセイ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Gondola and stage machinery|3314532000|518386000|2018-03-31
+B|2018|Ocean business|1548096000|347817000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|381713000|19447000|2018-03-31
+B|2019|Gondola and stage machinery|3900375000|475004000|2019-03-31
+B|2019|Ocean business|1609375000|375431000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|140486000|7240000|2019-03-31
+B|2020|Gondola and stage machinery|4080410000|653306000|2020-03-31
+B|2020|Ocean business|1527179000|347545000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|107299000|-2674000|2020-03-31
+B|2021|Gondola and stage machinery|3375003000|383730000|2021-03-31
+B|2021|Ocean business|1949519000|548875000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15617000|-339000|2021-03-31
+B|2022|Gondola and stage machinery|3098607000|250563000|2022-03-31
+B|2022|Ocean business|1374852000|301358000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21119000|-1269000|2022-03-31
+B|2023|Gondola and stage machinery|3587265000|327515000|2023-03-31
+B|2023|Ocean business|1759081000|437601000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3677000|-801000|2023-03-31
+B|2024|Gondola and stage machinery|3658107000|222714000|2024-03-31
+B|2024|Ocean business|1973705000|525174000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5550000|-1272000|2024-03-31
+B|2025|Gondola and stage machinery|4040697000|340232000|2025-03-31
+B|2025|Ocean business|1740887000|464149000|2025-03-31
+B|2026|Gondola and stage machinery|4286021000|702488000|2026-03-31
+B|2026|Ocean business|2750586000|754016000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13329000|3702000|2026-03-31

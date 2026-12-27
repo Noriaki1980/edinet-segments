@@ -1,0 +1,46 @@
+#|6349|株式会社小森コーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan, Reportable segments[member]|64438000000|2962000000|2018-03-31
+B|2018|North America, Reportable segments[member]|8858000000|-212000000|2018-03-31
+B|2018|Europe, Reportable segments[member]|16019000000|520000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4852000000|182000000|2018-03-31
+B|2019|Japan, Reportable segments[member]|58930000000|1806000000|2019-03-31
+B|2019|North America, Reportable segments[member]|8077000000|712000000|2019-03-31
+B|2019|Europe, Reportable segments[member]|15188000000|429000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8046000000|145000000|2019-03-31
+B|2020|Japan, Reportable segments[member]|46431000000|-2921000000|2020-03-31
+B|2020|North America, Reportable segments[member]|5890000000|-547000000|2020-03-31
+B|2020|Europe, Reportable segments[member]|12303000000|143000000|2020-03-31
+B|2020|China Area, Reportable segment [member]|10515000000|-91000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2504000000|2000000|2020-03-31
+B|2021|Japan, Reportable segments[member]|42464000000|-1734000000|2021-03-31
+B|2021|North America, Reportable segments[member]|5374000000|-506000000|2021-03-31
+B|2021|Europe, Reportable segments[member]|12768000000|-466000000|2021-03-31
+B|2021|China Area, Reportable segment [member]|9928000000|-395000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1288000000|-23000000|2021-03-31
+B|2022|Japan, Reportable segments[member]|43657000000|284000000|2022-03-31
+B|2022|North America, Reportable segments[member]|7912000000|1141000000|2022-03-31
+B|2022|Europe, Reportable segments[member]|20464000000|703000000|2022-03-31
+B|2022|China Area, Reportable segment [member]|13513000000|216000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2075000000|96000000|2022-03-31
+B|2023|Japan|50552000000|5251000000|2023-03-31
+B|2023|North America|8015000000|230000000|2023-03-31
+B|2023|Europe|22549000000|370000000|2023-03-31
+B|2023|China Area|13478000000|-32000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3318000000|302000000|2023-03-31
+B|2024|Japan|50746000000|4428000000|2024-03-31
+B|2024|North America|11683000000|758000000|2024-03-31
+B|2024|Europe|22754000000|-168000000|2024-03-31
+B|2024|China Area|14678000000|-230000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4414000000|319000000|2024-03-31
+B|2025|Japan|55287000000|7033000000|2025-03-31
+B|2025|North America|9285000000|8000000|2025-03-31
+B|2025|Europe|24718000000|-776000000|2025-03-31
+B|2025|China Area|14268000000|259000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5723000000|411000000|2025-03-31
+B|2025|Adjustments|1766000000|181000000|2025-03-31
+B|2026|Japan|55271000000|9637000000|2026-03-31
+B|2026|North America, Reportable segments[member]|12689000000|625000000|2026-03-31
+B|2026|Europe|28178000000|-1919000000|2026-03-31
+B|2026|China Area, Reportable segment [member]|11698000000|133000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6900000000|492000000|2026-03-31
+B|2026|Adjustments|3872000000|434000000|2026-03-31

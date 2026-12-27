@@ -1,0 +1,37 @@
+#|6292|株式会社カワタ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan, Reportable segments[member]|12052131000|962564000|2018-03-31
+B|2018|East Asia, Reportable segments[member]|6057058000|252298000|2018-03-31
+B|2018|Southeast Asia, Reportable segments[member]|1966731000|-59043000|2018-03-31
+B|2018|North and Central America, Reportable segment [member]|260767000|-78770000|2018-03-31
+B|2019|Japan, Reportable segments[member]|14066787000|1771449000|2019-03-31
+B|2019|East Asia, Reportable segments[member]|7854112000|479206000|2019-03-31
+B|2019|Southeast Asia, Reportable segments[member]|2430290000|164688000|2019-03-31
+B|2019|North and Central America, Reportable segment [member]|224820000|-46351000|2019-03-31
+B|2020|Japan, Reportable segments[member]|13380571000|1701253000|2020-03-31
+B|2020|East Asia, Reportable segments[member]|5222229000|-161597000|2020-03-31
+B|2020|Southeast Asia, Reportable segments[member]|2388569000|233905000|2020-03-31
+B|2020|North and Central America, Reportable segment [member]|206542000|-72825000|2020-03-31
+B|2021|Japan, Reportable segments[member]|11021761000|1115849000|2021-03-31
+B|2021|East Asia, Reportable segments[member]|4268455000|-359842000|2021-03-31
+B|2021|Southeast Asia, Reportable segments[member]|1402031000|-109047000|2021-03-31
+B|2021|North and Central America, Reportable segment [member]|95684000|-93179000|2021-03-31
+B|2022|Japan, Reportable segments[member]|10456368000|934679000|2022-03-31
+B|2022|East Asia, Reportable segments[member]|5951796000|32253000|2022-03-31
+B|2022|Southeast Asia, Reportable segments[member]|1764168000|32618000|2022-03-31
+B|2022|North and Central America, Reportable segment [member]|211419000|-76546000|2022-03-31
+B|2023|Japan|11876959000|958791000|2023-03-31
+B|2023|East Asia|4928425000|97759000|2023-03-31
+B|2023|Southeast Asia|1844144000|34297000|2023-03-31
+B|2023|North and Central America|177422000|-85868000|2023-03-31
+B|2024|Japan|15865754000|1315150000|2024-03-31
+B|2024|East Asia|6503691000|254679000|2024-03-31
+B|2024|Southeast Asia|1874590000|46210000|2024-03-31
+B|2024|North and Central America|250871000|-91249000|2024-03-31
+B|2025|Japan|13560802000|1337819000|2025-03-31
+B|2025|East Asia|4600062000|-114306000|2025-03-31
+B|2025|Southeast Asia|2258816000|63787000|2025-03-31
+B|2025|North and Central America|347309000|-133149000|2025-03-31
+B|2026|Japan|11981192000|1038477000|2026-03-31
+B|2026|East Asia|4318642000|-482667000|2026-03-31
+B|2026|Southeast Asia|2414618000|73230000|2026-03-31
+B|2026|North and Central America|653092000|-55440000|2026-03-31

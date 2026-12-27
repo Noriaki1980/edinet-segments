@@ -1,0 +1,46 @@
+#|6371|株式会社椿本チエイン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Chain, Reportable segments [member]|65965000000|8502000000|2018-03-31
+B|2018|Precision machinery, Reportable segments [member]|23663000000|3060000000|2018-03-31
+B|2018|Automobile parts, Reportable segments [member]|79545000000|10258000000|2018-03-31
+B|2018|Material handling, Reportable segments [member]|43724000000|416000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2817000000|-41000000|2018-03-31
+B|2019|Chain, Reportable segments [member]|70259000000|10292000000|2019-03-31
+B|2019|Precision machinery, Reportable segments [member]|25077000000|3340000000|2019-03-31
+B|2019|Automobile parts, Reportable segments [member]|78992000000|8734000000|2019-03-31
+B|2019|Material handling, Reportable segments [member]|61354000000|402000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2831000000|-43000000|2019-03-31
+B|2020|Chain, Reportable segments [member]|65571000000|8406000000|2020-03-31
+B|2020|Precision machinery, Reportable segments [member]|23269000000|2189000000|2020-03-31
+B|2020|Automobile parts, Reportable segments [member]|70949000000|5791000000|2020-03-31
+B|2020|Material handling, Reportable segments [member]|63860000000|647000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2772000000|20000000|2020-03-31
+B|2021|Chain, Reportable segments [member]|59708000000|7862000000|2021-03-31
+B|2021|Precision machinery, Reportable segments [member]|19392000000|816000000|2021-03-31
+B|2021|Automobile parts, Reportable segments [member]|57777000000|3714000000|2021-03-31
+B|2021|Material handling, Reportable segments [member]|53279000000|-2202000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3241000000|-330000000|2021-03-31
+B|2022|Chain, Reportable segments [member]|72371000000|11005000000|2022-03-31
+B|2022|Motion control, Reportable segment [member]|19376000000|1129000000|2022-03-31
+B|2022|Mobility, Reportable segment [member]|66026000000|6568000000|2022-03-31
+B|2022|Material handling, Reportable segments [member]|55704000000|799000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2400000000|-442000000|2022-03-31
+B|2023|Chain|88165000000|13687000000|2023-03-31
+B|2023|Motion control|22632000000|1710000000|2023-03-31
+B|2023|Mobility, Reportable segment [member]|77272000000|6376000000|2023-03-31
+B|2023|Material handling, Reportable segments [member]|60940000000|-888000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2563000000|-534000000|2023-03-31
+B|2024|Chain|92208000000|16396000000|2024-03-31
+B|2024|Motion control, Reportable segment [member]|22018000000|660000000|2024-03-31
+B|2024|Mobility|84604000000|7815000000|2024-03-31
+B|2024|Material handling|65240000000|-1165000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2741000000|-944000000|2024-03-31
+B|2025|Chain|94254000000|15585000000|2025-03-31
+B|2025|Motion control, Reportable segment [member]|22944000000|770000000|2025-03-31
+B|2025|Mobility|91179000000|8287000000|2025-03-31
+B|2025|Material handling, Reportable segments [member]|68106000000|1247000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2709000000|-833000000|2025-03-31
+B|2026|Chain|99830000000|15353000000|2026-03-31
+B|2026|Motion control|23983000000|996000000|2026-03-31
+B|2026|Mobility, Reportable segment [member]|97359000000|10036000000|2026-03-31
+B|2026|Material handling|70629000000|963000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4076000000|-1180000000|2026-03-31

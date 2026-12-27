@@ -1,0 +1,25 @@
+#|6334|明治機械株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2017|Industrial machinery related works|4809181000|251535000|2017-03-31
+B|2017|Solar power|1731123000|92017000|2017-03-31
+B|2017|Real estate related related works|42800000|32868000|2017-03-31
+B|2018|Industrial machinery related works|3842396000|137806000|2018-03-31
+B|2018|Solar power|3271680000|16390000|2018-03-31
+B|2018|Real estate related related works|39389000|25304000|2018-03-31
+B|2019|Industrial machinery related works|5101822000|-32084000|2019-03-31
+B|2019|Solar power|2834544000|117980000|2019-03-31
+B|2019|Real estate related related works|32143000|24136000|2019-03-31
+B|2020|Industrial machinery related works|7273623000|159369000|2020-03-31
+B|2020|Solar power|1685849000|-71261000|2020-03-31
+B|2020|Real estate related related works|29340000|16694000|2020-03-31
+B|2021|Industrial machinery related works|10785909000|-657730000|2021-03-31
+B|2021|Solar power|2131690000|93372000|2021-03-31
+B|2021|Real estate related related works|32376000|-6044000|2021-03-31
+B|2022|Industrial machinery related works|7486637000|318815000|2022-03-31
+B|2022|Solar power|53521000|-27778000|2022-03-31
+B|2022|Real estate related related works|51299000|30789000|2022-03-31
+B|2023|Industrial machinery related works|6288615000|184951000|2023-03-31
+B|2023|Real estate related related works|17501000|3271000|2023-03-31
+B|2025|Industrial machinery related works|6380464000|256132000|2025-03-31
+B|2025|Solution business|131031000|5570000|2025-03-31
+B|2026|Industrial machinery related works|5048928000|-165781000|2026-03-31
+B|2026|Solution business|459237000|15419000|2026-03-31

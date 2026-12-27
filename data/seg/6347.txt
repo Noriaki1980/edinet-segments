@@ -1,0 +1,5 @@
+#|6347|株式会社プラコー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 2 FYs
+B|2025|Plastic molding machinery business|2128714000|-142345000|2025-03-31
+B|2025|It and resources business|98988000|9690000|2025-03-31
+B|2026|Plastic molding machinery business|2179611000|143553000|2026-03-31
+B|2026|It and resources business|500316000|-4216000|2026-03-31

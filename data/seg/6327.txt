@@ -1,0 +1,13 @@
+#|6327|北川精機株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2019-06-30 · 4 FYs
+B|2016|Industrial Machinery|2748266000|79621000|2016-06-30
+B|2016|Plywood Machinery|628798000|-39542000|2016-06-30
+B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|198711000|16371000|2016-06-30
+B|2017|Industrial Machinery|3712576000|362286000|2017-06-30
+B|2017|Plywood Machinery|1000514000|52350000|2017-06-30
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|142647000|7755000|2017-06-30
+B|2018|Industrial Machinery|3585879000|257762000|2018-06-30
+B|2018|Plywood Machinery|1255802000|215763000|2018-06-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|135771000|12315000|2018-06-30
+B|2019|Industrial Machinery|3889339000|321305000|2019-06-30
+B|2019|Plywood Machinery|1350794000|238751000|2019-06-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|168501000|18347000|2019-06-30

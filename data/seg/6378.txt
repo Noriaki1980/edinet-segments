@@ -1,0 +1,28 @@
+#|6378|木村化工機株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Engineering, Reportable segments [member]|7841000000|470000000|2018-03-31
+B|2018|Chemical plants, Reportable segments [member]|8328000000|834000000|2018-03-31
+B|2018|Energy and environment engineering, Reportable segments [member]|4191000000|389000000|2018-03-31
+B|2019|Engineering, Reportable segments [member]|7592000000|332000000|2019-03-31
+B|2019|Energy and environment engineering, Reportable segments [member]|5849000000|877000000|2019-03-31
+B|2019|Chemical plants, Reportable segments [member]|8069000000|999000000|2019-03-31
+B|2020|Engineering, Reportable segments [member]|7363000000|134000000|2020-03-31
+B|2020|Energy and environment engineering, Reportable segments [member]|4873000000|679000000|2020-03-31
+B|2020|Chemical plants, Reportable segments [member]|8473000000|936000000|2020-03-31
+B|2021|Engineering, Reportable segments [member]|8343000000|422000000|2021-03-31
+B|2021|Energy and environment engineering, Reportable segments [member]|5509000000|698000000|2021-03-31
+B|2021|Chemical plants, Reportable segments [member]|7663000000|779000000|2021-03-31
+B|2022|Engineering, Reportable segments [member]|11507000000|1434000000|2022-03-31
+B|2022|Energy and environment engineering, Reportable segments [member]|4759000000|351000000|2022-03-31
+B|2022|Chemical plants, Reportable segments [member]|8322000000|888000000|2022-03-31
+B|2023|Engineering|8096000000|245000000|2023-03-31
+B|2023|Energy and environment engineering, Reportable segments [member]|4880000000|496000000|2023-03-31
+B|2023|Chemical plants|8576000000|993000000|2023-03-31
+B|2024|Engineering|7453000000|177000000|2024-03-31
+B|2024|Energy and environment engineering|5344000000|576000000|2024-03-31
+B|2024|Chemical plants|11872000000|1334000000|2024-03-31
+B|2025|Engineering|7285000000|413000000|2025-03-31
+B|2025|Energy and environment engineering|7118000000|1073000000|2025-03-31
+B|2025|Chemical plants|12027000000|1524000000|2025-03-31
+B|2026|Engineering, Reportable segments [member]|7196000000|260000000|2026-03-31
+B|2026|Energy and environment engineering|8398000000|1613000000|2026-03-31
+B|2026|Chemical plants|12377000000|1150000000|2026-03-31
