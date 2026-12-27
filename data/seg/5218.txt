@@ -1,0 +1,19 @@
+#|5218|株式会社オハラ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-10-31 · 9 FYs
+B|2017|Optical products, Reportable segments[member]|15334058000|688197000|2017-10-31
+B|2017|Electronics, Reportable segments[member]|9294703000|1027096000|2017-10-31
+B|2018|Optical products, Reportable segments[member]|17625648000|1373632000|2018-10-31
+B|2018|Electronics, Reportable segments[member]|10596130000|1897217000|2018-10-31
+B|2019|Optical products, Reportable segments[member]|14205814000|82605000|2019-10-31
+B|2019|Electronics, Reportable segments[member]|9201404000|818438000|2019-10-31
+B|2020|Optical products, Reportable segments[member]|9527288000|-1000123000|2020-10-31
+B|2020|Electronics, Reportable segments[member]|8345749000|-724560000|2020-10-31
+B|2021|Optical products, Reportable segments[member]|13943941000|745905000|2021-10-31
+B|2021|Electronics, Reportable segments[member]|9577995000|622360000|2021-10-31
+B|2022|Optical products|16900232000|1156196000|2022-10-31
+B|2022|Electronics|11404380000|1820661000|2022-10-31
+B|2023|Optical products|15802947000|-40178000|2023-10-31
+B|2023|Electronics|12320276000|2274111000|2023-10-31
+B|2024|Optical products|13946499000|-800859000|2024-10-31
+B|2024|Electronics|13962689000|2978459000|2024-10-31
+B|2025|Optical products, Reportable segments[member]|15310242000|-799508000|2025-10-31
+B|2025|Electronics|13585431000|2593776000|2025-10-31

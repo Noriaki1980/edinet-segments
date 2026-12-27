@@ -1,0 +1,37 @@
+#|5192|三ツ星ベルト株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Domestic belts|28037000000|7313000000|2018-03-31
+B|2018|Overseas belts|31974000000|3434000000|2018-03-31
+B|2018|Building and construction materials|4854000000|125000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4727000000|186000000|2018-03-31
+B|2019|Building and construction materials|5978000000|247000000|2019-03-31
+B|2019|Domestic belts|28395000000|7139000000|2019-03-31
+B|2019|Overseas belts|32917000000|3411000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4710000000|179000000|2019-03-31
+B|2020|Building and construction materials|6872000000|261000000|2020-03-31
+B|2020|Domestic belts|27266000000|6486000000|2020-03-31
+B|2020|Overseas belts|32495000000|3446000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4417000000|55000000|2020-03-31
+B|2021|Building and construction materials|5747000000|291000000|2021-03-31
+B|2021|Domestic belts|24777000000|4762000000|2021-03-31
+B|2021|Overseas belts|29611000000|2735000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4726000000|123000000|2021-03-31
+B|2022|Building and construction materials|5363000000|136000000|2022-03-31
+B|2022|Domestic belts|27774000000|7192000000|2022-03-31
+B|2022|Overseas belts|36488000000|3847000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5242000000|248000000|2022-03-31
+B|2023|Building and construction materials|5149000000|204000000|2023-03-31
+B|2023|Domestic belts|28300000000|9172000000|2023-03-31
+B|2023|Overseas belts|44246000000|3458000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5215000000|160000000|2023-03-31
+B|2024|Building and construction materials|7307000000|589000000|2024-03-31
+B|2024|Domestic belts|27362000000|8053000000|2024-03-31
+B|2024|Overseas belts|43935000000|2123000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5409000000|209000000|2024-03-31
+B|2025|Building and construction materials|8102000000|703000000|2025-03-31
+B|2025|Domestic belts|28138000000|8043000000|2025-03-31
+B|2025|Overseas belts|48595000000|3285000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5674000000|285000000|2025-03-31
+B|2026|Building and construction materials|6769000000|88000000|2026-03-31
+B|2026|Domestic belts|28975000000|7338000000|2026-03-31
+B|2026|Overseas belts|50787000000|4474000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5765000000|364000000|2026-03-31

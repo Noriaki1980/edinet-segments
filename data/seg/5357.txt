@@ -1,0 +1,19 @@
+#|5357|株式会社ヨータイ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Refractory, Reportable segments [member]|20029376000|4208923000|2018-03-31
+B|2018|Engeneering, Reportable segments [member]|4188585000|631736000|2018-03-31
+B|2019|Refractory, Reportable segments [member]|23972480000|5857913000|2019-03-31
+B|2019|Engeneering, Reportable segments [member]|3902679000|634602000|2019-03-31
+B|2020|Refractory, Reportable segments [member]|22260152000|4787434000|2020-03-31
+B|2020|Engeneering, Reportable segments [member]|4394660000|591145000|2020-03-31
+B|2021|Refractory, Reportable segments [member]|19089730000|3609819000|2021-03-31
+B|2021|Engeneering, Reportable segments [member]|4465243000|699297000|2021-03-31
+B|2022|Refractory, Reportable segments [member]|21176994000|4910245000|2022-03-31
+B|2022|Engeneering, Reportable segments [member]|4735481000|716575000|2022-03-31
+B|2023|Refractory, Reportable segments [member]|23107856000|4932729000|2023-03-31
+B|2023|Engeneering|5142796000|771828000|2023-03-31
+B|2024|Refractory, Reportable segments [member]|23949621000|4606974000|2024-03-31
+B|2024|Engeneering|5178935000|831986000|2024-03-31
+B|2025|Refractory|24167070000|4723278000|2025-03-31
+B|2025|Engeneering|5138334000|716319000|2025-03-31
+B|2026|Refractory|24177661000|4757905000|2026-03-31
+B|2026|Engeneering, Reportable segments [member]|5407368000|796492000|2026-03-31

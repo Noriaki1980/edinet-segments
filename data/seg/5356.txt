@@ -1,0 +1,46 @@
+#|5356|美濃窯業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Refractory|4210245000|220535000|2018-03-31
+B|2018|Plant|4581625000|564448000|2018-03-31
+B|2018|Construction material and pavement material|2294414000|123893000|2018-03-31
+B|2018|Leasing|255261000|140274000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|67032000|6684000|2018-03-31
+B|2019|Refractory|5770596000|508632000|2019-03-31
+B|2019|Plant|4324627000|650030000|2019-03-31
+B|2019|Construction material and pavement material|2325002000|108412000|2019-03-31
+B|2019|Leasing|278842000|139874000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|110759000|21861000|2019-03-31
+B|2020|Refractory|5752041000|378817000|2020-03-31
+B|2020|Plant|4657890000|728423000|2020-03-31
+B|2020|Construction material and pavement material|2417605000|123854000|2020-03-31
+B|2020|Leasing|297968000|146385000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|89117000|17602000|2020-03-31
+B|2021|Refractory|5113911000|282401000|2021-03-31
+B|2021|Plant|4196578000|589148000|2021-03-31
+B|2021|Construction material and pavement material|2114062000|80203000|2021-03-31
+B|2021|Leasing|312790000|155473000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|100040000|22546000|2021-03-31
+B|2022|Refractory|5657704000|188893000|2022-03-31
+B|2022|Plant|4365950000|474007000|2022-03-31
+B|2022|Construction material and pavement material|1940032000|-3168000|2022-03-31
+B|2022|Leasing|358254000|182964000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|88269000|14426000|2022-03-31
+B|2023|Refractory|6025377000|141052000|2023-03-31
+B|2023|Plant|5702956000|912408000|2023-03-31
+B|2023|Construction material and pavement material|2374427000|126829000|2023-03-31
+B|2023|Leasing|381473000|187109000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|125106000|24348000|2023-03-31
+B|2024|Refractory|6074516000|250509000|2024-03-31
+B|2024|Plant|5068644000|706806000|2024-03-31
+B|2024|Construction material and pavement material|2517342000|190563000|2024-03-31
+B|2024|Leasing|380447000|177586000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|118809000|24432000|2024-03-31
+B|2025|Refractory|6267438000|343419000|2025-03-31
+B|2025|Plant|5696563000|825140000|2025-03-31
+B|2025|Construction material and pavement material|2554855000|214897000|2025-03-31
+B|2025|Leasing|396661000|195037000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|143281000|28192000|2025-03-31
+B|2026|Refractory ceramics|6992933000|422342000|2026-03-31
+B|2026|Plant|6430869000|732482000|2026-03-31
+B|2026|Construction material and pavement material|2263580000|211784000|2026-03-31
+B|2026|Leasing|395321000|195660000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|71835000|20889000|2026-03-31

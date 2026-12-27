@@ -1,0 +1,56 @@
+#|5204|石塚硝子株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-20 · 9 FYs
+B|2018|Glass bottle, Reportable segments [member]|18522000000|150000000|2018-03-20
+B|2018|Glass tableware, Reportable segments [member]|14187000000|212000000|2018-03-20
+B|2018|Paper package, Reportable segments [member]|7283000000|237000000|2018-03-20
+B|2018|Plastics container, Reportable segments [member]|25161000000|1545000000|2018-03-20
+B|2018|Industrial Device, Reportable segments [member]|1972000000|203000000|2018-03-20
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3830000000|233000000|2018-03-20
+B|2019|Glass bottle, Reportable segments [member]|17698000000|-33000000|2019-03-20
+B|2019|Glass tableware, Reportable segments [member]|13818000000|275000000|2019-03-20
+B|2019|Paper package, Reportable segments [member]|7046000000|91000000|2019-03-20
+B|2019|Plastics container, Reportable segments [member]|26918000000|1646000000|2019-03-20
+B|2019|Industrial Device, Reportable segments [member]|1708000000|207000000|2019-03-20
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3997000000|168000000|2019-03-20
+B|2020|Glass bottle, Reportable segments [member]|16659000000|-317000000|2020-03-20
+B|2020|Glass tableware, Reportable segments [member]|13147000000|30000000|2020-03-20
+B|2020|Paper package, Reportable segments [member]|7403000000|222000000|2020-03-20
+B|2020|Plastics container, Reportable segments [member]|30993000000|2249000000|2020-03-20
+B|2020|Industrial Device, Reportable segments [member]|1979000000|326000000|2020-03-20
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3561000000|-11000000|2020-03-20
+B|2021|Glass bottle, Reportable segments [member]|13868000000|-1323000000|2021-03-20
+B|2021|Glass tableware, Reportable segments [member]|9661000000|-997000000|2021-03-20
+B|2021|Paper package, Reportable segments [member]|7252000000|256000000|2021-03-20
+B|2021|Plastics container, Reportable segments [member]|27550000000|2137000000|2021-03-20
+B|2021|Industrial Device, Reportable segments [member]|2042000000|263000000|2021-03-20
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4564000000|516000000|2021-03-20
+B|2022|Glass bottle, Reportable segments [member]|14099000000|-54000000|2022-03-20
+B|2022|Glass tableware, Reportable segments [member]|11403000000|-170000000|2022-03-20
+B|2022|Paper package, Reportable segments [member]|6938000000|-447000000|2022-03-20
+B|2022|Plastics container, Reportable segments [member]|29309000000|2102000000|2022-03-20
+B|2022|Industrial Device, Reportable segments [member]|2400000000|489000000|2022-03-20
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5232000000|691000000|2022-03-20
+B|2023|Glass bottle|14539000000|-754000000|2023-03-20
+B|2023|Glass tableware|13244000000|315000000|2023-03-20
+B|2023|Paper package|7147000000|-142000000|2023-03-20
+B|2023|Plastics container, Reportable segments [member]|14526000000|2028000000|2023-03-20
+B|2023|Industrial Device, Reportable segments [member]|2498000000|371000000|2023-03-20
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4793000000|390000000|2023-03-20
+B|2024|Glass bottle|12356000000|1118000000|2024-03-20
+B|2024|Glass tableware|13827000000|913000000|2024-03-20
+B|2024|Paper package|8534000000|259000000|2024-03-20
+B|2024|Plastics container|15274000000|2614000000|2024-03-20
+B|2024|Industrial Device|2664000000|437000000|2024-03-20
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5225000000|138000000|2024-03-20
+B|2025|Glass bottle, Reportable segments [member]|11453000000|216000000|2025-03-20
+B|2025|Glass tableware|13273000000|712000000|2025-03-20
+B|2025|Paper package|8569000000|273000000|2025-03-20
+B|2025|Plastics container|14636000000|1627000000|2025-03-20
+B|2025|Industrial Device|2774000000|397000000|2025-03-20
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5287000000|609000000|2025-03-20
+B|2026|Glass bottle, Reportable segments [member]|11252000000|733000000|2026-03-20
+B|2026|Paper package, Reportable segments [member]|9206000000|419000000|2026-03-20
+B|2026|Plastics container|15858000000|1683000000|2026-03-20
+B|2026|Glass tableware|13246000000|878000000|2026-03-20
+B|2026|Industrial materials|4660000000|499000000|2026-03-20
+B|2026|Packaging container, Reportable segment [member]|36317000000|2836000000|2026-03-20
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5285000000|-50000000|2026-03-20

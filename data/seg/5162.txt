@@ -1,0 +1,19 @@
+#|5162|株式会社朝日ラバー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Industrial rubber business|6366546000|693788000|2018-03-31
+B|2018|Rubber business for medical care, hygiene|1168180000|185159000|2018-03-31
+B|2019|Industrial rubber business|6498989000|641453000|2019-03-31
+B|2019|Rubber business for medical care, hygiene|1207462000|162904000|2019-03-31
+B|2020|Industrial rubber business|6276145000|444765000|2020-03-31
+B|2020|Rubber business for medical care, hygiene|1213061000|187944000|2020-03-31
+B|2021|Industrial rubber business|5336345000|121173000|2021-03-31
+B|2021|Rubber business for medical care, hygiene|1151518000|112685000|2021-03-31
+B|2022|Industrial rubber business|5830729000|529786000|2022-03-31
+B|2022|Rubber business for medical care, hygiene|1193530000|98755000|2022-03-31
+B|2023|Industrial rubber business|5765940000|400362000|2023-03-31
+B|2023|Rubber business for medical care, hygiene|1439606000|124846000|2023-03-31
+B|2024|Industrial rubber business|5645453000|304862000|2024-03-31
+B|2024|Rubber business for medical care, hygiene|1535428000|120176000|2024-03-31
+B|2025|Industrial rubber business|5874611000|114810000|2025-03-31
+B|2025|Rubber business for medical care, hygiene|1764985000|174553000|2025-03-31
+B|2026|Industrial rubber business|5947011000|305146000|2026-03-31
+B|2026|Rubber business for medical care, hygiene|1905080000|131926000|2026-03-31

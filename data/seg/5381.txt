@@ -1,0 +1,19 @@
+#|5381|マイポックス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Products, Reportable segments [member]|7009467000|364832000|2018-03-31
+B|2018|Polishing services, Reportable segments [member]|816914000|21971000|2018-03-31
+B|2019|Products, Reportable segments [member]|7083437000|-41579000|2019-03-31
+B|2019|Polishing services, Reportable segments [member]|474653000|-239581000|2019-03-31
+B|2020|Products, Reportable segments [member]|6832354000|78786000|2020-03-31
+B|2020|Polishing services, Reportable segments [member]|506147000|-249782000|2020-03-31
+B|2021|Products, Reportable segments [member]|6416949000|339430000|2021-03-31
+B|2021|Polishing services, Reportable segments [member]|944718000|19922000|2021-03-31
+B|2022|Products|7570032000|884695000|2022-03-31
+B|2022|Polishing services|2879464000|582431000|2022-03-31
+B|2023|Products|7948538000|753042000|2023-03-31
+B|2023|Polishing services, Reportable segments [member]|2080642000|-540060000|2023-03-31
+B|2024|Products|7618404000|-75791000|2024-03-31
+B|2024|Polishing services|1735791000|-366479000|2024-03-31
+B|2025|Products|9956091000|1321348000|2025-03-31
+B|2025|Polishing services|1215969000|-379120000|2025-03-31
+B|2026|Products|11339086000|927870000|2026-03-31
+B|2026|Polishing services|720292000|-348463000|2026-03-31

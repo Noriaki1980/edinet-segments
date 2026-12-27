@@ -1,0 +1,37 @@
+#|5202|日本板硝子株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Architectural|237966000000|26246000000|2018-03-31
+B|2018|Automotive|311428000000|14209000000|2018-03-31
+B|2018|Technical Glass|48429000000|5403000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1074000000|-10226000000|2018-03-31
+B|2019|Architectural|247348000000|25811000000|2019-03-31
+B|2019|Automotive|314645000000|15118000000|2019-03-31
+B|2019|Technical Glass|49106000000|8062000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1690000000|-12136000000|2019-03-31
+B|2020|Architectural|233687000000|17331000000|2020-03-31
+B|2020|Automotive|280977000000|6100000000|2020-03-31
+B|2020|Technical Glass|40143000000|7116000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1371000000|-9370000000|2020-03-31
+B|2021|Architectural|215501000000|15670000000|2021-03-31
+B|2021|Automotive|245184000000|1802000000|2021-03-31
+B|2021|Technical Glass|36818000000|6707000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1721000000|-11112000000|2021-03-31
+B|2022|Architectural|281816000000|28130000000|2022-03-31
+B|2022|Automotive|276246000000|-7908000000|2022-03-31
+B|2022|Technical Glass|39770000000|9907000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2736000000|-10149000000|2022-03-31
+B|2023|Architectural|365947000000|33557000000|2023-03-31
+B|2023|Automotive|354693000000|4052000000|2023-03-31
+B|2023|Technical Glass|38754000000|8733000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4127000000|-11530000000|2023-03-31
+B|2024|Architectural|371777000000|29087000000|2024-03-31
+B|2024|Automotive|417558000000|11343000000|2024-03-31
+B|2024|Technical Glass|39945000000|7146000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3257000000|-11716000000|2024-03-31
+B|2025|Architectural|363025000000|13574000000|2025-03-31
+B|2025|Automotive|429444000000|7667000000|2025-03-31
+B|2025|Technical Glass|46584000000|7568000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1348000000|-12318000000|2025-03-31
+B|2026|Architectural|374998000000|30033000000|2026-03-31
+B|2026|Automotive|457222000000|4995000000|2026-03-31
+B|2026|Technical Glass|46005000000|8639000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1237000000|-14850000000|2026-03-31

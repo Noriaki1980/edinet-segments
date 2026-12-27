@@ -1,0 +1,28 @@
+#|5279|日本興業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Civil construction materials business unit|7510338000|151899000|2018-03-31
+B|2018|Landscape materials business unit|3561830000|51880000|2018-03-31
+B|2018|Garden and exterior business unit|1200441000|22972000|2018-03-31
+B|2019|Civil construction materials business unit|7293124000|142203000|2019-03-31
+B|2019|Landscape materials business unit|3445922000|72328000|2019-03-31
+B|2019|Garden and exterior business unit|1249365000|29203000|2019-03-31
+B|2020|Civil construction materials business unit|7227127000|181508000|2020-03-31
+B|2020|Landscape materials business unit|4135798000|324210000|2020-03-31
+B|2020|Garden and exterior business unit|1237137000|21682000|2020-03-31
+B|2021|Civil construction materials business unit|7997742000|483180000|2021-03-31
+B|2021|Landscape materials business unit|3024550000|-73925000|2021-03-31
+B|2021|Garden and exterior business unit|1207536000|32577000|2021-03-31
+B|2022|Civil construction materials business unit|7948498000|434576000|2022-03-31
+B|2022|Landscape materials business unit|2658288000|-102605000|2022-03-31
+B|2022|Garden and exterior business unit|1162013000|32118000|2022-03-31
+B|2023|Civil construction materials business unit|7300900000|205262000|2023-03-31
+B|2023|Landscape materials business unit|2972937000|47780000|2023-03-31
+B|2023|Garden and exterior business unit|1062313000|27647000|2023-03-31
+B|2024|Civil construction materials business unit|9617364000|421229000|2024-03-31
+B|2024|Landscape materials business unit|3087261000|-36902000|2024-03-31
+B|2024|Garden and exterior business unit|968556000|29942000|2024-03-31
+B|2025|Civil construction materials business unit|10292574000|485791000|2025-03-31
+B|2025|Landscape materials business unit|3553219000|105399000|2025-03-31
+B|2025|Garden and exterior business unit|900388000|3477000|2025-03-31
+B|2026|Civil construction materials business unit|11778460000|768710000|2026-03-31
+B|2026|Landscape materials business unit|3538384000|30365000|2026-03-31
+B|2026|Garden and exterior business unit|1004205000|-8387000|2026-03-31

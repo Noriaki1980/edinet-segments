@@ -1,0 +1,46 @@
+#|5208|株式会社有沢製作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electronic materials|26758514000|3116093000|2018-03-31
+B|2018|Industrial application structural materials|7220625000|1109805000|2018-03-31
+B|2018|Electric insulation materials|3228116000|608213000|2018-03-31
+B|2018|Display materials|2988521000|-55614000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|713755000|240672000|2018-03-31
+B|2019|Electronic materials|28770006000|2620863000|2019-03-31
+B|2019|Industrial application structural materials|8395152000|1393245000|2019-03-31
+B|2019|Display materials|3699894000|114841000|2019-03-31
+B|2019|Electric insulation materials|3127617000|430901000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|735573000|192791000|2019-03-31
+B|2020|Electronic materials|29765050000|2331392000|2020-03-31
+B|2020|Display materials|3427412000|235241000|2020-03-31
+B|2020|Industrial application structural materials|8974588000|1475260000|2020-03-31
+B|2020|Electric insulation materials|2984156000|366888000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|818794000|222173000|2020-03-31
+B|2021|Electronic materials|31650346000|2981124000|2021-03-31
+B|2021|Display materials|2820157000|221311000|2021-03-31
+B|2021|Industrial application structural materials|8842592000|939199000|2021-03-31
+B|2021|Electric insulation materials|2340444000|192241000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|786008000|243688000|2021-03-31
+B|2022|Electronic materials|29768120000|2907853000|2022-03-31
+B|2022|Display materials|3253011000|815392000|2022-03-31
+B|2022|Industrial application structural materials|7053787000|872934000|2022-03-31
+B|2022|Electric insulation materials|2604011000|303709000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|410644000|172152000|2022-03-31
+B|2023|Electronic materials|26543787000|1223631000|2023-03-31
+B|2023|Display materials|4162832000|1024005000|2023-03-31
+B|2023|Industrial application structural materials|9128002000|1315614000|2023-03-31
+B|2023|Electric insulation materials|2582435000|184705000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|305087000|148085000|2023-03-31
+B|2024|Electronic materials|25105697000|260132000|2024-03-31
+B|2024|Display materials|3535427000|940287000|2024-03-31
+B|2024|Industrial application structural materials|10601698000|1476470000|2024-03-31
+B|2024|Electric insulation materials|2532845000|314815000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|338813000|199020000|2024-03-31
+B|2025|Electronic materials|31477376000|2854015000|2025-03-31
+B|2025|Display materials|4913663000|1729304000|2025-03-31
+B|2025|Industrial application structural materials|10616059000|1761963000|2025-03-31
+B|2025|Electric insulation materials|2456849000|170209000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|351668000|209743000|2025-03-31
+B|2026|Electronic materials|35882868000|3558509000|2026-03-31
+B|2026|Display materials|3973750000|833848000|2026-03-31
+B|2026|Industrial application structural materials|13731132000|2901927000|2026-03-31
+B|2026|Electric insulation materials|2546564000|264632000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|339892000|233145000|2026-03-31

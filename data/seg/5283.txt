@@ -1,0 +1,37 @@
+#|5283|株式会社高見澤|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+B|2018|the construction-related industry|10579000000|211000000|2018-06-30
+B|2018|the electrical equipment material industry|27409000000|468000000|2018-06-30
+B|2018|the oil and automotive industry|15918000000|59000000|2018-06-30
+B|2018|the housing and lifestyle-related industry|8439000000|401000000|2018-06-30
+B|2019|the construction-related industry|9937000000|124000000|2019-06-30
+B|2019|the electrical equipment material industry|29415000000|475000000|2019-06-30
+B|2019|the oil and automotive industry|16525000000|204000000|2019-06-30
+B|2019|the housing and lifestyle-related industry|8444000000|379000000|2019-06-30
+B|2020|the construction-related industry|11818000000|380000000|2020-06-30
+B|2020|the electrical equipment material industry|29046000000|535000000|2020-06-30
+B|2020|the oil and automotive industry|13992000000|161000000|2020-06-30
+B|2020|the housing and lifestyle-related industry|7660000000|181000000|2020-06-30
+B|2021|the construction-related industry|12511000000|545000000|2021-06-30
+B|2021|the electrical equipment material industry|28517000000|525000000|2021-06-30
+B|2021|the oil and automotive industry|14157000000|241000000|2021-06-30
+B|2021|the housing and lifestyle-related industry|8083000000|401000000|2021-06-30
+B|2022|the construction-related industry|8681000000|151000000|2022-06-30
+B|2022|the electrical equipment material industry|31531000000|797000000|2022-06-30
+B|2022|the oil and automotive industry|16182000000|205000000|2022-06-30
+B|2022|the housing and lifestyle-related industry|6971000000|250000000|2022-06-30
+B|2023|the construction-related industry|9877000000|337000000|2023-06-30
+B|2023|the electrical equipment material industry|34738000000|958000000|2023-06-30
+B|2023|the oil and automotive industry|16646000000|221000000|2023-06-30
+B|2023|the housing and lifestyle-related industry|7684000000|432000000|2023-06-30
+B|2024|the construction-related industry|8646000000|416000000|2024-06-30
+B|2024|the electrical equipment material industry|37617000000|1025000000|2024-06-30
+B|2024|the oil and automotive industry|17152000000|151000000|2024-06-30
+B|2024|the housing and lifestyle-related industry|7952000000|462000000|2024-06-30
+B|2025|the construction-related industry|9007000000|316000000|2025-06-30
+B|2025|the electrical equipment material industry|38320000000|1008000000|2025-06-30
+B|2025|the oil and automotive industry|17974000000|145000000|2025-06-30
+B|2025|Other|8264000000|235000000|2025-06-30
+B|2026|the construction-related industry|8592000000|149000000|2026-06-30
+B|2026|the electrical equipment material industry|41765000000|1336000000|2026-06-30
+B|2026|the oil and automotive industry|17109000000|-69000000|2026-06-30
+B|2026|Other|8193000000|-9000000|2026-06-30

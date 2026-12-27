@@ -1,0 +1,35 @@
+#|5343|ニッコー株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Housing environment equipment, Reportable segments[member]|9069000000|516000000|2018-03-31
+B|2018|Functional ceramic goods, Reportable segments[member]|2646000000|420000000|2018-03-31
+B|2018|China and porcelain, Reportable segments[member]|2192000000|-181000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56000000|0|2018-03-31
+B|2019|Housing environment equipment, Reportable segments[member]|8754000000|492000000|2019-03-31
+B|2019|Functional ceramic goods, Reportable segments[member]|2654000000|364000000|2019-03-31
+B|2019|China and porcelain, Reportable segments[member]|2283000000|-133000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49000000|-4000000|2019-03-31
+B|2020|Housing environment equipment, Reportable segments[member]|9361000000|692000000|2020-03-31
+B|2020|Functional ceramic goods, Reportable segments[member]|2286000000|145000000|2020-03-31
+B|2020|China and porcelain, Reportable segments[member]|1760000000|-156000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13000000|0|2020-03-31
+B|2021|Housing environment equipment, Reportable segments[member]|8542000000|475000000|2021-03-31
+B|2021|Functional ceramic goods, Reportable segments[member]|1853000000|-48000000|2021-03-31
+B|2021|China and porcelain, Reportable segments[member]|1062000000|-474000000|2021-03-31
+B|2022|Housing environment equipment|8792000000|600000000|2022-03-31
+B|2022|Functional ceramic goods|2549000000|241000000|2022-03-31
+B|2022|China and porcelain|1235000000|-298000000|2022-03-31
+B|2023|Housing environment equipment|9680000000|496000000|2023-03-31
+B|2023|Functional ceramic goods|2683000000|224000000|2023-03-31
+B|2023|China and porcelain|1626000000|-106000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000000|-15000000|2023-03-31
+B|2024|Housing environment equipment, Reportable segments[member]|10213000000|614000000|2024-03-31
+B|2024|China and porcelain|2102000000|168000000|2024-03-31
+B|2024|Functional ceramic goods|2400000000|166000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3000000|-5000000|2024-03-31
+B|2025|Housing environment equipment|10696000000|979000000|2025-03-31
+B|2025|Functional ceramic goods|2749000000|234000000|2025-03-31
+B|2025|China and porcelain|1614000000|8000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7000000|-5000000|2025-03-31
+B|2026|Housing environment equipment|10969000000|1164000000|2026-03-31
+B|2026|Functional ceramic goods, Reportable segments[member]|3039000000|424000000|2026-03-31
+B|2026|China and porcelain|1964000000|41000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7000000|-10000000|2026-03-31

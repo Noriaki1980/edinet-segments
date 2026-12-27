@@ -1,0 +1,28 @@
+#|5194|相模ゴム工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Health care business, Reportable segments [member]|4445541000|1754044000|2018-03-31
+B|2018|Plastic products business, Reportable segments [member]|1245079000|132451000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|218730000|-36568000|2018-03-31
+B|2019|Health care business, Reportable segments [member]|4737163000|1563521000|2019-03-31
+B|2019|Plastic products business, Reportable segments [member]|1249034000|30208000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|271858000|-94438000|2019-03-31
+B|2020|Health care business, Reportable segments [member]|4968207000|1665128000|2020-03-31
+B|2020|Plastic products business, Reportable segments [member]|1332761000|80172000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|262343000|-106566000|2020-03-31
+B|2021|Health care business, Reportable segments [member]|4229511000|1503955000|2021-03-31
+B|2021|Plastic products business, Reportable segments [member]|1152790000|93897000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|204175000|-93370000|2021-03-31
+B|2022|Health care business|4047271000|1458335000|2022-03-31
+B|2022|Plastic products business|1153906000|44903000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|213581000|-72487000|2022-03-31
+B|2023|Health care business|4475922000|1084799000|2023-03-31
+B|2023|Plastic products business|1281713000|-24793000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|227100000|-67136000|2023-03-31
+B|2024|Health care business|4663016000|978784000|2024-03-31
+B|2024|Plastic products business|1240459000|2562000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|209093000|-90578000|2024-03-31
+B|2025|Health care business|4270576000|611231000|2025-03-31
+B|2025|Plastic products business|1258839000|-84433000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|158483000|-74217000|2025-03-31
+B|2026|Health care business|4675714000|762382000|2026-03-31
+B|2026|Plastic products business, Reportable segments [member]|1190665000|-35950000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44747000|-43441000|2026-03-31

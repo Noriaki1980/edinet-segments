@@ -1,0 +1,28 @@
+#|5285|株式会社ヤマックス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Cement products for civil manufacturing|11661895000|874377000|2018-03-31
+B|2018|Cement products for construction|2628455000|209331000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1005644000|18089000|2018-03-31
+B|2019|Cement products for civil manufacturing|12238898000|820122000|2019-03-31
+B|2019|Cement products for construction|3566053000|341711000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1066314000|16431000|2019-03-31
+B|2020|Cement products for civil manufacturing|11874223000|782186000|2020-03-31
+B|2020|Cement products for construction|3448557000|374258000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|946954000|-16922000|2020-03-31
+B|2021|Cement products for civil manufacturing|14326858000|1037573000|2021-03-31
+B|2021|Cement products for construction|3453670000|335364000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|796394000|-5074000|2021-03-31
+B|2022|Cement products for civil manufacturing|12188149000|1088990000|2022-03-31
+B|2022|Cement products for construction|2542163000|142385000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1040858000|27838000|2022-03-31
+B|2023|Cement products for civil manufacturing|13055059000|1394874000|2023-03-31
+B|2023|Cement products for construction|3900483000|219224000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1076454000|9414000|2023-03-31
+B|2024|Cement products for civil manufacturing|16316371000|2725486000|2024-03-31
+B|2024|Cement products for construction|3659833000|58397000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|830840000|-4570000|2024-03-31
+B|2025|Cement products for civil manufacturing|16149122000|3044458000|2025-03-31
+B|2025|Cement products for construction|6280246000|707475000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1040111000|21936000|2025-03-31
+B|2026|Cement products for civil manufacturing|16788504000|3259644000|2026-03-31
+B|2026|Cement products for construction|8523718000|811052000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|836450000|-26281000|2026-03-31

@@ -1,0 +1,54 @@
+#|5261|リソルホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Hotel operating business|8289401000|1211971000|2018-03-31
+B|2018|Golf operating business|10619325000|1665640000|2018-03-31
+B|2018|Development business|2433718000|890223000|2018-03-31
+B|2018|Employee benefits and walfare business|1664868000|-384400000|2018-03-31
+B|2018|Resort business|636208000|-72035000|2018-03-31
+B|2019|Hotel operating business|9233683000|1221814000|2019-03-31
+B|2019|Golf operating business|5335434000|236151000|2019-03-31
+B|2019|Continuing Care Retirement Community business|2806471000|51274000|2019-03-31
+B|2019|Employee benefits and walfare business|1728530000|57319000|2019-03-31
+B|2019|Renewable energy business|1596723000|490976000|2019-03-31
+B|2019|Real Estate Business|249977000|-48861000|2019-03-31
+B|2020|Hotel operating business|10106770000|675115000|2020-03-31
+B|2020|Golf operating business|4782353000|93769000|2020-03-31
+B|2020|Continuing Care Retirement Community business|2372007000|-152020000|2020-03-31
+B|2020|Employee benefits and walfare business|1714654000|29584000|2020-03-31
+B|2020|Renewable energy business|1435753000|1072963000|2020-03-31
+B|2020|Real Estate Business|199880000|-47460000|2020-03-31
+B|2021|Hotel operating business|4072539000|-1709084000|2021-03-31
+B|2021|Golf operating business|3604764000|114585000|2021-03-31
+B|2021|risolnomori(CCRC) business|2080925000|-105155000|2021-03-31
+B|2021|Employee benefits and walfare business|1353326000|133314000|2021-03-31
+B|2021|Renewable energy business|1239030000|605608000|2021-03-31
+B|2021|Investment reproduction business|7183697000|3517528000|2021-03-31
+B|2022|Hotel operating business|4841893000|-1986162000|2022-03-31
+B|2022|Golf operating business|4724137000|561118000|2022-03-31
+B|2022|risolnomori(CCRC) business|2940765000|57380000|2022-03-31
+B|2022|Employee benefits and walfare business|866655000|35661000|2022-03-31
+B|2022|Renewable energy business|1798100000|627708000|2022-03-31
+B|2022|Investment reproduction business|5730879000|2150370000|2022-03-31
+B|2023|Hotel operating business|7521965000|-1154290000|2023-03-31
+B|2023|Golf operating business|6093018000|687672000|2023-03-31
+B|2023|risolnomori(CCRC) business|3490882000|185847000|2023-03-31
+B|2023|Employee benefits and walfare business|874783000|2996000|2023-03-31
+B|2023|Renewable energy business|125656000|49512000|2023-03-31
+B|2023|Investment reproduction business|3955218000|1289883000|2023-03-31
+B|2024|Hotel operating business|12349224000|1235944000|2024-03-31
+B|2024|Golf operating business|8084150000|1070675000|2024-03-31
+B|2024|risolnomori(CCRC) business|3658607000|243401000|2024-03-31
+B|2024|Employee benefits and walfare business|903637000|45654000|2024-03-31
+B|2024|Renewable energy business|97151000|1729000|2024-03-31
+B|2024|Investment reproduction business|624401000|40669000|2024-03-31
+B|2025|Hotel operation business|14888000000|2514000000|2025-03-31
+B|2025|Golf operation business|8357000000|933000000|2025-03-31
+B|2025|RESOL NO MORI business|3974000000|304000000|2025-03-31
+B|2025|Welfare business|965000000|62000000|2025-03-31
+B|2025|Renewable energy business|103000000|53000000|2025-03-31
+B|2025|Investment recovery business|111000000|22000000|2025-03-31
+B|2026|Hotel operation business|16433000000|3277000000|2026-03-31
+B|2026|Golf operation business|8551000000|979000000|2026-03-31
+B|2026|RESOL NO MORI business|4235000000|299000000|2026-03-31
+B|2026|Well being business|1055000000|130000000|2026-03-31
+B|2026|Renewable energy business|102000000|31000000|2026-03-31
+B|2026|Investment recovery business|25000000|3000000|2026-03-31

@@ -1,0 +1,34 @@
+#|5290|株式会社ベルテクスコーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Concrete products, Reportable segments [member]|22128813000|2628733000|2019-03-31
+B|2019|Concrete pile, Reportable segments [member]|2870753000|45194000|2019-03-31
+B|2019|Disaster prevention, Reportable segments [member]|2772758000|602721000|2019-03-31
+B|2019|Other|1929622000|352929000|2019-03-31
+B|2020|Concrete business, Reportable segments [member]|28372003000|3602690000|2020-03-31
+B|2020|Concrete pile, Reportable segments [member]|4520110000|128216000|2020-03-31
+B|2020|Disaster prevention, Reportable segments [member]|4083214000|1061427000|2020-03-31
+B|2020|Other|2039108000|367193000|2020-03-31
+B|2021|Concrete business, Reportable segments [member]|28539404000|4885350000|2021-03-31
+B|2021|Concrete pile, Reportable segments [member]|2892158000|73959000|2021-03-31
+B|2021|Disaster prevention, Reportable segments [member]|4170053000|1173916000|2021-03-31
+B|2021|Other|2161451000|458347000|2021-03-31
+B|2022|Concrete business|28414860000|5549881000|2022-03-31
+B|2022|Concrete pile|2343235000|85288000|2022-03-31
+B|2022|Disaster prevention|4565604000|1194035000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2190959000|459279000|2022-03-31
+B|2023|Concrete business|27202158000|4882404000|2023-03-31
+B|2023|Concrete pile|4045332000|263969000|2023-03-31
+B|2023|Disaster prevention|4909773000|1276771000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2938038000|544898000|2023-03-31
+B|2024|Concrete business|25726614000|4899489000|2024-03-31
+B|2024|Concrete pile|2783915000|81920000|2024-03-31
+B|2024|Disaster prevention, Reportable segments [member]|4765473000|1557157000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3557957000|788884000|2024-03-31
+B|2025|Concrete business|26918352000|5410879000|2025-03-31
+B|2025|Concrete pile|3689249000|246342000|2025-03-31
+B|2025|Slope Disaster prevention, Reportable segment [member]|4890554000|1659353000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3419857000|779772000|2025-03-31
+B|2026|Concrete business|30028852000|6341795000|2026-03-31
+B|2026|Concrete pile, Reportable segments [member]|2828858000|70534000|2026-03-31
+B|2026|Slope Disaster prevention|4635313000|1595570000|2026-03-31
+B|2026|Segment|5623679000|286966000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3403163000|893510000|2026-03-31

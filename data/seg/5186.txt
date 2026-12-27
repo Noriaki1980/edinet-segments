@@ -1,0 +1,63 @@
+#|5186|ニッタ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Belt and rubber products, Reportable segments [member]|26451000000|1869000000|2018-03-31
+B|2018|Hose and tube products, Reportable segments [member]|32650000000|3050000000|2018-03-31
+B|2018|Other industrial products, Reportable segments [member]|10188000000|213000000|2018-03-31
+B|2018|Real estate, Reportable segments [member]|956000000|394000000|2018-03-31
+B|2018|Management service, Reportable segments [member]|1397000000|1192000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1316000000|74000000|2018-03-31
+B|2019|Belt and rubber products, Reportable segments [member]|28197000000|2374000000|2019-03-31
+B|2019|Hose and tube products, Reportable segments [member]|33248000000|2773000000|2019-03-31
+B|2019|Chemical industrial products, Reportable segment [member]|13222000000|531000000|2019-03-31
+B|2019|Other industrial products, Reportable segments [member]|10965000000|40000000|2019-03-31
+B|2019|Real estate, Reportable segments [member]|909000000|356000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1311000000|90000000|2019-03-31
+B|2019|Management service, Reportable segments [member]|1318000000|1181000000|2019-03-31
+B|2020|Belt and rubber products, Reportable segments [member]|26989000000|1974000000|2020-03-31
+B|2020|Hose and tube products, Reportable segments [member]|29556000000|1284000000|2020-03-31
+B|2020|Chemical industrial products, Reportable segment [member]|13152000000|190000000|2020-03-31
+B|2020|Other industrial products, Reportable segments [member]|10618000000|133000000|2020-03-31
+B|2020|Real estate, Reportable segments [member]|887000000|336000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1356000000|104000000|2020-03-31
+B|2020|Management service, Reportable segments [member]|1300000000|1179000000|2020-03-31
+B|2021|Belt and rubber products, Reportable segments [member]|25329000000|1604000000|2021-03-31
+B|2021|Hose and tube products, Reportable segments [member]|26776000000|902000000|2021-03-31
+B|2021|Chemical industrial products, Reportable segment [member]|12070000000|76000000|2021-03-31
+B|2021|Other industrial products, Reportable segments [member]|11027000000|348000000|2021-03-31
+B|2021|Real estate, Reportable segments [member]|836000000|262000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1287000000|31000000|2021-03-31
+B|2021|Management service, Reportable segments [member]|1369000000|1260000000|2021-03-31
+B|2022|Belt and rubber products|25915000000|3655000000|2022-03-31
+B|2022|Hose and tube products|32113000000|1526000000|2022-03-31
+B|2022|Chemical industrial products|12153000000|-84000000|2022-03-31
+B|2022|Other industrial products|9763000000|223000000|2022-03-31
+B|2022|Real estate, Reportable segments [member]|811000000|223000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1332000000|117000000|2022-03-31
+B|2022|Management service|1645000000|1457000000|2022-03-31
+B|2023|Belt and rubber products|28600000000|3122000000|2023-03-31
+B|2023|Hose and tube products|33251000000|935000000|2023-03-31
+B|2023|Chemical industrial products|11597000000|202000000|2023-03-31
+B|2023|Other industrial products|10449000000|227000000|2023-03-31
+B|2023|Real estate|837000000|183000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1295000000|158000000|2023-03-31
+B|2023|Management service|1968000000|1725000000|2023-03-31
+B|2024|Belt and rubber products|29535000000|3438000000|2024-03-31
+B|2024|Hose and tube products|31697000000|7000000|2024-03-31
+B|2024|Chemical industrial products|11822000000|454000000|2024-03-31
+B|2024|Other industrial products|11475000000|438000000|2024-03-31
+B|2024|Real estate|973000000|256000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1298000000|54000000|2024-03-31
+B|2024|Management service|1805000000|1519000000|2024-03-31
+B|2025|Belt and rubber products|29684000000|3473000000|2025-03-31
+B|2025|Hose and tube products, Reportable segments [member]|31518000000|147000000|2025-03-31
+B|2025|Chemical industrial products|13029000000|1015000000|2025-03-31
+B|2025|Other industrial products|11527000000|261000000|2025-03-31
+B|2025|Real estate|924000000|316000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1315000000|43000000|2025-03-31
+B|2025|Management service|2277000000|1858000000|2025-03-31
+B|2026|Belt and rubber products|30597000000|3467000000|2026-03-31
+B|2026|Hose and tube products|32983000000|1073000000|2026-03-31
+B|2026|Chemical industrial products, Reportable segment [member]|11681000000|929000000|2026-03-31
+B|2026|Other industrial products|11739000000|234000000|2026-03-31
+B|2026|Real estate|1027000000|357000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1347000000|14000000|2026-03-31
+B|2026|Management service|2455000000|1899000000|2026-03-31

@@ -1,0 +1,28 @@
+#|5411|ＪＦＥホールディングス株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Steel|1717038000000|198850000000|2018-03-31
+B|2018|Engineering|380981000000|19386000000|2018-03-31
+B|2018|Trading|1580592000000|33070000000|2018-03-31
+B|2019|Steel business, Reportable segment [member]|2441696000000|161383000000|2019-03-31
+B|2019|Engineering business, Reportable segment [member]|471673000000|20104000000|2019-03-31
+B|2019|Trading business, Reportable segment [member]|960292000000|35761000000|2019-03-31
+B|2020|Steel business, Reportable segment [member]|2311251000000|-8783000000|2020-03-31
+B|2020|Engineering business, Reportable segment [member]|498629000000|23118000000|2020-03-31
+B|2020|Trading business, Reportable segment [member]|919836000000|27016000000|2020-03-31
+B|2021|Steel business, Reportable segment [member]|1938933000000|-65461000000|2021-03-31
+B|2021|Engineering business, Reportable segment [member]|474908000000|24073000000|2021-03-31
+B|2021|Trading business, Reportable segment [member]|813443000000|20098000000|2021-03-31
+B|2022|Steel business, Reportable segment [member]|2790084000000|323776000000|2022-03-31
+B|2022|Engineering business, Reportable segment [member]|496834000000|26005000000|2022-03-31
+B|2022|Trading business, Reportable segment [member]|1078225000000|55973000000|2022-03-31
+B|2023|Steel business, Reportable segment [member]|3427239000000|146825000000|2023-03-31
+B|2023|Engineering business, Reportable segment [member]|498079000000|13481000000|2023-03-31
+B|2023|Trading business, Reportable segment [member]|1343476000000|65115000000|2023-03-31
+B|2024|Steel business, Reportable segment [member]|3318920000000|202733000000|2024-03-31
+B|2024|Engineering business, Reportable segment [member]|524723000000|24383000000|2024-03-31
+B|2024|Trading business, Reportable segment [member]|1330987000000|48966000000|2024-03-31
+B|2025|Steel business|3007924000000|36385000000|2025-03-31
+B|2025|Engineering business|554156000000|19386000000|2025-03-31
+B|2025|Trading business, Reportable segment [member]|1297566000000|47971000000|2025-03-31
+B|2026|Steel business, Reportable segment [member]|2756616000000|38022000000|2026-03-31
+B|2026|Engineering business, Reportable segment [member]|583657000000|23972000000|2026-03-31
+B|2026|Trading business|1198996000000|40202000000|2026-03-31

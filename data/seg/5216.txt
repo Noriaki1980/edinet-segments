@@ -1,0 +1,19 @@
+#|5216|株式会社倉元製作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 5 FYs
+B|2016|Glass substrate|2391021000|-501707000|2016-12-31
+B|2016|Industrial machine|203348000|4752000|2016-12-31
+B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|64716000|-121213000|2016-12-31
+B|2017|Glass substrate|1769674000|-118917000|2017-12-31
+B|2017|Industrial machine|181511000|1544000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|48728000|-25379000|2017-12-31
+B|2018|Glass substrate|1397917000|-187004000|2018-12-31
+B|2018|Industrial machine|180868000|-6085000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|120712000|-11090000|2018-12-31
+B|2024|substrate segments|733727000|308011000|2024-12-31
+B|2024|semiconductor processing segments|342122000|22020000|2024-12-31
+B|2024|Real estate rent segments|101421000|67326000|2024-12-31
+B|2024|Commercial support robot segments|390590000|64387000|2024-12-31
+B|2025|substrate segments|606492000|57874000|2025-12-31
+B|2025|semiconductor processing segments|231255000|-15729000|2025-12-31
+B|2025|Real estate rent segments|94371000|73026000|2025-12-31
+B|2025|Commercial support robot segments|1017196000|-24166000|2025-12-31
+B|2025|Other|61481000|24502000|2025-12-31

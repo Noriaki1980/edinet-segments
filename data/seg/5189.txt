@@ -1,0 +1,28 @@
+#|5189|櫻護謨株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Fire fighting and disaster prevention products, Reportable segments[member]|4813384000|199097000|2018-03-31
+B|2018|Aircraft, aerospace, and industrial products, Reportable segments[member]|5101160000|811885000|2018-03-31
+B|2018|Real estate leasing, Reportable segments[member]|477898000|100832000|2018-03-31
+B|2019|Real estate leasing, Reportable segments[member]|487308000|104087000|2019-03-31
+B|2019|Fire fighting and disaster prevention products, Reportable segments[member]|5038213000|201980000|2019-03-31
+B|2019|Aircraft, aerospace, and industrial products, Reportable segments[member]|4923511000|811752000|2019-03-31
+B|2020|Fire fighting and disaster prevention products, Reportable segments[member]|9519534000|1132548000|2020-03-31
+B|2020|Aircraft, aerospace, and industrial products, Reportable segments[member]|4333212000|422712000|2020-03-31
+B|2020|Real estate leasing, Reportable segments[member]|494498000|34684000|2020-03-31
+B|2021|Fire fighting and disaster prevention products, Reportable segments[member]|5947303000|355625000|2021-03-31
+B|2021|Aircraft, aerospace, and industrial products, Reportable segments[member]|3582478000|155476000|2021-03-31
+B|2021|Real estate leasing, Reportable segments[member]|492455000|135385000|2021-03-31
+B|2022|Fire fighting and disaster prevention products, Reportable segments[member]|5421834000|180248000|2022-03-31
+B|2022|Aircraft, aerospace, and industrial products, Reportable segments[member]|2946743000|-105282000|2022-03-31
+B|2022|Real estate leasing, Reportable segments[member]|502423000|132170000|2022-03-31
+B|2023|Fire fighting and disaster prevention products, Reportable segments[member]|6767481000|415579000|2023-03-31
+B|2023|Aircraft, aerospace, and industrial products|3426247000|255457000|2023-03-31
+B|2023|Real estate leasing, Reportable segments[member]|497693000|105841000|2023-03-31
+B|2024|Fire fighting and disaster prevention products|8718161000|871984000|2024-03-31
+B|2024|Aircraft, aerospace, and industrial products|4138475000|521622000|2024-03-31
+B|2024|Real estate leasing|497081000|91416000|2024-03-31
+B|2025|Fire fighting and disaster prevention products|6839672000|344215000|2025-03-31
+B|2025|Aircraft, aerospace, and industrial products|4849662000|640883000|2025-03-31
+B|2025|Real estate leasing, Reportable segments[member]|499135000|103471000|2025-03-31
+B|2026|Fire fighting and disaster prevention products|8297901000|522466000|2026-03-31
+B|2026|Aircraft, aerospace, and industrial products|5731432000|1102699000|2026-03-31
+B|2026|Real estate leasing|511429000|92599000|2026-03-31

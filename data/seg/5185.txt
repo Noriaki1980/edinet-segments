@@ -1,0 +1,46 @@
+#|5185|株式会社フコク|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Functional Parts, Reportable segments [member]|33307000000|2544000000|2018-03-31
+B|2018|Anti-Vibration, Reportable segments [member]|28244000000|2759000000|2018-03-31
+B|2018|Metalworking, Reportable segments [member]|6785000000|108000000|2018-03-31
+B|2018|Hose, Reportable segments [member]|3390000000|-276000000|2018-03-31
+B|2018|New business, Reportable segments [member]|3495000000|251000000|2018-03-31
+B|2019|Functional Parts, Reportable segments [member]|33735000000|1658000000|2019-03-31
+B|2019|Anti-Vibration, Reportable segments [member]|29944000000|2546000000|2019-03-31
+B|2019|Metalworking, Reportable segments [member]|7039000000|41000000|2019-03-31
+B|2019|Hose, Reportable segments [member]|3624000000|-171000000|2019-03-31
+B|2019|New business, Reportable segments [member]|3605000000|327000000|2019-03-31
+B|2020|Functional Parts, Reportable segments [member]|31376000000|1508000000|2020-03-31
+B|2020|Anti-Vibration, Reportable segments [member]|29372000000|2165000000|2020-03-31
+B|2020|Metalworking, Reportable segments [member]|7042000000|-171000000|2020-03-31
+B|2020|Hose, Reportable segments [member]|3775000000|-81000000|2020-03-31
+B|2020|Industrial equipment, Reportable segment [member]|3272000000|292000000|2020-03-31
+B|2021|Functional Parts, Reportable segments [member]|27595000000|2541000000|2021-03-31
+B|2021|Anti-Vibration, Reportable segments [member]|23788000000|1109000000|2021-03-31
+B|2021|Metalworking, Reportable segments [member]|5481000000|-563000000|2021-03-31
+B|2021|Hose, Reportable segments [member]|3430000000|-155000000|2021-03-31
+B|2021|Industrial equipment, Reportable segment [member]|2918000000|272000000|2021-03-31
+B|2022|Functional Parts, Reportable segments [member]|30371000000|3137000000|2022-03-31
+B|2022|Anti-Vibration, Reportable segments [member]|28329000000|824000000|2022-03-31
+B|2022|Metalworking, Reportable segments [member]|5501000000|-175000000|2022-03-31
+B|2022|Hose, Reportable segments [member]|4256000000|94000000|2022-03-31
+B|2022|Industrial equipment, Reportable segment [member]|3045000000|520000000|2022-03-31
+B|2023|Functional Parts, Reportable segments [member]|32709000000|2689000000|2023-03-31
+B|2023|Anti-Vibration, Reportable segments [member]|34714000000|1514000000|2023-03-31
+B|2023|Metalworking, Reportable segments [member]|6480000000|2000000|2023-03-31
+B|2023|Hose, Reportable segments [member]|5034000000|116000000|2023-03-31
+B|2023|Industrial equipment, Reportable segment [member]|3380000000|607000000|2023-03-31
+B|2024|Functional Parts|36051000000|3914000000|2024-03-31
+B|2024|Anti-Vibration|37462000000|2089000000|2024-03-31
+B|2024|Metalworking|6737000000|22000000|2024-03-31
+B|2024|Hose|5268000000|190000000|2024-03-31
+B|2024|Industrial equipment|3327000000|681000000|2024-03-31
+B|2025|Functional Parts, Reportable segments [member]|40455000000|4999000000|2025-03-31
+B|2025|Anti-Vibration|38167000000|2867000000|2025-03-31
+B|2025|Life Science|980000000|251000000|2025-03-31
+B|2025|Metalworking, Reportable segments [member]|5342000000|80000000|2025-03-31
+B|2025|Hose|4710000000|205000000|2025-03-31
+B|2026|Functional Parts|41944000000|4640000000|2026-03-31
+B|2026|Anti-Vibration|37815000000|2694000000|2026-03-31
+B|2026|Life Science|1041000000|257000000|2026-03-31
+B|2026|Metalworking|3961000000|-201000000|2026-03-31
+B|2026|Hose|5262000000|420000000|2026-03-31

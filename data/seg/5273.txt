@@ -1,0 +1,28 @@
+#|5273|三谷セキサン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Concrete secondary products, Reportable segments [member]|55304000000|5402000000|2018-03-31
+B|2018|Information related, Reportable segments [member]|6674000000|587000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5384000000|1525000000|2018-03-31
+B|2019|Concrete secondary products, Reportable segments [member]|58372000000|6836000000|2019-03-31
+B|2019|Information related, Reportable segments [member]|7171000000|515000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5512000000|1346000000|2019-03-31
+B|2020|Concrete secondary products, Reportable segments [member]|60964000000|7443000000|2020-03-31
+B|2020|Information related, Reportable segments [member]|8378000000|587000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5750000000|1116000000|2020-03-31
+B|2021|Concrete secondary products, Reportable segments [member]|56006000000|6778000000|2021-03-31
+B|2021|Information related, Reportable segments [member]|7526000000|506000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5375000000|920000000|2021-03-31
+B|2022|Concrete secondary products|64545000000|6797000000|2022-03-31
+B|2022|Information related|6967000000|514000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5806000000|947000000|2022-03-31
+B|2023|Concrete secondary products|72704000000|8778000000|2023-03-31
+B|2023|Information related|7144000000|813000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6227000000|1104000000|2023-03-31
+B|2024|Concrete secondary products|68364000000|10309000000|2024-03-31
+B|2024|Information related|7605000000|800000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7146000000|1765000000|2024-03-31
+B|2025|Concrete secondary products|68312000000|10543000000|2025-03-31
+B|2025|Information related|10301000000|1831000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9152000000|2569000000|2025-03-31
+B|2026|Concrete secondary products|83159000000|14733000000|2026-03-31
+B|2026|Information related|7450000000|1617000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9244000000|2228000000|2026-03-31

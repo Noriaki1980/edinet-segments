@@ -1,0 +1,37 @@
+#|5262|日本ヒューム株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Concrete products, Reportable segments[member]|19811130000|235239000|2018-03-31
+B|2018|Work, Reportable segments[member]|16056680000|923352000|2018-03-31
+B|2018|Real estate development, Reportable segments[member]|991458000|373300000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|585857000|146513000|2018-03-31
+B|2019|Concrete products, Reportable segments[member]|20470252000|481494000|2019-03-31
+B|2019|Work, Reportable segments[member]|15942620000|648210000|2019-03-31
+B|2019|Real estate development, Reportable segments[member]|993593000|371252000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|609179000|169515000|2019-03-31
+B|2020|Foundation, Reportable segment [member]|22862163000|911086000|2020-03-31
+B|2020|Sewerage related business, Reportable segment [member]|10650846000|1519038000|2020-03-31
+B|2020|Solar power generation and real estate, Reportable segments [member]|1360604000|743343000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|178272000|45347000|2020-03-31
+B|2021|Foundation, Reportable segment [member]|17816470000|682276000|2021-03-31
+B|2021|Sewerage related business, Reportable segment [member]|11111410000|1664593000|2021-03-31
+B|2021|Solar power generation and real estate, Reportable segments [member]|1461809000|801399000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56860000|44865000|2021-03-31
+B|2022|Foundation|16830275000|234961000|2022-03-31
+B|2022|Sewerage related business|11168479000|1914496000|2022-03-31
+B|2022|Solar power generation and real estate|1444642000|801963000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|57626000|45536000|2022-03-31
+B|2023|Foundation|19918805000|322882000|2023-03-31
+B|2023|Sewerage related business, Reportable segment [member]|10464095000|1680495000|2023-03-31
+B|2023|Solar power generation and real estate|1439784000|807495000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|53884000|41273000|2023-03-31
+B|2024|Foundation|21924043000|1161132000|2024-03-31
+B|2024|Sewerage related business|10269225000|1272136000|2024-03-31
+B|2024|Solar power generation and real estate|1471145000|815462000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|67672000|53612000|2024-03-31
+B|2025|Foundation|22719809000|1304841000|2025-03-31
+B|2025|Sewerage related business|12825053000|1935549000|2025-03-31
+B|2025|Solar power generation and real estate|1425868000|804916000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|93853000|77161000|2025-03-31
+B|2026|Foundation|24297271000|1329733000|2026-03-31
+B|2026|Sewerage related business, Reportable segment [member]|14356289000|2608157000|2026-03-31
+B|2026|Solar power generation and real estate|1482945000|870588000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|103450000|85460000|2026-03-31

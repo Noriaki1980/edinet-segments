@@ -1,0 +1,28 @@
+#|5271|株式会社トーヨーアサノ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Concrete secondary products, Reportable segments [member]|6104882000|159259000|2020-02-28
+B|2020|Concrete segment, Reportable segments [member]|1484653000|3162000|2020-02-28
+B|2020|Engineering, Reportable segments [member]|5605048000|547286000|2020-02-28
+B|2020|Leasing, Reportable segments [member]|196095000|129104000|2020-02-28
+B|2020|Concrete secondary products, Reportable segments [member]|6104882000|159259000|2020-02-29
+B|2020|Concrete segment, Reportable segments [member]|1484653000|3162000|2020-02-29
+B|2020|Engineering, Reportable segments [member]|5605048000|547286000|2020-02-29
+B|2020|Leasing, Reportable segments [member]|196095000|129104000|2020-02-29
+B|2021|Concrete secondary products, Reportable segments [member]|7932600000|310199000|2021-02-28
+B|2021|Concrete segment, Reportable segments [member]|1549960000|-2548000|2021-02-28
+B|2021|Engineering, Reportable segments [member]|6745579000|472756000|2021-02-28
+B|2021|Leasing, Reportable segments [member]|193790000|138488000|2021-02-28
+B|2022|Concrete secondary products|8549531000|233250000|2022-02-28
+B|2022|Concrete segment|1920534000|-145000|2022-02-28
+B|2022|Engineering|7095154000|491224000|2022-02-28
+B|2022|Leasing, Reportable segments [member]|194851000|132969000|2022-02-28
+B|2023|Foundation|16136309000|656544000|2023-02-28
+B|2023|Concrete segment|1929279000|35657000|2023-02-28
+B|2023|Leasing, Reportable segments [member]|193606000|138064000|2023-02-28
+B|2024|Foundation|14859612000|1427990000|2024-02-28
+B|2024|Leasing, Reportable segments [member]|207807000|82504000|2024-02-28
+B|2024|Foundation|14859612000|1427990000|2024-02-29
+B|2024|Leasing|207807000|82504000|2024-02-29
+B|2025|Foundation|14201213000|1111837000|2025-02-28
+B|2025|Leasing, Reportable segments [member]|201312000|124202000|2025-02-28
+B|2026|Foundation|11492591000|632917000|2026-02-28
+B|2026|Leasing, Reportable segments [member]|198262000|120862000|2026-02-28

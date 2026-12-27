@@ -1,0 +1,32 @@
+#|5333|ＮＧＫ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electric power related, Reportable segments [member]|54408000000|-4714000000|2018-03-31
+B|2018|Ceramics, Reportable segments [member]|267762000000|58076000000|2018-03-31
+B|2018|Electronics, Reportable segments [member]|128954000000|16656000000|2018-03-31
+B|2019|Electric power related, Reportable segments [member]|49802000000|-8498000000|2019-03-31
+B|2019|Ceramics, Reportable segments [member]|251442000000|55920000000|2019-03-31
+B|2019|Electronics, Reportable segments [member]|58838000000|-314000000|2019-03-31
+B|2019|ProcessTechnology, Reportable segments [member]|103421000000|17629000000|2019-03-31
+B|2020|Electric power related, Reportable segments [member]|43293000000|-4915000000|2020-03-31
+B|2020|Ceramics, Reportable segments [member]|251773000000|53484000000|2020-03-31
+B|2020|Electronics, Reportable segments [member]|55425000000|25000000|2020-03-31
+B|2020|ProcessTechnology, Reportable segments [member]|91463000000|6436000000|2020-03-31
+B|2021|Energy Infrastructure, Reportable segment [member]|41996000000|-3978000000|2021-03-31
+B|2021|Ceramics, Reportable segments [member]|248908000000|41160000000|2021-03-31
+B|2021|Electronics, Reportable segments [member]|54099000000|2769000000|2021-03-31
+B|2021|ProcessTechnology, Reportable segments [member]|107038000000|10853000000|2021-03-31
+B|2022|Energy Infrastructure, Reportable segment [member]|40594000000|-2718000000|2022-03-31
+B|2022|Ceramics, Reportable segments [member]|292670000000|65060000000|2022-03-31
+B|2022|Electronics, Reportable segments [member]|53406000000|5696000000|2022-03-31
+B|2022|ProcessTechnology, Reportable segments [member]|123767000000|15481000000|2022-03-31
+B|2023|Environment, Reportable segment [member]|320783000000|50728000000|2023-03-31
+B|2023|Digital Society, Reportable segment [member]|163164000000|17557000000|2023-03-31
+B|2023|Energy and Industry Business, Reportable segment [member]|75292000000|-1536000000|2023-03-31
+B|2024|Environment, Reportable segment [member]|361937000000|63564000000|2024-03-31
+B|2024|Digital Society, Reportable segment [member]|138150000000|2284000000|2024-03-31
+B|2024|Energy and Industry Business, Reportable segment [member]|78826000000|532000000|2024-03-31
+B|2025|Environment|390371000000|68254000000|2025-03-31
+B|2025|Digital Society|171587000000|17191000000|2025-03-31
+B|2025|Energy and Industry Business|57553000000|-4196000000|2025-03-31
+B|2026|Environment|399469000000|68617000000|2026-03-31
+B|2026|Digital Society|205402000000|28105000000|2026-03-31
+B|2026|Energy and Industry Business|65253000000|-1322000000|2026-03-31

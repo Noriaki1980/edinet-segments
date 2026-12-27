@@ -1,0 +1,47 @@
+#|5280|ヨシコン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Residence, Reportable segments[member]|8670110000|1514402000|2018-03-31
+B|2018|Real estate development, Reportable segments[member]|6809929000|2065785000|2018-03-31
+B|2018|Leasing and management and others, Reportable segments [member]|2936366000|617609000|2018-03-31
+B|2018|Material, Reportable segments [member]|2723143000|-553392000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|683879000|47966000|2018-03-31
+B|2019|Material, Reportable segments [member]|4082225000|-502656000|2019-03-31
+B|2019|Leasing and management and others, Reportable segments [member]|2201983000|281849000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1306626000|116048000|2019-03-31
+B|2019|Residence, Reportable segments[member]|5713033000|474220000|2019-03-31
+B|2019|Real estate development, Reportable segments[member]|8474097000|2492011000|2019-03-31
+B|2020|Material, Reportable segments [member]|2854584000|-237568000|2020-03-31
+B|2020|Residence, Reportable segments[member]|3668008000|190003000|2020-03-31
+B|2020|Real estate development, Reportable segments[member]|4900337000|861815000|2020-03-31
+B|2020|Leasing and management and others, Reportable segments [member]|4658270000|457428000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1419452000|73203000|2020-03-31
+B|2021|Material, Reportable segments [member]|1367804000|-405177000|2021-03-31
+B|2021|Real estate development, Reportable segments[member]|11916635000|2106671000|2021-03-31
+B|2021|Leasing and management and others, Reportable segments [member]|2898318000|187405000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1155995000|34560000|2021-03-31
+B|2021|Residence, Reportable segments[member]|3742799000|524729000|2021-03-31
+B|2022|Real estate development, Reportable segments[member]|13056385000|2581268000|2022-03-31
+B|2022|Leasing and management and others, Reportable segments [member]|3498806000|458265000|2022-03-31
+B|2022|Material, Reportable segments [member]|1551219000|17890000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1340705000|37836000|2022-03-31
+B|2022|Residence, Reportable segments[member]|620829000|9428000|2022-03-31
+B|2023|Material, Reportable segments [member]|1077592000|38636000|2023-03-31
+B|2023|Real estate development, Reportable segments[member]|4844228000|886657000|2023-03-31
+B|2023|Leasing and management and others, Reportable segments [member]|3549726000|406658000|2023-03-31
+B|2023|Beverage manufacturing, Reportable segment [member]|1425296000|-42444000|2023-03-31
+B|2023|Residence, Reportable segments[member]|3763813000|769011000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43439000|32069000|2023-03-31
+B|2024|Material|853774000|57863000|2024-03-31
+B|2024|Residence, Reportable segments[member]|2806845000|137368000|2024-03-31
+B|2024|Real estate development|15850741000|3242166000|2024-03-31
+B|2024|Leasing and management and others, Reportable segments [member]|4350673000|481290000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51582000|39091000|2024-03-31
+B|2025|Material, Reportable segments [member]|599648000|-4226000|2025-03-31
+B|2025|Residence|8048992000|1680632000|2025-03-31
+B|2025|Real estate development|15271456000|3152336000|2025-03-31
+B|2025|Leasing and management and others|3509899000|805118000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44930000|33617000|2025-03-31
+B|2026|Material|693608000|9802000|2026-03-31
+B|2026|Real estate development|19464661000|3471446000|2026-03-31
+B|2026|Leasing and management and others|6428898000|1161013000|2026-03-31
+B|2026|Residence|2497613000|266893000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38713000|19294000|2026-03-31
