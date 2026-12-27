@@ -1,0 +1,16 @@
+#|5530|日本システムバンク株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 5 FYs
+B|2022|Parking Lot Management|6641286000|778742000|2022-06-30
+B|2022|Property Management|128080000|16056000|2022-06-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7039000|-34041000|2022-06-30
+B|2023|Parking Lot Management|6763365000|897882000|2023-06-30
+B|2023|Property Management|121737000|2629000|2023-06-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4717000|-42519000|2023-06-30
+B|2024|Parking Lot Management|7478038000|1032312000|2024-06-30
+B|2024|Property Management|131735000|6593000|2024-06-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6982000|-36463000|2024-06-30
+B|2025|Parking Lot Management|7749556000|915796000|2025-06-30
+B|2025|Property Management|112306000|-6972000|2025-06-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15035000|-27195000|2025-06-30
+B|2026|Parking Lot Management|7971001000|984663000|2026-06-30
+B|2026|Property Management|106482000|10344000|2026-06-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16970000|-27079000|2026-06-30

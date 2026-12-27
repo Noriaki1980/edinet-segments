@@ -1,0 +1,16 @@
+#|5533|株式会社エリッツホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 5 FYs
+B|2022|Real estate intermediary, Reportable segment [member]|2414637000|225926000|2022-09-30
+B|2022|Real estate management, Reportable segment [member]|1814886000|245321000|2022-09-30
+B|2022|Resident support, Reportable segment [member]|635262000|427947000|2022-09-30
+B|2023|Real estate intermediary, Reportable segment [member]|2923689000|594005000|2023-09-30
+B|2023|Resident support, Reportable segment [member]|674444000|422926000|2023-09-30
+B|2023|Real estate management, Reportable segment [member]|1964483000|285531000|2023-09-30
+B|2024|Real estate intermediary|2973766000|588433000|2024-09-30
+B|2024|Resident support|707125000|451606000|2024-09-30
+B|2024|Real estate management|2154720000|318302000|2024-09-30
+B|2025|Real estate intermediary|3311110000|585226000|2025-09-30
+B|2025|Resident support|767375000|449123000|2025-09-30
+B|2025|Real estate management|2307238000|406511000|2025-09-30
+B|2026|Real estate intermediary|3577686000|635146000|2026-09-30
+B|2026|Real estate management|2524989000|443114000|2026-09-30
+B|2026|Resident support|857896000|498485000|2026-09-30

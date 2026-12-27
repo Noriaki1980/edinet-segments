@@ -1,0 +1,16 @@
+#|5721|エスクリプトエナジー株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-03-31 · 4 FYs
+B|2021|Nickel, Reportable segments[member]|522411000|75182000|2021-03-31
+B|2021|Real estate, Reportable segments[member]|185066000|23907000|2021-03-31
+B|2021|Education, Reportable segments [member]|6507000|-23039000|2021-03-31
+B|2021|Reform related, Reportable segment [member]|367473000|-40515000|2021-03-31
+B|2022|Nickel|745331000|165294000|2022-03-31
+B|2022|Real estate|51755000|6718000|2022-03-31
+B|2022|Education, Reportable segments [member]|1500000|-24224000|2022-03-31
+B|2022|Supermarket related|66773000|-108485000|2022-03-31
+B|2022|Reform related|290321000|-15370000|2022-03-31
+B|2023|Nickel, Reportable segments[member]|796098000|134824000|2023-03-31
+B|2023|Real estate, Reportable segments[member]|10693000|-17768000|2023-03-31
+B|2023|Reform related|553834000|13075000|2023-03-31
+B|2024|Nickel|640095000|-24030000|2024-03-31
+B|2024|Real estate|78614000|-2523000|2024-03-31
+B|2024|Reform related|825675000|32682000|2024-03-31

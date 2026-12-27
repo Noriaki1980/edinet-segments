@@ -1,0 +1,55 @@
+#|5714|ＤＯＷＡホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Ecology and recycle, Reportable segments [member]|60256000000|4971000000|2018-03-31
+B|2018|Refinery, Reportable segments [member]|197370000000|9205000000|2018-03-31
+B|2018|Electronic materials, Reportable segments [member]|75441000000|5623000000|2018-03-31
+B|2018|Metalworking, Reportable segments [member]|90486000000|7284000000|2018-03-31
+B|2018|Heat-treat, Reportable segments [member]|28208000000|2622000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2990000000|730000000|2018-03-31
+B|2019|Ecology and recycle, Reportable segments [member]|65014000000|6271000000|2019-03-31
+B|2019|Refinery, Reportable segments [member]|201838000000|4624000000|2019-03-31
+B|2019|Electronic materials, Reportable segments [member]|62689000000|3142000000|2019-03-31
+B|2019|Metalworking, Reportable segments [member]|91981000000|6448000000|2019-03-31
+B|2019|Heat-treat, Reportable segments [member]|29702000000|2572000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1700000000|846000000|2019-03-31
+B|2020|Ecology and recycle, Reportable segments [member]|67548000000|6905000000|2020-03-31
+B|2020|Refinery, Reportable segments [member]|209955000000|12204000000|2020-03-31
+B|2020|Electronic materials, Reportable segments [member]|95551000000|2403000000|2020-03-31
+B|2020|Metalworking, Reportable segments [member]|82300000000|5199000000|2020-03-31
+B|2020|Heat-treat, Reportable segments [member]|27992000000|1256000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1783000000|825000000|2020-03-31
+B|2021|Ecology and recycle, Reportable segments [member]|69353000000|8668000000|2021-03-31
+B|2021|Refinery, Reportable segments [member]|268000000000|25940000000|2021-03-31
+B|2021|Electronic materials, Reportable segments [member]|147489000000|3699000000|2021-03-31
+B|2021|Metalworking, Reportable segments [member]|77799000000|4637000000|2021-03-31
+B|2021|Heat-treat, Reportable segments [member]|23027000000|820000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2333000000|774000000|2021-03-31
+B|2022|Ecology and recycle, Reportable segments [member]|83151000000|13663000000|2022-03-31
+B|2022|Refinery, Reportable segments [member]|434240000000|42774000000|2022-03-31
+B|2022|Electronic materials, Reportable segments [member]|171266000000|6574000000|2022-03-31
+B|2022|Metalworking, Reportable segments [member]|111889000000|6817000000|2022-03-31
+B|2022|Heat-treat, Reportable segments [member]|28976000000|3010000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2269000000|560000000|2022-03-31
+B|2023|Ecology and recycle|87868000000|11990000000|2023-03-31
+B|2023|Refinery|409627000000|33112000000|2023-03-31
+B|2023|Electronic materials|133908000000|4562000000|2023-03-31
+B|2023|Metalworking|116055000000|5514000000|2023-03-31
+B|2023|Heat-treat|30064000000|1896000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2536000000|68000000|2023-03-31
+B|2024|Ecology and recycle|89038000000|11181000000|2024-03-31
+B|2024|Refinery|298653000000|18202000000|2024-03-31
+B|2024|Electronic materials|178064000000|3508000000|2024-03-31
+B|2024|Metalworking|116348000000|5187000000|2024-03-31
+B|2024|Heat-treat|32200000000|3218000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2889000000|559000000|2024-03-31
+B|2025|Ecology and recycle|100098000000|14967000000|2025-03-31
+B|2025|Refinery, Reportable segments [member]|254096000000|17142000000|2025-03-31
+B|2025|Electronic materials|158382000000|310000000|2025-03-31
+B|2025|Metalworking|128717000000|5939000000|2025-03-31
+B|2025|Heat-treat|33763000000|2194000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3614000000|897000000|2025-03-31
+B|2026|Ecology and recycle|111105000000|16512000000|2026-03-31
+B|2026|Refinery|352169000000|19682000000|2026-03-31
+B|2026|Electronic materials|96137000000|1135000000|2026-03-31
+B|2026|Metalworking|147258000000|9789000000|2026-03-31
+B|2026|Heat-treat|33997000000|2714000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4742000000|934000000|2026-03-31

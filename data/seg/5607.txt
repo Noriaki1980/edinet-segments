@@ -1,0 +1,19 @@
+#|5607|中央可鍛工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Malleable, Reportable segments[member]|25688225000|1623752000|2018-03-31
+B|2018|Metal furniture, Reportable segments[member]|941888000|-13236000|2018-03-31
+B|2019|Malleable, Reportable segments[member]|28751405000|1149472000|2019-03-31
+B|2019|Metal furniture, Reportable segments[member]|1026501000|-1132000|2019-03-31
+B|2020|Malleable, Reportable segments[member]|30584045000|1093532000|2020-03-31
+B|2020|Metal furniture, Reportable segments[member]|941532000|-11274000|2020-03-31
+B|2021|Malleable, Reportable segments[member]|28075108000|1297648000|2021-03-31
+B|2021|Metal furniture, Reportable segments[member]|941996000|14665000|2021-03-31
+B|2022|Malleable, Reportable segments[member]|32268390000|1168262000|2022-03-31
+B|2022|Metal furniture, Reportable segments[member]|926993000|-40485000|2022-03-31
+B|2023|Malleable, Reportable segments[member]|32630249000|853573000|2023-03-31
+B|2023|Metal furniture, Reportable segments[member]|892366000|-67269000|2023-03-31
+B|2024|Malleable, Reportable segments[member]|32227502000|1602997000|2024-03-31
+B|2024|Metal furniture, Reportable segments[member]|970791000|4036000|2024-03-31
+B|2025|Malleable|34901728000|2691749000|2025-03-31
+B|2025|Metal furniture|1039213000|958000|2025-03-31
+B|2026|Malleable|37573579000|3295507000|2026-03-31
+B|2026|Metal furniture|1146958000|48658000|2026-03-31

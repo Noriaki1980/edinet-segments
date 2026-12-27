@@ -1,0 +1,37 @@
+#|5724|株式会社アサカ理研|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Precious Metal Division|7849140000|203714000|2018-09-30
+B|2018|Environment Division|801099000|96474000|2018-09-30
+B|2018|System Division|102850000|24595000|2018-09-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12236000|8749000|2018-09-30
+B|2019|Precious Metal Division|8829374000|74134000|2019-09-30
+B|2019|Environment Division|777386000|42562000|2019-09-30
+B|2019|System Division|112190000|16785000|2019-09-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18719000|2812000|2019-09-30
+B|2020|Precious Metal Division|6721935000|116604000|2020-09-30
+B|2020|Environment Division|554771000|-51704000|2020-09-30
+B|2020|System Division|123976000|12077000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12243000|-13627000|2020-09-30
+B|2021|Precious Metal Division|7017538000|259160000|2021-09-30
+B|2021|Environment Division|898097000|149321000|2021-09-30
+B|2021|System Division|141625000|13096000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13637000|23833000|2021-09-30
+B|2022|Precious Metal Division|7246174000|590601000|2022-09-30
+B|2022|Environment Division|1148796000|139562000|2022-09-30
+B|2022|System Division|179221000|33417000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18678000|12524000|2022-09-30
+B|2023|Precious Metal Division|7033960000|327435000|2023-09-30
+B|2023|Environment Division|1036851000|13522000|2023-09-30
+B|2023|System Division|196152000|26007000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18691000|19052000|2023-09-30
+B|2024|Precious Metal Division|6530545000|142468000|2024-09-30
+B|2024|Environment Division|1204091000|74895000|2024-09-30
+B|2024|System Division|216752000|17216000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16451000|32377000|2024-09-30
+B|2025|Precious Metal Division|7267727000|301947000|2025-09-30
+B|2025|Environment Division|1201876000|71052000|2025-09-30
+B|2025|System Division|196144000|16379000|2025-09-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20239000|39362000|2025-09-30
+B|2026|Precious Metal Division|9818217000|1088536000|2026-09-30
+B|2026|Environment Division|1575334000|106014000|2026-09-30
+B|2026|System Division|190412000|-28500000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17701000|28728000|2026-09-30

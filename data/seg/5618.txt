@@ -1,0 +1,5 @@
+#|5618|ナイル株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 2 FYs
+B|2024|Horizontal DX Division|2316265000|438115000|2024-12-31
+B|2024|Mobility Industry DX Department|3148870000|-740928000|2024-12-31
+B|2025|Mobility Industry DX Department|4457117000|-230527000|2025-12-31
+B|2025|Horizontal DX Division|2273171000|458072000|2025-12-31

@@ -1,0 +1,19 @@
+#|5445|東京鐵鋼株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Steel, Reportable segments[member]|53256000000|-1217000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|418000000|348000000|2018-03-31
+B|2019|Steel, Reportable segments[member]|64080000000|105000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|363000000|432000000|2019-03-31
+B|2020|Steel, Reportable segments[member]|58566000000|5253000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|417000000|181000000|2020-03-31
+B|2021|Steel, Reportable segments[member]|61952000000|7316000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|438000000|145000000|2021-03-31
+B|2022|Steel|65164000000|-647000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|924000000|409000000|2022-03-31
+B|2023|Steel|78421000000|3889000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|807000000|417000000|2023-03-31
+B|2024|Steel|78774000000|10446000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|842000000|132000000|2024-03-31
+B|2025|Steel|81454000000|14303000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1138000000|339000000|2025-03-31
+B|2026|Steel|71575000000|11783000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|964000000|227000000|2026-03-31

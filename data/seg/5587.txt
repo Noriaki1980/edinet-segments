@@ -1,0 +1,9 @@
+#|5587|株式会社インバウンドプラットフォーム|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 2 FYs
+B|2025|Mobile network business|1643545000|97642000|2025-09-30
+B|2025|Life media tech business, Reportable segment [member]|1236154000|192947000|2025-09-30
+B|2025|Camping car business|122725000|6130000|2025-09-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4538000||2025-09-30
+B|2026|Mobile network business|1369284000|-17619000|2026-09-30
+B|2026|Life media tech business|2246452000|382410000|2026-09-30
+B|2026|Camping car business|178340000|2670000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5831000||2026-09-30

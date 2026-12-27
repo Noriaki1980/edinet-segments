@@ -1,0 +1,46 @@
+#|5471|大同特殊鋼株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Specialty Steel, Reportable segments [member]|186835000000|6478000000|2018-03-31
+B|2018|High Performance Materials and Magnetic Materials, Reportable segments [member]|170787000000|22195000000|2018-03-31
+B|2018|Parts for Automobile and Industrial Equipment, Reportable segments [member]|106289000000|3070000000|2018-03-31
+B|2018|Engineering, Reportable segments [member]|24864000000|1835000000|2018-03-31
+B|2018|Trading and Service, Reportable segments [member]|16442000000|2686000000|2018-03-31
+B|2019|Specialty Steel, Reportable segments [member]|207744000000|5998000000|2019-03-31
+B|2019|High Performance Materials and Magnetic Materials, Reportable segments [member]|184553000000|20694000000|2019-03-31
+B|2019|Parts for Automobile and Industrial Equipment, Reportable segments [member]|109929000000|2308000000|2019-03-31
+B|2019|Engineering, Reportable segments [member]|27528000000|2291000000|2019-03-31
+B|2019|Trading and Service, Reportable segments [member]|13499000000|2527000000|2019-03-31
+B|2020|Specialty Steel, Reportable segments [member]|181674000000|5148000000|2020-03-31
+B|2020|High Performance Materials and Magnetic Materials, Reportable segments [member]|167356000000|13638000000|2020-03-31
+B|2020|Parts for Automobile and Industrial Equipment, Reportable segments [member]|97343000000|430000000|2020-03-31
+B|2020|Engineering, Reportable segments [member]|26583000000|2960000000|2020-03-31
+B|2020|Trading and Service, Reportable segments [member]|17463000000|2581000000|2020-03-31
+B|2021|Specialty Steel, Reportable segments [member]|145842000000|-2632000000|2021-03-31
+B|2021|High Performance Materials and Magnetic Materials, Reportable segments [member]|149420000000|12172000000|2021-03-31
+B|2021|Parts for Automobile and Industrial Equipment, Reportable segments [member]|80750000000|-2109000000|2021-03-31
+B|2021|Engineering, Reportable segments [member]|20205000000|858000000|2021-03-31
+B|2021|Trading and Service, Reportable segments [member]|16504000000|1786000000|2021-03-31
+B|2022|Specialty Steel, Reportable segments [member]|197803000000|3827000000|2022-03-31
+B|2022|High Performance Materials and Magnetic Materials, Reportable segments [member]|197604000000|26650000000|2022-03-31
+B|2022|Parts for Automobile and Industrial Equipment, Reportable segments [member]|92504000000|4979000000|2022-03-31
+B|2022|Engineering, Reportable segments [member]|18214000000|-1277000000|2022-03-31
+B|2022|Trading and Service, Reportable segments [member]|23540000000|2834000000|2022-03-31
+B|2023|Specialty Steel, Reportable segments [member]|214770000000|9771000000|2023-03-31
+B|2023|High Performance Materials and Magnetic Materials, Reportable segments [member]|219724000000|24286000000|2023-03-31
+B|2023|Parts for Automobile and Industrial Equipment, Reportable segments [member]|101232000000|8217000000|2023-03-31
+B|2023|Engineering, Reportable segments [member]|18956000000|1425000000|2023-03-31
+B|2023|Trading and Service, Reportable segments [member]|23881000000|3293000000|2023-03-31
+B|2024|Specialty Steel|218743000000|13724000000|2024-03-31
+B|2024|Functional material and magnetic material|202384000000|10275000000|2024-03-31
+B|2024|Automobile parts and industrial machine parts|104996000000|5719000000|2024-03-31
+B|2024|Engineering|23091000000|2136000000|2024-03-31
+B|2024|Logistics and service|29347000000|10369000000|2024-03-31
+B|2025|Specialty Steel|210162000000|12088000000|2025-03-31
+B|2025|Functional material and magnetic material|200863000000|11028000000|2025-03-31
+B|2025|Automobile parts and industrial machine parts|113031000000|11337000000|2025-03-31
+B|2025|Engineering|24067000000|2201000000|2025-03-31
+B|2025|Logistics and service|26820000000|2770000000|2025-03-31
+B|2026|Specialty Steel|207781000000|13380000000|2026-03-31
+B|2026|Functional material and magnetic material|199753000000|14884000000|2026-03-31
+B|2026|Automobile parts and industrial machine parts|117937000000|8160000000|2026-03-31
+B|2026|Engineering|26625000000|2622000000|2026-03-31
+B|2026|Logistics and service|26031000000|3022000000|2026-03-31

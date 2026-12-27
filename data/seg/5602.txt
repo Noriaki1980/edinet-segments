@@ -1,0 +1,28 @@
+#|5602|株式会社栗本鐵工所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Pipe system business, Reportable segments [member]|55272000000|1295000000|2018-03-31
+B|2018|Machinery system business, Reportable segments [member]|27381000000|1790000000|2018-03-31
+B|2018|Industrial materials business, Reportable segments [member]|24468000000|427000000|2018-03-31
+B|2019|Pipe system business, Reportable segments [member]|56228000000|891000000|2019-03-31
+B|2019|Machinery system business, Reportable segments [member]|25922000000|1598000000|2019-03-31
+B|2019|Industrial materials business, Reportable segments [member]|26636000000|738000000|2019-03-31
+B|2020|Pipe system business, Reportable segments [member]|54376000000|2338000000|2020-03-31
+B|2020|Machinery system business, Reportable segments [member]|24647000000|1020000000|2020-03-31
+B|2020|Industrial materials business, Reportable segments [member]|30879000000|1272000000|2020-03-31
+B|2021|Pipe system business, Reportable segments [member]|56185000000|3087000000|2021-03-31
+B|2021|Machinery system business, Reportable segments [member]|31184000000|610000000|2021-03-31
+B|2021|Industrial materials business, Reportable segments [member]|29226000000|1074000000|2021-03-31
+B|2022|Lifeline business, Reportable segment [member]|57478000000|3016000000|2022-03-31
+B|2022|Machinery system business, Reportable segments [member]|22095000000|437000000|2022-03-31
+B|2022|Industrial materials business, Reportable segments [member]|26381000000|1040000000|2022-03-31
+B|2023|Lifeline business|60879000000|3679000000|2023-03-31
+B|2023|Machinery system business|34102000000|2208000000|2023-03-31
+B|2023|Industrial materials business|29845000000|1404000000|2023-03-31
+B|2024|Lifeline business|64439000000|4494000000|2024-03-31
+B|2024|Machinery system business|29144000000|1491000000|2024-03-31
+B|2024|Industrial materials business|32340000000|2255000000|2024-03-31
+B|2025|Lifeline business|62206000000|4029000000|2025-03-31
+B|2025|Machinery system business|30959000000|1747000000|2025-03-31
+B|2025|Industrial materials business, Reportable segments [member]|33504000000|2585000000|2025-03-31
+B|2026|Lifeline business, Reportable segment [member]|65960000000|4732000000|2026-03-31
+B|2026|Machinery system business|27448000000|1259000000|2026-03-31
+B|2026|Industrial materials business|34717000000|2404000000|2026-03-31

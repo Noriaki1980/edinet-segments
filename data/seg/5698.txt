@@ -1,0 +1,37 @@
+#|5698|株式会社エンビプロ・ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Resource Circulation Business, Reportable segment [member]|7941925000|997438000|2018-06-30
+B|2018|Global Resource Circulation Business, Reportable segment [member]|22532609000|247075000|2018-06-30
+B|2018|Used cars related Business, Reportable segment [member]|6516211000|178496000|2018-06-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|465603000|17349000|2018-06-30
+B|2019|Resource Circulation Business, Reportable segment [member]|8196965000|833589000|2019-06-30
+B|2019|Global Resource Circulation Business, Reportable segment [member]|21609069000|448643000|2019-06-30
+B|2019|Used cars related Business, Reportable segment [member]|6191881000|18889000|2019-06-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|338536000|38462000|2019-06-30
+B|2020|Resource Circulation Business, Reportable segment [member]|7966100000|420540000|2020-06-30
+B|2020|Global Resource Circulation Business, Reportable segment [member]|19977316000|600316000|2020-06-30
+B|2020|Used cars related Business, Reportable segment [member]|5678500000|38550000|2020-06-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|257417000|30824000|2020-06-30
+B|2021|Resource Circulation Business, Reportable segment [member]|9541082000|2080011000|2021-06-30
+B|2021|Global Trading Business, Reportable segment [member]|30857002000|711538000|2021-06-30
+B|2021|Lithium-ion Batteries Recycling Business, Reportable segment [member]|208449000|-80021000|2021-06-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|327235000|84333000|2021-06-30
+B|2022|Resource Circulation Business, Reportable segment [member]|13514755000|2752197000|2022-06-30
+B|2022|Global Trading Business, Reportable segment [member]|42383448000|1147213000|2022-06-30
+B|2022|Lithium-ion Batteries Recycling Business, Reportable segment [member]|996846000|478636000|2022-06-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|424195000|120954000|2022-06-30
+B|2023|Resource Circulation Business|13265889000|1565479000|2023-06-30
+B|2023|Global Trading Business|34184929000|220509000|2023-06-30
+B|2023|Lithium-ion Batteries Recycling Business|1293590000|575090000|2023-06-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|445191000|99570000|2023-06-30
+B|2024|Resource Circulation Business|15960690000|1621504000|2024-06-30
+B|2024|Global Trading Business|34684761000|411235000|2024-06-30
+B|2024|Lithium-ion Batteries Recycling Business|1101588000|218376000|2024-06-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|467152000|108055000|2024-06-30
+B|2025|Resource Circulation Business|16252034000|1159394000|2025-06-30
+B|2025|Global Trading Business|31297303000|269521000|2025-06-30
+B|2025|Lithium-ion Batteries Recycling Business|1087246000|223564000|2025-06-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|454159000|95089000|2025-06-30
+B|2026|Resource Circulation Business, Reportable segment [member]|17942223000|2627908000|2026-06-30
+B|2026|Global Trading Business, Reportable segment [member]|24328662000|703741000|2026-06-30
+B|2026|Lithium-ion Batteries Recycling Business|1728001000|704714000|2026-06-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|431353000|40679000|2026-06-30

@@ -1,0 +1,46 @@
+#|5451|株式会社ヨドコウ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Steel Sheet Segment|161674000000|10818000000|2018-03-31
+B|2018|Roll Segment|3759000000|57000000|2018-03-31
+B|2018|Grating Segment|3547000000|114000000|2018-03-31
+B|2018|Real Estate Segment|1067000000|736000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3756000000|361000000|2018-03-31
+B|2019|Steel Sheet Segment|155123000000|6052000000|2019-03-31
+B|2019|Real Estate Segment|1183000000|830000000|2019-03-31
+B|2019|Roll Segment|3500000000|-77000000|2019-03-31
+B|2019|Grating Segment|3554000000|84000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4057000000|245000000|2019-03-31
+B|2020|Steel Sheet Segment|142418000000|5898000000|2020-03-31
+B|2020|Roll Segment|2833000000|-311000000|2020-03-31
+B|2020|Real Estate Segment|1205000000|847000000|2020-03-31
+B|2020|Grating Segment|3481000000|80000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4127000000|186000000|2020-03-31
+B|2021|Steel Sheet Segment|139479000000|8254000000|2021-03-31
+B|2021|Roll Segment|2368000000|-412000000|2021-03-31
+B|2021|Grating Segment|3543000000|174000000|2021-03-31
+B|2021|Real Estate Segment|1239000000|871000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3726000000|198000000|2021-03-31
+B|2022|Steel Sheet Segment|192428000000|14213000000|2022-03-31
+B|2022|Roll Segment|2689000000|8000000|2022-03-31
+B|2022|Grating Segment|3443000000|109000000|2022-03-31
+B|2022|Real Estate Segment|1263000000|857000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1829000000|445000000|2022-03-31
+B|2023|Steel Sheet Segment|210952000000|13310000000|2023-03-31
+B|2023|Roll Segment|2929000000|-262000000|2023-03-31
+B|2023|Grating Segment|3500000000|51000000|2023-03-31
+B|2023|Real Estate Segment|1236000000|786000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1695000000|237000000|2023-03-31
+B|2024|Steel Sheet Segment|194031000000|11954000000|2024-03-31
+B|2024|Roll Segment|3124000000|55000000|2024-03-31
+B|2024|Grating Segment|3431000000|207000000|2024-03-31
+B|2024|Real Estate Segment|1283000000|817000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2085000000|376000000|2024-03-31
+B|2025|Steel Sheet Segment|198461000000|13954000000|2025-03-31
+B|2025|Roll Segment|2866000000|43000000|2025-03-31
+B|2025|Grating Segment|3296000000|100000000|2025-03-31
+B|2025|Real Estate Segment|1391000000|832000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2445000000|543000000|2025-03-31
+B|2026|Steel Sheet Segment|184680000000|12004000000|2026-03-31
+B|2026|Roll Segment|3374000000|231000000|2026-03-31
+B|2026|Grating Segment|2917000000|34000000|2026-03-31
+B|2026|Real Estate Segment|1424000000|830000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2977000000|530000000|2026-03-31

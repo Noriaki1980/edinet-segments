@@ -1,0 +1,46 @@
+#|5632|三菱製鋼株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Special steel bars, Reportable segments [member]|36685000000|1267000000|2017-03-31
+B|2017|Springs, Reportable segments[member]|46727000000|1467000000|2017-03-31
+B|2017|Castings and Forgings, Reportable segments[member]|9248000000|347000000|2017-03-31
+B|2017|Machinery, Reportable segments[member]|8923000000|619000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2156000000|189000000|2017-03-31
+B|2018|Special steel bars, Reportable segments [member]|49219000000|1613000000|2018-03-31
+B|2018|Springs, Reportable segments[member]|47886000000|890000000|2018-03-31
+B|2018|Castings and Forgings, Reportable segments[member]|10609000000|138000000|2018-03-31
+B|2018|Machinery, Reportable segments[member]|8924000000|406000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2102000000|129000000|2018-03-31
+B|2019|Special steel bars, Reportable segments [member]|57602000000|1218000000|2019-03-31
+B|2019|Springs, Reportable segments[member]|49634000000|-933000000|2019-03-31
+B|2019|Castings and Forgings, Reportable segments[member]|11250000000|374000000|2019-03-31
+B|2019|Machinery, Reportable segments[member]|8848000000|237000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2034000000|185000000|2019-03-31
+B|2020|Special steel bars, Reportable segments [member]|50563000000|1246000000|2020-03-31
+B|2020|Springs, Reportable segments[member]|45216000000|-1420000000|2020-03-31
+B|2020|Castings and Forgings, Reportable segments[member]|9485000000|89000000|2020-03-31
+B|2020|Machinery, Reportable segments[member]|9839000000|396000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2032000000|105000000|2020-03-31
+B|2021|Special steel bars, Reportable segments [member]|41035000000|-3619000000|2021-03-31
+B|2021|Springs, Reportable segments[member]|38446000000|-1857000000|2021-03-31
+B|2021|Castings and Forgings, Reportable segments[member]|8292000000|21000000|2021-03-31
+B|2021|Machinery, Reportable segments[member]|8603000000|452000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1427000000|55000000|2021-03-31
+B|2022|Special steel bars, Reportable segments [member]|76970000000|6615000000|2022-03-31
+B|2022|Springs, Reportable segments[member]|48533000000|-1827000000|2022-03-31
+B|2022|Castings and Forgings, Reportable segments[member]|10203000000|857000000|2022-03-31
+B|2022|Machinery, Reportable segments[member]|9235000000|560000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1349000000|102000000|2022-03-31
+B|2023|Special steel bars, Reportable segments [member]|89342000000|6350000000|2023-03-31
+B|2023|Springs, Reportable segments[member]|59836000000|-2166000000|2023-03-31
+B|2023|Castings and Forgings, Reportable segments[member]|9952000000|522000000|2023-03-31
+B|2023|Machinery, Reportable segments[member]|10014000000|725000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1391000000|107000000|2023-03-31
+B|2024|Special steel bars|78969000000|2311000000|2024-03-31
+B|2024|Springs|70540000000|962000000|2024-03-31
+B|2024|Castings and Forgings|9228000000|751000000|2024-03-31
+B|2024|Machinery, Reportable segments[member]|9700000000|704000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1505000000|78000000|2024-03-31
+B|2025|Special steel bars|72715000000|3318000000|2025-03-31
+B|2025|Springs|66076000000|2005000000|2025-03-31
+B|2025|Castings and Forgings|8999000000|411000000|2025-03-31
+B|2025|Machinery, Reportable segments[member]|10185000000|709000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1606000000|145000000|2025-03-31

@@ -1,0 +1,28 @@
+#|5729|日本精鉱株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Antimony products|7780564000|485085000|2018-03-31
+B|2018|Atomized metal powders|6725028000|908388000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23123000|22695000|2018-03-31
+B|2019|Antimony products|7533117000|335768000|2019-03-31
+B|2019|Atomized metal powders|6528100000|867695000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22483000|22104000|2019-03-31
+B|2020|Antimony products|5620081000|100917000|2020-03-31
+B|2020|Atomized metal powders|5271153000|302636000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22318000|21909000|2020-03-31
+B|2021|Antimony products|4620713000|71057000|2021-03-31
+B|2021|Atomized metal powders|6604470000|1093014000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22174000|21823000|2021-03-31
+B|2022|Antimony products|8373571000|771354000|2022-03-31
+B|2022|Atomized metal powders|8692608000|1388225000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31621000|23324000|2022-03-31
+B|2023|Antimony products|9737510000|781048000|2023-03-31
+B|2023|Atomized metal powders|6154323000|-11109000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31549000|21985000|2023-03-31
+B|2024|Antimony products|8274641000|291075000|2024-03-31
+B|2024|Atomized metal powders|7282979000|337452000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31738000|22901000|2024-03-31
+B|2025|Antimony products|15807418000|3059958000|2025-03-31
+B|2025|Atomized metal powders|9336247000|502745000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35846000|4702000|2025-03-31
+B|2026|Antimony products|29373076000|5391828000|2026-03-31
+B|2026|Atomized metal powders|11453355000|653667000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40222000|2075000|2026-03-31

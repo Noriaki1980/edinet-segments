@@ -1,0 +1,19 @@
+#|5741|株式会社ＵＡＣＪ|IFRS|JPY|updated 2026-12-27 · latest FYE 2023-03-31 · 7 FYs
+B|2017|Rolled Aluminum Products|398627000000|26763000000|2017-03-31
+B|2017|Wrought Copper Products|31286000000|703000000|2017-03-31
+B|2017|Precision-machined Components and Related Businesses|138403000000|3742000000|2017-03-31
+B|2018|Rolled Aluminum Products|438734000000|29653000000|2018-03-31
+B|2018|Wrought Copper Products|32604000000|2075000000|2018-03-31
+B|2018|Precision-machined Components and Related Businesses|152932000000|4262000000|2018-03-31
+B|2019|Rolled Aluminum Products|467040000000|17011000000|2019-03-31
+B|2019|Wrought Copper Products|32028000000|1738000000|2019-03-31
+B|2019|Precision-machined Components and Related Businesses|162262000000|3107000000|2019-03-31
+B|2020|Rolled Aluminum Products|438447000000|12545000000|2020-03-31
+B|2020|Wrought Copper Products|15597000000|373000000|2020-03-31
+B|2020|Precision-machined Components and Related Businesses|161106000000|3142000000|2020-03-31
+B|2021|Rolled Aluminum Products|420403000000|17150000000|2021-03-31
+B|2021|Precision-machined Components and Related Businesses|149354000000|-569000000|2021-03-31
+B|2022|Rolled Aluminum Products|627099000000|64107000000|2022-03-31
+B|2022|Precision-machined Components and Related Businesses|155812000000|1073000000|2022-03-31
+B|2023|Rolled Aluminum Products|773552000000|23337000000|2023-03-31
+B|2023|Precision-machined Components and Related Businesses|189333000000|-157000000|2023-03-31

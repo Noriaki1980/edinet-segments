@@ -1,0 +1,33 @@
+#|5603|虹技株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Businesses related to iron casting|17403000000|1108000000|2018-03-31
+B|2018|Enviroment related business|3262000000|283000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2276000000|205000000|2018-03-31
+B|2019|Businesses related to iron casting|19725000000|1024000000|2019-03-31
+B|2019|Enviroment related business|1987000000|252000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2300000000|215000000|2019-03-31
+B|2020|Businesses related to iron casting|17408000000|269000000|2020-03-31
+B|2020|Enviroment related business|1650000000|221000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2201000000|196000000|2020-03-31
+B|2021|Businesses related to iron casting|15270000000|329000000|2021-03-31
+B|2021|Enviroment related business|846000000|52000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1951000000|122000000|2021-03-31
+B|2022|Casting field|19284000000|9000000|2022-03-31
+B|2022|Environment field-Environmental engineering|2859000000|135000000|2022-03-31
+B|2022|Environment fieid-Functional materials|949000000|42000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24000000|-1000000|2022-03-31
+B|2023|Casting field|22641000000|690000000|2023-03-31
+B|2023|Environment field-Environmental engineering|3117000000|166000000|2023-03-31
+B|2023|Environment fieid-Functional materials|943000000|49000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24000000|-2000000|2023-03-31
+B|2024|Casting field|20970000000|613000000|2024-03-31
+B|2024|Environment fieid-Functional materials|672000000|4000000|2024-03-31
+B|2024|Environment field-Environmental engineering|4293000000|271000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27000000|-4000000|2024-03-31
+B|2025|Casting field|23616000000|1326000000|2025-03-31
+B|2025|Environment fieid-Functional materials|779000000|34000000|2025-03-31
+B|2025|Environment field-Environmental engineering|1893000000|-44000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27000000|-2000000|2025-03-31
+B|2026|Casting field|22767000000|888000000|2026-03-31
+B|2026|Environment field-Environmental engineering|2056000000|-89000000|2026-03-31
+B|2026|Environment fieid-Functional materials|835000000|45000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28000000|-8000000|2026-03-31

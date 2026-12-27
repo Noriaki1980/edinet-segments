@@ -1,0 +1,43 @@
+#|5444|大和工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Steel (Japan), Reportable segments [member]|47702000000|3409000000|2018-03-31
+B|2018|Steel (South Korea), Reportable segments [member]|58389000000|2728000000|2018-03-31
+B|2018|Steel (Thailand), Reportable segments [member]|65964000000|3963000000|2018-03-31
+B|2018|Railway track accessories, Reportable segments [member]|3717000000|20000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|300000000|10000000|2018-03-31
+B|2019|Steel (Japan), Reportable segments [member]|54019000000|5508000000|2019-03-31
+B|2019|Railway track accessories, Reportable segments [member]|8065000000|815000000|2019-03-31
+B|2019|Steel (South Korea), Reportable segments [member]|61656000000|710000000|2019-03-31
+B|2019|Steel (Thailand), Reportable segments [member]|77265000000|4155000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|292000000|38000000|2019-03-31
+B|2020|Steel (Japan), Reportable segments [member]|47552000000|6161000000|2020-03-31
+B|2020|Railway track accessories, Reportable segments [member]|7518000000|636000000|2020-03-31
+B|2020|Steel (South Korea), Reportable segments [member]|59703000000|1735000000|2020-03-31
+B|2020|Steel (Thailand), Reportable segments [member]|66882000000|5268000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|307000000|10000000|2020-03-31
+B|2021|Steel (Japan), Reportable segments [member]|39927000000|3226000000|2021-03-31
+B|2021|Railway track accessories, Reportable segments [member]|8048000000|836000000|2021-03-31
+B|2021|Steel (South Korea), Reportable segments [member]|33851000000|2507000000|2021-03-31
+B|2021|Steel (Thailand), Reportable segments [member]|52136000000|5648000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2061000000|24000000|2021-03-31
+B|2022|Steel (Japan), Reportable segments [member]|57354000000|2346000000|2022-03-31
+B|2022|Railway track accessories, Reportable segments [member]|7179000000|532000000|2022-03-31
+B|2022|Steel (Thailand), Reportable segments [member]|82452000000|12724000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3043000000|171000000|2022-03-31
+B|2023|Steel (Japan)|72873000000|8701000000|2023-03-31
+B|2023|Railway track accessories|6491000000|250000000|2023-03-31
+B|2023|Steel (Thailand)|97331000000|10735000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3742000000|129000000|2023-03-31
+B|2024|Steel (Japan), Reportable segments [member]|72570000000|10863000000|2024-03-31
+B|2024|Railway track accessories|7554000000|905000000|2024-03-31
+B|2024|Steel (Thailand), Reportable segments [member]|80409000000|8836000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2943000000|141000000|2024-03-31
+B|2025|Steel (Japan)|59514000000|5961000000|2025-03-31
+B|2025|Railway track accessories|8725000000|1430000000|2025-03-31
+B|2025|Steel (Thailand), Reportable segment [member]|69115000000|5345000000|2025-03-31
+B|2025|Steel (Indonesia)|27966000000|3787000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2945000000|297000000|2025-03-31
+B|2026|Steel (Japan), Reportable segments [member]|52981000000|1494000000|2026-03-31
+B|2026|Railway track accessories|9674000000|1731000000|2026-03-31
+B|2026|Steel (Thailand)|68520000000|4236000000|2026-03-31
+B|2026|Steel (Indonesia)|25033000000|1025000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4180000000|365000000|2026-03-31

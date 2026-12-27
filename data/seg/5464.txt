@@ -1,0 +1,24 @@
+#|5464|モリ工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan, Reportable segment [member]|40642000000|5017000000|2018-03-31
+B|2018|Indonesia, Reportable segment [member]|1066000000|-18000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|505000000|-30000000|2018-03-31
+B|2019|Japan, Reportable segment [member]|42248000000|4495000000|2019-03-31
+B|2019|Indonesia, Reportable segment [member]|1257000000|-1000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|505000000|-36000000|2019-03-31
+B|2020|Japan, Reportable segment [member]|40444000000|3624000000|2020-03-31
+B|2020|Indonesia, Reportable segment [member]|1361000000|59000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|354000000|-84000000|2020-03-31
+B|2021|Japan, Reportable segment [member]|34144000000|2786000000|2021-03-31
+B|2021|Indonesia, Reportable segment [member]|744000000|-39000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|223000000|-11000000|2021-03-31
+B|2022|Japan|41487000000|5405000000|2022-03-31
+B|2022|Indonesia|1426000000|135000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|162000000|-26000000|2022-03-31
+B|2023|Japan, Reportable segment [member]|46357000000|6494000000|2023-03-31
+B|2023|Indonesia|2354000000|239000000|2023-03-31
+B|2024|Japan|45525000000|5731000000|2024-03-31
+B|2024|Indonesia|2373000000|165000000|2024-03-31
+B|2025|Japan|44042000000|5339000000|2025-03-31
+B|2025|Indonesia|2099000000|56000000|2025-03-31
+B|2026|Japan, Reportable segment [member]|41483000000|4349000000|2026-03-31
+B|2026|Indonesia|1804000000|28000000|2026-03-31

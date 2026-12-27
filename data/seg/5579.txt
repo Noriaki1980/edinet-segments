@@ -1,0 +1,8 @@
+#|5579|株式会社GSI|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 3 FYs
+B|2024|System development business|4020311000|452396000|2024-03-31
+B|2024|Employment support business|1708000|-26291000|2024-03-31
+B|2025|System development business|4191487000|439924000|2025-03-31
+B|2025|Employment support business|49602000|-35065000|2025-03-31
+B|2026|System development business|4546521000|474095000|2026-03-31
+B|2026|Employment support business|82167000|19107000|2026-03-31
+B|2026|Adjustments|431000||2026-03-31

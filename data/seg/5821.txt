@@ -1,0 +1,28 @@
+#|5821|平河ヒューテック株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|electric wire and processed goods|21319000000|2213000000|2018-03-31
+B|2018|electron and medical part|4524000000|468000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|149000000|80000000|2018-03-31
+B|2019|electric wire and processed goods|22125000000|2514000000|2019-03-31
+B|2019|electron and medical part|4577000000|675000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|150000000|81000000|2019-03-31
+B|2020|electric wire and processed goods|20482000000|2261000000|2020-03-31
+B|2020|electron and medical part|4227000000|700000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|169000000|116000000|2020-03-31
+B|2021|electric wire and processed goods|19093000000|1642000000|2021-03-31
+B|2021|electron and medical part|3712000000|671000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|148000000|105000000|2021-03-31
+B|2022|electric wire and processed goods|24579000000|2287000000|2022-03-31
+B|2022|electron and medical part|3167000000|436000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|57000000|14000000|2022-03-31
+B|2023|electric wire and processed goods|28106000000|3161000000|2023-03-31
+B|2023|electron and medical part|4089000000|779000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28000000|9000000|2023-03-31
+B|2024|electric wire and processed goods|24824000000|1659000000|2024-03-31
+B|2024|electron and medical part|4470000000|845000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31000000|15000000|2024-03-31
+B|2025|electric wire and processed goods|26214000000|2209000000|2025-03-31
+B|2025|electron and medical part|4555000000|900000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32000000|24000000|2025-03-31
+B|2026|electric wire and processed goods|33520000000|4441000000|2026-03-31
+B|2026|electron and medical part|4876000000|906000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26000000|22000000|2026-03-31

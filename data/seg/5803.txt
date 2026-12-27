@@ -1,0 +1,49 @@
+#|5803|株式会社フジクラ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Power Telecommunication Systems|371790000000|22440000000|2018-03-31
+B|2018|Electronics Business|195982000000|10441000000|2018-03-31
+B|2018|Automotive Products|157055000000|-3174000000|2018-03-31
+B|2018|Real Estate Business|10962000000|5501000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4261000000|-864000000|2018-03-31
+B|2019|Power Telecommunication Systems|354856000000|17775000000|2019-03-31
+B|2019|Electronics Business|185065000000|8319000000|2019-03-31
+B|2019|Automotive Products|154141000000|-3208000000|2019-03-31
+B|2019|Real Estate Business|10883000000|5021000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5831000000|-229000000|2019-03-31
+B|2020|Power Telecommunication Systems|327810000000|4557000000|2020-03-31
+B|2020|Electronics Business Division|175146000000|-2293000000|2020-03-31
+B|2020|Automotive Products Business Division|152495000000|-3787000000|2020-03-31
+B|2020|Real Estate Business|11284000000|5383000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5577000000|-513000000|2020-03-31
+B|2021|Power Telecommunication Systems|305886000000|18109000000|2021-03-31
+B|2021|Electronics Business Division|199874000000|4878000000|2021-03-31
+B|2021|Automotive Products Business Division|121935000000|-3714000000|2021-03-31
+B|2021|Real Estate Business|10880000000|5194000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5162000000|-44000000|2021-03-31
+B|2022|Power Telecommunication Systems|353635000000|25159000000|2022-03-31
+B|2022|Electronics Business Division|178508000000|13771000000|2022-03-31
+B|2022|Automotive Products Business Division|121306000000|-5559000000|2022-03-31
+B|2022|Real Estate Business|10879000000|5139000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6022000000|-222000000|2022-03-31
+B|2023|Power Telecommunication Systems|434388000000|43126000000|2023-03-31
+B|2023|Electronics Business Division|197287000000|27589000000|2023-03-31
+B|2023|Automotive Products Business Division|155860000000|-6597000000|2023-03-31
+B|2023|Real Estate Business|10772000000|4990000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8146000000|1055000000|2023-03-31
+B|2024|Telecommunication Systems|297229000000|39191000000|2024-03-31
+B|2024|Electronics Business|164676000000|16627000000|2024-03-31
+B|2024|Automotive Products|179526000000|1175000000|2024-03-31
+B|2024|Power Systems|139116000000|8705000000|2024-03-31
+B|2024|Real Estate Business Unit|10520000000|4855000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8692000000|-1069000000|2024-03-31
+B|2025|Telecommunication Systems|451262000000|92167000000|2025-03-31
+B|2025|Electronics Business|185899000000|22902000000|2025-03-31
+B|2025|Automotive Products|177055000000|5821000000|2025-03-31
+B|2025|Power Systems|145201000000|11943000000|2025-03-31
+B|2025|Real Estate Business Unit|10823000000|4855000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9135000000|-2168000000|2025-03-31
+B|2026|Telecommunication Systems|652977000000|152729000000|2026-03-31
+B|2026|Electronics Business|172305000000|7666000000|2026-03-31
+B|2026|Automotive Products|179370000000|6809000000|2026-03-31
+B|2026|Power Systems|156983000000|18941000000|2026-03-31
+B|2026|Real Estate Business Unit|11032000000|4956000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9691000000|-2395000000|2026-03-31

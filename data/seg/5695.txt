@@ -1,0 +1,19 @@
+#|5695|パウダーテック株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Carrier, Reportable segments[member]|8633619000|2066968000|2018-03-31
+B|2018|Iron powder, Reportable segments[member]|2311271000|172686000|2018-03-31
+B|2019|Carrier, Reportable segments[member]|8586152000|1804343000|2019-03-31
+B|2019|Iron powder, Reportable segments[member]|2247961000|145369000|2019-03-31
+B|2020|Carrier, Reportable segments[member]|8579206000|1898876000|2020-03-31
+B|2020|Iron powder, Reportable segments[member]|2082056000|123172000|2020-03-31
+B|2021|Functional material, Reportable segment [member]|6122121000|586065000|2021-03-31
+B|2021|Iron powder, Reportable segments[member]|1584809000|72634000|2021-03-31
+B|2022|Functional material|7358234000|1444176000|2022-03-31
+B|2022|Iron powder|1478969000|114096000|2022-03-31
+B|2023|Functional material|7456073000|1034108000|2023-03-31
+B|2023|Iron powder|1378200000|113353000|2023-03-31
+B|2024|Functional material, Reportable segment [member]|7430105000|873115000|2024-03-31
+B|2024|Quality Preservative|1118804000|3088000|2024-03-31
+B|2025|Functional material|8081232000|874352000|2025-03-31
+B|2025|Quality Preservative|1055062000|13192000|2025-03-31
+B|2026|Functional material|8174907000|1522948000|2026-03-31
+B|2026|Quality Preservative|965896000|48308000|2026-03-31

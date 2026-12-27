@@ -1,0 +1,22 @@
+#|5742|エヌアイシ・オートテック株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2023-03-31 · 7 FYs
+B|2017|Alpha frame department, Reportable segments[member]|4865110000|636474000|2017-03-31
+B|2017|Equipment department, Reportable segments[member]|2133197000|157219000|2017-03-31
+B|2017|Commercial trading department, Reportable segments[member]|1090445000|39153000|2017-03-31
+B|2018|Alpha frame department, Reportable segments[member]|5489430000|697929000|2018-03-31
+B|2018|Equipment department, Reportable segments[member]|2212785000|263884000|2018-03-31
+B|2018|Commercial trading department, Reportable segments[member]|1558562000|67104000|2018-03-31
+B|2019|Alpha frame department, Reportable segments[member]|5158416000|441480000|2019-03-31
+B|2019|Equipment department, Reportable segments[member]|2188161000|212536000|2019-03-31
+B|2019|Commercial trading department, Reportable segments[member]|1368612000|84220000|2019-03-31
+B|2020|Alpha frame department, Reportable segments[member]|4093129000|67315000|2020-03-31
+B|2020|Equipment department, Reportable segments[member]|1474339000|79694000|2020-03-31
+B|2020|Commercial trading department, Reportable segments[member]|1047083000|45263000|2020-03-31
+B|2021|Alpha frame department, Reportable segments[member]|4553939000|168091000|2021-03-31
+B|2021|Equipment department, Reportable segments[member]|920539000|-27568000|2021-03-31
+B|2021|Commercial trading department, Reportable segments[member]|1175042000|77485000|2021-03-31
+B|2022|Alpha frame department|4836005000|120709000|2022-03-31
+B|2022|Equipment department|1025791000|19717000|2022-03-31
+B|2022|Commercial trading department|1571086000|115273000|2022-03-31
+B|2023|Alpha frame department|4139903000|-132157000|2023-03-31
+B|2023|Equipment department|1138750000|-69297000|2023-03-31
+B|2023|Commercial trading department|1382907000|78306000|2023-03-31

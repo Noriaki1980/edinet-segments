@@ -1,0 +1,47 @@
+#|5563|新日本電工株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Ferroalloys Division|51150000000|7789000000|2017-12-31
+B|2017|Functional Division|9952000000|1169000000|2017-12-31
+B|2017|Environmental Recycling System Division|1774000000|460000000|2017-12-31
+B|2017|Other Division|8467000000|220000000|2017-12-31
+B|2018|Ferroalloys Division|47920000000|-1199000000|2018-12-31
+B|2018|Functional Division|12024000000|1513000000|2018-12-31
+B|2018|Environmental Division|5965000000|950000000|2018-12-31
+B|2018|Electric power Division|586000000|153000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7447000000|283000000|2018-12-31
+B|2019|Ferroalloys Division|45919000000|-8745000000|2019-12-31
+B|2019|Functional Division|11528000000|1412000000|2019-12-31
+B|2019|Environmental Division|5262000000|783000000|2019-12-31
+B|2019|Electric power Division|1342000000|778000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6424000000|199000000|2019-12-31
+B|2020|Ferroalloys Division|31229000000|1797000000|2020-12-31
+B|2020|Functional Division|9688000000|1258000000|2020-12-31
+B|2020|Environmental Division|6001000000|1479000000|2020-12-31
+B|2020|Electric power Division|1360000000|787000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5723000000|112000000|2020-12-31
+B|2021|Ferroalloys Division|41006000000|4018000000|2021-12-31
+B|2021|Functional Division|11123000000|1316000000|2021-12-31
+B|2021|Environmental Division|5681000000|910000000|2021-12-31
+B|2021|Electric power Division|1455000000|354000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6711000000|270000000|2021-12-31
+B|2022|Ferroalloys Division|58351000000|9072000000|2022-12-31
+B|2022|Functional Division|11291000000|323000000|2022-12-31
+B|2022|Environmental Division|5905000000|253000000|2022-12-31
+B|2022|Electric power Division|1667000000|531000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2124000000|186000000|2022-12-31
+B|2023|Ferroalloys Division|52876000000|-914000000|2023-12-31
+B|2023|Functional Division|13844000000|1995000000|2023-12-31
+B|2023|Environmental Division|6558000000|884000000|2023-12-31
+B|2023|Electric power Division|1391000000|380000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1735000000|119000000|2023-12-31
+B|2024|Ferroalloys Division|51756000000|1085000000|2024-12-31
+B|2024|Functional Division|13979000000|1656000000|2024-12-31
+B|2024|Incineration Ash Recycling Division|7744000000|1412000000|2024-12-31
+B|2024|Aqua Solutions Business Division|1570000000|115000000|2024-12-31
+B|2024|Electric power Division|1409000000|394000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1775000000|195000000|2024-12-31
+B|2025|Ferroalloys Division|48440000000|-2127000000|2025-12-31
+B|2025|Functional Division|14819000000|1923000000|2025-12-31
+B|2025|Incineration Ash Recycling Division|8886000000|2074000000|2025-12-31
+B|2025|Aqua Solutions Business Division|1656000000|105000000|2025-12-31
+B|2025|Electric power Division|1405000000|409000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2069000000|316000000|2025-12-31

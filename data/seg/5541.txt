@@ -1,0 +1,28 @@
+#|5541|大平洋金属株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Nickel, Reportable segments[member]|39821000000|-3412000000|2018-03-31
+B|2018|Electric utility industry, Reportable segments [member]|760000000|269000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|628000000|-125000000|2018-03-31
+B|2019|Nickel, Reportable segments[member]|48134000000|382000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|793000000|-123000000|2019-03-31
+B|2019|Electric utility industry, Reportable segments [member]|135000000|-111000000|2019-03-31
+B|2020|Nickel, Reportable segments[member]|43489000000|-1559000000|2020-03-31
+B|2020|Gas business, Reportable segment [member]|494000000|3000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|148000000|-342000000|2020-03-31
+B|2021|Nickel, Reportable segments[member]|30419000000|-567000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1283000000|43000000|2021-03-31
+B|2021|Gas business, Reportable segment [member]|513000000|21000000|2021-03-31
+B|2022|Nickel, Reportable segments[member]|56338000000|4950000000|2022-03-31
+B|2022|Gas business, Reportable segment [member]|466000000|-10000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|324000000|-142000000|2022-03-31
+B|2023|Nickel|34135000000|-12441000000|2023-03-31
+B|2023|Gas business|677000000|4000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38000000|-160000000|2023-03-31
+B|2024|Nickel|14727000000|-9082000000|2024-03-31
+B|2024|Gas business|732000000|-14000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|61000000|-26000000|2024-03-31
+B|2025|Nickel|12367000000|-7282000000|2025-03-31
+B|2025|Gas business|698000000|-1000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|109000000|-93000000|2025-03-31
+B|2026|Nickel|8660000000|-4824000000|2026-03-31
+B|2026|Gas business|711000000|12000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|42000000|-168000000|2026-03-31

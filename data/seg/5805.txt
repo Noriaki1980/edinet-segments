@@ -1,0 +1,40 @@
+#|5805|ＳＷＣＣ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electric Wire operations|78086000000|2257000000|2018-03-31
+B|2018|Power System operations|26355000000|1752000000|2018-03-31
+B|2018|Magnet Wire operations|21217000000|246000000|2018-03-31
+B|2018|Communication System operations|20786000000|1376000000|2018-03-31
+B|2018|Device operations|20188000000|1135000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1551000000|-502000000|2018-03-31
+B|2019|Electric Wire operations|83339000000|1565000000|2019-03-31
+B|2019|Power System operations|28884000000|2542000000|2019-03-31
+B|2019|Magnet Wire operations|20154000000|205000000|2019-03-31
+B|2019|Communication System operations|21730000000|1261000000|2019-03-31
+B|2019|Device operations|21207000000|1571000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1856000000|-543000000|2019-03-31
+B|2020|Energy and Infrastructure operations|88510000000|6121000000|2020-03-31
+B|2020|Communication and Industrial devices operations|30486000000|2514000000|2020-03-31
+B|2020|Electrical equipment and components operations|47143000000|568000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5001000000|75000000|2020-03-31
+B|2021|Energy and Infrastructure operations|86521000000|5426000000|2021-03-31
+B|2021|Communication and Industrial devices operations|26956000000|1847000000|2021-03-31
+B|2021|Electrical equipment and components operations|43063000000|734000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5155000000|287000000|2021-03-31
+B|2022|Energy and Infrastructure operations|106914000000|6466000000|2022-03-31
+B|2022|Communication and Industrial devices operations|29472000000|1828000000|2022-03-31
+B|2022|Electrical equipment and components operations|58602000000|2372000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4204000000|315000000|2022-03-31
+B|2023|Energy and Infrastructure operations|113323000000|7662000000|2023-03-31
+B|2023|Electrical equipment and components operations|58142000000|1691000000|2023-03-31
+B|2023|Communication and Industrial devices operations|33251000000|1772000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4394000000|217000000|2023-03-31
+B|2024|Energy and Infrastructure operations|123226000000|10698000000|2024-03-31
+B|2024|Electrical equipment and components operations|55283000000|1629000000|2024-03-31
+B|2024|Communication and Industrial devices operations|30714000000|1381000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4678000000|200000000|2024-03-31
+B|2025|Energy and Infrastructure operations|141210000000|18063000000|2025-03-31
+B|2025|Electrical equipment and components operations|56761000000|1398000000|2025-03-31
+B|2025|Communication and Industrial devices operations|35116000000|2782000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4775000000|478000000|2025-03-31
+B|2026|Energy and Infrastructure operations|131944000000|20432000000|2026-03-31
+B|2026|Communication and Components operations|138367000000|6925000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7424000000|1301000000|2026-03-31
