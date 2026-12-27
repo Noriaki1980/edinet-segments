@@ -1,0 +1,15 @@
+#|6730|株式会社アクセル|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 7 FYs
+B|2020|LSI Business for Embedded Systems(Including for Japanese Entertainment machines)|9068000000|1615000000|2020-03-31
+B|2020|Middleware(AI, Block Chain and other)and LSI Business for New Business segment|196000000|-641000000|2020-03-31
+B|2021|LSI Business for Embedded Systems(Including for Japanese Entertainment machines)|8692000000|1622000000|2021-03-31
+B|2021|Middleware(AI, Block Chain and other)and LSI Business for New Business segment|306000000|-462000000|2021-03-31
+B|2022|LSI Business for Embedded Systems(Including for Japanese Entertainment machines)|10144000000|2007000000|2022-03-31
+B|2022|Middleware(AI, Block Chain and other)and LSI Business for New Business segment|522000000|-545000000|2022-03-31
+B|2023|LSI Business for Embedded Systems(Including for Japanese Entertainment machines)|13852000000|2785000000|2023-03-31
+B|2023|Middleware(AI, Block Chain and other)and LSI Business for New Business segment|622000000|-405000000|2023-03-31
+B|2024|LSI Business for Embedded Systems(Including for Japanese Entertainment machines)|16937000000|3688000000|2024-03-31
+B|2024|Middleware(AI, Block Chain and other)and LSI Business for New Business segment|632000000|-381000000|2024-03-31
+B|2025|LSI Business for Japanese Entertainment Machines|14804000000|2610000000|2025-03-31
+B|2025|Middleware(AI, Block Chain and other)and LSI Business for New Business segment|440000000|-495000000|2025-03-31
+B|2026|LSI Business for Japanese Entertainment Machines|13793000000|2566000000|2026-03-31
+B|2026|Middleware(AI, Block Chain and other)and LSI Business for New Business segment|862000000|-168000000|2026-03-31

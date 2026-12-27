@@ -1,0 +1,44 @@
+#|6856|株式会社堀場製作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Automotive Test Systems|73360000000|7680000000|2017-12-31
+B|2017|Process and Environmental Instruments and Systems|17433000000|1094000000|2017-12-31
+B|2017|Medical-Diagnostic Instruments and Systems|25187000000|1918000000|2017-12-31
+B|2017|Semiconductor Instruments and Systems|53300000000|15642000000|2017-12-31
+B|2017|Scientific Instruments and Systems|26117000000|498000000|2017-12-31
+B|2018|Automotive Test Systems|79656000000|7702000000|2018-12-31
+B|2018|Process and Environmental Instruments and Systems|19361000000|2027000000|2018-12-31
+B|2018|Medical-Diagnostic Instruments and Systems|26012000000|1823000000|2018-12-31
+B|2018|Semiconductor Instruments and Systems|57785000000|17063000000|2018-12-31
+B|2018|Scientific Instruments and Systems|27754000000|221000000|2018-12-31
+B|2019|Automotive Test Systems|81042000000|6454000000|2019-12-31
+B|2019|Process and Environmental Instruments and Systems|19500000000|1697000000|2019-12-31
+B|2019|Medical-Diagnostic Instruments and Systems|25335000000|1302000000|2019-12-31
+B|2019|Semiconductor Instruments and Systems|47191000000|10727000000|2019-12-31
+B|2019|Scientific Instruments and Systems|27170000000|734000000|2019-12-31
+B|2020|Automotive|63913000000|2465000000|2020-12-31
+B|2020|Process and Environmental Instruments and Systems|18337000000|1639000000|2020-12-31
+B|2020|Medical-Diagnostic Instruments and Systems|21035000000|-426000000|2020-12-31
+B|2020|Semiconductor Instruments and Systems|56967000000|14052000000|2020-12-31
+B|2020|Scientific Instruments and Systems|26825000000|1963000000|2020-12-31
+B|2021|Automotive|61249000000|-13000000|2021-12-31
+B|2021|Process and Environmental Instruments and Systems|20217000000|1947000000|2021-12-31
+B|2021|Medical-Diagnostic Instruments and Systems|25882000000|148000000|2021-12-31
+B|2021|Semiconductor Instruments and Systems|87004000000|28006000000|2021-12-31
+B|2021|Scientific Instruments and Systems|29958000000|1957000000|2021-12-31
+B|2022|Automotive|67524000000|-667000000|2022-12-31
+B|2022|Process and Environmental Instruments and Systems|22541000000|2101000000|2022-12-31
+B|2022|Medical-Diagnostic Instruments and Systems|29753000000|-99000000|2022-12-31
+B|2022|Semiconductor Instruments and Systems|114075000000|42005000000|2022-12-31
+B|2022|Scientific Instruments and Systems|36239000000|2503000000|2022-12-31
+B|2023|Automotive|80406000000|1209000000|2023-12-31
+B|2023|Process and Environmental|24959000000|2412000000|2023-12-31
+B|2023|Medical-Diagnostic|32678000000|638000000|2023-12-31
+B|2023|Semiconductor|112872000000|40580000000|2023-12-31
+B|2023|Scientific|39641000000|2456000000|2023-12-31
+B|2024|Automotive|93498000000|1493000000|2024-12-31
+B|2024|Process and Environmental|28194000000|1835000000|2024-12-31
+B|2024|Medical-Diagnostics|33706000000|-150000000|2024-12-31
+B|2024|Semiconductor|120466000000|44178000000|2024-12-31
+B|2024|Scientific|41503000000|982000000|2024-12-31
+B|2025|Energy and Environment|134407000000|9417000000|2025-12-31
+B|2025|Bio and Healthcare|42173000000|-894000000|2025-12-31
+B|2025|Materials and Semiconductor|156500000000|44517000000|2025-12-31

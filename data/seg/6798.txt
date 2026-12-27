@@ -1,0 +1,36 @@
+#|6798|ＳＭＫ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|CS, Reportable segments[member]|28422000000|3203000000|2018-03-31
+B|2018|FC, Reportable segments[member]|21420000000|-1360000000|2018-03-31
+B|2018|TP, Reportable segments[member]|9582000000|-832000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|362000000|-526000000|2018-03-31
+B|2019|CS, Reportable segments[member]|21712000000|258000000|2019-03-31
+B|2019|FC, Reportable segments[member]|26007000000|-412000000|2019-03-31
+B|2019|TP, Reportable segments[member]|9173000000|-449000000|2019-03-31
+B|2019|RandD Center, Reportable segments [member]|471000000|-316000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21000000|-914000000|2019-03-31
+B|2020|CS, Reportable segments[member]|18670000000|141000000|2020-03-31
+B|2020|SCI, Reportable segment [member]|35137000000|10000000|2020-03-31
+B|2020|RandD Center, Reportable segments [member]|281000000|-279000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|73000000|-117000000|2020-03-31
+B|2021|CS, Reportable segments[member]|19840000000|1444000000|2021-03-31
+B|2021|SCI, Reportable segment [member]|28431000000|-72000000|2021-03-31
+B|2021|RandD Center, Reportable segments [member]|252000000|-277000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36000000|-24000000|2021-03-31
+B|2022|CS|19543000000|1036000000|2022-03-31
+B|2022|SCI|28387000000|-135000000|2022-03-31
+B|2022|RandD Center|309000000|-196000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4000000|0|2022-03-31
+B|2023|CS|19997000000|894000000|2023-03-31
+B|2023|SCI|34482000000|393000000|2023-03-31
+B|2023|RandD Center|339000000|-160000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23000000|1000000|2023-03-31
+B|2024|CS|20586000000|1095000000|2024-03-31
+B|2024|SCI|25536000000|-2145000000|2024-03-31
+B|2024|RandD Center, Reportable segments [member]|387000000|-184000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11000000|-9000000|2024-03-31
+B|2025|CS|22156000000|1534000000|2025-03-31
+B|2025|SCI, Reportable segment [member]|25643000000|-1308000000|2025-03-31
+B|2025|Innovation Center, Reportable segment [member]|251000000|-446000000|2025-03-31
+B|2026|CS, Reportable segments[member]|22520000000|1187000000|2026-03-31
+B|2026|SCI|25621000000|-378000000|2026-03-31
+B|2026|Innovation Center, Reportable segment [member]|62000000|-379000000|2026-03-31

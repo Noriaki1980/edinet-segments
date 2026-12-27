@@ -1,0 +1,27 @@
+#|6857|株式会社アドバンテスト|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Semiconductor and Component Test System Business|140864000000|28917000000|2018-03-31
+B|2018|Mechatronics System Business|35893000000|-2738000000|2018-03-31
+B|2018|Services, Support and Others|30466000000|4197000000|2018-03-31
+B|2019|Semiconductor and Component Test System Business|211713000000|65058000000|2019-03-31
+B|2019|Mechatronics System Business|39229000000|-712000000|2019-03-31
+B|2019|Services, Support and Others|31514000000|4242000000|2019-03-31
+B|2020|Semiconductor and Component Test System Business|197084000000|65155000000|2020-03-31
+B|2020|Mechatronics System Business|36293000000|-497000000|2020-03-31
+B|2020|Services, Support and Others|42517000000|2966000000|2020-03-31
+B|2021|Semiconductor and Component Test System Business|206031000000|61617000000|2021-03-31
+B|2021|Mechatronics System Business|40005000000|4955000000|2021-03-31
+B|2021|Services, Support and Others|66753000000|10419000000|2021-03-31
+B|2022|Semiconductor and Component Test System Business|288793000000|105655000000|2022-03-31
+B|2022|Mechatronics System Business|42305000000|6101000000|2022-03-31
+B|2022|Services, Support and Others|85803000000|17813000000|2022-03-31
+B|2023|Semiconductor and Component Test System Business|404213000000|163186000000|2023-03-31
+B|2023|Mechatronics System Business|59874000000|14964000000|2023-03-31
+B|2023|Services, Support and Others|96104000000|7629000000|2023-03-31
+B|2024|Semiconductor and Component Test System Business|331542000000|91916000000|2024-03-31
+B|2024|Mechatronics System Business|52695000000|9171000000|2024-03-31
+B|2024|Services, Support and Others|102270000000|-2828000000|2024-03-31
+B|2025|Semiconductor and Component Test System Business|598128000000|244021000000|2025-03-31
+B|2025|Mechatronics System Business|73180000000|16786000000|2025-03-31
+B|2025|Services, Support and Others|108399000000|-10914000000|2025-03-31
+B|2026|Services, Support and Others|109230000000|8758000000|2026-03-31
+B|2026|Test System Business|1019380000000|518760000000|2026-03-31

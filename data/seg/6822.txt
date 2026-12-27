@@ -1,0 +1,19 @@
+#|6822|大井電気株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Information and communication apparatus production sale business|12729472000|-337120000|2018-03-31
+B|2018|Network construction maintenance business|11101061000|375671000|2018-03-31
+B|2019|Information and communication apparatus production sale business|11242811000|-1810169000|2019-03-31
+B|2019|Network construction maintenance business|11319183000|198865000|2019-03-31
+B|2020|Information and communication apparatus production sale business|13134087000|380725000|2020-03-31
+B|2020|Network construction maintenance business|12180456000|184446000|2020-03-31
+B|2021|Information and communication apparatus production sale business|17161386000|-92880000|2021-03-31
+B|2021|Network construction maintenance business|12248984000|372191000|2021-03-31
+B|2022|Information and communication apparatus production sale business|12689042000|-1151835000|2022-03-31
+B|2022|Network construction maintenance business|12046526000|307737000|2022-03-31
+B|2023|Information and communication apparatus production sale business|11381057000|-672926000|2023-03-31
+B|2023|Network construction maintenance business|11545666000|208278000|2023-03-31
+B|2024|Information and communication apparatus production sale business|15483833000|443784000|2024-03-31
+B|2024|Network construction maintenance business|12633847000|438765000|2024-03-31
+B|2025|Information and communication apparatus production sale business|16809946000|855710000|2025-03-31
+B|2025|Network construction maintenance business|12236246000|600216000|2025-03-31
+B|2026|Information and communication apparatus production sale business|20730884000|1367876000|2026-03-31
+B|2026|Network construction maintenance business|11978699000|392483000|2026-03-31

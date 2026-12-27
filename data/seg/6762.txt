@@ -1,0 +1,31 @@
+#|6762|ＴＤＫ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Passive Components|407126000000|40080000000|2021-03-31
+B|2021|Sensor Application Products|81345000000|-24915000000|2021-03-31
+B|2021|Magnetic Application Products|199253000000|-2266000000|2021-03-31
+B|2021|Energy Application Products|740227000000|147404000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51057000000|-16056000000|2021-03-31
+B|2022|Passive Components|505198000000|77251000000|2022-03-31
+B|2022|Sensor Application Products|130769000000|3190000000|2022-03-31
+B|2022|Magnetic Application Products|248446000000|4522000000|2022-03-31
+B|2022|Energy Application Products|965345000000|123212000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52366000000|-5630000000|2022-03-31
+B|2023|Passive Components|575939000000|95519000000|2023-03-31
+B|2023|Sensor Application Products|169543000000|10726000000|2023-03-31
+B|2023|Magnetic Application Products|200573000000|-56392000000|2023-03-31
+B|2023|Energy Application Products|1173355000000|147389000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|61407000000|-434000000|2023-03-31
+B|2024|Passive Components|565649000000|53886000000|2024-03-31
+B|2024|Sensor Application Products|180511000000|6042000000|2024-03-31
+B|2024|Magnetic Application Products|184211000000|-35589000000|2024-03-31
+B|2024|Energy Application Products|1121662000000|195654000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51843000000|-1799000000|2024-03-31
+B|2025|Passive Components|559639000000|34072000000|2025-03-31
+B|2025|Sensor Application Products|189472000000|4983000000|2025-03-31
+B|2025|Magnetic Application Products|223637000000|3377000000|2025-03-31
+B|2025|Energy Application Products|1176499000000|234448000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|55559000000|-4437000000|2025-03-31
+B|2026|Passive Components|593201000000|41831000000|2026-03-31
+B|2026|Sensor Application Products|224623000000|20748000000|2026-03-31
+B|2026|Magnetic Application Products|262903000000|26951000000|2026-03-31
+B|2026|Energy Application Products|1370304000000|246682000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|53789000000|-10230000000|2026-03-31

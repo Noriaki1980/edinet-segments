@@ -1,0 +1,37 @@
+#|6770|アルプスアルパイン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electronic components|514031000000|52929000000|2018-03-31
+B|2018|Automotive Infotainment|267638000000|13735000000|2018-03-31
+B|2018|Logistics|64666000000|4932000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11981000000|1701000000|2018-03-31
+B|2019|Electronic components|468605000000|29607000000|2019-03-31
+B|2019|Automotive Infotainment|303593000000|13921000000|2019-03-31
+B|2019|Logistics|66888000000|4722000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12244000000|1430000000|2019-03-31
+B|2020|Electronic components|424709000000|16124000000|2020-03-31
+B|2020|Automotive Infotainment|306299000000|5655000000|2020-03-31
+B|2020|Logistics|66872000000|4118000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12688000000|1202000000|2020-03-31
+B|2021|Electronic components|396042000000|11408000000|2021-03-31
+B|2021|Automotive Infotainment|240616000000|-3947000000|2021-03-31
+B|2021|Logistics|69213000000|4725000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12140000000|1041000000|2021-03-31
+B|2022|Electronic components, Reportable segment [member]|476572000000|32273000000|2022-03-31
+B|2022|Automotive Infotainment, Reportable segment [member]|234314000000|-4519000000|2022-03-31
+B|2022|Logistics, Reportable segment [member]|78908000000|6021000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13060000000|1583000000|2022-03-31
+B|2023|Component Segment, Reportable segment [member]|329040000000|38322000000|2023-03-31
+B|2023|Sensor and Communication Segment, Reportable segment [member]|85525000000|-1588000000|2023-03-31
+B|2023|Module and System Segment, Reportable segment [member]|481384000000|-6619000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37162000000|3603000000|2023-03-31
+B|2024|Component Segment|305281000000|20474000000|2024-03-31
+B|2024|Sensor and Communication Segment|84086000000|-1498000000|2024-03-31
+B|2024|Module and System Segment|554389000000|-1131000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20332000000|2037000000|2024-03-31
+B|2025|Component Segment|348013000000|30397000000|2025-03-31
+B|2025|Sensor and Communication Segment|84199000000|-3360000000|2025-03-31
+B|2025|Module and System Segment|537202000000|5606000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20992000000|1516000000|2025-03-31
+B|2026|Component Segment|358365000000|30168000000|2026-03-31
+B|2026|Sensor and Communication Segment|85260000000|-3538000000|2026-03-31
+B|2026|Mobility Segment|555054000000|14162000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20778000000|1310000000|2026-03-31

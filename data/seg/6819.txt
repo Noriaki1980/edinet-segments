@@ -1,0 +1,16 @@
+#|6819|伊豆シャボテンリゾート株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Leisure, Reportable segments[member]|3085520000|613110000|2023-03-31
+B|2023|Anitouch|302005000|73824000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2740000|-42814000|2023-03-31
+B|2024|Leisure, Reportable segments[member]|3355534000|784086000|2024-03-31
+B|2024|Anitouch|642638000|106588000|2024-03-31
+B|2024|Hotel|649499000|58142000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|821000|-53137000|2024-03-31
+B|2025|Leisure, Reportable segments[member]|3530238000|848050000|2025-03-31
+B|2025|Anitouch|1259238000|324799000|2025-03-31
+B|2025|Hotel|700082000|63752000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70000|-47148000|2025-03-31
+B|2026|Leisure, Reportable segments[member]|3662160000|808301000|2026-03-31
+B|2026|Anitouch|1226561000|341308000|2026-03-31
+B|2026|Hotel|703107000|24235000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|77000|-13561000|2026-03-31

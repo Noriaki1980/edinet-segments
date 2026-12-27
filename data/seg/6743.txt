@@ -1,0 +1,28 @@
+#|6743|大同信号株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Railway signal related, Reportable segments [member]|19113636000|2197589000|2018-03-31
+B|2018|Industrial equipment related, Reportable segments [member]|1755298000|102722000|2018-03-31
+B|2018|Real estate related, Reportable segments [member]|408122000|182608000|2018-03-31
+B|2019|Railway signal related, Reportable segments [member]|22631304000|3333598000|2019-03-31
+B|2019|Industrial equipment related, Reportable segments [member]|1767405000|91313000|2019-03-31
+B|2019|Real estate related, Reportable segments [member]|410765000|199976000|2019-03-31
+B|2020|Railway signal related, Reportable segments [member]|22554767000|3029701000|2020-03-31
+B|2020|Industrial equipment related, Reportable segments [member]|1977114000|260709000|2020-03-31
+B|2020|Real estate related, Reportable segments [member]|411036000|183196000|2020-03-31
+B|2021|Railway signal related, Reportable segments [member]|20651003000|2828945000|2021-03-31
+B|2021|Industrial equipment related, Reportable segments [member]|1880481000|230093000|2021-03-31
+B|2021|Real estate related, Reportable segments [member]|412251000|237627000|2021-03-31
+B|2022|Railway signal related, Reportable segments [member]|20452495000|2574107000|2022-03-31
+B|2022|Industrial equipment related, Reportable segments [member]|1309958000|5284000|2022-03-31
+B|2022|Real estate related, Reportable segments [member]|409087000|190643000|2022-03-31
+B|2023|Railway signal related|18015504000|2140382000|2023-03-31
+B|2023|Industrial equipment related|1097091000|29002000|2023-03-31
+B|2023|Real estate related|384373000|150239000|2023-03-31
+B|2024|Railway signal related|19228238000|2537415000|2024-03-31
+B|2024|Industrial equipment related, Reportable segments [member]|1168674000|43381000|2024-03-31
+B|2024|Real estate related|372081000|131822000|2024-03-31
+B|2025|Railway signal related|20342449000|2573361000|2025-03-31
+B|2025|Industrial equipment related|1166824000|-6679000|2025-03-31
+B|2025|Real estate related|404862000|158112000|2025-03-31
+B|2026|Railway signal related|23958098000|3735026000|2026-03-31
+B|2026|Industrial equipment related|1330753000|5573000|2026-03-31
+B|2026|Real estate related|406796000|161206000|2026-03-31

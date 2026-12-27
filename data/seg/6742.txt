@@ -1,0 +1,19 @@
+#|6742|株式会社京三製作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Railway Signaling Systems and Traffic Management Systems business[member]|53998000000|6644000000|2018-03-31
+B|2018|Power Conversion Systems business[member]|19906000000|3374000000|2018-03-31
+B|2019|Railway Signaling Systems and Traffic Management Systems business[member]|53246000000|5367000000|2019-03-31
+B|2019|Power electronics business, Reportable segments [member]|16059000000|2768000000|2019-03-31
+B|2020|Railway Signaling Systems and Traffic Management Systems business[member]|58546000000|7130000000|2020-03-31
+B|2020|Power electronics business, Reportable segments [member]|14263000000|1429000000|2020-03-31
+B|2021|Railway Signaling Systems and Traffic Management Systems business[member]|47561000000|4730000000|2021-03-31
+B|2021|Power electronics business, Reportable segments [member]|14656000000|1694000000|2021-03-31
+B|2022|Railway Signaling Systems and Traffic Management Systems business[member]|56047000000|6078000000|2022-03-31
+B|2022|Power electronics business, Reportable segments [member]|16869000000|2383000000|2022-03-31
+B|2023|Railway Signaling Systems and Traffic Management Systems business[member]|56637000000|5362000000|2023-03-31
+B|2023|Power electronics business|15690000000|1852000000|2023-03-31
+B|2024|Railway Signaling Systems and Traffic Management Systems business[member]|60371000000|7415000000|2024-03-31
+B|2024|Power electronics business|10153000000|-285000000|2024-03-31
+B|2025|Railway Signaling Systems and Traffic Management Systems business[member]|71128000000|9721000000|2025-03-31
+B|2025|Power electronics business, Reportable segments [member]|14239000000|1191000000|2025-03-31
+B|2026|Railway Signaling Systems and Traffic Management Systems business|79781000000|11950000000|2026-03-31
+B|2026|Power electronics business|13341000000|-2339000000|2026-03-31

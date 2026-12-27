@@ -1,0 +1,20 @@
+#|6721|ウインテスト株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2022-12-31 · 7 FYs
+B|2018|Semiconductor testing system business|295922000|-205725000|2018-07-31
+B|2018|New energy business|130115000|-81779000|2018-07-31
+B|2019|Semiconductor testing system business|303542000|-308601000|2019-07-31
+B|2019|New energy business|123360000|-26445000|2019-07-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3053000|-15730000|2019-07-31
+B|2019|Semiconductor testing system business|570679000|-514311000|2019-12-31
+B|2019|New energy business|220060000|-16393000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3228000|-7621000|2019-12-31
+B|2020|Semiconductor testing system business|570679000|-514311000|2020-07-31
+B|2020|New energy business|220060000|-16393000|2020-07-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3228000|-7621000|2020-07-31
+B|2020|Semiconductor testing system business|719323000|44556000|2020-12-31
+B|2020|New energy business|83011000|-3634000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2711000|-4287000|2020-12-31
+B|2021|Semiconductor testing system business|240250000|-722773000|2021-12-31
+B|2021|New energy business|59394000|-4327000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7931000|-4428000|2021-12-31
+B|2022|Semiconductor testing system business|207470000|-690163000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2845000|-3338000|2022-12-31

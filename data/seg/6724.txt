@@ -1,0 +1,41 @@
+#|6724|セイコーエプソン株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Printing Solutions Segment|736239000000|94896000000|2018-03-31
+B|2018|Visual Communications Segment|198889000000|24423000000|2018-03-31
+B|2018|Wearable and Industrial Products Segment|158535000000|7154000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|187000000|-532000000|2018-03-31
+B|2018|Adjustments|8265000000|-51156000000|2018-03-31
+B|2019|Printing Solutions Segment|722958000000|94554000000|2019-03-31
+B|2019|Visual Communications Segment|203305000000|21232000000|2019-03-31
+B|2019|Wearable and Industrial Products Segment|154074000000|5508000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|187000000|-541000000|2019-03-31
+B|2019|Adjustments|9151000000|-50256000000|2019-03-31
+B|2020|Printing Solutions Segment|707816000000|75680000000|2020-03-31
+B|2020|Visual Communications Segment|183345000000|13558000000|2020-03-31
+B|2020|Wearable and Industrial Products Segment|145072000000|1839000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|186000000|-588000000|2020-03-31
+B|2020|Adjustments|7179000000|-49627000000|2020-03-31
+B|2021|Printing Solutions Segment|707563000000|108587000000|2021-03-31
+B|2021|Visual Communications Segment|141468000000|1348000000|2021-03-31
+B|2021|Wearable and Industrial Products Segment|140595000000|3218000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|190000000|-619000000|2021-03-31
+B|2021|Adjustments|6123000000|-50893000000|2021-03-31
+B|2022|Printing Solutions Segment|779920000000|106471000000|2022-03-31
+B|2022|Visual Communications Segment|159034000000|15354000000|2022-03-31
+B|2022|Manufacturing-related and Wearables|182586000000|23026000000|2022-03-31
+B|2022|Adjustments|7373000000|-55214000000|2022-03-31
+B|2023|Printing Solutions Segment|902345000000|89314000000|2023-03-31
+B|2023|Visual Communications Segment|216868000000|34878000000|2023-03-31
+B|2023|Manufacturing-related and Wearables|205415000000|28302000000|2023-03-31
+B|2023|Adjustments|5701000000|-57389000000|2023-03-31
+B|2024|Printing Solutions Segment|918630000000|96109000000|2024-03-31
+B|2024|Visual Communications Segment|217462000000|31592000000|2024-03-31
+B|2024|Manufacturing-related and Wearables|170803000000|-1579000000|2024-03-31
+B|2024|Adjustments|7102000000|-61400000000|2024-03-31
+B|2025|Printing Solutions Segment|980078000000|124847000000|2025-03-31
+B|2025|Visual Communications Segment|203782000000|29021000000|2025-03-31
+B|2025|Manufacturing-related and Wearables|172210000000|-3221000000|2025-03-31
+B|2025|Adjustments|6873000000|-61057000000|2025-03-31
+B|2026|Printing Solutions Segment|1029483000000|120572000000|2026-03-31
+B|2026|Visual Communications Segment|181388000000|12253000000|2026-03-31
+B|2026|Manufacturing-related and Wearables|196868000000|10797000000|2026-03-31
+B|2026|Adjustments|5511000000|-59833000000|2026-03-31

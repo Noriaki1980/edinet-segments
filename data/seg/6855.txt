@@ -1,0 +1,19 @@
+#|6855|日本電子材料株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Semiconductor testing device related, Reportable segments [member]|14147000000|1321000000|2018-03-31
+B|2018|Other, Reportable segments [member]|258000000|14000000|2018-03-31
+B|2019|Semiconductor testing device related, Reportable segments [member]|14160000000|1878000000|2019-03-31
+B|2019|Other, Reportable segments [member]|255000000|13000000|2019-03-31
+B|2020|Semiconductor testing device related, Reportable segments [member]|15461000000|1904000000|2020-03-31
+B|2020|Other, Reportable segments [member]|208000000|8000000|2020-03-31
+B|2021|Semiconductor testing device related, Reportable segments [member]|18332000000|3673000000|2021-03-31
+B|2021|Other, Reportable segments [member]|188000000|6000000|2021-03-31
+B|2022|Semiconductor testing device related|23371000000|5987000000|2022-03-31
+B|2022|Other|228000000|9000000|2022-03-31
+B|2023|Semiconductor testing device related|20526000000|4287000000|2023-03-31
+B|2023|Electron tube parts related|255000000|12000000|2023-03-31
+B|2024|Semiconductor testing device related|17233000000|1952000000|2024-03-31
+B|2024|Electron tube parts related|227000000|13000000|2024-03-31
+B|2025|Semiconductor testing device related|23603000000|6033000000|2025-03-31
+B|2025|Electron tube parts related|226000000|10000000|2025-03-31
+B|2026|Semiconductor testing device related|29142000000|9139000000|2026-03-31
+B|2026|Electron tube parts related|223000000|8000000|2026-03-31

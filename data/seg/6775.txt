@@ -1,0 +1,28 @@
+#|6775|株式会社ＴＢグループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|LED Display Products and Digital Signage|1482459000|-95387000|2018-03-31
+B|2018|Store Automation|1936588000|-57948000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9834000|1353000|2018-03-31
+B|2019|LED Display Products and Digital Signage|1479175000|-35337000|2019-03-31
+B|2019|Store Automation|1417852000|-207524000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10243000|293000|2019-03-31
+B|2020|LED Display Products and Digital Signage|1384078000|-8220000|2020-03-31
+B|2020|Store Automation|1676652000|-150599000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10066000|504000|2020-03-31
+B|2021|LED Display Products and Digital Signage|1396098000|-124789000|2021-03-31
+B|2021|Store Automation|1050317000|-337645000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10117000|607000|2021-03-31
+B|2022|LED Display Products and Digital Signage|1497506000|-46571000|2022-03-31
+B|2022|Store Automation|914569000|-233999000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9818000|162000|2022-03-31
+B|2023|LED Display Products and Digital Signage|1428991000|-61059000|2023-03-31
+B|2023|Store Automation|908548000|-200972000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9648000|197000|2023-03-31
+B|2024|LED Display Products and Digital Signage|1251700000|-47030000|2024-03-31
+B|2024|Store Automation|1043944000|-175158000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9138000|-775000|2024-03-31
+B|2025|LED Display Products and Digital Signage|1393209000|3168000|2025-03-31
+B|2025|Store Automation|927515000|-198704000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9138000|-842000|2025-03-31
+B|2026|LED Display Products and Digital Signage|1554677000|62994000|2026-03-31
+B|2026|Store Automation|896963000|-145195000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9052000|-798000|2026-03-31

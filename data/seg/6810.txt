@@ -1,0 +1,33 @@
+#|6810|マクセル株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Energy, Reportable segments [member]|44970000000|5559000000|2018-03-31
+B|2018|Industrial Materials, Reportable segments [member]|49940000000|2889000000|2018-03-31
+B|2018|Electric appliance, consumer, Reportable segments [member]|53288000000|400000000|2018-03-31
+B|2019|Energy, Reportable segments [member]|38265000000|2299000000|2019-03-31
+B|2019|Industrial Materials, Reportable segments [member]|52398000000|2652000000|2019-03-31
+B|2019|Electric appliance, consumer, Reportable segments [member]|59921000000|473000000|2019-03-31
+B|2020|Energy, Reportable segments [member]|38203000000|2498000000|2020-03-31
+B|2020|Industrial Materials, Reportable segments [member]|54413000000|887000000|2020-03-31
+B|2020|Electric appliance, consumer, Reportable segments [member]|52425000000|-3522000000|2020-03-31
+B|2021|Energy, Reportable segments [member]|37811000000|3309000000|2021-03-31
+B|2021|Industrial Materials, Reportable segments [member]|50843000000|1432000000|2021-03-31
+B|2021|Electric appliance, consumer, Reportable segments [member]|50401000000|-935000000|2021-03-31
+B|2022|Energy, Reportable segments [member]|38631000000|4050000000|2022-03-31
+B|2022|Functional Materials, Reportable segment [member]|28018000000|1861000000|2022-03-31
+B|2022|Optics and Systems, Reportable segment [member]|39540000000|3338000000|2022-03-31
+B|2022|Life Solutions, Reportable segment [member]|32026000000|83000000|2022-03-31
+B|2023|Energy, Reportable segments [member]|36774000000|2359000000|2023-03-31
+B|2023|Functional Materials, Reportable segment [member]|29286000000|863000000|2023-03-31
+B|2023|Optics and Systems, Reportable segment [member]|37476000000|3889000000|2023-03-31
+B|2023|Life Solutions, Reportable segment [member]|29240000000|-1473000000|2023-03-31
+B|2024|Energy|34971000000|504000000|2024-03-31
+B|2024|Functional Materials|30144000000|1350000000|2024-03-31
+B|2024|Optics and Systems|41369000000|5606000000|2024-03-31
+B|2024|Life Solutions, Reportable segment [member]|22655000000|623000000|2024-03-31
+B|2025|Energy|36630000000|1911000000|2025-03-31
+B|2025|Functional Materials|31790000000|1166000000|2025-03-31
+B|2025|Optics and Systems|35932000000|4419000000|2025-03-31
+B|2025|Life Solutions|25454000000|1822000000|2025-03-31
+B|2026|Energy|42458000000|2065000000|2026-03-31
+B|2026|Functional Materials|32614000000|1467000000|2026-03-31
+B|2026|Optics and Systems|36413000000|3540000000|2026-03-31
+B|2026|Value co-creation businesses|17944000000|819000000|2026-03-31

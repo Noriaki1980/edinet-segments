@@ -1,0 +1,19 @@
+#|6848|東亜ディーケーケー株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Measurement system business, Reportable segments [member]|15341000000|2331000000|2018-03-31
+B|2018|Real estate rent business, Reportable segments [member]|263000000|168000000|2018-03-31
+B|2019|Measurement system business, Reportable segments [member]|17289000000|2624000000|2019-03-31
+B|2019|Real estate rent business, Reportable segments [member]|258000000|160000000|2019-03-31
+B|2020|Measurement system business, Reportable segments [member]|16085000000|2457000000|2020-03-31
+B|2020|Real estate rent business, Reportable segments [member]|264000000|169000000|2020-03-31
+B|2021|Measurement system business, Reportable segments [member]|15730000000|2441000000|2021-03-31
+B|2021|Real estate rent business, Reportable segments [member]|258000000|164000000|2021-03-31
+B|2022|Measurement system business|16166000000|2567000000|2022-03-31
+B|2022|Real estate rent business, Reportable segments [member]|257000000|163000000|2022-03-31
+B|2023|Measurement system business|16297000000|2455000000|2023-03-31
+B|2023|Real estate rent business|243000000|140000000|2023-03-31
+B|2024|Measurement system business|17201000000|2678000000|2024-03-31
+B|2024|Real estate rent business, Reportable segments [member]|243000000|141000000|2024-03-31
+B|2025|Measurement system business|17816000000|2313000000|2025-03-31
+B|2025|Real estate rent business|242000000|136000000|2025-03-31
+B|2026|Measurement system business|17567000000|1418000000|2026-03-31
+B|2026|Real estate rent business, Reportable segments [member]|242000000|140000000|2026-03-31

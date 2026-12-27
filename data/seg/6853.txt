@@ -1,0 +1,19 @@
+#|6853|株式会社共和電業|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Measurement hardware, Reportable segments[member]|14210205000|5231305000|2017-12-31
+B|2017|Consulting, Reportable segments[member]|1140560000|393649000|2017-12-31
+B|2018|Measurement hardware, Reportable segments [member]|14768098000|5518413000|2018-12-31
+B|2018|Consulting, Reportable segments [member]|1222881000|454733000|2018-12-31
+B|2019|Measurement hardware, Reportable segments [member]|14261756000|5300079000|2019-12-31
+B|2019|Consulting, Reportable segments [member]|1316438000|467826000|2019-12-31
+B|2020|Measurement hardware, Reportable segments [member]|12738833000|4433676000|2020-12-31
+B|2020|Consulting, Reportable segments [member]|1107465000|388362000|2020-12-31
+B|2021|Measurement hardware, Reportable segments [member]|13353279000|4568106000|2021-12-31
+B|2021|Consulting|1150137000|454492000|2021-12-31
+B|2022|Measurement hardware|12646437000|4577088000|2022-12-31
+B|2022|Consulting|1176856000|446900000|2022-12-31
+B|2023|Measurement hardware|13627818000|5134502000|2023-12-31
+B|2023|Consulting|1273312000|538784000|2023-12-31
+B|2024|Measurement hardware|13928773000|5370098000|2024-12-31
+B|2024|Consulting|1421382000|644197000|2024-12-31
+B|2025|Measurement hardware, Reportable segments [member]|14937993000|5583086000|2025-12-31
+B|2025|Consulting|1334352000|638855000|2025-12-31

@@ -1,0 +1,37 @@
+#|6845|アズビル株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Building Automation Business|119939000000|12583000000|2018-03-31
+B|2018|Advanced Automation Business|96563000000|9931000000|2018-03-31
+B|2018|Life Automation Business|43822000000|1501000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|58000000|9000000|2018-03-31
+B|2019|Building Automation Business|119163000000|12421000000|2019-03-31
+B|2019|Advanced Automation Business|98350000000|12211000000|2019-03-31
+B|2019|Life Automation Business|44484000000|2060000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|55000000|2000000|2019-03-31
+B|2020|Building Automation Business|123496000000|14890000000|2020-03-31
+B|2020|Advanced Automation Business|92159000000|10486000000|2020-03-31
+B|2020|Life Automation Business|43701000000|1866000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54000000|6000000|2020-03-31
+B|2021|Building Automation Business|117198000000|14023000000|2021-03-31
+B|2021|Advanced Automation Business|86907000000|10251000000|2021-03-31
+B|2021|Life Automation Business|42661000000|1434000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|53000000|6000000|2021-03-31
+B|2022|Building Automation Business|119383000000|13862000000|2022-03-31
+B|2022|Advanced Automation Business|93214000000|13236000000|2022-03-31
+B|2022|Life Automation Business|43900000000|1151000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|53000000|6000000|2022-03-31
+B|2023|Building Automation Business|128122000000|16074000000|2023-03-31
+B|2023|Advanced Automation Business|102624000000|14579000000|2023-03-31
+B|2023|Life Automation Business|47605000000|588000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|53000000|-1000000|2023-03-31
+B|2024|Building Automation Business|134213000000|19373000000|2024-03-31
+B|2024|Advanced Automation Business|105568000000|16118000000|2024-03-31
+B|2024|Life Automation Business|51103000000|1375000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52000000|-20000000|2024-03-31
+B|2025|Building Automation Business|148355000000|24363000000|2025-03-31
+B|2025|Advanced Automation Business|105702000000|15997000000|2025-03-31
+B|2025|Life Automation Business|46268000000|1171000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52000000|-37000000|2025-03-31
+B|2026|Building Automation Business|155994000000|28901000000|2026-03-31
+B|2026|Advanced Automation Business|109830000000|17800000000|2026-03-31
+B|2026|Life Automation Business|33055000000|630000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49000000|11000000|2026-03-31

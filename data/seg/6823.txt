@@ -1,0 +1,26 @@
+#|6823|リオン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Medical equipment, Reportable segments [member]|11537259000|915941000|2018-03-31
+B|2018|Environmental equipment, Reportable segments [member]|8813083000|1656519000|2018-03-31
+B|2019|Medical equipment, Reportable segments [member]|11641097000|811273000|2019-03-31
+B|2019|Environmental equipment, Reportable segments [member]|9648421000|1891840000|2019-03-31
+B|2020|Medical equipment, Reportable segments [member]|12232898000|977647000|2020-03-31
+B|2020|Environmental equipment, Reportable segments [member]|4673870000|538671000|2020-03-31
+B|2020|Particle Counters, Reportable segment [member]|4558427000|968950000|2020-03-31
+B|2021|Medical equipment, Reportable segments [member]|11081416000|409653000|2021-03-31
+B|2021|Environmental equipment, Reportable segments [member]|4212138000|476216000|2021-03-31
+B|2021|Particle Counters, Reportable segment [member]|5172604000|1334825000|2021-03-31
+B|2022|Medical equipment, Reportable segments [member]|11707391000|805579000|2022-03-31
+B|2022|Environmental equipment, Reportable segments [member]|4662960000|573874000|2022-03-31
+B|2022|Particle Counters, Reportable segment [member]|6265346000|1725543000|2022-03-31
+B|2023|Medical equipment, Reportable segments [member]|12175005000|1005984000|2023-03-31
+B|2023|Environmental equipment, Reportable segments [member]|5073973000|299757000|2023-03-31
+B|2023|Particle Counters, Reportable segment [member]|6619108000|1538543000|2023-03-31
+B|2024|Particle Counters|7559754000|2062589000|2024-03-31
+B|2024|Medical equipment|12749822000|1308067000|2024-03-31
+B|2024|Environmental equipment|5417419000|104233000|2024-03-31
+B|2025|Particle Counters|9546778000|2779335000|2025-03-31
+B|2025|Medical equipment, Reportable segments [member]|12530616000|1090948000|2025-03-31
+B|2025|Environmental equipment|5800484000|163705000|2025-03-31
+B|2026|Particle Counters|9711333000|2391568000|2026-03-31
+B|2026|Medical equipment|12757614000|1236703000|2026-03-31
+B|2026|Environmental equipment|6033008000|733693000|2026-03-31

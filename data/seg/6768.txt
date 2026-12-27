@@ -1,0 +1,31 @@
+#|6768|株式会社タムラ製作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electronic Components|55874000000|2197000000|2018-03-31
+B|2018|Electronic Chemicals / FA Systems|25378000000|3244000000|2018-03-31
+B|2018|Information Equipment|4224000000|490000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|79000000|79000000|2018-03-31
+B|2019|Electronic Components|54794000000|961000000|2019-03-31
+B|2019|Electronic Chemicals / FA Systems|28084000000|3571000000|2019-03-31
+B|2019|Information Equipment|4123000000|481000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5000000|18000000|2019-03-31
+B|2020|Electronic Components|50871000000|275000000|2020-03-31
+B|2020|Electronic Chemicals / FA Systems|25342000000|2553000000|2020-03-31
+B|2020|Information Equipment|3440000000|76000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|-11000000|2020-03-31
+B|2021|Electronic Components|47749000000|165000000|2021-03-31
+B|2021|Electronic Chemicals / FA Systems|22715000000|2148000000|2021-03-31
+B|2021|Information Equipment|3441000000|279000000|2021-03-31
+B|2022|Electronic Components|59255000000|562000000|2022-03-31
+B|2022|Electronic Chemicals / FA Systems|27061000000|2098000000|2022-03-31
+B|2022|Information Equipment|2011000000|-638000000|2022-03-31
+B|2023|Electronic Components|72962000000|2642000000|2023-03-31
+B|2023|Electronic Chemicals / FA Systems|32637000000|2626000000|2023-03-31
+B|2023|Information Equipment|2393000000|-6000000|2023-03-31
+B|2024|Electronic Components|72532000000|2959000000|2024-03-31
+B|2024|Electronic Chemicals / FA Systems|31086000000|2463000000|2024-03-31
+B|2024|Information Equipment|3004000000|474000000|2024-03-31
+B|2025|Electronic Components|76771000000|3271000000|2025-03-31
+B|2025|Electronic Chemicals / FA Systems|34422000000|3065000000|2025-03-31
+B|2025|Information Equipment|2856000000|-181000000|2025-03-31
+B|2026|Electronic Components|81547000000|3304000000|2026-03-31
+B|2026|Electronic Chemicals / FA Systems|39876000000|3334000000|2026-03-31
+B|2026|Information Equipment|2135000000|-566000000|2026-03-31

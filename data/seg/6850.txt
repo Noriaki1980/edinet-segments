@@ -1,0 +1,37 @@
+#|6850|株式会社チノー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Instruments|7275258000|1160277000|2018-03-31
+B|2018|Instrumentation Systems|8168684000|847995000|2018-03-31
+B|2018|Sensors|4508205000|765982000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|792874000|136161000|2018-03-31
+B|2019|Instruments|8381233000|1550591000|2019-03-31
+B|2019|Instrumentation Systems|8039676000|724067000|2019-03-31
+B|2019|Sensors|4718374000|888299000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|860335000|208849000|2019-03-31
+B|2020|Instruments|7677052000|1153567000|2020-03-31
+B|2020|Instrumentation Systems|7674900000|648920000|2020-03-31
+B|2020|Sensors|4352215000|652812000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|877890000|209439000|2020-03-31
+B|2021|Instruments|6923407000|888274000|2021-03-31
+B|2021|Instrumentation Systems|6752356000|592296000|2021-03-31
+B|2021|Sensors|6560683000|1138519000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|844378000|152625000|2021-03-31
+B|2022|Instruments|7965000000|1168000000|2022-03-31
+B|2022|Instrumentation Systems|6302000000|481000000|2022-03-31
+B|2022|Sensors|6804000000|1304000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|836000000|194000000|2022-03-31
+B|2023|Instruments|8617000000|1226000000|2023-03-31
+B|2023|Instrumentation Systems|7131000000|1015000000|2023-03-31
+B|2023|Sensors|7124000000|1304000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|919000000|232000000|2023-03-31
+B|2024|Instruments|9169000000|1173000000|2024-03-31
+B|2024|Instrumentation Systems|9699000000|1268000000|2024-03-31
+B|2024|Sensors|7549000000|1398000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1006000000|302000000|2024-03-31
+B|2025|Instruments|9744000000|1511000000|2025-03-31
+B|2025|Instrumentation Systems|9958000000|1551000000|2025-03-31
+B|2025|Sensors|8597000000|1706000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1029000000|251000000|2025-03-31
+B|2026|Instruments|9608000000|1479000000|2026-03-31
+B|2026|Instrumentation Systems|11695000000|1663000000|2026-03-31
+B|2026|Sensors|9188000000|2098000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1155000000|317000000|2026-03-31

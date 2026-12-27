@@ -1,0 +1,34 @@
+#|6844|新電元工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Devices business|34275000000|4315000000|2018-03-31
+B|2018|Car electronics business|49090000000|7716000000|2018-03-31
+B|2018|Next generation energy business|7595000000|-1944000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1214000000|66000000|2018-03-31
+B|2019|Devices business|34016000000|2576000000|2019-03-31
+B|2019|Car electronics business|51836000000|10006000000|2019-03-31
+B|2019|Next generation energy business|7733000000|-2525000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1116000000|45000000|2019-03-31
+B|2020|Devices business|30989000000|-241000000|2020-03-31
+B|2020|Car electronics business|51637000000|6022000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10338000000|-121000000|2020-03-31
+B|2021|Devices business|29213000000|85000000|2021-03-31
+B|2021|Car electronics business|41630000000|2195000000|2021-03-31
+B|2021|Energy system business|8763000000|603000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|829000000|23000000|2021-03-31
+B|2022|Devices business|36381000000|5038000000|2022-03-31
+B|2022|Car electronics business|47072000000|3709000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8714000000|696000000|2022-03-31
+B|2023|Devices business|37232000000|2944000000|2023-03-31
+B|2023|Car electronics business|56984000000|5281000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6790000000|-72000000|2023-03-31
+B|2024|Devices business|32242000000|-1193000000|2024-03-31
+B|2024|Car electronics business|63281000000|7020000000|2024-03-31
+B|2024|Energy systems business|6600000000|-115000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|136000000|44000000|2024-03-31
+B|2025|Devices business|31098000000|-2247000000|2025-03-31
+B|2025|Car electronics business|65541000000|5666000000|2025-03-31
+B|2025|Energy systems business|9037000000|1324000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|153000000|42000000|2025-03-31
+B|2026|Power device business|33490000000|2533000000|2026-03-31
+B|2026|Power unit business|72806000000|3847000000|2026-03-31
+B|2026|Power systems business|7410000000|1209000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|129000000|-14000000|2026-03-31

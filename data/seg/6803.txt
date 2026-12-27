@@ -1,0 +1,28 @@
+#|6803|ティアック株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Audio Product Division|10227000000|906000000|2018-03-31
+B|2018|Information product Division|5455000000|824000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1334000000|25000000|2018-03-31
+B|2019|Audio Product Division|10384000000|1099000000|2019-03-31
+B|2019|Information product Division|4411000000|296000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|886000000|39000000|2019-03-31
+B|2020|Audio Product Division|9370000000|868000000|2020-03-31
+B|2020|Information product Division|4754000000|455000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|621000000|47000000|2020-03-31
+B|2021|Audio Product Division|10067000000|1226000000|2021-03-31
+B|2021|Information product Division|3977000000|123000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|544000000|22000000|2021-03-31
+B|2022|Audio Product Division|10985000000|1283000000|2022-03-31
+B|2022|Information product Division|4317000000|254000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|703000000|86000000|2022-03-31
+B|2023|Audio Product Division|10023000000|846000000|2023-03-31
+B|2023|Information product Division|4329000000|352000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1347000000|255000000|2023-03-31
+B|2024|Audio Product Division|10930000000|1247000000|2024-03-31
+B|2024|Information product Division|3933000000|133000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|809000000|47000000|2024-03-31
+B|2025|Audio Product Division|11044000000|1219000000|2025-03-31
+B|2025|Information product Division|3989000000|209000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|635000000|21000000|2025-03-31
+B|2026|Audio Product Division|11069000000|1484000000|2026-03-31
+B|2026|Information product Division|4013000000|-3000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|861000000|21000000|2026-03-31

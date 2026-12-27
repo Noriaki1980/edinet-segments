@@ -1,0 +1,37 @@
+#|6744|能美防災株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Fire alarm system, Reportable segments [member]|37641000000|6640000000|2018-03-31
+B|2018|Fire extinguishing system, Reportable segments [member]|37328000000|7647000000|2018-03-31
+B|2018|Maintenance and inspection, Reportable segments [member]|24889000000|4987000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5172000000|185000000|2018-03-31
+B|2019|Fire alarm system, Reportable segments [member]|38297000000|6911000000|2019-03-31
+B|2019|Fire extinguishing system, Reportable segments [member]|37040000000|5349000000|2019-03-31
+B|2019|Maintenance and inspection, Reportable segments [member]|25830000000|5488000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5605000000|319000000|2019-03-31
+B|2020|Fire alarm system, Reportable segments [member]|41015000000|7672000000|2020-03-31
+B|2020|Fire extinguishing system, Reportable segments [member]|42725000000|7984000000|2020-03-31
+B|2020|Maintenance and inspection, Reportable segments [member]|27482000000|6162000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6070000000|490000000|2020-03-31
+B|2021|Fire alarm system, Reportable segments [member]|37952000000|5979000000|2021-03-31
+B|2021|Fire extinguishing system, Reportable segments [member]|38415000000|6568000000|2021-03-31
+B|2021|Maintenance and inspection, Reportable segments [member]|26687000000|5392000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4842000000|253000000|2021-03-31
+B|2022|Fire alarm system|42036000000|8617000000|2022-03-31
+B|2022|Fire extinguishing system, Reportable segments [member]|39647000000|7197000000|2022-03-31
+B|2022|Maintenance and inspection|26299000000|4854000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4929000000|46000000|2022-03-31
+B|2023|Fire alarm system|39663000000|6509000000|2023-03-31
+B|2023|Fire extinguishing system, Reportable segments [member]|32381000000|4231000000|2023-03-31
+B|2023|Maintenance and inspection|28517000000|5807000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4975000000|283000000|2023-03-31
+B|2024|Fire alarm system|43005000000|7674000000|2024-03-31
+B|2024|Fire extinguishing system|38245000000|5020000000|2024-03-31
+B|2024|Maintenance and inspection|32143000000|7259000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5113000000|251000000|2024-03-31
+B|2025|Fire alarm system|47971000000|8528000000|2025-03-31
+B|2025|Fire extinguishing system|45119000000|8352000000|2025-03-31
+B|2025|Maintenance and inspection|34644000000|8042000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5961000000|386000000|2025-03-31
+B|2026|Fire alarm system|51017000000|9958000000|2026-03-31
+B|2026|Fire extinguishing system|46873000000|10842000000|2026-03-31
+B|2026|Maintenance and inspection|36734000000|7979000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5032000000|473000000|2026-03-31

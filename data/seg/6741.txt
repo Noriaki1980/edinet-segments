@@ -1,0 +1,19 @@
+#|6741|日本信号株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Traffic and transportation infrastructure division, Reportable segments[member]|43774000000|1190000000|2018-03-31
+B|2018|ICT solutions division, Reportable segments[member]|39996000000|3892000000|2018-03-31
+B|2019|Traffic and transportation infrastructure division, Reportable segments[member]|52176000000|6369000000|2019-03-31
+B|2019|ICT solutions division, Reportable segments[member]|47680000000|3900000000|2019-03-31
+B|2020|Traffic and transportation infrastructure division, Reportable segments[member]|55966000000|6243000000|2020-03-31
+B|2020|ICT solutions division, Reportable segments[member]|55709000000|6209000000|2020-03-31
+B|2021|Traffic and transportation infrastructure division, Reportable segments[member]|51189000000|7114000000|2021-03-31
+B|2021|ICT solutions division, Reportable segments[member]|41565000000|1650000000|2021-03-31
+B|2022|Traffic and transportation infrastructure division, Reportable segments[member]|48831000000|5267000000|2022-03-31
+B|2022|ICT solutions division, Reportable segments[member]|36216000000|3300000000|2022-03-31
+B|2023|Traffic and transportation infrastructure division|47037000000|5119000000|2023-03-31
+B|2023|ICT solutions division|38418000000|3320000000|2023-03-31
+B|2024|Traffic and transportation infrastructure division|53936000000|6212000000|2024-03-31
+B|2024|ICT solutions division|44600000000|3991000000|2024-03-31
+B|2025|Traffic and transportation infrastructure division|56570000000|4547000000|2025-03-31
+B|2025|ICT solutions division, Reportable segments[member]|50288000000|8950000000|2025-03-31
+B|2026|Traffic and transportation infrastructure division|59171000000|5185000000|2026-03-31
+B|2026|ICT solutions division|54900000000|10562000000|2026-03-31

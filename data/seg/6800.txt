@@ -1,0 +1,34 @@
+#|6800|株式会社ヨコオ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|On-board communication equipment, Reportable segments[member]|36256693000|86319000|2018-03-31
+B|2018|Circuit check connector, Reportable segments [member]|9503964000|1791355000|2018-03-31
+B|2018|Wireless communication equipment, Reportable segments [member]|6158536000|1240055000|2018-03-31
+B|2019|On-board communication equipment, Reportable segments[member]|38183980000|482634000|2019-03-31
+B|2019|Circuit check connector, Reportable segments [member]|9138933000|930128000|2019-03-31
+B|2019|Wireless communication equipment, Reportable segments [member]|7429810000|1615589000|2019-03-31
+B|2020|On-board communication equipment, Reportable segments[member]|39264000000|30000000|2020-03-31
+B|2020|Circuit check connector, Reportable segments [member]|12832000000|3132000000|2020-03-31
+B|2020|Wireless communication equipment, Reportable segments [member]|8498000000|1755000000|2020-03-31
+B|2021|On-board communication equipment, Reportable segments[member]|37292000000|433000000|2021-03-31
+B|2021|Circuit check connector, Reportable segments [member]|13242000000|2682000000|2021-03-31
+B|2021|Wireless communication equipment, Reportable segments [member]|9441000000|2062000000|2021-03-31
+B|2022|On-board communication equipment, Reportable segments[member]|40081000000|-1443000000|2022-03-31
+B|2022|Circuit check connector, Reportable segments [member]|17625000000|4871000000|2022-03-31
+B|2022|Wireless communication equipment, Reportable segments [member]|9141000000|1256000000|2022-03-31
+B|2023|On-board communication equipment, Reportable segments[member]|46520000000|-2094000000|2023-03-31
+B|2023|Circuit check connector, Reportable segments [member]|22374000000|6169000000|2023-03-31
+B|2023|Wireless communication equipment, Reportable segments [member]|9067000000|664000000|2023-03-31
+B|2024|VCCS|55583000000|3100000000|2024-03-31
+B|2024|FCMD|8373000000|117000000|2024-03-31
+B|2024|Incubation Center|345000000|-811000000|2024-03-31
+B|2024|CTC|12585000000|-794000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7000000|0|2024-03-31
+B|2025|VCCS|55961000000|2838000000|2025-03-31
+B|2025|FCMD|11032000000|789000000|2025-03-31
+B|2025|Incubation Center|271000000|-886000000|2025-03-31
+B|2025|CTC|15614000000|1479000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4000000|0|2025-03-31
+B|2026|VCCS|56096000000|2198000000|2026-03-31
+B|2026|CTC|19610000000|2931000000|2026-03-31
+B|2026|FCMD|11458000000|551000000|2026-03-31
+B|2026|Incubation Center, Reportable segment [member]|2920000000|-690000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4000000|0|2026-03-31

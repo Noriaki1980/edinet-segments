@@ -1,0 +1,37 @@
+#|6807|日本航空電子工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Connector, Reportable segments[member]|231591000000|23275000000|2018-03-31
+B|2018|User interface solutions, Reportable segments [member]|8592000000|809000000|2018-03-31
+B|2018|Aerospace, Reportable segments [member]|12908000000|728000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|853000000|312000000|2018-03-31
+B|2019|Connector, Reportable segments[member]|197932000000|19302000000|2019-03-31
+B|2019|User interface solutions, Reportable segments [member]|8131000000|439000000|2019-03-31
+B|2019|Aerospace, Reportable segments [member]|15234000000|1832000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|842000000|180000000|2019-03-31
+B|2020|Connector, Reportable segments[member]|183592000000|17386000000|2020-03-31
+B|2020|User interface solutions, Reportable segments [member]|8964000000|-436000000|2020-03-31
+B|2020|Aerospace, Reportable segments [member]|14853000000|1410000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|695000000|211000000|2020-03-31
+B|2021|Connector, Reportable segments[member]|185718000000|12164000000|2021-03-31
+B|2021|User interface solutions, Reportable segments [member]|10060000000|151000000|2021-03-31
+B|2021|Aerospace, Reportable segments [member]|13291000000|290000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|641000000|253000000|2021-03-31
+B|2022|Connector, Reportable segments[member]|198261000000|20392000000|2022-03-31
+B|2022|User interface solutions, Reportable segments [member]|10755000000|409000000|2022-03-31
+B|2022|Aerospace, Reportable segments [member]|15251000000|1628000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|810000000|263000000|2022-03-31
+B|2023|Connector|204180000000|17555000000|2023-03-31
+B|2023|User interface solutions, Reportable segments [member]|11691000000|536000000|2023-03-31
+B|2023|Aerospace|19114000000|4062000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|878000000|250000000|2023-03-31
+B|2024|Connector|194803000000|15353000000|2024-03-31
+B|2024|User interface solutions, Reportable segments [member]|10126000000|425000000|2024-03-31
+B|2024|Aerospace|20130000000|3632000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|719000000|117000000|2024-03-31
+B|2025|Connector|192825000000|17654000000|2025-03-31
+B|2025|User interface solutions, Reportable segments [member]|8993000000|320000000|2025-03-31
+B|2025|Aerospace|19315000000|2553000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|509000000|93000000|2025-03-31
+B|2026|Connector|199205000000|11867000000|2026-03-31
+B|2026|User interface solutions, Reportable segments [member]|7691000000|143000000|2026-03-31
+B|2026|Aerospace|20474000000|2189000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|501000000|113000000|2026-03-31

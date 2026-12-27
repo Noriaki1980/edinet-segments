@@ -1,0 +1,37 @@
+#|6835|アライドテレシスホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Japan, Reportable segments [member]|15793763000|-45348000|2017-12-31
+B|2017|America, Reportable segments [member]|6392555000|768325000|2017-12-31
+B|2017|EMEA, Reportable segments [member]|4436603000|-552161000|2017-12-31
+B|2017|Asia Oceania, Reportable segments [member]|2583378000|704307000|2017-12-31
+B|2018|Japan, Reportable segments [member]|16160682000|-774034000|2018-12-31
+B|2018|America, Reportable segments [member]|5403155000|629613000|2018-12-31
+B|2018|EMEA, Reportable segments [member]|4718577000|-239745000|2018-12-31
+B|2018|Asia Oceania, Reportable segments [member]|2356113000|698586000|2018-12-31
+B|2019|Japan, Reportable segments [member]|17821997000|-548885000|2019-12-31
+B|2019|Asia Oceania, Reportable segments [member]|2032884000|408547000|2019-12-31
+B|2019|EMEA, Reportable segments [member]|4324609000|-134543000|2019-12-31
+B|2019|America, Reportable segments [member]|4942219000|328312000|2019-12-31
+B|2020|Japan, Reportable segments [member]|20647101000|254590000|2020-12-31
+B|2020|Asia Oceania, Reportable segments [member]|1479484000|216565000|2020-12-31
+B|2020|EMEA, Reportable segments [member]|3303643000|-338539000|2020-12-31
+B|2020|America, Reportable segments [member]|3950862000|288465000|2020-12-31
+B|2021|Japan, Reportable segments [member]|22084313000|118073000|2021-12-31
+B|2021|Asia Oceania, Reportable segments [member]|1997437000|436721000|2021-12-31
+B|2021|EMEA, Reportable segments [member]|4487972000|60522000|2021-12-31
+B|2021|America, Reportable segments [member]|4695701000|627423000|2021-12-31
+B|2022|Japan, Reportable segments [member]|25430958000|286709000|2022-12-31
+B|2022|Asia Oceania, Reportable segments [member]|2775928000|425270000|2022-12-31
+B|2022|EMEA, Reportable segments [member]|5796703000|153867000|2022-12-31
+B|2022|America, Reportable segments [member]|7493974000|938348000|2022-12-31
+B|2023|Japan|27997872000|723154000|2023-12-31
+B|2023|Asia Oceania, Reportable segments [member]|3280997000|164944000|2023-12-31
+B|2023|EMEA|5687765000|270043000|2023-12-31
+B|2023|America|7419086000|1086667000|2023-12-31
+B|2024|Japan, Reportable segments [member]|30162342000|1696150000|2024-12-31
+B|2024|Asia Oceania, Reportable segments [member]|3587118000|-262986000|2024-12-31
+B|2024|EMEA|5975740000|263180000|2024-12-31
+B|2024|America|8733524000|1120578000|2024-12-31
+B|2025|Japan|33222855000|2321038000|2025-12-31
+B|2025|Asia Oceania, Reportable segments [member]|2912926000|477951000|2025-12-31
+B|2025|EMEA|6038866000|271552000|2025-12-31
+B|2025|America|7775416000|1018748000|2025-12-31

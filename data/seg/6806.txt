@@ -1,0 +1,28 @@
+#|6806|ヒロセ電機株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Multi-Pin connector, Reportable segments [member]|107153000000|26407000000|2018-03-31
+B|2018|Coaxial connector, Reportable segments [member]|12731000000|2081000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5395000000|161000000|2018-03-31
+B|2019|Multi-pin connectors|107475000000|21848000000|2019-03-31
+B|2019|Coaxial connectors|12303000000|1207000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4812000000|102000000|2019-03-31
+B|2020|Multi-pin connectors|108014000000|19406000000|2020-03-31
+B|2020|Coaxial connectors|9784000000|837000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3967000000|115000000|2020-03-31
+B|2021|Multi-pin connectors|119752000000|26295000000|2021-03-31
+B|2021|Coaxial connectors|9492000000|1412000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4294000000|178000000|2021-03-31
+B|2022|Multi-pin connectors|147451000000|37778000000|2022-03-31
+B|2022|Coaxial connectors|11434000000|2805000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4786000000|182000000|2022-03-31
+B|2023|Multi-pin connectors|165792000000|43253000000|2023-03-31
+B|2023|Coaxial connectors|11696000000|2891000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5736000000|607000000|2023-03-31
+B|2024|Multi-pin connectors|148512000000|29988000000|2024-03-31
+B|2024|Coaxial connectors|11676000000|3301000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5321000000|728000000|2024-03-31
+B|2025|Multi-pin connectors|170849000000|39391000000|2025-03-31
+B|2025|Coaxial connectors|13668000000|3378000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4903000000|-97000000|2025-03-31
+B|2026|Multi-pin connectors|185814000000|36767000000|2026-03-31
+B|2026|Coaxial connectors|18338000000|5875000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7112000000|352000000|2026-03-31

@@ -1,0 +1,37 @@
+#|6748|星和電機株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2019|InformationSystem|6963708000|-176337000|2019-03-31
+B|2019|Lighting|7177415000|438674000|2019-03-31
+B|2019|Component|5340355000|927816000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|909132000|2205000|2019-03-31
+B|2019|InformationSystem|12132883000|1332198000|2019-12-31
+B|2019|Lighting|8124414000|528163000|2019-12-31
+B|2019|Component|5249005000|646389000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|585413000|19199000|2019-12-31
+B|2020|InformationSystem|12132883000|1332198000|2020-03-31
+B|2020|Lighting|8124414000|528163000|2020-03-31
+B|2020|Component|5249005000|646389000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|585413000|19199000|2020-03-31
+B|2020|InformationSystem|8082510000|489328000|2020-12-31
+B|2020|Lighting|5882539000|680749000|2020-12-31
+B|2020|Component|4040340000|548490000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|292567000|8041000|2020-12-31
+B|2021|InformationSystem|12260924000|1773486000|2021-12-31
+B|2021|Lighting|7609815000|479033000|2021-12-31
+B|2021|Component|5793751000|614941000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|565509000|13307000|2021-12-31
+B|2022|InformationSystem|8789282000|1542432000|2022-12-31
+B|2022|Lighting|8045185000|866776000|2022-12-31
+B|2022|Component|6111898000|724471000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|483469000|-24468000|2022-12-31
+B|2023|InformationSystem|9128543000|957431000|2023-12-31
+B|2023|Lighting|8653813000|1375549000|2023-12-31
+B|2023|Component|5481379000|389756000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|496893000|22093000|2023-12-31
+B|2024|InformationSystem|9590549000|1365966000|2024-12-31
+B|2024|Lighting|9533885000|1823534000|2024-12-31
+B|2024|Component|5592935000|348566000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|497843000|33147000|2024-12-31
+B|2025|InformationSystem|9531636000|1313162000|2025-12-31
+B|2025|Lighting|9905605000|1986738000|2025-12-31
+B|2025|Component|5420810000|332626000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|527570000|29502000|2025-12-31

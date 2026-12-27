@@ -1,0 +1,31 @@
+#|6754|アンリツ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Test and Measurement|54433000000|2147000000|2018-03-31
+B|2018|PQA|22549000000|1969000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8984000000|1458000000|2018-03-31
+B|2019|Test and Measurement|68168000000|9413000000|2019-03-31
+B|2019|PQA|23074000000|1609000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8416000000|1145000000|2019-03-31
+B|2020|Test and Measurement|75165000000|15148000000|2020-03-31
+B|2020|PQA|22575000000|1287000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9282000000|1900000000|2020-03-31
+B|2021|Test and Measurement|74809000000|17714000000|2021-03-31
+B|2021|PQA|21419000000|1340000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9709000000|1797000000|2021-03-31
+B|2022|Test and Measurement|73320000000|15202000000|2022-03-31
+B|2022|PQA|21978000000|1173000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10089000000|1123000000|2022-03-31
+B|2023|Test and Measurement|72753000000|10874000000|2023-03-31
+B|2023|PQA|24849000000|1331000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13316000000|611000000|2023-03-31
+B|2024|Test and Measurement|71005000000|7544000000|2024-03-31
+B|2024|PQA|25373000000|1295000000|2024-03-31
+B|2024|Environmental Measurement|7438000000|537000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6134000000|810000000|2024-03-31
+B|2025|Test and Measurement|70109000000|8375000000|2025-03-31
+B|2025|PQA|28241000000|2836000000|2025-03-31
+B|2025|Environmental Measurement|8545000000|900000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6081000000|1456000000|2025-03-31
+B|2026|Test and Measurement|68774000000|10782000000|2026-03-31
+B|2026|PQA|31033000000|3318000000|2026-03-31
+B|2026|Environmental Measurement|10787000000|850000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6867000000|1972000000|2026-03-31

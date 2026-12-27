@@ -1,0 +1,35 @@
+#|6776|天昇電気工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Injection molding business in Japan|14854000000|964000000|2018-03-31
+B|2018|Injection molding business in China|331000000|17000000|2018-03-31
+B|2018|Real estate business|362000000|279000000|2018-03-31
+B|2019|Injection molding business in Japan|15662000000|623000000|2019-03-31
+B|2019|Injection molding business in China|382000000|26000000|2019-03-31
+B|2019|Injection molding business in America|1273000000|61000000|2019-03-31
+B|2019|Real estate business|302000000|237000000|2019-03-31
+B|2020|Injection molding business in Japan|15871000000|664000000|2020-03-31
+B|2020|Injection molding business in China|443000000|41000000|2020-03-31
+B|2020|Injection molding business in America|1746000000|113000000|2020-03-31
+B|2020|Real estate business|289000000|223000000|2020-03-31
+B|2021|Injection molding business in Japan|13249000000|50000000|2021-03-31
+B|2021|Injection molding business in China|361000000|10000000|2021-03-31
+B|2021|Injection molding business in America|1656000000|21000000|2021-03-31
+B|2021|Real estate business|289000000|247000000|2021-03-31
+B|2022|Injection molding business in Japan|16218000000|-70000000|2022-03-31
+B|2022|Injection molding business in China|482000000|32000000|2022-03-31
+B|2022|Injection molding business in America|2461000000|36000000|2022-03-31
+B|2022|Real estate business|287000000|227000000|2022-03-31
+B|2023|Injection molding business in Japan|19290000000|423000000|2023-03-31
+B|2023|Injection molding business in China|729000000|71000000|2023-03-31
+B|2023|Injection molding business in America|3592000000|-132000000|2023-03-31
+B|2023|Real estate business|287000000|233000000|2023-03-31
+B|2024|Injection molding business in Japan|20247000000|568000000|2024-03-31
+B|2024|Injection molding business in China|445000000|9000000|2024-03-31
+B|2024|Injection molding business in America|5927000000|240000000|2024-03-31
+B|2024|Real estate business|284000000|237000000|2024-03-31
+B|2025|Injection molding business in Japan|19820000000|239000000|2025-03-31
+B|2025|Injection molding business in China|533000000|-28000000|2025-03-31
+B|2025|Injection molding business in America|7247000000|433000000|2025-03-31
+B|2025|Real estate business|284000000|248000000|2025-03-31
+B|2026|Injection molding business in Japan|21041000000|481000000|2026-03-31
+B|2026|Injection molding business in China|551000000|7000000|2026-03-31
+B|2026|Real estate business|284000000|234000000|2026-03-31

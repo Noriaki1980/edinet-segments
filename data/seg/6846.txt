@@ -1,0 +1,31 @@
+#|6846|株式会社中央製作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Power supply equipment, Reportable segments [member]|1354697000|401717000|2017-03-31
+B|2017|Surface treatment processor, Reportable segments [member]|1575319000|158488000|2017-03-31
+B|2017|Electric welder, Reportable segments [member]|973111000|178838000|2017-03-31
+B|2017|Environmental system, Reportable segments [member]|307454000|90452000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|399683000|101669000|2017-03-31
+B|2018|Power supply equipment, Reportable segments [member]|1552537000|413724000|2018-03-31
+B|2018|Surface treatment processor, Reportable segments [member]|1541503000|253143000|2018-03-31
+B|2018|Electric welder, Reportable segments [member]|884368000|155440000|2018-03-31
+B|2018|Environmental system, Reportable segments [member]|285738000|100999000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|498475000|139261000|2018-03-31
+B|2019|Power supply equipment, Reportable segments [member]|1853519000|405104000|2019-03-31
+B|2019|Surface treatment processor, Reportable segments [member]|1904757000|406656000|2019-03-31
+B|2019|Electric welder, Reportable segments [member]|905429000|191723000|2019-03-31
+B|2019|Environmental system, Reportable segments [member]|282979000|92641000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|547394000|157685000|2019-03-31
+B|2020|Power supply equipment, Reportable segments [member]|1373035000|339965000|2020-03-31
+B|2020|Surface treatment processor, Reportable segments [member]|1372013000|231308000|2020-03-31
+B|2020|Electric welder, Reportable segments [member]|702865000|125855000|2020-03-31
+B|2020|Environmental system, Reportable segments [member]|347772000|92886000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|555179000|160158000|2020-03-31
+B|2021|Power supply equipment, Reportable segments [member]|1069658000|253102000|2021-03-31
+B|2021|Surface treatment processor, Reportable segments [member]|871415000|161101000|2021-03-31
+B|2021|Electric welder, Reportable segments [member]|629853000|86929000|2021-03-31
+B|2021|Environmental system, Reportable segments [member]|246590000|72080000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|437520000|125846000|2021-03-31
+B|2022|Power supply equipment|1346286000|290509000|2022-03-31
+B|2022|Surface treatment processor|1283442000|213119000|2022-03-31
+B|2022|Electric welder|653460000|117517000|2022-03-31
+B|2022|Environmental system|234906000|78647000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|456116000|135708000|2022-03-31
