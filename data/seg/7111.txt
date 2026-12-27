@@ -1,0 +1,5 @@
+#|7111|ＩＮＥＳＴ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2024-03-31 · 2 FYs
+B|2023|Corporate Business, Reportable segment [member]|3495000000|335000000|2023-03-31
+B|2023|Personal business, Reportable segment [member]|4442000000|359000000|2023-03-31
+B|2024|Corporate Business, Reportable segment [member]|3751000000|301000000|2024-03-31
+B|2024|Personal business, Reportable segment [member]|6763000000|437000000|2024-03-31

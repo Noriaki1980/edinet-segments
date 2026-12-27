@@ -1,0 +1,28 @@
+#|7192|日本モーゲージサービス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|House financing business|1813204000|404103000|2018-03-31
+B|2018|House warranty liability insurance business|3607365000|419687000|2018-03-31
+B|2018|House Academeia business|873202000|-584000|2018-03-31
+B|2019|House financing business, Reportable segments [member]|2168855000|585061000|2019-03-31
+B|2019|House warranty liability insurance business, Reportable segments [member]|3536192000|490042000|2019-03-31
+B|2019|House Academeia business, Reportable segments [member]|562895000|83155000|2019-03-31
+B|2020|House financing business|2868223000|762109000|2020-03-31
+B|2020|House warranty liability insurance business|3744364000|604468000|2020-03-31
+B|2020|House Academeia business|505191000|115388000|2020-03-31
+B|2021|House financing business|3236639000|863659000|2021-03-31
+B|2021|House warranty liability insurance business|3400145000|464896000|2021-03-31
+B|2021|House Academeia business|493012000|94895000|2021-03-31
+B|2022|House financing business|3401655000|959304000|2022-03-31
+B|2022|House warranty liability insurance business|3714371000|620169000|2022-03-31
+B|2022|House Academeia business|573468000|116038000|2022-03-31
+B|2023|House financing business|3230983000|892543000|2023-03-31
+B|2023|House warranty liability insurance business|3473848000|496214000|2023-03-31
+B|2023|House Academeia business|621099000|81721000|2023-03-31
+B|2024|House financing business|3330591000|956987000|2024-03-31
+B|2024|House warranty liability insurance business|3172415000|366755000|2024-03-31
+B|2024|House Academeia business|607813000|73479000|2024-03-31
+B|2025|House warranty liability insurance business|3308839000|286567000|2025-03-31
+B|2025|House Academeia business|631252000|61459000|2025-03-31
+B|2025|House financing business|3625693000|1051567000|2025-03-31
+B|2026|House financing business|3907185000|1137396000|2026-03-31
+B|2026|House warranty liability insurance business|3374740000|361147000|2026-03-31
+B|2026|House Academeia business|678302000|85041000|2026-03-31

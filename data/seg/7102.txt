@@ -1,0 +1,46 @@
+#|7102|日本車輌製造株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Railway Rolling Stock|41454000000|1412000000|2018-03-31
+B|2018|Transportation Equipment and Steel Structure|22474000000|1990000000|2018-03-31
+B|2018|Construction Equipment|24573000000|5270000000|2018-03-31
+B|2018|Engineering|6559000000|-74000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|247000000|-93000000|2018-03-31
+B|2019|Railway Rolling Stock|38049000000|2034000000|2019-03-31
+B|2019|Transportation Equipment and Steel Structure|21794000000|2040000000|2019-03-31
+B|2019|Construction Equipment|25167000000|4886000000|2019-03-31
+B|2019|Engineering|6006000000|386000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|162000000|-27000000|2019-03-31
+B|2020|Railway Rolling Stock|42371000000|3013000000|2020-03-31
+B|2020|Transportation Equipment and Steel Structure|21077000000|895000000|2020-03-31
+B|2020|Construction Equipment|24938000000|4951000000|2020-03-31
+B|2020|Engineering|6099000000|349000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|147000000|152000000|2020-03-31
+B|2021|Railway Rolling Stock|50486000000|5006000000|2021-03-31
+B|2021|Transportation Equipment and Steel Structure|18500000000|711000000|2021-03-31
+B|2021|Construction Equipment|21645000000|3980000000|2021-03-31
+B|2021|Engineering|8738000000|332000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|77000000|92000000|2021-03-31
+B|2022|Railway Rolling Stock|47958000000|4418000000|2022-03-31
+B|2022|Transportation Equipment and Steel Structure|13855000000|-1264000000|2022-03-31
+B|2022|Construction Equipment|20185000000|3392000000|2022-03-31
+B|2022|Engineering|11957000000|608000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|65000000|54000000|2022-03-31
+B|2023|Railway Rolling Stock|53341000000|3231000000|2023-03-31
+B|2023|Transportation Equipment and Steel Structure|15528000000|-929000000|2023-03-31
+B|2023|Construction Equipment|19882000000|2889000000|2023-03-31
+B|2023|Engineering|9155000000|338000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|61000000|205000000|2023-03-31
+B|2024|Railway Rolling Stock|40614000000|2761000000|2024-03-31
+B|2024|Transportation Equipment and Steel Structure|18422000000|955000000|2024-03-31
+B|2024|Construction Equipment|21206000000|3797000000|2024-03-31
+B|2024|Engineering|7746000000|-271000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|68000000|136000000|2024-03-31
+B|2025|Railway Rolling Stock|44746000000|2734000000|2025-03-31
+B|2025|Construction Equipment|22809000000|4255000000|2025-03-31
+B|2025|Transportation Equipment and Steel Structure|22182000000|1804000000|2025-03-31
+B|2025|Engineering|6548000000|-831000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52000000|172000000|2025-03-31
+B|2026|Railway Rolling Stock|48556000000|4589000000|2026-03-31
+B|2026|Construction Equipment|22040000000|3947000000|2026-03-31
+B|2026|Transportation Equipment and Steel Structure|21846000000|3152000000|2026-03-31
+B|2026|Engineering|7452000000|1105000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|75000000|-29000000|2026-03-31

@@ -1,0 +1,27 @@
+#|7083|ＡＨＣグループ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-11-30 · 8 FYs
+B|2018|Welfare business, Reportable segment [member]|1272541000|146834000|2018-11-30
+B|2018|Nursing care business, Reportable segment [member]|1344961000|49590000|2018-11-30
+B|2018|Restaurant, Reportable segment [member]|846753000|57635000|2018-11-30
+B|2019|Welfare business, Reportable segment [member]|1618596000|256893000|2019-11-30
+B|2019|Nursing care business, Reportable segment [member]|1485171000|111579000|2019-11-30
+B|2019|Restaurant, Reportable segment [member]|1016366000|80116000|2019-11-30
+B|2020|Welfare business, Reportable segment [member]|1858956000|272267000|2020-11-30
+B|2020|Nursing care business, Reportable segment [member]|1578773000|139120000|2020-11-30
+B|2020|Restaurant, Reportable segment [member]|648872000|-56405000|2020-11-30
+B|2021|Welfare business, Reportable segment [member]|2100870000|140697000|2021-11-30
+B|2021|Nursing care business, Reportable segment [member]|1658685000|84091000|2021-11-30
+B|2021|Restaurant, Reportable segment [member]|354770000|-187260000|2021-11-30
+B|2022|Welfare business, Reportable segment [member]|2379269000|60117000|2022-11-30
+B|2022|Nursing care business, Reportable segment [member]|1670534000|-45503000|2022-11-30
+B|2022|Restaurant, Reportable segment [member]|844442000|-54767000|2022-11-30
+B|2022|Adjustments|10000000|-175779000|2022-11-30
+B|2023|Welfare business|3170243000|151136000|2023-11-30
+B|2023|Nursing care business|1654153000|-40046000|2023-11-30
+B|2023|Restaurant|1088734000|47408000|2023-11-30
+B|2023|Adjustments|2000000|-138057000|2023-11-30
+B|2024|Welfare business|3432401000|267098000|2024-11-30
+B|2024|Nursing care business|1643466000|-28110000|2024-11-30
+B|2024|Restaurant|1192826000|80550000|2024-11-30
+B|2025|Welfare business|3748649000|219627000|2025-11-30
+B|2025|Nursing care business|1563588000|-1806000|2025-11-30
+B|2025|Restaurant|1347836000|88347000|2025-11-30

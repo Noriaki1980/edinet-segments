@@ -1,0 +1,21 @@
+#|7129|ミアヘルサホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Medicine business, Reportable segment [member]|8784052000|559055000|2022-03-31
+B|2022|Nursing care business|3408845000|24692000|2022-03-31
+B|2022|Nurturing business|6412420000|361913000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|904943000|39017000|2022-03-31
+B|2023|Medicine business|8986009000|531209000|2023-03-31
+B|2023|Nursing care business, Reportable segment [member]|3444157000|-147393000|2023-03-31
+B|2023|Nurturing business|8874431000|537438000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|944792000|48280000|2023-03-31
+B|2024|Medicine business|9306808000|545343000|2024-03-31
+B|2024|Nursing care business|3324233000|-131287000|2024-03-31
+B|2024|Nurturing business|9162362000|683580000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|929332000|27784000|2024-03-31
+B|2025|Medicine business|9582084000|519232000|2025-03-31
+B|2025|Childcaresupport business, Reportable segment [member]|9736598000|1070101000|2025-03-31
+B|2025|Nursing care business|3543457000|9160000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|963584000|15964000|2025-03-31
+B|2026|Medicine business|9947519000|502495000|2026-03-31
+B|2026|Childcare support business|10294623000|1257298000|2026-03-31
+B|2026|Nursing care business|3538647000|55558000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1069893000|37468000|2026-03-31

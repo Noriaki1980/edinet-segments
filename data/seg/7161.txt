@@ -1,0 +1,36 @@
+#|7161|株式会社じもとホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Banking|36250000000|4167000000|2018-03-31
+B|2018|Leasing|5900000000|123000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|871000000|138000000|2018-03-31
+B|2018|Adjustments|-355000000|-711000000|2018-03-31
+B|2019|Banking|35706000000|2410000000|2019-03-31
+B|2019|Leasing|6322000000|217000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1340000000|429000000|2019-03-31
+B|2019|Adjustments|-518000000|-464000000|2019-03-31
+B|2020|Banking|35486000000|2454000000|2020-03-31
+B|2020|Leasing|6080000000|269000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|846000000|131000000|2020-03-31
+B|2020|Adjustments|-60000000|-283000000|2020-03-31
+B|2021|Banking|37187000000|-2576000000|2021-03-31
+B|2021|Leasing|6177000000|361000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|838000000|135000000|2021-03-31
+B|2021|Adjustments|-114000000|-196000000|2021-03-31
+B|2022|Banking|32889000000|4231000000|2022-03-31
+B|2022|Leasing|6616000000|307000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|747000000|132000000|2022-03-31
+B|2022|Adjustments|-45000000|-184000000|2022-03-31
+B|2023|Banking|30384000000|-4560000000|2023-03-31
+B|2023|Leasing|6325000000|295000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|740000000|92000000|2023-03-31
+B|2023|Adjustments|-14000000|-124000000|2023-03-31
+B|2024|Banking|30816000000|-22251000000|2024-03-31
+B|2024|Leasing|6458000000|-101000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|668000000|82000000|2024-03-31
+B|2025|Banking|31572000000|1698000000|2025-03-31
+B|2025|Leasing|6221000000|396000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|675000000|36000000|2025-03-31
+B|2025|Adjustments|-195000000|0|2025-03-31
+B|2026|Banking|37371000000|2855000000|2026-03-31
+B|2026|Leasing|6144000000|250000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|695000000|54000000|2026-03-31
+B|2026|Adjustments|-131000000|-1000000|2026-03-31

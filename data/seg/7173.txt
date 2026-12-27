@@ -1,0 +1,24 @@
+#|7173|株式会社東京きらぼしフィナンシャルグループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Bank segment|79861000000|5356000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1492000000|2350000000|2019-03-31
+B|2020|Bank segment|84273000000|5718000000|2020-03-31
+B|2020|Lease segment|11102000000|29000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1786000000|5894000000|2020-03-31
+B|2021|Bank segment|82527000000|9899000000|2021-03-31
+B|2021|Lease segment|10741000000|263000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1884000000|2269000000|2021-03-31
+B|2022|Bank segment|86801000000|23027000000|2022-03-31
+B|2022|Lease segment|12379000000|783000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9832000000|8386000000|2022-03-31
+B|2023|Bank segment|104643000000|29008000000|2023-03-31
+B|2023|Lease segment|12802000000|442000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9835000000|6932000000|2023-03-31
+B|2024|Bank segment|112178000000|32268000000|2024-03-31
+B|2024|Lease segment|13773000000|537000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12927000000|5139000000|2024-03-31
+B|2025|Bank segment|130528000000|39663000000|2025-03-31
+B|2025|Lease segment|14362000000|423000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16639000000|12011000000|2025-03-31
+B|2026|Bank segment|162069000000|57540000000|2026-03-31
+B|2026|Lease segment|15843000000|472000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21447000000|12556000000|2026-03-31

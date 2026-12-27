@@ -1,0 +1,13 @@
+#|7095|株式会社Ｍａｃｂｅｅ　Ｐｌａｎｅｔ|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-04-30 · 6 FYs
+B|2021|Analytics Consulting business, Reportable segment [member]|9479251000|1072758000|2021-04-30
+B|2021|Marketing Technology business, Reportable segment [member]|299815000|124724000|2021-04-30
+B|2022|Analytics Consulting business|13499584000|1385717000|2022-04-30
+B|2022|Marketing Technology business|925812000|489042000|2022-04-30
+B|2023|Analytics Consulting business|17914685000|1955324000|2023-04-30
+B|2023|Marketing Technology business|1674391000|1261413000|2023-04-30
+B|2024|LTV marketing business|39181000000|5371000000|2024-04-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|223000000|65000000|2024-04-30
+B|2025|LTV marketing business, Reportable segment [member]|50717000000|7201000000|2025-04-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|957000000|368000000|2025-04-30
+B|2026|LTV marketing business|49363000000|6197000000|2026-04-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1216000000|425000000|2026-04-30

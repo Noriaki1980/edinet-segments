@@ -1,0 +1,22 @@
+#|7187|ジェイリース株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Rent obligation guarantee business, Reportable segment [member]|4887303000|401434000|2018-03-31
+B|2018|Real estate intermediary, Reportable segment [member]|135624000|6087000|2018-03-31
+B|2019|Rent obligation guarantee business, Reportable segment [member]|5947536000|262463000|2019-03-31
+B|2019|Real estate intermediary, Reportable segment [member]|135072000|-6088000|2019-03-31
+B|2020|Guarantee related business, Reportable segment [member]|6649294000|157579000|2020-03-31
+B|2020|Real estate related business, Reportable segment [member]|95498000|-2232000|2020-03-31
+B|2021|Guarantee related business, Reportable segment [member]|7538658000|962831000|2021-03-31
+B|2021|Real estate related business, Reportable segment [member]|62702000|-18866000|2021-03-31
+B|2022|Guarantee related business|9089435000|1989442000|2022-03-31
+B|2022|Real estate related business|73492000|-18199000|2022-03-31
+B|2023|Guarantee related business|10772054000|2462500000|2023-03-31
+B|2023|Real estate related business, Reportable segment [member]|188883000|2525000|2023-03-31
+B|2024|Guarantee related business|12782840000|2574947000|2024-03-31
+B|2024|Real estate related business, Reportable segment [member]|438080000|31962000|2024-03-31
+B|2025|Guarantee related business|15245189000|3133582000|2025-03-31
+B|2025|Real estate related business, Reportable segment [member]|291177000|-38257000|2025-03-31
+B|2025|ITRelatedBusinessReportableSegmentMember|1731562000|30953000|2025-03-31
+B|2026|Guarantee related business|19306833000|3535230000|2026-03-31
+B|2026|Real estate related business|682254000|11809000|2026-03-31
+B|2026|ITRelatedBusinessReportableSegmentMember|1459501000|92696000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|126125000|-874000|2026-03-31

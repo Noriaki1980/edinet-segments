@@ -1,0 +1,13 @@
+#|7133|HYUGA PRIMARY CARE株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 3 FYs
+B|2024|Home visit pharmacist service|6531123000|635327000|2024-03-31
+B|2024|Kirari prime|836513000|485298000|2024-03-31
+B|2024|Primary care home|883435000|7843000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34780000|-9170000|2024-03-31
+B|2025|Home visit pharmacist service|7117331000|647371000|2025-03-31
+B|2025|Kirari prime|1279268000|782625000|2025-03-31
+B|2025|Primary care home|1586323000|184000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1876000|-13955000|2025-03-31
+B|2026|Home visit pharmacist service|8395776000|645200000|2026-03-31
+B|2026|Kirari prime|1266546000|773550000|2026-03-31
+B|2026|Primary care home|2320132000|30197000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|696000|-41073000|2026-03-31

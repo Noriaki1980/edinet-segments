@@ -1,0 +1,33 @@
+#|7040|株式会社サン・ライフホールディング|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Hotel business, Reportable segments [member]|2220404000|-61788000|2019-03-31
+B|2019|Ceremony business, Reportable segments [member]|8648027000|2032026000|2019-03-31
+B|2019|Care business, Reportable segment [member]|1314040000|40394000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|287733000|81515000|2019-03-31
+B|2020|Hotel business, Reportable segments [member]|1564594000|-363121000|2020-03-31
+B|2020|Ceremony business, Reportable segments [member]|8330694000|1741182000|2020-03-31
+B|2020|Care business, Reportable segment [member]|1622407000|-8238000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|322288000|68354000|2020-03-31
+B|2021|Hotel business, Reportable segments [member]|475641000|-405314000|2021-03-31
+B|2021|Ceremony business, Reportable segments [member]|7579173000|1499525000|2021-03-31
+B|2021|Care business, Reportable segment [member]|1886858000|-32404000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|380337000|14858000|2021-03-31
+B|2022|Hotel business, Reportable segments [member]|700572000|-232255000|2022-03-31
+B|2022|Ceremony business|7948564000|1658010000|2022-03-31
+B|2022|Care business|1901074000|-55662000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|505008000|14042000|2022-03-31
+B|2023|Hotel business|1099126000|-53076000|2023-03-31
+B|2023|Ceremony business|9092438000|1961372000|2023-03-31
+B|2023|Care business, Reportable segment [member]|1886714000|-86804000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|521869000|-22130000|2023-03-31
+B|2024|Hotel business|1154844000|28064000|2024-03-31
+B|2024|Ceremony business|9773090000|2124195000|2024-03-31
+B|2024|Care business|2050837000|71730000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|523250000|-19752000|2024-03-31
+B|2025|Hotel business|974449000|-13033000|2025-03-31
+B|2025|Ceremony business|10198403000|2260183000|2025-03-31
+B|2025|Care business|2163750000|113553000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|519412000|-31786000|2025-03-31
+B|2026|Hotel business|1120985000|12469000|2026-03-31
+B|2026|Ceremony business|10212004000|2128978000|2026-03-31
+B|2026|Care business|2276000000|85351000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|540580000|-27343000|2026-03-31

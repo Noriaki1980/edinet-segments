@@ -1,0 +1,8 @@
+#|7041|ＣＲＧホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 3 FYs
+B|2024|Human resource related business|16857976000|94283000|2024-09-30
+B|2024|Financial business|232109000|133300000|2024-09-30
+B|2025|Human resource related business|15822441000|190617000|2025-09-30
+B|2025|Financial business|597734000|204914000|2025-09-30
+B|2026|Human resource related business|12820536000|107620000|2026-09-30
+B|2026|Products manufactured business|3684290000|206714000|2026-09-30
+B|2026|Adjustments|9801000|-123687000|2026-09-30

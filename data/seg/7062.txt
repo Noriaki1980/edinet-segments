@@ -1,0 +1,24 @@
+#|7062|株式会社フレアス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 6 FYs
+B|2021|MassageDirect , Reportable segment [member]|2988992000|483665000|2021-03-31
+B|2021|MassageFranchise, Reportable segment [member]|394620000|118145000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|288584000|11901000|2021-03-31
+B|2022|MassageDirect , Reportable segment [member]|3192987000|768856000|2022-03-31
+B|2022|MassageFranchise|601328000|190652000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|380241000|-60087000|2022-03-31
+B|2023|MassageDirect|3235902000|770241000|2023-03-31
+B|2023|MassageFranchise, Reportable segment [member]|706374000|214224000|2023-03-31
+B|2023|Facility Nursing Care Services [member]|199096000|-179044000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|442707000|-883000|2023-03-31
+B|2024|MassageDirect|3525171000|999206000|2024-03-31
+B|2024|MassageFranchise|889535000|224738000|2024-03-31
+B|2024|Facility Nursing Care Services|878613000|-285359000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|416709000|21287000|2024-03-31
+B|2025|MassageDirect|3965560000|1227860000|2025-03-31
+B|2025|MassageFranchise|1025167000|272105000|2025-03-31
+B|2025|Facility Nursing Care Services|2235248000|-620777000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|356605000|25860000|2025-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|142321000|-20429000|2026-03-31
+B|2026|Adjustments|-126810000|-942902000|2026-03-31
+B|2026|MassageDirect , Reportable segment [member]|4144207000|1154272000|2026-03-31
+B|2026|MassageFranchise|1133382000|286618000|2026-03-31
+B|2026|Medical Care|2344404000|-184337000|2026-03-31

@@ -1,0 +1,25 @@
+#|7022|サノヤスホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Shipbuilding and Engineering Group, Reportable segments [member]|29271000000|-3463000000|2018-03-31
+B|2018|Industrial Machinery Group, Reportable segments [member]|14238000000|1098000000|2018-03-31
+B|2018|Leisure Business Group, Reportable segments [member]|3945000000|-82000000|2018-03-31
+B|2019|Shipbuilding and Engineering Group, Reportable segments [member]|28411000000|203000000|2019-03-31
+B|2019|Machinery and technology, Reportable segment [member]|19732000000|1363000000|2019-03-31
+B|2020|Shipbuilding and Engineering Group, Reportable segments [member]|29932000000|-2779000000|2020-03-31
+B|2020|Machinery and technology, Reportable segment [member]|19873000000|1396000000|2020-03-31
+B|2021|Shipbuilding and Engineering Group, Reportable segments [member]|25915000000|-4669000000|2021-03-31
+B|2021|Machinery and technology, Reportable segment [member]|18713000000|-15000000|2021-03-31
+B|2022|Industrial business, Reportable segment [member]|9416000000|856000000|2022-03-31
+B|2022|Construction business, Reportable segment [member]|7192000000|288000000|2022-03-31
+B|2022|Leisure, Reportable segment [member]|2539000000|342000000|2022-03-31
+B|2023|Industrial business|8704000000|574000000|2023-03-31
+B|2023|Construction business|7520000000|92000000|2023-03-31
+B|2023|Leisure|3921000000|849000000|2023-03-31
+B|2024|Industrial business|10071000000|982000000|2024-03-31
+B|2024|Construction business|9830000000|488000000|2024-03-31
+B|2024|Leisure|3450000000|467000000|2024-03-31
+B|2025|Industrial business|9258000000|875000000|2025-03-31
+B|2025|Construction business|12089000000|1312000000|2025-03-31
+B|2025|Leisure|3657000000|437000000|2025-03-31
+B|2026|Industrial business|10917000000|976000000|2026-03-31
+B|2026|Construction business|12526000000|1761000000|2026-03-31
+B|2026|Leisure|3383000000|555000000|2026-03-31

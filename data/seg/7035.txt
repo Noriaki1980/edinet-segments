@@ -1,0 +1,7 @@
+#|7035|ａｎｄ　ｆａｃｔｏｒｙ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-08-31 · 2 FYs
+B|2025|APP Business|3063165000|59926000|2025-08-31
+B|2025|RET Business|119087000|27996000|2025-08-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26783000|-3382000|2025-08-31
+B|2026|APP Business|2934000000|289000000|2026-08-31
+B|2026|RET Business|129000000|47000000|2026-08-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|74000000|-1000000|2026-08-31

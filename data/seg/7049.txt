@@ -1,0 +1,22 @@
+#|7049|株式会社識学|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 7 FYs
+B|2021|Organization consulting business, Reportable segment [member]|2221529000|228832000|2021-02-28
+B|2021|Sportsentertainment business, Reportable segment [member]|192153000|-90558000|2021-02-28
+B|2021|Contracted Development Business, Reportable segment [member]|92318000|-5701000|2021-02-28
+B|2022|Organization consulting business|3322127000|565373000|2022-02-28
+B|2022|Sportsentertainment business|285637000|-126919000|2022-02-28
+B|2022|Contracted Development Business|216009000|-13090000|2022-02-28
+B|2023|Organization consulting business|4024931000|167225000|2023-02-28
+B|2023|Sportsentertainment business|420036000|-164435000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13357000|-10142000|2023-02-28
+B|2024|Organization consulting business|4248808000|37708000|2024-02-28
+B|2024|Sportsentertainment business|551020000|-84713000|2024-02-28
+B|2024|VCFundReportableSegment|30000000|-79655000|2024-02-28
+B|2024|Organization consulting business|4248808000|37708000|2024-02-29
+B|2024|Sportsentertainment business|551020000|-84713000|2024-02-29
+B|2024|VCFundReportableSegment|30000000|-79655000|2024-02-29
+B|2025|Organization consulting business|4703595000|528055000|2025-02-28
+B|2025|Sportsentertainment business|610043000|-66584000|2025-02-28
+B|2025|VCFundReportableSegment|55483000|-109907000|2025-02-28
+B|2026|Organization consulting business, Reportable segment [member]|4784878000|-164911000|2026-02-28
+B|2026|Sportsentertainment business|724536000|164016000|2026-02-28
+B|2026|Fund|1027499000|492438000|2026-02-28

@@ -1,0 +1,28 @@
+#|7184|株式会社富山第一銀行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Banking services|28145000000|7439000000|2018-03-31
+B|2018|Leasing business|3951000000|153000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|609000000|257000000|2018-03-31
+B|2019|Banking services|24021000000|4445000000|2019-03-31
+B|2019|Leasing business|4274000000|108000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|570000000|190000000|2019-03-31
+B|2020|Banking services|27112000000|3535000000|2020-03-31
+B|2020|Leasing business|4498000000|208000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|619000000|192000000|2020-03-31
+B|2021|Banking services|24260000000|3219000000|2021-03-31
+B|2021|Leasing business|4542000000|114000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|673000000|202000000|2021-03-31
+B|2022|Banking services|22801000000|4797000000|2022-03-31
+B|2022|Leasing business|4815000000|132000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|734000000|319000000|2022-03-31
+B|2023|Banking services|29354000000|5926000000|2023-03-31
+B|2023|Leasing business|5221000000|166000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|676000000|240000000|2023-03-31
+B|2024|Banking services|32623000000|8891000000|2024-03-31
+B|2024|Leasing business|5281000000|77000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|773000000|263000000|2024-03-31
+B|2025|Banking services|41914000000|19234000000|2025-03-31
+B|2025|Leasing business|5684000000|638000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|914000000|754000000|2025-03-31
+B|2026|Banking services|45410000000|20355000000|2026-03-31
+B|2026|Leasing business|6049000000|110000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1688000000|1004000000|2026-03-31

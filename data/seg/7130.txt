@@ -1,0 +1,21 @@
+#|7130|ヤマエグループホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Grocery related, Reportable segments [member]|344785000000|2534000000|2022-03-31
+B|2022|Powder sugar and feed and livestock related|75558000000|1794000000|2022-03-31
+B|2022|Housing and real estate related|66886000000|4472000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16405000000|340000000|2022-03-31
+B|2023|Grocery related|394586000000|6301000000|2023-03-31
+B|2023|Powder sugar and feed and livestock related|96862000000|1709000000|2023-03-31
+B|2023|Housing and real estate related, Reportable segments [member]|77111000000|5073000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19421000000|167000000|2023-03-31
+B|2024|Grocery related|505412000000|10340000000|2024-03-31
+B|2024|Powder sugar and feed and livestock related|103949000000|2683000000|2024-03-31
+B|2024|Housing and real estate related, Reportable segments [member]|81134000000|2455000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22221000000|659000000|2024-03-31
+B|2025|Grocery related|768669000000|10865000000|2025-03-31
+B|2025|Powder sugar and feed and livestock related|116028000000|3455000000|2025-03-31
+B|2025|Housing and real estate related|98700000000|2964000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23516000000|839000000|2025-03-31
+B|2026|Grocery related|839047000000|12927000000|2026-03-31
+B|2026|Powder sugar and feed and livestock related|126985000000|4134000000|2026-03-31
+B|2026|Housing and real estate related|99296000000|2299000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19890000000|1127000000|2026-03-31

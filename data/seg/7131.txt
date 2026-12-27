@@ -1,0 +1,13 @@
+#|7131|のむら産業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-10-31 · 6 FYs
+B|2020|Packaging-related business|4179847000|308146000|2020-10-31
+B|2020|Logistics-packaging business|718988000|-43615000|2020-10-31
+B|2021|Packaging-related business|4322062000|309958000|2021-10-31
+B|2021|Logistics-packaging business|746228000|6647000|2021-10-31
+B|2022|Packaging-related business|4651782000|352743000|2022-10-31
+B|2022|Logistics-packaging business|807176000|22977000|2022-10-31
+B|2023|Packaging-related business|5080036000|432576000|2023-10-31
+B|2023|Logistics-packaging business|892903000|15532000|2023-10-31
+B|2024|Packaging-related business|5662133000|474058000|2024-10-31
+B|2024|Logistics-packaging business|950770000|31197000|2024-10-31
+B|2025|Packaging-related business|6195713000|679587000|2025-10-31
+B|2025|Logistics-packaging business|916218000|73858000|2025-10-31

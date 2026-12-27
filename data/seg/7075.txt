@@ -1,0 +1,21 @@
+#|7075|株式会社ＱＬＳホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Nursing business|3897362000|751641000|2022-03-31
+B|2022|Care business|844091000|-19906000|2022-03-31
+B|2022|Temporary staffing business|675327000|-18197000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|221348000|15578000|2022-03-31
+B|2023|Nursing business|4804327000|845131000|2023-03-31
+B|2023|Care business|996817000|39189000|2023-03-31
+B|2023|Temporary staffing business|825788000|37245000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|296308000|16253000|2023-03-31
+B|2024|Nursing business|5194544000|963927000|2024-03-31
+B|2024|Care business|1467683000|11474000|2024-03-31
+B|2024|Temporary staffing business|1326865000|121242000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|371253000|22901000|2024-03-31
+B|2025|Nursing business|5934396000|1164325000|2025-03-31
+B|2025|Care business|2603656000|101122000|2025-03-31
+B|2025|Temporary staffing business|1635782000|166095000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|374459000|32014000|2025-03-31
+B|2026|Nursing business|6671997000|1323082000|2026-03-31
+B|2026|Care business|3020761000|133000000|2026-03-31
+B|2026|Temporary staffing business|1948663000|238556000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|382916000|52559000|2026-03-31

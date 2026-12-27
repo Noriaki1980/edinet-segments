@@ -1,0 +1,28 @@
+#|7042|株式会社アクセスグループ・ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2019|Recruitment promotion support business, Reportable segment [member]|1641981000|58937000|2019-09-30
+B|2019|Educational institution promotion support business, Reportable segment [member]|1072823000|-17254000|2019-09-30
+B|2019|Sales promotion business, Reportable segment [member]|1845582000|87000|2019-09-30
+B|2020|Sales promotion business, Reportable segment [member]|1311475000|-57622000|2020-09-30
+B|2020|Recruitment promotion support business, Reportable segment [member]|1563355000|-88196000|2020-09-30
+B|2020|Educational institution promotion support business, Reportable segment [member]|914238000|-78828000|2020-09-30
+B|2021|Support for recruitment, Reportable segment [member]|1015521000|-225907000|2021-09-30
+B|2021|Support for educational institutions, Reportable segment [member]|1029495000|45466000|2021-09-30
+B|2021|Support for promotional activities, Reportable segment [member]|1238115000|-60376000|2021-09-30
+B|2022|Support for promotional activities|1481597000|32254000|2022-03-31
+B|2022|Support for recruitment|1100309000|11532000|2022-03-31
+B|2022|Support for educational institutions|1101659000|35338000|2022-03-31
+B|2022|Support for promotional activities|1481597000|32254000|2022-09-30
+B|2022|Support for recruitment|1100309000|11532000|2022-09-30
+B|2022|Support for educational institutions|1101659000|35338000|2022-09-30
+B|2023|Support for recruitment|796763000|126989000|2023-03-31
+B|2023|Support for promotional activities|843244000|19895000|2023-03-31
+B|2023|Support for educational institutions|266537000|-105711000|2023-03-31
+B|2024|Support for recruitment|1352458000|170034000|2024-03-31
+B|2024|Support for promotional activities|1115948000|-91468000|2024-03-31
+B|2024|Support for educational institutions|983779000|13626000|2024-03-31
+B|2025|Support for educational institutions|1051925000|21179000|2025-03-31
+B|2025|Support for promotional activities|1117104000|-5165000|2025-03-31
+B|2025|Human Capital Solution|1425908000|230056000|2025-03-31
+B|2026|Support for educational institutions|1120315000|8961000|2026-03-31
+B|2026|Support for promotional activities|1317211000|108998000|2026-03-31
+B|2026|Human Capital Solution|1516762000|128140000|2026-03-31

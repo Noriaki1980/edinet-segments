@@ -1,0 +1,20 @@
+#|7069|株式会社サイバー・バズ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 7 FYs
+B|2020|Social media marketing business|2952128000|836572000|2020-09-30
+B|2020|Direct to Consumer business|44460000|-48333000|2020-09-30
+B|2021|Social media marketing business|3115159000|764487000|2021-09-30
+B|2021|Direct to Consumer business|40118000|-151120000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17052000|-15686000|2021-09-30
+B|2022|Social media marketing business|4169439000|972014000|2022-09-30
+B|2022|Direct to Consumer business|43483000|-72701000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|55490000|857000|2022-09-30
+B|2023|Social media marketing business|5396529000|1173852000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|360776000|-8284000|2023-09-30
+B|2024|Social media marketing business|7022492000|1494717000|2024-09-30
+B|2024|Live streaming platform business|350299000|27941000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|89411000|-71944000|2024-09-30
+B|2025|Social media marketing business|6610870000|1187073000|2025-09-30
+B|2025|Live streaming platform business|423184000|29621000|2025-09-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|97109000|22550000|2025-09-30
+B|2026|Social media marketing business|8047677000|1601285000|2026-09-30
+B|2026|Live streaming platform business|485115000|70949000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|64105000|-46542000|2026-09-30

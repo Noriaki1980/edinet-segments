@@ -1,0 +1,25 @@
+#|7030|株式会社スプリックス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 6 FYs
+B|2021|morijyuku|13198000000|3263000000|2021-09-30
+B|2021|shonan|7541000000|888000000|2021-09-30
+B|2021|kawai|2839000000|494000000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2321000000|-143000000|2021-09-30
+B|2022|morijyuku|14512000000|3564000000|2022-09-30
+B|2022|shonan|8945000000|1113000000|2022-09-30
+B|2022|kawai|3330000000|545000000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2563000000|-204000000|2022-09-30
+B|2023|morijyuku|15530000000|3725000000|2023-09-30
+B|2023|shonan|8798000000|745000000|2023-09-30
+B|2023|kawai|3106000000|312000000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2927000000|-1011000000|2023-09-30
+B|2024|morijyuku|16315000000|3925000000|2024-09-30
+B|2024|shonan|9086000000|679000000|2024-09-30
+B|2024|kawai|3121000000|273000000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3336000000|-1282000000|2024-09-30
+B|2025|morijyuku|18562000000|4779000000|2025-09-30
+B|2025|shonan|9295000000|740000000|2025-09-30
+B|2025|kawai|3355000000|398000000|2025-09-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3914000000|-1207000000|2025-09-30
+B|2026|morijyuku|20651000000|5577000000|2026-09-30
+B|2026|shonan|9680000000|718000000|2026-09-30
+B|2026|kawai|3608000000|488000000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4295000000|-880000000|2026-09-30

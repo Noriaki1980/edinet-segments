@@ -1,0 +1,49 @@
+#|7162|アストマックス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Asset management, Reportable segments[member]|2087255000|185003000|2018-03-31
+B|2018|proprietary commodity dealing activities, Reportable segments[member]|538922000|-41480000|2018-03-31
+B|2018|Renewable energy, Reportable segments[member]|662209000|-78960000|2018-03-31
+B|2018|Retail of electricity-related business, Reportable segment [member]|2888658000|-60814000|2018-03-31
+B|2018|Adjustments|8974000|-5328000|2018-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31220000|-33639000|2019-03-31
+B|2019|Asset management, Reportable segments[member]|1974352000|168500000|2019-03-31
+B|2019|proprietary commodity dealing activities, Reportable segments[member]|485432000|10384000|2019-03-31
+B|2019|Renewable energy, Reportable segments[member]|561730000|7749000|2019-03-31
+B|2019|Retail of electricity-related business, Reportable segment [member]|8067973000|-14506000|2019-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|112596000|-32980000|2020-03-31
+B|2020|Asset management, Reportable segments[member]|100827000|-27712000|2020-03-31
+B|2020|proprietary commodity dealing activities, Reportable segments[member]|426771000|-56067000|2020-03-31
+B|2020|Renewable energy, Reportable segments[member]|1568325000|34932000|2020-03-31
+B|2020|Retail of electricity-related business, Reportable segment [member]|9723924000|18841000|2020-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|29352000|-21063000|2021-03-31
+B|2021|Asset management, Reportable segments[member]|133619000|-115415000|2021-03-31
+B|2021|proprietary commodity dealing activities, Reportable segments[member]|641059000|203659000|2021-03-31
+B|2021|Renewable energy, Reportable segments[member]|1322431000|-324000|2021-03-31
+B|2021|Retail of electricity-related business, Reportable segment [member]|10004758000|302286000|2021-03-31
+B|2021|Retail Business, Reportable segment [member]|149093000|-196312000|2021-03-31
+B|2022|Renewable energy, Reportable segments[member]|562223000|-11105000|2022-03-31
+B|2022|Retail Business|381862000|-234341000|2022-03-31
+B|2022|Retail of electricity-related business|11309842000|875163000|2022-03-31
+B|2022|Asset management, Reportable segments[member]|148280000|-159193000|2022-03-31
+B|2022|proprietary commodity dealing activities|343747000|-45246000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23416000|-19350000|2022-03-31
+B|2023|Renewable energy, Reportable segments[member]|570185000|-12259000|2023-03-31
+B|2023|Retail of electricity-related business|9444763000|-537547000|2023-03-31
+B|2023|Retail Business|1116818000|-196413000|2023-03-31
+B|2023|Asset management|170416000|-45845000|2023-03-31
+B|2023|proprietary commodity dealing activities|457504000|33835000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14523000|-7358000|2023-03-31
+B|2024|Renewable energy|835722000|126909000|2024-03-31
+B|2024|Retail of electricity-related business|7910760000|382175000|2024-03-31
+B|2024|Retail Business|5585325000|124527000|2024-03-31
+B|2024|Asset management|186652000|3896000|2024-03-31
+B|2024|proprietary commodity dealing activities|337287000|-14124000|2024-03-31
+B|2025|Renewable energy, Reportable segments[member]|666982000|135696000|2025-03-31
+B|2025|Retail of electricity-related business|12855672000|-101010000|2025-03-31
+B|2025|Retail Business|6858921000|158452000|2025-03-31
+B|2025|Asset management, Reportable segments[member]|195661000|36565000|2025-03-31
+B|2025|proprietary commodity dealing activities, Reportable segments[member]|89441000|-231480000|2025-03-31
+B|2026|Renewable energy|850867000|-46615000|2026-03-31
+B|2026|Retail of electricity-related business|18670688000|2846628000|2026-03-31
+B|2026|Retail Business|5595546000|72755000|2026-03-31
+B|2026|proprietary commodity dealing activities|133880000|-171998000|2026-03-31
+B|2026|Adjustments|7363000|-166288000|2026-03-31

@@ -1,0 +1,33 @@
+#|7148|株式会社ＦＰＧ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
+B|2017|FPG|19874436000|13866227000|2017-09-30
+B|2017|FPG Securities|202563000|-29852000|2017-09-30
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|994805000|34624000|2017-09-30
+B|2018|FPG|19917727000|12038968000|2018-09-30
+B|2018|FPG Securities|204644000|-54025000|2018-09-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1921459000|541261000|2018-09-30
+B|2019|FPG|25049391000|14291038000|2019-09-30
+B|2019|FPG Securities|140276000|-60379000|2019-09-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1405942000|123989000|2019-09-30
+B|2020|FPG|10884044000|1856045000|2020-09-30
+B|2020|FPG AMENTUM|1218429000|30577000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|605848000|-146517000|2020-09-30
+B|2021|FPG|12919579000|5516994000|2021-09-30
+B|2021|FPG AMENTUM|1030899000|-36248000|2021-09-30
+B|2021|FPG Trust|135564000|671834000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|838094000|-42043000|2021-09-30
+B|2023|Leasing Fund Business|22184000000|17430000000|2023-09-30
+B|2023|Domestic Real Estate Fund Business|45076000000|5795000000|2023-09-30
+B|2023|International Real Estate Fund Business|2823000000|2397000000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1064000000|683000000|2023-09-30
+B|2024|Leasing Fund Business|29278000000|26119000000|2024-09-30
+B|2024|Domestic Real Estate Fund Business|75093000000|9725000000|2024-09-30
+B|2024|International Real Estate Fund Business|2731000000|2352000000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|678000000|150000000|2024-09-30
+B|2025|Leasing Fund Business|29842000000|23145000000|2025-09-30
+B|2025|Domestic Real Estate Fund Business|95988000000|10076000000|2025-09-30
+B|2025|International Real Estate Fund Business|3516000000|3105000000|2025-09-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|417000000|-282000000|2025-09-30
+B|2026|Leasing Fund Business|31211000000|27238000000|2026-09-30
+B|2026|Domestic Real Estate Fund Business|49809000000|8831000000|2026-09-30
+B|2026|International Real Estate Fund Business|64000000|61000000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|725000000|-104000000|2026-09-30

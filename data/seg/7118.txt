@@ -1,0 +1,10 @@
+#|7118|株式会社伸和ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 3 FYs
+B|2024|Food and beverage business|3673878000|439198000|2024-03-31
+B|2024|Prepared food sales business|2065984000|199516000|2024-03-31
+B|2024|Wholesale Business|131831000|-1433000|2024-03-31
+B|2025|Food and beverage business|4030924000|495406000|2025-03-31
+B|2025|Prepared food sales business|2196822000|206893000|2025-03-31
+B|2025|Wholesale Business|149118000|15629000|2025-03-31
+B|2026|Food and beverage business|4193570000|511102000|2026-03-31
+B|2026|Prepared food sales business|2391751000|208531000|2026-03-31
+B|2026|Wholesale Business|114543000|28675000|2026-03-31
