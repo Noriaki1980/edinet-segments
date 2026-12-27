@@ -1,0 +1,17 @@
+#|7314|株式会社小田原機器|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 8 FYs
+B|2018|Fare collection equipment business|3148047000|-1068933000|2018-12-31
+B|2018|System development business|193128000|15727000|2018-12-31
+B|2019|Fare collection equipment business|6012880000|239540000|2019-12-31
+B|2019|System development business|205298000|19958000|2019-12-31
+B|2020|Fare collection equipment business|4465413000|193250000|2020-12-31
+B|2020|System development business|314907000|-14476000|2020-12-31
+B|2021|Fare collection equipment business|3143357000|140547000|2021-12-31
+B|2021|System development business|440325000|25738000|2021-12-31
+B|2022|Fare collection equipment business|4274974000|23510000|2022-12-31
+B|2022|System development business|412490000|24908000|2022-12-31
+B|2023|Fare collection equipment business|3503116000|189893000|2023-12-31
+B|2023|System development business|427340000|74561000|2023-12-31
+B|2024|Fare collection equipment business|5549074000|223114000|2024-12-31
+B|2024|System development business|560944000|95263000|2024-12-31
+B|2025|Fare collection equipment business|7025868000|51177000|2025-12-31
+B|2025|System development business|647085000|37031000|2025-12-31

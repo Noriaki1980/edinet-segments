@@ -1,0 +1,37 @@
+#|7267|本田技研工業株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Motorcycle business, Reportable segment [member]|2038712000000|267015000000|2018-03-31
+B|2018|Automobile business, Reportable segment [member]|10852171000000|373840000000|2018-03-31
+B|2018|Financial services business, Reportable segment [member]|2123194000000|196067000000|2018-03-31
+B|2018|Power product and other businesses, Reportable segment [member]|347069000000|-3364000000|2018-03-31
+B|2019|Motorcycle business, Reportable segment [member]|2100155000000|291642000000|2019-03-31
+B|2019|Automobile business, Reportable segment [member]|11072117000000|209694000000|2019-03-31
+B|2019|Power product and other businesses, Reportable segment [member]|350990000000|-10911000000|2019-03-31
+B|2019|Financial services business, Reportable segment [member]|2365355000000|235945000000|2019-03-31
+B|2020|Motorcycle business, Reportable segment [member]|2059335000000|285668000000|2020-03-31
+B|2020|Automobile business, Reportable segment [member]|9959080000000|153323000000|2020-03-31
+B|2020|Life creation and other businesses, Reportable segment [member]|325629000000|-25058000000|2020-03-31
+B|2020|Financial services business, Reportable segment [member]|2586965000000|219704000000|2020-03-31
+B|2021|Motorcycle business, Reportable segment [member]|1787283000000|224608000000|2021-03-31
+B|2021|Automobile business, Reportable segment [member]|8567205000000|90255000000|2021-03-31
+B|2021|Life creation and other businesses, Reportable segment [member]|321737000000|-11635000000|2021-03-31
+B|2021|Financial services business, Reportable segment [member]|2494294000000|356980000000|2021-03-31
+B|2022|Motorcycle business, Reportable segment [member]|2185253000000|311492000000|2022-03-31
+B|2022|Automobile business, Reportable segment [member]|9147498000000|236207000000|2022-03-31
+B|2022|Life creation and other businesses, Reportable segment [member]|399278000000|-9499000000|2022-03-31
+B|2022|Financial services business, Reportable segment [member]|2820667000000|333032000000|2022-03-31
+B|2023|Motorcycle business, Reportable segment [member]|2908983000000|488709000000|2023-03-31
+B|2023|Automobile business, Reportable segment [member]|10593519000000|-16629000000|2023-03-31
+B|2023|Power product and other businesses, Reportable segment [member]|451125000000|22832000000|2023-03-31
+B|2023|Financial services business, Reportable segment [member]|2954098000000|285857000000|2023-03-31
+B|2024|Motorcycle business|3220168000000|556232000000|2024-03-31
+B|2024|Automobile business, Reportable segment [member]|13567565000000|560649000000|2024-03-31
+B|2024|Power product and other businesses|392261000000|-8882000000|2024-03-31
+B|2024|Financial services business|3248808000000|273978000000|2024-03-31
+B|2025|Motorcycle business|3626603000000|663443000000|2025-03-31
+B|2025|Power product and other businesses, Reportable segment [member]|385158000000|-9444000000|2025-03-31
+B|2025|Automobile business, Reportable segment [member]|14169240000000|243853000000|2025-03-31
+B|2025|Financial services business|3507766000000|315634000000|2025-03-31
+B|2026|Motorcycle business|4018837000000|731926000000|2026-03-31
+B|2026|Power product and other businesses|384927000000|-10664000000|2026-03-31
+B|2026|Automobile business|13863362000000|-1411140000000|2026-03-31
+B|2026|Financial services business|3529484000000|275532000000|2026-03-31

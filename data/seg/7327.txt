@@ -1,0 +1,41 @@
+#|7327|株式会社第四北越フィナンシャルグループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Banking business, Reportable segments [member]|95117000000|19849000000|2019-03-31
+B|2019|Leasing business, Reportable segments [member]|19676000000|1034000000|2019-03-31
+B|2019|Securities business, Reportable segments [member]|4200000000|1497000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3483000000|5262000000|2019-03-31
+B|2019|Adjustments|-4469000000|-10938000000|2019-03-31
+B|2020|Banking business, Reportable segments [member]|128407000000|20842000000|2020-03-31
+B|2020|Leasing business, Reportable segments [member]|21368000000|839000000|2020-03-31
+B|2020|Securities business, Reportable segments [member]|4161000000|1169000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4269000000|8208000000|2020-03-31
+B|2020|Adjustments|-3508000000|-11650000000|2020-03-31
+B|2021|Banking business, Reportable segments [member]|114207000000|14791000000|2021-03-31
+B|2021|Leasing business, Reportable segments [member]|21327000000|913000000|2021-03-31
+B|2021|Securities business, Reportable segments [member]|5733000000|1871000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4234000000|8120000000|2021-03-31
+B|2021|Adjustments|-2370000000|-8196000000|2021-03-31
+B|2022|Banking business, Reportable segments [member]|106101000000|18267000000|2022-03-31
+B|2022|Leasing business, Reportable segments [member]|20654000000|759000000|2022-03-31
+B|2022|Securities business, Reportable segments [member]|5600000000|2811000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5123000000|11306000000|2022-03-31
+B|2022|Adjustments|-1768000000|-9599000000|2022-03-31
+B|2023|Banking business|120376000000|22568000000|2023-03-31
+B|2023|Leasing business|20154000000|366000000|2023-03-31
+B|2023|Securities business|4131000000|1268000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4966000000|10434000000|2023-03-31
+B|2023|Adjustments|-870000000|-9589000000|2023-03-31
+B|2024|Banking business|148394000000|25417000000|2024-03-31
+B|2024|Leasing business|20349000000|923000000|2024-03-31
+B|2024|Securities business, Reportable segments [member]|5170000000|2039000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8488000000|10245000000|2024-03-31
+B|2024|Adjustments|-343000000|-7757000000|2024-03-31
+B|2025|Banking business|160032000000|35127000000|2025-03-31
+B|2025|Leasing business|21289000000|1060000000|2025-03-31
+B|2025|Securities business|5143000000|1948000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8208000000|10935000000|2025-03-31
+B|2025|Adjustments|-27000000|-7959000000|2025-03-31
+B|2026|Banking business|224425000000|56707000000|2026-03-31
+B|2026|Leasing business|22354000000|46000000|2026-03-31
+B|2026|Securities business, Reportable segments [member]|5863000000|2409000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8633000000|16274000000|2026-03-31
+B|2026|Adjustments|-1023000000|-14322000000|2026-03-31

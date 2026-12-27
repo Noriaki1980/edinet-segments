@@ -1,0 +1,29 @@
+#|7222|日産車体株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automobile related report, Reportable segments[member]|551695000000|1041000000|2018-03-31
+B|2018|Meintenance of equipment, Reportable segment [member]|2604000000|60000000|2018-03-31
+B|2018|IT-related services, Reportable segment [member]|2342000000|152000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1959000000|99000000|2018-03-31
+B|2019|Automobile related report|596765000000|7586000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6117000000|164000000|2019-03-31
+B|2020|Automobile related report|492654000000|9025000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6177000000|217000000|2020-03-31
+B|2021|Automobile related report|357354000000|189000000|2021-03-31
+B|2021|Facility maintenance report|1109000000|42000000|2021-03-31
+B|2021|IT service report|2641000000|104000000|2021-03-31
+B|2021|Temporary staffing report|1763000000|69000000|2021-03-31
+B|2022|Automobile related report|209350000000|-3803000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6009000000|338000000|2022-03-31
+B|2023|Automobile related report|300913000000|4008000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6607000000|401000000|2023-03-31
+B|2024|Automobile related report|293921000000|500000000|2024-03-31
+B|2024|Facility maintenance report|874000000|156000000|2024-03-31
+B|2024|IT service report|3989000000|191000000|2024-03-31
+B|2024|Temporary staffing report|2286000000|130000000|2024-03-31
+B|2025|Automobile related report|343480000000|4497000000|2025-03-31
+B|2025|Facility maintenance report|1224000000|228000000|2025-03-31
+B|2025|IT service report|3452000000|317000000|2025-03-31
+B|2025|Temporary staffing report|2349000000|131000000|2025-03-31
+B|2026|Automobile related report|397590000000|13676000000|2026-03-31
+B|2026|Facility maintenance report|872000000|22000000|2026-03-31
+B|2026|IT service report|3169000000|203000000|2026-03-31
+B|2026|Temporary staffing report|2167000000|192000000|2026-03-31

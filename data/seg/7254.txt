@@ -1,0 +1,28 @@
+#|7254|株式会社ユニバンス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Transmission and Transfer Units business|31701222000|-130954000|2018-03-31
+B|2018|Automotive Parts business|26975411000|877247000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52919000|59585000|2018-03-31
+B|2019|Transmission and Transfer Units business|34237569000|1131737000|2019-03-31
+B|2019|Automotive Parts business|25625585000|424094000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|60916000|84619000|2019-03-31
+B|2020|Transmission and Transfer Units business|32845246000|-201123000|2020-03-31
+B|2020|Automotive Parts business|23382206000|-403135000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|61081000|70256000|2020-03-31
+B|2021|Transmission and Transfer Units business|26627606000|-1018685000|2021-03-31
+B|2021|Automotive Parts business|19575077000|353789000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|46629000|13163000|2021-03-31
+B|2022|Transmission and Transfer Units business|31718139000|2096044000|2022-03-31
+B|2022|Automotive Parts business|17300236000|891817000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|42770000|49906000|2022-03-31
+B|2023|Transmission and Transfer Units business|31476066000|1259213000|2023-03-31
+B|2023|Automotive Parts business|17092372000|-121933000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33265000|16557000|2023-03-31
+B|2024|Transmission and Transfer Units business|34114862000|3490122000|2024-03-31
+B|2024|Automotive Parts business|18617134000|858785000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|39783000|19807000|2024-03-31
+B|2025|Transmission and Transfer Units business|35499682000|4195658000|2025-03-31
+B|2025|Automotive Parts business|18384202000|-179319000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32022000|8939000|2025-03-31
+B|2026|Transmission and Transfer Units business|37443760000|5206067000|2026-03-31
+B|2026|Automotive Parts business|19065649000|-219368000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33167000|19363000|2026-03-31

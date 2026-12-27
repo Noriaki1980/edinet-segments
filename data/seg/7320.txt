@@ -1,0 +1,19 @@
+#|7320|Solvvy株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 6 FYs
+B|2021|Business Process Outsourcing|1002363000|449295000|2021-06-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|120295000|-9843000|2021-06-30
+B|2022|Business Process Outsourcing|1244080000|541542000|2022-06-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|138855000|-3202000|2022-06-30
+B|2023|HomeworthTech business|2256685000|120717000|2023-06-30
+B|2023|ExtendTech business|1624446000|659725000|2023-06-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38859000|-38837000|2023-06-30
+B|2024|HomeworthTech business|2978309000|146546000|2024-06-30
+B|2024|ExtendTech business|2316528000|1153848000|2024-06-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|64216000|-60079000|2024-06-30
+B|2025|HomeworthTech business|3775008000|1475644000|2025-06-30
+B|2025|ExtendTech business|2441991000|1720012000|2025-06-30
+B|2025|LifeTech business|457938000|135880000|2025-06-30
+B|2025|FinTech business|30794000|-26497000|2025-06-30
+B|2026|HomeworthTech business|4399619000|1880891000|2026-06-30
+B|2026|ExtendTech business|2626786000|1832824000|2026-06-30
+B|2026|LifeTech business|620888000|172749000|2026-06-30
+B|2026|FinTech business|31912000|10913000|2026-06-30

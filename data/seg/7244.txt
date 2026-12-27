@@ -1,0 +1,25 @@
+#|7244|市光工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-12-31 · 9 FYs
+B|2016|Autoparts, Reportable segments [member]|104666000000|4794000000|2016-12-31
+B|2016|Automobile supplies, Reportable segments [member]|7178000000|-33000000|2016-12-31
+B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1350000000|22000000|2016-12-31
+B|2017|Autoparts, Reportable segments [member]|87315000000|4201000000|2017-12-31
+B|2017|Automobile supplies, Reportable segments [member]|5686000000|-259000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1068000000|38000000|2017-12-31
+B|2018|Autoparts, Reportable segments [member]|131598000000|8750000000|2018-12-31
+B|2018|Automobile supplies, Reportable segments [member]|7645000000|263000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1356000000|3000000|2018-12-31
+B|2019|Autoparts, Reportable segments [member]|124399000000|6305000000|2019-12-31
+B|2019|Automobile supplies, Reportable segments [member]|7488000000|209000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1165000000|-82000000|2019-12-31
+B|2020|Autoparts, Reportable segments [member]|106085000000|2282000000|2020-12-31
+B|2020|Automobile supplies, Reportable segments [member]|6900000000|230000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|873000000|-71000000|2020-12-31
+B|2021|Autoparts, Reportable segments [member]|117810000000|5079000000|2021-12-31
+B|2021|Automobile supplies, Reportable segments [member]|7244000000|435000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|455000000|44000000|2021-12-31
+B|2022|Autoparts, Reportable segments [member]|127889000000|3460000000|2022-12-31
+B|2022|Automobile supplies, Reportable segments [member]|7561000000|472000000|2022-12-31
+B|2023|Autoparts|137820000000|7063000000|2023-12-31
+B|2023|Automobile supplies|8076000000|357000000|2023-12-31
+B|2024|Autoparts|121345000000|4679000000|2024-12-31
+B|2024|Automobile supplies|4198000000|206000000|2024-12-31

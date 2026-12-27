@@ -1,0 +1,50 @@
+#|7224|新明和工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Aircraft, Reportable segments[member]|40699000000|1368000000|2018-03-31
+B|2018|Special purpose trucks, Reportable segments [member]|90317000000|6313000000|2018-03-31
+B|2018|Industrial machinery and environmental systems, Reportable segments [member]|30099000000|2468000000|2018-03-31
+B|2018|Parking systems, Reportable segments [member]|31979000000|1780000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14239000000|1049000000|2018-03-31
+B|2019|Aircraft, Reportable segments[member]|43635000000|649000000|2019-03-31
+B|2019|Special purpose trucks, Reportable segments [member]|92333000000|6544000000|2019-03-31
+B|2019|Industrial machinery and environmental systems, Reportable segments [member]|33810000000|2474000000|2019-03-31
+B|2019|Parking systems, Reportable segments [member]|33863000000|2343000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13654000000|1037000000|2019-03-31
+B|2020|Aircraft, Reportable segments[member]|38950000000|1551000000|2020-03-31
+B|2020|Special purpose trucks, Reportable segments [member]|94627000000|6802000000|2020-03-31
+B|2020|Industrial machinery and environmental systems, Reportable segments [member]|38370000000|2748000000|2020-03-31
+B|2020|Parking systems, Reportable segments [member]|37805000000|3223000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17476000000|1193000000|2020-03-31
+B|2021|Aircraft, Reportable segments[member]|25957000000|-808000000|2021-03-31
+B|2021|Special purpose trucks, Reportable segments [member]|94777000000|6707000000|2021-03-31
+B|2021|Industrial machinery and environmental systems, Reportable segments [member]|37195000000|2989000000|2021-03-31
+B|2021|Parking systems, Reportable segments [member]|35228000000|3228000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16066000000|1445000000|2021-03-31
+B|2022|Aircraft, Reportable segments[member]|19137000000|-875000000|2022-03-31
+B|2022|Special purpose trucks, Reportable segments [member]|97190000000|5354000000|2022-03-31
+B|2022|Industrial machinery and environmental systems, Reportable segments [member]|46348000000|4876000000|2022-03-31
+B|2022|Parking systems, Reportable segments [member]|38099000000|3066000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16047000000|955000000|2022-03-31
+B|2023|Special purpose trucks|91311000000|707000000|2023-03-31
+B|2023|Parking systems, Reportable segments [member]|38627000000|2686000000|2023-03-31
+B|2023|Industrial machinery and environmental systems, Reportable segments [member]|33425000000|2923000000|2023-03-31
+B|2023|Fluid|24485000000|3916000000|2023-03-31
+B|2023|Aircraft|23136000000|1397000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14188000000|739000000|2023-03-31
+B|2024|Special purpose trucks|100523000000|2313000000|2024-03-31
+B|2024|Parking systems, Reportable segments [member]|41338000000|2765000000|2024-03-31
+B|2024|Industrial machinery and environmental systems|42985000000|3359000000|2024-03-31
+B|2024|Fluid|26330000000|4103000000|2024-03-31
+B|2024|Aircraft|31915000000|2187000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13968000000|667000000|2024-03-31
+B|2025|Special purpose trucks|108204000000|4899000000|2025-03-31
+B|2025|Parking systems, Reportable segments [member]|45748000000|3333000000|2025-03-31
+B|2025|Industrial machinery and environmental systems|33270000000|2208000000|2025-03-31
+B|2025|Fluid|27512000000|4382000000|2025-03-31
+B|2025|Aircraft|33706000000|1970000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18000000000|1462000000|2025-03-31
+B|2026|Special purpose trucks|117583000000|6166000000|2026-03-31
+B|2026|Parking systems|50745000000|4922000000|2026-03-31
+B|2026|Industrial machinery and environmental systems|27323000000|571000000|2026-03-31
+B|2026|Fluid, Reportable segment [member]|29986000000|4679000000|2026-03-31
+B|2026|Aircraft|41558000000|2593000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17827000000|1512000000|2026-03-31

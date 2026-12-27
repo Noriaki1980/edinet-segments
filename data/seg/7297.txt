@@ -1,0 +1,21 @@
+#|7297|株式会社カーメイト|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Car business, Reportable segments [member]|14983342000|2554165000|2018-03-31
+B|2018|Outdoor leisure and sports business, Reportable segments [member]|1616304000|130115000|2018-03-31
+B|2018|Nursing business, Reportable segments [member]|3509114000|35951000|2018-03-31
+B|2019|Car business, Reportable segments [member]|14676668000|1619473000|2019-03-31
+B|2019|Outdoor leisure and sports business, Reportable segments [member]|1585430000|110158000|2019-03-31
+B|2019|Nursing business, Reportable segments [member]|2802631000|108602000|2019-03-31
+B|2020|Car business, Reportable segments [member]|15398693000|2230589000|2020-03-31
+B|2020|Outdoor leisure and sports business, Reportable segments [member]|1317412000|3308000|2020-03-31
+B|2021|Car business, Reportable segments [member]|14547876000|2349420000|2021-03-31
+B|2021|Outdoor leisure and sports business, Reportable segments [member]|1175303000|27991000|2021-03-31
+B|2022|Car business, Reportable segments [member]|14656688000|2186421000|2022-03-31
+B|2022|Outdoor leisure and sports business, Reportable segments [member]|1264136000|159769000|2022-03-31
+B|2023|Car business|14907861000|1298325000|2023-03-31
+B|2023|Outdoor leisure and sports business|1740982000|165154000|2023-03-31
+B|2024|Car business|14380812000|1125527000|2024-03-31
+B|2024|Outdoor leisure and sports business|1575006000|136745000|2024-03-31
+B|2025|Car business|14019614000|1291895000|2025-03-31
+B|2025|Outdoor leisure and sports business|1503843000|88068000|2025-03-31
+B|2026|Car business|12854110000|1424533000|2026-03-31
+B|2026|Outdoor leisure and sports business|1709005000|267331000|2026-03-31

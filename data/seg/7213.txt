@@ -1,0 +1,28 @@
+#|7213|レシップホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Transport Equipment Operations|10785435000|-267057000|2018-03-31
+B|2018|Industrial Equipment Operations|4919944000|75652000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43754000|6946000|2018-03-31
+B|2019|Transport Equipment Operations|15977328000|986346000|2019-03-31
+B|2019|Industrial Equipment Operations|5517202000|75903000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43870000|5156000|2019-03-31
+B|2020|Transport Equipment Operations|20171231000|1817269000|2020-03-31
+B|2020|Industrial Equipment Operations|5836650000|84760000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43383000|2633000|2020-03-31
+B|2021|Transport Equipment Operations|10393189000|18464000|2021-03-31
+B|2021|Industrial Equipment Operations|5118649000|-12780000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|41796000|6691000|2021-03-31
+B|2022|Transport Equipment Operations|10501892000|379875000|2022-03-31
+B|2022|Industrial Equipment Operations|3536173000|-173638000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37688000|6579000|2022-03-31
+B|2023|Transport Equipment Operations|10080246000|-256031000|2023-03-31
+B|2023|Industrial Equipment Operations|4135866000|-11002000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37478000|8738000|2023-03-31
+B|2024|Transport Equipment Operations|18096115000|2785061000|2024-03-31
+B|2024|Industrial Equipment Operations|4551195000|436197000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37328000|4955000|2024-03-31
+B|2025|Transport Equipment Operations|21689742000|3418095000|2025-03-31
+B|2025|Industrial Equipment Operations|4204822000|152914000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37328000|6822000|2025-03-31
+B|2026|Transport Equipment Operations|20034922000|1190536000|2026-03-31
+B|2026|Industrial Equipment Operations|3825961000|137922000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37328000|3909000|2026-03-31

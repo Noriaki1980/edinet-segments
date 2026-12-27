@@ -1,0 +1,38 @@
+#|7231|トピー工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Steel Business|71525000000|1925000000|2018-03-31
+B|2018|Automobile and Industrial Machinery Components Business|142790000000|8433000000|2018-03-31
+B|2018|power generation|9596000000|871000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6548000000|1465000000|2018-03-31
+B|2019|Steel Business|80442000000|2248000000|2019-03-31
+B|2019|Automobile and Industrial Machinery Components Business|188175000000|7833000000|2019-03-31
+B|2019|power generation|10567000000|1228000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7041000000|1550000000|2019-03-31
+B|2020|Steel Business|73404000000|4142000000|2020-03-31
+B|2020|Automobile and Industrial Machinery Components Business|174015000000|1657000000|2020-03-31
+B|2020|power generation|9326000000|852000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6558000000|893000000|2020-03-31
+B|2021|Steel Business|75657000000|1293000000|2021-03-31
+B|2021|Automobile and Industrial Machinery Components Business|136113000000|-221000000|2021-03-31
+B|2021|power generation|7583000000|165000000|2021-03-31
+B|2021|Science|855000000|-1162000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4911000000|278000000|2021-03-31
+B|2022|Steel Business|88915000000|-625000000|2022-03-31
+B|2022|Automobile and Industrial Machinery Components Business|166542000000|4813000000|2022-03-31
+B|2022|Science|956000000|-161000000|2022-03-31
+B|2022|power generation|9718000000|-1957000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5045000000|486000000|2022-03-31
+B|2023|Steel Business|107971000000|8038000000|2023-03-31
+B|2023|Automobile and Industrial Machinery Components Business|198147000000|4016000000|2023-03-31
+B|2023|Business Development|1043000000|155000000|2023-03-31
+B|2023|power generation|21957000000|-566000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5375000000|492000000|2023-03-31
+B|2024|Steel Business|110822000000|9638000000|2024-03-31
+B|2024|Automobile and Industrial Machinery Components Business|201632000000|5426000000|2024-03-31
+B|2024|power generation|14100000000|-190000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7436000000|717000000|2024-03-31
+B|2025|Steel Business|102618000000|6355000000|2025-03-31
+B|2025|Automobile and Industrial Machinery Components Business|190745000000|4447000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7246000000|428000000|2025-03-31
+B|2026|Steel Business|89226000000|2470000000|2026-03-31
+B|2026|Automobile and Industrial Machinery Components Business|201635000000|10917000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6889000000|882000000|2026-03-31

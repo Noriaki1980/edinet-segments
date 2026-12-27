@@ -1,0 +1,18 @@
+#|7337|株式会社ひろぎんホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Banking, Reportable segments [member]|106014000000|31080000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9463000000|13118000000|2021-03-31
+B|2022|Banking, Reportable segments [member]|110442000000|22882000000|2022-03-31
+B|2022|Leasing [member]|21370000000|1133000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14272000000|12605000000|2022-03-31
+B|2023|Banking, Reportable segment [member]|126442000000|16445000000|2023-03-31
+B|2023|Leasing, Reportable segment [member]|21969000000|928000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11823000000|18636000000|2023-03-31
+B|2024|Banking, Reportable segment [member]|151569000000|31487000000|2024-03-31
+B|2024|Leasing, Reportable segment [member]|22113000000|1042000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12388000000|22302000000|2024-03-31
+B|2025|Banking|167062000000|47716000000|2025-03-31
+B|2025|Leasing|22697000000|1474000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11608000000|24934000000|2025-03-31
+B|2026|Banking|214414000000|56905000000|2026-03-31
+B|2026|Leasing|23465000000|1438000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13334000000|10704000000|2026-03-31

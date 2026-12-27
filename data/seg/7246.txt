@@ -1,0 +1,28 @@
+#|7246|プレス工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automobile|177645000000|12851000000|2018-03-31
+B|2018|Construction machinery|32264000000|2399000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2210000000|22000000|2018-03-31
+B|2019|Automobile|182573000000|15194000000|2019-03-31
+B|2019|Construction machinery|35428000000|2380000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2659000000|157000000|2019-03-31
+B|2020|Automobile|174658000000|10372000000|2020-03-31
+B|2020|Construction machinery|27864000000|766000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2769000000|214000000|2020-03-31
+B|2021|Automobile|125503000000|6977000000|2021-03-31
+B|2021|Construction machinery|25183000000|950000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3038000000|270000000|2021-03-31
+B|2022|Automobile|124946000000|13852000000|2022-03-31
+B|2022|Construction machinery|32266000000|1697000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2847000000|192000000|2022-03-31
+B|2023|Automobile|149836000000|15661000000|2023-03-31
+B|2023|Construction machinery|32377000000|813000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2630000000|99000000|2023-03-31
+B|2024|Automobile|162493000000|16083000000|2024-03-31
+B|2024|Construction machinery|32213000000|367000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3109000000|166000000|2024-03-31
+B|2025|Automobile|158203000000|13167000000|2025-03-31
+B|2025|Construction machinery|28718000000|-415000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2962000000|160000000|2025-03-31
+B|2026|Automobile|166558000000|16054000000|2026-03-31
+B|2026|Construction machinery|32664000000|945000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2943000000|189000000|2026-03-31

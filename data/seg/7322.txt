@@ -1,0 +1,33 @@
+#|7322|株式会社三十三フィナンシャルグループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Bank|58148000000|10116000000|2019-03-31
+B|2019|Lease|12982000000|176000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1919000000|3019000000|2019-03-31
+B|2019|Adjustments|-3410000000|-5528000000|2019-03-31
+B|2020|Bank|56467000000|9636000000|2020-03-31
+B|2020|Lease|14406000000|1051000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2544000000|4640000000|2020-03-31
+B|2020|Adjustments|-2302000000|-9150000000|2020-03-31
+B|2021|Bank|64283000000|9190000000|2021-03-31
+B|2021|Lease|15321000000|495000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2098000000|4026000000|2021-03-31
+B|2021|Adjustments|-5459000000|-10299000000|2021-03-31
+B|2022|Bank|52555000000|7237000000|2022-03-31
+B|2022|Lease|16890000000|-480000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1832000000|3131000000|2022-03-31
+B|2022|Adjustments|-798000000|-5003000000|2022-03-31
+B|2023|Bank|50570000000|8864000000|2023-03-31
+B|2023|Lease|14486000000|635000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1782000000|2828000000|2023-03-31
+B|2023|Adjustments|-937000000|-3590000000|2023-03-31
+B|2024|Bank|52096000000|10174000000|2024-03-31
+B|2024|Lease|14486000000|313000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1925000000|2821000000|2024-03-31
+B|2024|Adjustments|-660000000|-3552000000|2024-03-31
+B|2025|Bank|59597000000|11689000000|2025-03-31
+B|2025|Lease|14490000000|406000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1677000000|3519000000|2025-03-31
+B|2025|Adjustments|-852000000|-3863000000|2025-03-31
+B|2026|Bank|75382000000|16494000000|2026-03-31
+B|2026|Lease|17181000000|148000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1681000000|3989000000|2026-03-31
+B|2026|Adjustments|-457000000|-3984000000|2026-03-31

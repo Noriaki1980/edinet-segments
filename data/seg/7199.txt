@@ -1,0 +1,28 @@
+#|7199|プレミアグループ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Finance|12094000000||2021-03-31
+B|2021|Automobile Warranty|4059000000||2021-03-31
+B|2021|Auto mobility|1671000000||2021-03-31
+B|2022|Finance|13518000000||2022-03-31
+B|2022|Automobile Warranty|4446000000||2022-03-31
+B|2022|Auto mobility|2863000000||2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000000||2022-03-31
+B|2023|Finance|15020000000||2023-03-31
+B|2023|Automobile Warranty|6422000000||2023-03-31
+B|2023|Auto mobility|2944000000||2023-03-31
+B|2023|Car premiere|871000000||2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5000000||2023-03-31
+B|2023|Reconciling items|1000000||2023-03-31
+B|2024|Finance|17810000000|4699000000|2024-03-31
+B|2024|Automobile Warranty|7851000000|858000000|2024-03-31
+B|2024|Auto mobility|5874000000|673000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10000000|58000000|2024-03-31
+B|2024|Reconciling items|1000000|-94000000|2024-03-31
+B|2025|Finance|20151000000|4570000000|2025-03-31
+B|2025|Automobile Warranty|6986000000|1122000000|2025-03-31
+B|2025|Auto mobility|9254000000|1174000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15000000|46000000|2025-03-31
+B|2025|Reconciling items|2000000|-98000000|2025-03-31
+B|2026|Finance|24801000000|4735000000|2026-03-31
+B|2026|Automobile Warranty|8010000000|1334000000|2026-03-31
+B|2026|Auto mobility|11066000000|2243000000|2026-03-31
+B|2026|Reconciling items|166000000|85000000|2026-03-31

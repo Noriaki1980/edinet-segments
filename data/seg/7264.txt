@@ -1,0 +1,26 @@
+#|7264|株式会社ムロコーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Vehicle-related parts business, Reportable segments[member]|19137672000|2692848000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|946132000|168763000|2018-03-31
+B|2019|Vehicle-related parts business, Reportable segments[member]|19416371000|2628785000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|952569000|83024000|2019-03-31
+B|2020|Metal related parts business, Reportable segment [member]|18571059000|1863239000|2020-03-31
+B|2020|Resin related prats business, Reportable segment [member]|1886856000|26604000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|943963000|113772000|2020-03-31
+B|2021|Metal related parts business, Reportable segment [member]|16701040000|1651381000|2021-03-31
+B|2021|Resin related prats business, Reportable segment [member]|1444254000|-69231000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|819893000|104407000|2021-03-31
+B|2022|Metal related parts business|17938721000|1879283000|2022-03-31
+B|2022|Resin related prats business, Reportable segment [member]|1688953000|-9124000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|905967000|119524000|2022-03-31
+B|2023|Metal related parts business|18994736000|1203673000|2023-03-31
+B|2023|Resin related prats business|1621155000|-95610000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1226191000|47673000|2023-03-31
+B|2024|Metal related parts business|20577227000|2260254000|2024-03-31
+B|2024|Resin related prats business|1661150000|12699000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1417589000|9190000|2024-03-31
+B|2025|Metal related parts business, Reportable segment [member]|19944499000|1835865000|2025-03-31
+B|2025|Resin related prats business, Reportable segment [member]|1426201000|-156415000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1219356000|-35306000|2025-03-31
+B|2026|Metal related parts business|20488058000|2192788000|2026-03-31
+B|2026|Resin related prats business, Reportable segment [member]|1514021000|-14734000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1141492000|-32933000|2026-03-31

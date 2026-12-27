@@ -1,0 +1,37 @@
+#|7313|テイ・エス　テック株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan, Reportable segment [member]|68050000000|9653000000|2018-03-31
+B|2018|Americas, Reportable segment [member]|223018000000|10189000000|2018-03-31
+B|2018|China, Reportable segment [member]|113954000000|24664000000|2018-03-31
+B|2018|Asia and Europe, Reportable segment [member]|74467000000|8083000000|2018-03-31
+B|2019|Japan, Reportable segment [member]|69984000000|11935000000|2019-03-31
+B|2019|Americas, Reportable segment [member]|194167000000|10041000000|2019-03-31
+B|2019|China, Reportable segment [member]|83595000000|16663000000|2019-03-31
+B|2019|Asia and Europe, Reportable segment [member]|64324000000|5425000000|2019-03-31
+B|2020|Japan, Reportable segment [member]|56691000000|6049000000|2020-03-31
+B|2020|Americas, Reportable segment [member]|175300000000|8054000000|2020-03-31
+B|2020|China, Reportable segment [member]|77636000000|15542000000|2020-03-31
+B|2020|Asia and Europe, Reportable segment [member]|50052000000|2109000000|2020-03-31
+B|2021|Japan, Reportable segment [member]|58396000000|7140000000|2021-03-31
+B|2021|Americas, Reportable segment [member]|141425000000|3368000000|2021-03-31
+B|2021|China, Reportable segment [member]|113784000000|23199000000|2021-03-31
+B|2021|Asia and Europe, Reportable segment [member]|32543000000|-2344000000|2021-03-31
+B|2022|Japan, Reportable segment [member]|61515000000|6261000000|2022-03-31
+B|2022|Americas, Reportable segment [member]|144192000000|-252000000|2022-03-31
+B|2022|China, Reportable segment [member]|111177000000|20000000000|2022-03-31
+B|2022|Asia and Europe, Reportable segment [member]|33074000000|1957000000|2022-03-31
+B|2023|Japan, Reportable segment [member]|61266000000|5151000000|2023-03-31
+B|2023|Americas, Reportable segment [member]|193333000000|-3199000000|2023-03-31
+B|2023|China, Reportable segment [member]|115985000000|18227000000|2023-03-31
+B|2023|Asia and Europe, Reportable segment [member]|38616000000|2175000000|2023-03-31
+B|2024|Japan, Reportable segment [member]|70340000000|7963000000|2024-03-31
+B|2024|Americas, Reportable segment [member]|239381000000|3276000000|2024-03-31
+B|2024|China, Reportable segment [member]|85254000000|9999000000|2024-03-31
+B|2024|Asia and Europe, Reportable segment [member]|46737000000|2612000000|2024-03-31
+B|2025|Japan|87995000000|10359000000|2025-03-31
+B|2025|Americas|262345000000|6111000000|2025-03-31
+B|2025|China, Reportable segment [member]|68019000000|7449000000|2025-03-31
+B|2025|Asia and Europe|42153000000|-925000000|2025-03-31
+B|2026|Japan|88812000000|9626000000|2026-03-31
+B|2026|Americas|260815000000|1466000000|2026-03-31
+B|2026|China|53541000000|6771000000|2026-03-31
+B|2026|Asia and Europe|39146000000|-466000000|2026-03-31

@@ -1,0 +1,5 @@
+#|7273|株式会社イクヨ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 2 FYs
+B|2025|auto parts|17686188000|43561000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50000000|-4281000|2025-03-31
+B|2026|auto parts|30097777000|906922000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|46806000|-366881000|2026-03-31

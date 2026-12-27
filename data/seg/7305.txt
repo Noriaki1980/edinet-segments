@@ -1,0 +1,37 @@
+#|7305|新家工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Steel pipe related, Reportable segments[member]|38342000000|1753000000|2018-03-31
+B|2018|Bicycle-related, Reportable segments[member]|821000000|-18000000|2018-03-31
+B|2018|Real estate rent business, Reportable segments[member]|438000000|370000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|133000000|15000000|2018-03-31
+B|2019|Steel pipe related, Reportable segments[member]|42191000000|1769000000|2019-03-31
+B|2019|Bicycle-related, Reportable segments[member]|603000000|-48000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22000000|0|2019-03-31
+B|2019|Real estate rent business, Reportable segments[member]|439000000|370000000|2019-03-31
+B|2020|Steel pipe related, Reportable segments[member]|40087000000|1012000000|2020-03-31
+B|2020|Bicycle-related, Reportable segments[member]|431000000|-203000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11000000|2000000|2020-03-31
+B|2020|Real estate rent business, Reportable segments[member]|515000000|435000000|2020-03-31
+B|2021|Steel pipe related, Reportable segments[member]|35499000000|250000000|2021-03-31
+B|2021|Bicycle-related, Reportable segments[member]|425000000|-66000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11000000|2000000|2021-03-31
+B|2021|Real estate rent business, Reportable segments[member]|568000000|491000000|2021-03-31
+B|2022|Steel pipe related|39766000000|2917000000|2022-03-31
+B|2022|Bicycle-related|367000000|-23000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19000000|4000000|2022-03-31
+B|2022|Real estate rent business|607000000|531000000|2022-03-31
+B|2023|Steel pipe related, Reportable segments[member]|45464000000|4158000000|2023-03-31
+B|2023|Bicycle-related|320000000|-51000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31000000|7000000|2023-03-31
+B|2023|Real estate rent business|609000000|525000000|2023-03-31
+B|2024|Steel pipe related|43613000000|1449000000|2024-03-31
+B|2024|Bicycle-related|315000000|-61000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15000000|2000000|2024-03-31
+B|2024|Real estate rent business|611000000|534000000|2024-03-31
+B|2025|Steel pipe related|41901000000|1462000000|2025-03-31
+B|2025|Bicycle-related|308000000|-317000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21000000|11000000|2025-03-31
+B|2025|Real estate rent business|612000000|526000000|2025-03-31
+B|2026|Steel pipe related, Reportable segments[member]|39592000000|1290000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37000000|2000000|2026-03-31
+B|2026|Bicycle-related|124000000|-17000000|2026-03-31
+B|2026|Real estate rent business|692000000|603000000|2026-03-31

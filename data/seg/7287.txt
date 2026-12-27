@@ -1,0 +1,45 @@
+#|7287|日本精機株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automobile and general measurement, Reportable segment [member]|206422000000|11300000000|2018-03-31
+B|2018|Component, Reportable segment [member]|17564000000|-491000000|2018-03-31
+B|2018|Automobile selling, Reportable segment [member]|22826000000|1140000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16351000000|2667000000|2018-03-31
+B|2019|Automobile and general measurement, Reportable segment [member]|206237000000|11509000000|2019-03-31
+B|2019|Component, Reportable segment [member]|15454000000|-956000000|2019-03-31
+B|2019|Automobile selling, Reportable segment [member]|24563000000|1253000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16983000000|2638000000|2019-03-31
+B|2020|Automobile and general measurement, Reportable segment [member]|192798000000|7111000000|2020-03-31
+B|2020|Component, Reportable segment [member]|15172000000|-2139000000|2020-03-31
+B|2020|Automobile selling, Reportable segment [member]|22226000000|913000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16142000000|1958000000|2020-03-31
+B|2021|Automobile and general measurement, Reportable segment [member]|163708000000|2836000000|2021-03-31
+B|2021|Component, Reportable segment [member]|14120000000|-1294000000|2021-03-31
+B|2021|Resin materials, Reportable segment [member]|8852000000|1063000000|2021-03-31
+B|2021|Automobile selling, Reportable segment [member]|21005000000|789000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9239000000|622000000|2021-03-31
+B|2022|In-vehicle parts business, Reportable segment [member]|170818000000|-5857000000|2022-03-31
+B|2022|Consumer parts business, Reportable segment [member]|12444000000|138000000|2022-03-31
+B|2022|Resin compound business, Reportable segment [member]|8626000000|421000000|2022-03-31
+B|2022|Display business, Reportable segment [member]|1614000000|-95000000|2022-03-31
+B|2022|Automotive sales business, Reportable segment [member]|22427000000|957000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7689000000|520000000|2022-03-31
+B|2023|In-vehicle parts business|216483000000|1179000000|2023-03-31
+B|2023|Consumer parts business|19419000000|1349000000|2023-03-31
+B|2023|Resin compound business|8727000000|158000000|2023-03-31
+B|2023|Display business|678000000|-1296000000|2023-03-31
+B|2023|Automotive sales business|23402000000|1090000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7064000000|588000000|2023-03-31
+B|2024|In-vehicle parts business|253032000000|6265000000|2024-03-31
+B|2024|Consumer parts business|17082000000|591000000|2024-03-31
+B|2024|Resin compound business|8732000000|538000000|2024-03-31
+B|2024|Automotive sales business|26175000000|821000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7332000000|899000000|2024-03-31
+B|2025|In-vehicle parts business|258118000000|6867000000|2025-03-31
+B|2025|Consumer parts business|13572000000|-344000000|2025-03-31
+B|2025|Resin compound business|9168000000|699000000|2025-03-31
+B|2025|Automotive sales business|26276000000|1461000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9260000000|1114000000|2025-03-31
+B|2026|In-vehicle parts business|267236000000|8514000000|2026-03-31
+B|2026|Consumer parts business|13881000000|-307000000|2026-03-31
+B|2026|Resin compound business|8374000000|565000000|2026-03-31
+B|2026|Automotive sales business|27000000000|1332000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11401000000|1667000000|2026-03-31

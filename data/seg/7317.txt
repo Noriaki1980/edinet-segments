@@ -1,0 +1,21 @@
+#|7317|株式会社松屋アールアンドディ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Automatic sewing machine, Reportable segment [member]|1175288000|8747000|2019-03-31
+B|2019|Sewing products, Reportable segment [member]|6342065000|422522000|2019-03-31
+B|2020|Automatic sewing machine, Reportable segment [member]|868551000|-115302000|2020-03-31
+B|2020|Sewing products, Reportable segment [member]|7762616000|736990000|2020-03-31
+B|2021|Automatic sewing machine, Reportable segment [member]|363169000|-60599000|2021-03-31
+B|2021|Sewing products, Reportable segment [member]|10038594000|1138765000|2021-03-31
+B|2022|Automatic sewing machine, Reportable segment [member]|315082000|-113499000|2022-03-31
+B|2022|Sewing products, Reportable segment [member]|5325254000|815519000|2022-03-31
+B|2023|Medical healthcare, Reportable segment [member]|5134404000|1221117000|2023-03-31
+B|2023|Safety system, Reportable segment [member]|2006210000|-349495000|2023-03-31
+B|2023|Other|23611000|2165000|2023-03-31
+B|2024|Medical healthcare, Reportable segment [member]|5374984000|1392689000|2024-03-31
+B|2024|Safety system|3014375000|166982000|2024-03-31
+B|2024|Other|44210000|18880000|2024-03-31
+B|2025|Medical healthcare|6059953000|1987818000|2025-03-31
+B|2025|Safety system|3378365000|252542000|2025-03-31
+B|2025|Other|129080000|31437000|2025-03-31
+B|2026|Medical healthcare|6808573000|2124089000|2026-03-31
+B|2026|Safety system|2861055000|397325000|2026-03-31
+B|2026|Other|101753000|-35120000|2026-03-31

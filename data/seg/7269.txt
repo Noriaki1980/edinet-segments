@@ -1,0 +1,33 @@
+#|7269|スズキ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automobile business, Reportable segment [member]|3435802000000|355027000000|2018-03-31
+B|2018|Motorcycle business, Reportable segment [member]|246362000000|4606000000|2018-03-31
+B|2018|Marine business, etc., Reportable segment [member]|75053000000|14548000000|2018-03-31
+B|2019|Automobile business, Reportable segment [member]|3532531000000|303731000000|2019-03-31
+B|2019|Motorcycle business, Reportable segment [member]|255071000000|3631000000|2019-03-31
+B|2019|Marine business, etc., Reportable segment [member]|83893000000|17003000000|2019-03-31
+B|2020|Automobile business, Reportable segment [member]|3157434000000|197100000000|2020-03-31
+B|2020|Motorcycle business, Reportable segment [member]|242561000000|693000000|2020-03-31
+B|2020|Marine business, etc., Reportable segment [member]|88437000000|17275000000|2020-03-31
+B|2021|Automobile business, Reportable segment [member]|2876601000000|172066000000|2021-03-31
+B|2021|Motorcycle business, Reportable segment [member]|206530000000|2575000000|2021-03-31
+B|2021|Marine business, etc., Reportable segment [member]|95077000000|19791000000|2021-03-31
+B|2022|Automobile business, Reportable segment [member]|3204877000000|152832000000|2022-03-31
+B|2022|Motorcycle business, Reportable segment [member]|253458000000|10859000000|2022-03-31
+B|2022|Marine business., Reportable segment [member]|97981000000|24017000000|2022-03-31
+B|2022|Other business, Reportable segment [member]|12064000000|3750000000|2022-03-31
+B|2023|Automobile business|4162163000000|279084000000|2023-03-31
+B|2023|Motorcycle business|333151000000|29340000000|2023-03-31
+B|2023|Marine business., Reportable segment [member]|134569000000|39435000000|2023-03-31
+B|2023|Other business|11759000000|2690000000|2023-03-31
+B|2024|Automobile business|4869579000000|423940000000|2024-03-31
+B|2024|Motorcycle business|365041000000|39086000000|2024-03-31
+B|2024|Marine business|111665000000|27435000000|2024-03-31
+B|2024|Other business|11235000000|3371000000|2024-03-31
+B|2025|Automobile business|5305217000000|567634000000|2025-03-31
+B|2025|Motorcycle business|398131000000|40822000000|2025-03-31
+B|2025|Marine business|109684000000|30568000000|2025-03-31
+B|2025|Other business|12128000000|3825000000|2025-03-31
+B|2026|Automobile business|5706420000000|547632000000|2026-03-31
+B|2026|Motorcycle business|454488000000|44770000000|2026-03-31
+B|2026|Marine business|119456000000|26605000000|2026-03-31
+B|2026|Other business|12601000000|3900000000|2026-03-31

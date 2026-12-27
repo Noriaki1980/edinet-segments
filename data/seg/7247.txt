@@ -1,0 +1,41 @@
+#|7247|株式会社ミクニ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automobile related|67460000000|3640000000|2018-03-31
+B|2018|Lifestyle equipment|7966000000|246000000|2018-03-31
+B|2018|Aircraft parts importing sales|20948000000|193000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7397000000|38000000|2018-03-31
+B|2019|Automobile related|72137000000|4160000000|2019-03-31
+B|2019|Lifestyle equipment|6624000000|-348000000|2019-03-31
+B|2019|Aircraft parts importing sales|35632000000|769000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7409000000|-177000000|2019-03-31
+B|2020|Automobile related|70200000000|2736000000|2020-03-31
+B|2020|Lifestyle equipment|5819000000|-345000000|2020-03-31
+B|2020|Aircraft parts importing sales|28733000000|346000000|2020-03-31
+B|2020|Turf care equipment sales|3462000000|-386000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2284000000|59000000|2020-03-31
+B|2021|Automobile related|60345000000|772000000|2021-03-31
+B|2021|Lifestyle equipment|5818000000|-221000000|2021-03-31
+B|2021|Aircraft parts importing sales|16441000000|190000000|2021-03-31
+B|2021|Turf care equipment sales|2568000000|-169000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1788000000|-2000000|2021-03-31
+B|2022|Automobile related|66245000000|3567000000|2022-03-31
+B|2022|Lifestyle equipment|6753000000|-491000000|2022-03-31
+B|2022|Aircraft parts importing sales|1615000000|286000000|2022-03-31
+B|2022|Turf care equipment sales|3877000000|-33000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2297000000|-10000000|2022-03-31
+B|2023|Automobile related|77197000000|3362000000|2023-03-31
+B|2023|Lifestyle equipment|6786000000|-636000000|2023-03-31
+B|2023|Aircraft parts importing sales|2545000000|347000000|2023-03-31
+B|2023|Turf care equipment sales|4806000000|63000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2509000000|-48000000|2023-03-31
+B|2024|Mobility business|83445000000|3228000000|2024-03-31
+B|2024|Gas tech business|5960000000|-546000000|2024-03-31
+B|2024|trading Company Business|8089000000|939000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2446000000|51000000|2024-03-31
+B|2025|Mobility business|84154000000|2362000000|2025-03-31
+B|2025|Gas tech business|5909000000|-591000000|2025-03-31
+B|2025|trading Company Business|8989000000|1151000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2374000000|109000000|2025-03-31
+B|2026|Mobility business|85725000000|2734000000|2026-03-31
+B|2026|Gas tech business|4981000000|-340000000|2026-03-31
+B|2026|trading Company Business|10212000000|1605000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2499000000|181000000|2026-03-31
