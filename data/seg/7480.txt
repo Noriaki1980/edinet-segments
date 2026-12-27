@@ -1,0 +1,9 @@
+#|7480|スズデン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Sale of Electrical and Electronic Components|67258766000|4511267000|2023-03-31
+B|2023|Manufacturing business|181230000|-112148000|2023-03-31
+B|2024|Sale of Electrical and Electronic Components|50621141000|2839089000|2024-03-31
+B|2024|Manufacturing business|308526000|-52397000|2024-03-31
+B|2025|Sale of Electrical and Electronic Components|46265785000|2462848000|2025-03-31
+B|2025|Manufacturing business|365818000|-39562000|2025-03-31
+B|2026|Sale of Electrical and Electronic Components|45454230000|2087260000|2026-03-31
+B|2026|Manufacturing business|448066000|-15185000|2026-03-31

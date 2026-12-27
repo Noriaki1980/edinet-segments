@@ -1,0 +1,75 @@
+#|7442|中山福株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Hokkaido,Tohoku region|2811426000|81720000|2018-03-31
+B|2018|Kanto region|21896655000|1127173000|2018-03-31
+B|2018|Chubu region|3953013000|177433000|2018-03-31
+B|2018|Kinki region|9440973000|361297000|2018-03-31
+B|2018|Chugoku,Shikoku,Kyushu region|7237918000|304628000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2058076000|65962000|2018-03-31
+B|2019|Hokkaido,Tohoku region|3038030000|57720000|2019-03-31
+B|2019|Kanto region|20912587000|966246000|2019-03-31
+B|2019|Chubu region|3656352000|136042000|2019-03-31
+B|2019|Kinki region|9642751000|355751000|2019-03-31
+B|2019|Chugoku,Shikoku,Kyushu region|6913459000|279429000|2019-03-31
+B|2019|Household goods wholesale business|44163181000|1795191000|2019-03-31
+B|2019|Plastic daily item manufacturing business|2540202000|125882000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1791580000|78894000|2019-03-31
+B|2020|Household goods wholesale business|42850172000|1713934000|2020-03-31
+B|2020|Plastic daily item manufacturing business|1916271000|92661000|2020-03-31
+B|2020|Hokkaido,Tohoku region|2904993000|91394000|2020-03-31
+B|2020|Kanto region|20090734000|921437000|2020-03-31
+B|2020|Chubu region|3552875000|130747000|2020-03-31
+B|2020|Kinki region|9416095000|329255000|2020-03-31
+B|2020|Chugoku,Shikoku,Kyushu region|6885473000|241099000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1891008000|10959000|2020-03-31
+B|2021|Household goods wholesale business|43876492000|2233607000|2021-03-31
+B|2021|Plastic daily item manufacturing business|2264585000|268292000|2021-03-31
+B|2021|Hokkaido,Tohoku region|3176703000|156833000|2021-03-31
+B|2021|Kanto region|19981178000|1098678000|2021-03-31
+B|2021|Chubu region|3962857000|205552000|2021-03-31
+B|2021|Kinki region|9424085000|443710000|2021-03-31
+B|2021|Chugoku,Shikoku,Kyushu region|7331667000|328832000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1724595000|162604000|2021-03-31
+B|2022|Household goods wholesale business|38664584000|1865176000|2022-03-31
+B|2022|Plastic daily item manufacturing business|2225939000|247500000|2022-03-31
+B|2022|Hokkaido region|1588139000|47021000|2022-03-31
+B|2022|Tohoku/Kanto region|18509505000|987785000|2022-03-31
+B|2022|Chubu region|3684528000|175911000|2022-03-31
+B|2022|Kinki,Chugoku,Shikoku region|9618155000|437275000|2022-03-31
+B|2022|Kyushu,Okinawa region|5264256000|217182000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1829970000|178048000|2022-03-31
+B|2023|Household goods wholesale business|35898917000|1461929000|2023-03-31
+B|2023|Plastic daily item manufacturing business|2168158000|267383000|2023-03-31
+B|2023|Intelia goods manufacturing and sales business|1250836000|279622000|2023-03-31
+B|2023|Hokkaido region|1505552000|34601000|2023-03-31
+B|2023|Tohoku/Kanto region|16785565000|721067000|2023-03-31
+B|2023|Chubu region|3253909000|101794000|2023-03-31
+B|2023|Kinki,Chugoku,Shikoku region|9163502000|418008000|2023-03-31
+B|2023|Kyushu,Okinawa region|5190388000|186456000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|569539000|-43479000|2023-03-31
+B|2024|Household goods wholesale business|34574014000|688481000|2024-03-31
+B|2024|Plastic daily item manufacturing business|2034966000|307313000|2024-03-31
+B|2024|Intelia goods manufacturing and sales business|1372759000|367758000|2024-03-31
+B|2024|Hokkaido region|1356154000|-15297000|2024-03-31
+B|2024|Tohoku/Kanto region|16004914000|316532000|2024-03-31
+B|2024|Chubu region|3090092000|16767000|2024-03-31
+B|2024|Kinki,Chugoku,Shikoku region|8799571000|273291000|2024-03-31
+B|2024|Kyushu,Okinawa region|5323280000|97187000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|611435000|-32658000|2024-03-31
+B|2025|Household goods wholesale business|37308553000|1099208000|2025-03-31
+B|2025|Plastic daily item manufacturing business|1760787000|99268000|2025-03-31
+B|2025|Intelia goods manufacturing and sales business|1421560000|411968000|2025-03-31
+B|2025|Hokkaido region|1399654000|-22815000|2025-03-31
+B|2025|Tohoku/Kanto region|16661644000|487889000|2025-03-31
+B|2025|Chubu region|3552012000|60232000|2025-03-31
+B|2025|Kinki,Chugoku,Shikoku region|9961790000|416754000|2025-03-31
+B|2025|Kyushu,Okinawa region|5733451000|157148000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|458608000|11952000|2025-03-31
+B|2026|Household goods wholesale business|39486488000|1167242000|2026-03-31
+B|2026|Plastic daily item manufacturing business|2044174000|114255000|2026-03-31
+B|2026|Intelia goods manufacturing and sales business|1479145000|435997000|2026-03-31
+B|2026|Hokkaido region|1447575000|-22687000|2026-03-31
+B|2026|Tohoku/Kanto region|17223763000|500243000|2026-03-31
+B|2026|Chubu region|4251304000|129365000|2026-03-31
+B|2026|Kinki,Chugoku,Shikoku region|10453491000|429303000|2026-03-31
+B|2026|Kyushu,Okinawa region|6110354000|131017000|2026-03-31
+B|2026|Household goods manufacturing and sales business|42695000|163037000|2026-03-31

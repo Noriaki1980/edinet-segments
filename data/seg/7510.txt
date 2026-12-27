@@ -1,0 +1,19 @@
+#|7510|株式会社たけびし|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|FA and Device Business|55077000000|2781000000|2018-03-31
+B|2018|Social / Information and Communications Business|21985000000|567000000|2018-03-31
+B|2019|FA and Device Business|57360000000|3152000000|2019-03-31
+B|2019|Social / Information and Communications Business|26023000000|686000000|2019-03-31
+B|2020|FA and Device Business|48796000000|1716000000|2020-03-31
+B|2020|Social / Information and Communications Business|25471000000|787000000|2020-03-31
+B|2021|FA and Device Business|44425000000|1388000000|2021-03-31
+B|2021|Social / Information and Communications Business|19142000000|694000000|2021-03-31
+B|2022|FA and Device Business|61751000000|2537000000|2022-03-31
+B|2022|Social / Information and Communications Business|19851000000|483000000|2022-03-31
+B|2023|FA and Device Business|76655000000|3293000000|2023-03-31
+B|2023|Social / Information and Communications Business|20748000000|626000000|2023-03-31
+B|2024|FA and Device Business|75285000000|2922000000|2024-03-31
+B|2024|Social / Information and Communications Business|26069000000|814000000|2024-03-31
+B|2025|FA and Device Business|73753000000|2518000000|2025-03-31
+B|2025|Social / Information and Communications Business|27211000000|908000000|2025-03-31
+B|2026|FA and Device Business|77634000000|2769000000|2026-03-31
+B|2026|Social / Information and Communications Business|32228000000|1314000000|2026-03-31

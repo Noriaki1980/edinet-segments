@@ -1,0 +1,27 @@
+#|7412|株式会社アトム|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Restaurant|34966000000|2841000000|2017-03-31
+B|2017|Tavern|14315000000|1005000000|2017-03-31
+B|2017|Entertainment|2630000000|603000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|750000000|370000000|2017-03-31
+B|2018|Restaurant|36039000000|3336000000|2018-03-31
+B|2018|Tavern|13795000000|846000000|2018-03-31
+B|2018|Entertainment|2553000000|579000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|820000000|434000000|2018-03-31
+B|2019|Restaurant|35314000000|2896000000|2019-03-31
+B|2019|Tavern|13242000000|622000000|2019-03-31
+B|2019|Karaoke|2546000000|534000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|831000000|417000000|2019-03-31
+B|2020|Restaurant|34433000000|2603000000|2020-03-31
+B|2020|Tavern|12007000000|317000000|2020-03-31
+B|2020|Karaoke|2417000000|488000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|831000000|392000000|2020-03-31
+B|2021|Restaurant|26420000000|1340000000|2021-03-31
+B|2021|Tavern|3861000000|-939000000|2021-03-31
+B|2021|Karaoke|1021000000|-309000000|2021-03-31
+B|2021|Sauce|667000000|295000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|215000000|28000000|2021-03-31
+B|2022|Restaurant|26433000000|770000000|2022-03-31
+B|2022|Tavern|2804000000|-880000000|2022-03-31
+B|2022|Karaoke|933000000|-306000000|2022-03-31
+B|2022|Sauce|712000000|320000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|213000000|31000000|2022-03-31

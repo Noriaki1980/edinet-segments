@@ -1,0 +1,28 @@
+#|7459|株式会社メディパルホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Prescription Pharmaceutical Wholesale Business|2117054000000|19435000000|2018-03-31
+B|2018|Cosmetics, Daily Necessities and OTC Pharmaceutical Wholesale Business|966171000000|22977000000|2018-03-31
+B|2018|Animal Health Products and Food Processing Raw Materials Wholesale Business|63088000000|1513000000|2018-03-31
+B|2019|Prescription Pharmaceutical Wholesale Business|2100976000000|22460000000|2019-03-31
+B|2019|Cosmetics, Daily Necessities and OTC Pharmaceutical Wholesale Business|1014767000000|25372000000|2019-03-31
+B|2019|Animal Health Products and Food Processing Raw Materials Wholesale Business|66185000000|1608000000|2019-03-31
+B|2020|Prescription Pharmaceutical Wholesale Business|2138686000000|26054000000|2020-03-31
+B|2020|Cosmetics, Daily Necessities and OTC Pharmaceutical Wholesale Business|1045991000000|24681000000|2020-03-31
+B|2020|Animal Health Products and Food Processing Raw Materials Wholesale Business|68401000000|1979000000|2020-03-31
+B|2021|Prescription Pharmaceutical Wholesale Business|2109055000000|10522000000|2021-03-31
+B|2021|Cosmetics, Daily Necessities and OTC Pharmaceutical Wholesale Business|1032926000000|25474000000|2021-03-31
+B|2021|Animal Health Products and Food Processing Raw Materials Wholesale Business|69143000000|2309000000|2021-03-31
+B|2022|Prescription Pharmaceutical Wholesale Business|2173679000000|16616000000|2022-03-31
+B|2022|Cosmetics, Daily Necessities and OTC Pharmaceutical Wholesale Business|1045386000000|25921000000|2022-03-31
+B|2022|Animal Health Products and Food Processing Raw Materials Wholesale Business|71855000000|2687000000|2022-03-31
+B|2023|Prescription Pharmaceutical Wholesale Business|2182226000000|21918000000|2023-03-31
+B|2023|Cosmetics, Daily Necessities and OTC Pharmaceutical Wholesale Business|1103830000000|24472000000|2023-03-31
+B|2023|Animal Health Products and Food Processing Raw Materials Wholesale and Related Business|73951000000|2525000000|2023-03-31
+B|2024|Prescription Pharmaceutical Wholesale Business|2293052000000|17471000000|2024-03-31
+B|2024|Cosmetics, Daily Necessities and OTC Pharmaceutical Wholesale Business|1151659000000|27172000000|2024-03-31
+B|2024|Animal Health Products and Food Processing Raw Materials Wholesale and Related Business|114020000000|2727000000|2024-03-31
+B|2025|Prescription Pharmaceutical Wholesale Business|2366717000000|25207000000|2025-03-31
+B|2025|Cosmetics, Daily Necessities and OTC Pharmaceutical Wholesale Business|1187751000000|28008000000|2025-03-31
+B|2025|Animal Health Products and Food Processing Raw Materials Wholesale and Related Business|116859000000|2444000000|2025-03-31
+B|2026|Prescription Pharmaceutical Wholesale Business|2462464000000|24292000000|2026-03-31
+B|2026|Cosmetics, Daily Necessities and OTC Pharmaceutical Wholesale Business|1237563000000|26430000000|2026-03-31
+B|2026|Animal Health Products and Food Processing Raw Materials Wholesale and Related Business|117326000000|2325000000|2026-03-31

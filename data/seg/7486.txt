@@ -1,0 +1,46 @@
+#|7486|サンリン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Energy business|24823000000|538000000|2018-03-31
+B|2018|Ice making business|270000000|22000000|2018-03-31
+B|2018|Fruits and vegetables business|1669000000|11000000|2018-03-31
+B|2018|Real estate business|167000000|-6000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|483000000|-14000000|2018-03-31
+B|2019|Energy business|25960000000|784000000|2019-03-31
+B|2019|Ice making business|279000000|25000000|2019-03-31
+B|2019|Fruits and vegetables business|1505000000|43000000|2019-03-31
+B|2019|Real estate business|154000000|-8000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|433000000|-22000000|2019-03-31
+B|2020|Energy business|25306000000|782000000|2020-03-31
+B|2020|Ice making business|281000000|19000000|2020-03-31
+B|2020|Fruits and vegetables business|1470000000|36000000|2020-03-31
+B|2020|Real estate business|297000000|25000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|556000000|47000000|2020-03-31
+B|2021|Energy business|22810000000|878000000|2021-03-31
+B|2021|Ice making business|293000000|-75000000|2021-03-31
+B|2021|Fruits and vegetables business|2444000000|135000000|2021-03-31
+B|2021|Real estate business|271000000|26000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|799000000|86000000|2021-03-31
+B|2022|Energy business|26928000000|613000000|2022-03-31
+B|2022|Ice making business|300000000|-52000000|2022-03-31
+B|2022|Fruits and vegetables business|2349000000|10000000|2022-03-31
+B|2022|Real estate business|290000000|12000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|295000000|-15000000|2022-03-31
+B|2023|Energy business|29069000000|392000000|2023-03-31
+B|2023|Ice making business|327000000|-55000000|2023-03-31
+B|2023|Fruits and vegetables business|2473000000|-12000000|2023-03-31
+B|2023|Real estate business|571000000|98000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|401000000|9000000|2023-03-31
+B|2024|Energy business|28133000000|318000000|2024-03-31
+B|2024|Ice making business|310000000|-59000000|2024-03-31
+B|2024|Fruits and vegetables business|2814000000|199000000|2024-03-31
+B|2024|Real estate business|354000000|10000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|431000000|57000000|2024-03-31
+B|2025|Energy business|26731000000|293000000|2025-03-31
+B|2025|Ice making business|314000000|-29000000|2025-03-31
+B|2025|Fruits and vegetables business|3157000000|235000000|2025-03-31
+B|2025|Real estate business|208000000|35000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|413000000|55000000|2025-03-31
+B|2026|Energy business|26035000000|269000000|2026-03-31
+B|2026|Ice making business|377000000|8000000|2026-03-31
+B|2026|Fruits and vegetables business|3424000000|245000000|2026-03-31
+B|2026|Real estate business|158000000|12000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|533000000|102000000|2026-03-31

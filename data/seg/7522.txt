@@ -1,0 +1,52 @@
+#|7522|ワタミ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Restaurant business|48325000000|555000000|2018-03-31
+B|2018|Food Catering Business for Elderly People|38006000000|1983000000|2018-03-31
+B|2018|overseas restaurant business|7417000000|61000000|2018-03-31
+B|2018|Environment business|2286000000|38000000|2018-03-31
+B|2018|Agriculture|422000000|-143000000|2018-03-31
+B|2019|Restaurant business|47731000000|1151000000|2019-03-31
+B|2019|Food Catering Business for Elderly People|36718000000|2150000000|2019-03-31
+B|2019|overseas restaurant business|6883000000|161000000|2019-03-31
+B|2019|Environment business|2974000000|27000000|2019-03-31
+B|2019|Agriculture|394000000|-187000000|2019-03-31
+B|2020|Restaurant business|46956000000|247000000|2020-03-31
+B|2020|Food Catering Business for Elderly People|34462000000|2234000000|2020-03-31
+B|2020|overseas restaurant business|6725000000|-389000000|2020-03-31
+B|2020|Environment business|2329000000|147000000|2020-03-31
+B|2020|Agriculture|454000000|-103000000|2020-03-31
+B|2021|Restaurant business|17094000000|-9615000000|2021-03-31
+B|2021|Food Catering Business for Elderly People|36656000000|3020000000|2021-03-31
+B|2021|overseas restaurant business|4273000000|-660000000|2021-03-31
+B|2021|Environment business|2266000000|-704000000|2021-03-31
+B|2021|Agriculture|499000000|-89000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|63000000|-58000000|2021-03-31
+B|2022|Restaurant business|15119000000|-6872000000|2022-03-31
+B|2022|Food Catering Business for Elderly People|40646000000|5071000000|2022-03-31
+B|2022|overseas restaurant business|5298000000|47000000|2022-03-31
+B|2022|Environment business|2488000000|-215000000|2022-03-31
+B|2022|Agriculture|738000000|-14000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70000000|-152000000|2022-03-31
+B|2023|Restaurant business|25284000000|-1782000000|2023-03-31
+B|2023|Food Catering Business for Elderly People|43762000000|5724000000|2023-03-31
+B|2023|overseas restaurant business|5309000000|-616000000|2023-03-31
+B|2023|Environment business|2732000000|43000000|2023-03-31
+B|2023|Agriculture|696000000|-141000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|137000000|-98000000|2023-03-31
+B|2024|Restaurant business|32046000000|1306000000|2024-03-31
+B|2024|Food Catering Business for Elderly People|40053000000|4063000000|2024-03-31
+B|2024|overseas business|6891000000|-168000000|2024-03-31
+B|2024|Environment business|2485000000|550000000|2024-03-31
+B|2024|Agriculture|570000000|-143000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|254000000|-23000000|2024-03-31
+B|2025|Restaurant business|34392000000|1610000000|2025-03-31
+B|2025|Food Catering Business for Elderly People|40229000000|4724000000|2025-03-31
+B|2025|overseas business|10873000000|137000000|2025-03-31
+B|2025|Environment business|2379000000|194000000|2025-03-31
+B|2025|Agriculture|601000000|-150000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|236000000|7000000|2025-03-31
+B|2026|Restaurant business|37668000000|2263000000|2026-03-31
+B|2026|Food Catering Business for Elderly People|41014000000|4311000000|2026-03-31
+B|2026|overseas business|11503000000|56000000|2026-03-31
+B|2026|Environment business|2014000000|303000000|2026-03-31
+B|2026|Agriculture|748000000|-14000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|318000000|-10000000|2026-03-31

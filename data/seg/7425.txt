@@ -1,0 +1,21 @@
+#|7425|初穂商事株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Interior building materials business|14484254000|623758000|2019-12-31
+B|2019|Living environment-related business|4964755000|178204000|2019-12-31
+B|2020|Interior building materials business|13056186000|430485000|2020-12-31
+B|2020|Exterior business|11824708000|437519000|2020-12-31
+B|2020|Living environment-related business|4175478000|115180000|2020-12-31
+B|2021|Interior building materials business|13193294000|516587000|2021-12-31
+B|2021|Exterior business|12143266000|519415000|2021-12-31
+B|2021|Living environment-related business|4573071000|192636000|2021-12-31
+B|2022|Interior building materials business|15270950000|1061846000|2022-12-31
+B|2022|Exterior business|11725102000|572673000|2022-12-31
+B|2022|Living environment-related business|4796789000|223495000|2022-12-31
+B|2023|Interior building materials business|17557529000|1287822000|2023-12-31
+B|2023|Exterior business|12225019000|511121000|2023-12-31
+B|2023|Living environment-related business|4639515000|190314000|2023-12-31
+B|2024|Interior building materials business|18055457000|1179854000|2024-12-31
+B|2024|Exterior business|12309593000|493349000|2024-12-31
+B|2024|Living environment-related business|4462834000|130418000|2024-12-31
+B|2025|Interior building materials business|18078793000|1037333000|2025-12-31
+B|2025|Exterior business|12895982000|515998000|2025-12-31
+B|2025|Living environment-related business|4469842000|170668000|2025-12-31

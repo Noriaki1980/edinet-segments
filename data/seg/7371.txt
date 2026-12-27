@@ -1,0 +1,29 @@
+#|7371|Ｚｅｎｋｅｎ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 7 FYs
+B|2020|IT, Reportable segment [member]|4164257000|1461657000|2020-06-30
+B|2020|Language, Reportable segment [member]|1155439000|-84053000|2020-06-30
+B|2020|Real estate, Reportable segment [member]|198520000|56926000|2020-06-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|309220000|45124000|2020-06-30
+B|2021|IT, Reportable segment [member]|4645828000|1642806000|2021-06-30
+B|2021|Language, Reportable segment [member]|842676000|-38584000|2021-06-30
+B|2021|Real estate, Reportable segment [member]|447703000|303406000|2021-06-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|280369000|65141000|2021-06-30
+B|2022|IT|6235718000|2568639000|2022-06-30
+B|2022|Language|713240000|30787000|2022-06-30
+B|2022|Real estate|461045000|314025000|2022-06-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|295614000|62287000|2022-06-30
+B|2023|IT|5415286000|1146333000|2023-06-30
+B|2023|Language, Reportable segment [member]|754253000|77911000|2023-06-30
+B|2023|Real estate|473813000|333092000|2023-06-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|414957000|-37543000|2023-06-30
+B|2024|Marketing|3815777000|906843000|2024-06-30
+B|2024|Overseas Human Resources|1344501000|-111725000|2024-06-30
+B|2024|Real estate|465624000|319512000|2024-06-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1200000|1995000|2024-06-30
+B|2025|Marketing|3710291000|948513000|2025-06-30
+B|2025|Overseas Human Resources|1358256000|64814000|2025-06-30
+B|2025|Real estate|467167000|325868000|2025-06-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1210000|1157000|2025-06-30
+B|2026|Marketing|3768195000|979175000|2026-06-30
+B|2026|Overseas Human Resources|1578038000|137490000|2026-06-30
+B|2026|Real estate|467790000|321285000|2026-06-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1203000|1766000|2026-06-30

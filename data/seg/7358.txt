@@ -1,0 +1,26 @@
+#|7358|株式会社ポピンズ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Family Care Service Business|3220000000|1017000000|2019-12-31
+B|2019|Educare Business|17411000000|1668000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|916000000|167000000|2019-12-31
+B|2020|Family Care Service Business|2689000000|833000000|2020-12-31
+B|2020|Educare Business|19350000000|1878000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1006000000|209000000|2020-12-31
+B|2021|Family Care Service Business|3202000000|905000000|2021-12-31
+B|2021|Educare Business|20379000000|1853000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1167000000|290000000|2021-12-31
+B|2022|Family Care Business|4291000000|1027000000|2022-12-31
+B|2022|Educare Business|20911000000|1591000000|2022-12-31
+B|2022|Professional Business|557000000|169000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|496000000|-19000000|2022-12-31
+B|2023|Family Care Business|5444000000|1214000000|2023-12-31
+B|2023|Educare Business|22333000000|1363000000|2023-12-31
+B|2023|Professional Business|645000000|189000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|469000000|-20000000|2023-12-31
+B|2024|Family Care Business|6673000000|1389000000|2024-12-31
+B|2024|Educare Business|24004000000|1567000000|2024-12-31
+B|2024|Professional Business|558000000|83000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|454000000|2000000|2024-12-31
+B|2025|Family Care Business|8058000000|1744000000|2025-12-31
+B|2025|Educare Business|25283000000|1495000000|2025-12-31
+B|2025|Professional Business|693000000|195000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|373000000|6000000|2025-12-31

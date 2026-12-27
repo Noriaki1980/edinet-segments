@@ -1,0 +1,24 @@
+#|7359|株式会社東京通信グループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Application business, Reportable segment [member]|1351510000|335495000|2019-12-31
+B|2019|Advertising agency, Reportable segment [member]|283632000|198718000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4945000|-32972000|2019-12-31
+B|2020|Application business, Reportable segment [member]|2099649000|480816000|2020-12-31
+B|2020|Advertising agency, Reportable segment [member]|328356000|244418000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20994000|-30965000|2020-12-31
+B|2021|Internet media business, Reportable segment [member]|3278395000|678798000|2021-12-31
+B|2021|Platform business, Reportable segment [member]|1273757000|182597000|2021-12-31
+B|2021|Internet advertising business, Reportable segment [member]|161161000|51965000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18192000|-112569000|2021-12-31
+B|2022|Internet media business|3011196000|334935000|2022-12-31
+B|2022|Platform business, Reportable segment [member]|1778570000|156535000|2022-12-31
+B|2022|Internet advertising business|260970000|-14610000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21181000|-97999000|2022-12-31
+B|2023|Media business|4047200000|329748000|2023-12-31
+B|2023|Platform business|2091819000|200116000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|80232000|-205511000|2023-12-31
+B|2024|Media business|3304474000|199659000|2024-12-31
+B|2024|Platform business|2228263000|267546000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|328820000|-189680000|2024-12-31
+B|2025|Media business|3414476000|363489000|2025-12-31
+B|2025|Platform business|2221669000|333912000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|582908000|-27774000|2025-12-31

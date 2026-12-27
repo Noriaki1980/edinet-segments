@@ -1,0 +1,21 @@
+#|7350|株式会社おきなわフィナンシャルグループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Banking, Reportable segments[member]|34865000000|6799000000|2022-03-31
+B|2022|Leasing, Reportable segments[member]|11091000000|127000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4805000000|1681000000|2022-03-31
+B|2022|Adjustments|-281000000|-604000000|2022-03-31
+B|2023|Banking, Reportable segments[member]|36910000000|7219000000|2023-03-31
+B|2023|Leasing, Reportable segments[member]|11471000000|602000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4603000000|1234000000|2023-03-31
+B|2023|Adjustments|-297000000|-474000000|2023-03-31
+B|2024|Banking|37172000000|7447000000|2024-03-31
+B|2024|Leasing|11313000000|616000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5260000000|1537000000|2024-03-31
+B|2024|Adjustments|-173000000|-767000000|2024-03-31
+B|2025|Banking|42177000000|9418000000|2025-03-31
+B|2025|Leasing|11297000000|295000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5289000000|1271000000|2025-03-31
+B|2025|Adjustments|-7000000|-498000000|2025-03-31
+B|2026|Banking|51708000000|13866000000|2026-03-31
+B|2026|Leasing|12297000000|392000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6422000000|2251000000|2026-03-31
+B|2026|Adjustments|-9000000|-711000000|2026-03-31

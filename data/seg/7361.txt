@@ -1,0 +1,6 @@
+#|7361|株式会社ヒューマンクリエイションホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 2 FYs
+B|2025|System Solution Services|8166837000|589952000|2025-09-30
+B|2025|Management Consulting Services|778745000|170721000|2025-09-30
+B|2026|System Solution Services|8417243000|582310000|2026-09-30
+B|2026|Management Consulting Services|661455000|-240435000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|381668000|7811000|2026-09-30

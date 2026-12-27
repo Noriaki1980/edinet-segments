@@ -1,0 +1,28 @@
+#|7483|株式会社ドウシシャ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Development-oriented business model|49958000000|3839000000|2018-03-31
+B|2018|Wholesale business model|50606000000|3989000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3024000000|243000000|2018-03-31
+B|2019|Development-oriented business model|50161000000|3235000000|2019-03-31
+B|2019|Wholesale business model|45474000000|2743000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3032000000|61000000|2019-03-31
+B|2020|Development-oriented business model|49299000000|3292000000|2020-03-31
+B|2020|Wholesale business model|42953000000|2705000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3984000000|498000000|2020-03-31
+B|2021|Development-oriented business model|53679000000|5605000000|2021-03-31
+B|2021|Wholesale business model|43275000000|3823000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4301000000|748000000|2021-03-31
+B|2022|Development-oriented business model|53398000000|3848000000|2022-03-31
+B|2022|Wholesale business model|43055000000|3222000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4572000000|510000000|2022-03-31
+B|2023|Development-oriented business model|54777000000|3949000000|2023-03-31
+B|2023|Wholesale business model|46654000000|4019000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4278000000|718000000|2023-03-31
+B|2024|Development-oriented business model|56879000000|5085000000|2024-03-31
+B|2024|Wholesale business model|45205000000|2899000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3739000000|763000000|2024-03-31
+B|2025|Development-oriented business model|63701000000|5492000000|2025-03-31
+B|2025|Wholesale business model|47034000000|3618000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3204000000|475000000|2025-03-31
+B|2026|Development-oriented business model|69808000000|8136000000|2026-03-31
+B|2026|Wholesale business model|47818000000|3925000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2906000000|662000000|2026-03-31

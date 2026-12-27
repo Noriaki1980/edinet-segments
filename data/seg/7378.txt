@@ -1,0 +1,19 @@
+#|7378|株式会社アシロ|IFRS|JPY|updated 2026-12-27 · latest FYE 2025-10-31 · 6 FYs
+B|2020|Legal media-related business|1463427000|583110000|2020-10-31
+B|2020|Legal HR business|15278000|-13095000|2020-10-31
+B|2021|Legal media-related business|1496626000|628438000|2021-10-31
+B|2021|Legal HR business|56127000|-8024000|2021-10-31
+B|2022|Legal media-related business|2066770000|859548000|2022-10-31
+B|2022|HR business|105943000|7285000|2022-10-31
+B|2022|Insurance business|27383000|-62616000|2022-10-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1490000|-29130000|2022-10-31
+B|2023|Legal media-related business|2997316000|858786000|2023-10-31
+B|2023|HR business|135739000|-161931000|2023-10-31
+B|2023|Insurance business|64469000|-217499000|2023-10-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|259000|-2464000|2023-10-31
+B|2024|Legal media-related business|4427134000|1092602000|2024-10-31
+B|2024|HR business|295167000|-182000000|2024-10-31
+B|2024|Insurance business|75954000|-130470000|2024-10-31
+B|2025|Legal media-related business|6242624000|2034591000|2025-10-31
+B|2025|HR business|335297000|71480000|2025-10-31
+B|2025|Insurance business|69440000|-159559000|2025-10-31

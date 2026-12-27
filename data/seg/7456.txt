@@ -1,0 +1,19 @@
+#|7456|松田産業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Precious metals business segment, Reportable segments [member]|120492000000|3407000000|2018-03-31
+B|2018|Food business segment, Reportable segments[member]|69691000000|1470000000|2018-03-31
+B|2019|Precious metals business segment, Reportable segments [member]|132771000000|3444000000|2019-03-31
+B|2019|Food business segment, Reportable segments[member]|75566000000|1503000000|2019-03-31
+B|2020|Precious metals business segment, Reportable segments [member]|130726000000|4933000000|2020-03-31
+B|2020|Food business segment, Reportable segments[member]|80250000000|1307000000|2020-03-31
+B|2021|Precious metals business segment, Reportable segments [member]|153087000000|6833000000|2021-03-31
+B|2021|Food business segment, Reportable segments[member]|78472000000|1204000000|2021-03-31
+B|2022|Precious metals business segment|192938000000|10350000000|2022-03-31
+B|2022|Food business segment|79354000000|2330000000|2022-03-31
+B|2023|Precious metals business segment|246578000000|12043000000|2023-03-31
+B|2023|Food business segment|104449000000|1774000000|2023-03-31
+B|2024|Precious metals business segment|252905000000|7042000000|2024-03-31
+B|2024|Food business segment|107622000000|2313000000|2024-03-31
+B|2025|Precious metals business segment|361655000000|10178000000|2025-03-31
+B|2025|Food business segment|107185000000|2497000000|2025-03-31
+B|2026|Precious metals business segment|570422000000|19342000000|2026-03-31
+B|2026|Food business segment|117421000000|3095000000|2026-03-31

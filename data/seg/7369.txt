@@ -1,0 +1,29 @@
+#|7369|株式会社メイホーホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 7 FYs
+B|2020|Construction related business|2569631000|371858000|2020-06-30
+B|2020|Human resource related business|990876000|94882000|2020-06-30
+B|2020|Construction business|1108359000|96254000|2020-06-30
+B|2020|Nursing care business|564889000|72747000|2020-06-30
+B|2021|Construction related business|2637489000|421840000|2021-06-30
+B|2021|Human resource related business|1044741000|101543000|2021-06-30
+B|2021|Construction business|998075000|150975000|2021-06-30
+B|2021|Nursing care business|594183000|99864000|2021-06-30
+B|2022|Construction related business|3038183000|411934000|2022-06-30
+B|2022|Human resource related business|1144633000|129413000|2022-06-30
+B|2022|Construction business|1284361000|161696000|2022-06-30
+B|2022|Nursing care business|645419000|91594000|2022-06-30
+B|2023|Construction related business|3756225000|586928000|2023-06-30
+B|2023|Human resource related business|1311472000|101624000|2023-06-30
+B|2023|Construction business|1596531000|158981000|2023-06-30
+B|2023|Nursing care business|706583000|102836000|2023-06-30
+B|2024|Construction related business|3930084000|454907000|2024-06-30
+B|2024|Human resource related business|2435251000|124479000|2024-06-30
+B|2024|Construction business|3190496000|-49148000|2024-06-30
+B|2024|Nursing care business|792052000|127249000|2024-06-30
+B|2025|Construction related business|4172399000|567350000|2025-06-30
+B|2025|Human resource related business|3503219000|205210000|2025-06-30
+B|2025|Construction business|4453931000|227120000|2025-06-30
+B|2025|Nursing care business|877512000|98861000|2025-06-30
+B|2026|Construction related business|4295747000|653599000|2026-06-30
+B|2026|Human resource related business|4059450000|173749000|2026-06-30
+B|2026|Construction business|4285720000|256910000|2026-06-30
+B|2026|Nursing care business|923156000|74633000|2026-06-30

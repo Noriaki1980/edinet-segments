@@ -1,0 +1,16 @@
+#|7380|株式会社十六フィナンシャルグループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Banking, Reportable segments [member]|84313000000|26940000000|2022-03-31
+B|2022|Leasing, Reportable segments [member]|26201000000|1957000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6835000000|4248000000|2022-03-31
+B|2023|Banking, Reportable segments [member]|79320000000|26276000000|2023-03-31
+B|2023|Leasing, Reportable segments [member]|26664000000|427000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6700000000|6420000000|2023-03-31
+B|2024|Banking|94339000000|26529000000|2024-03-31
+B|2024|Leasing|27073000000|460000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7423000000|6287000000|2024-03-31
+B|2025|Banking|99853000000|28837000000|2025-03-31
+B|2025|Leasing, Reportable segments [member]|28168000000|807000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8278000000|8706000000|2025-03-31
+B|2026|Banking|133426000000|40185000000|2026-03-31
+B|2026|Leasing|27218000000|963000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8448000000|13025000000|2026-03-31

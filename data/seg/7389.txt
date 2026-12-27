@@ -1,0 +1,17 @@
+#|7389|株式会社あいちフィナンシャルグループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Banking|65041000000|1884000000|2023-03-31
+B|2023|Leasing|7515000000|312000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1469000000|336000000|2023-03-31
+B|2023|Adjustments|621000000|2703000000|2023-03-31
+B|2024|Banking|79454000000|9267000000|2024-03-31
+B|2024|Leasing|6083000000|278000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1897000000|369000000|2024-03-31
+B|2024|Adjustments|1251000000|2669000000|2024-03-31
+B|2025|Banking|91391000000|10279000000|2025-03-31
+B|2025|Leasing|6204000000|178000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3428000000|278000000|2025-03-31
+B|2025|Adjustments|12000000|-454000000|2025-03-31
+B|2026|Banking|113104000000|30737000000|2026-03-31
+B|2026|Leasing|6860000000|40000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5506000000|287000000|2026-03-31
+B|2026|Adjustments|-334000000|-153000000|2026-03-31

@@ -1,0 +1,17 @@
+#|7384|株式会社プロクレアホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Banking|63717000000|7067000000|2023-03-31
+B|2023|Leasing, Reportable segment [member]|20563000000|1230000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1161000000|2010000000|2023-03-31
+B|2023|Adjustments|-5000000|-5202000000|2023-03-31
+B|2024|Banking|60717000000|3598000000|2024-03-31
+B|2024|Leasing, Reportable segment [member]|14145000000|761000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1842000000|736000000|2024-03-31
+B|2024|Adjustments|142000000|-1002000000|2024-03-31
+B|2025|Banking|70059000000|2421000000|2025-03-31
+B|2025|Leasing|13300000000|536000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2021000000|710000000|2025-03-31
+B|2025|Adjustments|-707000000|-1235000000|2025-03-31
+B|2026|Banking|79927000000|5439000000|2026-03-31
+B|2026|Leasing|13512000000|635000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2060000000|820000000|2026-03-31
+B|2026|Adjustments|-221000000|-338000000|2026-03-31

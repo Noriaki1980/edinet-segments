@@ -1,0 +1,7 @@
+#|7477|ムラキ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2019-03-31 · 3 FYs
+B|2017|CAR CARE RELATED ARTICLE SALES|7970351000|-149276000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|247973000|-865000|2017-03-31
+B|2018|CAR CARE RELATED ARTICLE SALES|7529818000|30457000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|233881000|-4575000|2018-03-31
+B|2019|CAR CARE RELATED ARTICLE SALES|7364355000|78773000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8651000|-385000|2019-03-31

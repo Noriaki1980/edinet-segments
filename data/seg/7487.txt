@@ -1,0 +1,23 @@
+#|7487|小津産業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Nonwoven fabric|14886260000|780474000|2018-05-31
+B|2018|Household paper|25439773000|22470000|2018-05-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|105195000|-15721000|2018-05-31
+B|2019|Nonwoven fabric|14973231000|655629000|2019-05-31
+B|2019|Household paper|25995894000|-77340000|2019-05-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|112579000|8118000|2019-05-31
+B|2020|Nonwoven fabric|13456495000|415388000|2020-05-31
+B|2020|Household paper|27369991000|49847000|2020-05-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|115156000|40637000|2020-05-31
+B|2021|Nonwoven fabric|14310969000|579856000|2021-05-31
+B|2021|Household paper|19472506000|225637000|2021-05-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|139238000|59881000|2021-05-31
+B|2022|Nonwoven fabric|10340538000|550884000|2022-05-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|212473000|52753000|2022-05-31
+B|2023|Nonwoven fabric|10163718000|409056000|2023-05-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|204372000|48601000|2023-05-31
+B|2024|Nonwoven fabric|9922175000|488104000|2024-05-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|203516000|38958000|2024-05-31
+B|2025|Nonwoven fabric|9961152000|361538000|2025-05-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|259362000|66430000|2025-05-31
+B|2026|Nonwoven fabric|10481586000|510231000|2026-05-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|258317000|74726000|2026-05-31

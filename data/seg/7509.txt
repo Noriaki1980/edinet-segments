@@ -1,0 +1,37 @@
+#|7509|アイエーグループ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Car Parts and Accessories|21286199000|901625000|2018-03-31
+B|2018|Bridal|8293776000|-433798000|2018-03-31
+B|2018|Construction and Real Estate|2911979000|408118000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|331016000|2927000|2018-03-31
+B|2019|Car Parts and Accessories|26307564000|1206648000|2019-03-31
+B|2019|Bridal|7978063000|-181898000|2019-03-31
+B|2019|Construction and Real Estate|3711254000|455734000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|327776000|-153767000|2019-03-31
+B|2020|Car Parts and Accessories|26576331000|1023905000|2020-03-31
+B|2020|Bridal|8652227000|-103456000|2020-03-31
+B|2020|Construction and Real Estate|2603622000|276441000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|328616000|-41017000|2020-03-31
+B|2021|Car Parts and Accessories|26848111000|1001978000|2021-03-31
+B|2021|Bridal|2720626000|-2400716000|2021-03-31
+B|2021|Construction and Real Estate|2783892000|732603000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|272138000|11315000|2021-03-31
+B|2022|Car Parts and Accessories|28045563000|1001187000|2022-03-31
+B|2022|Bridal|3636799000|-462451000|2022-03-31
+B|2022|Construction and Real Estate|3863730000|723871000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|285819000|74257000|2022-03-31
+B|2023|Car Parts and Accessories|29736272000|962292000|2023-03-31
+B|2023|Bridal|3984228000|215845000|2023-03-31
+B|2023|Construction and Real Estate|1463003000|87711000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|324119000|93861000|2023-03-31
+B|2024|Car Parts and Accessories|29576068000|1157833000|2024-03-31
+B|2024|Bridal|4235184000|312011000|2024-03-31
+B|2024|Construction and Real Estate|1566614000|248963000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|287115000|132936000|2024-03-31
+B|2025|Car Parts and Accessories|31951348000|1354230000|2025-03-31
+B|2025|Bridal|4241643000|238199000|2025-03-31
+B|2025|Construction and Real Estate|1084390000|34265000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12189000|173770000|2025-03-31
+B|2026|Car Parts and Accessories|32626822000|1178301000|2026-03-31
+B|2026|Bridal|4342688000|283315000|2026-03-31
+B|2026|Construction and Real Estate|2853190000|203626000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19191000|168509000|2026-03-31
