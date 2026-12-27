@@ -1,0 +1,46 @@
+#|7715|長野計器株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Pressure gauge|22420179000|528959000|2018-03-31
+B|2018|Pressure sensor|15244087000|1529823000|2018-03-31
+B|2018|Pressure control device|5665779000|548899000|2018-03-31
+B|2018|Die casting|4885975000|692511000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2232333000|91408000|2018-03-31
+B|2019|Pressure gauge|23639975000|794404000|2019-03-31
+B|2019|Pressure sensor|15778672000|1129728000|2019-03-31
+B|2019|Pressure control device|5852859000|580520000|2019-03-31
+B|2019|Die casting|4501915000|320321000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2286212000|97554000|2019-03-31
+B|2020|Pressure gauge|23171854000|751303000|2020-03-31
+B|2020|Pressure sensor|14565420000|1058104000|2020-03-31
+B|2020|Pressure control device|4902497000|258462000|2020-03-31
+B|2020|Die casting|4109138000|103534000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2318168000|130236000|2020-03-31
+B|2021|Pressure gauge|21775143000|629934000|2021-03-31
+B|2021|Pressure sensor|13498045000|336045000|2021-03-31
+B|2021|Pressure control device|4442316000|352691000|2021-03-31
+B|2021|Die casting|3517671000|19823000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1572093000|95829000|2021-03-31
+B|2022|Pressure gauge|26039482000|1087893000|2022-03-31
+B|2022|Pressure sensor|18034055000|1731001000|2022-03-31
+B|2022|Pressure control device|4947796000|523929000|2022-03-31
+B|2022|Die casting|4050822000|86014000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1880626000|123207000|2022-03-31
+B|2023|Pressure gauge|30483929000|1501246000|2023-03-31
+B|2023|Pressure sensor|19200060000|2612300000|2023-03-31
+B|2023|Pressure control device|4651997000|493982000|2023-03-31
+B|2023|Die casting|4393209000|88399000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1814728000|26653000|2023-03-31
+B|2024|Pressure gauge|34068053000|2057787000|2024-03-31
+B|2024|Pressure sensor|22666300000|4491947000|2024-03-31
+B|2024|Pressure control device|4031000000|346173000|2024-03-31
+B|2024|Die casting|5215818000|94695000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1954516000|156807000|2024-03-31
+B|2025|Pressure gauge|36980906000|2933451000|2025-03-31
+B|2025|Pressure sensor|21366475000|4330834000|2025-03-31
+B|2025|Pressure control device|4043460000|299956000|2025-03-31
+B|2025|Die casting|5257039000|-52070000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1896894000|136211000|2025-03-31
+B|2026|Pressure gauge|36470862000|3141258000|2026-03-31
+B|2026|Pressure sensor|19459713000|2957336000|2026-03-31
+B|2026|Pressure control device|4456861000|507576000|2026-03-31
+B|2026|Die casting|5488058000|233074000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1816479000|136011000|2026-03-31

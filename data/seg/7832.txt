@@ -1,0 +1,49 @@
+#|7832|株式会社バンダイナムコホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Toys and Hobby Business|213296000000|14476000000|2018-03-31
+B|2018|Network Entertainment Business|403561000000|52374000000|2018-03-31
+B|2018|Visual and Music Production Business|52060000000|12508000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9394000000|767000000|2018-03-31
+B|2019|Toys and Hobby Business|234924000000|21710000000|2019-03-31
+B|2019|Network Entertainment Business|333805000000|47534000000|2019-03-31
+B|2019|Real Entertainment Business|100699000000|4264000000|2019-03-31
+B|2019|Visual and Music Production Business|37425000000|8797000000|2019-03-31
+B|2019|IP Creation Business|16186000000|5020000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9305000000|1197000000|2019-03-31
+B|2020|Toys and Hobby Business|245880000000|26733000000|2020-03-31
+B|2020|Network Entertainment Business|322872000000|43879000000|2020-03-31
+B|2020|Real Entertainment Business|90983000000|-1502000000|2020-03-31
+B|2020|Visual and Music Production Business|38742000000|8032000000|2020-03-31
+B|2020|IP Creation Business|13291000000|5758000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12219000000|1864000000|2020-03-31
+B|2021|Toys and Hobby Business|287745000000|38220000000|2021-03-31
+B|2021|Network Entertainment Business|340434000000|57356000000|2021-03-31
+B|2021|Real Entertainment Business|62703000000|-8379000000|2021-03-31
+B|2021|Visual and Music Production Business|23405000000|969000000|2021-03-31
+B|2021|IP Creation Business|16416000000|2740000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10198000000|1445000000|2021-03-31
+B|2022|Digital Business|373509000000|69634000000|2022-03-31
+B|2022|Toys and Hobby Business|361884000000|52319000000|2022-03-31
+B|2022|Visual and Music Business|43853000000|5698000000|2022-03-31
+B|2022|Creation Business|22922000000|2830000000|2022-03-31
+B|2022|Amusement Business|81165000000|4051000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5933000000|347000000|2022-03-31
+B|2023|Digital Business|381146000000|49339000000|2023-03-31
+B|2023|Toys and Hobby Business|432705000000|59538000000|2023-03-31
+B|2023|IP Production Business|66300000000|10645000000|2023-03-31
+B|2023|Amusement Business|103172000000|6038000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6764000000|1165000000|2023-03-31
+B|2024|Digital Business|366110000000|6257000000|2024-03-31
+B|2024|Toys and Hobby Business|491204000000|78655000000|2024-03-31
+B|2024|IP Production Business|68407000000|10048000000|2024-03-31
+B|2024|Amusement Business|118636000000|6843000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5853000000|988000000|2024-03-31
+B|2025|Digital Business|450088000000|68527000000|2025-03-31
+B|2025|Toys and Hobby Business|574837000000|102202000000|2025-03-31
+B|2025|IP Production Business|75615000000|11778000000|2025-03-31
+B|2025|Amusement Business|134324000000|8438000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6647000000|1671000000|2025-03-31
+B|2026|Toys and Hobby Business|646180000000|126938000000|2026-03-31
+B|2026|Digital Business|470714000000|56682000000|2026-03-31
+B|2026|Visual and Music Business|73251000000|12181000000|2026-03-31
+B|2026|Amusement Business|151759000000|10106000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6340000000|2819000000|2026-03-31

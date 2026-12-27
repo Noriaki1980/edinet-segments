@@ -1,0 +1,36 @@
+#|7719|株式会社東京衡機|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Testing machine business, Reportable segments [member]|3437245000|609162000|2020-02-28
+B|2020|Commercial Business, Reportable segment [member]|2788728000|49003000|2020-02-28
+B|2020|Engineering Business, Reportable segments [member]|473676000|119662000|2020-02-28
+B|2020|Offshore Business, Reportable segments [member]|730015000|-77669000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9990000|1329000|2020-02-28
+B|2020|Testing machine business, Reportable segments [member]|3437245000|609162000|2020-02-29
+B|2020|Commercial Business, Reportable segment [member]|2788728000|49003000|2020-02-29
+B|2020|Offshore Business, Reportable segments [member]|730015000|-77669000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|483666000|120991000|2020-02-29
+B|2021|Testing machine business, Reportable segments [member]|2947516000|465164000|2021-02-28
+B|2021|Engineering Business, Reportable segments [member]|389218000|104103000|2021-02-28
+B|2021|Commercial Business, Reportable segment [member]|4460325000|43705000|2021-02-28
+B|2021|Offshore Business, Reportable segments [member]|515233000|-25870000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8893000|881000|2021-02-28
+B|2022|Testing machine business|2844103000|431003000|2022-02-28
+B|2022|Commercial Business|3421032000|61620000|2022-02-28
+B|2022|Engineering Business|365009000|62756000|2022-02-28
+B|2022|Offshore Business|813825000|43424000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6011000|27000|2022-02-28
+B|2023|Testing machine business|2646286000|332359000|2023-02-28
+B|2023|Commercial Business|537000|-22049000|2023-02-28
+B|2023|Engineering Business|408130000|39288000|2023-02-28
+B|2024|Testing machine business|2906314000|453314000|2024-02-28
+B|2024|Engineering Business|458589000|88594000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|516000|-5492000|2024-02-28
+B|2024|Testing machine business|2906314000|453314000|2024-02-29
+B|2024|Engineering Business|458589000|88594000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|516000|-5492000|2024-02-29
+B|2025|Testing machine business|3075519000|624120000|2025-02-28
+B|2025|Engineering Business|386322000|-132274000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22044000|22044000|2025-02-28
+B|2026|Testing machine business|3677505000|649292000|2026-02-28
+B|2026|Digital business|406984000|-27468000|2026-02-28
+B|2026|Engineering Business, Reportable segments [member]|371832000|11894000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17159000|17159000|2026-02-28

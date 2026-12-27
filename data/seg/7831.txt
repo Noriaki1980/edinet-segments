@@ -1,0 +1,28 @@
+#|7831|株式会社ウイルコホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-10-31 · 9 FYs
+B|2017|Information and printing business, Reportable segments[member]|9801000000|267000000|2017-10-31
+B|2017|Media business, Reportable segments[member]|2338000000|-80000000|2017-10-31
+B|2017|Education business, Reportable segment [member]|3308000000|192000000|2017-10-31
+B|2018|Information and printing business, Reportable segments[member]|9481000000|199000000|2018-10-31
+B|2018|Media business, Reportable segments[member]|2135000000|-146000000|2018-10-31
+B|2018|Education business, Reportable segment [member]|3655000000|199000000|2018-10-31
+B|2019|Information and printing business, Reportable segments[member]|10219000000|216000000|2019-10-31
+B|2019|Media business, Reportable segments[member]|1706000000|-64000000|2019-10-31
+B|2019|Education business, Reportable segment [member]|3768000000|-240000000|2019-10-31
+B|2020|Information and printing business, Reportable segments[member]|9311000000|300000000|2020-10-31
+B|2020|Media business, Reportable segments[member]|1315000000|-43000000|2020-10-31
+B|2020|Education business, Reportable segment [member]|1316000000|-30000000|2020-10-31
+B|2021|Information and printing business, Reportable segments[member]|9061000000|668000000|2021-10-31
+B|2021|Media business, Reportable segments[member]|333000000|-10000000|2021-10-31
+B|2021|Education business, Reportable segment [member]|1281000000|-29000000|2021-10-31
+B|2022|Information and printing business, Reportable segments[member]|8047000000|404000000|2022-10-31
+B|2022|Education business, Reportable segment [member]|976000000|6000000|2022-10-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9000000|-24000000|2022-10-31
+B|2023|Information and printing business|7876000000|286000000|2023-10-31
+B|2023|Education business|884000000|-133000000|2023-10-31
+B|2023|The mail order business|55000000|-45000000|2023-10-31
+B|2024|Information and printing business|7825000000|286000000|2024-10-31
+B|2024|Education business|720000000|-129000000|2024-10-31
+B|2024|The mail order business|54000000|-37000000|2024-10-31
+B|2025|Information and printing business|7753000000|-158000000|2025-10-31
+B|2025|Education business|684000000|-118000000|2025-10-31
+B|2025|The mail order business|41000000|-19000000|2025-10-31

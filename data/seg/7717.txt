@@ -1,0 +1,19 @@
+#|7717|株式会社ブイ・テクノロジー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 6 FYs
+B|2021|FPD equipment business|52941000000|6752000000|2021-03-31
+B|2021|Semiconductor equipment business|2241000000|2000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3000000|-151000000|2021-03-31
+B|2022|FPD equipment business|43375000000|5103000000|2022-03-31
+B|2022|Semiconductor equipment business|7679000000|553000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|363000000|-194000000|2022-03-31
+B|2023|FPD equipment business|32927000000|980000000|2023-03-31
+B|2023|Semiconductor,photomask equipment business|9262000000|254000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|956000000|-248000000|2023-03-31
+B|2024|FPD equipment business|22258000000|-25000000|2024-03-31
+B|2024|Semiconductor,photomask equipment business|14052000000|1234000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1024000000|-362000000|2024-03-31
+B|2025|FPD equipment business|29809000000|912000000|2025-03-31
+B|2025|Semiconductor,photomask equipment business|14905000000|1242000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1468000000|-333000000|2025-03-31
+B|2026|Semiconductor,photomask equipment business|19593000000|654000000|2026-03-31
+B|2026|FPD equipment business|31964000000|3220000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1435000000|-106000000|2026-03-31

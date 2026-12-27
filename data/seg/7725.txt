@@ -1,0 +1,28 @@
+#|7725|株式会社インターアクション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Image sensor detail testing equipment|2722789000|1491209000|2018-05-31
+B|2018|renewable energy equipment|1239066000|100756000|2018-05-31
+B|2018|Environmental product concerned|2047368000|30057000|2018-05-31
+B|2019|Internet of things related business|4971758000|2591494000|2019-05-31
+B|2019|Industry 4.0 propulsion business|1882677000|65115000|2019-05-31
+B|2019|Environmental energy business|1131985000|54171000|2019-05-31
+B|2020|Internet of things related business|4642544000|2310256000|2020-05-31
+B|2020|Industry 4.0 propulsion business|1627548000|96193000|2020-05-31
+B|2020|Environmental energy business|813333000|-6819000|2020-05-31
+B|2021|Internet of things related business|4505539000|2536533000|2021-05-31
+B|2021|Industry 4.0 propulsion business|1298380000|-74689000|2021-05-31
+B|2021|Environmental energy business|824077000|32046000|2021-05-31
+B|2022|Internet of things related business|3904770000|1865351000|2022-05-31
+B|2022|Environmental energy business|665403000|-12000|2022-05-31
+B|2022|Industry 4.0 propulsion business|1447046000|-1140000|2022-05-31
+B|2023|Internet of things related business|4300755000|2167077000|2023-05-31
+B|2023|Environmental energy business|760109000|-17953000|2023-05-31
+B|2023|Industry 4.0 propulsion business|1796123000|135849000|2023-05-31
+B|2024|Internet of things related business|4897752000|2401496000|2024-05-31
+B|2024|Environmental energy business|1052023000|39424000|2024-05-31
+B|2024|Industry 4.0 propulsion business|1804956000|16998000|2024-05-31
+B|2025|Internet of things related business|3829961000|1946647000|2025-05-31
+B|2025|Industry 4.0 propulsion business|2060700000|265087000|2025-05-31
+B|2025|Environmental energy business|777989000|42657000|2025-05-31
+B|2026|Internet of things related business|2952187000|1345381000|2026-05-31
+B|2026|Industry 4.0 propulsion business|1860191000|102546000|2026-05-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9701000|8732000|2026-05-31

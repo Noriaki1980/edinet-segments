@@ -1,0 +1,19 @@
+#|7729|株式会社東京精密|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Semiconductor manufacturing device, Reportable segments[member]|59523000000|11292000000|2018-03-31
+B|2018|Measurement equipment, Reportable segments[member]|28671000000|5990000000|2018-03-31
+B|2019|Semiconductor manufacturing device, Reportable segments[member]|69117000000|13195000000|2019-03-31
+B|2019|Measurement equipment, Reportable segments[member]|32403000000|7025000000|2019-03-31
+B|2020|Semiconductor manufacturing device, Reportable segments[member]|56198000000|7915000000|2020-03-31
+B|2020|Measurement equipment, Reportable segments[member]|31728000000|4366000000|2020-03-31
+B|2021|Semiconductor manufacturing device, Reportable segments[member]|71745000000|13565000000|2021-03-31
+B|2021|Measurement equipment, Reportable segments[member]|25359000000|1996000000|2021-03-31
+B|2022|Semiconductor manufacturing device|103360000000|24893000000|2022-03-31
+B|2022|Measurement equipment|29917000000|3657000000|2022-03-31
+B|2023|Semiconductor manufacturing device, Reportable segments[member]|112365000000|29866000000|2023-03-31
+B|2023|Measurement equipment|34436000000|4628000000|2023-03-31
+B|2024|Semiconductor manufacturing device|100055000000|19899000000|2024-03-31
+B|2024|Measurement equipment|34624000000|5408000000|2024-03-31
+B|2025|Semiconductor manufacturing device|113481000000|24311000000|2025-03-31
+B|2025|Measurement equipment|37053000000|5392000000|2025-03-31
+B|2026|Semiconductor manufacturing device|127878000000|28404000000|2026-03-31
+B|2026|Measurement equipment, Reportable segments[member]|38960000000|5333000000|2026-03-31

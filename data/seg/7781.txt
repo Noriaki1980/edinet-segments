@@ -1,0 +1,37 @@
+#|7781|株式会社平山ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Outsourcing Business|10471220000|1039324000|2018-06-30
+B|2018|Technology field|1106668000|42662000|2018-06-30
+B|2018|Overseas business|1787244000|-20438000|2018-06-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|228159000|18552000|2018-06-30
+B|2019|Outsourcing Business|16836853000|1152289000|2019-06-30
+B|2019|Technology field|1308703000|20917000|2019-06-30
+B|2019|Overseas business|2222176000|-13385000|2019-06-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|473493000|36961000|2019-06-30
+B|2020|Outsourcing Business|18411849000|1337041000|2020-06-30
+B|2020|Technology field|1501908000|71996000|2020-06-30
+B|2020|Overseas business|2148154000|-2276000|2020-06-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|908542000|15438000|2020-06-30
+B|2021|Outsourcing Business|19032587000|1594599000|2021-06-30
+B|2021|Technology field|1471789000|43931000|2021-06-30
+B|2021|Overseas business|1589466000|-44729000|2021-06-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|949373000|-43640000|2021-06-30
+B|2022|Outsourcing Business|22808336000|1371846000|2022-06-30
+B|2022|Technology field|2197124000|6490000|2022-06-30
+B|2022|Overseas business|2223806000|49807000|2022-06-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|749198000|112225000|2022-06-30
+B|2023|Outsourcing Business|25283111000|1441719000|2023-06-30
+B|2023|Technology field|2676256000|64315000|2023-06-30
+B|2023|Overseas business|2709039000|73475000|2023-06-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1005628000|210645000|2023-06-30
+B|2024|Outsourcing Business|28273178000|1619080000|2024-06-30
+B|2024|Technology field|2939469000|125486000|2024-06-30
+B|2024|Overseas business|2881205000|81390000|2024-06-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1198292000|299912000|2024-06-30
+B|2025|Outsourcing Business|29386234000|1849338000|2025-06-30
+B|2025|Technology field|3099576000|100578000|2025-06-30
+B|2025|Overseas business|2408744000|59258000|2025-06-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1325713000|370762000|2025-06-30
+B|2026|Insourcing Business, Reportable segment [member]|30766313000|2544253000|2026-06-30
+B|2026|Technology field|3173344000|82876000|2026-06-30
+B|2026|Overseas business|2464871000|57268000|2026-06-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1410855000|424365000|2026-06-30

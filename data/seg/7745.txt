@@ -1,0 +1,100 @@
+#|7745|株式会社Ａ＆Ｄホロンホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan, Measuring instruments, Reportable segments [member]|18710000000|1226000000|2018-03-31
+B|2018|America, Measuring instruments, Reportable segments [member]|3736000000|175000000|2018-03-31
+B|2018|Europe, Measuring instruments, Reportable segments [member]|935000000|16000000|2018-03-31
+B|2018|Asia and Oceania, Measuring instruments, Reportable segments [member]|3291000000|271000000|2018-03-31
+B|2018|Measurement/Weighing Instruments Businesses, Reportable segments[member]|26674000000|1690000000|2018-03-31
+B|2018|Japan, Medical and health system, Reportable segments [member]|4992000000|1493000000|2018-03-31
+B|2018|America, Medical and health system, Reportable segments [member]|4772000000|5000000|2018-03-31
+B|2018|Europe, Medical and health system, Reportable segments [member]|7286000000|486000000|2018-03-31
+B|2018|Asia and Oceania, Medical and health system, Reportable segments [member]|394000000|137000000|2018-03-31
+B|2018|Medical/Healthcare Instruments Businesses, Reportable segments[member]|17445000000|2122000000|2018-03-31
+B|2019|Measurement/Weighing Instruments Businesses, Reportable segments[member]|29896000000|2491000000|2019-03-31
+B|2019|Medical/Healthcare Instruments Businesses, Reportable segments[member]|18448000000|1965000000|2019-03-31
+B|2019|Japan, Measuring instruments, Reportable segments [member]|22130000000|2411000000|2019-03-31
+B|2019|America, Measuring instruments, Reportable segments [member]|3483000000|-144000000|2019-03-31
+B|2019|Europe, Measuring instruments, Reportable segments [member]|882000000|-31000000|2019-03-31
+B|2019|Asia and Oceania, Measuring instruments, Reportable segments [member]|3400000000|255000000|2019-03-31
+B|2019|Japan, Medical and health system, Reportable segments [member]|5058000000|1486000000|2019-03-31
+B|2019|America, Medical and health system, Reportable segments [member]|5754000000|-400000000|2019-03-31
+B|2019|Europe, Medical and health system, Reportable segments [member]|7283000000|432000000|2019-03-31
+B|2019|Asia and Oceania, Medical and health system, Reportable segments [member]|351000000|447000000|2019-03-31
+B|2020|Measurement/Weighing Instruments Businesses, Reportable segments[member]|30742000000|2545000000|2020-03-31
+B|2020|Medical/Healthcare Instruments Businesses, Reportable segments[member]|18455000000|2129000000|2020-03-31
+B|2020|Japan, Measuring instruments, Reportable segments [member]|23344000000|2238000000|2020-03-31
+B|2020|America, Measuring instruments, Reportable segments [member]|3554000000|147000000|2020-03-31
+B|2020|Europe, Measuring instruments, Reportable segments [member]|852000000|-30000000|2020-03-31
+B|2020|Asia and Oceania, Measuring instruments, Reportable segments [member]|2991000000|190000000|2020-03-31
+B|2020|Japan, Medical and health system, Reportable segments [member]|4252000000|1451000000|2020-03-31
+B|2020|America, Medical and health system, Reportable segments [member]|6371000000|63000000|2020-03-31
+B|2020|Europe, Medical and health system, Reportable segments [member]|7485000000|433000000|2020-03-31
+B|2020|Asia and Oceania, Medical and health system, Reportable segments [member]|346000000|181000000|2020-03-31
+B|2021|Measurement/Weighing Instruments Businesses, Reportable segments[member]|26662000000|1693000000|2021-03-31
+B|2021|Medical/Healthcare Instruments Businesses, Reportable segments[member]|21762000000|4608000000|2021-03-31
+B|2021|Japan, Measuring instruments, Reportable segments [member]|19326000000|1268000000|2021-03-31
+B|2021|America, Measuring instruments, Reportable segments [member]|3198000000|201000000|2021-03-31
+B|2021|Europe, Measuring instruments, Reportable segments [member]|802000000|25000000|2021-03-31
+B|2021|Asia and Oceania, Measuring instruments, Reportable segments [member]|3333000000|197000000|2021-03-31
+B|2021|Japan, Medical and health system, Reportable segments [member]|6445000000|3011000000|2021-03-31
+B|2021|America, Medical and health system, Reportable segments [member]|7586000000|346000000|2021-03-31
+B|2021|Europe, Medical and health system, Reportable segments [member]|7350000000|943000000|2021-03-31
+B|2021|Asia and Oceania, Medical and health system, Reportable segments [member]|379000000|306000000|2021-03-31
+B|2022|Measurement/Weighing Instruments Businesses, Reportable segments[member]|30201000000|3536000000|2022-03-31
+B|2022|Medical/Healthcare Instruments Businesses, Reportable segments[member]|21534000000|3911000000|2022-03-31
+B|2022|Japan, Measuring instruments, Reportable segments [member]|21464000000|2727000000|2022-03-31
+B|2022|America, Measuring instruments, Reportable segments [member]|3724000000|318000000|2022-03-31
+B|2022|Europe, Measuring instruments, Reportable segments [member]|868000000|61000000|2022-03-31
+B|2022|Asia and Oceania, Measuring instruments, Reportable segments [member]|4143000000|428000000|2022-03-31
+B|2022|Japan, Medical and health system, Reportable segments [member]|5563000000|2189000000|2022-03-31
+B|2022|America, Medical and health system, Reportable segments [member]|7617000000|221000000|2022-03-31
+B|2022|Europe, Medical and health system, Reportable segments [member]|7820000000|1121000000|2022-03-31
+B|2022|Asia and Oceania, Medical and health system, Reportable segments [member]|533000000|378000000|2022-03-31
+B|2023|Measurement/Weighing Instruments Businesses, Reportable segments[member]|27600000000|2539000000|2023-03-31
+B|2023|Semiconductor-related business|6916000000|2339000000|2023-03-31
+B|2023|Medical/Healthcare Instruments Businesses|24511000000|4675000000|2023-03-31
+B|2023|Japan|16325000000|1232000000|2023-03-31
+B|2023|America|5533000000|702000000|2023-03-31
+B|2023|Europe|904000000|101000000|2023-03-31
+B|2023|Asia and Oceania|4837000000|503000000|2023-03-31
+B|2023|Japan, Semiconductor-related business|6916000000|2339000000|2023-03-31
+B|2023|Japan|5429000000|2906000000|2023-03-31
+B|2023|America|9286000000|139000000|2023-03-31
+B|2023|Europe|9390000000|1376000000|2023-03-31
+B|2023|Asia and Oceania|405000000|253000000|2023-03-31
+B|2024|Semiconductor-related business, Reportable segment [member]|10329000000|3785000000|2024-03-31
+B|2024|Medical/Healthcare Instruments Businesses|23563000000|4249000000|2024-03-31
+B|2024|Measurement/Weighing Instruments Businesses|28062000000|1762000000|2024-03-31
+B|2024|Japan, Semiconductor-related business, Reportable segment [member]|10329000000|3785000000|2024-03-31
+B|2024|Japan|5408000000|2878000000|2024-03-31
+B|2024|America|9762000000|609000000|2024-03-31
+B|2024|Europe|8015000000|425000000|2024-03-31
+B|2024|Asia and Oceania, Medical and health system, Reportable segments [member]|377000000|335000000|2024-03-31
+B|2024|Japan|18331000000|1448000000|2024-03-31
+B|2024|America|4222000000|158000000|2024-03-31
+B|2024|Europe|601000000|-104000000|2024-03-31
+B|2024|Asia and Oceania|4906000000|260000000|2024-03-31
+B|2025|Semiconductor-related business|12295000000|4124000000|2025-03-31
+B|2025|Medical/Healthcare Instruments Businesses, Reportable segments[member]|24122000000|4106000000|2025-03-31
+B|2025|Measurement/Weighing Instruments Businesses|30665000000|2704000000|2025-03-31
+B|2025|Japan, Semiconductor-related business|12295000000|4124000000|2025-03-31
+B|2025|Japan|4805000000|3215000000|2025-03-31
+B|2025|America|10003000000|472000000|2025-03-31
+B|2025|Europe|8820000000|193000000|2025-03-31
+B|2025|Asia and Oceania|493000000|224000000|2025-03-31
+B|2025|Japan|18712000000|2075000000|2025-03-31
+B|2025|America|5719000000|69000000|2025-03-31
+B|2025|Europe|649000000|-28000000|2025-03-31
+B|2025|Asia and Oceania|5583000000|588000000|2025-03-31
+B|2026|Semiconductor-related business|11114000000|3628000000|2026-03-31
+B|2026|Measurement/Weighing Instruments Businesses|31545000000|3387000000|2026-03-31
+B|2026|Medical/Healthcare Instruments Businesses|26667000000|4009000000|2026-03-31
+B|2026|Japan, Semiconductor-related business|11099000000|3620000000|2026-03-31
+B|2026|Asia and Oceania, Semiconductor-related business, Reportable segment [member]|15000000|7000000|2026-03-31
+B|2026|Japan|20241000000|3060000000|2026-03-31
+B|2026|America|4989000000|-345000000|2026-03-31
+B|2026|Europe|618000000|41000000|2026-03-31
+B|2026|Asia and Oceania|5696000000|630000000|2026-03-31
+B|2026|Japan|4348000000|3244000000|2026-03-31
+B|2026|America|11129000000|168000000|2026-03-31
+B|2026|Europe|10598000000|454000000|2026-03-31
+B|2026|Asia and Oceania|590000000|141000000|2026-03-31

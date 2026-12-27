@@ -1,0 +1,24 @@
+#|7743|株式会社シード|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|contactlenscare solution|26658572000|3110404000|2018-03-31
+B|2018|eyeglasses|829722000|-71067000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|338848000|5554000|2018-03-31
+B|2019|contactlenscare solution|28217980000|3036872000|2019-03-31
+B|2019|eyeglasses|840476000|-79426000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|431237000|-61552000|2019-03-31
+B|2020|contactlenscare solution|30888785000|2854093000|2020-03-31
+B|2020|eyeglasses|594392000|-54656000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|309641000|-11954000|2020-03-31
+B|2021|contactlenscare solution|28089336000|2186491000|2021-03-31
+B|2021|eyeglasses|391175000|-36985000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|137148000|-13241000|2021-03-31
+B|2022|contactlenscare solution|28602015000|2275937000|2022-03-31
+B|2022|eyeglasses|145731000|-88727000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|87591000|-10128000|2022-03-31
+B|2023|contactlenscare solution|30472932000|1639343000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|120887000|947000|2023-03-31
+B|2024|contactlenscare solution|32280835000|3275444000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|115917000|-9334000|2024-03-31
+B|2025|contactlenscare solution|33104817000|3198932000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|126816000|-8961000|2025-03-31
+B|2026|contactlenscare solution|33849402000|3469254000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|92993000|11408000|2026-03-31

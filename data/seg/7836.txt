@@ -1,0 +1,19 @@
+#|7836|アビックス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Degital signage relation, Reportable segment [member]|868633000|41400000|2018-03-31
+B|2018|Value creating, Reportable segment [member]|29314000|-22211000|2018-03-31
+B|2019|Degital signage relation, Reportable segment [member]|961541000|40884000|2019-03-31
+B|2019|Value creating, Reportable segment [member]|43585000|-27614000|2019-03-31
+B|2020|Degital signage relation, Reportable segment [member]|753456000|-103015000|2020-03-31
+B|2020|Value creating, Reportable segment [member]|61746000|-18876000|2020-03-31
+B|2021|Degital signage relation, Reportable segment [member]|1124754000|35161000|2021-03-31
+B|2021|Value creating, Reportable segment [member]|85935000|-12670000|2021-03-31
+B|2022|Degital signage relation|1697812000|-64439000|2022-03-31
+B|2022|Value creating|99648000|7998000|2022-03-31
+B|2023|Value creating|114482000|4199000|2023-03-31
+B|2023|Degital signage relation|3211179000|11356000|2023-03-31
+B|2024|Degital signage relation|3601514000|101271000|2024-03-31
+B|2024|Value creating|125867000|5094000|2024-03-31
+B|2025|Degital signage relation|4169854000|256414000|2025-03-31
+B|2025|Value creating|177281000|15843000|2025-03-31
+B|2026|Degital signage relation, Reportable segment [member]|5147987000|210345000|2026-03-31
+B|2026|Value creating|258093000|18284000|2026-03-31

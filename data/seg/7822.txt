@@ -1,0 +1,28 @@
+#|7822|永大産業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Housing Material|60238000000|3821000000|2018-03-31
+B|2018|Wood Based Panel|6560000000|43000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|179000000|82000000|2018-03-31
+B|2019|Housing Material|51459000000|-358000000|2019-03-31
+B|2019|Wood Based Panel|6632000000|429000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|154000000|73000000|2019-03-31
+B|2020|Housing Material|51365000000|620000000|2020-03-31
+B|2020|Wood Based Panel|5598000000|320000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|154000000|78000000|2020-03-31
+B|2021|Housing Material|50972000000|1290000000|2021-03-31
+B|2021|Wood Based Panel|4685000000|45000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|156000000|83000000|2021-03-31
+B|2022|Housing Material|54134000000|2081000000|2022-03-31
+B|2022|Wood Based Panel|5180000000|-475000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|129000000|73000000|2022-03-31
+B|2023|Housing Material|61759000000|1395000000|2023-03-31
+B|2023|Wood Based Panel|7901000000|-874000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|126000000|75000000|2023-03-31
+B|2024|Housing Material|63201000000|3539000000|2024-03-31
+B|2024|Wood Based Panel|8338000000|-1387000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|125000000|72000000|2024-03-31
+B|2025|Housing Material|60865000000|3919000000|2025-03-31
+B|2025|Wood Based Panel|10211000000|-2271000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|126000000|74000000|2025-03-31
+B|2026|Housing Material|62055000000|4341000000|2026-03-31
+B|2026|Wood Based Panel|11595000000|-1624000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|124000000|70000000|2026-03-31

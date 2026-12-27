@@ -1,0 +1,28 @@
+#|7840|フランスベッドホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Medical Services|29484000000|2235000000|2018-03-31
+B|2018|Home Furnishing and Health|19507000000|314000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3419000000|23000000|2018-03-31
+B|2019|Medical Services|29744000000|2457000000|2019-03-31
+B|2019|Home Furnishing and Health|18742000000|-175000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3277000000|63000000|2019-03-31
+B|2020|Medical Services|31235000000|2326000000|2020-03-31
+B|2020|Home Furnishing and Health|20842000000|128000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|353000000|4000000|2020-03-31
+B|2021|Medical Services|32839000000|2805000000|2021-03-31
+B|2021|Home Furnishing and Health|19186000000|401000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|404000000|4000000|2021-03-31
+B|2022|Medical Services|34484000000|2882000000|2022-03-31
+B|2022|Home Furnishing and Health|19419000000|1117000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|494000000|3000000|2022-03-31
+B|2023|Medical Services|38053000000|3363000000|2023-03-31
+B|2023|Home Furnishing and Health|19949000000|1141000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|575000000|2000000|2023-03-31
+B|2024|Medical Services|38862000000|3526000000|2024-03-31
+B|2024|Home Furnishing and Health|19740000000|1121000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|548000000|3000000|2024-03-31
+B|2025|Medical Services|40509000000|3592000000|2025-03-31
+B|2025|Home Furnishing and Health|19481000000|1067000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|571000000|4000000|2025-03-31
+B|2026|Medical Services|41830000000|3369000000|2026-03-31
+B|2026|Home Furnishing and Health|19380000000|952000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|557000000|3000000|2026-03-31

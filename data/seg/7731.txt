@@ -1,0 +1,45 @@
+#|7731|株式会社ニコン|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Imaging products business, Reportable segment [member]|360703000000|30222000000|2018-03-31
+B|2018|Precision equipment business, Reportable segment [member]|226334000000|53393000000|2018-03-31
+B|2018|Healthcare business, Reportable segment [member]|56818000000|-3263000000|2018-03-31
+B|2018|Industrial metrology and others, Reportable segment [member]|73222000000|5026000000|2018-03-31
+B|2019|Imaging products business, Reportable segment [member]|296169000000|22069000000|2019-03-31
+B|2019|Precision equipment business, Reportable segment [member]|274540000000|81730000000|2019-03-31
+B|2019|Healthcare business, Reportable segment [member]|65434000000|-1937000000|2019-03-31
+B|2019|Industrial metrology and others, Reportable segment [member]|72518000000|6937000000|2019-03-31
+B|2020|Imaging products business, Reportable segment [member]|225894000000|-17153000000|2020-03-31
+B|2020|Precision equipment business, Reportable segment [member]|239728000000|46774000000|2020-03-31
+B|2020|Healthcare business, Reportable segment [member]|62024000000|-2455000000|2020-03-31
+B|2020|Industrial metrology and others, Reportable segment [member]|63366000000|3185000000|2020-03-31
+B|2021|Imaging products business, Reportable segment [member]|150218000000|-35779000000|2021-03-31
+B|2021|Precision equipment business, Reportable segment [member]|184777000000|1400000000|2021-03-31
+B|2021|Healthcare business, Reportable segment [member]|62848000000|-3091000000|2021-03-31
+B|2021|Industrial metrology and others, Reportable segment [member]|53381000000|-2626000000|2021-03-31
+B|2022|Imaging products business, Reportable segment [member]|178234000000|19069000000|2022-03-31
+B|2022|Precision equipment business, Reportable segment [member]|211216000000|27719000000|2022-03-31
+B|2022|Healthcare business, Reportable segment [member]|73243000000|4385000000|2022-03-31
+B|2022|Components Business, Reportable segment [member]|40869000000|12721000000|2022-03-31
+B|2022|Industrial metrology and others, Reportable segment [member]|36050000000|2964000000|2022-03-31
+B|2023|Imaging products business, Reportable segment [member]|227100000000|42213000000|2023-03-31
+B|2023|Precision equipment business, Reportable segment [member]|203262000000|24386000000|2023-03-31
+B|2023|Healthcare business, Reportable segment [member]|99394000000|11582000000|2023-03-31
+B|2023|Components Business, Reportable segment [member]|53967000000|14671000000|2023-03-31
+B|2023|Industrial metrology and others, Reportable segment [member]|44382000000|3626000000|2023-03-31
+B|2024|Imaging products business, Reportable segment [member]|279737000000|46542000000|2024-03-31
+B|2024|Precision equipment business, Reportable segment [member]|219379000000|15179000000|2024-03-31
+B|2024|Healthcare business, Reportable segment [member]|107889000000|5388000000|2024-03-31
+B|2024|Components Business, Reportable segment [member]|47005000000|16829000000|2024-03-31
+B|2024|Digital Manufacturing, Reportable segment [member]|59937000000|-15801000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3298000000|4447000000|2024-03-31
+B|2025|Imaging products business|295363000000|41306000000|2025-03-31
+B|2025|Precision equipment business|201963000000|1544000000|2025-03-31
+B|2025|Healthcare business|116452000000|6735000000|2025-03-31
+B|2025|Components Business|74136000000|7185000000|2025-03-31
+B|2025|Digital Manufacturing|23356000000|-15225000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4015000000|2922000000|2025-03-31
+B|2026|Imaging products business|290053000000|16715000000|2026-03-31
+B|2026|Precision equipment business|167258000000|-4565000000|2026-03-31
+B|2026|Healthcare business|111922000000|1561000000|2026-03-31
+B|2026|Components Business, Reportable segment [member]|76176000000|9553000000|2026-03-31
+B|2026|Digital Manufacturing|28090000000|-106282000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3664000000|1401000000|2026-03-31

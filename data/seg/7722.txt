@@ -1,0 +1,55 @@
+#|7722|国際計測器株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|International measurement Co,, Reportable segments [member]|8147324000|1491703000|2018-03-31
+B|2018|Toshin industry Co., Reportable segments [member]|653227000|-30546000|2018-03-31
+B|2018|America, Reportable segments [member]|1085330000|-21634000|2018-03-31
+B|2018|Korea, Reportable segments [member]|1043931000|218897000|2018-03-31
+B|2018|China, Reportable segments [member]|474772000|-4940000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|77019000|46202000|2018-03-31
+B|2019|International measurement Co,, Reportable segments [member]|8165582000|696263000|2019-03-31
+B|2019|Toshin industry Co., Reportable segments [member]|306369000|-91644000|2019-03-31
+B|2019|America, Reportable segments [member]|775640000|-50085000|2019-03-31
+B|2019|Korea, Reportable segments [member]|751152000|295502000|2019-03-31
+B|2019|China, Reportable segments [member]|433117000|105672000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|114402000|44451000|2019-03-31
+B|2020|International measurement Co,, Reportable segments [member]|9937952000|1542511000|2020-03-31
+B|2020|Toshin industry Co., Reportable segments [member]|239930000|-43988000|2020-03-31
+B|2020|America, Reportable segments [member]|1088316000|73125000|2020-03-31
+B|2020|Korea, Reportable segments [member]|1085605000|327129000|2020-03-31
+B|2020|China, Reportable segments [member]|450843000|61597000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|92194000|46307000|2020-03-31
+B|2021|International measurement Co,, Reportable segments [member]|8629126000|448995000|2021-03-31
+B|2021|Toshin industry Co., Reportable segments [member]|292905000|5735000|2021-03-31
+B|2021|America, Reportable segments [member]|1048823000|63710000|2021-03-31
+B|2021|Korea, Reportable segments [member]|1002291000|160515000|2021-03-31
+B|2021|China, Reportable segments [member]|469006000|-10864000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|63015000|32617000|2021-03-31
+B|2022|International measurement Co,|8962764000|758420000|2022-03-31
+B|2022|Toshin industry Co.|342928000|37074000|2022-03-31
+B|2022|America|654633000|3217000|2022-03-31
+B|2022|Korea|802427000|77957000|2022-03-31
+B|2022|China|269133000|10368000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|96097000|60247000|2022-03-31
+B|2023|International measurement Co,|7392197000|104762000|2023-03-31
+B|2023|Toshin industry Co.|293606000|2359000|2023-03-31
+B|2023|America|769132000|-65420000|2023-03-31
+B|2023|Korea|673369000|82986000|2023-03-31
+B|2023|China|774582000|51125000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|134815000|93244000|2023-03-31
+B|2024|International measurement Co,|6791878000|-434777000|2024-03-31
+B|2024|Toshin industry Co.|303664000|-34753000|2024-03-31
+B|2024|America|1446003000|41770000|2024-03-31
+B|2024|Korea|823749000|214464000|2024-03-31
+B|2024|China|715192000|-30852000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|158708000|98829000|2024-03-31
+B|2025|International measurement Co,|9897743000|1122273000|2025-03-31
+B|2025|Toshin industry Co.|241918000|-3905000|2025-03-31
+B|2025|America|1385240000|8810000|2025-03-31
+B|2025|Korea|1164906000|373333000|2025-03-31
+B|2025|China|177551000|-9587000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|336917000|175311000|2025-03-31
+B|2026|International measurement Co,|10521929000|1640449000|2026-03-31
+B|2026|Toshin industry Co.|950098000|325098000|2026-03-31
+B|2026|America|1418096000|-103597000|2026-03-31
+B|2026|Korea|1323793000|395341000|2026-03-31
+B|2026|China, Reportable segments [member]|514808000|-10611000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|219632000|180622000|2026-03-31
