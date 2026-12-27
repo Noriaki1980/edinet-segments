@@ -1,0 +1,46 @@
+#|6586|株式会社マキタ|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan, Reportable segment [member]|106862000000|31671000000|2018-03-31
+B|2018|Europe, Reportable segment [member]|202364000000|19211000000|2018-03-31
+B|2018|North America, Reportable segment [member]|76325000000|2250000000|2018-03-31
+B|2018|Asia, Reportable segment [member]|26139000000|24565000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|65608000000|5484000000|2018-03-31
+B|2019|Japan, Reportable segment [member]|112143000000|32330000000|2019-03-31
+B|2019|Europe, Reportable segment [member]|213903000000|18424000000|2019-03-31
+B|2019|North America, Reportable segment [member]|74854000000|267000000|2019-03-31
+B|2019|Asia, Reportable segment [member]|26414000000|23094000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|63264000000|5715000000|2019-03-31
+B|2020|Japan, Reportable segment [member]|118797000000|22726000000|2020-03-31
+B|2020|Europe, Reportable segment [member]|217113000000|13252000000|2020-03-31
+B|2020|North America, Reportable segment [member]|74139000000|-201000000|2020-03-31
+B|2020|Asia, Reportable segment [member]|24912000000|17877000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|57656000000|1327000000|2020-03-31
+B|2021|Japan, Reportable segment [member]|131329000000|31102000000|2021-03-31
+B|2021|Europe, Reportable segment [member]|284419000000|29837000000|2021-03-31
+B|2021|North America, Reportable segment [member]|92812000000|3681000000|2021-03-31
+B|2021|Asia, Reportable segment [member]|25238000000|20722000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|74533000000|4358000000|2021-03-31
+B|2022|Japan|141244000000|31127000000|2022-03-31
+B|2022|Europe|354561000000|39399000000|2022-03-31
+B|2022|North America|114635000000|803000000|2022-03-31
+B|2022|Asia|30823000000|19408000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|97997000000|9879000000|2022-03-31
+B|2023|Japan, Reportable segment [member]|146364000000|-2119000000|2023-03-31
+B|2023|Europe|351252000000|9088000000|2023-03-31
+B|2023|North America|121685000000|-912000000|2023-03-31
+B|2023|Asia|34477000000|33028000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|110924000000|2318000000|2023-03-31
+B|2024|Japan, Reportable segment [member]|141766000000|19006000000|2024-03-31
+B|2024|Europe|359348000000|17830000000|2024-03-31
+B|2024|North America|96111000000|-126000000|2024-03-31
+B|2024|Asia|32592000000|17256000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|111574000000|5470000000|2024-03-31
+B|2025|Japan|146494000000|27658000000|2025-03-31
+B|2025|Europe|374771000000|37582000000|2025-03-31
+B|2025|North America|86802000000|-19000000|2025-03-31
+B|2025|Asia|31696000000|28832000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|113367000000|7294000000|2025-03-31
+B|2026|Japan|151458000000|38935000000|2026-03-31
+B|2026|Europe|393338000000|39015000000|2026-03-31
+B|2026|North America|81633000000|2306000000|2026-03-31
+B|2026|Asia|34333000000|30364000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|116838000000|5519000000|2026-03-31

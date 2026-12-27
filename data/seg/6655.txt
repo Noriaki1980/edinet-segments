@@ -1,0 +1,28 @@
+#|6655|東洋電機株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Domestic control device related, Reportable segments[member]|6934155000|247132000|2018-03-31
+B|2018|Overseas control device related, Reportable segments[member]|736636000|59563000|2018-03-31
+B|2018|Plastic related, Reportable segments[member]|880517000|81155000|2018-03-31
+B|2019|Domestic control device related, Reportable segments[member]|7519355000|122877000|2019-03-31
+B|2019|Overseas control device related, Reportable segments[member]|653468000|15653000|2019-03-31
+B|2019|Plastic related, Reportable segments[member]|853307000|28031000|2019-03-31
+B|2020|Domestic control device related, Reportable segments[member]|7848035000|260371000|2020-03-31
+B|2020|Overseas control device related, Reportable segments[member]|508055000|26121000|2020-03-31
+B|2020|Plastic related, Reportable segments[member]|810247000|23109000|2020-03-31
+B|2021|Domestic control device related, Reportable segments[member]|6458859000|152655000|2021-03-31
+B|2021|Overseas control device related, Reportable segments[member]|603999000|53817000|2021-03-31
+B|2021|Plastic related, Reportable segments[member]|703978000|21083000|2021-03-31
+B|2022|Domestic control device related, Reportable segments[member]|6330861000|181137000|2022-03-31
+B|2022|Overseas control device related, Reportable segments[member]|653759000|-8892000|2022-03-31
+B|2022|Plastic related, Reportable segments[member]|718692000|27910000|2022-03-31
+B|2023|Domestic control device related, Reportable segments[member]|6227248000|88044000|2023-03-31
+B|2023|Overseas control device related, Reportable segments[member]|749903000|-42953000|2023-03-31
+B|2023|Plastic related, Reportable segments[member]|589618000|-23567000|2023-03-31
+B|2024|Domestic control device related|7249413000|383085000|2024-03-31
+B|2024|Overseas control device related|883682000|60107000|2024-03-31
+B|2024|Plastic related|660274000|24034000|2024-03-31
+B|2025|Domestic control device related|7713816000|318399000|2025-03-31
+B|2025|Overseas control device related|897690000|6002000|2025-03-31
+B|2025|Plastic related|736887000|25335000|2025-03-31
+B|2026|Domestic control device related|7397002000|440196000|2026-03-31
+B|2026|Overseas control device related|649849000|-3694000|2026-03-31
+B|2026|Plastic related|825886000|25394000|2026-03-31

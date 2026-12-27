@@ -1,0 +1,33 @@
+#|6572|オープングループ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Robotic Outsourcing Business|3628172000|317671000|2020-02-28
+B|2020|Robotic Transformation Business|6178440000|686705000|2020-02-28
+B|2020|RaaS Business|22425000|-291665000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|241491000|96193000|2020-02-28
+B|2020|Robotic Outsourcing Business|3628172000|317671000|2020-02-29
+B|2020|Robotic Transformation Business|6178440000|686705000|2020-02-29
+B|2020|RaaS Business|22425000|-291665000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|241491000|96193000|2020-02-29
+B|2021|Robotic Outsourcing Business|3170898000|410498000|2021-02-28
+B|2021|Robotic Transformation Business|7730816000|685946000|2021-02-28
+B|2021|RaaS Business|21862000|-263250000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|282880000|-8065000|2021-02-28
+B|2022|Robotic Outsourcing Business|3354588000|640564000|2022-02-28
+B|2022|Robotic Transformation Business|12935865000|394032000|2022-02-28
+B|2022|RaaS Business|200687000|-244817000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|305250000|-54524000|2022-02-28
+B|2023|Robotic Outsourcing Business|3511821000|491010000|2023-02-28
+B|2023|Robotic Transformation Business|1645935000|380398000|2023-02-28
+B|2023|RaaS Business|428057000|-231367000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|372009000|5634000|2023-02-28
+B|2024|Intelligent Automation Business|4214528000|271626000|2024-02-28
+B|2024|Ad Automation Business|1611363000|524422000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|339811000|60220000|2024-02-28
+B|2024|Robotic Outsourcing Business|4214528000|271626000|2024-02-29
+B|2024|Robotic Transformation Business|1611363000|524422000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|339811000|60220000|2024-02-29
+B|2025|Intelligent Automation Business|4771636000|509284000|2025-02-28
+B|2025|Ad Automation Business|1491582000|557485000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|961227000|15686000|2025-02-28
+B|2026|Intelligent Automation Business|5638487000|964165000|2026-02-28
+B|2026|Ad Automation Business|1317024000|648318000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1192577000|42737000|2026-02-28

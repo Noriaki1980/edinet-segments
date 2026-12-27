@@ -1,0 +1,37 @@
+#|6632|株式会社ＪＶＣケンウッド|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automotive Sector|171435000000|7601000000|2018-03-31
+B|2018|Public Service Sector|65035000000|-1519000000|2018-03-31
+B|2018|Media Service Sector|58972000000|374000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5243000000|-145000000|2018-03-31
+B|2019|Automotive Sector|169532000000|5607000000|2019-03-31
+B|2019|Public Service Sector|70944000000|628000000|2019-03-31
+B|2019|Media Service Sector|58795000000|2217000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8354000000|109000000|2019-03-31
+B|2020|Automotive Sector|149790000000|1190000000|2020-03-31
+B|2020|Public Service Sector|70676000000|2928000000|2020-03-31
+B|2020|Media Service Sector|55402000000|841000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15434000000|724000000|2020-03-31
+B|2021|Automotive Sector|143111000000|3683000000|2021-03-31
+B|2021|Public Service Sector|60881000000|1865000000|2021-03-31
+B|2021|Media Service Sector|50093000000|503000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19523000000|1421000000|2021-03-31
+B|2022|Automotive Sector|164251000000|2246000000|2022-03-31
+B|2022|Public Service Sector|58089000000|2467000000|2022-03-31
+B|2022|Media Service Sector|53432000000|2703000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6315000000|-273000000|2022-03-31
+B|2023|Automotive Sector|197564000000|4396000000|2023-03-31
+B|2023|Public Service Sector|74652000000|10675000000|2023-03-31
+B|2023|Media Service Sector|57265000000|798000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7427000000|-33000000|2023-03-31
+B|2024|Automotive Sector|199435000000|3871000000|2024-03-31
+B|2024|Safety and Security Sector|93755000000|16485000000|2024-03-31
+B|2024|Entertainment Solutions Service Sector|55978000000|-257000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10289000000|-389000000|2024-03-31
+B|2025|Automotive Sector|203243000000|4881000000|2025-03-31
+B|2025|Safety and Security Sector|100008000000|18579000000|2025-03-31
+B|2025|Entertainment Solutions Service Sector|57936000000|1849000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9120000000|-1000000|2025-03-31
+B|2026|Automotive Sector|195748000000|5399000000|2026-03-31
+B|2026|Safety and Security Sector|94695000000|12736000000|2026-03-31
+B|2026|Entertainment Solutions Service Sector|56819000000|2517000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9602000000|226000000|2026-03-31

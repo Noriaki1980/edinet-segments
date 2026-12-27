@@ -1,0 +1,28 @@
+#|6658|シライ電子工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Printed wiring board, Reportable segments [member]|27540000000|358000000|2018-03-31
+B|2018|Inspection machine and solution, Reportable segments[member]|893000000|84000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|88000000|-4000000|2018-03-31
+B|2019|Printed wiring board, Reportable segments [member]|27571000000|308000000|2019-03-31
+B|2019|Inspection machine and solution, Reportable segments[member]|955000000|81000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|104000000|-9000000|2019-03-31
+B|2020|Printed wiring board, Reportable segments [member]|25093000000|-187000000|2020-03-31
+B|2020|Inspection machine and solution, Reportable segments[member]|924000000|59000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|116000000|8000000|2020-03-31
+B|2021|Printed wiring board, Reportable segments [member]|21636000000|95000000|2021-03-31
+B|2021|Inspection machine and solution, Reportable segments[member]|607000000|-4000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|111000000|6000000|2021-03-31
+B|2022|Printed wiring board, Reportable segments [member]|28782000000|1555000000|2022-03-31
+B|2022|Inspection machine and solution, Reportable segments[member]|495000000|-21000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|119000000|7000000|2022-03-31
+B|2023|Printed wiring board|32277000000|2836000000|2023-03-31
+B|2023|Inspection machine and solution|463000000|-18000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|123000000|2000000|2023-03-31
+B|2024|Printed wiring board|28108000000|2331000000|2024-03-31
+B|2024|Inspection machine and solution, Reportable segments[member]|625000000|-15000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|100000000|-20000000|2024-03-31
+B|2025|Printed wiring board|28689000000|2594000000|2025-03-31
+B|2025|Inspection machine and solution|554000000|9000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|93000000|-32000000|2025-03-31
+B|2026|Printed wiring board, Reportable segments [member]|28549000000|2038000000|2026-03-31
+B|2026|Inspection machine and solution|466000000|5000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|102000000|2000000|2026-03-31

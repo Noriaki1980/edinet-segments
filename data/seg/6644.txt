@@ -1,0 +1,27 @@
+#|6644|大崎電気工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Measurement and control equipments, Reportable segments[member]|76917000000|5330000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1862000000|206000000|2018-03-31
+B|2019|Measurement and control equipments, Reportable segments[member]|80203000000|3999000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1885000000|294000000|2019-03-31
+B|2020|Measurement and control equipments, Reportable segments[member]|88310000000|3474000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1759000000|210000000|2020-03-31
+B|2021|Measurement and control in Japan, Reportable segment [member]|48169000000|3136000000|2021-03-31
+B|2021|Measurement and control out of Japan, Reportable segment [member]|26678000000|-467000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1408000000|6000000|2021-03-31
+B|2022|Smart meters and solutions in Japan|45983000000|1225000000|2022-03-31
+B|2022|Smart meters and solutions overseas|29095000000|58000000|2022-03-31
+B|2022|Production equipment|657000000|-282000000|2022-03-31
+B|2022|Real estate|448000000|271000000|2022-03-31
+B|2023|Smart meters and solutions in Japan|54406000000|3816000000|2023-03-31
+B|2023|Smart meters and solutions overseas|33620000000|-1886000000|2023-03-31
+B|2023|Production equipment|759000000|9000000|2023-03-31
+B|2023|Real estate|466000000|295000000|2023-03-31
+B|2024|Smart meters and solutions in Japan|55244000000|4451000000|2024-03-31
+B|2024|Smart meters and solutions overseas|39436000000|1155000000|2024-03-31
+B|2024|Real estate|466000000|277000000|2024-03-31
+B|2025|Smart meters and solutions in Japan|56061000000|3965000000|2025-03-31
+B|2025|Smart meters and solutions overseas|40584000000|1477000000|2025-03-31
+B|2025|Real estate|456000000|270000000|2025-03-31
+B|2026|Smart meters and solutions in Japan|59707000000|4676000000|2026-03-31
+B|2026|Smart meters and solutions overseas|40862000000|1743000000|2026-03-31
+B|2026|Real estate, Reportable segments[member]|330000000|103000000|2026-03-31

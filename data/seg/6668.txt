@@ -1,0 +1,19 @@
+#|6668|株式会社アドテック　プラズマ　テクノロジー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Related business of semiconductor and LCD|7483353000|1785906000|2018-08-31
+B|2018|Related business of research institutes and universities|1016568000|42736000|2018-08-31
+B|2019|Related business of semiconductor and LCD|4959985000|556641000|2019-08-31
+B|2019|Related business of research institutes and universities|1095715000|6195000|2019-08-31
+B|2020|Related business of semiconductor and LCD|6435393000|948580000|2020-08-31
+B|2020|Related business of research institutes and universities|701429000|-79222000|2020-08-31
+B|2021|Related business of semiconductor and LCD|6748175000|986155000|2021-08-31
+B|2021|Related business of research institutes and universities|1255145000|70174000|2021-08-31
+B|2022|Related business of semiconductor and LCD|11385477000|2623149000|2022-08-31
+B|2022|Related business of research institutes and universities|951874000|38374000|2022-08-31
+B|2023|Related business of semiconductor and LCD|11497000000|2195000000|2023-08-31
+B|2023|Related business of research institutes and universities|1001000000|4000000|2023-08-31
+B|2024|Related business of semiconductor and LCD|10539000000|1465000000|2024-08-31
+B|2024|Related business of research institutes and universities|758000000|-52000000|2024-08-31
+B|2025|Related business of semiconductor and LCD|11328000000|1702000000|2025-08-31
+B|2025|Related business of research institutes and universities|1352000000|37000000|2025-08-31
+B|2026|Related business of semiconductor and LCD|13059000000|2438000000|2026-08-31
+B|2026|Related business of research institutes and universities|825000000|46000000|2026-08-31

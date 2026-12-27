@@ -1,0 +1,22 @@
+#|6570|株式会社共和コーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 7 FYs
+B|2017|Amusement facility operation, Reportable segment [member]|8839549000|808737000|2017-03-31
+B|2017|Amusement machine sales, Reportable segment [member]|3000797000|78037000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|137778000|3756000|2017-03-31
+B|2018|Amusement facility operation, Reportable segment [member]|9782505000|1061492000|2018-03-31
+B|2018|Amusement machine sales, Reportable segment [member]|3384166000|135468000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|118416000|9969000|2018-03-31
+B|2022|Amusement facility operation, Reportable segment [member]|10028944000|791105000|2022-03-31
+B|2022|Amusement machine sales, Reportable segment [member]|176006000|110624000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|180854000|-44963000|2022-03-31
+B|2023|Amusement facility operation, Reportable segment [member]|11787051000|1166533000|2023-03-31
+B|2023|Amusement machine sales, Reportable segment [member]|309625000|200014000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|347664000|-20960000|2023-03-31
+B|2024|Amusement facility operation|13225345000|1307875000|2024-03-31
+B|2024|Amusement machine sales|527963000|248749000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|826745000|174519000|2024-03-31
+B|2025|Amusement facility operation|15278318000|1656082000|2025-03-31
+B|2025|Amusement machine sales|416596000|201994000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1010425000|118609000|2025-03-31
+B|2026|Amusement facility operation|18968853000|2240384000|2026-03-31
+B|2026|Amusement machine sales|350123000|249829000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1410568000|88483000|2026-03-31

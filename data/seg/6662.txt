@@ -1,0 +1,28 @@
+#|6662|株式会社ユビテック|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+B|2018|IoT, Reportable segment [member]|666041000|89300000|2018-06-30
+B|2018|Entrusted manufacturing, Reportable segment [member]|887555000|123081000|2018-06-30
+B|2018|Entrusted development, Reportable segment [member]|537971000|66620000|2018-06-30
+B|2019|IoT, Reportable segment [member]|633117000|123793000|2019-06-30
+B|2019|Entrusted manufacturing, Reportable segment [member]|724345000|104687000|2019-06-30
+B|2019|Entrusted development, Reportable segment [member]|518623000|52943000|2019-06-30
+B|2020|IoT, Reportable segment [member]|714061000|91944000|2020-06-30
+B|2020|Entrusted manufacturing, Reportable segment [member]|586616000|98513000|2020-06-30
+B|2020|Entrusted development, Reportable segment [member]|463764000|35931000|2020-06-30
+B|2021|IoT, Reportable segment [member]|483776000|-23375000|2021-06-30
+B|2021|Entrusted manufacturing, Reportable segment [member]|481164000|70500000|2021-06-30
+B|2021|Entrusted development, Reportable segment [member]|326128000|2126000|2021-06-30
+B|2022|IoT|514626000|-9270000|2022-06-30
+B|2022|Entrusted manufacturing|392416000|24127000|2022-06-30
+B|2022|Entrusted development|263688000|-27250000|2022-06-30
+B|2023|IoT|592086000|-37774000|2023-06-30
+B|2023|Entrusted development|281097000|1258000|2023-06-30
+B|2023|Entrusted manufacturing|111910000|12867000|2023-06-30
+B|2024|IoT|716478000|-38927000|2024-06-30
+B|2024|Entrusted development|242865000|9310000|2024-06-30
+B|2024|Entrusted manufacturing|56740000|10018000|2024-06-30
+B|2025|IoT|849610000|57610000|2025-06-30
+B|2025|Entrusted manufacturing|199222000|50384000|2025-06-30
+B|2025|Entrusted development|186737000|-1712000|2025-06-30
+B|2026|IoT, Reportable segment [member]|1024781000|277071000|2026-06-30
+B|2026|Entrusted manufacturing|110890000|37025000|2026-06-30
+B|2026|Entrusted development|168466000|-11399000|2026-06-30

@@ -1,0 +1,22 @@
+#|6574|株式会社コンヴァノ|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Nail business, Reportable segment [member]|1998287000|143629000|2018-03-31
+B|2018|Media business, Reportable segment [member]|10893000|410000|2018-03-31
+B|2019|Nail business, Reportable segment [member]|2228300000|145238000|2019-03-31
+B|2019|Media business, Reportable segment [member]|19840000|4397000|2019-03-31
+B|2020|Nail business, Reportable segment [member]|2388178000|169016000|2020-03-31
+B|2020|Media business, Reportable segment [member]|26208000|3896000|2020-03-31
+B|2021|Nail business, Reportable segment [member]|1606769000|-308715000|2021-03-31
+B|2021|Media business, Reportable segment [member]|9236000|-4594000|2021-03-31
+B|2022|Nail business, Reportable segment [member]|2129621000|92470000|2022-03-31
+B|2022|Media business|13305000|-3843000|2022-03-31
+B|2023|Nail business|2320646000|-32193000|2023-03-31
+B|2023|Media business|9454000|-3658000|2023-03-31
+B|2024|Nail business|2577398000|-55078000|2024-03-31
+B|2024|Media business|11315000|-3500000|2024-03-31
+B|2025|Nail business|3084911000|8781000|2025-03-31
+B|2025|Heaithcare Business|100408000|77715000|2025-03-31
+B|2025|Investment and Advisory Business|55285000|48986000|2025-03-31
+B|2026|Nail business|3248399000|259067000|2026-03-31
+B|2026|Consulting|8287775000|2872764000|2026-03-31
+B|2026|Heaithcare Business|2339029000|1555109000|2026-03-31
+B|2026|Investment and Advisory Business|1641864000|-2897940000|2026-03-31

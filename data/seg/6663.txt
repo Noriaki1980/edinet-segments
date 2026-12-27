@@ -1,0 +1,39 @@
+#|6663|太洋テクノレックス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-20 · 9 FYs
+B|2017|Electronic substrate Business|2619219000|374005000|2017-12-20
+B|2017|Substrate inspection machine Business|726757000|-63470000|2017-12-20
+B|2017|Inspection system Business|134702000|2010000|2017-12-20
+B|2017|Mirror-polishing machine Business|376434000|51644000|2017-12-20
+B|2017|Trading Business|381650000|20894000|2017-12-20
+B|2018|Electronic substrate Business|2697842000|437270000|2018-12-20
+B|2018|Substrate inspection machine Business|1277910000|119340000|2018-12-20
+B|2018|Inspection system Business|73869000|-23511000|2018-12-20
+B|2018|Mirror-polishing machine Business|279776000|18511000|2018-12-20
+B|2018|Trading Business|252959000|-2445000|2018-12-20
+B|2019|Electronic substrate Business|2436334000|343251000|2019-12-20
+B|2019|Testing System Business|904665000|-73078000|2019-12-20
+B|2019|Mirror-polishing machine Business|451186000|71856000|2019-12-20
+B|2019|Industrial Machinery and System Business|104154000|-23878000|2019-12-20
+B|2020|Electronic substrate Business|2043333000|197072000|2020-12-20
+B|2020|Testing System Business|541643000|-148801000|2020-12-20
+B|2020|Mirror-polishing machine Business|420479000|30537000|2020-12-20
+B|2020|Industrial Machinery and System Business|169733000|-123197000|2020-12-20
+B|2021|Electronic substrate Business|2471008000|562623000|2021-12-20
+B|2021|Testing System Business|886857000|51138000|2021-12-20
+B|2021|Mirror-polishing machine Business|235018000|-5448000|2021-12-20
+B|2021|Industrial Machinery and System Business|325056000|-63424000|2021-12-20
+B|2022|Electronic substrate Business|2663613000|585178000|2022-12-20
+B|2022|Testing System Business|395498000|-141818000|2022-12-20
+B|2022|Mirror-polishing machine Business|317977000|19231000|2022-12-20
+B|2022|Industrial Machinery and System Business|248428000|-61785000|2022-12-20
+B|2023|Electronic substrate Business|2419375000|399244000|2023-12-20
+B|2023|Testing System Business|420753000|-94560000|2023-12-20
+B|2023|Mirror-polishing machine Business|396719000|49576000|2023-12-20
+B|2023|Industrial Machinery and System Business|174617000|-40263000|2023-12-20
+B|2024|Electronic substrate Business|2266708000|332803000|2024-12-20
+B|2024|Testing System Business|697736000|22955000|2024-12-20
+B|2024|Mirror-polishing machine Business|421836000|69735000|2024-12-20
+B|2024|Industrial Machinery and System Business|133019000|-29568000|2024-12-20
+B|2025|Electronic substrate Business|2409323000|500881000|2025-12-20
+B|2025|Testing System Business|450982000|-33967000|2025-12-20
+B|2025|Mirror-polishing machine Business|445667000|70260000|2025-12-20
+B|2025|Industrial Machinery and System Business|445693000|40186000|2025-12-20

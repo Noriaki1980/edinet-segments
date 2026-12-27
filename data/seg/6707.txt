@@ -1,0 +1,11 @@
+#|6707|サンケン電気株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Semiconductor device, Reportable segments[member]|129322000000|9251000000|2017-03-31
+B|2017|POWER SYSTEM, Reportable segment [member]|29449000000|-565000000|2017-03-31
+B|2018|Semiconductor device, Reportable segments[member]|143836000000|14236000000|2018-03-31
+B|2018|POWER SYSTEM, Reportable segment [member]|31373000000|474000000|2018-03-31
+B|2019|Semiconductor device, Reportable segments[member]|147211000000|13025000000|2019-03-31
+B|2019|POWER SYSTEM, Reportable segment [member]|26438000000|549000000|2019-03-31
+B|2020|Semiconductor device, Reportable segments[member]|137981000000|6805000000|2020-03-31
+B|2020|POWER SYSTEM, Reportable segment [member]|22235000000|548000000|2020-03-31
+B|2021|Semiconductor device, Reportable segments[member]|137233000000|1190000000|2021-03-31
+B|2021|POWER SYSTEM, Reportable segment [member]|19561000000|882000000|2021-03-31

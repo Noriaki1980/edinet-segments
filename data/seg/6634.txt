@@ -1,0 +1,47 @@
+#|6634|株式会社ネクスグループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-11-30 · 9 FYs
+B|2017|ICT IoT Device business|893294000|-438154000|2017-11-30
+B|2017|FinTech system develpoment business|3070723000|-36276000|2017-11-30
+B|2017|Internet travel business|2183047000|-1154000|2017-11-30
+B|2017|Brand retail platform business|5926905000|-30434000|2017-11-30
+B|2017|Information service consulting business|71419000|-57779000|2017-11-30
+B|2017|Other|53531000|-9910000|2017-11-30
+B|2018|IoT Relateed Business|950751000|48734000|2018-11-30
+B|2018|Internet travel business|2367417000|38840000|2018-11-30
+B|2018|Brand retail platform business|6445821000|-460452000|2018-11-30
+B|2018|Virtual currency block chain business|1326207000|1320327000|2018-11-30
+B|2018|Other|35104000|-73257000|2018-11-30
+B|2019|IoT Relateed Business|1243704000|115772000|2019-11-30
+B|2019|Internet travel business|2632953000|-13969000|2019-11-30
+B|2019|Brand retail platform business|5776145000|-423879000|2019-11-30
+B|2019|Virtual currency block chain business|9877000|-16487000|2019-11-30
+B|2019|Other|7541000|7541000|2019-11-30
+B|2020|IoT Relateed Business|1356753000|204444000|2020-11-30
+B|2020|Internet travel business|625275000|-140919000|2020-11-30
+B|2020|Brand retail platform business|4540575000|-364599000|2020-11-30
+B|2020|Virtual currency block chain business|30959000|18094000|2020-11-30
+B|2020|Other|7447000|4125000|2020-11-30
+B|2021|IoT Relateed Business, Reportable segment [member]|581348000|-102337000|2021-11-30
+B|2021|Internet travel business, Reportable segment [member]|151301000|-165767000|2021-11-30
+B|2021|Brand retail platform business, Reportable segment [member]|3367817000|-399324000|2021-11-30
+B|2021|CryptoAssetsBlockChainBusinessReportableSegmentsMember, Reportable segment [member]|735338000|733663000|2021-11-30
+B|2021|Other|12565000|-26000|2021-11-30
+B|2022|IoT Relateed Business|651077000|50262000|2022-11-30
+B|2022|Brand retail platform business|1079284000|-108224000|2022-11-30
+B|2022|Internet travel business|100483000|-21298000|2022-11-30
+B|2022|Metaverse digital contents business|93815000|-13362000|2022-11-30
+B|2022|CryptoAssetsBlockChainBusinessReportableSegmentsMember|798780000|781450000|2022-11-30
+B|2022|Other|34893000|8210000|2022-11-30
+B|2023|CryptoAssetsBlockChainBusinessReportableSegmentsMember, Reportable segment [member]|60746000|27479000|2023-11-30
+B|2023|IoT Relateed Business|549380000|31285000|2023-11-30
+B|2023|Metaverse digital contents business|148044000|-1421000|2023-11-30
+B|2023|Other|43894000|-3162000|2023-11-30
+B|2024|IoT Relateed Business, Reportable segment [member]|822160000|86457000|2024-11-30
+B|2024|Metaverse digital contents business|316990000|-5685000|2024-11-30
+B|2024|CryptoAssetsBlockChainBusinessReportableSegmentsMember|20797000|-98905000|2024-11-30
+B|2024|Solution Business|839223000|59784000|2024-11-30
+B|2024|Other|131091000|-19079000|2024-11-30
+B|2025|Metaverse digital contents business|583230000|-14909000|2025-11-30
+B|2025|IoT Relateed Business, Reportable segment [member]|348773000|-56174000|2025-11-30
+B|2025|CryptoAssetsBlockChainBusinessReportableSegmentsMember|727904000|157527000|2025-11-30
+B|2025|Solution Business|1820066000|73987000|2025-11-30
+B|2025|Other|82206000|-84862000|2025-11-30

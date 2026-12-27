@@ -1,0 +1,27 @@
+#|6699|ダイヤモンドエレクトリックホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Automotive electronics|38404000000|1893000000|2019-03-31
+B|2019|Home electronics|17205000000|246000000|2019-03-31
+B|2020|Automotive electronics, Reportable segments [member]|33139000000|50000000|2020-03-31
+B|2020|Home electronics, Reportable segments [member]|37872000000|1901000000|2020-03-31
+B|2021|Automotive electronics, Reportable segments [member]|24410000000|-1431000000|2021-03-31
+B|2021|Home electronics, Reportable segments [member]|22396000000|826000000|2021-03-31
+B|2021|Energy solutions, Reportable segment [member]|23831000000|4520000000|2021-03-31
+B|2022|Automotive electronics, Reportable segments [member]|27504000000|-1564000000|2022-03-31
+B|2022|Energy solutions, Reportable segment [member]|21932000000|3787000000|2022-03-31
+B|2022|Home electronics, Reportable segments [member]|26834000000|277000000|2022-03-31
+B|2023|Automotive electronics, Reportable segments [member]|33110000000|-2938000000|2023-03-31
+B|2023|Energy solutions, Reportable segment [member]|21820000000|2428000000|2023-03-31
+B|2023|Home electronics, Reportable segments [member]|35225000000|1423000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|950000000|-24000000|2023-03-31
+B|2024|Automotive electronics|32872000000|-899000000|2024-03-31
+B|2024|Energy solutions|22653000000|2252000000|2024-03-31
+B|2024|Home electronics|36434000000|1001000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1373000000|-68000000|2024-03-31
+B|2025|Automotive electronics|34928000000|380000000|2025-03-31
+B|2025|Energy solutions|24535000000|2822000000|2025-03-31
+B|2025|Home electronics|30983000000|1053000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1277000000|-181000000|2025-03-31
+B|2026|Automotive electronics|40468000000|1038000000|2026-03-31
+B|2026|Energy solutions|24142000000|2292000000|2026-03-31
+B|2026|Home electronics|30956000000|1308000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1201000000|-31000000|2026-03-31

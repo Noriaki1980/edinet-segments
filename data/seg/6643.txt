@@ -1,0 +1,25 @@
+#|6643|株式会社戸上電機製作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Industrial electrical power distribution equipment business|17703031000|2243031000|2021-03-31
+B|2021|Plastic molding business|3557153000|88231000|2021-03-31
+B|2021|Metal processing business|1217418000|150850000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|116351000|11304000|2021-03-31
+B|2022|Industrial electrical power distribution equipment business|18749210000|2173496000|2022-03-31
+B|2022|Plastic molding business|3142297000|43829000|2022-03-31
+B|2022|Metal processing business|1539768000|206110000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|143971000|-2451000|2022-03-31
+B|2023|Industrial electrical power distribution equipment business|20242175000|2565656000|2023-03-31
+B|2023|Plastic molding business|2831331000|19561000|2023-03-31
+B|2023|Metal processing business|1633500000|175749000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|98255000|9547000|2023-03-31
+B|2024|Industrial electrical power distribution equipment business|22019558000|3467711000|2024-03-31
+B|2024|Plastic molding business|2992460000|32397000|2024-03-31
+B|2024|Metal processing business|1659082000|167884000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|59927000|10953000|2024-03-31
+B|2025|Industrial electrical power distribution equipment business|23263079000|4406999000|2025-03-31
+B|2025|Plastic molding business|3025558000|59505000|2025-03-31
+B|2025|Metal processing business|1216379000|132811000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|143107000|13979000|2025-03-31
+B|2026|Industrial electrical power distribution equipment business|25629261000|4773287000|2026-03-31
+B|2026|Plastic molding business|3784648000|155207000|2026-03-31
+B|2026|Metal processing business|1244591000|169662000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|87567000|16461000|2026-03-31

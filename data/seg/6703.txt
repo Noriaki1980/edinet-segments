@@ -1,0 +1,40 @@
+#|6703|沖電気工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|ICT|172716000000|13513000000|2018-03-31
+B|2018|Mechatronics Systems|93542000000|-5093000000|2018-03-31
+B|2018|Printers|108905000000|2729000000|2018-03-31
+B|2018|EMS|47677000000|2233000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15185000000|2022000000|2018-03-31
+B|2019|ICT|184286000000|14668000000|2019-03-31
+B|2019|Mechatronics Systems|82731000000|82000000|2019-03-31
+B|2019|Printers|102554000000|5740000000|2019-03-31
+B|2019|EMS|65167000000|3705000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6712000000|877000000|2019-03-31
+B|2020|ICT|229065000000|20835000000|2020-03-31
+B|2020|Mechatronics Systems|70728000000|-296000000|2020-03-31
+B|2020|Printers|92285000000|2774000000|2020-03-31
+B|2020|EMS|59788000000|2074000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5355000000|389000000|2020-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3842000000|-276000000|2021-03-31
+B|2021|Solution System|192491000000|16307000000|2021-03-31
+B|2021|Component and Platform|196534000000|-142000000|2021-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|423000000|345000000|2022-03-31
+B|2022|Solution System|162645000000|9532000000|2022-03-31
+B|2022|Component and Platform|188995000000|3497000000|2022-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|527000000|429000000|2023-03-31
+B|2023|Solution System|179362000000|8469000000|2023-03-31
+B|2023|Component and Platform|189205000000|-114000000|2023-03-31
+B|2024|Public Solutions|93977000000|4443000000|2024-03-31
+B|2024|Enterprise Solutions|180144000000|21960000000|2024-03-31
+B|2024|Component Products|73413000000|565000000|2024-03-31
+B|2024|EMS|73889000000|1118000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|429000000|-1100000000|2024-03-31
+B|2025|Public Solutions|130506000000|14093000000|2025-03-31
+B|2025|Enterprise Solutions|179804000000|13108000000|2025-03-31
+B|2025|Component Products|75780000000|2929000000|2025-03-31
+B|2025|EMS|65918000000|-803000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|448000000|-1453000000|2025-03-31
+B|2026|Public Solutions|139711000000|18141000000|2026-03-31
+B|2026|Enterprise Solutions|150573000000|10303000000|2026-03-31
+B|2026|Component Products|68155000000|1970000000|2026-03-31
+B|2026|EMS|62732000000|986000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|462000000|-1582000000|2026-03-31

@@ -1,0 +1,28 @@
+#|6706|電気興業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Telecommunication|33349000000|2362000000|2018-03-31
+B|2018|Radio Frequency|9559000000|1528000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|114000000|235000000|2018-03-31
+B|2019|Telecommunication|33292000000|3356000000|2019-03-31
+B|2019|Radio Frequency|11350000000|1817000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|113000000|238000000|2019-03-31
+B|2020|Telecommunication|32988000000|3516000000|2020-03-31
+B|2020|Radio Frequency|11920000000|1699000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|107000000|149000000|2020-03-31
+B|2021|Telecommunication|33942000000|3876000000|2021-03-31
+B|2021|Radio Frequency|7430000000|870000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|105000000|158000000|2021-03-31
+B|2022|Telecommunication|25908000000|2010000000|2022-03-31
+B|2022|Radio Frequency|7959000000|1058000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|100000000|167000000|2022-03-31
+B|2023|Telecommunication|22578000000|50000000|2023-03-31
+B|2023|Radio Frequency|9131000000|1132000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|107000000|139000000|2023-03-31
+B|2024|Telecommunication|19136000000|-56000000|2024-03-31
+B|2024|Radio Frequency|9623000000|1023000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|104000000|123000000|2024-03-31
+B|2025|Telecommunication|22067000000|1917000000|2025-03-31
+B|2025|Radio Frequency|10411000000|1743000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|103000000|126000000|2025-03-31
+B|2026|Telecommunication|25387000000|2377000000|2026-03-31
+B|2026|Radio Frequency|9952000000|1596000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|105000000|189000000|2026-03-31

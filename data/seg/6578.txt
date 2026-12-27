@@ -1,0 +1,37 @@
+#|6578|株式会社コレックホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Sales outsourcing business, Reportable segment [member]|3729376000|124058000|2020-02-28
+B|2020|Iepla, Reportable segment [member]|471091000|-14517000|2020-02-28
+B|2020|Altema, Reportable segment [member]|552442000|-31524000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23901000|-51000|2020-02-28
+B|2020|Sales outsourcing business, Reportable segment [member]|3729376000|124058000|2020-02-29
+B|2020|Iepla, Reportable segment [member]|471091000|-14517000|2020-02-29
+B|2020|Altema, Reportable segment [member]|552442000|-31524000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23901000|-51000|2020-02-29
+B|2021|Sales outsourcing business, Reportable segment [member]|2718829000|-761281000|2021-02-28
+B|2021|Iepla, Reportable segment [member]|467406000|-76800000|2021-02-28
+B|2021|Altema, Reportable segment [member]|854260000|-100261000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6866000|-6672000|2021-02-28
+B|2022|App development and operation business|21555000|-546992000|2022-02-28
+B|2022|Sales outsourcing business|3277552000|285086000|2022-02-28
+B|2022|Media business|1522025000|204080000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3508000|2861000|2022-02-28
+B|2023|App development and operation business|40337000|-179258000|2023-02-28
+B|2023|Sales promotion business|2301921000|323865000|2023-02-28
+B|2023|Media business|1760911000|256325000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15136000|2955000|2023-02-28
+B|2024|energy|705832000|-29565000|2024-02-28
+B|2024|outsourcing business|1194776000|59722000|2024-02-28
+B|2024|media platform|2014408000|297454000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23752000|-21424000|2024-02-28
+B|2024|Sales promotion business|1900608000|23831000|2024-02-29
+B|2024|Media business|2005669000|276263000|2024-02-29
+B|2024|App development and operation business|8738000|-1874000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23752000|-20343000|2024-02-29
+B|2025|energy|2820391000|167186000|2025-02-28
+B|2025|outsourcing business|1989463000|123421000|2025-02-28
+B|2025|media platform|1610272000|167690000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|47927000|-18087000|2025-02-28
+B|2026|energy|1595054000|-295257000|2026-02-28
+B|2026|outsourcing business|3132375000|240239000|2026-02-28
+B|2026|media platform|1915242000|410843000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|42406000|-25203000|2026-02-28

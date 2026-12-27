@@ -1,0 +1,55 @@
+#|6674|株式会社 ジーエス・ユアサ コーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Domestic Operations|89240000000|6143000000|2018-03-31
+B|2018|Overseas Operations|187625000000|9407000000|2018-03-31
+B|2018|Automotive Batteries|276866000000|15551000000|2018-03-31
+B|2018|Industrial Batteries and Power Supplies|72187000000|6917000000|2018-03-31
+B|2018|Automotive Lithium-ion Batteries|44784000000|1320000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17113000000|287000000|2018-03-31
+B|2019|Automotive Batteries|278572000000|18325000000|2019-03-31
+B|2019|Industrial Batteries and Power Supplies|69984000000|7317000000|2019-03-31
+B|2019|Automotive Lithium-ion Batteries|45585000000|300000000|2019-03-31
+B|2019|Domestic Operations|91460000000|7766000000|2019-03-31
+B|2019|Overseas Operations|187111000000|10558000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18947000000|-876000000|2019-03-31
+B|2020|Automotive Batteries|250198000000|16164000000|2020-03-31
+B|2020|Industrial Batteries and Power Supplies|84566000000|9157000000|2020-03-31
+B|2020|Automotive Lithium-ion Batteries|42264000000|-1708000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18525000000|322000000|2020-03-31
+B|2020|Domestic Operations|88059000000|6976000000|2020-03-31
+B|2020|Overseas Operations|162138000000|9187000000|2020-03-31
+B|2021|Automotive Batteries|248936000000|20895000000|2021-03-31
+B|2021|Industrial Batteries and Power Supplies|84037000000|6890000000|2021-03-31
+B|2021|Automotive Lithium-ion Batteries|35950000000|-852000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17587000000|136000000|2021-03-31
+B|2021|Domestic Operations|83639000000|8669000000|2021-03-31
+B|2021|Overseas Operations|165296000000|12225000000|2021-03-31
+B|2022|Automotive Batteries|268237000000|15843000000|2022-03-31
+B|2022|Industrial Batteries and Power Supplies|99465000000|5775000000|2022-03-31
+B|2022|Automotive Lithium-ion Batteries|47637000000|1654000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16791000000|579000000|2022-03-31
+B|2022|Domestic Operations|81494000000|5878000000|2022-03-31
+B|2022|Overseas Operations|186743000000|9965000000|2022-03-31
+B|2023|Automotive Batteries|335131000000|19892000000|2023-03-31
+B|2023|Industrial Batteries and Power Supplies|99204000000|8808000000|2023-03-31
+B|2023|Automotive Lithium-ion Batteries|65355000000|1986000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18043000000|1387000000|2023-03-31
+B|2023|Domestic Operations|87802000000|6547000000|2023-03-31
+B|2023|Overseas Operations|247329000000|13345000000|2023-03-31
+B|2024|Automotive Batteries|346910000000|23190000000|2024-03-31
+B|2024|Industrial Batteries and Power Supplies,Reportable segment [member]|109668000000|13182000000|2024-03-31
+B|2024|Automotive Lithium-ion Batteries|84787000000|2649000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21531000000|3207000000|2024-03-31
+B|2024|Domestic Operations|94047000000|8071000000|2024-03-31
+B|2024|Overseas Operations, Reportable segment [member]|252863000000|15119000000|2024-03-31
+B|2025|Automotive Batteries|361999000000|29372000000|2025-03-31
+B|2025|Industrial Batteries and Power Supplies|113134000000|17855000000|2025-03-31
+B|2025|Automotive Lithium-ion Batteries|82791000000|1383000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22415000000|2136000000|2025-03-31
+B|2025|Domestic Operations,Reportable segment [member]|101922000000|10669000000|2025-03-31
+B|2025|Overseas Operations|260076000000|18703000000|2025-03-31
+B|2026|Automotive Batteries|372518000000|36168000000|2026-03-31
+B|2026|Industrial Batteries and Power Supplies|124093000000|18409000000|2026-03-31
+B|2026|Automotive Lithium-ion Batteries|89928000000|4927000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22454000000|1502000000|2026-03-31
+B|2026|Domestic Operations|108006000000|11682000000|2026-03-31
+B|2026|Overseas Operations|264511000000|24485000000|2026-03-31
