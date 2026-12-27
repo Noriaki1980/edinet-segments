@@ -23,18 +23,25 @@ jobs:
     timeout-minutes: 350          # GitHub maximum is 360
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main      # latest main when the job STARTS (a queued run would otherwise use the commit from when it was queued)
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - name: Offline self-test
         run: python tests/test_pipeline.py > /dev/null
+      - name: Git identity
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
       - name: Build feeds (all listed companies; tickers.txt first)
         env:
           EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
           TICKERS: ${{ github.event.inputs.tickers }}
           SEG_LABEL_LANG: en          # en = English segment names (falls back to Japanese); ja = Japanese
-        run: python scripts/edinet_segments.py --all --tickers "$TICKERS" --years 9 --budget-min 15 --parse-budget-min 310
+        run: python scripts/edinet_segments.py --all --tickers "$TICKERS" --years 9 --budget-min 15 --parse-budget-min 310 --checkpoint-min 30
       - name: Commit
         run: |
           git config user.name  "github-actions[bot]"
@@ -42,5 +49,5 @@ jobs:
           git add data tickers.txt
           git diff --cached --quiet && exit 0
           git commit -m "EDINET segments $(date -u +'%F %H:%M')"
-          git pull --rebase --autostash
+          git pull --rebase -X theirs --autostash   # on a clash keep this run's (newer) files
           git push

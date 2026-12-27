@@ -28,6 +28,7 @@ import io
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import zipfile
@@ -522,6 +523,24 @@ def save_state(st: dict):
     STATE.write_text(json.dumps(st, ensure_ascii=False, separators=(",", ":"), sort_keys=True), encoding="utf-8")
 
 
+def checkpoint(msg: str) -> bool:
+    """commit + push the data built so far, so a later failure never loses it (GitHub Actions only)"""
+    def git(*args):
+        return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
+    git("add", "data", "tickers.txt")
+    if git("diff", "--cached", "--quiet").returncode == 0:
+        return True
+    git("commit", "-q", "-m", msg)
+    for _ in range(3):
+        git("pull", "-q", "--rebase", "-X", "theirs", "--autostash")
+        if git("push", "-q").returncode == 0:
+            log(f"checkpoint pushed: {msg}")
+            return True
+        time.sleep(5)
+    log("checkpoint push failed — will retry at the next checkpoint / final commit")
+    return False
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--tickers", default="", help="extra codes, e.g. '6758,7203' (added to tickers.txt)")
@@ -531,6 +550,7 @@ def main(argv=None):
     ap.add_argument("--parse-budget-min", type=float, default=90, help="time budget for building feeds per run")
     ap.add_argument("--lang", default=os.environ.get("SEG_LABEL_LANG", "en"), choices=["en", "ja"])
     ap.add_argument("--skip-index", action="store_true")
+    ap.add_argument("--checkpoint-min", type=float, default=0, help="commit + push progress every N minutes (0 = off)")
     a = ap.parse_args(argv)
     today = dt.date.today()
     api = Edinet(os.environ.get("EDINET_API_KEY", ""))
@@ -547,6 +567,7 @@ def main(argv=None):
     active = lambda c: groups[c][0]["periodEnd"] >= cutoff
     rest.sort(key=lambda c: (c in state, not active(c), c))
     t0, built, skipped, deferred = time.time(), 0, 0, 0
+    last_cp = t0
     for i, code in enumerate(watch + rest):
         reps = groups.get(code, [])
         if not reps:
@@ -578,6 +599,10 @@ def main(argv=None):
         if built % 25 == 0:
             save_state(state)
             log(f"progress: {built} built, {skipped} up to date, {round((time.time() - t0) / 60)} min")
+        if a.checkpoint_min and time.time() - last_cp > a.checkpoint_min * 60:
+            save_state(state)
+            checkpoint(f"EDINET segments checkpoint {dt.datetime.utcnow():%F %H:%M} ({built} built)")
+            last_cp = time.time()
     save_state(state)
     universe = len(groups) if a.all else len(watch)
     done = sum(1 for c in (groups if a.all else watch) if c in state)
