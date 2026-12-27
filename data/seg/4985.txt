@@ -1,0 +1,19 @@
+#|4985|アース製薬株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Household products business, Reportable segments [member]|156331000000|3291000000|2017-12-31
+B|2017|General sanitary management, Reportable segments [member]|23406000000|1349000000|2017-12-31
+B|2018|Household products business, Reportable segments [member]|156799000000|-507000000|2018-12-31
+B|2018|General sanitary management, Reportable segments [member]|24304000000|1374000000|2018-12-31
+B|2019|Household products business, Reportable segments [member]|164071000000|2373000000|2019-12-31
+B|2019|General sanitary management, Reportable segments [member]|25455000000|1366000000|2019-12-31
+B|2020|Household products business, Reportable segments [member]|169759000000|9980000000|2020-12-31
+B|2020|General sanitary management, Reportable segments [member]|26286000000|1419000000|2020-12-31
+B|2021|Household products business, Reportable segments [member]|176689000000|9944000000|2021-12-31
+B|2021|General sanitary management, Reportable segments [member]|27095000000|1114000000|2021-12-31
+B|2022|Household products business, Reportable segments [member]|124529000000|5909000000|2022-12-31
+B|2022|General sanitary management, Reportable segments [member]|27809000000|1430000000|2022-12-31
+B|2023|Household products business, Reportable segments [member]|129429000000|4420000000|2023-12-31
+B|2023|General sanitary management, Reportable segments [member]|28914000000|1451000000|2023-12-31
+B|2024|Household products business|137580000000|4968000000|2024-12-31
+B|2024|General sanitary management|31697000000|1500000000|2024-12-31
+B|2025|Household products business|145263000000|6501000000|2025-12-31
+B|2025|General sanitary management|33918000000|1530000000|2025-12-31

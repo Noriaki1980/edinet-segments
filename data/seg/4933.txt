@@ -1,0 +1,15 @@
+#|4933|株式会社Ｉ－ｎｅ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Domestic business, Reportable segment [member]|20111000000|1483000000|2019-12-31
+B|2019|Overseas business, Reportable segment [member]|1094000000|39000000|2019-12-31
+B|2020|Domestic business, Reportable segment [member]|22465000000|2465000000|2020-12-31
+B|2020|Overseas business, Reportable segment [member]|898000000|64000000|2020-12-31
+B|2021|Domestic business, Reportable segment [member]|27109000000|4116000000|2021-12-31
+B|2021|Overseas business, Reportable segment [member]|1288000000|-416000000|2021-12-31
+B|2022|Domestic business|34392000000|5641000000|2022-12-31
+B|2022|Overseas business, Reportable segment [member]|876000000|-727000000|2022-12-31
+B|2023|Domestic business|40514000000|6786000000|2023-12-31
+B|2023|Overseas business, Reportable segment [member]|1128000000|-684000000|2023-12-31
+B|2024|Domestic business|43661000000|7984000000|2024-12-31
+B|2024|Overseas business, Reportable segment [member]|1345000000|-743000000|2024-12-31
+B|2025|Domestic business, Reportable segment [member]|47736000000|7298000000|2025-12-31
+B|2025|Overseas business|1239000000|-125000000|2025-12-31

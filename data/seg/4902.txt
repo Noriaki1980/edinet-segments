@@ -1,0 +1,46 @@
+#|4902|コニカミノルタ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Office Business|583886000000|44905000000|2018-03-31
+B|2018|Professional Print Business|214256000000|9279000000|2018-03-31
+B|2018|Healthcare Business|96513000000|5572000000|2018-03-31
+B|2018|Industrial Business|118247000000|23454000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18351000000|-14850000000|2018-03-31
+B|2019|Healthcare Business|90944000000|2398000000|2019-03-31
+B|2019|Industrial Business|116705000000|20933000000|2019-03-31
+B|2019|Office Business|587879000000|47177000000|2019-03-31
+B|2019|Professional Print Business|227740000000|13846000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35851000000|-17854000000|2019-03-31
+B|2020|Healthcare Business|87885000000|644000000|2020-03-31
+B|2020|Industrial Business|109605000000|19202000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|42067000000|-17848000000|2020-03-31
+B|2020|Office Business|546457000000|23870000000|2020-03-31
+B|2020|Professional Print Business|210085000000|4361000000|2020-03-31
+B|2021|Healthcare Business|109095000000|-6411000000|2021-03-31
+B|2021|Industrial Business|118232000000|15622000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1281000000|-642000000|2021-03-31
+B|2021|Digital Workplace Business|465212000000|-2717000000|2021-03-31
+B|2021|Professional Print Business|169559000000|-7865000000|2021-03-31
+B|2022|Healthcare Business|109930000000|-20330000000|2022-03-31
+B|2022|Industrial Business|139240000000|18538000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2103000000|-2143000000|2022-03-31
+B|2022|Digital Workplace Business|465421000000|-6200000000|2022-03-31
+B|2022|Professional Print Business|194729000000|1035000000|2022-03-31
+B|2023|Healthcare Business|137841000000|-112230000000|2023-03-31
+B|2023|Industrial Business|137547000000|10806000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2124000000|-3871000000|2023-03-31
+B|2023|Digital Workplace Business|600279000000|9262000000|2023-03-31
+B|2023|Professional Print Business|252604000000|16637000000|2023-03-31
+B|2024|Healthcare Business|138997000000|-1270000000|2024-03-31
+B|2024|Industrial Business|139571000000|9366000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3131000000|-1849000000|2024-03-31
+B|2024|Digital Workplace Business|614928000000|32984000000|2024-03-31
+B|2024|Professional Print Business|263370000000|11637000000|2024-03-31
+B|2025|Industrial Business|119259000000|-12749000000|2025-03-31
+B|2025|Imaging solution Business|106915000000|-25948000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|674000000|932000000|2025-03-31
+B|2025|Digital Workplace Business|616365000000|13976000000|2025-03-31
+B|2025|Professional Print Business|284668000000|-13197000000|2025-03-31
+B|2026|Industrial Business|126779000000|22268000000|2026-03-31
+B|2026|Imaging solution Business|94547000000|-1338000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|725000000|1067000000|2026-03-31
+B|2026|Digital Workplace Business|610504000000|37058000000|2026-03-31
+B|2026|Professional Print Business|255180000000|9347000000|2026-03-31

@@ -1,0 +1,28 @@
+#|4922|株式会社コーセーホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2019|Cosmetics Business|254965000000|51401000000|2019-03-31
+B|2019|Cosmetaries Business|74632000000|5043000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3398000000|1537000000|2019-03-31
+B|2020|Cosmetics Business|251894000000|44663000000|2020-03-31
+B|2020|Cosmetaries Business|71912000000|211000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3916000000|1283000000|2020-03-31
+B|2020|Cosmetics Business|218482000000|18669000000|2020-12-31
+B|2020|Cosmetaries Business|58434000000|-63000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2472000000|973000000|2020-12-31
+B|2021|Cosmetics Business|218482000000|18669000000|2021-03-31
+B|2021|Cosmetaries Business|58434000000|-63000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2472000000|973000000|2021-03-31
+B|2021|Cosmetics Business|189082000000|22724000000|2021-12-31
+B|2021|Cosmetaries Business|34351000000|-752000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1549000000|808000000|2021-12-31
+B|2022|Cosmetics Business, Reportable segment [member]|234969000000|25407000000|2022-12-31
+B|2022|Cosmetaries Business, Reportable segment [member]|52234000000|1101000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1933000000|1067000000|2022-12-31
+B|2023|Cosmetics Business, Reportable segment [member]|240450000000|17868000000|2023-12-31
+B|2023|Cosmetaries Business, Reportable segment [member]|57656000000|2941000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2299000000|978000000|2023-12-31
+B|2024|Cosmetics Business|255349000000|15052000000|2024-12-31
+B|2024|Cosmetaries Business|64719000000|6980000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2689000000|1427000000|2024-12-31
+B|2025|Cosmetics Business|262303000000|16768000000|2025-12-31
+B|2025|Cosmetaries Business|64493000000|6252000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3396000000|1695000000|2025-12-31

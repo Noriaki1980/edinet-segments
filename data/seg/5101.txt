@@ -1,0 +1,29 @@
+#|5101|横浜ゴム株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 8 FYs
+B|2018|Tires, Reportable segment [member]|454801000000|42292000000|2018-12-31
+B|2018|MB (Multiple Business), Reportable segment [member]|117782000000|7404000000|2018-12-31
+B|2018|ATG, Reportable segment [member]|68689000000|8460000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8966000000|1073000000|2018-12-31
+B|2019|Tires, Reportable segment [member]|451698000000|30757000000|2019-12-31
+B|2019|MB (Multiple Business), Reportable segment [member]|119337000000|8322000000|2019-12-31
+B|2019|ATG, Reportable segment [member]|70787000000|10404000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8639000000|492000000|2019-12-31
+B|2020|Tires, Reportable segment [member]|399202000000|23985000000|2020-12-31
+B|2020|MB (Multiple Business), Reportable segment [member]|98525000000|3822000000|2020-12-31
+B|2020|ATG, Reportable segment [member]|65096000000|8812000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7750000000|78000000|2020-12-31
+B|2021|Tires, Reportable segment [member]|470203000000|42686000000|2021-12-31
+B|2021|MB (Multiple Business), Reportable segment [member]|84438000000|3781000000|2021-12-31
+B|2021|ATG, Reportable segment [member]|107284000000|14714000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8884000000|1096000000|2021-12-31
+B|2022|Tires, Reportable segment [member]|754309000000|66843000000|2022-12-31
+B|2022|MB (Multiple Business), Reportable segment [member]|96248000000|3965000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9919000000|-758000000|2022-12-31
+B|2023|Tires, Reportable segment [member]|874863000000|92026000000|2023-12-31
+B|2023|MB (Multiple Business), Reportable segment [member]|101885000000|7155000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8585000000|-76000000|2023-12-31
+B|2024|Tires|980896000000|127157000000|2024-12-31
+B|2024|MB (Multiple Business)|105249000000|8577000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8600000000|-1360000000|2024-12-31
+B|2025|Tires|1121284000000|154979000000|2025-12-31
+B|2025|MB (Multiple Business)|105552000000|11090000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8123000000|518000000|2025-12-31

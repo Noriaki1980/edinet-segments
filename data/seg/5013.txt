@@ -1,0 +1,37 @@
+#|5013|株式会社ユシロ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan, Reportable segments [member]|16868000000|931000000|2018-03-31
+B|2018|North and South America, Reportable segments [member]|5710000000|535000000|2018-03-31
+B|2018|China, Reportable segments [member]|4488000000|497000000|2018-03-31
+B|2018|Southeast Asia and India, Reportable segments [member]|4498000000|527000000|2018-03-31
+B|2019|Japan, Reportable segments [member]|17965000000|831000000|2019-03-31
+B|2019|North and South America, Reportable segments [member]|7537000000|396000000|2019-03-31
+B|2019|China, Reportable segments [member]|4880000000|441000000|2019-03-31
+B|2019|Southeast Asia and India, Reportable segments [member]|4787000000|535000000|2019-03-31
+B|2020|Japan, Reportable segments [member]|17078000000|759000000|2020-03-31
+B|2020|North and South America, Reportable segments [member]|11280000000|985000000|2020-03-31
+B|2020|China, Reportable segments [member]|4340000000|287000000|2020-03-31
+B|2020|Southeast Asia and India, Reportable segments [member]|4575000000|593000000|2020-03-31
+B|2021|Japan, Reportable segments [member]|14409000000|31000000|2021-03-31
+B|2021|North and South America, Reportable segments [member]|9381000000|661000000|2021-03-31
+B|2021|China, Reportable segments [member]|4466000000|421000000|2021-03-31
+B|2021|Southeast Asia and India, Reportable segments [member]|3403000000|346000000|2021-03-31
+B|2022|Japan|16163000000|-178000000|2022-03-31
+B|2022|North and South America|11814000000|611000000|2022-03-31
+B|2022|China|5209000000|415000000|2022-03-31
+B|2022|Southeast Asia and India|4497000000|441000000|2022-03-31
+B|2023|Japan|17975000000|37000000|2023-03-31
+B|2023|North and South America|17015000000|916000000|2023-03-31
+B|2023|China|6105000000|256000000|2023-03-31
+B|2023|Southeast Asia and India|5698000000|305000000|2023-03-31
+B|2024|Japan|19607000000|592000000|2024-03-31
+B|2024|North and South America, Reportable segments [member]|20679000000|2633000000|2024-03-31
+B|2024|China|6050000000|218000000|2024-03-31
+B|2024|Southeast Asia and India|6648000000|651000000|2024-03-31
+B|2025|Japan|19433000000|814000000|2025-03-31
+B|2025|North and South America|22593000000|3476000000|2025-03-31
+B|2025|China|6220000000|538000000|2025-03-31
+B|2025|Southeast Asia and India|7264000000|768000000|2025-03-31
+B|2026|Japan|19643000000|581000000|2026-03-31
+B|2026|North and South America, Reportable segments [member]|22523000000|3456000000|2026-03-31
+B|2026|China, Reportable segments [member]|1486000000|79000000|2026-03-31
+B|2026|Southeast Asia and India, Reportable segments [member]|7512000000|926000000|2026-03-31

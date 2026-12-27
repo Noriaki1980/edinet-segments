@@ -1,0 +1,9 @@
+#|5071|株式会社ヴィス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Branding business|12693995000|1382080000|2023-03-31
+B|2023|Consulting work styling business|525502000|5879000|2023-03-31
+B|2024|Branding business|13809537000|1604895000|2024-03-31
+B|2024|Data solution place solution business|590021000|51066000|2024-03-31
+B|2025|Branding business|15606154000|1906741000|2025-03-31
+B|2025|Data solution place solution business|647043000|127442000|2025-03-31
+B|2026|Branding business|15887745000|2001552000|2026-03-31
+B|2026|Data solution place solution business|601871000|64984000|2026-03-31

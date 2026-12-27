@@ -1,0 +1,41 @@
+#|5020|ENEOSホールディングス株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Energy|8695164000000|416628000000|2018-03-31
+B|2018|Oil and Natural Gas Exploration and Production|155784000000|37593000000|2018-03-31
+B|2018|Metals|965993000000|-60328000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|484131000000|42567000000|2018-03-31
+B|2019|Energy|9475637000000|375395000000|2019-03-31
+B|2019|Metals|1039312000000|68246000000|2019-03-31
+B|2019|Oil and Natural Gas Exploration and Production|149243000000|37829000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|465438000000|42446000000|2019-03-31
+B|2020|Energy|8414259000000|-162766000000|2020-03-31
+B|2020|Metals|1002104000000|44631000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|462047000000|41076000000|2020-03-31
+B|2020|Oil and Natural Gas Exploration and Production|133364000000|-38801000000|2020-03-31
+B|2021|Energy|5994677000000|121130000000|2021-03-31
+B|2021|Metals|1089664000000|78103000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|461290000000|49130000000|2021-03-31
+B|2021|Oil and Natural Gas Exploration and Production|112380000000|2840000000|2021-03-31
+B|2022|Energy|8930602000000|477451000000|2022-03-31
+B|2022|Metals|1290573000000|158219000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|457625000000|49392000000|2022-03-31
+B|2022|Oil and Natural Gas Exploration and Production|242959000000|97011000000|2022-03-31
+B|2023|Energy|12706468000000|50973000000|2023-03-31
+B|2023|Metals|1635428000000|68677000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|473942000000|46524000000|2023-03-31
+B|2023|Oil and Natural Gas Exploration and Production|200716000000|114006000000|2023-03-31
+B|2024|Energy|11682788000000|253015000000|2024-03-31
+B|2024|Metals|1512105000000|81062000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|456906000000|51179000000|2024-03-31
+B|2024|Oil and Natural Gas Exploration and Production|204863000000|91498000000|2024-03-31
+B|2025|Petroleum Products|10902305000000|-50705000000|2025-03-31
+B|2025|Oil and Natural Gas Exploration and Production|242813000000|87407000000|2025-03-31
+B|2025|High Performance Materials|344262000000|17671000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|476548000000|50414000000|2025-03-31
+B|2025|Electricity|313228000000|20970000000|2025-03-31
+B|2025|Renewable Energy|43338000000|-16906000000|2025-03-31
+B|2026|Petroleum Products|10341787000000|292362000000|2026-03-31
+B|2026|Oil and Natural Gas Exploration and Production|216744000000|50833000000|2026-03-31
+B|2026|High Performance Materials|336507000000|11076000000|2026-03-31
+B|2026|Electricity|332198000000|21996000000|2026-03-31
+B|2026|Renewable Energy|46861000000|-929000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|491373000000|92759000000|2026-03-31

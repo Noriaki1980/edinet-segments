@@ -1,0 +1,28 @@
+#|5011|ニチレキグループ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Asphalt applied processed products, Reportable segments[member]|17694000000|4364000000|2018-03-31
+B|2018|Road pavement, Reportable segments[member]|42586000000|3396000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|289000000|115000000|2018-03-31
+B|2019|Asphalt applied processed products, Reportable segments[member]|19006000000|4171000000|2019-03-31
+B|2019|Road pavement, Reportable segments[member]|43619000000|3788000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|292000000|207000000|2019-03-31
+B|2020|Asphalt applied processed products, Reportable segments[member]|20495000000|4853000000|2020-03-31
+B|2020|Road pavement, Reportable segments[member]|45930000000|3695000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|299000000|221000000|2020-03-31
+B|2021|Asphalt applied processed products, Reportable segments[member]|20583000000|6393000000|2021-03-31
+B|2021|Road pavement, Reportable segments[member]|50585000000|5212000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|302000000|218000000|2021-03-31
+B|2022|Asphalt applied processed products, Reportable segments[member]|25796000000|6598000000|2022-03-31
+B|2022|Road pavement, Reportable segments[member]|51901000000|4996000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|303000000|227000000|2022-03-31
+B|2023|Asphalt applied processed products|27175000000|6014000000|2023-03-31
+B|2023|Road pavement|50913000000|4630000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|308000000|224000000|2023-03-31
+B|2024|Asphalt applied processed products|25937000000|5140000000|2024-03-31
+B|2024|Road pavement, Reportable segments[member]|47580000000|4360000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|314000000|229000000|2024-03-31
+B|2025|Asphalt applied processed products|25826000000|4884000000|2025-03-31
+B|2025|Road pavement|49602000000|4232000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|316000000|241000000|2025-03-31
+B|2026|Asphalt applied processed products|24721000000|3541000000|2026-03-31
+B|2026|Road pavement|50827000000|4739000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|304000000|497000000|2026-03-31

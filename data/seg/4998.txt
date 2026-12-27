@@ -1,0 +1,32 @@
+#|4998|フマキラー株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan|27339420000|1208493000|2018-03-31
+B|2018|Southeast Asia|19510009000|878101000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|890666000|54348000|2018-03-31
+B|2019|Japan|24884296000|-219603000|2019-03-31
+B|2019|Southeast Asia|15503269000|901313000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|855599000|133978000|2019-03-31
+B|2020|Japan|25683920000|-116459000|2020-03-31
+B|2020|Southeast Asia|17877629000|1589915000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|924389000|-9697000|2020-03-31
+B|2021|Japan|29282754000|1447586000|2021-03-31
+B|2021|Southeast Asia|18210322000|1703304000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1039120000|68999000|2021-03-31
+B|2022|Japan|29708000000|19000000|2022-03-31
+B|2022|Southeast Asia|22084000000|1851000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|936000000|-57000000|2022-03-31
+B|2023|Japan|29044000000|-478000000|2023-03-31
+B|2023|Southeast Asia|24127000000|1770000000|2023-03-31
+B|2023|Europe|7231000000|318000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1310000000|-20000000|2023-03-31
+B|2024|Japan|29208000000|-614000000|2024-03-31
+B|2024|Southeast Asia|26908000000|2293000000|2024-03-31
+B|2024|Europe|9710000000|294000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1844000000|2000000|2024-03-31
+B|2025|Japan|28242000000|-713000000|2025-03-31
+B|2025|Southeast Asia|31789000000|2386000000|2025-03-31
+B|2025|Europe|11606000000|486000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2216000000|64000000|2025-03-31
+B|2026|Japan|26951000000|-529000000|2026-03-31
+B|2026|Southeast Asia|33690000000|1452000000|2026-03-31
+B|2026|Europe|13672000000|529000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3052000000|128000000|2026-03-31

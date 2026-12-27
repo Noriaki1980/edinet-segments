@@ -1,0 +1,28 @@
+#|5142|アキレス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Shoes, Reportable segments[member]|15739000000|-770000000|2018-03-31
+B|2018|Plastic, Reportable segments[member]|41326000000|3603000000|2018-03-31
+B|2018|Industrial materials, Reportable segments[member]|30844000000|2067000000|2018-03-31
+B|2019|Shoes, Reportable segments[member]|13994000000|-956000000|2019-03-31
+B|2019|Plastic, Reportable segments[member]|41005000000|3009000000|2019-03-31
+B|2019|Industrial materials, Reportable segments[member]|30704000000|1862000000|2019-03-31
+B|2020|Shoes, Reportable segments[member]|11931000000|-847000000|2020-03-31
+B|2020|Plastic, Reportable segments[member]|37880000000|2890000000|2020-03-31
+B|2020|Industrial materials, Reportable segments[member]|30413000000|2073000000|2020-03-31
+B|2021|Shoes, Reportable segments[member]|10412000000|-1142000000|2021-03-31
+B|2021|Plastic, Reportable segments[member]|34428000000|3006000000|2021-03-31
+B|2021|Industrial materials, Reportable segments[member]|28776000000|2059000000|2021-03-31
+B|2022|Shoes|11497000000|-681000000|2022-03-31
+B|2022|Plastic, Reportable segments[member]|36307000000|2568000000|2022-03-31
+B|2022|Industrial materials, Reportable segments[member]|28148000000|1381000000|2022-03-31
+B|2023|Shoes|11387000000|-971000000|2023-03-31
+B|2023|Plastic|42223000000|1951000000|2023-03-31
+B|2023|Industrial materials|29306000000|889000000|2023-03-31
+B|2024|Shoes|10420000000|-841000000|2024-03-31
+B|2024|Plastic, Reportable segments[member]|40047000000|991000000|2024-03-31
+B|2024|Industrial materials|28140000000|1420000000|2024-03-31
+B|2025|Shoes, Reportable segments[member]|10116000000|-972000000|2025-03-31
+B|2025|Plastic|40124000000|222000000|2025-03-31
+B|2025|Industrial materials, Reportable segments[member]|28853000000|2662000000|2025-03-31
+B|2026|Business Division 1|49910000000|3287000000|2026-03-31
+B|2026|Business Division 2|22964000000|2390000000|2026-03-31
+B|2026|Shoes Business Unit|8928000000|-321000000|2026-03-31

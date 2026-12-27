@@ -1,0 +1,35 @@
+#|4992|北興化学工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Agricultural chemicals|27249000000|840000000|2017-11-30
+B|2017|Fine chemical|12551000000|1437000000|2017-11-30
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25000000|10000000|2017-11-30
+B|2018|Agricultural chemicals|27708000000|855000000|2018-11-30
+B|2018|Fine chemical|13283000000|2273000000|2018-11-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24000000|12000000|2018-11-30
+B|2019|Agricultural chemicals|27125000000|495000000|2019-11-30
+B|2019|Fine chemical|13564000000|2416000000|2019-11-30
+B|2019|Textile materials|1273000000|12000000|2019-11-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24000000|8000000|2019-11-30
+B|2020|Agricultural chemicals|24921000000|-271000000|2020-11-30
+B|2020|Fine chemical|13214000000|2546000000|2020-11-30
+B|2020|Textile materials|1486000000|17000000|2020-11-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20000000|13000000|2020-11-30
+B|2021|Agricultural chemicals|24121000000|-214000000|2021-11-30
+B|2021|Fine chemical|14659000000|3044000000|2021-11-30
+B|2021|Textile materials|1489000000|38000000|2021-11-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19000000|14000000|2021-11-30
+B|2022|Agricultural chemicals|24661000000|70000000|2022-11-30
+B|2022|Fine chemical|18618000000|4621000000|2022-11-30
+B|2022|Textile materials|1570000000|40000000|2022-11-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15000000|13000000|2022-11-30
+B|2023|Agricultural chemicals|25931000000|65000000|2023-11-30
+B|2023|Fine chemical|17470000000|4269000000|2023-11-30
+B|2023|Textile materials|1813000000|93000000|2023-11-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13000000|13000000|2023-11-30
+B|2024|Agricultural chemicals|26658000000|405000000|2024-11-30
+B|2024|Fine chemical|17607000000|4060000000|2024-11-30
+B|2024|Textile materials|1919000000|89000000|2024-11-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12000000|11000000|2024-11-30
+B|2025|Agricultural chemicals|29398000000|838000000|2025-11-30
+B|2025|Fine chemical|17785000000|4004000000|2025-11-30
+B|2025|Textile materials|1936000000|81000000|2025-11-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6000000|12000000|2025-11-30

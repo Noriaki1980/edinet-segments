@@ -1,0 +1,46 @@
+#|4966|上村工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Surface Finishing Materials|36610843000|7647585000|2018-03-31
+B|2018|Surface Finishing Machinery|5719108000|528389000|2018-03-31
+B|2018|Plating Job|5057999000|-236908000|2018-03-31
+B|2018|Real Estate Rental|722766000|417528000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9752000|8106000|2018-03-31
+B|2019|Surface Finishing Materials|39467273000|7841714000|2019-03-31
+B|2019|Surface Finishing Machinery|5262652000|-64917000|2019-03-31
+B|2019|Plating Job|6496602000|119698000|2019-03-31
+B|2019|Real Estate Rental|740105000|304959000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12959000|10785000|2019-03-31
+B|2020|Surface Finishing Materials|38495541000|6393260000|2020-03-31
+B|2020|Surface Finishing Machinery|7383783000|740454000|2020-03-31
+B|2020|Plating Job|5561130000|-15158000|2020-03-31
+B|2020|Real Estate Rental|769933000|410863000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12614000|10489000|2020-03-31
+B|2021|Surface Finishing Materials|43109690000|8330241000|2021-03-31
+B|2021|Surface Finishing Machinery|7823423000|916895000|2021-03-31
+B|2021|Plating Job|4196433000|-222068000|2021-03-31
+B|2021|Real Estate Rental|804988000|454648000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12822000|11156000|2021-03-31
+B|2022|Surface Finishing Materials|59918771000|12717817000|2022-03-31
+B|2022|Surface Finishing Machinery|7013612000|680950000|2022-03-31
+B|2022|Plating Job|4518584000|29116000|2022-03-31
+B|2022|Real Estate Rental|834636000|503471000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18019000|15892000|2022-03-31
+B|2023|Surface Finishing Materials|70489185000|13887927000|2023-03-31
+B|2023|Surface Finishing Machinery|9448112000|941958000|2023-03-31
+B|2023|Plating Job|4946606000|-316214000|2023-03-31
+B|2023|Real Estate Rental|844768000|514213000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20742000|18498000|2023-03-31
+B|2024|Surface Finishing Materials|60583189000|12477688000|2024-03-31
+B|2024|Surface Finishing Machinery|14528472000|2421664000|2024-03-31
+B|2024|Plating Job|4298136000|-346577000|2024-03-31
+B|2024|Real Estate Rental|824829000|422101000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21403000|19749000|2024-03-31
+B|2025|Surface Finishing Materials|69581233000|17805233000|2025-03-31
+B|2025|Surface Finishing Machinery|9157489000|582702000|2025-03-31
+B|2025|Plating Job|4250255000|-47920000|2025-03-31
+B|2025|Real Estate Rental|832202000|467460000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24245000|21667000|2025-03-31
+B|2026|Surface Finishing Materials|77658000000|20428000000|2026-03-31
+B|2026|Surface Finishing Machinery|8406000000|862000000|2026-03-31
+B|2026|Plating Job|4829000000|168000000|2026-03-31
+B|2026|Real Estate Rental|860000000|-157000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|29000000|26000000|2026-03-31

@@ -1,0 +1,17 @@
+#|5036|日本ビジネスシステムズ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 4 FYs
+B|2023|Cloud Integration|23015000000|3537000000|2023-09-30
+B|2023|Cloud Service|15389000000|1983000000|2023-09-30
+B|2023|Licence and Products|74381000000|2045000000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13000000|6000000|2023-09-30
+B|2024|Cloud Integration|23593000000|2985000000|2024-09-30
+B|2024|Cloud Service|18922000000|2854000000|2024-09-30
+B|2024|Licence and Products|98330000000|2417000000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11000000|5000000|2024-09-30
+B|2025|Cloud Integration|27736000000|5036000000|2025-09-30
+B|2025|Cloud Service|21890000000|3290000000|2025-09-30
+B|2025|Licence and Products|122941000000|2841000000|2025-09-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11000000|5000000|2025-09-30
+B|2026|Cloud Integration|31335000000|5434000000|2026-09-30
+B|2026|Cloud Service|23748000000|3988000000|2026-09-30
+B|2026|Licence and Products|163478000000|3382000000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8000000|0|2026-09-30

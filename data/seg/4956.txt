@@ -1,0 +1,36 @@
+#|4956|コニシ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Bond|48086000000|4559000000|2018-03-31
+B|2018|Civil engineering construction|27344000000|1959000000|2018-03-31
+B|2018|Chemicals|52959000000|662000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|101000000|52000000|2018-03-31
+B|2019|Bond|49720000000|4138000000|2019-03-31
+B|2019|Civil engineering construction|29750000000|2246000000|2019-03-31
+B|2019|Chemicals|54538000000|621000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|130000000|21000000|2019-03-31
+B|2020|Bond|49979000000|4331000000|2020-03-31
+B|2020|Civil engineering construction|30844000000|2044000000|2020-03-31
+B|2020|Chemicals|54084000000|553000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|271000000|219000000|2020-03-31
+B|2021|Bond|46508000000|4079000000|2021-03-31
+B|2021|Civil engineering construction|34444000000|2375000000|2021-03-31
+B|2021|Chemicals|52531000000|634000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|252000000|189000000|2021-03-31
+B|2022|Bond|63613000000|4606000000|2022-03-31
+B|2022|Civil engineering construction|18020000000|1674000000|2022-03-31
+B|2022|Chemicals|31844000000|989000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|193000000|17000000|2022-03-31
+B|2023|Bond|68968000000|4536000000|2023-03-31
+B|2023|Civil engineering construction|19514000000|1606000000|2023-03-31
+B|2023|Chemicals|34674000000|1265000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|182000000|2000000|2023-03-31
+B|2024|Bond|71627000000|6609000000|2024-03-31
+B|2024|Civil engineering construction|21857000000|2244000000|2024-03-31
+B|2024|Chemicals|39305000000|1315000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|178000000|124000000|2024-03-31
+B|2025|Bond|73898000000|6903000000|2025-03-31
+B|2025|Chemicals|36929000000|1354000000|2025-03-31
+B|2025|Civil engineering construction|24861000000|2269000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|186000000|164000000|2025-03-31
+B|2026|Bond|74315000000|6760000000|2026-03-31
+B|2026|Chemicals|39194000000|1427000000|2026-03-31
+B|2026|Civil engineering construction|23059000000|2363000000|2026-03-31

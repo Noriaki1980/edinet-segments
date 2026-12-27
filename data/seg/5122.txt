@@ -1,0 +1,28 @@
+#|5122|オカモト株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Industrial products, Reportable segments[member]|57400000000|5327000000|2018-03-31
+B|2018|Daily commodities, Reportable segments[member]|32328000000|6384000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|359000000|284000000|2018-03-31
+B|2019|Industrial products, Reportable segments[member]|60231000000|3838000000|2019-03-31
+B|2019|Daily commodities, Reportable segments[member]|33282000000|6563000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|230000000|360000000|2019-03-31
+B|2020|Industrial products, Reportable segments[member]|57802000000|2610000000|2020-03-31
+B|2020|Daily commodities, Reportable segments[member]|32473000000|6486000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|227000000|217000000|2020-03-31
+B|2021|Industrial products, Reportable segments[member]|53689000000|3461000000|2021-03-31
+B|2021|Daily commodities, Reportable segments[member]|32442000000|6531000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|229000000|296000000|2021-03-31
+B|2022|Industrial products|57143000000|1608000000|2022-03-31
+B|2022|Daily commodities|32194000000|7598000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|242000000|282000000|2022-03-31
+B|2023|Industrial products|64083000000|-5000000|2023-03-31
+B|2023|Daily commodities|34761000000|8634000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|231000000|312000000|2023-03-31
+B|2024|Industrial products|71010000000|2173000000|2024-03-31
+B|2024|Daily commodities|34859000000|9715000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|253000000|343000000|2024-03-31
+B|2025|Industrial products|74628000000|1338000000|2025-03-31
+B|2025|Daily commodities, Reportable segments[member]|34237000000|9267000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|241000000|433000000|2025-03-31
+B|2026|Industrial products|75756000000|513000000|2026-03-31
+B|2026|Daily commodities, Reportable segments[member]|32040000000|7643000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|243000000|380000000|2026-03-31

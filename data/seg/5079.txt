@@ -1,0 +1,7 @@
+#|5079|株式会社ノバック|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-04-30 · 2 FYs
+B|2025|Civil engineering work|9225850000|1005296000|2025-04-30
+B|2025|Building construction work|18265676000|-159880000|2025-04-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20391000|14553000|2025-04-30
+B|2026|Civil engineering work|10816406000|905823000|2026-04-30
+B|2026|Building construction work|24533711000|965014000|2026-04-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13118000|7258000|2026-04-30

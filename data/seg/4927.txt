@@ -1,0 +1,28 @@
+#|4927|株式会社ポーラ・オルビスホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Beauty care, Reportable segments [member]|227133000000|38121000000|2017-12-31
+B|2017|Real estate, Reportable segments [member]|2694000000|1082000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14507000000|-314000000|2017-12-31
+B|2018|Beauty care, Reportable segments [member]|231207000000|38294000000|2018-12-31
+B|2018|Real estate, Reportable segments [member]|2707000000|1001000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14659000000|796000000|2018-12-31
+B|2019|Beauty care, Reportable segments [member]|214886000000|30193000000|2019-12-31
+B|2019|Real estate, Reportable segments [member]|2619000000|1021000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2415000000|130000000|2019-12-31
+B|2020|Beauty care, Reportable segments [member]|171658000000|12965000000|2020-12-31
+B|2020|Real estate, Reportable segments [member]|2291000000|710000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2361000000|128000000|2020-12-31
+B|2021|Beauty care, Reportable segments [member]|174150000000|17060000000|2021-12-31
+B|2021|Real estate, Reportable segments [member]|2112000000|488000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2379000000|70000000|2021-12-31
+B|2022|Beauty care|161654000000|13793000000|2022-12-31
+B|2022|Real estate, Reportable segments [member]|2083000000|491000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2569000000|96000000|2022-12-31
+B|2023|Beauty care|168477000000|16354000000|2023-12-31
+B|2023|Real estate|2078000000|440000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2748000000|149000000|2023-12-31
+B|2024|Beauty care|165060000000|14926000000|2024-12-31
+B|2024|Real estate, Reportable segments [member]|2214000000|76000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3085000000|231000000|2024-12-31
+B|2025|Beauty care|164148000000|15856000000|2025-12-31
+B|2025|Real estate|3023000000|421000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3112000000|218000000|2025-12-31

@@ -1,0 +1,25 @@
+#|5078|株式会社セレコーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 7 FYs
+B|2021|Real estate|5250072000|257254000|2021-02-28
+B|2021|a|3092647000|264829000|2021-02-28
+B|2021|Property lease and management business|7742111000|982121000|2021-02-28
+B|2021|China property lease and management business|925176000|207987000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|74579000|27650000|2021-02-28
+B|2022|Real estate|7535455000|455486000|2022-02-28
+B|2022|Property lease and management business|8166355000|1000643000|2022-02-28
+B|2022|a|1912725000|-3335000|2022-02-28
+B|2022|China property lease and management business|809795000|146237000|2022-02-28
+B|2023|Real estate|8830658000|718742000|2023-02-28
+B|2023|Property lease and management business|8741956000|954008000|2023-02-28
+B|2023|a|3802484000|418877000|2023-02-28
+B|2024|Construction business|8613090000|622872000|2024-02-28
+B|2024|Real estate business|5022644000|750012000|2024-02-28
+B|2024|Lease and management business|9467347000|1117712000|2024-02-28
+B|2024|Construction business|8757327000|639402000|2024-02-29
+B|2024|Lease and management business, Reportable segment [member]|9323110000|1101182000|2024-02-29
+B|2024|Real estate business|5022644000|750012000|2024-02-29
+B|2025|Construction business|9295688000|1006462000|2025-02-28
+B|2025|Lease and management business|10011763000|1135974000|2025-02-28
+B|2025|Real estate business|4614875000|706911000|2025-02-28
+B|2026|Construction business|8358748000|1142616000|2026-02-28
+B|2026|Real estate business|1309545000|119301000|2026-02-28
+B|2026|Lease and management business|10522186000|1291200000|2026-02-28

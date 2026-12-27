@@ -1,0 +1,28 @@
+#|4996|クミアイ化学工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-10-31 · 9 FYs
+B|2017|Agricultual chemicals and agriculture related reportable segments member, Reportable segment [member]|60636000000|3554000000|2017-10-31
+B|2017|Chemicals, Reportable segment [member]|10937000000|858000000|2017-10-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6243000000|552000000|2017-10-31
+B|2018|Agricultual chemicals and agriculture related reportable segments member, Reportable segment [member]|68147000000|4992000000|2018-10-31
+B|2018|Chemicals, Reportable segment [member]|19466000000|1249000000|2018-10-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9233000000|599000000|2018-10-31
+B|2019|Agricultual chemicals and agriculture related reportable segments member, Reportable segment [member]|72623000000|6778000000|2019-10-31
+B|2019|Chemicals, Reportable segment [member]|21474000000|1476000000|2019-10-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9303000000|829000000|2019-10-31
+B|2020|Agricultual chemicals and agriculture related reportable segments member, Reportable segment [member]|79395000000|8014000000|2020-10-31
+B|2020|Chemicals, Reportable segment [member]|18921000000|985000000|2020-10-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8965000000|831000000|2020-10-31
+B|2021|Agricultual chemicals and agriculture related reportable segments member, Reportable segment [member]|89150000000|8349000000|2021-10-31
+B|2021|Chemicals, Reportable segment [member]|20660000000|888000000|2021-10-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8366000000|868000000|2021-10-31
+B|2022|Agricultual chemicals and agriculture related reportable segments member, Reportable segment [member]|112430000000|13065000000|2022-10-31
+B|2022|Chemicals, Reportable segment [member]|25004000000|900000000|2022-10-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7869000000|637000000|2022-10-31
+B|2023|Agricultual chemicals and agriculture related reportable segments member|129466000000|14805000000|2023-10-31
+B|2023|Chemicals|22472000000|528000000|2023-10-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9064000000|848000000|2023-10-31
+B|2024|Agricultual chemicals and agriculture related reportable segments member|128134000000|12147000000|2024-10-31
+B|2024|Chemicals|24965000000|772000000|2024-10-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7949000000|849000000|2024-10-31
+B|2025|Agricultual chemicals and agriculture related reportable segments member|135697000000|10581000000|2025-10-31
+B|2025|Chemicals|25100000000|1528000000|2025-10-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9664000000|865000000|2025-10-31

@@ -1,0 +1,42 @@
+#|5021|コスモエネルギーホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Petroleum business|2076816000000|58818000000|2018-03-31
+B|2018|Petrochemicalbusiness|404221000000|30441000000|2018-03-31
+B|2018|Oil exploration and production business|18900000000|18251000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23166000000|5096000000|2018-03-31
+B|2019|Petroleum business|2293471000000|14176000000|2019-03-31
+B|2019|Petrochemicalbusiness|404934000000|15344000000|2019-03-31
+B|2019|Oil exploration and production business|45149000000|56900000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26810000000|6136000000|2019-03-31
+B|2020|Petroleum business|2290964000000|-47800000000|2020-03-31
+B|2020|Petrochemicalbusiness|364658000000|5185000000|2020-03-31
+B|2020|Oil exploration and production business|42917000000|45030000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|39462000000|9182000000|2020-03-31
+B|2021|Petroleum business|1906912000000|74058000000|2021-03-31
+B|2021|Petrochemicalbusiness|268005000000|-3319000000|2021-03-31
+B|2021|Oil exploration and production business|22939000000|13859000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35392000000|7865000000|2021-03-31
+B|2022|Petroleum business|2054427000000|165549000000|2022-03-31
+B|2022|Petrochemicalbusiness|312286000000|13617000000|2022-03-31
+B|2022|Oil exploration and production business|37208000000|44761000000|2022-03-31
+B|2022|RenewableEnergyBusiness|13091000000|3483000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23437000000|3465000000|2022-03-31
+B|2023|Petroleum business|2328298000000|65676000000|2023-03-31
+B|2023|Petrochemicalbusiness|370738000000|3825000000|2023-03-31
+B|2023|Oil exploration and production business|52593000000|84512000000|2023-03-31
+B|2023|RenewableEnergyBusiness|12119000000|2587000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28122000000|1488000000|2023-03-31
+B|2024|Petroleum business|2341027000000|90719000000|2024-03-31
+B|2024|Petrochemicalbusiness|313115000000|-7764000000|2024-03-31
+B|2024|Oil exploration and production business|39141000000|68262000000|2024-03-31
+B|2024|RenewableEnergyBusiness|14156000000|2848000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22129000000|3120000000|2024-03-31
+B|2025|Petroleum business|2417033000000|61807000000|2025-03-31
+B|2025|Petrochemicalbusiness|296960000000|-5044000000|2025-03-31
+B|2025|Oil exploration and production business|43606000000|82423000000|2025-03-31
+B|2025|RenewableEnergyBusiness|13158000000|1264000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|29188000000|5643000000|2025-03-31
+B|2026|Petroleum business|2298768000000|76262000000|2026-03-31
+B|2026|Petrochemicalbusiness|288277000000|-3084000000|2026-03-31
+B|2026|Oil exploration and production business|45224000000|65274000000|2026-03-31
+B|2026|RenewableEnergyBusiness|16138000000|2751000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|29173000000|5014000000|2026-03-31

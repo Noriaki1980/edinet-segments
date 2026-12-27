@@ -1,0 +1,26 @@
+#|5105|ＴＯＹＯ　ＴＩＲＥ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Tire business, Reportable segments [member]|327092000000|46047000000|2017-12-31
+B|2017|Divertech business, Reportable segments [member]|77837000000|-851000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70000000|151000000|2017-12-31
+B|2018|Tire business, Reportable segments [member]|341693000000|46879000000|2018-12-31
+B|2018|Automotive Parts Business, Reportable segment [member]|51466000000|-4537000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|60000000|80000000|2018-12-31
+B|2019|Tire business, Reportable segments [member]|332837000000|41393000000|2019-12-31
+B|2019|Automotive Parts Business, Reportable segment [member]|44551000000|-2919000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|68000000|14000000|2019-12-31
+B|2020|Tire business|306608000000|38342000000|2020-12-31
+B|2020|Automotive Parts Business|37110000000|-2020000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45000000|44000000|2020-12-31
+B|2021|Tire business|354641000000|55089000000|2021-12-31
+B|2021|Automotive Parts Business|38979000000|-2008000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27000000|14000000|2021-12-31
+B|2022|Tire business|455796000000|46636000000|2022-12-31
+B|2022|Automotive Parts Business|41346000000|-2591000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70000000|7000000|2022-12-31
+B|2023|Tire business|505438000000|76725000000|2023-12-31
+B|2023|Automotive Parts Business|47374000000|178000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12000000|-4000000|2023-12-31
+B|2024|Tire business|519832000000|92089000000|2024-12-31
+B|2024|Automotive Parts Business|45526000000|1880000000|2024-12-31
+B|2025|Tire business|547697000000|95509000000|2025-12-31
+B|2025|Automotive Parts Business|47225000000|1821000000|2025-12-31
