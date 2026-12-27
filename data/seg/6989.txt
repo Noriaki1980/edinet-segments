@@ -1,0 +1,28 @@
+#|6989|北陸電気工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electronic Components|42815000000|2197000000|2018-03-31
+B|2018|Die and Machinery|621000000|41000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|368000000|88000000|2018-03-31
+B|2019|Electronic Components|43934000000|2288000000|2019-03-31
+B|2019|Die and Machinery|653000000|42000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|446000000|104000000|2019-03-31
+B|2020|Electronic Components|37823000000|1770000000|2020-03-31
+B|2020|Die and Machinery|518000000|40000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|370000000|110000000|2020-03-31
+B|2021|Electronic Components|31966000000|1455000000|2021-03-31
+B|2021|Die and Machinery|539000000|19000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|319000000|96000000|2021-03-31
+B|2022|Electronic Components|39508000000|3022000000|2022-03-31
+B|2022|Die and Machinery|412000000|17000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|526000000|94000000|2022-03-31
+B|2023|Electronic Components|44425000000|3907000000|2023-03-31
+B|2023|Die and Machinery|595000000|47000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|437000000|95000000|2023-03-31
+B|2024|Electronic Components|39840000000|3326000000|2024-03-31
+B|2024|Die and Machinery|543000000|34000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|426000000|91000000|2024-03-31
+B|2025|Electronic Components|42207000000|3654000000|2025-03-31
+B|2025|Die and Machinery|526000000|54000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|451000000|114000000|2025-03-31
+B|2026|Electronic Components|42275000000|3467000000|2026-03-31
+B|2026|Die and Machinery|445000000|110000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|407000000|57000000|2026-03-31

@@ -1,0 +1,32 @@
+#|6890|株式会社フェローテック|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Equipment Related|44150085000|7294732000|2018-03-31
+B|2018|Photovoltaic|20938687000|-1592857000|2018-03-31
+B|2018|Electronic Device|12701200000|3006758000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12807872000|-226610000|2018-03-31
+B|2019|Equipment Related|55953514000|9186549000|2019-03-31
+B|2019|Photovoltaic|8082747000|-1659249000|2019-03-31
+B|2019|Electronic Device|12897405000|2365846000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12544562000|-311732000|2019-03-31
+B|2020|Equipment Related|52880989000|4192364000|2020-03-31
+B|2020|Electronic Device|13489369000|2768610000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15243317000|260170000|2020-03-31
+B|2021|Equipment Related|60669119000|6183455000|2021-03-31
+B|2021|Electronic Device|17273227000|4453005000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13370259000|-321044000|2021-03-31
+B|2022|Equipment Related|82122000000|15886000000|2022-03-31
+B|2022|Electronic Device|27023000000|6689000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24674000000|315000000|2022-03-31
+B|2023|Equipment Related|132194000000|24090000000|2023-03-31
+B|2023|Electronic Device|53024000000|11178000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25590000000|597000000|2023-03-31
+B|2024|Equipment Related|130072000000|16260000000|2024-03-31
+B|2024|Electronic Device|67600000000|10890000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24757000000|-1197000000|2024-03-31
+B|2025|Equipment related|165245000000|12305000000|2025-03-31
+B|2025|Electronic device|50487000000|8250000000|2025-03-31
+B|2025|Automotive-related|30463000000|3599000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28194000000|843000000|2025-03-31
+B|2026|Equipment related|185139000000|16048000000|2026-03-31
+B|2026|Electronic device|57584000000|10465000000|2026-03-31
+B|2026|Automotive-related|29245000000|2694000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16964000000|-297000000|2026-03-31

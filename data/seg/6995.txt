@@ -1,0 +1,37 @@
+#|6995|株式会社東海理化電機製作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan, Reportable segments|234272000000|10712000000|2018-03-31
+B|2018|North America, Reportable segments|105568000000|3781000000|2018-03-31
+B|2018|Asia, Reportable segments|110193000000|14974000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31910000000|1678000000|2018-03-31
+B|2019|Japan, Reportable segments|251421000000|9120000000|2019-03-31
+B|2019|North America, Reportable segments|104329000000|1520000000|2019-03-31
+B|2019|Asia, Reportable segments|118401000000|17013000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33492000000|1903000000|2019-03-31
+B|2020|Japan, Reportable segments|254864000000|5607000000|2020-03-31
+B|2020|North America, Reportable segments|101708000000|1494000000|2020-03-31
+B|2020|Asia, Reportable segments|112858000000|13494000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30570000000|1764000000|2020-03-31
+B|2021|Japan, Reportable segments|215006000000|-1103000000|2021-03-31
+B|2021|North America, Reportable segments|89434000000|1252000000|2021-03-31
+B|2021|Asia, Reportable segments|108317000000|13603000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27302000000|481000000|2021-03-31
+B|2022|Japan, Reportable segments|216746000000|-6201000000|2022-03-31
+B|2022|North America, Reportable segments|99311000000|-3748000000|2022-03-31
+B|2022|Asia, Reportable segments|139012000000|19259000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32232000000|1307000000|2022-03-31
+B|2023|Japan, Reportable segments|215779000000|-9765000000|2023-03-31
+B|2023|North America, Reportable segments|132936000000|3347000000|2023-03-31
+B|2023|Asia, Reportable segments|164410000000|22558000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|39997000000|1741000000|2023-03-31
+B|2024|Japan, Reportable segments|249888000000|-9819000000|2024-03-31
+B|2024|North America, Reportable segments|163756000000|9646000000|2024-03-31
+B|2024|Asia, Reportable segments|160812000000|25327000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49101000000|3569000000|2024-03-31
+B|2025|Japan, Reportable segments|246180000000|-783000000|2025-03-31
+B|2025|North America, Reportable segments|164518000000|8061000000|2025-03-31
+B|2025|Asia, Reportable segments|158209000000|23964000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|48751000000|3495000000|2025-03-31
+B|2026|Japan, Reportable segments|259592000000|-1426000000|2026-03-31
+B|2026|North America, Reportable segments|173250000000|8260000000|2026-03-31
+B|2026|Asia, Reportable segments|161962000000|24848000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49895000000|4248000000|2026-03-31

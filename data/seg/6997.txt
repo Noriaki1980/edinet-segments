@@ -1,0 +1,19 @@
+#|6997|日本ケミコン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|CONDENSER|127721000000|5229000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5640000000|588000000|2018-03-31
+B|2019|CONDENSER|133211000000|4419000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7739000000|717000000|2019-03-31
+B|2020|CONDENSER|109028000000|-3519000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5571000000|627000000|2020-03-31
+B|2021|CONDENSER|106122000000|2525000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4666000000|445000000|2021-03-31
+B|2022|CONDENSER|134947000000|8258000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5369000000|540000000|2022-03-31
+B|2023|CONDENSER|155040000000|12043000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6841000000|896000000|2023-03-31
+B|2024|CONDENSER|145698000000|8824000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5041000000|597000000|2024-03-31
+B|2025|CONDENSER|118022000000|3302000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4662000000|438000000|2025-03-31
+B|2026|CONDENSER|131823000000|3225000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4998000000|144000000|2026-03-31

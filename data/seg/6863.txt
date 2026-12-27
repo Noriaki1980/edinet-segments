@@ -1,0 +1,42 @@
+#|6863|株式会社ニレコ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Process operations|2663789000|539909000|2018-03-31
+B|2018|Web operations|3354528000|786018000|2018-03-31
+B|2018|Inspection equipment operations|1714971000|156522000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|178680000|-143260000|2018-03-31
+B|2019|Process operations|2862447000|671594000|2019-03-31
+B|2019|Web operations|3463347000|842192000|2019-03-31
+B|2019|Inspection equipment operations|1896260000|72564000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|219654000|-104889000|2019-03-31
+B|2020|Process operations|3497492000|736881000|2020-03-31
+B|2020|Web operations|2853501000|547255000|2020-03-31
+B|2020|Inspection equipment operations|1906947000|92617000|2020-03-31
+B|2020|Optics operations|486096000|78938000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31314000|155000|2020-03-31
+B|2021|Process operations|2584007000|412058000|2021-03-31
+B|2021|Web operations|2599485000|291201000|2021-03-31
+B|2021|Inspection equipment operations|1365301000|-19335000|2021-03-31
+B|2021|Optics operations|1313940000|399448000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37194000|-1745000|2021-03-31
+B|2022|Process operations|2216892000|313222000|2022-03-31
+B|2022|Web operations|2631304000|230955000|2022-03-31
+B|2022|Inspection equipment operations|1356155000|35061000|2022-03-31
+B|2022|Optics operations|1489512000|401378000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|423664000|39991000|2022-03-31
+B|2023|Process operations|2411928000|460430000|2023-03-31
+B|2023|Web operations|2465274000|248178000|2023-03-31
+B|2023|Inspection equipment operations|1797652000|200646000|2023-03-31
+B|2023|Optics operations|1855195000|740232000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|625219000|57057000|2023-03-31
+B|2024|Process operations|2585489000|442126000|2024-03-31
+B|2024|Web operations|3058028000|589146000|2024-03-31
+B|2024|Inspection equipment operations|1711122000|87217000|2024-03-31
+B|2024|Optics operations|1954911000|807201000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|551653000|64142000|2024-03-31
+B|2025|Control equipment business|5806396000|1556153000|2025-03-31
+B|2025|Inspection equipment operations|1582546000|-89052000|2025-03-31
+B|2025|Optics operations|2900167000|1068367000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|467869000|5715000|2025-03-31
+B|2026|Control equipment business|5758582000|1398602000|2026-03-31
+B|2026|Inspection equipment operations|1904022000|-30987000|2026-03-31
+B|2026|Optics operations|2854996000|1024734000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|505375000|-12463000|2026-03-31

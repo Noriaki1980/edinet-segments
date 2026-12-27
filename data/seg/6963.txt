@@ -1,0 +1,37 @@
+#|6963|ローム株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|ICs|183430000000|20181000000|2018-03-31
+B|2018|Discrete Semiconductor Devices|149915000000|32193000000|2018-03-31
+B|2018|Modules|41829000000|3793000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21930000000|2968000000|2018-03-31
+B|2019|ICs|183313000000|15990000000|2019-03-31
+B|2019|Discrete Semiconductor Devices|152861000000|30054000000|2019-03-31
+B|2019|Modules|40158000000|5918000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22655000000|4093000000|2019-03-31
+B|2020|ICs|170432000000|12578000000|2020-03-31
+B|2020|Discrete Semiconductor Devices|139038000000|10407000000|2020-03-31
+B|2020|Modules|33275000000|3491000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20139000000|1948000000|2020-03-31
+B|2021|ICs|168103000000|15752000000|2021-03-31
+B|2021|Discrete Semiconductor Devices|142389000000|21053000000|2021-03-31
+B|2021|Modules|29213000000|2145000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20181000000|1846000000|2021-03-31
+B|2022|ICs|203895000000|32988000000|2022-03-31
+B|2022|Discrete Semiconductor Devices|188093000000|32774000000|2022-03-31
+B|2022|Modules|32835000000|4442000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27299000000|5018000000|2022-03-31
+B|2023|ICs|233704000000|48158000000|2023-03-31
+B|2023|Discrete Semiconductor Devices|212241000000|34529000000|2023-03-31
+B|2023|Modules|34326000000|4284000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27610000000|5088000000|2023-03-31
+B|2024|ICs|207222000000|21269000000|2024-03-31
+B|2024|Discrete Semiconductor Devices|201948000000|12964000000|2024-03-31
+B|2024|Modules|32908000000|2005000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25701000000|2154000000|2024-03-31
+B|2025|ICs|203833000000|-767000000|2025-03-31
+B|2025|Discrete Semiconductor Devices|187052000000|-45899000000|2025-03-31
+B|2025|Modules|32557000000|2691000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25023000000|2524000000|2025-03-31
+B|2026|ICs|218390000000|24535000000|2026-03-31
+B|2026|Discrete Semiconductor Devices|205263000000|-22704000000|2026-03-31
+B|2026|Modules|31589000000|3522000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25903000000|4104000000|2026-03-31

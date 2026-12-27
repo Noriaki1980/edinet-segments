@@ -1,0 +1,37 @@
+#|6923|スタンレー電気株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automotive Equipment business, Reportable segments[member]|359393000000|30824000000|2018-03-31
+B|2018|Electric Components business, Reportable segments[member]|30093000000|9297000000|2018-03-31
+B|2018|Applied Electronic Products Bisiness, Reportable segments[member]|52250000000|9507000000|2018-03-31
+B|2018|Other|427000000|104000000|2018-03-31
+B|2019|Automotive Equipment business, Reportable segments[member]|349511000000|31142000000|2019-03-31
+B|2019|Electric Components business, Reportable segments[member]|28837000000|8012000000|2019-03-31
+B|2019|Applied Electronic Products Bisiness, Reportable segments[member]|55285000000|12514000000|2019-03-31
+B|2019|Other|490000000|79000000|2019-03-31
+B|2020|Automotive Equipment business, Reportable segments[member]|308877000000|5079000000|2020-03-31
+B|2020|Electric Components business, Reportable segments[member]|27937000000|6560000000|2020-03-31
+B|2020|Applied Electronic Products Bisiness, Reportable segments[member]|54592000000|12098000000|2020-03-31
+B|2020|Other|215000000|97000000|2020-03-31
+B|2021|Automotive Equipment business, Reportable segments[member]|284562000000|18798000000|2021-03-31
+B|2021|Electric Components business, Reportable segments[member]|25231000000|4681000000|2021-03-31
+B|2021|Applied Electronic Products Bisiness, Reportable segments[member]|49457000000|11824000000|2021-03-31
+B|2021|Other|459000000|4000000|2021-03-31
+B|2022|Automotive Equipment business, Reportable segments[member]|299177000000|9955000000|2022-03-31
+B|2022|Electric Components business, Reportable segments[member]|28414000000|5953000000|2022-03-31
+B|2022|Applied Electronic Products Bisiness, Reportable segments[member]|54505000000|11956000000|2022-03-31
+B|2022|Other|463000000|-5000000|2022-03-31
+B|2023|Automotive Equipment business|346919000000|19675000000|2023-03-31
+B|2023|Electric Components business|28681000000|5069000000|2023-03-31
+B|2023|Applied Electronic Products Bisiness|62082000000|10654000000|2023-03-31
+B|2023|Other|107000000|-23000000|2023-03-31
+B|2024|Automotive Equipment business|386174000000|26026000000|2024-03-31
+B|2024|Electric Components business|21724000000|4214000000|2024-03-31
+B|2024|Applied Electronic Products Bisiness|64423000000|13478000000|2024-03-31
+B|2024|Other|75000000|19000000|2024-03-31
+B|2025|Automotive Equipment business, Reportable segments[member]|438473000000|46966000000|2025-03-31
+B|2025|Electric Components business|19344000000|2494000000|2025-03-31
+B|2025|Applied Electronic Products Bisiness|51742000000|8810000000|2025-03-31
+B|2025|Other|4000000|69000000|2025-03-31
+B|2026|Automotive Equipment business, Reportable segments[member]|445215000000|44937000000|2026-03-31
+B|2026|Electric Components business|20356000000|2884000000|2026-03-31
+B|2026|Applied Electronic Products Bisiness|52879000000|9302000000|2026-03-31
+B|2026|Other|4000000|122000000|2026-03-31

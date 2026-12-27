@@ -1,0 +1,22 @@
+#|6993|大黒屋ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Industrial lighting and electrical conduits business|360858000|95105000|2018-03-31
+B|2018|Pawnbroker and Second-hand shop|20090756000|1188633000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|968000|-104093000|2018-03-31
+B|2019|Industrial lighting and electrical conduits business|393234000|125873000|2019-03-31
+B|2019|Pawnbroker and Second-hand shop|20045117000|285368000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|795000|-88764000|2019-03-31
+B|2020|Industrial lighting and electrical conduits business|333491000|65154000|2020-03-31
+B|2020|Pawnbroker and Second-hand shop|16936917000|537664000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|114000|-67099000|2020-03-31
+B|2021|Industrial lighting and electrical conduits business|287129000|64161000|2021-03-31
+B|2021|Pawnbroker and Second-hand shop|12319350000|-64381000|2021-03-31
+B|2022|Industrial lighting and electrical conduits business|277137000|63607000|2022-03-31
+B|2022|Pawnbroker and Second-hand shop|17104338000|352800000|2022-03-31
+B|2023|Industrial lighting and electrical conduits business|277270000|62863000|2023-03-31
+B|2023|Pawnbroker and Second-hand shop|12174843000|462272000|2023-03-31
+B|2024|Industrial lighting and electrical conduits business|295231000|77133000|2024-03-31
+B|2024|Pawnbroker and Second-hand shop|10671968000|192709000|2024-03-31
+B|2025|Industrial lighting and electrical conduits business|330692000|113059000|2025-03-31
+B|2025|Pawnbroker and Second-hand shop|9901355000|-517669000|2025-03-31
+B|2026|Industrial lighting and electrical conduits business|340606000|127027000|2026-03-31
+B|2026|Pawnbroker and Second-hand shop|11131862000|-301350000|2026-03-31

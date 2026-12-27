@@ -1,0 +1,7 @@
+#|6969|松尾電機株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2018-03-31 · 2 FYs
+B|2017|Tantalum capacitor, Reportable segments[member]|3751176000|130060000|2017-03-31
+B|2017|Circuit protection element, Reportable segments[member]|580840000|16476000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|152107000|-19499000|2017-03-31
+B|2018|Tantalum capacitor, Reportable segments[member]|3966035000|469420000|2018-03-31
+B|2018|Circuit protection element, Reportable segments[member]|600271000|74020000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|167524000|-25120000|2018-03-31

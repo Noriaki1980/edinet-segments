@@ -1,0 +1,46 @@
+#|7013|株式会社ＩＨＩ|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Resouces, Energy and Environment|487683000000|-14810000000|2018-03-31
+B|2018|Social Infrastruciture and Offshore Facilities|144653000000|13934000000|2018-03-31
+B|2018|Industrial Systems and General-Purpose Machinery|448367000000|18903000000|2018-03-31
+B|2018|Aero Engine,Space and Defense|461434000000|60129000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|48196000000|2756000000|2018-03-31
+B|2019|Resouces, Energy and Environment|374780000000|3337000000|2019-03-31
+B|2019|Social Infrastruciture and Offshore Facilities|132761000000|14236000000|2019-03-31
+B|2019|Industrial Systems and General-Purpose Machinery|431433000000|23113000000|2019-03-31
+B|2019|Aero Engine,Space and Defense|490176000000|46447000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54292000000|2374000000|2019-03-31
+B|2020|Resouces, Energy and Environment|323855000000|4716000000|2020-03-31
+B|2020|Social Infrastruciture and Offshore Facilities|142376000000|13497000000|2020-03-31
+B|2020|Industrial Systems and General-Purpose Machinery|396009000000|11448000000|2020-03-31
+B|2020|Aero Engine,Space and Defense|478842000000|40345000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45421000000|3577000000|2020-03-31
+B|2021|Resources, Energy and Environment|315722000000|19181000000|2021-03-31
+B|2021|Social Infrastructure and Offshore Facilities|148243000000|17131000000|2021-03-31
+B|2021|Industrial System and General-Purpose Machinery|363314000000|11446000000|2021-03-31
+B|2021|Aero Engine, Space and Defense|242619000000|-40474000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43008000000|3646000000|2021-03-31
+B|2022|Resources, Energy and Environment|342430000000|22992000000|2022-03-31
+B|2022|Social Infrastructure and Offshore Facilities|157445000000|15363000000|2022-03-31
+B|2022|Industrial System and General-Purpose Machinery|369848000000|12854000000|2022-03-31
+B|2022|Aero Engine, Space and Defense|262295000000|-9370000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40886000000|-1011000000|2022-03-31
+B|2023|Resources, Energy and Environment|369721000000|26264000000|2023-03-31
+B|2023|Social Infrastructure and Offshore Facilities|166155000000|17089000000|2023-03-31
+B|2023|Industrial System and General-Purpose Machinery|428195000000|18018000000|2023-03-31
+B|2023|Aero Engine, Space and Defense|360272000000|36171000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28597000000|1333000000|2023-03-31
+B|2024|Resources, Energy and Environment|402503000000|17715000000|2024-03-31
+B|2024|Social Infrastructure|165394000000|15066000000|2024-03-31
+B|2024|Industrial System and General-Purpose Machinery|457132000000|12763000000|2024-03-31
+B|2024|Aero Engine, Space and Defense|266896000000|-102897000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30666000000|4465000000|2024-03-31
+B|2025|Resources, Energy and Environment|408301000000|16136000000|2025-03-31
+B|2025|Social Infrastructure|155910000000|9442000000|2025-03-31
+B|2025|Industrial System and General-Purpose Machinery|475644000000|10800000000|2025-03-31
+B|2025|Aero Engine, Space and Defense|552700000000|122791000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34276000000|3145000000|2025-03-31
+B|2026|Resources, Energy and Environment|373475000000|5959000000|2026-03-31
+B|2026|Social Infrastructure|129642000000|3727000000|2026-03-31
+B|2026|Industrial System and General-Purpose Machinery|438896000000|30778000000|2026-03-31
+B|2026|Aero Engine, Space and Defense|648135000000|112429000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|53254000000|35881000000|2026-03-31

@@ -1,0 +1,60 @@
+#|7012|川崎重工業株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Ship and Offshore Structure, Reportable segments [member]|95610000000|-3820000000|2018-03-31
+B|2018|Rolling stock, Reportable segments [member]|141760000000|-12438000000|2018-03-31
+B|2018|Aerospace, Reportable segments [member]|330211000000|20923000000|2018-03-31
+B|2018|Gas Turbine and Machinery, Reportable segments [member]|266471000000|14703000000|2018-03-31
+B|2018|Plant and Infrastructure, Reportable segments [member]|124465000000|2936000000|2018-03-31
+B|2018|Motorcycle and Engine, Reportable segments [member]|331659000000|15255000000|2018-03-31
+B|2018|Precision Machinery, Reportable segments [member]|198996000000|21648000000|2018-03-31
+B|2018|Other|85066000000|2925000000|2018-03-31
+B|2019|Aerospace Systems, Reportable segments [member]|463958000000|32611000000|2019-03-31
+B|2019|Energy System and Plant Engineering, Reportable segments [member]|253041000000|11634000000|2019-03-31
+B|2019|Precision Machinery and Robot, Reportable segments [member]|222095000000|21352000000|2019-03-31
+B|2019|Ship and Offshore Structure, Reportable segments [member]|78974000000|1090000000|2019-03-31
+B|2019|Rolling stock, Reportable segments [member]|124689000000|-13797000000|2019-03-31
+B|2019|Motorcycle and Engine, Reportable segments [member]|356847000000|14366000000|2019-03-31
+B|2019|Other|95136000000|2501000000|2019-03-31
+B|2020|Aerospace Systems, Reportable segments [member]|532549000000|42777000000|2020-03-31
+B|2020|Energy System and Plant Engineering, Reportable segments [member]|242972000000|17566000000|2020-03-31
+B|2020|Precision Machinery and Robot, Reportable segments [member]|217387000000|12211000000|2020-03-31
+B|2020|Ship and Offshore Structure, Reportable segments [member]|71680000000|-637000000|2020-03-31
+B|2020|Rolling stock, Reportable segments [member]|136553000000|-3819000000|2020-03-31
+B|2020|Motorcycle and Engine, Reportable segments [member]|337757000000|-1948000000|2020-03-31
+B|2020|Other|102435000000|1235000000|2020-03-31
+B|2021|Aerospace Systems, Reportable segments [member]|377720000000|-31668000000|2021-03-31
+B|2021|Energy System and Plant Engineering, Reportable segments [member]|240117000000|13408000000|2021-03-31
+B|2021|Precision Machinery and Robot, Reportable segments [member]|240864000000|14086000000|2021-03-31
+B|2021|Ship and Offshore Structure, Reportable segments [member]|79425000000|-3059000000|2021-03-31
+B|2021|Rolling stock, Reportable segments [member]|133248000000|-4593000000|2021-03-31
+B|2021|Motorcycle and Engine, Reportable segments [member]|336694000000|11758000000|2021-03-31
+B|2021|Other|80415000000|469000000|2021-03-31
+B|2022|Aerospace Systems|298212000000|-9702000000|2022-03-31
+B|2022|Rolling stock|126684000000|3288000000|2022-03-31
+B|2022|Energy Solution and Marine|297306000000|1166000000|2022-03-31
+B|2022|Precision Machinery and Robot|252678000000|16607000000|2022-03-31
+B|2022|Motorcycle and Engine|447927000000|37338000000|2022-03-31
+B|2022|Other|78070000000|2890000000|2022-03-31
+B|2023|Aerospace Systems|348880000000|14877000000|2023-03-31
+B|2023|Rolling stock|131935000000|1372000000|2023-03-31
+B|2023|Energy Solution and Marine|314552000000|3905000000|2023-03-31
+B|2023|Precision Machinery and Robot|252697000000|8766000000|2023-03-31
+B|2023|Powersports and Engine|591151000000|71533000000|2023-03-31
+B|2023|Other|86392000000|-1845000000|2023-03-31
+B|2024|Aerospace Systems|396188000000|-15004000000|2024-03-31
+B|2024|Rolling stock|195940000000|3752000000|2024-03-31
+B|2024|Energy Solution and Marine|353248000000|31911000000|2024-03-31
+B|2024|Precision Machinery and Robot, Reportable segment [member]|227935000000|-1947000000|2024-03-31
+B|2024|Powersports and Engine|592421000000|48071000000|2024-03-31
+B|2024|Other|83552000000|1140000000|2024-03-31
+B|2025|Aerospace Systems|567838000000|55826000000|2025-03-31
+B|2025|Rolling stock, Reportable segment [member]|222306000000|8408000000|2025-03-31
+B|2025|Energy Solution and Marine, Reportable segment [member]|398138000000|44285000000|2025-03-31
+B|2025|Precision Machinery and Robot|241503000000|7045000000|2025-03-31
+B|2025|Powersports and Engine|609357000000|47884000000|2025-03-31
+B|2025|Other|90177000000|5283000000|2025-03-31
+B|2026|Aerospace Systems|613691000000|62484000000|2026-03-31
+B|2026|Rolling stock|236203000000|8683000000|2026-03-31
+B|2026|Energy Solution and Marine|433574000000|55016000000|2026-03-31
+B|2026|Precision Machinery and Robot|259146000000|14391000000|2026-03-31
+B|2026|Powersports and Engine|682812000000|22750000000|2026-03-31
+B|2026|Other|85839000000|7084000000|2026-03-31

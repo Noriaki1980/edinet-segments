@@ -1,0 +1,37 @@
+#|6899|ＡＳＴＩ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electrical equipment for cars|33644231000|1257344000|2018-03-31
+B|2018|Home Electronics|9814487000|280637000|2018-03-31
+B|2018|Communication control equipment|4175848000|299626000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9272000|1782000|2018-03-31
+B|2019|Electrical equipment for cars|33848882000|1296711000|2019-03-31
+B|2019|Home Electronics|9341227000|295350000|2019-03-31
+B|2019|Communication control equipment|4302956000|180731000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54670000|6556000|2019-03-31
+B|2020|Electrical equipment for cars|17506564000|352652000|2020-03-31
+B|2020|Home and Industry Electronics|12691683000|416608000|2020-03-31
+B|2020|Wire Harness|15220521000|630200000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|77551000|-395403000|2020-03-31
+B|2021|Electrical equipment for cars|16282784000|213788000|2021-03-31
+B|2021|Home and Industry Electronics|14309194000|646544000|2021-03-31
+B|2021|Wire Harness|14512578000|380461000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|109355000|-282752000|2021-03-31
+B|2022|Electrical equipment for cars|17155110000|271717000|2022-03-31
+B|2022|Home and Industry Electronics|19864158000|590979000|2022-03-31
+B|2022|Wire Harness|21658287000|-344457000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|112603000|-298252000|2022-03-31
+B|2023|Electrical equipment for cars|18117121000|451302000|2023-03-31
+B|2023|Home and Industry Electronics|21599864000|283693000|2023-03-31
+B|2023|Wire Harness|25081553000|1434908000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|85073000|-279209000|2023-03-31
+B|2024|Electrical equipment for cars|21742783000|667342000|2024-03-31
+B|2024|Home and Industry Electronics|17575364000|24840000|2024-03-31
+B|2024|Wire Harness|24174020000|1613653000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|115807000|-117307000|2024-03-31
+B|2025|Electrical equipment for cars|21931227000|740718000|2025-03-31
+B|2025|Home and Industry Electronics|19335915000|437591000|2025-03-31
+B|2025|Wire Harness|23927719000|304214000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|246512000|-18146000|2025-03-31
+B|2026|Electrical equipment for cars|22267220000|361964000|2026-03-31
+B|2026|Home and Industry Electronics|18929745000|541174000|2026-03-31
+B|2026|Wire Harness|20935298000|375591000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|268404000|-15932000|2026-03-31

@@ -1,0 +1,40 @@
+#|6965|浜松ホトニクス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Electron tube|56184000000|19697000000|2018-09-30
+B|2018|Opto-semiconductor|66569000000|21320000000|2018-09-30
+B|2018|Imaging and measurement instruments|17145000000|3584000000|2018-09-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4439000000|69000000|2018-09-30
+B|2019|Electron tube|58005000000|20501000000|2019-09-30
+B|2019|Opto-semiconductor|64867000000|18554000000|2019-09-30
+B|2019|Imaging and measurement instruments|18315000000|3685000000|2019-09-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4724000000|-197000000|2019-09-30
+B|2020|Electron tube|53257000000|17833000000|2020-09-30
+B|2020|Opto-semiconductor|65810000000|18391000000|2020-09-30
+B|2020|Imaging and measurement instruments|16728000000|3100000000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4456000000|-741000000|2020-09-30
+B|2021|Electron tube|64818000000|22624000000|2021-09-30
+B|2021|Opto-semiconductor|77870000000|22656000000|2021-09-30
+B|2021|Imaging and measurement instruments|21535000000|5308000000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4802000000|437000000|2021-09-30
+B|2022|Electron tube|80881000000|32915000000|2022-09-30
+B|2022|Opto-semiconductor|95554000000|35230000000|2022-09-30
+B|2022|Imaging and measurement instruments|26662000000|8236000000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5705000000|450000000|2022-09-30
+B|2023|Electron tube|86242000000|34040000000|2023-09-30
+B|2023|Opto-semiconductor|97189000000|32581000000|2023-09-30
+B|2023|Imaging and measurement instruments|31708000000|11511000000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6305000000|796000000|2023-09-30
+B|2024|Electron tube|77679000000|23818000000|2024-09-30
+B|2024|Opto-semiconductor|78191000000|17894000000|2024-09-30
+B|2024|Imaging and measurement instruments|32746000000|10420000000|2024-09-30
+B|2024|Laser|10716000000|-204000000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4627000000|1129000000|2024-09-30
+B|2025|Electron tube|71906000000|18953000000|2025-09-30
+B|2025|Opto-semiconductor|79505000000|12583000000|2025-09-30
+B|2025|Imaging and measurement instruments|32703000000|9698000000|2025-09-30
+B|2025|Laser|22255000000|-4365000000|2025-09-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5679000000|863000000|2025-09-30
+B|2026|Electron tube|81401000000|25901000000|2026-09-30
+B|2026|Opto-semiconductor|91976000000|17118000000|2026-09-30
+B|2026|Imaging and measurement instruments|36614000000|10665000000|2026-09-30
+B|2026|Laser|26027000000|-4600000000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7339000000|-148000000|2026-09-30

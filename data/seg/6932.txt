@@ -1,0 +1,28 @@
+#|6932|株式会社遠藤照明|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Lighting equipment, Reportable segments [member]|30836000000|3181000000|2018-03-31
+B|2018|Ecology related, Reportable segments [member]|8200000000|609000000|2018-03-31
+B|2018|Interior furniture, Reportable segments [member]|1089000000|-84000000|2018-03-31
+B|2019|Lighting equipment, Reportable segments [member]|29346000000|2955000000|2019-03-31
+B|2019|Ecology related, Reportable segments [member]|8039000000|631000000|2019-03-31
+B|2019|Interior furniture, Reportable segments [member]|2372000000|140000000|2019-03-31
+B|2020|Lighting equipment, Reportable segments [member]|29887000000|3063000000|2020-03-31
+B|2020|Ecology related, Reportable segments [member]|7683000000|392000000|2020-03-31
+B|2020|Interior furniture, Reportable segments [member]|1600000000|53000000|2020-03-31
+B|2021|Lighting equipment, Reportable segments [member]|25904000000|2058000000|2021-03-31
+B|2021|Ecology related, Reportable segments [member]|8427000000|655000000|2021-03-31
+B|2021|Interior furniture, Reportable segments [member]|1085000000|-35000000|2021-03-31
+B|2022|Lighting equipment, Reportable segments [member]|31891000000|4316000000|2022-03-31
+B|2022|Ecology related, Reportable segments [member]|7573000000|604000000|2022-03-31
+B|2022|Interior furniture, Reportable segments [member]|1179000000|-2000000|2022-03-31
+B|2023|Lighting equipment|36001000000|3249000000|2023-03-31
+B|2023|Ecology related|8785000000|822000000|2023-03-31
+B|2023|Interior furniture|943000000|-98000000|2023-03-31
+B|2024|Lighting equipment, Reportable segments [member]|40315000000|5624000000|2024-03-31
+B|2024|Ecology related|10217000000|897000000|2024-03-31
+B|2024|Interior furniture|1174000000|-210000000|2024-03-31
+B|2025|Lighting equipment|42198000000|5283000000|2025-03-31
+B|2025|Ecology related|10143000000|960000000|2025-03-31
+B|2025|Interior furniture|1394000000|78000000|2025-03-31
+B|2026|Lighting equipment|43098000000|6162000000|2026-03-31
+B|2026|Ecology related|11215000000|976000000|2026-03-31
+B|2026|Interior furniture|1160000000|25000000|2026-03-31

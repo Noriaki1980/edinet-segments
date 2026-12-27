@@ -1,0 +1,21 @@
+#|6877|ＯＢＡＲＡ　ＧＲＯＵＰ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Welding equipment related, Reportable segments[member]|35552000000|7560000000|2018-09-30
+B|2018|Plane polishing apparatus related, Reportable segments[member]|15596000000|2024000000|2018-09-30
+B|2019|Welding equipment related, Reportable segments[member]|31860000000|6706000000|2019-09-30
+B|2019|Plane polishing apparatus related, Reportable segments[member]|19866000000|2989000000|2019-09-30
+B|2020|Welding equipment related, Reportable segments[member]|25007000000|4033000000|2020-09-30
+B|2020|Plane polishing apparatus related, Reportable segments[member]|19222000000|2819000000|2020-09-30
+B|2021|Welding equipment related, Reportable segments[member]|26675000000|4599000000|2021-09-30
+B|2021|Plane polishing apparatus related, Reportable segments[member]|18799000000|2814000000|2021-09-30
+B|2022|Welding equipment related, Reportable segments[member]|30470000000|4914000000|2022-09-30
+B|2022|Plane polishing apparatus related, Reportable segments[member]|19811000000|3631000000|2022-09-30
+B|2023|Welding equipment related|30737000000|5051000000|2023-09-30
+B|2023|Plane polishing apparatus related, Reportable segments[member]|24472000000|4054000000|2023-09-30
+B|2024|Welding equipment related|33095000000|5355000000|2024-09-30
+B|2024|Plane polishing apparatus related, Reportable segments[member]|23295000000|3912000000|2024-09-30
+B|2025|Welding equipment related|34019000000|5442000000|2025-09-30
+B|2025|Plane polishing apparatus related|22917000000|4210000000|2025-09-30
+B|2025|Electrical Component|4745000000|358000000|2025-09-30
+B|2026|Welding equipment related|42189000000|7061000000|2026-09-30
+B|2026|Plane polishing apparatus related|25941000000|5650000000|2026-09-30
+B|2026|Electrical Component|6897000000|546000000|2026-09-30

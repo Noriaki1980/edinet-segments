@@ -1,0 +1,20 @@
+#|7018|内海造船株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Ship business|29266000000|1304000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|571000000|12000000|2018-03-31
+B|2019|Ship business|26966000000|1420000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|663000000|9000000|2019-03-31
+B|2020|Ship business|34469000000|1262000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|602000000|13000000|2020-03-31
+B|2021|Ship business|30554000000|22000000|2021-03-31
+B|2021|land business|448000000|62000000|2021-03-31
+B|2021|service business|118000000|-40000000|2021-03-31
+B|2022|Ship business|32519000000|1389000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|515000000|4000000|2022-03-31
+B|2023|Ship business|37115000000|1719000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|502000000|13000000|2023-03-31
+B|2024|Ship business|45947000000|4193000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|435000000|0|2024-03-31
+B|2025|Ship business|44109000000|2479000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|539000000|15000000|2025-03-31
+B|2026|Ship business|46497000000|4262000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|518000000|23000000|2026-03-31

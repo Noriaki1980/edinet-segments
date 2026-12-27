@@ -1,0 +1,40 @@
+#|6914|オプテックスグループ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Sensing Solution Business|21091000000|2952000000|2017-12-31
+B|2017|Factory Automation Business|7314000000|910000000|2017-12-31
+B|2017|Machine Vision Lighting Business|9021000000|1111000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|76000000|5000000|2017-12-31
+B|2018|Sensing Solution Business|21157000000|2789000000|2018-12-31
+B|2018|Factory Automation Business|8548000000|1213000000|2018-12-31
+B|2018|Machine Vision Lighting Business|9484000000|915000000|2018-12-31
+B|2018|Electronics manufacturing service|565000000|347000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|357000000|7000000|2018-12-31
+B|2019|Machine Vision Lighting Business|9449000000|532000000|2019-12-31
+B|2019|Sensing Solution Business|19802000000|1731000000|2019-12-31
+B|2019|Factory Automation Business|7140000000|596000000|2019-12-31
+B|2019|Electronics manufacturing service|570000000|76000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|553000000|5000000|2019-12-31
+B|2020|Sensing Solution Business|17923000000|1275000000|2020-12-31
+B|2020|Machine Vision Lighting Business|8656000000|162000000|2020-12-31
+B|2020|Factory Automation Business|7307000000|684000000|2020-12-31
+B|2020|Electronics manufacturing service|471000000|47000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|487000000|-28000000|2020-12-31
+B|2021|Sensing Solution Business|20164000000|2201000000|2021-12-31
+B|2021|Industrial Automation Business|24409000000|2700000000|2021-12-31
+B|2021|Electronics manufacturing service|756000000|310000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|534000000|15000000|2021-12-31
+B|2022|Sensing Solution Business|23465000000|2869000000|2022-12-31
+B|2022|Industrial Automation Business|29738000000|3583000000|2022-12-31
+B|2022|Electronics manufacturing service|1006000000|400000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|600000000|36000000|2022-12-31
+B|2023|Sensing Solution Business|25197000000|3186000000|2023-12-31
+B|2023|Industrial Automation Business|29741000000|3064000000|2023-12-31
+B|2023|Electronics manufacturing service|846000000|114000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|586000000|24000000|2023-12-31
+B|2024|Sensing Solution Business|27905000000|3887000000|2024-12-31
+B|2024|Industrial Automation Business|33748000000|3764000000|2024-12-31
+B|2024|Electronics manufacturing service|1042000000|-120000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|572000000|39000000|2024-12-31
+B|2025|Sensing Solution Business|31044000000|4888000000|2025-12-31
+B|2025|Industrial Automation Business|33734000000|3827000000|2025-12-31
+B|2025|Electronics manufacturing service|996000000|-32000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|103000000|12000000|2025-12-31

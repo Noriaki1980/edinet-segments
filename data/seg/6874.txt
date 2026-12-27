@@ -1,0 +1,28 @@
+#|6874|協立電機株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Intelligent FA systems, Reportable segments [member]|12157288000|790003000|2018-06-30
+B|2018|IT-based Test, Measurement and Control Products, Reportable segments [member]|20828024000|1281331000|2018-06-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|41929000|93923000|2018-06-30
+B|2019|Intelligent FA systems, Reportable segments [member]|10910091000|1040275000|2019-06-30
+B|2019|IT-based Test, Measurement and Control Products, Reportable segments [member]|23171239000|1468551000|2019-06-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43979000|100072000|2019-06-30
+B|2020|Intelligent FA systems, Reportable segments [member]|11569471000|1157943000|2020-06-30
+B|2020|IT-based Test, Measurement and Control Products, Reportable segments [member]|20450185000|1134387000|2020-06-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40969000|99511000|2020-06-30
+B|2021|Intelligent FA systems, Reportable segments [member]|9974073000|678801000|2021-06-30
+B|2021|IT-based Test, Measurement and Control Products, Reportable segments [member]|17288967000|806015000|2021-06-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31170000|95314000|2021-06-30
+B|2022|Intelligent FA systems|9820514000|943719000|2022-06-30
+B|2022|IT-based Test, Measurement and Control Products|18482321000|822191000|2022-06-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28691000|89697000|2022-06-30
+B|2023|Intelligent FA systems|11502923000|1209855000|2023-06-30
+B|2023|IT-based Test, Measurement and Control Products|22076211000|1343347000|2023-06-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37135000|95026000|2023-06-30
+B|2024|Intelligent FA systems|12897949000|1447819000|2024-06-30
+B|2024|IT-based Test, Measurement and Control Products|21426562000|1329911000|2024-06-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37107000|89957000|2024-06-30
+B|2025|Intelligent FA systems|16524616000|2420385000|2025-06-30
+B|2025|IT-based Test, Measurement and Control Products|21680800000|1321353000|2025-06-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40908000|98548000|2025-06-30
+B|2026|Intelligent FA systems, Reportable segments [member]|17130888000|2000759000|2026-06-30
+B|2026|IT-based Test, Measurement and Control Products, Reportable segments [member]|19826676000|1284271000|2026-06-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|48976000|103314000|2026-06-30

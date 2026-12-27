@@ -1,0 +1,37 @@
+#|6925|ウシオ電機株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Light sources business|72412000000|10402000000|2018-03-31
+B|2018|Equipment business|97656000000|-509000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3428000000|129000000|2018-03-31
+B|2019|Light sources business|67193000000|8367000000|2019-03-31
+B|2019|Equipment business|94641000000|-300000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3303000000|100000000|2019-03-31
+B|2020|Light sources business|58599000000|6061000000|2020-03-31
+B|2020|Equipment business|97046000000|316000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3363000000|30000000|2020-03-31
+B|2021|Light sources business|45774000000|3232000000|2021-03-31
+B|2021|Optical equipment business|38999000000|845000000|2021-03-31
+B|2021|Imaging equipment business|31052000000|-3491000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2732000000|56000000|2021-03-31
+B|2022|Light sources business|57811000000|8288000000|2022-03-31
+B|2022|Optical equipment business|48386000000|4620000000|2022-03-31
+B|2022|Imaging equipment business|39173000000|-53000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3450000000|112000000|2022-03-31
+B|2023|Light sources business|61813000000|9020000000|2023-03-31
+B|2023|Optical equipment business|57794000000|7160000000|2023-03-31
+B|2023|Imaging equipment business|51328000000|-642000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4087000000|191000000|2023-03-31
+B|2024|Industrial Processes|82124000000|10876000000|2024-03-31
+B|2024|Visual Imaging|80534000000|5887000000|2024-03-31
+B|2024|Life Sciences|5212000000|-2329000000|2024-03-31
+B|2024|Photonics Solutions|10243000000|-1513000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1305000000|136000000|2024-03-31
+B|2025|Industrial Processes|78925000000|9623000000|2025-03-31
+B|2025|Visual Imaging|80897000000|729000000|2025-03-31
+B|2025|Life Sciences|6108000000|-1079000000|2025-03-31
+B|2025|Photonics Solutions|10311000000|-415000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1373000000|82000000|2025-03-31
+B|2026|Industrial Processes|77141000000|6486000000|2026-03-31
+B|2026|Visual Imaging|83879000000|4667000000|2026-03-31
+B|2026|Life Sciences|6255000000|140000000|2026-03-31
+B|2026|Photonics Solutions|10585000000|564000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1349000000|183000000|2026-03-31

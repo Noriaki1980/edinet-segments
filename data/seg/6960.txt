@@ -1,0 +1,37 @@
+#|6960|フクダ電子株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|physiological diagnostic equipment|39254000000|2504000000|2018-03-31
+B|2018|patient monitoring equipment|9664000000|765000000|2018-03-31
+B|2018|medical treatment equipment|49884000000|6230000000|2018-03-31
+B|2018|consumables and other products|30079000000|2834000000|2018-03-31
+B|2019|physiological diagnostic equipment|38912000000|2684000000|2019-03-31
+B|2019|patient monitoring equipment|9475000000|780000000|2019-03-31
+B|2019|medical treatment equipment|50103000000|6608000000|2019-03-31
+B|2019|consumables and other products|31283000000|2572000000|2019-03-31
+B|2020|physiological diagnostic equipment|38234000000|2530000000|2020-03-31
+B|2020|patient monitoring equipment|10244000000|794000000|2020-03-31
+B|2020|medical treatment equipment|50588000000|6932000000|2020-03-31
+B|2020|consumables and other products|34325000000|3025000000|2020-03-31
+B|2021|physiological diagnostic equipment|40445000000|3301000000|2021-03-31
+B|2021|patient monitoring equipment|14076000000|1780000000|2021-03-31
+B|2021|medical treatment equipment|55187000000|10220000000|2021-03-31
+B|2021|consumables and other products|37047000000|4508000000|2021-03-31
+B|2022|physiological diagnostic equipment|29422000000|4129000000|2022-03-31
+B|2022|patient monitoring equipment|12914000000|1989000000|2022-03-31
+B|2022|medical treatment equipment|54556000000|11477000000|2022-03-31
+B|2022|consumables and other products|35205000000|5112000000|2022-03-31
+B|2023|physiological diagnostic equipment|31058000000|4891000000|2023-03-31
+B|2023|patient monitoring equipment|11625000000|2092000000|2023-03-31
+B|2023|medical treatment equipment|55442000000|12449000000|2023-03-31
+B|2023|consumables and other products|36522000000|4660000000|2023-03-31
+B|2024|physiological diagnostic equipment|30664000000|5074000000|2024-03-31
+B|2024|patient monitoring equipment|9722000000|1718000000|2024-03-31
+B|2024|medical treatment equipment|59706000000|12836000000|2024-03-31
+B|2024|consumables and other products|40229000000|6877000000|2024-03-31
+B|2025|physiological diagnostic equipment|28549000000|4782000000|2025-03-31
+B|2025|patient monitoring equipment|9782000000|1687000000|2025-03-31
+B|2025|medical treatment equipment|61951000000|13066000000|2025-03-31
+B|2025|consumables and other products|38724000000|6338000000|2025-03-31
+B|2026|physiological diagnostic equipment|26943000000|4376000000|2026-03-31
+B|2026|patient monitoring equipment|9310000000|1702000000|2026-03-31
+B|2026|medical treatment equipment|63664000000|13927000000|2026-03-31
+B|2026|consumables and other products|39778000000|6600000000|2026-03-31

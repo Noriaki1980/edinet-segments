@@ -1,0 +1,28 @@
+#|6859|エスペック株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Environmental Test Business Equipment Business|36580000000|4092000000|2018-03-31
+B|2018|Electronic Device Business Service Business|6115000000|524000000|2018-03-31
+B|2018|Other Business|1373000000|-15000000|2018-03-31
+B|2019|Environmental Test Business Equipment Business|42611000000|5193000000|2019-03-31
+B|2019|Electronic Device Business Service Business|6435000000|620000000|2019-03-31
+B|2019|Other Business|1533000000|9000000|2019-03-31
+B|2020|Environmental Test Business Equipment Business|34341000000|3041000000|2020-03-31
+B|2020|Electronic Device Business Service Business|6272000000|646000000|2020-03-31
+B|2020|Other Business|1829000000|49000000|2020-03-31
+B|2021|Environmental Test Business Equipment Business|30649000000|2062000000|2021-03-31
+B|2021|Electronic Device Business Service Business|5778000000|446000000|2021-03-31
+B|2021|Other Business|2239000000|60000000|2021-03-31
+B|2022|Environmental Test Business Equipment Business|34499000000|1370000000|2022-03-31
+B|2022|Electronic Device Business Service Business|6167000000|618000000|2022-03-31
+B|2022|Other Business|1184000000|-23000000|2022-03-31
+B|2023|Environmental Test Business Equipment Business|45005000000|3919000000|2023-03-31
+B|2023|Electronic Device Business Service Business|6507000000|428000000|2023-03-31
+B|2023|Other Business|1380000000|16000000|2023-03-31
+B|2024|Environmental Test Business Equipment Business|53480000000|5848000000|2024-03-31
+B|2024|Electronic Device Business Service Business|7213000000|681000000|2024-03-31
+B|2024|Other Business|1432000000|51000000|2024-03-31
+B|2025|Environmental Test Business Equipment Business|57444000000|6610000000|2025-03-31
+B|2025|Electronic Device Business Service Business|8107000000|793000000|2025-03-31
+B|2025|Other Business|1736000000|126000000|2025-03-31
+B|2026|Environmental Test Business Equipment Business|59350000000|6606000000|2026-03-31
+B|2026|Electronic Device Business Service Business|7959000000|228000000|2026-03-31
+B|2026|Other Business|2724000000|239000000|2026-03-31

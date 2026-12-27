@@ -1,0 +1,38 @@
+#|6915|千代田インテグレ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Japan|9957000000|138000000|2017-12-31
+B|2017|South east asia|14640000000|1194000000|2017-12-31
+B|2017|China|11032000000|660000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3070000000|-89000000|2017-12-31
+B|2018|Japan|9857000000|-95000000|2018-12-31
+B|2018|South east asia|15661000000|1364000000|2018-12-31
+B|2018|China|11179000000|606000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3626000000|-18000000|2018-12-31
+B|2019|Japan|9692000000|-208000000|2019-12-31
+B|2019|South east asia|14328000000|919000000|2019-12-31
+B|2019|China|10644000000|547000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3693000000|-15000000|2019-12-31
+B|2020|Japan|8471000000|-494000000|2020-12-31
+B|2020|South east asia|13511000000|773000000|2020-12-31
+B|2020|China|11174000000|750000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4386000000|57000000|2020-12-31
+B|2021|Japan|9157000000|-218000000|2021-12-31
+B|2021|South east asia|14924000000|1175000000|2021-12-31
+B|2021|China|11606000000|1052000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4318000000|76000000|2021-12-31
+B|2022|Japan|9102000000|143000000|2022-12-31
+B|2022|South east asia|14246000000|1512000000|2022-12-31
+B|2022|China|11802000000|1435000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4221000000|-39000000|2022-12-31
+B|2023|Japan|9710000000|486000000|2023-12-31
+B|2023|South east asia|13295000000|1089000000|2023-12-31
+B|2023|China|11673000000|1593000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4736000000|-105000000|2023-12-31
+B|2024|Japan|10096000000|665000000|2024-12-31
+B|2024|South east asia|14860000000|1770000000|2024-12-31
+B|2024|China|11307000000|1341000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4949000000|90000000|2024-12-31
+B|2025|Japan|9711000000|139000000|2025-12-31
+B|2025|South east asia|13748000000|1614000000|2025-12-31
+B|2025|China|9401000000|930000000|2025-12-31
+B|2025|North America|4287000000|293000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|893000000|-14000000|2025-12-31

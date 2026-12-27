@@ -1,0 +1,51 @@
+#|6971|京セラ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Industrial and Automotive Components Group|287620000000||2018-03-31
+B|2018|Semiconductor Components Group|257237000000||2018-03-31
+B|2018|Electronic Devices Group|305145000000||2018-03-31
+B|2018|Communications Group|255535000000||2018-03-31
+B|2018|Document Solutions Group|371058000000||2018-03-31
+B|2018|Life and Environment Group|112212000000||2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18827000000||2018-03-31
+B|2018|Adjustments|-30595000000||2018-03-31
+B|2019|Industrial and Automotive Components Group|314339000000||2019-03-31
+B|2019|Semiconductor Components Group|249217000000||2019-03-31
+B|2019|Electronic Devices Group|364827000000||2019-03-31
+B|2019|Communications Group|252067000000||2019-03-31
+B|2019|Document Solutions Group|375147000000||2019-03-31
+B|2019|Life and Environment Group|80114000000||2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17190000000||2019-03-31
+B|2019|Adjustments|-29191000000||2019-03-31
+B|2020|Industrial and Automotive Components Group|340157000000|15813000000|2020-03-31
+B|2020|Semiconductor Components Group|247161000000|30511000000|2020-03-31
+B|2020|Electronic Devices Group|320150000000|31744000000|2020-03-31
+B|2020|Communications Group|250963000000|11259000000|2020-03-31
+B|2020|Document Solutions Group|359478000000|34489000000|2020-03-31
+B|2020|Life and Environment Group|67207000000|-10965000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13937000000|-4484000000|2020-03-31
+B|2021|Industrial and Automotive Components Group|358243000000|18142000000|2021-03-31
+B|2021|Semiconductor Components Group|263550000000|28260000000|2021-03-31
+B|2021|Electronic Devices Group|302185000000|25268000000|2021-03-31
+B|2021|Communications Group|212657000000|14597000000|2021-03-31
+B|2021|Document Solutions Group|315785000000|28759000000|2021-03-31
+B|2021|Life and Environment Group|59526000000|-23952000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14951000000|-3102000000|2021-03-31
+B|2022|Core Components Business|527243000000|61640000000|2022-03-31
+B|2022|Electronic Components Business|338391000000|47896000000|2022-03-31
+B|2022|Solutions Business|962553000000|68730000000|2022-03-31
+B|2022|Other|10751000000|-14649000000|2022-03-31
+B|2023|Core Components Business|591662000000|89475000000|2023-03-31
+B|2023|Electronic Components Business|377687000000|44064000000|2023-03-31
+B|2023|Solutions Business|1043731000000|42239000000|2023-03-31
+B|2023|Other|12252000000|-28795000000|2023-03-31
+B|2024|Core Components Business|568295000000|57226000000|2024-03-31
+B|2024|Electronic Components Business|351276000000|6521000000|2024-03-31
+B|2024|Solutions Business|1072313000000|71570000000|2024-03-31
+B|2024|Other|12337000000|-43356000000|2024-03-31
+B|2025|Core Components Business|566289000000|-1111000000|2025-03-31
+B|2025|Electronic Components Business|353633000000|-818000000|2025-03-31
+B|2025|Solutions Business|1082626000000|72920000000|2025-03-31
+B|2025|Other|11906000000|-46990000000|2025-03-31
+B|2026|Core Components Business|652597000000|63082000000|2026-03-31
+B|2026|Electronic Components Business|362646000000|7316000000|2026-03-31
+B|2026|Solutions Business|1044452000000|103943000000|2026-03-31
+B|2026|Other|10508000000|-41168000000|2026-03-31

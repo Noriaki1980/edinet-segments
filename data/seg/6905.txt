@@ -1,0 +1,37 @@
+#|6905|コーセル株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-05-20 · 9 FYs
+B|2018|Segment to manufacture and sell in Japan|19920116000|4078891000|2018-05-20
+B|2018|Segment to sell in North America|2477370000|222491000|2018-05-20
+B|2018|Segment to sell in Europe|1062374000|9387000|2018-05-20
+B|2018|Segment to sell in Asia|3134235000|147318000|2018-05-20
+B|2019|Segment to manufacture and sell in Japan|17862210000|3021679000|2019-05-20
+B|2019|Segment to sell in North America|2447023000|305176000|2019-05-20
+B|2019|Segment to manufacture and sell in Europe|5066426000|-317385000|2019-05-20
+B|2019|Segment to sell in Asia|2500857000|86507000|2019-05-20
+B|2020|Segment to manufacture and sell in Japan|14971694000|1585453000|2020-05-20
+B|2020|Segment to sell in North America|1748179000|112595000|2020-05-20
+B|2020|Segment to manufacture and sell in Europe|5086307000|-401681000|2020-05-20
+B|2020|Segment to sell in Asia|2059223000|51202000|2020-05-20
+B|2021|Segment to manufacture and sell in Japan|17138178000|2937020000|2021-05-20
+B|2021|Segment to sell in North America|2053911000|212918000|2021-05-20
+B|2021|Segment to manufacture and sell in Europe|4908703000|-465655000|2021-05-20
+B|2021|Segment to sell in Asia|2919951000|152268000|2021-05-20
+B|2022|Segment to manufacture and sell in Japan|17783254000|2398063000|2022-05-20
+B|2022|Segment to sell in North America|2043705000|170333000|2022-05-20
+B|2022|Segment to manufacture and sell in Europe|5558491000|-6232000|2022-05-20
+B|2022|Segment to sell in Asia|2691601000|129925000|2022-05-20
+B|2023|Segment to manufacture and sell in Japan|21394062000|3814567000|2023-05-20
+B|2023|Segment to sell in North America|2690941000|252317000|2023-05-20
+B|2023|Segment to manufacture and sell in Europe|7778658000|362546000|2023-05-20
+B|2023|Segment to sell in Asia|3403296000|187121000|2023-05-20
+B|2024|Segment to manufacture and sell in Japan|26037924000|4882802000|2024-05-20
+B|2024|Segment to sell in North America|3839859000|694284000|2024-05-20
+B|2024|Segment to manufacture and sell in Europe|7881161000|278985000|2024-05-20
+B|2024|Segment to sell in Asia|3678304000|208619000|2024-05-20
+B|2025|Segment to manufacture and sell in Japan|16522962000|520981000|2025-05-20
+B|2025|Segment to sell in North America|1599619000|79394000|2025-05-20
+B|2025|Segment to manufacture and sell in Europe|6263155000|-400198000|2025-05-20
+B|2025|Segment to sell in Asia|2667019000|81022000|2025-05-20
+B|2026|Segment to manufacture and sell in Japan|14000000000|-316000000|2026-05-20
+B|2026|Segment to manufacture and sell in Europe|6408000000|-723000000|2026-05-20
+B|2026|Segment to sell in Asia|2740000000|104000000|2026-05-20
+B|2026|Segment to sell in North America|1896000000|88000000|2026-05-20
