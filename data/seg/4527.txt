@@ -1,0 +1,46 @@
+#|4527|ロート製薬株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan, Reportable segments [member]|105242000000|12223000000|2018-03-31
+B|2018|America, Reportable segments [member]|8750000000|420000000|2018-03-31
+B|2018|Europe, Reportable segments [member]|8277000000|305000000|2018-03-31
+B|2018|Asia, Reportable segments [member]|47396000000|5670000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2076000000|157000000|2018-03-31
+B|2019|Japan, Reportable segments [member]|112166000000|13181000000|2019-03-31
+B|2019|America, Reportable segments [member]|9293000000|286000000|2019-03-31
+B|2019|Europe, Reportable segments [member]|8555000000|352000000|2019-03-31
+B|2019|Asia, Reportable segments [member]|51664000000|6497000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1903000000|163000000|2019-03-31
+B|2020|Japan, Reportable segments [member]|115767000000|14852000000|2020-03-31
+B|2020|America, Reportable segments [member]|9121000000|283000000|2020-03-31
+B|2020|Europe, Reportable segments [member]|8740000000|217000000|2020-03-31
+B|2020|Asia, Reportable segments [member]|52971000000|7220000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1726000000|142000000|2020-03-31
+B|2021|Japan, Reportable segments [member]|115629000000|14656000000|2021-03-31
+B|2021|America, Reportable segments [member]|7687000000|458000000|2021-03-31
+B|2021|Europe, Reportable segments [member]|8149000000|375000000|2021-03-31
+B|2021|Asia, Reportable segments [member]|48056000000|6926000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1764000000|118000000|2021-03-31
+B|2022|Japan, Reportable segments [member]|121417000000|19547000000|2022-03-31
+B|2022|America, Reportable segments [member]|10037000000|216000000|2022-03-31
+B|2022|Europe, Reportable segments [member]|10297000000|563000000|2022-03-31
+B|2022|Asia, Reportable segments [member]|55988000000|8365000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1906000000|171000000|2022-03-31
+B|2023|Japan, Reportable segments [member]|136668000000|21150000000|2023-03-31
+B|2023|America|16655000000|724000000|2023-03-31
+B|2023|Europe, Reportable segments [member]|12231000000|978000000|2023-03-31
+B|2023|Asia|70773000000|10392000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2337000000|204000000|2023-03-31
+B|2024|Japan|156851000000|24437000000|2024-03-31
+B|2024|America|18565000000|1205000000|2024-03-31
+B|2024|Europe|13884000000|1385000000|2024-03-31
+B|2024|Asia|78751000000|12028000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2786000000|240000000|2024-03-31
+B|2025|Japan|164988000000|22453000000|2025-03-31
+B|2025|America|20769000000|1542000000|2025-03-31
+B|2025|Europe, Reportable segments [member]|19163000000|1425000000|2025-03-31
+B|2025|Asia|100336000000|12289000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3366000000|354000000|2025-03-31
+B|2026|Japan, Reportable segments [member]|169326000000|22126000000|2026-03-31
+B|2026|America|21553000000|1705000000|2026-03-31
+B|2026|Europe|23889000000|1007000000|2026-03-31
+B|2026|Asia|125327000000|15048000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3628000000|383000000|2026-03-31

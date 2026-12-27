@@ -1,0 +1,28 @@
+#|4463|日華化学株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Chemical article|35220000000|1887000000|2017-12-31
+B|2017|Cosmetics|12494000000|2064000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|778000000|69000000|2017-12-31
+B|2018|Chemical article|35502000000|1905000000|2018-12-31
+B|2018|Cosmetics|13977000000|2285000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|708000000|63000000|2018-12-31
+B|2019|Chemical article|33890000000|1441000000|2019-12-31
+B|2019|Cosmetics|11399000000|1687000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|901000000|99000000|2019-12-31
+B|2020|Chemical article|28496000000|842000000|2020-12-31
+B|2020|Cosmetics|12175000000|2250000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|506000000|43000000|2020-12-31
+B|2021|Chemical article|33773000000|1460000000|2021-12-31
+B|2021|Cosmetics|14087000000|2794000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|612000000|72000000|2021-12-31
+B|2022|Chemical article|36268000000|1861000000|2022-12-31
+B|2022|Cosmetics|13265000000|2438000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1093000000|129000000|2022-12-31
+B|2023|Chemical article|35605000000|1803000000|2023-12-31
+B|2023|Cosmetics|13977000000|2044000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|586000000|64000000|2023-12-31
+B|2024|Chemical article|39378000000|3724000000|2024-12-31
+B|2024|Cosmetics|14271000000|1822000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|449000000|58000000|2024-12-31
+B|2025|Chemical article|39894000000|3948000000|2025-12-31
+B|2025|Cosmetics|15259000000|1966000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|550000000|90000000|2025-12-31

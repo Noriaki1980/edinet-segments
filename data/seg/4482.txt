@@ -1,0 +1,13 @@
+#|4482|株式会社ウィルズ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 6 FYs
+B|2020|Shareholder Management Platform Business|2196193000|404151000|2020-12-31
+B|2020|Advertising business|237240000|-3471000|2020-12-31
+B|2021|Shareholder Management Platform Business|2623286000|507049000|2021-12-31
+B|2021|Advertising business|754818000|12795000|2021-12-31
+B|2022|Shareholder Management Platform Business|3381603000|730911000|2022-12-31
+B|2022|Advertising business|434509000|-28105000|2022-12-31
+B|2023|Shareholder Management Platform Business|3844590000|886777000|2023-12-31
+B|2023|Advertising business|636002000|27983000|2023-12-31
+B|2024|Shareholder Management Platform Business|4816397000|1119814000|2024-12-31
+B|2024|Advertising business|255986000|-84207000|2024-12-31
+B|2025|Shareholder Management Platform Business|5811078000|1377978000|2025-12-31
+B|2025|Advertising business|240722000|-75639000|2025-12-31

@@ -1,0 +1,33 @@
+#|4439|株式会社東名|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Office Hikari 119 package|8118601000|398192000|2018-08-31
+B|2018|Office Solutions|1526454000|298977000|2018-08-31
+B|2018|Financial Planning|238363000|39838000|2018-08-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11123000|6872000|2018-08-31
+B|2019|Office Hikari 119 package|8943925000|718656000|2019-08-31
+B|2019|Office Solutions|1652430000|328770000|2019-08-31
+B|2019|Financial Planning|246203000|39002000|2019-08-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12504000|8220000|2019-08-31
+B|2020|Office Hikari 119 package|9563568000|1071190000|2020-08-31
+B|2020|Office Solutions|1678050000|251433000|2020-08-31
+B|2020|Financial Planning|264682000|53855000|2020-08-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10889000|6564000|2020-08-31
+B|2021|Office Hikari 119 package|10028535000|1023972000|2021-08-31
+B|2021|Office Solutions|2742767000|-114479000|2021-08-31
+B|2021|Financial Planning|244740000|35093000|2021-08-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10962000|6907000|2021-08-31
+B|2022|Office Hikari 119 package|10475634000|869693000|2022-08-31
+B|2022|Office Solutions|6982240000|12471000|2022-08-31
+B|2022|Financial Planning|238787000|23051000|2022-08-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4542000|2204000|2022-08-31
+B|2023|Office Hikari 119 package|11151758000|871991000|2023-08-31
+B|2023|Office Solutions|9137315000|1459902000|2023-08-31
+B|2023|Financial Planning|242758000|26113000|2023-08-31
+B|2024|Office Hikari 119 package|11928907000|1623433000|2024-08-31
+B|2024|Office Solutions|11742864000|1476493000|2024-08-31
+B|2024|Financial Planning|246819000|40111000|2024-08-31
+B|2025|Office Hikari 119 package|12579900000|1731160000|2025-08-31
+B|2025|Office Denki 119 package|13194320000|2208068000|2025-08-31
+B|2025|Office Solutions|3296213000|392425000|2025-08-31
+B|2026|Office Hikari 119 package|13223597000|1692826000|2026-08-31
+B|2026|Office Denki 119 package|16484225000|2569459000|2026-08-31
+B|2026|Office Solutions|2871316000|510447000|2026-08-31

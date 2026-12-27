@@ -1,0 +1,33 @@
+#|4440|株式会社ヴィッツ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Embedded Systems|1489763000|263211000|2018-08-31
+B|2018|Systems Engineering|670542000|194644000|2018-08-31
+B|2018|Functional Safety development|180201000|65576000|2018-08-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35308000|33279000|2018-08-31
+B|2019|Embedded Systems|1249314000|236396000|2019-08-31
+B|2019|Systems Engineering|755966000|242107000|2019-08-31
+B|2019|Functional Safety development|244103000|104239000|2019-08-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51208000|32189000|2019-08-31
+B|2020|Embedded Systems|1227953000|314585000|2020-08-31
+B|2020|Systems Engineering|748078000|260520000|2020-08-31
+B|2020|Functional Safety development|169428000|55474000|2020-08-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|77342000|22280000|2020-08-31
+B|2021|Embedded Service Business Areas|1191098000|290439000|2021-08-31
+B|2021|Systems Engineering|793005000|225016000|2021-08-31
+B|2021|Trust System Consulting development|165501000|72141000|2021-08-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49306000|18229000|2021-08-31
+B|2022|Software Development Business Areas|2254282000|738981000|2022-08-31
+B|2022|Service Design Business Areas|39683000|-34157000|2022-08-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51402000|20839000|2022-08-31
+B|2023|Software Development Business Areas|2380501000|686688000|2023-08-31
+B|2023|Service Design Business Areas|64523000|-524000|2023-08-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56454000|26189000|2023-08-31
+B|2024|Software Development Business Areas|2878167000|774859000|2024-08-31
+B|2024|Service Design Business Areas|391853000|114799000|2024-08-31
+B|2024|Sensing Business Areas|143405000|-47285000|2024-08-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|64133000|50289000|2024-08-31
+B|2025|Software Business Areas|3982658000|505370000|2025-08-31
+B|2025|Sensing Business Areas|861558000|41753000|2025-08-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12393000|-7662000|2025-08-31
+B|2026|Software Business Areas|4843619000|629783000|2026-08-31
+B|2026|Sensing Business Areas, Reportable segment [member]|781306000|34080000|2026-08-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|165517000|-30003000|2026-08-31

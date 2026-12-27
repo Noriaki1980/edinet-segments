@@ -1,0 +1,19 @@
+#|4521|科研製薬株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Medicine, Reportable segments [member]|96022000000|25840000000|2018-03-31
+B|2018|Real estate, Reportable segments [member]|2407000000|1655000000|2018-03-31
+B|2019|Medicine, Reportable segments [member]|91804000000|23116000000|2019-03-31
+B|2019|Real estate, Reportable segments [member]|2360000000|1476000000|2019-03-31
+B|2020|Medicine, Reportable segments [member]|86853000000|25048000000|2020-03-31
+B|2020|Real estate, Reportable segments [member]|2378000000|1463000000|2020-03-31
+B|2021|Medicine, Reportable segments [member]|72614000000|16370000000|2021-03-31
+B|2021|Real estate, Reportable segments [member]|2365000000|1418000000|2021-03-31
+B|2022|Medicine|73623000000|15710000000|2022-03-31
+B|2022|Real estate, Reportable segments [member]|2410000000|1353000000|2022-03-31
+B|2023|Medicine|70562000000|6707000000|2023-03-31
+B|2023|Real estate|2422000000|1290000000|2023-03-31
+B|2024|Medicine|69613000000|8140000000|2024-03-31
+B|2024|Real estate, Reportable segments [member]|2430000000|1373000000|2024-03-31
+B|2025|Medicine|91553000000|19659000000|2025-03-31
+B|2025|Real estate, Reportable segments [member]|2481000000|1375000000|2025-03-31
+B|2026|Medicine|74328000000|-2277000000|2026-03-31
+B|2026|Real estate|2543000000|1377000000|2026-03-31

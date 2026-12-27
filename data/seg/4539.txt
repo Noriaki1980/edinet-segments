@@ -1,0 +1,19 @@
+#|4539|日本ケミファ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Medicine, Reportable segments [member]|34279000000|1817000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1051000000|30000000|2018-03-31
+B|2019|Medicine, Reportable segments [member]|32682000000|1375000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1500000000|88000000|2019-03-31
+B|2020|Medicine, Reportable segments [member]|30632000000|334000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1123000000|29000000|2020-03-31
+B|2021|Medicine, Reportable segments [member]|30423000000|546000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1117000000|17000000|2021-03-31
+B|2022|Medicine|31501000000|729000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1004000000|96000000|2022-03-31
+B|2023|Medicine|30543000000|-306000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1015000000|64000000|2023-03-31
+B|2024|Medicine|29611000000|-600000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1137000000|106000000|2024-03-31
+B|2025|Medicine|31386000000|506000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1184000000|99000000|2025-03-31
+B|2026|Medicine|31868000000|187000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1222000000|-7000000|2026-03-31

@@ -1,0 +1,37 @@
+#|4462|石原ケミカル株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Plating chemicals and automatic control equipment for chemicals, Reportable segment [member]|7596821000|1065290000|2018-03-31
+B|2018|Electronic materials, Reportable segment [member]|559273000|-309944000|2018-03-31
+B|2018|Automotive chemicals for aftermarket, Reportable segment [member]|2458451000|572308000|2018-03-31
+B|2018|Inorganic compounds and fine chemicals, Reportable segment [member]|4348948000|154943000|2018-03-31
+B|2019|Plating chemicals and automatic control equipment for chemicals, Reportable segment [member]|7819842000|1189841000|2019-03-31
+B|2019|Electronic materials, Reportable segment [member]|532496000|-251444000|2019-03-31
+B|2019|Automotive chemicals for aftermarket, Reportable segment [member]|2572646000|618799000|2019-03-31
+B|2019|Inorganic compounds and fine chemicals, Reportable segment [member]|4831714000|191631000|2019-03-31
+B|2020|Plating chemicals and automatic control equipment for chemicals, Reportable segment [member]|8490222000|1051915000|2020-03-31
+B|2020|Electronic materials, Reportable segment [member]|573099000|-148294000|2020-03-31
+B|2020|Automotive chemicals for aftermarket, Reportable segment [member]|2686634000|607526000|2020-03-31
+B|2020|Inorganic compounds and fine chemicals, Reportable segment [member]|5035758000|185424000|2020-03-31
+B|2021|Plating chemicals and automatic control equipment for chemicals, Reportable segment [member]|9073899000|1053277000|2021-03-31
+B|2021|Electronic materials, Reportable segment [member]|638650000|-88259000|2021-03-31
+B|2021|Automotive chemicals for aftermarket, Reportable segment [member]|2888518000|798417000|2021-03-31
+B|2021|Inorganic compounds and fine chemicals, Reportable segment [member]|4366313000|161342000|2021-03-31
+B|2022|Plating chemicals and automatic control equipment for chemicals|10569901000|1403297000|2022-03-31
+B|2022|Electronic materials|791299000|39925000|2022-03-31
+B|2022|Automotive chemicals for aftermarket|3155823000|972806000|2022-03-31
+B|2022|Inorganic compounds and fine chemicals, Reportable segment [member]|4519658000|189163000|2022-03-31
+B|2023|Plating chemicals and automatic control equipment for chemicals|10334806000|1156660000|2023-03-31
+B|2023|Electronic materials, Reportable segment [member]|828208000|50723000|2023-03-31
+B|2023|Automotive chemicals for aftermarket|3516060000|1020261000|2023-03-31
+B|2023|Inorganic compounds and fine chemicals|5666014000|233933000|2023-03-31
+B|2024|Plating chemicals and automatic control equipment for chemicals|10492523000|1441720000|2024-03-31
+B|2024|Electronic materials|648643000|-20520000|2024-03-31
+B|2024|Automotive chemicals for aftermarket|3633456000|958920000|2024-03-31
+B|2024|Inorganic compounds and fine chemicals|5930728000|257027000|2024-03-31
+B|2025|Plating chemicals and automatic control equipment for chemicals|13056183000|2637538000|2025-03-31
+B|2025|Electronic materials|835456000|7251000|2025-03-31
+B|2025|Automotive chemicals for aftermarket|3705352000|837017000|2025-03-31
+B|2025|Inorganic compounds and fine chemicals|6033352000|253116000|2025-03-31
+B|2026|Plating chemicals and automatic control equipment for chemicals|12959929000|2977199000|2026-03-31
+B|2026|Electronic materials|925942000|44120000|2026-03-31
+B|2026|Automotive chemicals for aftermarket|3878132000|935691000|2026-03-31
+B|2026|Inorganic compounds and fine chemicals|5686303000|216413000|2026-03-31

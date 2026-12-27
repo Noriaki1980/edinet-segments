@@ -1,0 +1,40 @@
+#|4506|住友ファーマ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan, Reportable segment [member]|143325000000|40271000000|2018-03-31
+B|2018|North America, Reportable segment [member]|240791000000|109527000000|2018-03-31
+B|2018|China, Reportable segment [member]|23444000000|10715000000|2018-03-31
+B|2018|Other regions, Reportable segment [member]|16468000000|5127000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|42810000000|2650000000|2018-03-31
+B|2019|Japan, Reportable segment [member]|129287000000|25120000000|2019-03-31
+B|2019|North America, Reportable segment [member]|252542000000|114535000000|2019-03-31
+B|2019|China, Reportable segment [member]|24749000000|12297000000|2019-03-31
+B|2019|Other regions, Reportable segment [member]|14287000000|5007000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38402000000|3014000000|2019-03-31
+B|2020|Japan, Reportable segment [member]|139675000000|22898000000|2020-03-31
+B|2020|North America, Reportable segment [member]|262295000000|117514000000|2020-03-31
+B|2020|China, Reportable segment [member]|28607000000|14408000000|2020-03-31
+B|2020|Other regions, Reportable segment [member]|14786000000|6396000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37369000000|3202000000|2020-03-31
+B|2021|Japan, Reportable segment [member]|152497000000|24284000000|2021-03-31
+B|2021|North America, Reportable segment [member]|281493000000|116881000000|2021-03-31
+B|2021|China, Reportable segment [member]|27831000000|13238000000|2021-03-31
+B|2021|Other regions, Reportable segment [member]|17233000000|8693000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36898000000|3574000000|2021-03-31
+B|2022|Japan, Reportable segment [member]|149915000000|19612000000|2022-03-31
+B|2022|North America, Reportable segment [member]|319790000000|105385000000|2022-03-31
+B|2022|China, Reportable segment [member]|38296000000|19590000000|2022-03-31
+B|2022|Other regions, Reportable segment [member]|12176000000|3254000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|39858000000|3491000000|2022-03-31
+B|2023|Japan|126106000000|9065000000|2023-03-31
+B|2023|North America, Reportable segment [member]|328467000000|32249000000|2023-03-31
+B|2023|China|39397000000|19543000000|2023-03-31
+B|2023|Other regions|16752000000|9987000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44822000000|2342000000|2023-03-31
+B|2024|Japan|114657000000|13360000000|2024-03-31
+B|2024|North America|159037000000|-80218000000|2024-03-31
+B|2024|Asia|40864000000|18402000000|2024-03-31
+B|2025|Japan|99838000000|11416000000|2025-03-31
+B|2025|North America, Reportable segment [member]|251814000000|42595000000|2025-03-31
+B|2025|Asia|47180000000|23921000000|2025-03-31
+B|2026|Japan|92365000000|12352000000|2026-03-31
+B|2026|North America|337923000000|75742000000|2026-03-31
+B|2026|Asia|23006000000|9452000000|2026-03-31

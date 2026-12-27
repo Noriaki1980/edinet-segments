@@ -1,0 +1,28 @@
+#|4524|森下仁丹株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Healthcare business division|8105000000|584000000|2018-03-31
+B|2018|Capsule contract manufacturing business division|2670000000|0|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24000000|-40000000|2018-03-31
+B|2019|Healthcare business division|7499000000|356000000|2019-03-31
+B|2019|Capsule contract manufacturing business division|2582000000|76000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9000000|-16000000|2019-03-31
+B|2020|Healthcare business division|7304000000|365000000|2020-03-31
+B|2020|Capsule contract manufacturing business division|2394000000|-7000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|74000000|95000000|2020-03-31
+B|2021|Healthcare business division|7010000000|153000000|2021-03-31
+B|2021|Capsule contract manufacturing business division|2411000000|71000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7000000|0|2021-03-31
+B|2022|Healthcare business division|7163000000|189000000|2022-03-31
+B|2022|Capsule contract manufacturing business division|2395000000|107000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3000000|2000000|2022-03-31
+B|2023|Healthcare business division|8391000000|-149000000|2023-03-31
+B|2023|Capsule contract manufacturing business division|2962000000|713000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5000000|5000000|2023-03-31
+B|2024|Healthcare business division|8349000000|-456000000|2024-03-31
+B|2024|Capsule contract manufacturing business division|4049000000|1164000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7000000|7000000|2024-03-31
+B|2025|Consumer business division|4787000000|-58000000|2025-03-31
+B|2025|Solution business division|7971000000|855000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7000000|7000000|2025-03-31
+B|2026|Consumer business division|4724000000|-100000000|2026-03-31
+B|2026|Solution business division|7956000000|799000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7000000|-7000000|2026-03-31

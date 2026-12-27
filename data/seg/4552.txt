@@ -1,0 +1,7 @@
+#|4552|ＪＣＲファーマ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Pharmaceutical business|17677000000|2332000000|2017-03-31
+B|2017|Medical and research equipment business|407000000|29000000|2017-03-31
+B|2018|Pharmaceutical business|20177000000|3772000000|2018-03-31
+B|2018|Medical and research equipment business|417000000|11000000|2018-03-31
+B|2019|Pharmaceutical business|22887000000|5048000000|2019-03-31
+B|2019|Medical and research equipment business|272000000|-81000000|2019-03-31

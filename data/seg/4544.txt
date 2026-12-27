@@ -1,0 +1,30 @@
+#|4544|H.U.グループホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Clinical Lab Testing Business|121958000000|7509000000|2018-03-31
+B|2018|In Vitro Diagnostics Business|45311000000|9838000000|2018-03-31
+B|2018|Healthcare Related Business|28130000000|2446000000|2018-03-31
+B|2019|Clinical Lab Testing Business|108084000000|4637000000|2019-03-31
+B|2019|In Vitro Diagnostics Business|45399000000|10035000000|2019-03-31
+B|2019|Healthcare Related Business|27931000000|1460000000|2019-03-31
+B|2020|Clinical Lab Testing Business|117517000000|5234000000|2020-03-31
+B|2020|In Vitro Diagnostics Business|40088000000|6089000000|2020-03-31
+B|2020|Sterilization and related services|22867000000|1786000000|2020-03-31
+B|2020|Emerging new business and others|8238000000|-806000000|2020-03-31
+B|2021|Clinical Lab Testing Business|136091000000|14006000000|2021-03-31
+B|2021|In Vitro Diagnostics Business|50030000000|12782000000|2021-03-31
+B|2021|Sterilization and related services|26735000000|1953000000|2021-03-31
+B|2021|Emerging new business and others|10158000000|-1023000000|2021-03-31
+B|2022|Clinical Lab Testing Business|179932000000|23630000000|2022-03-31
+B|2022|In Vitro Diagnostics Business|64335000000|26732000000|2022-03-31
+B|2022|Sterilization and related services|28676000000|1801000000|2022-03-31
+B|2023|Clinical Lab Testing Business|163093000000|279000000|2023-03-31
+B|2023|In Vitro Diagnostics Business|70059000000|26528000000|2023-03-31
+B|2023|Sterilization and related services|27755000000|1057000000|2023-03-31
+B|2024|Clinical Lab Testing Business|146730000000|-12512000000|2024-03-31
+B|2024|In Vitro Diagnostics Business|61908000000|12915000000|2024-03-31
+B|2024|Sterilization and related services|28311000000|1337000000|2024-03-31
+B|2025|Clinical Lab Testing Business|153014000000|-4638000000|2025-03-31
+B|2025|In Vitro Diagnostics Business|60492000000|11345000000|2025-03-31
+B|2025|Sterilization and related services|29518000000|1777000000|2025-03-31
+B|2026|Clinical Lab Testing Business|157297000000|31000000|2026-03-31
+B|2026|In Vitro Diagnostics Business|60735000000|9050000000|2026-03-31
+B|2026|Sterilization and related services|29330000000|1759000000|2026-03-31

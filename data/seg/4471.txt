@@ -1,0 +1,46 @@
+#|4471|三洋化成工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Toiletries and health care|59950000000|1132000000|2018-03-31
+B|2018|Petroleum and Automotives|41115000000|2719000000|2018-03-31
+B|2018|Plastics and Textiles|22191000000|3964000000|2018-03-31
+B|2018|Information and Electrics/Electronics|20487000000|3207000000|2018-03-31
+B|2018|Environmental Protection,Construction and Others|17948000000|974000000|2018-03-31
+B|2019|Toiletries and health care|55293000000|1176000000|2019-03-31
+B|2019|Petroleum and Automotives|43109000000|3059000000|2019-03-31
+B|2019|Plastics and Textiles|22169000000|3388000000|2019-03-31
+B|2019|Information and Electrics/Electronics|22761000000|4003000000|2019-03-31
+B|2019|Environmental Protection,Construction and Others|18264000000|1292000000|2019-03-31
+B|2020|Toiletries and health care|53726000000|1590000000|2020-03-31
+B|2020|Petroleum and Automotives|42770000000|3740000000|2020-03-31
+B|2020|Plastics and Textiles|21453000000|3003000000|2020-03-31
+B|2020|Information and Electrics/Electronics|20985000000|2937000000|2020-03-31
+B|2020|Environmental Protection,Construction and Others|16567000000|1166000000|2020-03-31
+B|2021|Toiletries and health care|54302000000|3195000000|2021-03-31
+B|2021|Petroleum and Automotives|37316000000|3365000000|2021-03-31
+B|2021|Plastics and Textiles|20802000000|2705000000|2021-03-31
+B|2021|Information and Electrics/Electronics|17096000000|1439000000|2021-03-31
+B|2021|Environmental Protection,Construction and Others|15239000000|1226000000|2021-03-31
+B|2022|Toiletries and health care|54922000000|1708000000|2022-03-31
+B|2022|Petroleum and Automotives|42540000000|3265000000|2022-03-31
+B|2022|Plastics and Textiles|25466000000|3346000000|2022-03-31
+B|2022|Information and Electrics/Electronics|20989000000|2110000000|2022-03-31
+B|2022|Environmental Protection,Construction and Others|18607000000|1437000000|2022-03-31
+B|2023|Toiletries and health care|57068000000|113000000|2023-03-31
+B|2023|Petroleum and Automotives|48279000000|2988000000|2023-03-31
+B|2023|Plastics and Textiles|28177000000|2837000000|2023-03-31
+B|2023|Information and Electrics/Electronics|23163000000|2558000000|2023-03-31
+B|2023|Environmental Protection,Construction and Others|18284000000|1408000000|2023-03-31
+B|2024|Toiletries and health care|45895000000|-1421000000|2024-03-31
+B|2024|Petroleum and Automotives|50479000000|2819000000|2024-03-31
+B|2024|Plastics and Textiles|25235000000|2367000000|2024-03-31
+B|2024|Information and Electrics/Electronics|22870000000|1831000000|2024-03-31
+B|2024|Environmental Protection,Construction and Others|15030000000|539000000|2024-03-31
+B|2025|Toiletries and health care|30680000000|176000000|2025-03-31
+B|2025|Petroleum and Automotives|49232000000|3979000000|2025-03-31
+B|2025|Plastics and Textiles|26839000000|2867000000|2025-03-31
+B|2025|Information and Electrics/Electronics|20911000000|2532000000|2025-03-31
+B|2025|Environmental Protection,Construction and Others|14594000000|4000000|2025-03-31
+B|2026|Toiletries and health care|17561000000|-167000000|2026-03-31
+B|2026|Petroleum and Automotives|48328000000|5628000000|2026-03-31
+B|2026|Plastics and Textiles|26506000000|2436000000|2026-03-31
+B|2026|Information and Electrics/Electronics|22517000000|3595000000|2026-03-31
+B|2026|Environmental Protection,Construction and Others|12944000000|-124000000|2026-03-31

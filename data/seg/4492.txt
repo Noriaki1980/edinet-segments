@@ -1,0 +1,25 @@
+#|4492|株式会社ゼネテック|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 8 FYs
+B|2019|System Development Service|3243028000|628135000|2019-03-31
+B|2019|Engineering Solution Business|1208794000|201404000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30984000|-46750000|2019-03-31
+B|2020|System Development Service|3288823000|599821000|2020-03-31
+B|2020|Engineering Solution Business|1335495000|277864000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|96060000|-6869000|2020-03-31
+B|2021|Digital Solution Business|2603555000|430266000|2021-03-31
+B|2021|Engineering Solution Business|1174080000|283291000|2021-03-31
+B|2021|Cocodayo Business|301682000|117364000|2021-03-31
+B|2022|Digital Solution Business|2812904000|528586000|2022-03-31
+B|2022|Engineering Solution Business|1426634000|362538000|2022-03-31
+B|2022|Cocodayo Business|443554000|175590000|2022-03-31
+B|2023|Digital Solution Business|3795924000|697508000|2023-03-31
+B|2023|Engineering Solution Business|1662406000|399601000|2023-03-31
+B|2023|Cocodayo Business|405828000|76887000|2023-03-31
+B|2024|System Solution Business|4471971000|974564000|2024-03-31
+B|2024|Engineering Solution Business|2197947000|435546000|2024-03-31
+B|2024|Global Positoning Solution|478056000|85419000|2024-03-31
+B|2025|System Solution Business|4535895000|1162572000|2025-03-31
+B|2025|Engineering Solution Business|3054545000|531379000|2025-03-31
+B|2025|Global Positoning Solution|534108000|117257000|2025-03-31
+B|2026|System Solution Business|6761656000|1504993000|2026-03-31
+B|2026|Engineering Solution Business|3821942000|462170000|2026-03-31
+B|2026|Global Positoning Solution|399695000|24023000|2026-03-31
