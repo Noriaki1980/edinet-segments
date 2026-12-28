@@ -1,4 +1,4 @@
-#|6946|日本アビオニクス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6946|日本アビオニクス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Government Systems|9674000000|-774000000|2018-03-31
 B|2018|Industrial Electronic Products|7075000000|582000000|2018-03-31
 B|2018|Printed Wiring Board|1957000000|-516000000|2018-03-31

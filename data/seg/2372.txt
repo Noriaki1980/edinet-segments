@@ -1,33 +1,33 @@
-#|2372|株式会社アイロムグループ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-03-31 · 8 FYs
-B|2017|SMO, Reportable segments[member]|3611000000|865000000|2017-03-31
-B|2017|CRO, Reportable segment [member]|409000000|-18000000|2017-03-31
-B|2017|Advanced Medical, Reportable segments [member]|314000000|12000000|2017-03-31
-B|2017|Medical support, Reportable segments [member]|540000000|87000000|2017-03-31
+#|2372|株式会社アイロムグループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+B|2017|SMO|3611000000|865000000|2017-03-31
+B|2017|CRO|409000000|-18000000|2017-03-31
+B|2017|Advanced Medical|314000000|12000000|2017-03-31
+B|2017|Medical support|540000000|87000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14000000|-52000000|2017-03-31
-B|2018|SMO, Reportable segments[member]|6292000000|1694000000|2018-03-31
-B|2018|CRO, Reportable segment [member]|1324000000|37000000|2018-03-31
-B|2018|Advanced Medical, Reportable segments [member]|423000000|22000000|2018-03-31
-B|2018|Medical support, Reportable segments [member]|568000000|110000000|2018-03-31
+B|2018|SMO|6292000000|1694000000|2018-03-31
+B|2018|CRO|1324000000|37000000|2018-03-31
+B|2018|Advanced Medical|423000000|22000000|2018-03-31
+B|2018|Medical support|568000000|110000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12000000|-14000000|2018-03-31
-B|2019|SMO, Reportable segments[member]|7374000000|2303000000|2019-03-31
-B|2019|CRO, Reportable segment [member]|1534000000|-2000000|2019-03-31
-B|2019|Medical support, Reportable segments [member]|1219000000|76000000|2019-03-31
-B|2019|Advanced Medical, Reportable segments [member]|423000000|-29000000|2019-03-31
+B|2019|SMO|7374000000|2303000000|2019-03-31
+B|2019|CRO|1534000000|-2000000|2019-03-31
+B|2019|Medical support|1219000000|76000000|2019-03-31
+B|2019|Advanced Medical|423000000|-29000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26000000|70000000|2019-03-31
-B|2020|SMO, Reportable segments[member]|6250000000|2318000000|2020-03-31
-B|2020|CRO, Reportable segment [member]|2495000000|97000000|2020-03-31
-B|2020|Medical support, Reportable segments [member]|794000000|200000000|2020-03-31
-B|2020|Advanced Medical, Reportable segments [member]|1024000000|20000000|2020-03-31
+B|2020|SMO|6250000000|2318000000|2020-03-31
+B|2020|CRO|2495000000|97000000|2020-03-31
+B|2020|Medical support|794000000|200000000|2020-03-31
+B|2020|Advanced Medical|1024000000|20000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|29000000|20000000|2020-03-31
-B|2021|SMO, Reportable segments[member]|6005000000|1986000000|2021-03-31
-B|2021|CRO, Reportable segment [member]|3216000000|86000000|2021-03-31
-B|2021|Advanced Medical, Reportable segments [member]|1061000000|11000000|2021-03-31
-B|2021|Medical support, Reportable segments [member]|2604000000|321000000|2021-03-31
+B|2021|SMO|6005000000|1986000000|2021-03-31
+B|2021|CRO|3216000000|86000000|2021-03-31
+B|2021|Advanced Medical|1061000000|11000000|2021-03-31
+B|2021|Medical support|2604000000|321000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18000000|42000000|2021-03-31
-B|2022|CRO, Reportable segment [member]|4815000000|378000000|2022-03-31
-B|2022|Advanced Medical, Reportable segments [member]|858000000|-439000000|2022-03-31
-B|2022|Medical support, Reportable segments [member]|1024000000|221000000|2022-03-31
-B|2022|SMO, Reportable segments[member]|8979000000|4083000000|2022-03-31
+B|2022|CRO|4815000000|378000000|2022-03-31
+B|2022|Advanced Medical|858000000|-439000000|2022-03-31
+B|2022|Medical support|1024000000|221000000|2022-03-31
+B|2022|SMO|8979000000|4083000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15000000|-40000000|2022-03-31
 B|2023|CRO|5411000000|103000000|2023-03-31
 B|2023|Medical support|1146000000|120000000|2023-03-31

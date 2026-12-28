@@ -1,18 +1,18 @@
-#|6218|エンシュウ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Machine tools - related, Reportable segments [member]|13671000000|378000000|2018-03-31
-B|2018|Transportation equipment - related, Reportable segments [member]|9737000000|498000000|2018-03-31
+#|6218|エンシュウ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Machine tools - related|13671000000|378000000|2018-03-31
+B|2018|Transportation equipment - related|9737000000|498000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70000000|51000000|2018-03-31
-B|2019|Machine tools - related, Reportable segments [member]|20357000000|2132000000|2019-03-31
-B|2019|Transportation equipment - related, Reportable segments [member]|10319000000|415000000|2019-03-31
+B|2019|Machine tools - related|20357000000|2132000000|2019-03-31
+B|2019|Transportation equipment - related|10319000000|415000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70000000|51000000|2019-03-31
-B|2020|Machine tools - related, Reportable segments [member]|16916000000|1969000000|2020-03-31
-B|2020|Transportation equipment - related, Reportable segments [member]|10138000000|100000000|2020-03-31
+B|2020|Machine tools - related|16916000000|1969000000|2020-03-31
+B|2020|Transportation equipment - related|10138000000|100000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70000000|51000000|2020-03-31
-B|2021|Machine tools - related, Reportable segments [member]|13067000000|425000000|2021-03-31
-B|2021|Parts processing - related, Reportable segment [member]|8982000000|-14000000|2021-03-31
+B|2021|Machine tools - related|13067000000|425000000|2021-03-31
+B|2021|Parts processing - related|8982000000|-14000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70000000|51000000|2021-03-31
-B|2022|Machine tools - related, Reportable segments [member]|12411000000|142000000|2022-03-31
-B|2022|Parts processing - related, Reportable segment [member]|11421000000|557000000|2022-03-31
+B|2022|Machine tools - related|12411000000|142000000|2022-03-31
+B|2022|Parts processing - related|11421000000|557000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70000000|51000000|2022-03-31
 B|2023|Machine tools - related|13177000000|-332000000|2023-03-31
 B|2023|Parts processing - related|11565000000|362000000|2023-03-31
@@ -21,7 +21,7 @@ B|2024|Machine tools - related|11714000000|-98000000|2024-03-31
 B|2024|Parts processing - related|12306000000|590000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70000000|49000000|2024-03-31
 B|2025|Machine tools - related|9869000000|-1126000000|2025-03-31
-B|2025|Parts processing - related, Reportable segment [member]|11945000000|371000000|2025-03-31
+B|2025|Parts processing - related|11945000000|371000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70000000|49000000|2025-03-31
 B|2026|Machine tools - related|6756000000|-407000000|2026-03-31
 B|2026|Parts processing - related|12390000000|738000000|2026-03-31

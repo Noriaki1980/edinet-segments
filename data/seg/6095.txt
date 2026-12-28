@@ -1,8 +1,8 @@
 #|6095|メドピア株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-09-30 · 8 FYs
-B|2017|Doctor plat home, Reportable segment [member]|1272645000|345270000|2017-09-30
-B|2017|Healthcare solution, Reportable segment [member]|286378000|-144515000|2017-09-30
-B|2018|Doctor plat home, Reportable segment [member]|1794473000|594256000|2018-09-30
-B|2018|Healthcare solution, Reportable segment [member]|404691000|-52257000|2018-09-30
+B|2017|Doctor plat home|1272645000|345270000|2017-09-30
+B|2017|Healthcare solution|286378000|-144515000|2017-09-30
+B|2018|Doctor plat home|1794473000|594256000|2018-09-30
+B|2018|Healthcare solution|404691000|-52257000|2018-09-30
 B|2019|Doctor plaform|2283210000|820336000|2019-09-30
 B|2019|Healthcare solution|762328000|94196000|2019-09-30
 B|2020|Doctor plaform|3939469000|1328018000|2020-09-30

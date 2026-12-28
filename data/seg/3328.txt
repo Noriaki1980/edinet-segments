@@ -1,49 +1,49 @@
-#|3328|BEENOS株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-09-30 · 9 FYs
-B|2016|Cross border, E-commerce business, Reportable segments [member]|3839467000|260390000|2016-09-30
-B|2016|Value cycle, E-commerce business, Reportable segments [member]|9627522000|322750000|2016-09-30
-B|2016|Retail license, E-commerce business, Reportable segments[member]|4556414000|159763000|2016-09-30
-B|2016|E-commerce business, Reportable segments[member]|18023404000|742904000|2016-09-30
-B|2016|Incubation business, Reportable segments[member]|1203109000|773334000|2016-09-30
-B|2017|Cross border, E-commerce business, Reportable segments [member]|4153108000|673320000|2017-09-30
-B|2017|Value cycle, E-commerce business, Reportable segments [member]|10514280000|439034000|2017-09-30
-B|2017|Retail license, E-commerce business, Reportable segments[member]|5066306000|56984000|2017-09-30
-B|2017|E-commerce business, Reportable segments[member]|19733695000|1169339000|2017-09-30
-B|2017|Incubation business, Reportable segments[member]|977799000|737822000|2017-09-30
-B|2018|Cross border, E-commerce business, Reportable segments [member]|4503058000|684519000|2018-09-30
-B|2018|Value cycle, E-commerce business, Reportable segments [member]|12424329000|440130000|2018-09-30
-B|2018|Retail license, E-commerce business, Reportable segments[member]|4633792000|121115000|2018-09-30
-B|2018|E-commerce business, Reportable segments[member]|21561180000|1245764000|2018-09-30
-B|2018|Incubation business, Reportable segments[member]|1206337000|788257000|2018-09-30
+#|3328|BEENOS株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-09-30 · 9 FYs
+B|2016|Cross border, E-commerce business|3839467000|260390000|2016-09-30
+B|2016|Value cycle, E-commerce business|9627522000|322750000|2016-09-30
+B|2016|Retail license, E-commerce business|4556414000|159763000|2016-09-30
+B|2016|E-commerce business|18023404000|742904000|2016-09-30
+B|2016|Incubation business|1203109000|773334000|2016-09-30
+B|2017|Cross border, E-commerce business|4153108000|673320000|2017-09-30
+B|2017|Value cycle, E-commerce business|10514280000|439034000|2017-09-30
+B|2017|Retail license, E-commerce business|5066306000|56984000|2017-09-30
+B|2017|E-commerce business|19733695000|1169339000|2017-09-30
+B|2017|Incubation business|977799000|737822000|2017-09-30
+B|2018|Cross border, E-commerce business|4503058000|684519000|2018-09-30
+B|2018|Value cycle, E-commerce business|12424329000|440130000|2018-09-30
+B|2018|Retail license, E-commerce business|4633792000|121115000|2018-09-30
+B|2018|E-commerce business|21561180000|1245764000|2018-09-30
+B|2018|Incubation business|1206337000|788257000|2018-09-30
 B|2018|Adjustments|685000|-500513000|2018-09-30
-B|2019|Cross border, E-commerce business, Reportable segments [member]|4929193000|725989000|2019-09-30
-B|2019|Value cycle, E-commerce business, Reportable segments [member]|13164690000|-6998000|2019-09-30
-B|2019|Retail license, E-commerce business, Reportable segments[member]|4931999000|122661000|2019-09-30
-B|2019|E-commerce business, Reportable segments[member]|23025883000|841652000|2019-09-30
-B|2019|Incubation business, Reportable segments[member]|2250874000|1402643000|2019-09-30
-B|2020|Cross border, E-commerce business, Reportable segments [member]|5913954000|1686056000|2020-09-30
-B|2020|Value cycle, E-commerce business, Reportable segments [member]|12180791000|103537000|2020-09-30
-B|2020|Retail license, E-commerce business, Reportable segments[member]|4011196000|-91222000|2020-09-30
-B|2020|E-commerce business, Reportable segments[member]|22105942000|1698372000|2020-09-30
-B|2020|Incubation business, Reportable segments[member]|3766847000|2475108000|2020-09-30
-B|2021|Global commerce division, Reportable segment [member]|8275882000|2811935000|2021-09-30
-B|2021|Value cycle, E-commerce business, Reportable segments [member]|11880759000|68266000|2021-09-30
-B|2021|Entertainment division, Reportable segment [member]|4163174000|167857000|2021-09-30
-B|2021|E-commerce business, Reportable segments[member]|24319816000|3048059000|2021-09-30
-B|2021|Incubation business, Reportable segments[member]|688672000|-494162000|2021-09-30
+B|2019|Cross border, E-commerce business|4929193000|725989000|2019-09-30
+B|2019|Value cycle, E-commerce business|13164690000|-6998000|2019-09-30
+B|2019|Retail license, E-commerce business|4931999000|122661000|2019-09-30
+B|2019|E-commerce business|23025883000|841652000|2019-09-30
+B|2019|Incubation business|2250874000|1402643000|2019-09-30
+B|2020|Cross border, E-commerce business|5913954000|1686056000|2020-09-30
+B|2020|Value cycle, E-commerce business|12180791000|103537000|2020-09-30
+B|2020|Retail license, E-commerce business|4011196000|-91222000|2020-09-30
+B|2020|E-commerce business|22105942000|1698372000|2020-09-30
+B|2020|Incubation business|3766847000|2475108000|2020-09-30
+B|2021|Global commerce division|8275882000|2811935000|2021-09-30
+B|2021|Value cycle, E-commerce business|11880759000|68266000|2021-09-30
+B|2021|Entertainment division|4163174000|167857000|2021-09-30
+B|2021|E-commerce business|24319816000|3048059000|2021-09-30
+B|2021|Incubation business|688672000|-494162000|2021-09-30
 B|2022|Global commerce division|10028000000|3335000000|2022-09-30
 B|2022|Value cycle division|14869000000|199000000|2022-09-30
 B|2022|Entertainment division|4124000000|129000000|2022-09-30
-B|2022|E-commerce business, Reportable segments[member]|29022000000|3665000000|2022-09-30
+B|2022|E-commerce business|29022000000|3665000000|2022-09-30
 B|2022|Incubation business|823000000|-2473000000|2022-09-30
 B|2023|Global commerce division|12044000000|3663000000|2023-09-30
 B|2023|Value cycle division|14921000000|-53000000|2023-09-30
 B|2023|Entertainment division|1454000000|-104000000|2023-09-30
-B|2023|E-commerce business, Reportable segments[member]|28420000000|3505000000|2023-09-30
+B|2023|E-commerce business|28420000000|3505000000|2023-09-30
 B|2023|Incubation business|3709000000|2972000000|2023-09-30
 B|2023|Other|379000000|-1018000000|2023-09-30
 B|2024|Global commerce division|14565000000|4426000000|2024-09-30
 B|2024|Value cycle division|8323000000|-63000000|2024-09-30
-B|2024|Entertainment division, Reportable segment [member]|1598000000|32000000|2024-09-30
+B|2024|Entertainment division|1598000000|32000000|2024-09-30
 B|2024|E-commerce business|24488000000|4395000000|2024-09-30
 B|2024|Incubation business|543000000|-102000000|2024-09-30
 B|2024|Other|371000000|-857000000|2024-09-30

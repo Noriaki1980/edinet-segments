@@ -1,33 +1,33 @@
 #|6201|株式会社豊田自動織機|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 8 FYs
-B|2018|Automotive, Reportable segment [member]|595019000000|29618000000|2018-03-31
-B|2018|Industrial vehicle, Reportable segment [member]|1283063000000|104993000000|2018-03-31
-B|2018|Textile Machinery, Reportable segment [member]|65517000000|6182000000|2018-03-31
+B|2018|Automotive|595019000000|29618000000|2018-03-31
+B|2018|Industrial vehicle|1283063000000|104993000000|2018-03-31
+B|2018|Textile Machinery|65517000000|6182000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|60372000000|6666000000|2018-03-31
-B|2019|Automotive, Reportable segment [member]|610721000000|6827000000|2019-03-31
-B|2019|Industrial vehicle, Reportable segment [member]|1466658000000|114630000000|2019-03-31
-B|2019|Textile Machinery, Reportable segment [member]|76333000000|7319000000|2019-03-31
+B|2019|Automotive|610721000000|6827000000|2019-03-31
+B|2019|Industrial vehicle|1466658000000|114630000000|2019-03-31
+B|2019|Textile Machinery|76333000000|7319000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|61233000000|5918000000|2019-03-31
-B|2020|Automotive, Reportable segment [member]|613886000000|17290000000|2020-03-31
-B|2020|Industrial vehicle, Reportable segment [member]|1436396000000|102246000000|2020-03-31
-B|2020|Textile Machinery, Reportable segment [member]|61756000000|2942000000|2020-03-31
+B|2020|Automotive|613886000000|17290000000|2020-03-31
+B|2020|Industrial vehicle|1436396000000|102246000000|2020-03-31
+B|2020|Textile Machinery|61756000000|2942000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|59316000000|5944000000|2020-03-31
-B|2021|Automotive, Reportable segment [member]|591673000000|4786000000|2021-03-31
-B|2021|Industrial vehicle, Reportable segment [member]|1431455000000|109984000000|2021-03-31
-B|2021|Textile Machinery, Reportable segment [member]|40850000000|-1125000000|2021-03-31
+B|2021|Automotive|591673000000|4786000000|2021-03-31
+B|2021|Industrial vehicle|1431455000000|109984000000|2021-03-31
+B|2021|Textile Machinery|40850000000|-1125000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54322000000|4489000000|2021-03-31
-B|2022|Automotive, Reportable segment [member]|792813000000|33007000000|2022-03-31
-B|2022|Industrial vehicle, Reportable segment [member]|1789434000000|113616000000|2022-03-31
-B|2022|Textile Machinery, Reportable segment [member]|69215000000|5549000000|2022-03-31
+B|2022|Automotive|792813000000|33007000000|2022-03-31
+B|2022|Industrial vehicle|1789434000000|113616000000|2022-03-31
+B|2022|Textile Machinery|69215000000|5549000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|53720000000|7147000000|2022-03-31
-B|2023|Automotive, Reportable segment [member]|957803000000|34636000000|2023-03-31
-B|2023|Industrial vehicle, Reportable segment [member]|2283833000000|121856000000|2023-03-31
-B|2023|Textile Machinery, Reportable segment [member]|84309000000|7807000000|2023-03-31
+B|2023|Automotive|957803000000|34636000000|2023-03-31
+B|2023|Industrial vehicle|2283833000000|121856000000|2023-03-31
+B|2023|Textile Machinery|84309000000|7807000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|53943000000|5418000000|2023-03-31
 B|2024|Automotive|1096416000000|18230000000|2024-03-31
 B|2024|Industrial vehicle|2587211000000|165616000000|2024-03-31
-B|2024|Textile Machinery, Reportable segment [member]|93361000000|8066000000|2024-03-31
+B|2024|Textile Machinery|93361000000|8066000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56216000000|8813000000|2024-03-31
 B|2025|Automotive|1160238000000|45057000000|2025-03-31
 B|2025|Industrial vehicle|2786321000000|166729000000|2025-03-31
-B|2025|Textile Machinery, Reportable segment [member]|79994000000|2513000000|2025-03-31
+B|2025|Textile Machinery|79994000000|2513000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|58428000000|7657000000|2025-03-31

@@ -1,33 +1,33 @@
-#|4005|住友化学株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Petrochemistry, Reportable segment [member]|674116000000|94567000000|2018-03-31
-B|2018|Energy and functional materials, Reportable segment [member]|250988000000|19189000000|2018-03-31
-B|2018|Information electronic chemistry, Reportable segment [member]|368709000000|12341000000|2018-03-31
-B|2018|Health and agriculture related, Reportable segment [member]|339698000000|43964000000|2018-03-31
-B|2018|Medical products, Reportable segment [member]|500227000000|94786000000|2018-03-31
+#|4005|住友化学株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Petrochemistry|674116000000|94567000000|2018-03-31
+B|2018|Energy and functional materials|250988000000|19189000000|2018-03-31
+B|2018|Information electronic chemistry|368709000000|12341000000|2018-03-31
+B|2018|Health and agriculture related|339698000000|43964000000|2018-03-31
+B|2018|Medical products|500227000000|94786000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56771000000|11052000000|2018-03-31
-B|2019|Petrochemistry, Reportable segment [member]|757529000000|61610000000|2019-03-31
-B|2019|Energy and functional materials, Reportable segment [member]|282850000000|22959000000|2019-03-31
-B|2019|Information electronic chemistry, Reportable segment [member]|396839000000|26227000000|2019-03-31
-B|2019|Health and agriculture related, Reportable segment [member]|338094000000|19716000000|2019-03-31
-B|2019|Medical products, Reportable segment [member]|492130000000|80764000000|2019-03-31
+B|2019|Petrochemistry|757529000000|61610000000|2019-03-31
+B|2019|Energy and functional materials|282850000000|22959000000|2019-03-31
+B|2019|Information electronic chemistry|396839000000|26227000000|2019-03-31
+B|2019|Health and agriculture related|338094000000|19716000000|2019-03-31
+B|2019|Medical products|492130000000|80764000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51130000000|9422000000|2019-03-31
-B|2020|Petrochemistry, Reportable segment [member]|656929000000|14485000000|2020-03-31
-B|2020|Energy and functional materials, Reportable segment [member]|255034000000|20343000000|2020-03-31
-B|2020|Information electronic chemistry, Reportable segment [member]|404871000000|25084000000|2020-03-31
-B|2020|Health and agriculture related, Reportable segment [member]|343666000000|2083000000|2020-03-31
-B|2020|Medical products, Reportable segment [member]|515845000000|75266000000|2020-03-31
+B|2020|Petrochemistry|656929000000|14485000000|2020-03-31
+B|2020|Energy and functional materials|255034000000|20343000000|2020-03-31
+B|2020|Information electronic chemistry|404871000000|25084000000|2020-03-31
+B|2020|Health and agriculture related|343666000000|2083000000|2020-03-31
+B|2020|Medical products|515845000000|75266000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49459000000|8770000000|2020-03-31
-B|2021|Petrochemistry, Reportable segment [member]|589323000000|-11991000000|2021-03-31
-B|2021|Energy and functional materials, Reportable segment [member]|245249000000|20265000000|2021-03-31
-B|2021|Information electronic chemistry, Reportable segment [member]|431819000000|39733000000|2021-03-31
-B|2021|Health and agriculture related, Reportable segment [member]|423011000000|31547000000|2021-03-31
-B|2021|Medical products, Reportable segment [member]|546450000000|71672000000|2021-03-31
+B|2021|Petrochemistry|589323000000|-11991000000|2021-03-31
+B|2021|Energy and functional materials|245249000000|20265000000|2021-03-31
+B|2021|Information electronic chemistry|431819000000|39733000000|2021-03-31
+B|2021|Health and agriculture related|423011000000|31547000000|2021-03-31
+B|2021|Medical products|546450000000|71672000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51126000000|12752000000|2021-03-31
-B|2022|Petrochemistry, Reportable segment [member]|842511000000|53515000000|2022-03-31
-B|2022|Energy and functional materials, Reportable segment [member]|316386000000|20058000000|2022-03-31
-B|2022|Information electronic chemistry, Reportable segment [member]|473742000000|57827000000|2022-03-31
-B|2022|Health and agriculture related, Reportable segment [member]|473778000000|42253000000|2022-03-31
-B|2022|Medical products, Reportable segment [member]|591709000000|61712000000|2022-03-31
+B|2022|Petrochemistry|842511000000|53515000000|2022-03-31
+B|2022|Energy and functional materials|316386000000|20058000000|2022-03-31
+B|2022|Information electronic chemistry|473742000000|57827000000|2022-03-31
+B|2022|Health and agriculture related|473778000000|42253000000|2022-03-31
+B|2022|Medical products|591709000000|61712000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|67195000000|15784000000|2022-03-31
 B|2023|Essential Chemicals and Plastics|852916000000|-34197000000|2023-03-31
 B|2023|Energy and functional materials|342460000000|15239000000|2023-03-31
@@ -51,5 +51,5 @@ B|2026|Agro and Life Solutions|519256000000|56334000000|2026-03-31
 B|2026|ICT and Mobility Solutions|574162000000|53041000000|2026-03-31
 B|2026|Advanced Medical Solutions|58601000000|2818000000|2026-03-31
 B|2026|Essential and Green Materials|678800000000|14446000000|2026-03-31
-B|2026|Sumitomo Pharma, Reportable segment [member]|451933000000|108444000000|2026-03-31
+B|2026|Sumitomo Pharma|451933000000|108444000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45763000000|4394000000|2026-03-31

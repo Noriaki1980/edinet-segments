@@ -1,13 +1,13 @@
 #|8036|株式会社日立ハイテクノロジーズ|IFRS|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 2 FYs
-B|2018|Science and Medical Systems, Reportable segment [member]|187569000000||2018-03-31
-B|2018|Electronic Device Systems, Reportable segment [member]|135452000000||2018-03-31
-B|2018|Industrial system, Reportable segment [member]|73453000000||2018-03-31
-B|2018|Advanced Industrial Products, Reportable segment [member]|289361000000||2018-03-31
+B|2018|Science and Medical Systems|187569000000||2018-03-31
+B|2018|Electronic Device Systems|135452000000||2018-03-31
+B|2018|Industrial system|73453000000||2018-03-31
+B|2018|Advanced Industrial Products|289361000000||2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|813000000||2018-03-31
 B|2018|Adjustments|1022000000||2018-03-31
-B|2019|Science and Medical Systems, Reportable segment [member]|204684000000||2019-03-31
-B|2019|Electronic Device Systems, Reportable segment [member]|147116000000||2019-03-31
-B|2019|Industrial system, Reportable segment [member]|80296000000||2019-03-31
-B|2019|Advanced Industrial Products, Reportable segment [member]|297891000000||2019-03-31
+B|2019|Science and Medical Systems|204684000000||2019-03-31
+B|2019|Electronic Device Systems|147116000000||2019-03-31
+B|2019|Industrial system|80296000000||2019-03-31
+B|2019|Advanced Industrial Products|297891000000||2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1009000000||2019-03-31
 B|2019|Adjustments|109000000||2019-03-31

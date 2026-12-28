@@ -1,23 +1,23 @@
-#|6505|東洋電機製造株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-05-31 · 9 FYs
-B|2018|Transportation, Reportable segments[member]|27949000000|2578000000|2018-05-31
-B|2018|Industry, Reportable segments[member]|11769000000|276000000|2018-05-31
-B|2018|Information equipment, Reportable segments[member]|2801000000|314000000|2018-05-31
+#|6505|東洋電機製造株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Transportation|27949000000|2578000000|2018-05-31
+B|2018|Industry|11769000000|276000000|2018-05-31
+B|2018|Information equipment|2801000000|314000000|2018-05-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6000000|41000000|2018-05-31
-B|2019|Transportation, Reportable segments[member]|27235000000|2427000000|2019-05-31
-B|2019|Industry, Reportable segments[member]|12339000000|650000000|2019-05-31
-B|2019|Information equipment, Reportable segments[member]|1583000000|290000000|2019-05-31
+B|2019|Transportation|27235000000|2427000000|2019-05-31
+B|2019|Industry|12339000000|650000000|2019-05-31
+B|2019|Information equipment|1583000000|290000000|2019-05-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13000000|34000000|2019-05-31
-B|2020|Transportation, Reportable segments[member]|24269000000|2474000000|2020-05-31
-B|2020|Industry, Reportable segments[member]|13023000000|1008000000|2020-05-31
-B|2020|Information equipment, Reportable segments[member]|1772000000|460000000|2020-05-31
+B|2020|Transportation|24269000000|2474000000|2020-05-31
+B|2020|Industry|13023000000|1008000000|2020-05-31
+B|2020|Information equipment|1772000000|460000000|2020-05-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5000000|5000000|2020-05-31
-B|2021|Transportation, Reportable segments[member]|21528000000|2211000000|2021-05-31
-B|2021|Industry, Reportable segments[member]|10541000000|718000000|2021-05-31
-B|2021|Information equipment, Reportable segments[member]|1067000000|267000000|2021-05-31
+B|2021|Transportation|21528000000|2211000000|2021-05-31
+B|2021|Industry|10541000000|718000000|2021-05-31
+B|2021|Information equipment|1067000000|267000000|2021-05-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5000000|-39000000|2021-05-31
-B|2022|Transportation, Reportable segments[member]|19456000000|2190000000|2022-05-31
-B|2022|Industry, Reportable segments[member]|9902000000|477000000|2022-05-31
-B|2022|Information equipment, Reportable segments[member]|790000000|142000000|2022-05-31
+B|2022|Transportation|19456000000|2190000000|2022-05-31
+B|2022|Industry|9902000000|477000000|2022-05-31
+B|2022|Information equipment|790000000|142000000|2022-05-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9000000|-19000000|2022-05-31
 B|2023|Transportation|19857000000|2259000000|2023-05-31
 B|2023|Industry|9905000000|479000000|2023-05-31

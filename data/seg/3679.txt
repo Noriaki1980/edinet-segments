@@ -1,19 +1,19 @@
-#|3679|株式会社じげん|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Lifemedia Platform, Reportable segment [member]|9814000000|3184000000|2018-03-31
+#|3679|株式会社じげん|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Lifemedia Platform|9814000000|3184000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|453000000|160000000|2018-03-31
-B|2019|Lifemedia Platform, Reportable segment [member]|12390000000|3962000000|2019-03-31
+B|2019|Lifemedia Platform|12390000000|3962000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|464000000|123000000|2019-03-31
-B|2020|Lifemedia Platform, Reportable segment [member]|12680000000|3697000000|2020-03-31
+B|2020|Lifemedia Platform|12680000000|3697000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|519000000|119000000|2020-03-31
-B|2021|Lifemedia Platform, Reportable segment [member]|12063000000|-1170000000|2021-03-31
+B|2021|Lifemedia Platform|12063000000|-1170000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|501000000|114000000|2021-03-31
-B|2022|Life Service Platform, Reportable segment [member]|14767000000|3285000000|2022-03-31
+B|2022|Life Service Platform|14767000000|3285000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|505000000|45000000|2022-03-31
-B|2023|Life Service Platform, Reportable segment [member]|18082000000|4125000000|2023-03-31
+B|2023|Life Service Platform|18082000000|4125000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|627000000|68000000|2023-03-31
-B|2024|Life Service Platform, Reportable segment [member]|22567000000|5323000000|2024-03-31
+B|2024|Life Service Platform|22567000000|5323000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|682000000|95000000|2024-03-31
-B|2025|Life Service Platform, Reportable segment [member]|24835000000|5602000000|2025-03-31
+B|2025|Life Service Platform|24835000000|5602000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|615000000|77000000|2025-03-31
 B|2026|Life Service Platform|28549000000|5764000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|672000000|142000000|2026-03-31

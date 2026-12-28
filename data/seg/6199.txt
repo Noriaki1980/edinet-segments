@@ -1,12 +1,12 @@
-#|6199|株式会社セラク|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-08-31 · 9 FYs
-B|2018|Information technology infrastructure, Reportable segment [member]|5067450000|543565000|2018-08-31
-B|2018|Web marketing communication, Reportable segment [member]|1848136000|216110000|2018-08-31
-B|2018|Smart solution, Reportable segment [member]|1762937000|229856000|2018-08-31
-B|2018|Greencloud [member]|67325000|-139057000|2018-08-31
+#|6199|株式会社セラク|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Information technology infrastructure|5067450000|543565000|2018-08-31
+B|2018|Web marketing communication|1848136000|216110000|2018-08-31
+B|2018|Smart solution|1762937000|229856000|2018-08-31
+B|2018|Greencloud|67325000|-139057000|2018-08-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|271268000|-32879000|2018-08-31
-B|2019|System, Reportable segment [member]|9933784000|790678000|2019-08-31
-B|2019|Digitaltransformation, Reportable segment [member]|1222217000|1046000|2019-08-31
-B|2019|Mechanical design engineering, Reportable segment [member]|243210000|-36878000|2019-08-31
+B|2019|System|9933784000|790678000|2019-08-31
+B|2019|Digitaltransformation|1222217000|1046000|2019-08-31
+B|2019|Mechanical design engineering|243210000|-36878000|2019-08-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11002000|-25873000|2019-08-31
 B|2020|Systemintegration|10914039000|1021026000|2020-08-31
 B|2020|Digitaltransformation|2421604000|160152000|2020-08-31

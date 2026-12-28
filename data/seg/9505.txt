@@ -1,4 +1,4 @@
-#|9505|北陸電力株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|9505|北陸電力株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Electricity|547943000000|6133000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|48339000000|8901000000|2018-03-31
 B|2019|Electricity|573524000000|5204000000|2019-03-31

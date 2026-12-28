@@ -1,4 +1,4 @@
-#|3187|株式会社ミラタップ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-09-30 · 4 FYs
+#|3187|株式会社ミラタップ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-09-30 · 4 FYs
 B|2022|housing equipment|12789909000|1498523000|2022-09-30
 B|2022|housing|467610000|-37513000|2022-09-30
 B|2023|housing equipment|14098741000|1680836000|2023-09-30

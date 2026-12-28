@@ -1,14 +1,14 @@
-#|4625|アトミクス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Paint sale business, Reportable segments[member]|10044128000|861177000|2018-03-31
-B|2018|Construction business, Reportable segments[member]|1134811000|70969000|2018-03-31
-B|2019|Paint sale business, Reportable segments[member]|9494783000|558184000|2019-03-31
-B|2019|Construction business, Reportable segments[member]|826292000|64721000|2019-03-31
-B|2020|Paint sale business, Reportable segments[member]|9721851000|711458000|2020-03-31
-B|2020|Construction business, Reportable segments[member]|796403000|64387000|2020-03-31
-B|2021|Paint sale business, Reportable segments[member]|10155132000|917013000|2021-03-31
-B|2021|Construction business, Reportable segments[member]|967477000|111318000|2021-03-31
-B|2022|Paint sale business, Reportable segments[member]|10372118000|781848000|2022-03-31
-B|2022|Construction business, Reportable segments[member]|689847000|20599000|2022-03-31
+#|4625|アトミクス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Paint sale business|10044128000|861177000|2018-03-31
+B|2018|Construction business|1134811000|70969000|2018-03-31
+B|2019|Paint sale business|9494783000|558184000|2019-03-31
+B|2019|Construction business|826292000|64721000|2019-03-31
+B|2020|Paint sale business|9721851000|711458000|2020-03-31
+B|2020|Construction business|796403000|64387000|2020-03-31
+B|2021|Paint sale business|10155132000|917013000|2021-03-31
+B|2021|Construction business|967477000|111318000|2021-03-31
+B|2022|Paint sale business|10372118000|781848000|2022-03-31
+B|2022|Construction business|689847000|20599000|2022-03-31
 B|2023|Paint sale business|10757794000|502850000|2023-03-31
 B|2023|Construction business|633986000|27405000|2023-03-31
 B|2024|Paint sale business|11263858000|661847000|2024-03-31

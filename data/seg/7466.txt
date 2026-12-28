@@ -1,4 +1,4 @@
-#|7466|ＳＰＫ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|7466|ＳＰＫ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Domestic sales Division|24033081000|1135883000|2018-03-31
 B|2018|International Trade Division|13659273000|261878000|2018-03-31
 B|2018|Machinery Equipment Division|4768767000|258338000|2018-03-31

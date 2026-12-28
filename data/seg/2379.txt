@@ -1,8 +1,8 @@
-#|2379|ディップ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
-B|2018|Media business, Reportable segments [member]|36098737000|13831777000|2018-02-28
-B|2018|Agent business, Reportable segments [member]|1959735000|516754000|2018-02-28
+#|2379|ディップ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2018|Media business|36098737000|13831777000|2018-02-28
+B|2018|Agent business|1959735000|516754000|2018-02-28
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3798000|-297809000|2018-02-28
-B|2019|Personnel service business, Reportable segment [member]|42161479000|16688464000|2019-02-28
+B|2019|Personnel service business|42161479000|16688464000|2019-02-28
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14986000|-319871000|2019-02-28
 B|2021|Personnel service business|31671534000|11844100000|2021-02-28
 B|2021|AI/RPA business|823233000|-541326000|2021-02-28
@@ -10,11 +10,11 @@ B|2022|Personnel service business|36686654000|9513057000|2022-02-28
 B|2022|DX business|2828635000|742255000|2022-02-28
 B|2023|Personnel service business|44577620000|14849089000|2023-02-28
 B|2023|DX business|4778070000|2132517000|2023-02-28
-B|2024|Personnel service business, Reportable segment [member]|47801120000|17175169000|2024-02-28
+B|2024|Personnel service business|47801120000|17175169000|2024-02-28
 B|2024|DX business|5981180000|2837810000|2024-02-28
 B|2024|Personnel service business|47801120000|17175169000|2024-02-29
 B|2024|DX business|5981180000|2837810000|2024-02-29
-B|2025|Personnel service business, Reportable segment [member]|49662857000|18379288000|2025-02-28
+B|2025|Personnel service business|49662857000|18379288000|2025-02-28
 B|2025|DX business|6723335000|3391258000|2025-02-28
-B|2026|Personnel service business, Reportable segment [member]|48239019000|15208655000|2026-02-28
+B|2026|Personnel service business|48239019000|15208655000|2026-02-28
 B|2026|DX business|6613740000|3710526000|2026-02-28

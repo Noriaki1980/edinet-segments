@@ -1,4 +1,4 @@
-#|1905|株式会社テノックス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|1905|株式会社テノックス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Construction business|19812396000|715781000|2018-03-31
 B|2018|Civil engineering and construction consulting business|620142000|31326000|2018-03-31
 B|2018|Other business|9456000|2145000|2018-03-31

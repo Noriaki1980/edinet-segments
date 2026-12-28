@@ -1,4 +1,4 @@
-#|8143|株式会社ラピーヌ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+#|8143|株式会社ラピーヌ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Wholesale business|5479558000|-1048275000|2020-02-28
 B|2020|Retail business|3162853000|-290814000|2020-02-28
 B|2020|Welfare work|12244000|-33908000|2020-02-28

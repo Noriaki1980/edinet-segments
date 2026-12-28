@@ -1,7 +1,7 @@
-#|9640|株式会社セゾンテクノロジー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|CardSystem, Reportable segment [member]|16432693000|3706638000|2018-03-31
-B|2018|Retail itsolution, Reportable segment [member]|4517165000|138571000|2018-03-31
-B|2018|HULFT, Reportable segments [member]|7326205000|1118946000|2018-03-31
+#|9640|株式会社セゾンテクノロジー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|CardSystem|16432693000|3706638000|2018-03-31
+B|2018|Retail itsolution|4517165000|138571000|2018-03-31
+B|2018|HULFT|7326205000|1118946000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2117335000|457543000|2018-03-31
 B|2019|HULFT|7645373000|1545214000|2019-03-31
 B|2019|Fintech Platform|11432133000|1760185000|2019-03-31

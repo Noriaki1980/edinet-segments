@@ -1,4 +1,4 @@
-#|7984|コクヨ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+#|7984|コクヨ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Stationery Segment|79639000000|7486000000|2017-12-31
 B|2017|Furniture Segment|128730000000|12007000000|2017-12-31
 B|2017|Online and Catalog Sales and Retail Segment|107252000000|4215000000|2017-12-31

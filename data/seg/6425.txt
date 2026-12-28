@@ -1,4 +1,4 @@
-#|6425|株式会社ユニバーサルエンターテインメント|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+#|6425|株式会社ユニバーサルエンターテインメント|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Pachislot and Pachinko Business|50346000000|9343000000|2017-12-31
 B|2017|Casino Resort Business|16051000000|-9024000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1918000000|331000000|2017-12-31

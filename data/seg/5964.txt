@@ -1,13 +1,13 @@
 #|5964|東洋刄物株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
-B|2017|Machine cutlery and machine and parts, Reportable segments [member]|4431000000|582000000|2017-03-31
-B|2017|Landscape architecture, Reportable segments[member]|544000000|32000000|2017-03-31
-B|2018|Machine cutlery and machine and parts, Reportable segments [member]|4865000000|670000000|2018-03-31
-B|2018|Landscape architecture, Reportable segments[member]|428000000|11000000|2018-03-31
-B|2019|Machine cutlery and machine and parts, Reportable segments [member]|5284000000|763000000|2019-03-31
-B|2019|Landscape architecture, Reportable segments[member]|405000000|22000000|2019-03-31
-B|2020|Machine cutlery and machine and parts, Reportable segments [member]|4446000000|448000000|2020-03-31
-B|2020|Landscape architecture, Reportable segments[member]|474000000|26000000|2020-03-31
-B|2021|Machine cutlery and machine and parts, Reportable segments [member]|4212000000|474000000|2021-03-31
-B|2021|Landscape architecture, Reportable segments[member]|386000000|18000000|2021-03-31
+B|2017|Machine cutlery and machine and parts|4431000000|582000000|2017-03-31
+B|2017|Landscape architecture|544000000|32000000|2017-03-31
+B|2018|Machine cutlery and machine and parts|4865000000|670000000|2018-03-31
+B|2018|Landscape architecture|428000000|11000000|2018-03-31
+B|2019|Machine cutlery and machine and parts|5284000000|763000000|2019-03-31
+B|2019|Landscape architecture|405000000|22000000|2019-03-31
+B|2020|Machine cutlery and machine and parts|4446000000|448000000|2020-03-31
+B|2020|Landscape architecture|474000000|26000000|2020-03-31
+B|2021|Machine cutlery and machine and parts|4212000000|474000000|2021-03-31
+B|2021|Landscape architecture|386000000|18000000|2021-03-31
 B|2022|Machine cutlery and machine and parts|4789000000|706000000|2022-03-31
-B|2022|Landscape architecture, Reportable segments[member]|395000000|29000000|2022-03-31
+B|2022|Landscape architecture|395000000|29000000|2022-03-31

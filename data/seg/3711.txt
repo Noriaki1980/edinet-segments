@@ -1,4 +1,4 @@
-#|3711|株式会社創通|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2019-08-31 · 3 FYs
+#|3711|株式会社創通|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-08-31 · 3 FYs
 B|2017|Media Business|13835330000|844090000|2017-08-31
 B|2017|Licensing Business|5212330000|2205727000|2017-08-31
 B|2017|Sports Business|517397000|39714000|2017-08-31

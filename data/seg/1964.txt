@@ -1,35 +1,35 @@
-#|1964|中外炉工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Energy, Reportable segments [member]|23035000000|925000000|2018-03-31
-B|2018|Information / communications, Reportable segments[member]|3403000000|11000000|2018-03-31
-B|2018|Environment, Reportable segments[member]|2467000000|-37000000|2018-03-31
+#|1964|中外炉工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Energy|23035000000|925000000|2018-03-31
+B|2018|Information / communications|3403000000|11000000|2018-03-31
+B|2018|Environment|2467000000|-37000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1923000000|262000000|2018-03-31
-B|2019|Energy, Reportable segments [member]|27116000000|879000000|2019-03-31
-B|2019|Information / communications, Reportable segments[member]|3496000000|-259000000|2019-03-31
-B|2019|Environment, Reportable segments[member]|3905000000|140000000|2019-03-31
+B|2019|Energy|27116000000|879000000|2019-03-31
+B|2019|Information / communications|3496000000|-259000000|2019-03-31
+B|2019|Environment|3905000000|140000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2570000000|197000000|2019-03-31
-B|2020|Energy, Reportable segments [member]|31404000000|1775000000|2020-03-31
-B|2020|Information / communications, Reportable segments[member]|2494000000|-379000000|2020-03-31
-B|2020|Environment, Reportable segments[member]|1905000000|10000000|2020-03-31
+B|2020|Energy|31404000000|1775000000|2020-03-31
+B|2020|Information / communications|2494000000|-379000000|2020-03-31
+B|2020|Environment|1905000000|10000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2285000000|250000000|2020-03-31
-B|2021|Energy, Reportable segments [member]|18530000000|414000000|2021-03-31
-B|2021|Information / communications, Reportable segments[member]|1081000000|-572000000|2021-03-31
-B|2021|Environment, Reportable segments[member]|2281000000|201000000|2021-03-31
+B|2021|Energy|18530000000|414000000|2021-03-31
+B|2021|Information / communications|1081000000|-572000000|2021-03-31
+B|2021|Environment|2281000000|201000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2825000000|319000000|2021-03-31
 B|2022|Energy|18116000000|631000000|2022-03-31
 B|2022|Information / communications|2533000000|-1000000|2022-03-31
-B|2022|Environment, Reportable segments[member]|1867000000|175000000|2022-03-31
+B|2022|Environment|1867000000|175000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3835000000|419000000|2022-03-31
 B|2022|Adjustments|-35000000|38000000|2022-03-31
-B|2023|Energy, Reportable segments [member]|22636000000|1028000000|2023-03-31
+B|2023|Energy|22636000000|1028000000|2023-03-31
 B|2023|Information / communications|264000000|-304000000|2023-03-31
 B|2023|Environment|2122000000|274000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2953000000|298000000|2023-03-31
-B|2024|Heat treatment business, Reportable segment [member]|13158000000|606000000|2024-03-31
-B|2024|Plant business, Reportable segment [member]|11094000000|725000000|2024-03-31
+B|2024|Heat treatment business|13158000000|606000000|2024-03-31
+B|2024|Plant business|11094000000|725000000|2024-03-31
 B|2024|Development business|1884000000|-108000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3145000000|186000000|2024-03-31
-B|2025|Heat treatment business, Reportable segment [member]|17995000000|1500000000|2025-03-31
-B|2025|Plant business, Reportable segment [member]|11274000000|963000000|2025-03-31
+B|2025|Heat treatment business|17995000000|1500000000|2025-03-31
+B|2025|Plant business|11274000000|963000000|2025-03-31
 B|2025|Development business|2375000000|-208000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4601000000|529000000|2025-03-31
 B|2026|Heat treatment business|18005000000|1411000000|2026-03-31

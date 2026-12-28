@@ -1,29 +1,29 @@
-#|5076|インフロニア・ホールディングス株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 5 FYs
-B|2022|Road paving, Reportable segment [member]|232767000000|2668000000|2022-03-31
-B|2022|Machinery, Reportable segment [member]|35322000000|1693000000|2022-03-31
-B|2022|Infrastructure management, Reportable segment [member]|18673000000|6095000000|2022-03-31
-B|2022|Building, Reportable segment [member]|216102000000|8497000000|2022-03-31
-B|2022|Civil engineering, Reportable segment [member]|142639000000|14661000000|2022-03-31
+#|5076|インフロニア・ホールディングス株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Road paving|232767000000|2668000000|2022-03-31
+B|2022|Machinery|35322000000|1693000000|2022-03-31
+B|2022|Infrastructure management|18673000000|6095000000|2022-03-31
+B|2022|Building|216102000000|8497000000|2022-03-31
+B|2022|Civil engineering|142639000000|14661000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37407000000|1890000000|2022-03-31
-B|2023|Road paving, Reportable segment [member]|243697000000|4039000000|2023-03-31
-B|2023|Machinery, Reportable segment [member]|37340000000|1329000000|2023-03-31
-B|2023|Infrastructure management, Reportable segment [member]|22506000000|7973000000|2023-03-31
-B|2023|Building, Reportable segment [member]|215465000000|8733000000|2023-03-31
-B|2023|Civil engineering, Reportable segment [member]|152032000000|16815000000|2023-03-31
+B|2023|Road paving|243697000000|4039000000|2023-03-31
+B|2023|Machinery|37340000000|1329000000|2023-03-31
+B|2023|Infrastructure management|22506000000|7973000000|2023-03-31
+B|2023|Building|215465000000|8733000000|2023-03-31
+B|2023|Civil engineering|152032000000|16815000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38598000000|1287000000|2023-03-31
 B|2024|Road paving|251782000000|15218000000|2024-03-31
 B|2024|Machinery|39770000000|2158000000|2024-03-31
-B|2024|Infrastructure management, Reportable segment [member]|18373000000|-1079000000|2024-03-31
+B|2024|Infrastructure management|18373000000|-1079000000|2024-03-31
 B|2024|Building|273698000000|4367000000|2024-03-31
 B|2024|Civil engineering|162425000000|29102000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|47214000000|2153000000|2024-03-31
 B|2025|Road paving|263101000000|19811000000|2025-03-31
 B|2025|Machinery|41018000000|2262000000|2025-03-31
-B|2025|Infrastructure management, Reportable segment [member]|30583000000|-2224000000|2025-03-31
+B|2025|Infrastructure management|30583000000|-2224000000|2025-03-31
 B|2025|Building|320692000000|13998000000|2025-03-31
 B|2025|Civil engineering|141982000000|15544000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50170000000|2456000000|2025-03-31
-B|2026|Road paving, Reportable segment [member]|282240000000|21381000000|2026-03-31
+B|2026|Road paving|282240000000|21381000000|2026-03-31
 B|2026|Machinery|39501000000|1927000000|2026-03-31
 B|2026|Infrastructure management|37417000000|-1748000000|2026-03-31
 B|2026|Building|497727000000|22160000000|2026-03-31

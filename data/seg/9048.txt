@@ -1,30 +1,30 @@
-#|9048|名古屋鉄道株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Traffic, Reportable segments [member]|164771000000|23942000000|2018-03-31
-B|2018|Transport, Reportable segments [member]|131767000000|5690000000|2018-03-31
-B|2018|Real estate, Reportable segments [member]|78359000000|10493000000|2018-03-31
-B|2018|Leisure and services, Reportable segments [member]|52751000000|1509000000|2018-03-31
-B|2018|Distribution, Reportable segments [member]|123385000000|1266000000|2018-03-31
+#|9048|名古屋鉄道株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Traffic|164771000000|23942000000|2018-03-31
+B|2018|Transport|131767000000|5690000000|2018-03-31
+B|2018|Real estate|78359000000|10493000000|2018-03-31
+B|2018|Leisure and services|52751000000|1509000000|2018-03-31
+B|2018|Distribution|123385000000|1266000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|53769000000|3668000000|2018-03-31
-B|2019|Traffic, Reportable segments [member]|165432000000|24379000000|2019-03-31
-B|2019|Transport, Reportable segments [member]|136424000000|5968000000|2019-03-31
-B|2019|Real estate, Reportable segments [member]|81491000000|11404000000|2019-03-31
-B|2019|Leisure and services, Reportable segments [member]|52001000000|1796000000|2019-03-31
-B|2019|Distribution, Reportable segments [member]|129303000000|1185000000|2019-03-31
-B|2019|Aviation and related services, Reportable segment [member]|27570000000|2803000000|2019-03-31
+B|2019|Traffic|165432000000|24379000000|2019-03-31
+B|2019|Transport|136424000000|5968000000|2019-03-31
+B|2019|Real estate|81491000000|11404000000|2019-03-31
+B|2019|Leisure and services|52001000000|1796000000|2019-03-31
+B|2019|Distribution|129303000000|1185000000|2019-03-31
+B|2019|Aviation and related services|27570000000|2803000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30345000000|1627000000|2019-03-31
-B|2020|Traffic, Reportable segments [member]|161214000000|21577000000|2020-03-31
-B|2020|Transport, Reportable segments [member]|137798000000|5342000000|2020-03-31
-B|2020|Real estate, Reportable segments [member]|90372000000|14309000000|2020-03-31
-B|2020|Leisure and services, Reportable segments [member]|48806000000|611000000|2020-03-31
-B|2020|Distribution, Reportable segments [member]|127608000000|330000000|2020-03-31
-B|2020|Aviation and related services, Reportable segment [member]|27251000000|2616000000|2020-03-31
+B|2020|Traffic|161214000000|21577000000|2020-03-31
+B|2020|Transport|137798000000|5342000000|2020-03-31
+B|2020|Real estate|90372000000|14309000000|2020-03-31
+B|2020|Leisure and services|48806000000|611000000|2020-03-31
+B|2020|Distribution|127608000000|330000000|2020-03-31
+B|2020|Aviation and related services|27251000000|2616000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|29866000000|2854000000|2020-03-31
-B|2021|Traffic, Reportable segments [member]|102917000000|-17866000000|2021-03-31
-B|2021|Transport, Reportable segments [member]|128451000000|2350000000|2021-03-31
-B|2021|Real estate, Reportable segments [member]|77048000000|10667000000|2021-03-31
-B|2021|Leisure and services, Reportable segments [member]|19654000000|-13008000000|2021-03-31
-B|2021|Distribution, Reportable segments [member]|102803000000|-2185000000|2021-03-31
-B|2021|Aviation and related services, Reportable segment [member]|22983000000|1959000000|2021-03-31
+B|2021|Traffic|102917000000|-17866000000|2021-03-31
+B|2021|Transport|128451000000|2350000000|2021-03-31
+B|2021|Real estate|77048000000|10667000000|2021-03-31
+B|2021|Leisure and services|19654000000|-13008000000|2021-03-31
+B|2021|Distribution|102803000000|-2185000000|2021-03-31
+B|2021|Aviation and related services|22983000000|1959000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27787000000|1752000000|2021-03-31
 B|2022|Traffic|113269000000|-4960000000|2022-03-31
 B|2022|Transport|134369000000|3086000000|2022-03-31
@@ -35,7 +35,7 @@ B|2022|Aviation and related services|23364000000|1453000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30751000000|1971000000|2022-03-31
 B|2023|Traffic|129569000000|4614000000|2023-03-31
 B|2023|Transport|136632000000|3398000000|2023-03-31
-B|2023|Real estate, Reportable segments [member]|86264000000|13830000000|2023-03-31
+B|2023|Real estate|86264000000|13830000000|2023-03-31
 B|2023|Leisure and services|80554000000|-375000000|2023-03-31
 B|2023|Distribution|63192000000|-2475000000|2023-03-31
 B|2023|Aviation and related services|25578000000|1346000000|2023-03-31
@@ -43,13 +43,13 @@ B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2024|Traffic|143862000000|12980000000|2024-03-31
 B|2024|Transport|137884000000|1792000000|2024-03-31
 B|2024|Real estate|96650000000|15967000000|2024-03-31
-B|2024|Leisure and services, Reportable segments [member]|98186000000|2671000000|2024-03-31
+B|2024|Leisure and services|98186000000|2671000000|2024-03-31
 B|2024|Distribution|63888000000|-2697000000|2024-03-31
 B|2024|Aviation and related services|26222000000|1087000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34426000000|3299000000|2024-03-31
 B|2025|Traffic|156942000000|19602000000|2025-03-31
 B|2025|Transport|179757000000|-3721000000|2025-03-31
-B|2025|Real estate, Reportable segments [member]|116408000000|18947000000|2025-03-31
+B|2025|Real estate|116408000000|18947000000|2025-03-31
 B|2025|Leisure and services|102057000000|2546000000|2025-03-31
 B|2025|Distribution|65529000000|-1292000000|2025-03-31
 B|2025|Aviation and related services|29729000000|2266000000|2025-03-31

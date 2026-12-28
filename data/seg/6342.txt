@@ -1,4 +1,4 @@
-#|6342|株式会社太平製作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6342|株式会社太平製作所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Plywood Machinery|4986472000|836535000|2018-03-31
 B|2018|Woodworking Machinery|1240440000|101189000|2018-03-31
 B|2018|House building materials|995780000|38217000|2018-03-31

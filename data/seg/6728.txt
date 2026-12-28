@@ -1,4 +1,4 @@
-#|6728|株式会社　アルバック|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+#|6728|株式会社　アルバック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Vacuum Equipment Business|216652000000|32411000000|2018-06-30
 B|2018|Vacuum Application Business|32619000000|2957000000|2018-06-30
 B|2019|Vacuum Equipment Business|187698000000|20819000000|2019-06-30

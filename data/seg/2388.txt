@@ -1,16 +1,16 @@
-#|2388|株式会社ウェッジホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2021-09-30 · 6 FYs
-B|2016|Digital finance, Reportable segments [member]|8767420000|3498524000|2016-09-30
-B|2016|Content, Reportable segments [member]|526375000|68788000|2016-09-30
+#|2388|株式会社ウェッジホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-09-30 · 6 FYs
+B|2016|Digital finance|8767420000|3498524000|2016-09-30
+B|2016|Content|526375000|68788000|2016-09-30
 B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|210000|-117846000|2016-09-30
-B|2017|Digital finance, Reportable segments [member]|9573508000|3650985000|2017-09-30
-B|2017|Content, Reportable segments [member]|473099000|-17101000|2017-09-30
+B|2017|Digital finance|9573508000|3650985000|2017-09-30
+B|2017|Content|473099000|-17101000|2017-09-30
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50000|-242514000|2017-09-30
-B|2018|Digital finance, Reportable segments [member]|9572739000|2205328000|2018-09-30
-B|2018|Content, Reportable segments [member]|422852000|-66176000|2018-09-30
-B|2019|Digital finance, Reportable segments [member]|8776214000|882131000|2019-09-30
-B|2019|Content, Reportable segments [member]|459354000|-46648000|2019-09-30
+B|2018|Digital finance|9572739000|2205328000|2018-09-30
+B|2018|Content|422852000|-66176000|2018-09-30
+B|2019|Digital finance|8776214000|882131000|2019-09-30
+B|2019|Content|459354000|-46648000|2019-09-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|83337000|-78989000|2019-09-30
-B|2020|Digital finance, Reportable segments [member]|7238129000|431967000|2020-09-30
-B|2020|Content, Reportable segments [member]|512413000|97037000|2020-09-30
-B|2021|Digital finance, Reportable segments [member]|5114305000|134120000|2021-09-30
-B|2021|Content, Reportable segments [member]|658294000|270981000|2021-09-30
+B|2020|Digital finance|7238129000|431967000|2020-09-30
+B|2020|Content|512413000|97037000|2020-09-30
+B|2021|Digital finance|5114305000|134120000|2021-09-30
+B|2021|Content|658294000|270981000|2021-09-30

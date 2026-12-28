@@ -1,5 +1,5 @@
-#|409A|オリオンビール株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 2 FYs
-B|2025|Liquor and soft drink business, Reportable segment [member]|22728000000|3201000000|2025-03-31
+#|409A|オリオンビール株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 2 FYs
+B|2025|Liquor and soft drink business|22728000000|3201000000|2025-03-31
 B|2025|Tourism and hotel business|6138000000|288000000|2025-03-31
-B|2026|Liquor and soft drink business, Reportable segment [member]|23921000000|3634000000|2026-03-31
+B|2026|Liquor and soft drink business|23921000000|3634000000|2026-03-31
 B|2026|Tourism and hotel business|5791000000|690000000|2026-03-31

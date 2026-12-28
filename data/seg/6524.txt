@@ -1,13 +1,13 @@
-#|6524|湖北工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 6 FYs
-B|2020|Lead terminals business, Reportable segment [member]|5536544000|219815000|2020-12-31
-B|2020|Optical communication parts and devices business, Reportable segment [member]|5640367000|2358066000|2020-12-31
-B|2021|Optical communication parts and devices business, Reportable segment [member]|7018024000|3556405000|2021-12-31
-B|2021|Lead terminals business, Reportable segment [member]|7601994000|569698000|2021-12-31
-B|2022|Optical communication parts and devices business, Reportable segment [member]|7289012000|3652067000|2022-12-31
-B|2022|Lead terminals business, Reportable segment [member]|8384213000|232553000|2022-12-31
+#|6524|湖北工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 6 FYs
+B|2020|Lead terminals business|5536544000|219815000|2020-12-31
+B|2020|Optical communication parts and devices business|5640367000|2358066000|2020-12-31
+B|2021|Optical communication parts and devices business|7018024000|3556405000|2021-12-31
+B|2021|Lead terminals business|7601994000|569698000|2021-12-31
+B|2022|Optical communication parts and devices business|7289012000|3652067000|2022-12-31
+B|2022|Lead terminals business|8384213000|232553000|2022-12-31
 B|2023|Lead terminals business|7400000000|44000000|2023-12-31
 B|2023|Optical communication parts and devices business|6071000000|2767000000|2023-12-31
-B|2024|Lead terminals business, Reportable segment [member]|8403000000|403000000|2024-12-31
+B|2024|Lead terminals business|8403000000|403000000|2024-12-31
 B|2024|Optical communication parts and devices business|7520000000|3536000000|2024-12-31
 B|2025|Lead terminals business|8802000000|766000000|2025-12-31
-B|2025|Optical communication parts and devices business, Reportable segment [member]|8651000000|3857000000|2025-12-31
+B|2025|Optical communication parts and devices business|8651000000|3857000000|2025-12-31

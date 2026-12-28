@@ -1,4 +1,4 @@
-#|2160|株式会社ジーエヌアイグループ|IFRS|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 8 FYs
+#|2160|株式会社ジーエヌアイグループ|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 8 FYs
 B|2018|Pharmaceutical|3214310000|14750000|2018-12-31
 B|2018|Medical device|1804633000|542328000|2018-12-31
 B|2019|Pharmaceutical|5644514000|421530000|2019-12-31

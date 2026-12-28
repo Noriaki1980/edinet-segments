@@ -1,41 +1,41 @@
-#|8923|トーセイ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2025-11-30 · 8 FYs
-B|2018|Revitalization business, Reportable segment [member]|34793585000|6770700000|2018-11-30
-B|2018|Real estate development business, Reportable segment [member]|13261604000|1487253000|2018-11-30
-B|2018|Real estate leasing business, Reportable segment [member]|5934901000|2453492000|2018-11-30
-B|2018|Fund and consulting business, Reportable segment [member]|2982251000|1616478000|2018-11-30
-B|2018|Real estate management, Reportable segment [member]|4015450000|453725000|2018-11-30
+#|8923|トーセイ株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-11-30 · 8 FYs
+B|2018|Revitalization business|34793585000|6770700000|2018-11-30
+B|2018|Real estate development business|13261604000|1487253000|2018-11-30
+B|2018|Real estate leasing business|5934901000|2453492000|2018-11-30
+B|2018|Fund and consulting business|2982251000|1616478000|2018-11-30
+B|2018|Real estate management|4015450000|453725000|2018-11-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|555525000|36194000|2018-11-30
-B|2019|Revitalization business, Reportable segment [member]|31012030000|7754590000|2019-11-30
-B|2019|Real estate development business, Reportable segment [member]|14346337000|1528591000|2019-11-30
-B|2019|Real estate leasing business, Reportable segment [member]|5944112000|2367533000|2019-11-30
-B|2019|Fund and consulting business, Reportable segment [member]|3752874000|2365114000|2019-11-30
-B|2019|Real estate management, Reportable segment [member]|4586096000|504043000|2019-11-30
+B|2019|Revitalization business|31012030000|7754590000|2019-11-30
+B|2019|Real estate development business|14346337000|1528591000|2019-11-30
+B|2019|Real estate leasing business|5944112000|2367533000|2019-11-30
+B|2019|Fund and consulting business|3752874000|2365114000|2019-11-30
+B|2019|Real estate management|4586096000|504043000|2019-11-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1086252000|99620000|2019-11-30
-B|2020|Revitalization business, Reportable segment [member]|31154223000|5596952000|2020-11-30
-B|2020|Real estate development business, Reportable segment [member]|16171200000|-3743396000|2020-11-30
-B|2020|Real estate leasing business, Reportable segment [member]|5810503000|2319539000|2020-11-30
-B|2020|Fund and consulting business, Reportable segment [member]|5676067000|4193437000|2020-11-30
-B|2020|Real estate management, Reportable segment [member]|4690599000|667650000|2020-11-30
-B|2020|Hotel, Reportable segment [member]|437186000|-673151000|2020-11-30
-B|2021|Revitalization business, Reportable segment [member]|33587081000|7203842000|2021-11-30
-B|2021|Real estate development business, Reportable segment [member]|11962680000|1060672000|2021-11-30
-B|2021|Real estate leasing business, Reportable segment [member]|5466444000|2700008000|2021-11-30
-B|2021|Fund and consulting business, Reportable segment [member]|4934862000|3137608000|2021-11-30
-B|2021|Real estate management, Reportable segment [member]|5219864000|672722000|2021-11-30
-B|2021|Hotel, Reportable segment [member]|555515000|-838825000|2021-11-30
-B|2022|Revitalization business, Reportable segment [member]|37477067000|6102196000|2022-11-30
-B|2022|Real estate development business, Reportable segment [member]|13792758000|2958398000|2022-11-30
-B|2022|Real estate leasing business, Reportable segment [member]|6083791000|3041742000|2022-11-30
-B|2022|Fund and consulting business, Reportable segment [member]|5444022000|3218183000|2022-11-30
-B|2022|Real estate management, Reportable segment [member]|6228354000|878838000|2022-11-30
-B|2022|Hotel, Reportable segment [member]|1927490000|-315817000|2022-11-30
-B|2023|Revitalization business, Reportable segment [member]|47535447000|8877495000|2023-11-30
-B|2023|Real estate development business, Reportable segment [member]|7246876000|1036225000|2023-11-30
-B|2023|Real estate leasing business, Reportable segment [member]|6656649000|3232111000|2023-11-30
-B|2023|Fund and consulting business, Reportable segment [member]|7377912000|4555887000|2023-11-30
-B|2023|Real estate management, Reportable segment [member]|6470608000|813945000|2023-11-30
-B|2023|Hotel, Reportable segment [member]|4158835000|990518000|2023-11-30
-B|2024|Revitalization business, Reportable segment [member]|37221768000|5963384000|2024-11-30
+B|2020|Revitalization business|31154223000|5596952000|2020-11-30
+B|2020|Real estate development business|16171200000|-3743396000|2020-11-30
+B|2020|Real estate leasing business|5810503000|2319539000|2020-11-30
+B|2020|Fund and consulting business|5676067000|4193437000|2020-11-30
+B|2020|Real estate management|4690599000|667650000|2020-11-30
+B|2020|Hotel|437186000|-673151000|2020-11-30
+B|2021|Revitalization business|33587081000|7203842000|2021-11-30
+B|2021|Real estate development business|11962680000|1060672000|2021-11-30
+B|2021|Real estate leasing business|5466444000|2700008000|2021-11-30
+B|2021|Fund and consulting business|4934862000|3137608000|2021-11-30
+B|2021|Real estate management|5219864000|672722000|2021-11-30
+B|2021|Hotel|555515000|-838825000|2021-11-30
+B|2022|Revitalization business|37477067000|6102196000|2022-11-30
+B|2022|Real estate development business|13792758000|2958398000|2022-11-30
+B|2022|Real estate leasing business|6083791000|3041742000|2022-11-30
+B|2022|Fund and consulting business|5444022000|3218183000|2022-11-30
+B|2022|Real estate management|6228354000|878838000|2022-11-30
+B|2022|Hotel|1927490000|-315817000|2022-11-30
+B|2023|Revitalization business|47535447000|8877495000|2023-11-30
+B|2023|Real estate development business|7246876000|1036225000|2023-11-30
+B|2023|Real estate leasing business|6656649000|3232111000|2023-11-30
+B|2023|Fund and consulting business|7377912000|4555887000|2023-11-30
+B|2023|Real estate management|6470608000|813945000|2023-11-30
+B|2023|Hotel|4158835000|990518000|2023-11-30
+B|2024|Revitalization business|37221768000|5963384000|2024-11-30
 B|2024|Real estate development business|16659822000|4962592000|2024-11-30
 B|2024|Real estate leasing business|8088698000|4083875000|2024-11-30
 B|2024|Fund and consulting business|6819917000|3824371000|2024-11-30

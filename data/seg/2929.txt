@@ -1,4 +1,4 @@
-#|2929|株式会社ファーマフーズ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-07-31 · 9 FYs
+#|2929|株式会社ファーマフーズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-07-31 · 9 FYs
 B|2018|Bio Functional Seeds|1608320000|492669000|2018-07-31
 B|2018|Bio Direct Value|6298329000|-113533000|2018-07-31
 B|2018|Bio Medical|36613000|-82707000|2018-07-31

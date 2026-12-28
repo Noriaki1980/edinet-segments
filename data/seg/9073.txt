@@ -1,29 +1,29 @@
-#|9073|京極運輸商事株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Petroleum and steel drum sales, Reportable segments[member]|3874901000|68750000|2018-03-31
-B|2018|Motor truck transportation, Reportable segments [member]|3383989000|311664000|2018-03-31
-B|2018|Port transportation and customs clearance, Reportable segments [member]|410373000|33118000|2018-03-31
-B|2018|Warehousing, Reportable segments [member]|419323000|46433000|2018-03-31
-B|2018|Tank washing and repairing, Reportable segments [member]|821079000|62077000|2018-03-31
-B|2019|Petroleum and steel drum sales, Reportable segments[member]|4151524000|73896000|2019-03-31
-B|2019|Motor truck transportation, Reportable segments [member]|3641358000|295682000|2019-03-31
-B|2019|Port transportation and customs clearance, Reportable segments [member]|398089000|60237000|2019-03-31
-B|2019|Warehousing, Reportable segments [member]|437004000|63479000|2019-03-31
-B|2019|Tank washing and repairing, Reportable segments [member]|787107000|48554000|2019-03-31
-B|2020|Petroleum and steel drum sales, Reportable segments[member]|3912001000|59473000|2020-03-31
-B|2020|Motor truck transportation, Reportable segments [member]|3623296000|312233000|2020-03-31
-B|2020|Port transportation and customs clearance, Reportable segments [member]|386867000|63645000|2020-03-31
-B|2020|Warehousing, Reportable segments [member]|439182000|59726000|2020-03-31
-B|2020|Tank washing and repairing, Reportable segments [member]|690687000|15183000|2020-03-31
-B|2021|Petroleum and steel drum sales, Reportable segments[member]|3566376000|61858000|2021-03-31
-B|2021|Motor truck transportation, Reportable segments [member]|3403155000|304907000|2021-03-31
-B|2021|Port transportation and customs clearance, Reportable segments [member]|379339000|50905000|2021-03-31
-B|2021|Warehousing, Reportable segments [member]|447522000|76183000|2021-03-31
-B|2021|Tank washing and repairing, Reportable segments [member]|902531000|81965000|2021-03-31
+#|9073|京極運輸商事株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Petroleum and steel drum sales|3874901000|68750000|2018-03-31
+B|2018|Motor truck transportation|3383989000|311664000|2018-03-31
+B|2018|Port transportation and customs clearance|410373000|33118000|2018-03-31
+B|2018|Warehousing|419323000|46433000|2018-03-31
+B|2018|Tank washing and repairing|821079000|62077000|2018-03-31
+B|2019|Petroleum and steel drum sales|4151524000|73896000|2019-03-31
+B|2019|Motor truck transportation|3641358000|295682000|2019-03-31
+B|2019|Port transportation and customs clearance|398089000|60237000|2019-03-31
+B|2019|Warehousing|437004000|63479000|2019-03-31
+B|2019|Tank washing and repairing|787107000|48554000|2019-03-31
+B|2020|Petroleum and steel drum sales|3912001000|59473000|2020-03-31
+B|2020|Motor truck transportation|3623296000|312233000|2020-03-31
+B|2020|Port transportation and customs clearance|386867000|63645000|2020-03-31
+B|2020|Warehousing|439182000|59726000|2020-03-31
+B|2020|Tank washing and repairing|690687000|15183000|2020-03-31
+B|2021|Petroleum and steel drum sales|3566376000|61858000|2021-03-31
+B|2021|Motor truck transportation|3403155000|304907000|2021-03-31
+B|2021|Port transportation and customs clearance|379339000|50905000|2021-03-31
+B|2021|Warehousing|447522000|76183000|2021-03-31
+B|2021|Tank washing and repairing|902531000|81965000|2021-03-31
 B|2022|Petroleum and steel drum sales|3663436000|63065000|2022-03-31
-B|2022|Motor truck transportation, Reportable segments [member]|3726804000|309473000|2022-03-31
+B|2022|Motor truck transportation|3726804000|309473000|2022-03-31
 B|2022|Port transportation and customs clearance|338245000|35669000|2022-03-31
 B|2022|Warehousing|478904000|85305000|2022-03-31
-B|2022|Tank washing and repairing, Reportable segments [member]|762378000|58612000|2022-03-31
+B|2022|Tank washing and repairing|762378000|58612000|2022-03-31
 B|2023|Petroleum and steel drum sales|3766455000|60838000|2023-03-31
 B|2023|Motor truck transportation|3634055000|252684000|2023-03-31
 B|2023|Port transportation and customs clearance|404991000|46090000|2023-03-31
@@ -42,5 +42,5 @@ B|2025|Tank washing business|512427000|4535000|2025-03-31
 B|2026|Domestic transportation business|3960373000|278944000|2026-03-31
 B|2026|International logistics business|631056000|132990000|2026-03-31
 B|2026|Steel drum and pail business|2461754000|89273000|2026-03-31
-B|2026|Energy business, Reportable segment [member]|959844000|2836000|2026-03-31
-B|2026|Tank washing business, Reportable segment [member]|689409000|108142000|2026-03-31
+B|2026|Energy business|959844000|2836000|2026-03-31
+B|2026|Tank washing business|689409000|108142000|2026-03-31

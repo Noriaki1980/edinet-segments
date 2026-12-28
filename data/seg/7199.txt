@@ -1,4 +1,4 @@
-#|7199|プレミアグループ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 6 FYs
+#|7199|プレミアグループ株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 6 FYs
 B|2021|Finance|12094000000||2021-03-31
 B|2021|Automobile Warranty|4059000000||2021-03-31
 B|2021|Auto mobility|1671000000||2021-03-31

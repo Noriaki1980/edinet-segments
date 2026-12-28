@@ -1,34 +1,34 @@
-#|7272|ヤマハ発動機株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Motorcycles, Reportable segments [member]|1045211000000|68834000000|2017-12-31
-B|2017|Marine products, Reportable segments [member]|323838000000|59483000000|2017-12-31
-B|2017|Power products, Reportable segments [member]|151622000000|-1453000000|2017-12-31
-B|2017|Industrial machinery and robots, Reportable segments [member]|67571000000|15603000000|2017-12-31
+#|7272|ヤマハ発動機株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Motorcycles|1045211000000|68834000000|2017-12-31
+B|2017|Marine products|323838000000|59483000000|2017-12-31
+B|2017|Power products|151622000000|-1453000000|2017-12-31
+B|2017|Industrial machinery and robots|67571000000|15603000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|81845000000|7314000000|2017-12-31
-B|2018|Motorcycles, Reportable segments [member]|1022174000000|54489000000|2018-12-31
-B|2018|Marine products, Reportable segments [member]|344658000000|63712000000|2018-12-31
-B|2018|Power products, Reportable segments [member]|153778000000|239000000|2018-12-31
-B|2018|Industrial machinery and robots, Reportable segments [member]|69891000000|16440000000|2018-12-31
+B|2018|Motorcycles|1022174000000|54489000000|2018-12-31
+B|2018|Marine products|344658000000|63712000000|2018-12-31
+B|2018|Power products|153778000000|239000000|2018-12-31
+B|2018|Industrial machinery and robots|69891000000|16440000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|82634000000|5905000000|2018-12-31
-B|2019|Landmobility, Reportable segment [member]|1100430000000|41804000000|2019-12-31
-B|2019|Marine products, Reportable segments [member]|345058000000|58405000000|2019-12-31
-B|2019|Robotics, Reportable segment [member]|75644000000|7698000000|2019-12-31
+B|2019|Landmobility|1100430000000|41804000000|2019-12-31
+B|2019|Marine products|345058000000|58405000000|2019-12-31
+B|2019|Robotics|75644000000|7698000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|102703000000|-586000000|2019-12-31
-B|2019|Financial services, Reportable segment [member]|40928000000|8041000000|2019-12-31
-B|2020|Landmobility, Reportable segment [member]|946476000000|18457000000|2020-12-31
-B|2020|Marine products, Reportable segments [member]|328344000000|50626000000|2020-12-31
-B|2020|Robotics, Reportable segment [member]|83005000000|3281000000|2020-12-31
+B|2019|Financial services|40928000000|8041000000|2019-12-31
+B|2020|Landmobility|946476000000|18457000000|2020-12-31
+B|2020|Marine products|328344000000|50626000000|2020-12-31
+B|2020|Robotics|83005000000|3281000000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|67412000000|1741000000|2020-12-31
-B|2020|Financial services, Reportable segment [member]|46058000000|7566000000|2020-12-31
-B|2021|Landmobility, Reportable segment [member]|1179736000000|68727000000|2021-12-31
-B|2021|Marine products, Reportable segments [member]|391130000000|76798000000|2021-12-31
-B|2021|Robotics, Reportable segment [member]|120280000000|17627000000|2021-12-31
+B|2020|Financial services|46058000000|7566000000|2020-12-31
+B|2021|Landmobility|1179736000000|68727000000|2021-12-31
+B|2021|Marine products|391130000000|76798000000|2021-12-31
+B|2021|Robotics|120280000000|17627000000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|72704000000|42000000|2021-12-31
-B|2021|Financial services, Reportable segment [member]|48643000000|19147000000|2021-12-31
-B|2022|Landmobility, Reportable segment [member]|1468244000000|87409000000|2022-12-31
-B|2022|Marine products, Reportable segments [member]|517040000000|109183000000|2022-12-31
-B|2022|Robotics, Reportable segment [member]|115869000000|11880000000|2022-12-31
+B|2021|Financial services|48643000000|19147000000|2021-12-31
+B|2022|Landmobility|1468244000000|87409000000|2022-12-31
+B|2022|Marine products|517040000000|109183000000|2022-12-31
+B|2022|Robotics|115869000000|11880000000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|85123000000|-1153000000|2022-12-31
-B|2022|Financial services, Reportable segment [member]|62178000000|17543000000|2022-12-31
+B|2022|Financial services|62178000000|17543000000|2022-12-31
 B|2023|Landmobility|1581848000000|124347000000|2023-12-31
 B|2023|Marine products|547520000000|113661000000|2023-12-31
 B|2023|Robotics|101355000000|872000000|2023-12-31
@@ -41,7 +41,7 @@ B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2024|Financial services|112172000000|22705000000|2024-12-31
 B|2025|Landmobility|1615138000000|108693000000|2025-12-31
 B|2025|Marine products|527630000000|53593000000|2025-12-31
-B|2025|Outdoor land vehicle, Reportable segment [member]|148526000000|-39757000000|2025-12-31
+B|2025|Outdoor land vehicle|148526000000|-39757000000|2025-12-31
 B|2025|Robotics|111478000000|-565000000|2025-12-31
 B|2025|Financial services|114033000000|21056000000|2025-12-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17395000000|-16647000000|2025-12-31

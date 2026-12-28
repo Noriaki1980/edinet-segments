@@ -1,35 +1,35 @@
-#|9984|ソフトバンクグループ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|SoftBank, Reportable segment [member]|3564842000000|684717000000|2018-03-31
-B|2018|Sprint, Reportable segment [member]|3403820000000|279283000000|2018-03-31
-B|2018|Yahoo Japan, Reportable segment [member]|851756000000|176286000000|2018-03-31
-B|2018|Arm, Reportable segment [member]|202338000000|-31380000000|2018-03-31
-B|2018|Brightstar, Reportable segment [member]|1047937000000|-44634000000|2018-03-31
+#|9984|ソフトバンクグループ株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|SoftBank|3564842000000|684717000000|2018-03-31
+B|2018|Sprint|3403820000000|279283000000|2018-03-31
+B|2018|Yahoo Japan|851756000000|176286000000|2018-03-31
+B|2018|Arm|202338000000|-31380000000|2018-03-31
+B|2018|Brightstar|1047937000000|-44634000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|88072000000|-21835000000|2018-03-31
-B|2019|Arm, Reportable segment [member]|202616000000|133966000000|2019-03-31
-B|2019|Sprint, Reportable segment [member]|3533834000000|280295000000|2019-03-31
-B|2019|Yahoo Japan, Reportable segment [member]|923539000000|134910000000|2019-03-31
+B|2019|Arm|202616000000|133966000000|2019-03-31
+B|2019|Sprint|3533834000000|280295000000|2019-03-31
+B|2019|Yahoo Japan|923539000000|134910000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|181666000000|-90053000000|2019-03-31
-B|2019|SoftBank, Reportable segment [member]|3703014000000|725140000000|2019-03-31
-B|2019|Brightstar, Reportable segment [member]|1057567000000|-23396000000|2019-03-31
-B|2020|Arm, Reportable segment|206277000000|-42819000000|2020-03-31
-B|2020|SoftBank, Reportable segment|4843657000000|923314000000|2020-03-31
-B|2020|Brightstar, Reportable segment|955415000000|-5328000000|2020-03-31
+B|2019|SoftBank|3703014000000|725140000000|2019-03-31
+B|2019|Brightstar|1057567000000|-23396000000|2019-03-31
+B|2020|Arm|206277000000|-42819000000|2020-03-31
+B|2020|SoftBank|4843657000000|923314000000|2020-03-31
+B|2020|Brightstar|955415000000|-5328000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|179744000000|-249549000000|2020-03-31
-B|2021|Arm, Reportable segment|208917000000||2021-03-31
-B|2021|SoftBank, Reportable segment|5190976000000||2021-03-31
+B|2021|Arm|208917000000||2021-03-31
+B|2021|SoftBank|5190976000000||2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|228274000000||2021-03-31
-B|2022|Arm, Reportable segment|299516000000||2022-03-31
-B|2022|SoftBank, Reportable segment|5677748000000||2022-03-31
+B|2022|Arm|299516000000||2022-03-31
+B|2022|SoftBank|5677748000000||2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|244270000000||2022-03-31
-B|2023|Arm, Reportable segment|381746000000||2023-03-31
-B|2023|SoftBank, Reportable segment|5953374000000||2023-03-31
+B|2023|Arm|381746000000||2023-03-31
+B|2023|SoftBank|5953374000000||2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|235319000000||2023-03-31
-B|2024|Arm, Reportable segment|464025000000||2024-03-31
-B|2024|SoftBank, Reportable segment|6081283000000||2024-03-31
+B|2024|Arm|464025000000||2024-03-31
+B|2024|SoftBank|6081283000000||2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|211192000000||2024-03-31
-B|2025|Arm, Reportable segment|590168000000||2025-03-31
-B|2025|SoftBank, Reportable segment|6541357000000||2025-03-31
+B|2025|Arm|590168000000||2025-03-31
+B|2025|SoftBank|6541357000000||2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|112227000000||2025-03-31
-B|2026|AI Computing, Reportable segment|640309000000||2026-03-31
-B|2026|SoftBank, Reportable segment|7033969000000||2026-03-31
+B|2026|AI Computing|640309000000||2026-03-31
+B|2026|SoftBank|7033969000000||2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|124372000000||2026-03-31

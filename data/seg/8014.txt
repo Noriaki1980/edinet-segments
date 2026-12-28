@@ -1,23 +1,23 @@
-#|8014|蝶理株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Textile, Reportable segments [member]|113349000000|3480000000|2018-03-31
-B|2018|Chemical, Reportable segments [member]|142269000000|3132000000|2018-03-31
-B|2018|Machinery, Reportable segments [member]|56009000000|169000000|2018-03-31
+#|8014|蝶理株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Textile|113349000000|3480000000|2018-03-31
+B|2018|Chemical|142269000000|3132000000|2018-03-31
+B|2018|Machinery|56009000000|169000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|77000000|34000000|2018-03-31
-B|2019|Textile, Reportable segments [member]|120240000000|3710000000|2019-03-31
-B|2019|Chemical, Reportable segments [member]|176525000000|3890000000|2019-03-31
-B|2019|Machinery, Reportable segments [member]|59696000000|323000000|2019-03-31
+B|2019|Textile|120240000000|3710000000|2019-03-31
+B|2019|Chemical|176525000000|3890000000|2019-03-31
+B|2019|Machinery|59696000000|323000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|74000000|32000000|2019-03-31
-B|2020|Textile, Reportable segments [member]|114520000000|4028000000|2020-03-31
-B|2020|Chemical, Reportable segments [member]|150634000000|3515000000|2020-03-31
-B|2020|Machinery, Reportable segments [member]|64133000000|417000000|2020-03-31
+B|2020|Textile|114520000000|4028000000|2020-03-31
+B|2020|Chemical|150634000000|3515000000|2020-03-31
+B|2020|Machinery|64133000000|417000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|72000000|15000000|2020-03-31
-B|2021|Textile, Reportable segments [member]|90094000000|3877000000|2021-03-31
-B|2021|Chemical, Reportable segments [member]|123325000000|-323000000|2021-03-31
-B|2021|Machinery, Reportable segments [member]|2747000000|704000000|2021-03-31
+B|2021|Textile|90094000000|3877000000|2021-03-31
+B|2021|Chemical|123325000000|-323000000|2021-03-31
+B|2021|Machinery|2747000000|704000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|65000000|18000000|2021-03-31
-B|2022|Textile, Reportable segments [member]|115539000000|2980000000|2022-03-31
-B|2022|Chemical, Reportable segments [member]|164155000000|7410000000|2022-03-31
-B|2022|Machinery, Reportable segments [member]|4323000000|-6000000|2022-03-31
+B|2022|Textile|115539000000|2980000000|2022-03-31
+B|2022|Chemical|164155000000|7410000000|2022-03-31
+B|2022|Machinery|4323000000|-6000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|77000000|45000000|2022-03-31
 B|2023|Textile|144846000000|5102000000|2023-03-31
 B|2023|Chemical|180013000000|8775000000|2023-03-31

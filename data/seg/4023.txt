@@ -1,34 +1,34 @@
-#|4023|株式会社クレハ|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Functional products, Reportable segment [member]|41640000000|1669000000|2018-03-31
-B|2018|Chemical products, Reportable segment [member]|26176000000|3421000000|2018-03-31
-B|2018|Plastic products, Reportable segment [member]|45397000000|6907000000|2018-03-31
-B|2018|Construction related, Reportable segment [member]|17354000000|1037000000|2018-03-31
-B|2018|Other related, Reportable segment [member]|16760000000|1812000000|2018-03-31
-B|2019|Functional products, Reportable segment [member]|45749000000|4607000000|2019-03-31
-B|2019|Chemical products, Reportable segment [member]|27309000000|3301000000|2019-03-31
-B|2019|Plastic products, Reportable segment [member]|45148000000|6738000000|2019-03-31
-B|2019|Construction related, Reportable segment [member]|12415000000|668000000|2019-03-31
-B|2019|Other related, Reportable segment [member]|17643000000|2087000000|2019-03-31
-B|2020|Functional products, Reportable segment [member]|41842000000|3711000000|2020-03-31
-B|2020|Chemical products, Reportable segment [member]|24331000000|2127000000|2020-03-31
-B|2020|Plastic products, Reportable segment [member]|43473000000|6306000000|2020-03-31
-B|2020|Construction related, Reportable segment [member]|14457000000|1147000000|2020-03-31
-B|2020|Other related, Reportable segment [member]|18293000000|2713000000|2020-03-31
-B|2021|Functional products, Reportable segment [member]|44465000000|3473000000|2021-03-31
-B|2021|Chemical products, Reportable segment [member]|23543000000|2228000000|2021-03-31
-B|2021|Plastic products, Reportable segment [member]|42352000000|7708000000|2021-03-31
-B|2021|Construction related, Reportable segment [member]|13919000000|1077000000|2021-03-31
-B|2021|Other related, Reportable segment [member]|20294000000|4363000000|2021-03-31
-B|2022|Functional products, Reportable segment [member]|66687000000|9953000000|2022-03-31
-B|2022|Chemical products, Reportable segment [member]|26157000000|1432000000|2022-03-31
-B|2022|Plastic products, Reportable segment [member]|44773000000|9862000000|2022-03-31
-B|2022|Construction related, Reportable segment [member]|12174000000|985000000|2022-03-31
-B|2022|Other related, Reportable segment [member]|18547000000|3069000000|2022-03-31
-B|2023|Functional products, Reportable segment [member]|82693000000|10147000000|2023-03-31
-B|2023|Chemical products, Reportable segment [member]|31784000000|1849000000|2023-03-31
-B|2023|Plastic products, Reportable segment [member]|46792000000|8607000000|2023-03-31
-B|2023|Construction related, Reportable segment [member]|11310000000|881000000|2023-03-31
-B|2023|Other related, Reportable segment [member]|18696000000|2821000000|2023-03-31
+#|4023|株式会社クレハ|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Functional products|41640000000|1669000000|2018-03-31
+B|2018|Chemical products|26176000000|3421000000|2018-03-31
+B|2018|Plastic products|45397000000|6907000000|2018-03-31
+B|2018|Construction related|17354000000|1037000000|2018-03-31
+B|2018|Other related|16760000000|1812000000|2018-03-31
+B|2019|Functional products|45749000000|4607000000|2019-03-31
+B|2019|Chemical products|27309000000|3301000000|2019-03-31
+B|2019|Plastic products|45148000000|6738000000|2019-03-31
+B|2019|Construction related|12415000000|668000000|2019-03-31
+B|2019|Other related|17643000000|2087000000|2019-03-31
+B|2020|Functional products|41842000000|3711000000|2020-03-31
+B|2020|Chemical products|24331000000|2127000000|2020-03-31
+B|2020|Plastic products|43473000000|6306000000|2020-03-31
+B|2020|Construction related|14457000000|1147000000|2020-03-31
+B|2020|Other related|18293000000|2713000000|2020-03-31
+B|2021|Functional products|44465000000|3473000000|2021-03-31
+B|2021|Chemical products|23543000000|2228000000|2021-03-31
+B|2021|Plastic products|42352000000|7708000000|2021-03-31
+B|2021|Construction related|13919000000|1077000000|2021-03-31
+B|2021|Other related|20294000000|4363000000|2021-03-31
+B|2022|Functional products|66687000000|9953000000|2022-03-31
+B|2022|Chemical products|26157000000|1432000000|2022-03-31
+B|2022|Plastic products|44773000000|9862000000|2022-03-31
+B|2022|Construction related|12174000000|985000000|2022-03-31
+B|2022|Other related|18547000000|3069000000|2022-03-31
+B|2023|Functional products|82693000000|10147000000|2023-03-31
+B|2023|Chemical products|31784000000|1849000000|2023-03-31
+B|2023|Plastic products|46792000000|8607000000|2023-03-31
+B|2023|Construction related|11310000000|881000000|2023-03-31
+B|2023|Other related|18696000000|2821000000|2023-03-31
 B|2024|Functional products|64510000000|4837000000|2024-03-31
 B|2024|Chemical products|33949000000|1655000000|2024-03-31
 B|2024|Plastic products|47328000000|8194000000|2024-03-31
@@ -36,7 +36,7 @@ B|2024|Construction related|13948000000|1480000000|2024-03-31
 B|2024|Other related|18237000000|2466000000|2024-03-31
 B|2025|Functional products|57372000000|-1991000000|2025-03-31
 B|2025|Chemical products|30677000000|592000000|2025-03-31
-B|2025|Plastic products, Reportable segment [member]|40528000000|7097000000|2025-03-31
+B|2025|Plastic products|40528000000|7097000000|2025-03-31
 B|2025|Construction related|14842000000|1393000000|2025-03-31
 B|2025|Other related|18593000000|2911000000|2025-03-31
 B|2026|Functional products|61279000000|2134000000|2026-03-31

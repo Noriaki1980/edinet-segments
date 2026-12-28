@@ -1,11 +1,11 @@
-#|3045|株式会社カワサキ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2020-08-31 · 5 FYs
-B|2016|Dresses and accessories, Reportable segments[member]|1355346000|-93581000|2016-08-31
-B|2016|Leasing and warehousing, Reportable segments[member]|625161000|227823000|2016-08-31
-B|2017|Dresses and accessories, Reportable segments[member]|1231497000|-160207000|2017-08-31
-B|2017|Leasing and warehousing, Reportable segments[member]|747968000|353747000|2017-08-31
-B|2018|Dresses and accessories, Reportable segments[member]|1147124000|-85619000|2018-08-31
-B|2018|Leasing and warehousing, Reportable segments[member]|833129000|293895000|2018-08-31
-B|2019|Dresses and accessories, Reportable segments[member]|892116000|-61808000|2019-08-31
-B|2019|Leasing and warehousing, Reportable segments[member]|1011799000|410178000|2019-08-31
-B|2020|Dresses and accessories, Reportable segments[member]|564128000|-68392000|2020-08-31
-B|2020|Leasing and warehousing, Reportable segments[member]|1010820000|364915000|2020-08-31
+#|3045|株式会社カワサキ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-08-31 · 5 FYs
+B|2016|Dresses and accessories|1355346000|-93581000|2016-08-31
+B|2016|Leasing and warehousing|625161000|227823000|2016-08-31
+B|2017|Dresses and accessories|1231497000|-160207000|2017-08-31
+B|2017|Leasing and warehousing|747968000|353747000|2017-08-31
+B|2018|Dresses and accessories|1147124000|-85619000|2018-08-31
+B|2018|Leasing and warehousing|833129000|293895000|2018-08-31
+B|2019|Dresses and accessories|892116000|-61808000|2019-08-31
+B|2019|Leasing and warehousing|1011799000|410178000|2019-08-31
+B|2020|Dresses and accessories|564128000|-68392000|2020-08-31
+B|2020|Leasing and warehousing|1010820000|364915000|2020-08-31

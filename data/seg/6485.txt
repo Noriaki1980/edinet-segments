@@ -1,4 +1,4 @@
-#|6485|前澤給装工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-03-31 · 9 FYs
+#|6485|前澤給装工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
 B|2017|water supply equipment buisiness|13927000000|4383000000|2017-03-31
 B|2017|residential plumbing products buisiness|5042000000|1130000000|2017-03-31
 B|2017|merchandise sales business|4415000000|482000000|2017-03-31

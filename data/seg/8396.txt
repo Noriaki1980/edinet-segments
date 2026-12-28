@@ -1,11 +1,11 @@
 #|8396|株式会社　十八銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2018-03-31 · 2 FYs
-B|2017|Banking, Reportable segments[member]|42879000000|6545000000|2017-03-31
-B|2017|Leasing, Reportable segments[member]|7489000000|299000000|2017-03-31
-B|2017|Guarantee, Reportable segments[member]|415000000|456000000|2017-03-31
+B|2017|Banking|42879000000|6545000000|2017-03-31
+B|2017|Leasing|7489000000|299000000|2017-03-31
+B|2017|Guarantee|415000000|456000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1040000000|280000000|2017-03-31
 B|2017|Adjustments|-135000000|119000000|2017-03-31
-B|2018|Banking, Reportable segments[member]|38538000000|6943000000|2018-03-31
-B|2018|Leasing, Reportable segments[member]|7634000000|231000000|2018-03-31
-B|2018|Guarantee, Reportable segments[member]|446000000|420000000|2018-03-31
+B|2018|Banking|38538000000|6943000000|2018-03-31
+B|2018|Leasing|7634000000|231000000|2018-03-31
+B|2018|Guarantee|446000000|420000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1121000000|259000000|2018-03-31
 B|2018|Adjustments|-75000000|17000000|2018-03-31

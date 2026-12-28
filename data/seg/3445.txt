@@ -1,22 +1,22 @@
-#|3445|株式会社ＲＳ　Ｔｅｃｈｎｏｌｏｇｉｅｓ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Wafer business, Reportable segments[member]|9513337000|3461358000|2017-12-31
-B|2017|Semiconductor equipments buy and sell, Reportable segments [member]|1380298000|129976000|2017-12-31
+#|3445|株式会社ＲＳ　Ｔｅｃｈｎｏｌｏｇｉｅｓ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Wafer business|9513337000|3461358000|2017-12-31
+B|2017|Semiconductor equipments buy and sell|1380298000|129976000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|94660000|67462000|2017-12-31
-B|2018|Wafer business, Reportable segments[member]|10965985000|4011957000|2018-12-31
-B|2018|Prime Silicon Wafer, Reportable segment [member]|11543040000|2048677000|2018-12-31
-B|2018|Semiconductor equipments buy and sell, Reportable segments [member]|2907989000|366377000|2018-12-31
+B|2018|Wafer business|10965985000|4011957000|2018-12-31
+B|2018|Prime Silicon Wafer|11543040000|2048677000|2018-12-31
+B|2018|Semiconductor equipments buy and sell|2907989000|366377000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|61786000|2894000|2018-12-31
-B|2019|Wafer business, Reportable segments[member]|10775624000|4081721000|2019-12-31
-B|2019|Prime Silicon Wafer, Reportable segment [member]|9627757000|1503597000|2019-12-31
-B|2019|Semiconductor equipments buy and sell, Reportable segments [member]|4035316000|171338000|2019-12-31
+B|2019|Wafer business|10775624000|4081721000|2019-12-31
+B|2019|Prime Silicon Wafer|9627757000|1503597000|2019-12-31
+B|2019|Semiconductor equipments buy and sell|4035316000|171338000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|62817000|5762000|2019-12-31
-B|2020|Wafer reclaim business, Reportable segment [member]|11449320000|4027380000|2020-12-31
-B|2020|Prime Silicon Wafer, Reportable segment [member]|7762816000|1041439000|2020-12-31
-B|2020|Semiconductor equipment and materials, Reportable segment [member]|6279570000|211188000|2020-12-31
+B|2020|Wafer reclaim business|11449320000|4027380000|2020-12-31
+B|2020|Prime Silicon Wafer|7762816000|1041439000|2020-12-31
+B|2020|Semiconductor equipment and materials|6279570000|211188000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70276000|57063000|2020-12-31
-B|2021|Wafer reclaim business, Reportable segment [member]|12716265000|4731574000|2021-12-31
-B|2021|Prime Silicon Wafer, Reportable segment [member]|13377096000|2539343000|2021-12-31
-B|2021|Semiconductor equipment and materials, Reportable segment [member]|8450255000|382597000|2021-12-31
+B|2021|Wafer reclaim business|12716265000|4731574000|2021-12-31
+B|2021|Prime Silicon Wafer|13377096000|2539343000|2021-12-31
+B|2021|Semiconductor equipment and materials|8450255000|382597000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|77237000|42211000|2021-12-31
 B|2022|Wafer reclaim business|17890576000|7312818000|2022-12-31
 B|2022|Prime Silicon Wafer|20656509000|5995696000|2022-12-31
@@ -27,10 +27,10 @@ B|2023|Prime Silicon Wafer|17258127000|3741552000|2023-12-31
 B|2023|Semiconductor equipment and materials|14057248000|882445000|2023-12-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|78623000|42079000|2023-12-31
 B|2024|Wafer reclaim business|23794437000|9059241000|2024-12-31
-B|2024|Prime Silicon Wafer, Reportable segment [member]|18984332000|4743718000|2024-12-31
+B|2024|Prime Silicon Wafer|18984332000|4743718000|2024-12-31
 B|2024|Semiconductor equipment and materials|16283623000|884000000|2024-12-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|138603000|6822000|2024-12-31
 B|2025|Wafer reclaim business|27528000000|10167000000|2025-12-31
-B|2025|Prime Silicon Wafer, Reportable segment [member]|18778000000|4159000000|2025-12-31
+B|2025|Prime Silicon Wafer|18778000000|4159000000|2025-12-31
 B|2025|Semiconductor equipment and materials|30244000000|1624000000|2025-12-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|155000000|-5000000|2025-12-31

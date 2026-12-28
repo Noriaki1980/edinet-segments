@@ -1,4 +1,4 @@
-#|8511|日本証券金融株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8511|日本証券金融株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Securities Finance Business|22487000000|3625000000|2018-03-31
 B|2018|Trust Banking Business|2971000000|421000000|2018-03-31
 B|2018|Real Estate Leasing Business|873000000|648000000|2018-03-31

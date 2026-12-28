@@ -1,14 +1,14 @@
-#|6277|ホソカワミクロン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
-B|2018|Powder related, Reportable segments[member]|42961000000|5993000000|2018-09-30
-B|2018|Plastic film related, Reportable segments[member]|13890000000|1727000000|2018-09-30
-B|2019|Powder related, Reportable segments[member]|41060000000|5267000000|2019-09-30
-B|2019|Plastic film related, Reportable segments[member]|14320000000|1830000000|2019-09-30
-B|2020|Powder related, Reportable segments[member]|40393000000|4528000000|2020-09-30
-B|2020|Plastic film related, Reportable segments[member]|13104000000|1598000000|2020-09-30
-B|2021|Powder related, Reportable segments[member]|45643000000|5992000000|2021-09-30
-B|2021|Plastic film related, Reportable segments[member]|15111000000|1665000000|2021-09-30
-B|2022|Powder related, Reportable segments[member]|49461000000|4986000000|2022-09-30
-B|2022|Plastic film related, Reportable segments[member]|17455000000|1917000000|2022-09-30
+#|6277|ホソカワミクロン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Powder related|42961000000|5993000000|2018-09-30
+B|2018|Plastic film related|13890000000|1727000000|2018-09-30
+B|2019|Powder related|41060000000|5267000000|2019-09-30
+B|2019|Plastic film related|14320000000|1830000000|2019-09-30
+B|2020|Powder related|40393000000|4528000000|2020-09-30
+B|2020|Plastic film related|13104000000|1598000000|2020-09-30
+B|2021|Powder related|45643000000|5992000000|2021-09-30
+B|2021|Plastic film related|15111000000|1665000000|2021-09-30
+B|2022|Powder related|49461000000|4986000000|2022-09-30
+B|2022|Plastic film related|17455000000|1917000000|2022-09-30
 B|2023|Powder related|61696000000|8097000000|2023-09-30
 B|2023|Plastic film related|17835000000|1427000000|2023-09-30
 B|2024|Powder related|65004000000|7463000000|2024-09-30

@@ -1,37 +1,37 @@
-#|8025|株式会社ツカモトコーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Japanese style, Reportable segments[member]|4138459000|38457000|2018-03-31
-B|2018|European style, Reportable segments[member]|7763093000|70062000|2018-03-31
-B|2018|Home furnishing, Reportable segments[member]|4450202000|-244314000|2018-03-31
-B|2018|Health and life, Reportable segments[member]|2941979000|29279000|2018-03-31
-B|2018|Leasing of building, Reportable segments[member]|819841000|576866000|2018-03-31
-B|2019|Japanese style, Reportable segments[member]|3327833000|108187000|2019-03-31
-B|2019|European style, Reportable segments[member]|7989113000|215260000|2019-03-31
-B|2019|Home furnishing, Reportable segments[member]|4066789000|-33704000|2019-03-31
-B|2019|Health and life, Reportable segments[member]|3128204000|78119000|2019-03-31
-B|2019|Leasing of building, Reportable segments[member]|814384000|521767000|2019-03-31
-B|2020|Japanese style, Reportable segments[member]|2797869000|-160357000|2020-03-31
-B|2020|European style, Reportable segments[member]|7029867000|94790000|2020-03-31
-B|2020|Home furnishing, Reportable segments[member]|3817587000|32003000|2020-03-31
-B|2020|Health and life, Reportable segments[member]|3247367000|-87838000|2020-03-31
-B|2020|Leasing of building, Reportable segments[member]|904661000|545766000|2020-03-31
-B|2021|Japanese style, Reportable segments[member]|1866453000|-277080000|2021-03-31
-B|2021|European style, Reportable segments[member]|7625924000|63849000|2021-03-31
-B|2021|Home furnishing, Reportable segments[member]|3480713000|-48382000|2021-03-31
-B|2021|Health and life, Reportable segments[member]|3938335000|49756000|2021-03-31
-B|2021|Leasing of building, Reportable segments[member]|938521000|612899000|2021-03-31
+#|8025|株式会社ツカモトコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japanese style|4138459000|38457000|2018-03-31
+B|2018|European style|7763093000|70062000|2018-03-31
+B|2018|Home furnishing|4450202000|-244314000|2018-03-31
+B|2018|Health and life|2941979000|29279000|2018-03-31
+B|2018|Leasing of building|819841000|576866000|2018-03-31
+B|2019|Japanese style|3327833000|108187000|2019-03-31
+B|2019|European style|7989113000|215260000|2019-03-31
+B|2019|Home furnishing|4066789000|-33704000|2019-03-31
+B|2019|Health and life|3128204000|78119000|2019-03-31
+B|2019|Leasing of building|814384000|521767000|2019-03-31
+B|2020|Japanese style|2797869000|-160357000|2020-03-31
+B|2020|European style|7029867000|94790000|2020-03-31
+B|2020|Home furnishing|3817587000|32003000|2020-03-31
+B|2020|Health and life|3247367000|-87838000|2020-03-31
+B|2020|Leasing of building|904661000|545766000|2020-03-31
+B|2021|Japanese style|1866453000|-277080000|2021-03-31
+B|2021|European style|7625924000|63849000|2021-03-31
+B|2021|Home furnishing|3480713000|-48382000|2021-03-31
+B|2021|Health and life|3938335000|49756000|2021-03-31
+B|2021|Leasing of building|938521000|612899000|2021-03-31
 B|2022|Japanese style|1283645000|-192781000|2022-03-31
-B|2022|European style, Reportable segments[member]|5689205000|63862000|2022-03-31
+B|2022|European style|5689205000|63862000|2022-03-31
 B|2022|Home furnishing|3972139000|36573000|2022-03-31
 B|2022|Health and life|3825119000|5169000|2022-03-31
 B|2022|Leasing of building|888818000|564390000|2022-03-31
-B|2023|Japanese style, Reportable segments[member]|1197147000|-112185000|2023-03-31
+B|2023|Japanese style|1197147000|-112185000|2023-03-31
 B|2023|European style|5147543000|-172362000|2023-03-31
 B|2023|Home furnishing|2281929000|303473000|2023-03-31
 B|2023|Health and life|3215852000|-254350000|2023-03-31
 B|2023|Leasing of building|957110000|557315000|2023-03-31
 B|2023|Notes - Segment information, etc.|12799584000|321889000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|80180000|-91749000|2023-03-31
-B|2024|Japanese style, Reportable segments[member]|979658000|-100471000|2024-03-31
+B|2024|Japanese style|979658000|-100471000|2024-03-31
 B|2024|European style|4433903000|-125837000|2024-03-31
 B|2024|Home furnishing|785010000|23273000|2024-03-31
 B|2024|Health and life|2397117000|-339677000|2024-03-31
@@ -45,7 +45,7 @@ B|2025|Health and life|2422593000|-473727000|2025-03-31
 B|2025|Leasing of building|1001721000|585401000|2025-03-31
 B|2025|Notes - Segment information, etc.|9676404000|-84767000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4818000|-45650000|2025-03-31
-B|2026|Japanese style, Reportable segments[member]|970052000|-87705000|2026-03-31
+B|2026|Japanese style|970052000|-87705000|2026-03-31
 B|2026|European style|5139685000|194645000|2026-03-31
 B|2026|Home furnishing|407209000|-224601000|2026-03-31
 B|2026|Health and life|2593402000|-317546000|2026-03-31

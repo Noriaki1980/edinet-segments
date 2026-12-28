@@ -1,4 +1,4 @@
-#|6730|株式会社アクセル|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 7 FYs
+#|6730|株式会社アクセル|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 7 FYs
 B|2020|LSI Business for Embedded Systems(Including for Japanese Entertainment machines)|9068000000|1615000000|2020-03-31
 B|2020|Middleware(AI, Block Chain and other)and LSI Business for New Business segment|196000000|-641000000|2020-03-31
 B|2021|LSI Business for Embedded Systems(Including for Japanese Entertainment machines)|8692000000|1622000000|2021-03-31

@@ -1,10 +1,10 @@
-#|3370|株式会社フジタコーポレーション|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 3 FYs
-B|2024|Restaurant and Retail Section, Reportable segments|4029348000|147379000|2024-03-31
-B|2024|Manufacture and Wholesale Section, Reportable segments|394653000|7247000|2024-03-31
+#|3370|株式会社フジタコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 3 FYs
+B|2024|Restaurant and Retail Section|4029348000|147379000|2024-03-31
+B|2024|Manufacture and Wholesale Section|394653000|7247000|2024-03-31
 B|2024|Agriculture and Livestock Section|164795000|-44694000|2024-03-31
-B|2025|Restaurant and Retail Section, Reportable segments|4311715000|155100000|2025-03-31
-B|2025|Manufacture and Wholesale Section, Reportable segments|366858000|6408000|2025-03-31
+B|2025|Restaurant and Retail Section|4311715000|155100000|2025-03-31
+B|2025|Manufacture and Wholesale Section|366858000|6408000|2025-03-31
 B|2025|Agriculture and Livestock Section|213951000|-32467000|2025-03-31
-B|2026|Restaurant and Retail Section, Reportable segments|4529304000|176594000|2026-03-31
-B|2026|Manufacture and Wholesale Section, Reportable segments|332276000|12271000|2026-03-31
+B|2026|Restaurant and Retail Section|4529304000|176594000|2026-03-31
+B|2026|Manufacture and Wholesale Section|332276000|12271000|2026-03-31
 B|2026|Agriculture and Livestock Section|206928000|-13073000|2026-03-31

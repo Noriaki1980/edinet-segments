@@ -1,13 +1,13 @@
-#|7780|株式会社メニコン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Contact Lens related business, Reportable segments [member]|75257000000|8245000000|2018-03-31
+#|7780|株式会社メニコン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Contact Lens related business|75257000000|8245000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1415000000|-325000000|2018-03-31
-B|2019|Contact Lens related business, Reportable segments [member]|79416000000|9593000000|2019-03-31
+B|2019|Contact Lens related business|79416000000|9593000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1482000000|-343000000|2019-03-31
-B|2020|Contact Lens related business, Reportable segments [member]|82904000000|11606000000|2020-03-31
+B|2020|Contact Lens related business|82904000000|11606000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1614000000|-494000000|2020-03-31
-B|2021|Contact Lens related business, Reportable segments [member]|84529000000|12609000000|2021-03-31
+B|2021|Contact Lens related business|84529000000|12609000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1680000000|-524000000|2021-03-31
-B|2022|Vision Care Business, Reportable segment [member]|93639000000|15342000000|2022-03-31
+B|2022|Vision Care Business|93639000000|15342000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6533000000|-760000000|2022-03-31
 B|2023|Vision Care Business|101652000000|17493000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8541000000|-775000000|2023-03-31

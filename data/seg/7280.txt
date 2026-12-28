@@ -1,15 +1,15 @@
-#|7280|株式会社ミツバ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Transportation equipment related, Reportable segments [member]|371159000000|18006000000|2018-03-31
-B|2018|Information service, Reportable segments [member]|11828000000|704000000|2018-03-31
+#|7280|株式会社ミツバ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Transportation equipment related|371159000000|18006000000|2018-03-31
+B|2018|Information service|11828000000|704000000|2018-03-31
 B|2018|Other|4198000000|339000000|2018-03-31
-B|2019|Transportation equipment related, Reportable segments [member]|316370000000|9814000000|2019-03-31
-B|2019|Information service, Reportable segments [member]|13157000000|768000000|2019-03-31
+B|2019|Transportation equipment related|316370000000|9814000000|2019-03-31
+B|2019|Information service|13157000000|768000000|2019-03-31
 B|2019|Other|3750000000|394000000|2019-03-31
-B|2020|Transportation equipment related, Reportable segments [member]|286822000000|6912000000|2020-03-31
-B|2020|Information service, Reportable segments [member]|13423000000|1349000000|2020-03-31
+B|2020|Transportation equipment related|286822000000|6912000000|2020-03-31
+B|2020|Information service|13423000000|1349000000|2020-03-31
 B|2020|Other|3978000000|264000000|2020-03-31
-B|2021|Transportation equipment related, Reportable segments [member]|249496000000|6815000000|2021-03-31
-B|2021|Information service, Reportable segments [member]|14580000000|1432000000|2021-03-31
+B|2021|Transportation equipment related|249496000000|6815000000|2021-03-31
+B|2021|Information service|14580000000|1432000000|2021-03-31
 B|2021|Other|5125000000|290000000|2021-03-31
 B|2022|Transportation equipment related|267411000000|5405000000|2022-03-31
 B|2022|Information service|13453000000|1426000000|2022-03-31

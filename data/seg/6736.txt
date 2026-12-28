@@ -1,30 +1,30 @@
-#|6736|サン電子株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Mobile data solution, Reportable segments[member]|15383481000|25380000|2018-03-31
-B|2018|Entertainment related business, Reportable segments [member]|8941494000|725384000|2018-03-31
-B|2018|New IT related business, Reportable segment [member]|1504895000|-875715000|2018-03-31
+#|6736|サン電子株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Mobile data solution|15383481000|25380000|2018-03-31
+B|2018|Entertainment related business|8941494000|725384000|2018-03-31
+B|2018|New IT related business|1504895000|-875715000|2018-03-31
 B|2018|Other|467714000|-51710000|2018-03-31
-B|2019|Mobile data solution, Reportable segments[member]|18402530000|1794478000|2019-03-31
-B|2019|Entertainment related business, Reportable segments [member]|5281679000|17843000|2019-03-31
-B|2019|New IT related business, Reportable segment [member]|1182626000|-827447000|2019-03-31
+B|2019|Mobile data solution|18402530000|1794478000|2019-03-31
+B|2019|Entertainment related business|5281679000|17843000|2019-03-31
+B|2019|New IT related business|1182626000|-827447000|2019-03-31
 B|2019|Other|376412000|-242699000|2019-03-31
-B|2020|Mobile data solution, Reportable segments[member]|19018661000|-1058600000|2020-03-31
-B|2020|Entertainment related business, Reportable segments [member]|5389328000|255561000|2020-03-31
-B|2020|New IT related business, Reportable segment [member]|1523187000|-343235000|2020-03-31
+B|2020|Mobile data solution|19018661000|-1058600000|2020-03-31
+B|2020|Entertainment related business|5389328000|255561000|2020-03-31
+B|2020|New IT related business|1523187000|-343235000|2020-03-31
 B|2020|Other|288855000|-101113000|2020-03-31
-B|2021|Mobile data solution, Reportable segments[member]|20413309000|913448000|2021-03-31
-B|2021|Entertainment related business, Reportable segments [member]|4321259000|507340000|2021-03-31
-B|2021|New IT related business, Reportable segment [member]|1746247000|98991000|2021-03-31
+B|2021|Mobile data solution|20413309000|913448000|2021-03-31
+B|2021|Entertainment related business|4321259000|507340000|2021-03-31
+B|2021|New IT related business|1746247000|98991000|2021-03-31
 B|2021|Other|181999000|35585000|2021-03-31
-B|2022|Mobile data solution, Reportable segments[member]|29323238000|1547187000|2022-03-31
+B|2022|Mobile data solution|29323238000|1547187000|2022-03-31
 B|2022|Entertainment related business|5642817000|916350000|2022-03-31
 B|2022|New IT related business|2239379000|183867000|2022-03-31
 B|2023|Mobile data solution|29152434000|-1525340000|2023-03-31
 B|2023|Entertainment related business|6231803000|706600000|2023-03-31
 B|2023|New IT related business|2064855000|138641000|2023-03-31
 B|2024|Entertainment related business|6029195000|802159000|2024-03-31
-B|2024|New IT related business, Reportable segment [member]|3022357000|230934000|2024-03-31
+B|2024|New IT related business|3022357000|230934000|2024-03-31
 B|2024|Global Data Intelligence Division|994033000|131566000|2024-03-31
-B|2025|Entertainment related business, Reportable segments [member]|5840615000|657548000|2025-03-31
+B|2025|Entertainment related business|5840615000|657548000|2025-03-31
 B|2025|New IT related business|3801151000|255832000|2025-03-31
 B|2025|Global Data Intelligence Division|1195422000|164732000|2025-03-31
 B|2026|Global Data Intelligence Division|1293372000|140732000|2026-03-31

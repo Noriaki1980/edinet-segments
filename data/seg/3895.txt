@@ -1,17 +1,17 @@
-#|3895|ハビックス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-03-31 · 9 FYs
-B|2017|Non-woven fabric related, Reportable segments [member]|7660298000|1310985000|2017-03-31
-B|2017|Paper related, Reportable segments [member]|4895318000|954267000|2017-03-31
-B|2018|Non-woven fabric related, Reportable segments [member]|7580093000|1369029000|2018-03-31
-B|2018|Paper related, Reportable segments [member]|5287765000|653580000|2018-03-31
-B|2019|Non-woven fabric related, Reportable segments [member]|7336038000|1181784000|2019-03-31
-B|2019|Paper related, Reportable segments [member]|5487132000|305924000|2019-03-31
-B|2020|Non-woven fabric related, Reportable segments [member]|7456241000|1246261000|2020-03-31
-B|2020|Paper related, Reportable segments [member]|5413578000|665633000|2020-03-31
-B|2021|Non-woven fabric related, Reportable segments [member]|5699772000|1042468000|2021-03-31
-B|2021|Paper related, Reportable segments [member]|4947425000|594888000|2021-03-31
+#|3895|ハビックス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Non-woven fabric related|7660298000|1310985000|2017-03-31
+B|2017|Paper related|4895318000|954267000|2017-03-31
+B|2018|Non-woven fabric related|7580093000|1369029000|2018-03-31
+B|2018|Paper related|5287765000|653580000|2018-03-31
+B|2019|Non-woven fabric related|7336038000|1181784000|2019-03-31
+B|2019|Paper related|5487132000|305924000|2019-03-31
+B|2020|Non-woven fabric related|7456241000|1246261000|2020-03-31
+B|2020|Paper related|5413578000|665633000|2020-03-31
+B|2021|Non-woven fabric related|5699772000|1042468000|2021-03-31
+B|2021|Paper related|4947425000|594888000|2021-03-31
 B|2022|Non-woven fabric related|5935686000|894756000|2022-03-31
 B|2022|Paper related|4961916000|-131871000|2022-03-31
-B|2023|Non-woven fabric related, Reportable segments [member]|6701739000|589866000|2023-03-31
+B|2023|Non-woven fabric related|6701739000|589866000|2023-03-31
 B|2023|Paper related|5382399000|70727000|2023-03-31
 B|2024|Non-woven fabric related|7513969000|1018500000|2024-03-31
 B|2024|Paper related|5690727000|626403000|2024-03-31

@@ -1,18 +1,18 @@
-#|3931|株式会社バリューゴルフ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-01-31 · 9 FYs
+#|3931|株式会社バリューゴルフ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 9 FYs
 B|2018|Golf Business|2912782000|415713000|2018-01-31
 B|2018|Advertisement Production Business|121707000|17552000|2018-01-31
 B|2018|Medical Business|75910000|4590000|2018-01-31
 B|2019|Golf Business|2879337000|417478000|2019-01-31
 B|2019|Travel business|1596407000|35507000|2019-01-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|110035000|1414000|2019-01-31
-B|2020|Golf Business, Reportable segments [member]|3166609000|423512000|2020-01-31
-B|2020|Travel business, Reportable segments [member]|2508660000|-40375000|2020-01-31
+B|2020|Golf Business|3166609000|423512000|2020-01-31
+B|2020|Travel business|2508660000|-40375000|2020-01-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|87924000|10373000|2020-01-31
-B|2021|Golf Business, Reportable segments [member]|3589096000|492914000|2021-01-31
-B|2021|Travel business, Reportable segments [member]|843446000|-83985000|2021-01-31
+B|2021|Golf Business|3589096000|492914000|2021-01-31
+B|2021|Travel business|843446000|-83985000|2021-01-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37575000|2806000|2021-01-31
-B|2022|Golf Business, Reportable segments [member]|3814399000|571087000|2022-01-31
-B|2022|Travel business, Reportable segments [member]|838685000|-740000|2022-01-31
+B|2022|Golf Business|3814399000|571087000|2022-01-31
+B|2022|Travel business|838685000|-740000|2022-01-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32030000|5376000|2022-01-31
 B|2023|Golf Business|4080751000|584014000|2023-01-31
 B|2023|Travel business|328194000|15401000|2023-01-31

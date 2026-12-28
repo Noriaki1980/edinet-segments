@@ -1,18 +1,18 @@
-#|3140|ＢＲＵＮＯ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 8 FYs
-B|2018|Manufacture and wholesale of living related lifestyle products, Reportable segments[member]|5461000000|1290000000|2018-06-30
-B|2018|Retail of living related lifestyle products, Reportable segments[member]|3539000000|120000000|2018-06-30
-B|2018|Design Business, Reportable segment [member]|11000000|10000000|2018-06-30
-B|2019|Manufacture and wholesale of living related lifestyle products, Reportable segments[member]|9799000000|1389000000|2019-06-30
-B|2019|Retail of living related lifestyle products, Reportable segments[member]|5346000000|243000000|2019-06-30
-B|2019|Design Business, Reportable segment [member]|9000000|9000000|2019-06-30
-B|2020|Manufacture and wholesale of living related lifestyle products, Reportable segments[member]|9531000000|1548000000|2020-06-30
-B|2020|Retail of living related lifestyle products, Reportable segments[member]|5703000000|294000000|2020-06-30
-B|2020|Design Business, Reportable segment [member]|33000000|33000000|2020-06-30
-B|2021|Manufacture and wholesale of living related lifestyle products, Reportable segments[member]|9830000000|1763000000|2021-06-30
-B|2021|Retail of living related lifestyle products, Reportable segments[member]|6915000000|752000000|2021-06-30
-B|2021|Design Business, Reportable segment [member]|41000000|41000000|2021-06-30
+#|3140|ＢＲＵＮＯ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 8 FYs
+B|2018|Manufacture and wholesale of living related lifestyle products|5461000000|1290000000|2018-06-30
+B|2018|Retail of living related lifestyle products|3539000000|120000000|2018-06-30
+B|2018|Design Business|11000000|10000000|2018-06-30
+B|2019|Manufacture and wholesale of living related lifestyle products|9799000000|1389000000|2019-06-30
+B|2019|Retail of living related lifestyle products|5346000000|243000000|2019-06-30
+B|2019|Design Business|9000000|9000000|2019-06-30
+B|2020|Manufacture and wholesale of living related lifestyle products|9531000000|1548000000|2020-06-30
+B|2020|Retail of living related lifestyle products|5703000000|294000000|2020-06-30
+B|2020|Design Business|33000000|33000000|2020-06-30
+B|2021|Manufacture and wholesale of living related lifestyle products|9830000000|1763000000|2021-06-30
+B|2021|Retail of living related lifestyle products|6915000000|752000000|2021-06-30
+B|2021|Design Business|41000000|41000000|2021-06-30
 B|2022|Manufacture and wholesale of living related lifestyle products|10129000000|1286000000|2022-06-30
-B|2022|Retail of living related lifestyle products, Reportable segments[member]|7043000000|1210000000|2022-06-30
+B|2022|Retail of living related lifestyle products|7043000000|1210000000|2022-06-30
 B|2022|Design Business|129000000|129000000|2022-06-30
 B|2024|Manufacture and wholesale of living related lifestyle products|6459000000|580000000|2024-06-30
 B|2024|Retail of living related lifestyle products|6454000000|847000000|2024-06-30

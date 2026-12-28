@@ -1,4 +1,4 @@
-#|3807|株式会社フィスコ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2022-12-31 · 7 FYs
+#|3807|株式会社フィスコ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-12-31 · 7 FYs
 B|2016|Information Service|1499076000|361636000|2016-12-31
 B|2016|Consulting Business|35590000|-50551000|2016-12-31
 B|2016|Online Travel Agency|1623696000|3275000|2016-12-31

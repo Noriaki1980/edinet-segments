@@ -1,4 +1,4 @@
-#|8285|三谷産業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8285|三谷産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Chemicals|29504000000|1296000000|2018-03-31
 B|2018|Air Conditioning Systems|9863000000|821000000|2018-03-31
 B|2018|Information Systems|5805000000|751000000|2018-03-31

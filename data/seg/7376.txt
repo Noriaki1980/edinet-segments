@@ -1,4 +1,4 @@
-#|7376|ＢＣＣ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 1 FYs
+#|7376|ＢＣＣ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 1 FYs
 B|2026|IT sales outsourcing business|1672073000|169784000|2026-09-30
 B|2026|Health care business|191336000|-14370000|2026-09-30
 B|2026|Other|22031000|-71024000|2026-09-30

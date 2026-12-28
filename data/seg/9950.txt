@@ -1,4 +1,4 @@
-#|9950|株式会社ハチバン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-20 · 9 FYs
+#|9950|株式会社ハチバン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-20 · 9 FYs
 B|2018|Restaurant Business|6468576000|717697000|2018-03-20
 B|2018|Wholesale Business|667380000|30274000|2018-03-20
 B|2018|Overseas Business|514600000|189720000|2018-03-20

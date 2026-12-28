@@ -1,4 +1,4 @@
-#|3286|トラストホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+#|3286|トラストホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Parking|6890405000|320426000|2018-06-30
 B|2018|Properties Development and Sales|6195847000|772028000|2018-06-30
 B|2018|water|518035000|-27008000|2018-06-30

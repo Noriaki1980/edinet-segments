@@ -1,46 +1,46 @@
-#|1332|株式会社ニッスイ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Marine products, Reportable segments[member]|286991000000|10289000000|2018-03-31
-B|2018|Grocery, Reportable segments[member]|327704000000|10735000000|2018-03-31
-B|2018|Fine, Reportable segments[member]|25866000000|2086000000|2018-03-31
-B|2018|Logistics, Reportable segments[member]|16361000000|1931000000|2018-03-31
+#|1332|株式会社ニッスイ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Marine products|286991000000|10289000000|2018-03-31
+B|2018|Grocery|327704000000|10735000000|2018-03-31
+B|2018|Fine|25866000000|2086000000|2018-03-31
+B|2018|Logistics|16361000000|1931000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26084000000|1263000000|2018-03-31
-B|2019|Marine products, Reportable segments[member]|289991000000|10292000000|2019-03-31
-B|2019|Grocery, Reportable segments[member]|342328000000|11906000000|2019-03-31
-B|2019|Fine, Reportable segments[member]|26513000000|2612000000|2019-03-31
-B|2019|Logistics, Reportable segments[member]|16663000000|1990000000|2019-03-31
+B|2019|Marine products|289991000000|10292000000|2019-03-31
+B|2019|Grocery|342328000000|11906000000|2019-03-31
+B|2019|Fine|26513000000|2612000000|2019-03-31
+B|2019|Logistics|16663000000|1990000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36614000000|1156000000|2019-03-31
-B|2020|Marine products, Reportable segments[member]|289589000000|11850000000|2020-03-31
-B|2020|Grocery, Reportable segments[member]|337245000000|12761000000|2020-03-31
-B|2020|Fine, Reportable segments[member]|27023000000|2599000000|2020-03-31
-B|2020|Logistics, Reportable segments[member]|16596000000|1986000000|2020-03-31
+B|2020|Marine products|289589000000|11850000000|2020-03-31
+B|2020|Grocery|337245000000|12761000000|2020-03-31
+B|2020|Fine|27023000000|2599000000|2020-03-31
+B|2020|Logistics|16596000000|1986000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19561000000|413000000|2020-03-31
-B|2021|Marine products, Reportable segments[member]|262108000000|5984000000|2021-03-31
-B|2021|Grocery, Reportable segments[member]|330037000000|14005000000|2021-03-31
-B|2021|Fine, Reportable segments[member]|26421000000|2397000000|2021-03-31
-B|2021|Logistics, Reportable segments[member]|16671000000|2202000000|2021-03-31
+B|2021|Marine products|262108000000|5984000000|2021-03-31
+B|2021|Grocery|330037000000|14005000000|2021-03-31
+B|2021|Fine|26421000000|2397000000|2021-03-31
+B|2021|Logistics|16671000000|2202000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21251000000|734000000|2021-03-31
-B|2022|Marine products, Reportable segments[member]|287768000000|12721000000|2022-03-31
-B|2022|Grocery, Reportable segments[member]|328602000000|15400000000|2022-03-31
-B|2022|Fine, Reportable segments[member]|34074000000|4052000000|2022-03-31
-B|2022|Logistics, Reportable segments[member]|15778000000|2041000000|2022-03-31
+B|2022|Marine products|287768000000|12721000000|2022-03-31
+B|2022|Grocery|328602000000|15400000000|2022-03-31
+B|2022|Fine|34074000000|4052000000|2022-03-31
+B|2022|Logistics|15778000000|2041000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27458000000|1005000000|2022-03-31
-B|2023|Marine products, Reportable segments[member]|328335000000|18579000000|2023-03-31
-B|2023|Grocery, Reportable segments[member]|382048000000|11426000000|2023-03-31
-B|2023|Fine, Reportable segments[member]|25116000000|1725000000|2023-03-31
-B|2023|Logistics, Reportable segments[member]|15488000000|1594000000|2023-03-31
+B|2023|Marine products|328335000000|18579000000|2023-03-31
+B|2023|Grocery|382048000000|11426000000|2023-03-31
+B|2023|Fine|25116000000|1725000000|2023-03-31
+B|2023|Logistics|15488000000|1594000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17192000000|759000000|2023-03-31
-B|2024|Marine products, Reportable segments[member]|336892000000|10697000000|2024-03-31
-B|2024|Grocery, Reportable segments[member]|443297000000|27291000000|2024-03-31
-B|2024|Fine, Reportable segments[member]|15696000000|-171000000|2024-03-31
-B|2024|Logistics, Reportable segments[member]|15213000000|1536000000|2024-03-31
+B|2024|Marine products|336892000000|10697000000|2024-03-31
+B|2024|Grocery|443297000000|27291000000|2024-03-31
+B|2024|Fine|15696000000|-171000000|2024-03-31
+B|2024|Logistics|15213000000|1536000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20275000000|782000000|2024-03-31
 B|2025|Marine products|364057000000|8418000000|2025-03-31
 B|2025|Grocery|471058000000|28711000000|2025-03-31
 B|2025|Fine|15844000000|891000000|2025-03-31
-B|2025|Logistics, Reportable segments[member]|16536000000|2838000000|2025-03-31
+B|2025|Logistics|16536000000|2838000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18628000000|925000000|2025-03-31
 B|2026|Marine products|380151000000|17770000000|2026-03-31
 B|2026|Grocery|500985000000|29632000000|2026-03-31
 B|2026|Fine|16982000000|839000000|2026-03-31
-B|2026|Logistics, Reportable segments[member]|16615000000|2410000000|2026-03-31
+B|2026|Logistics|16615000000|2410000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16531000000|499000000|2026-03-31

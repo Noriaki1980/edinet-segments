@@ -1,15 +1,15 @@
-#|4480|株式会社メドレー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 7 FYs
-B|2019|Medical platform business, Reportable segment [member]|536814000|-515748000|2019-12-31
-B|2019|Recruitment platform business, Reportable segment [member]|4111533000|1768472000|2019-12-31
-B|2019|New development services, Reportable segment [member]|116964000|-88715000|2019-12-31
-B|2020|Medical platform business, Reportable segment [member]|1072005000|-461415000|2020-12-31
-B|2020|Recruitment platform business, Reportable segment [member]|5650569000|2371070000|2020-12-31
-B|2020|New development services, Reportable segment [member]|108216000|-80682000|2020-12-31
+#|4480|株式会社メドレー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Medical platform business|536814000|-515748000|2019-12-31
+B|2019|Recruitment platform business|4111533000|1768472000|2019-12-31
+B|2019|New development services|116964000|-88715000|2019-12-31
+B|2020|Medical platform business|1072005000|-461415000|2020-12-31
+B|2020|Recruitment platform business|5650569000|2371070000|2020-12-31
+B|2020|New development services|108216000|-80682000|2020-12-31
 B|2021|Medical platform business|2676746000|-457258000|2021-12-31
-B|2021|Recruitment platform business, Reportable segment [member]|7878537000|3188694000|2021-12-31
-B|2021|New development services, Reportable segment [member]|308284000|-41447000|2021-12-31
+B|2021|Recruitment platform business|7878537000|3188694000|2021-12-31
+B|2021|New development services|308284000|-41447000|2021-12-31
 B|2022|Medical platform business|3729000000|-535000000|2022-12-31
-B|2022|Recruitment platform business, Reportable segment [member]|10129000000|4275000000|2022-12-31
+B|2022|Recruitment platform business|10129000000|4275000000|2022-12-31
 B|2022|New development services|326000000|-75000000|2022-12-31
 B|2023|Medical platform business|5458000000|-383000000|2023-12-31
 B|2023|Recruitment platform business|14653000000|6302000000|2023-12-31

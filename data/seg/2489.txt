@@ -1,4 +1,4 @@
-#|2489|株式会社アドウェイズ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+#|2489|株式会社アドウェイズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
 B|2019|Domestic Advertising Business|36977629000|2613138000|2019-03-31
 B|2019|Apps and Media Business|582451000|-21497000|2019-03-31
 B|2019|Overseas Advertising Business|4084146000|-130084000|2019-03-31

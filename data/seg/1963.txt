@@ -1,4 +1,4 @@
-#|1963|日揮ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|1963|日揮ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Engineering|670086000000|11541000000|2018-03-31
 B|2018|Fine,Ceramics|42140000000|7199000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10759000000|2606000000|2018-03-31
@@ -8,11 +8,11 @@ B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2020|Engineering|426764000000|12071000000|2020-03-31
 B|2020|Functional Material Manufacturing|46653000000|6743000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7392000000|1541000000|2020-03-31
-B|2021|Engineering, Reportable segment [member]|388585000000|16825000000|2021-03-31
-B|2021|Functional Materials Manufacturing, Reportable segment [member]|40726000000|5816000000|2021-03-31
+B|2021|Engineering|388585000000|16825000000|2021-03-31
+B|2021|Functional Materials Manufacturing|40726000000|5816000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4658000000|188000000|2021-03-31
-B|2022|Engineering, Reportable segment [member]|377995000000|13221000000|2022-03-31
-B|2022|Functional Materials Manufacturing, Reportable segment [member]|44250000000|7296000000|2022-03-31
+B|2022|Engineering|377995000000|13221000000|2022-03-31
+B|2022|Functional Materials Manufacturing|44250000000|7296000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6155000000|1006000000|2022-03-31
 B|2023|Engineering|551607000000|33429000000|2023-03-31
 B|2023|Functional Materials Manufacturing|47773000000|7169000000|2023-03-31

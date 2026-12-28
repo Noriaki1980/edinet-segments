@@ -1,18 +1,18 @@
-#|6317|株式会社北川鉄工所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Synthetic material, Reportable segments [member]|26699000000|1805000000|2018-03-31
-B|2018|Machine tool accessories, Reportable segments [member]|12445000000|2917000000|2018-03-31
-B|2018|Industrial machinery, Reportable segments [member]|16906000000|2508000000|2018-03-31
-B|2019|Kitagawa Material Technology Company, Reportable segment [member]|29202000000|1590000000|2019-03-31
-B|2019|Kitagawa Sun Tech Company, Reportable segment [member]|18308000000|2165000000|2019-03-31
-B|2019|Kitagawa Global hand Company, Reportable segment [member]|12812000000|2627000000|2019-03-31
+#|6317|株式会社北川鉄工所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Synthetic material|26699000000|1805000000|2018-03-31
+B|2018|Machine tool accessories|12445000000|2917000000|2018-03-31
+B|2018|Industrial machinery|16906000000|2508000000|2018-03-31
+B|2019|Kitagawa Material Technology Company|29202000000|1590000000|2019-03-31
+B|2019|Kitagawa Sun Tech Company|18308000000|2165000000|2019-03-31
+B|2019|Kitagawa Global hand Company|12812000000|2627000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16000000|-85000000|2019-03-31
-B|2020|Kitagawa Material Technology Company, Reportable segment [member]|27531000000|297000000|2020-03-31
-B|2020|Kitagawa Sun Tech Company, Reportable segment [member]|21160000000|2597000000|2020-03-31
-B|2020|Kitagawa Global hand Company, Reportable segment [member]|8886000000|915000000|2020-03-31
+B|2020|Kitagawa Material Technology Company|27531000000|297000000|2020-03-31
+B|2020|Kitagawa Sun Tech Company|21160000000|2597000000|2020-03-31
+B|2020|Kitagawa Global hand Company|8886000000|915000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|710000000|-95000000|2020-03-31
-B|2021|Kitagawa Material Technology Company, Reportable segment [member]|23190000000|-664000000|2021-03-31
-B|2021|Kitagawa Sun Tech Company, Reportable segment [member]|17699000000|1825000000|2021-03-31
-B|2021|Kitagawa Global hand Company, Reportable segment [member]|7464000000|473000000|2021-03-31
+B|2021|Kitagawa Material Technology Company|23190000000|-664000000|2021-03-31
+B|2021|Kitagawa Sun Tech Company|17699000000|1825000000|2021-03-31
+B|2021|Kitagawa Global hand Company|7464000000|473000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|398000000|-372000000|2021-03-31
 B|2022|Kitagawa Material Technology Company|27026000000|-224000000|2022-03-31
 B|2022|Kitagawa Sun Tech Company|21336000000|2381000000|2022-03-31
@@ -20,16 +20,16 @@ B|2022|Kitagawa Global hand Company|9807000000|1051000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|505000000|-203000000|2022-03-31
 B|2023|Kitagawa Material Technology Company|25936000000|-1873000000|2023-03-31
 B|2023|Kitagawa Sun Tech Company|23258000000|1539000000|2023-03-31
-B|2023|Kitagawa Global hand Company, Reportable segment [member]|9811000000|1160000000|2023-03-31
+B|2023|Kitagawa Global hand Company|9811000000|1160000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|694000000|-108000000|2023-03-31
 B|2024|Kitagawa Global hand Company|9233000000|761000000|2024-03-31
 B|2024|Kitagawa Sun Tech Company|19738000000|1141000000|2024-03-31
-B|2024|Kitagawa Material Technology Company, Reportable segment [member]|29804000000|102000000|2024-03-31
+B|2024|Kitagawa Material Technology Company|29804000000|102000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2791000000|378000000|2024-03-31
 B|2025|Semiconductor equipment|2512000000|586000000|2025-03-31
 B|2025|Kitagawa Global hand Company|9031000000|427000000|2025-03-31
 B|2025|Kitagawa Sun Tech Company|20004000000|1668000000|2025-03-31
-B|2025|Kitagawa Material Technology Company, Reportable segment [member]|24725000000|-128000000|2025-03-31
+B|2025|Kitagawa Material Technology Company|24725000000|-128000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1005000000|0|2025-03-31
 B|2026|Kitagawa Global hand Company|9870000000|221000000|2026-03-31
 B|2026|Kitagawa Sun Tech Company|22003000000|2806000000|2026-03-31

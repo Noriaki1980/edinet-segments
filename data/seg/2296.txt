@@ -1,28 +1,28 @@
-#|2296|伊藤ハム米久ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Processed food, Reportable segment [member]|287502000000|10764000000|2018-03-31
-B|2018|Meat, Reportable segment [member]|540107000000|11432000000|2018-03-31
+#|2296|伊藤ハム米久ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Processed food|287502000000|10764000000|2018-03-31
+B|2018|Meat|540107000000|11432000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4255000000|632000000|2018-03-31
-B|2019|Processed food, Reportable segment [member]|291939000000|7914000000|2019-03-31
-B|2019|Meat, Reportable segment [member]|554576000000|7364000000|2019-03-31
+B|2019|Processed food|291939000000|7914000000|2019-03-31
+B|2019|Meat|554576000000|7364000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4206000000|124000000|2019-03-31
-B|2020|Processed food, Reportable segment [member]|300209000000|6730000000|2020-03-31
-B|2020|Meat, Reportable segment [member]|548184000000|11284000000|2020-03-31
+B|2020|Processed food|300209000000|6730000000|2020-03-31
+B|2020|Meat|548184000000|11284000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4055000000|245000000|2020-03-31
-B|2021|Processed food, Reportable segment [member]|307041000000|12397000000|2021-03-31
-B|2021|Meat, Reportable segment [member]|531581000000|13443000000|2021-03-31
+B|2021|Processed food|307041000000|12397000000|2021-03-31
+B|2021|Meat|531581000000|13443000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4052000000|-88000000|2021-03-31
-B|2022|Processed food, Reportable segment [member]|302309000000|11086000000|2022-03-31
+B|2022|Processed food|302309000000|11086000000|2022-03-31
 B|2022|Meat|547843000000|14860000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4221000000|175000000|2022-03-31
 B|2023|Processed food|371165000000|5954000000|2023-03-31
 B|2023|Meat|547145000000|21465000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4371000000|-645000000|2023-03-31
-B|2024|Processed food, Reportable segment [member]|391336000000|9051000000|2024-03-31
+B|2024|Processed food|391336000000|9051000000|2024-03-31
 B|2024|Meat|564227000000|18131000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15000000|-168000000|2024-03-31
 B|2025|Processed food|400872000000|9775000000|2025-03-31
 B|2025|Meat|587883000000|12215000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15000000|65000000|2025-03-31
-B|2026|Processed food, Reportable segment [member]|398553000000|9410000000|2026-03-31
+B|2026|Processed food|398553000000|9410000000|2026-03-31
 B|2026|Meat|672814000000|22624000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14000000|70000000|2026-03-31

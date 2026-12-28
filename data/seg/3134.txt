@@ -1,21 +1,21 @@
-#|3134|Ｈａｍｅｅ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-04-30 · 9 FYs
-B|2018|Commerce, Reportable segments [member]|8120350000|1780811000|2018-04-30
-B|2018|Platform, Reportable segments [member]|1238113000|399067000|2018-04-30
+#|3134|Ｈａｍｅｅ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-04-30 · 9 FYs
+B|2018|Commerce|8120350000|1780811000|2018-04-30
+B|2018|Platform|1238113000|399067000|2018-04-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18045000|-70094000|2018-04-30
-B|2019|Platform, Reportable segments [member]|1722035000|527920000|2019-04-30
-B|2019|Commerce, Reportable segments [member]|8544304000|1637512000|2019-04-30
+B|2019|Platform|1722035000|527920000|2019-04-30
+B|2019|Commerce|8544304000|1637512000|2019-04-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36472000|-161837000|2019-04-30
-B|2020|Platform, Reportable segments [member]|1848050000|585726000|2020-04-30
-B|2020|Commerce, Reportable segments [member]|9208911000|2198200000|2020-04-30
+B|2020|Platform|1848050000|585726000|2020-04-30
+B|2020|Commerce|9208911000|2198200000|2020-04-30
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|268236000|-179200000|2020-04-30
-B|2021|Commerce, Reportable segments [member]|9726740000|2498624000|2021-04-30
-B|2021|Platform, Reportable segments [member]|2307370000|954876000|2021-04-30
+B|2021|Commerce|9726740000|2498624000|2021-04-30
+B|2021|Platform|2307370000|954876000|2021-04-30
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|329577000|-273208000|2021-04-30
-B|2022|Commerce, Reportable segments [member]|10189693000|2186985000|2022-04-30
-B|2022|Platform, Reportable segments [member]|2769297000|1144063000|2022-04-30
+B|2022|Commerce|10189693000|2186985000|2022-04-30
+B|2022|Platform|2769297000|1144063000|2022-04-30
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|454490000|-231659000|2022-04-30
-B|2023|Commerce, Reportable segments [member]|10655313000|696068000|2023-04-30
-B|2023|Platform, Reportable segments [member]|3383124000|1509819000|2023-04-30
+B|2023|Commerce|10655313000|696068000|2023-04-30
+B|2023|Platform|3383124000|1509819000|2023-04-30
 B|2024|Commerce|13855855000|1069579000|2024-04-30
 B|2024|Platform|3756213000|1925183000|2024-04-30
 B|2025|Commerce|18986834000|2158167000|2025-04-30

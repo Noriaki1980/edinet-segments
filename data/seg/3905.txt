@@ -1,4 +1,4 @@
-#|3905|データセクション株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 6 FYs
+#|3905|データセクション株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 6 FYs
 B|2021|Retail Marketing|379722000|-5036000|2021-03-31
 B|2021|Data Analysis Solution|1009742000|178489000|2021-03-31
 B|2022|Retail Marketing|556123000|-18323000|2022-03-31

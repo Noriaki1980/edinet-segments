@@ -1,28 +1,28 @@
-#|8066|三谷商事株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Information technology, Reportable segments [member]|23196000000|2454000000|2018-03-31
-B|2018|Business supply, Reportable segments [member]|246259000000|13052000000|2018-03-31
-B|2018|Lifestyle and community service, Reportable segments [member]|110578000000|3241000000|2018-03-31
-B|2019|Information technology, Reportable segments [member]|24878000000|3064000000|2019-03-31
-B|2019|Business supply, Reportable segments [member]|273978000000|14581000000|2019-03-31
-B|2019|Lifestyle and community service, Reportable segments [member]|118971000000|3465000000|2019-03-31
-B|2020|Information technology, Reportable segments [member]|29088000000|3565000000|2020-03-31
-B|2020|Business supply, Reportable segments [member]|262596000000|14147000000|2020-03-31
-B|2020|Lifestyle and community service, Reportable segments [member]|120914000000|3485000000|2020-03-31
-B|2021|Information technology, Reportable segments [member]|28669000000|4036000000|2021-03-31
-B|2021|Business supply, Reportable segments [member]|253283000000|15487000000|2021-03-31
-B|2021|Lifestyle and community service, Reportable segments [member]|115020000000|3150000000|2021-03-31
-B|2022|Information technology, Reportable segments [member]|24826000000|3946000000|2022-03-31
-B|2022|Business supply, Reportable segments [member]|149228000000|16052000000|2022-03-31
-B|2022|Lifestyle and community service, Reportable segments [member]|125296000000|3054000000|2022-03-31
+#|8066|三谷商事株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Information technology|23196000000|2454000000|2018-03-31
+B|2018|Business supply|246259000000|13052000000|2018-03-31
+B|2018|Lifestyle and community service|110578000000|3241000000|2018-03-31
+B|2019|Information technology|24878000000|3064000000|2019-03-31
+B|2019|Business supply|273978000000|14581000000|2019-03-31
+B|2019|Lifestyle and community service|118971000000|3465000000|2019-03-31
+B|2020|Information technology|29088000000|3565000000|2020-03-31
+B|2020|Business supply|262596000000|14147000000|2020-03-31
+B|2020|Lifestyle and community service|120914000000|3485000000|2020-03-31
+B|2021|Information technology|28669000000|4036000000|2021-03-31
+B|2021|Business supply|253283000000|15487000000|2021-03-31
+B|2021|Lifestyle and community service|115020000000|3150000000|2021-03-31
+B|2022|Information technology|24826000000|3946000000|2022-03-31
+B|2022|Business supply|149228000000|16052000000|2022-03-31
+B|2022|Lifestyle and community service|125296000000|3054000000|2022-03-31
 B|2023|Information technology|25491000000|3809000000|2023-03-31
 B|2023|Business supply|162257000000|17488000000|2023-03-31
-B|2023|Lifestyle and community service, Reportable segments [member]|132532000000|2744000000|2023-03-31
+B|2023|Lifestyle and community service|132532000000|2744000000|2023-03-31
 B|2024|Information technology|27251000000|4397000000|2024-03-31
 B|2024|Business supply|158546000000|21048000000|2024-03-31
 B|2024|Lifestyle and community service|138972000000|3051000000|2024-03-31
 B|2025|Information technology|29228000000|4913000000|2025-03-31
 B|2025|Business supply|167639000000|25298000000|2025-03-31
-B|2025|Lifestyle and community service, Reportable segments [member]|142137000000|3938000000|2025-03-31
+B|2025|Lifestyle and community service|142137000000|3938000000|2025-03-31
 B|2026|Information technology|31408000000|5289000000|2026-03-31
 B|2026|Business supply|167411000000|26074000000|2026-03-31
 B|2026|Lifestyle and community service|140211000000|4074000000|2026-03-31

@@ -1,4 +1,4 @@
-#|2773|株式会社ミューチュアル|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2022-03-31 · 6 FYs
+#|2773|株式会社ミューチュアル|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
 B|2017|Industrial machine business|11674590000|1717369000|2017-03-31
 B|2017|Industrial diamond business|474798000|56674000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|69848000|11135000|2017-03-31

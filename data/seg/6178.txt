@@ -1,39 +1,39 @@
-#|6178|日本郵政株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Postal and logistics businesses, Reportable segments [member]|1973809000000|43736000000|2018-03-31
-B|2018|Post Office Business, Reportable segments[member]|190356000000|40983000000|2018-03-31
-B|2018|International logistics businesses, Reportable segments [member]|704890000000|6544000000|2018-03-31
-B|2018|Banking business, Reportable segments [member]|2042980000000|499642000000|2018-03-31
-B|2018|Life insurance business, Reportable segments [member]|7952894000000|309233000000|2018-03-31
+#|6178|日本郵政株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Postal and logistics businesses|1973809000000|43736000000|2018-03-31
+B|2018|Post Office Business|190356000000|40983000000|2018-03-31
+B|2018|International logistics businesses|704890000000|6544000000|2018-03-31
+B|2018|Banking business|2042980000000|499642000000|2018-03-31
+B|2018|Life insurance business|7952894000000|309233000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|53606000000|220154000000|2018-03-31
-B|2019|Postal and logistics businesses, Reportable segments [member]|2069865000000|124457000000|2019-03-31
-B|2019|Post Office Business, Reportable segments[member]|190539000000|59840000000|2019-03-31
-B|2019|International logistics businesses, Reportable segments [member]|701256000000|5094000000|2019-03-31
-B|2019|Banking business, Reportable segments [member]|1843742000000|373976000000|2019-03-31
-B|2019|Life insurance business, Reportable segments [member]|7916596000000|264870000000|2019-03-31
+B|2019|Postal and logistics businesses|2069865000000|124457000000|2019-03-31
+B|2019|Post Office Business|190539000000|59840000000|2019-03-31
+B|2019|International logistics businesses|701256000000|5094000000|2019-03-31
+B|2019|Banking business|1843742000000|373976000000|2019-03-31
+B|2019|Life insurance business|7916596000000|264870000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51348000000|214368000000|2019-03-31
-B|2020|Postal and logistics businesses, Reportable segments [member]|2082736000000|89000000|2020-03-31
-B|2020|Post Office Business, Reportable segments[member]|170543000000|1668000000|2020-03-31
-B|2020|International logistics businesses, Reportable segments [member]|635028000000|3019000000|2020-03-31
-B|2020|Banking business, Reportable segments [member]|1797365000000|48000000|2020-03-31
-B|2020|Life insurance business, Reportable segments [member]|7211365000000|39546000000|2020-03-31
+B|2020|Postal and logistics businesses|2082736000000|89000000|2020-03-31
+B|2020|Post Office Business|170543000000|1668000000|2020-03-31
+B|2020|International logistics businesses|635028000000|3019000000|2020-03-31
+B|2020|Banking business|1797365000000|48000000|2020-03-31
+B|2020|Life insurance business|7211365000000|39546000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51820000000|6583000000|2020-03-31
-B|2021|Postal and logistics businesses, Reportable segments [member]|2030969000000|126587000000|2021-03-31
-B|2021|Post Office Business, Reportable segments[member]|158231000000|38796000000|2021-03-31
-B|2021|International logistics businesses, Reportable segments [member]|749862000000|-7003000000|2021-03-31
-B|2021|Banking business, Reportable segments [member]|1944878000000|394206000000|2021-03-31
-B|2021|Life insurance business, Reportable segments [member]|6786210000000|345736000000|2021-03-31
+B|2021|Postal and logistics businesses|2030969000000|126587000000|2021-03-31
+B|2021|Post Office Business|158231000000|38796000000|2021-03-31
+B|2021|International logistics businesses|749862000000|-7003000000|2021-03-31
+B|2021|Banking business|1944878000000|394206000000|2021-03-31
+B|2021|Life insurance business|6786210000000|345736000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|46605000000|114037000000|2021-03-31
-B|2022|Postal and logistics businesses, Reportable segments [member]|2003084000000|254000000|2022-03-31
-B|2022|Post Office Business, Reportable segments [member]|88635000000|8030000000|2022-03-31
-B|2022|International logistics businesses, Reportable segments [member]|687579000000|8415000000|2022-03-31
-B|2022|Banking business, Reportable segments [member]|1976004000000|6379000000|2022-03-31
-B|2022|Life insurance business, Reportable segments [member]|6454191000000|5696000000|2022-03-31
+B|2022|Postal and logistics businesses|2003084000000|254000000|2022-03-31
+B|2022|Post Office Business|88635000000|8030000000|2022-03-31
+B|2022|International logistics businesses|687579000000|8415000000|2022-03-31
+B|2022|Banking business|1976004000000|6379000000|2022-03-31
+B|2022|Life insurance business|6454191000000|5696000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52826000000|664000000|2022-03-31
-B|2023|Postal and logistics businesses, Reportable segments [member]|1963562000000|1449000000|2023-03-31
-B|2023|Post Office Business, Reportable segments [member]|84509000000|12588000000|2023-03-31
-B|2023|International logistics businesses, Reportable segments [member]|599899000000|2304000000|2023-03-31
-B|2023|Banking business, Reportable segments [member]|2062509000000|257000000|2023-03-31
-B|2023|Life insurance business, Reportable segments [member]|6374579000000|82645000000|2023-03-31
+B|2023|Postal and logistics businesses|1963562000000|1449000000|2023-03-31
+B|2023|Post Office Business|84509000000|12588000000|2023-03-31
+B|2023|International logistics businesses|599899000000|2304000000|2023-03-31
+B|2023|Banking business|2062509000000|257000000|2023-03-31
+B|2023|Life insurance business|6374579000000|82645000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49160000000|12988000000|2023-03-31
 B|2024|Postal and logistics businesses|1945993000000|-64969000000|2024-03-31
 B|2024|Post Office Business|140479000000|73490000000|2024-03-31
@@ -42,11 +42,11 @@ B|2024|Banking business|2648693000000|496038000000|2024-03-31
 B|2024|Life insurance business|6744165000000|160915000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52279000000|154991000000|2024-03-31
 B|2025|Postal and logistics businesses|2052022000000|-32220000000|2025-03-31
-B|2025|Post Office Business, Reportable segments [member]|51603000000|24155000000|2025-03-31
+B|2025|Post Office Business|51603000000|24155000000|2025-03-31
 B|2025|International logistics businesses|512313000000|4699000000|2025-03-31
 B|2025|Real estate business|78639000000|12366000000|2025-03-31
 B|2025|Banking business|2520180000000|584377000000|2025-03-31
-B|2025|Life insurance business, Reportable segments [member]|6161134000000|169813000000|2025-03-31
+B|2025|Life insurance business|6161134000000|169813000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|90876000000|192713000000|2025-03-31
 B|2026|Postal and logistics businesses|2270269000000|9465000000|2026-03-31
 B|2026|Post office business|48918000000|3017000000|2026-03-31

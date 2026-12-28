@@ -1,4 +1,4 @@
-#|4684|株式会社オービック|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|4684|株式会社オービック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|System integration|35291000000|16841000000|2018-03-31
 B|2018|System support|23424000000|14323000000|2018-03-31
 B|2018|Office automation|8098000000|1159000000|2018-03-31

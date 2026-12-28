@@ -1,35 +1,35 @@
-#|7769|リズム株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Clock, Reportable segments [member]|10220000000|-52000000|2018-03-31
-B|2018|Joining terminal, Reportable segments [member]|8984000000|929000000|2018-03-31
-B|2018|Precision, Reportable segments [member]|6506000000|701000000|2018-03-31
-B|2018|Electronics, Reportable segments [member]|5435000000|-259000000|2018-03-31
+#|7769|リズム株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Clock|10220000000|-52000000|2018-03-31
+B|2018|Joining terminal|8984000000|929000000|2018-03-31
+B|2018|Precision|6506000000|701000000|2018-03-31
+B|2018|Electronics|5435000000|-259000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|370000000|55000000|2018-03-31
-B|2019|Clock, Reportable segments [member]|9588000000|-255000000|2019-03-31
-B|2019|Joining terminal, Reportable segments [member]|9421000000|667000000|2019-03-31
-B|2019|Precision, Reportable segments [member]|6348000000|697000000|2019-03-31
-B|2019|Electronics, Reportable segments [member]|5273000000|30000000|2019-03-31
+B|2019|Clock|9588000000|-255000000|2019-03-31
+B|2019|Joining terminal|9421000000|667000000|2019-03-31
+B|2019|Precision|6348000000|697000000|2019-03-31
+B|2019|Electronics|5273000000|30000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|383000000|59000000|2019-03-31
-B|2020|Clock, Reportable segments [member]|8764000000|-417000000|2020-03-31
-B|2020|Joining terminal, Reportable segments [member]|9179000000|614000000|2020-03-31
-B|2020|Precision, Reportable segments [member]|5359000000|211000000|2020-03-31
-B|2020|Electronics, Reportable segments [member]|6248000000|-165000000|2020-03-31
+B|2020|Clock|8764000000|-417000000|2020-03-31
+B|2020|Joining terminal|9179000000|614000000|2020-03-31
+B|2020|Precision|5359000000|211000000|2020-03-31
+B|2020|Electronics|6248000000|-165000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|358000000|55000000|2020-03-31
-B|2021|Clock, Reportable segments [member]|8717000000|234000000|2021-03-31
-B|2021|Joining terminal, Reportable segments [member]|8075000000|428000000|2021-03-31
-B|2021|Precision, Reportable segments [member]|9882000000|60000000|2021-03-31
+B|2021|Clock|8717000000|234000000|2021-03-31
+B|2021|Joining terminal|8075000000|428000000|2021-03-31
+B|2021|Precision|9882000000|60000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|629000000|98000000|2021-03-31
-B|2022|Precision Products, Reportable segment [member]|22133000000|1535000000|2022-03-31
-B|2022|Daily commodities, Reportable segment [member]|7422000000|-174000000|2022-03-31
+B|2022|Precision Products|22133000000|1535000000|2022-03-31
+B|2022|Daily commodities|7422000000|-174000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|444000000|64000000|2022-03-31
-B|2023|Precision Products, Reportable segment [member]|23561000000|1873000000|2023-03-31
+B|2023|Precision Products|23561000000|1873000000|2023-03-31
 B|2023|Daily commodities|7222000000|-432000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|446000000|64000000|2023-03-31
-B|2024|Precision Products, Reportable segment [member]|25173000000|1769000000|2024-03-31
+B|2024|Precision Products|25173000000|1769000000|2024-03-31
 B|2024|Daily commodities|7027000000|-704000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|401000000|68000000|2024-03-31
 B|2025|Precision Products|24813000000|2071000000|2025-03-31
 B|2025|Daily commodities|7447000000|-764000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|405000000|60000000|2025-03-31
-B|2026|Precision Products, Reportable segment [member]|26679000000|2536000000|2026-03-31
-B|2026|Daily commodities, Reportable segment [member]|7581000000|-78000000|2026-03-31
+B|2026|Precision Products|26679000000|2536000000|2026-03-31
+B|2026|Daily commodities|7581000000|-78000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|494000000|79000000|2026-03-31

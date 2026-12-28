@@ -1,31 +1,31 @@
 #|5481|山陽特殊製鋼株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
-B|2017|Specialty steel, Reportable segment [member]|118359000000|9867000000|2017-03-31
-B|2017|Powder, Reportable segment [member]|4455000000|931000000|2017-03-31
-B|2017|Formed and fabricated materials, Reportable segment [member]|15789000000|749000000|2017-03-31
+B|2017|Specialty steel|118359000000|9867000000|2017-03-31
+B|2017|Powder|4455000000|931000000|2017-03-31
+B|2017|Formed and fabricated materials|15789000000|749000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|76000000|57000000|2017-03-31
-B|2018|Specialty steel, Reportable segment [member]|134028000000|9690000000|2018-03-31
-B|2018|Powder, Reportable segment [member]|4894000000|920000000|2018-03-31
-B|2018|Formed and fabricated materials, Reportable segment [member]|18430000000|765000000|2018-03-31
+B|2018|Specialty steel|134028000000|9690000000|2018-03-31
+B|2018|Powder|4894000000|920000000|2018-03-31
+B|2018|Formed and fabricated materials|18430000000|765000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|131000000|27000000|2018-03-31
-B|2019|Specialty steel, Reportable segment [member]|160803000000|8452000000|2019-03-31
-B|2019|Powder, Reportable segment [member]|4897000000|683000000|2019-03-31
-B|2019|Formed and fabricated materials, Reportable segment [member]|19983000000|879000000|2019-03-31
+B|2019|Specialty steel|160803000000|8452000000|2019-03-31
+B|2019|Powder|4897000000|683000000|2019-03-31
+B|2019|Formed and fabricated materials|19983000000|879000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|133000000|42000000|2019-03-31
-B|2020|Specialty steel, Reportable segment [member]|240236000000|-1676000000|2020-03-31
-B|2020|Powder, Reportable segment [member]|4125000000|262000000|2020-03-31
-B|2020|Formed and fabricated materials, Reportable segment [member]|17938000000|-121000000|2020-03-31
+B|2020|Specialty steel|240236000000|-1676000000|2020-03-31
+B|2020|Powder|4125000000|262000000|2020-03-31
+B|2020|Formed and fabricated materials|17938000000|-121000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|151000000|67000000|2020-03-31
-B|2021|Specialty steel, Reportable segment [member]|193402000000|-5240000000|2021-03-31
-B|2021|Powder, Reportable segment [member]|3455000000|263000000|2021-03-31
-B|2021|Formed and fabricated materials, Reportable segment [member]|13734000000|-614000000|2021-03-31
+B|2021|Specialty steel|193402000000|-5240000000|2021-03-31
+B|2021|Powder|3455000000|263000000|2021-03-31
+B|2021|Formed and fabricated materials|13734000000|-614000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|128000000|45000000|2021-03-31
-B|2022|Specialty steel, Reportable segment [member]|340691000000|20144000000|2022-03-31
-B|2022|Powder, Reportable segment [member]|4554000000|817000000|2022-03-31
-B|2022|Formed and fabricated materials, Reportable segment [member]|17960000000|359000000|2022-03-31
+B|2022|Specialty steel|340691000000|20144000000|2022-03-31
+B|2022|Powder|4554000000|817000000|2022-03-31
+B|2022|Formed and fabricated materials|17960000000|359000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|71000000|27000000|2022-03-31
-B|2023|Specialty steel, Reportable segment [member]|368508000000|26982000000|2023-03-31
-B|2023|Powder, Reportable segment [member]|5312000000|1004000000|2023-03-31
-B|2023|Formed and fabricated materials, Reportable segment [member]|19860000000|366000000|2023-03-31
+B|2023|Specialty steel|368508000000|26982000000|2023-03-31
+B|2023|Powder|5312000000|1004000000|2023-03-31
+B|2023|Formed and fabricated materials|19860000000|366000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|162000000|30000000|2023-03-31
 B|2024|Specialty steel|329985000000|10831000000|2024-03-31
 B|2024|Powder|5337000000|931000000|2024-03-31

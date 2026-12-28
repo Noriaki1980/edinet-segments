@@ -1,21 +1,21 @@
 #|8108|ヤマエ久野株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
-B|2017|Grocery related, Reportable segments [member]|278198018000|1932565000|2017-03-31
-B|2017|Powder sugar and feed and livestock related, Reportable segments [member]|65305688000|1453460000|2017-03-31
-B|2017|Housing and real estate related, Reportable segments [member]|23690768000|1300324000|2017-03-31
+B|2017|Grocery related|278198018000|1932565000|2017-03-31
+B|2017|Powder sugar and feed and livestock related|65305688000|1453460000|2017-03-31
+B|2017|Housing and real estate related|23690768000|1300324000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12378410000|486612000|2017-03-31
-B|2018|Grocery related, Reportable segments [member]|321528970000|1180361000|2018-03-31
-B|2018|Powder sugar and feed and livestock related, Reportable segments [member]|68373922000|1545967000|2018-03-31
-B|2018|Housing and real estate related, Reportable segments [member]|26071886000|1498747000|2018-03-31
+B|2018|Grocery related|321528970000|1180361000|2018-03-31
+B|2018|Powder sugar and feed and livestock related|68373922000|1545967000|2018-03-31
+B|2018|Housing and real estate related|26071886000|1498747000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12374841000|545377000|2018-03-31
-B|2019|Grocery related, Reportable segments [member]|370558000000|1432000000|2019-03-31
-B|2019|Powder sugar and feed and livestock related, Reportable segments [member]|71282000000|1538000000|2019-03-31
-B|2019|Housing and real estate related, Reportable segments [member]|32628000000|1855000000|2019-03-31
+B|2019|Grocery related|370558000000|1432000000|2019-03-31
+B|2019|Powder sugar and feed and livestock related|71282000000|1538000000|2019-03-31
+B|2019|Housing and real estate related|32628000000|1855000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14235000000|489000000|2019-03-31
-B|2020|Grocery related, Reportable segments [member]|381707000000|1932000000|2020-03-31
-B|2020|Powder sugar and feed and livestock related, Reportable segments [member]|70724000000|1616000000|2020-03-31
-B|2020|Housing and real estate related, Reportable segments [member]|54975000000|2616000000|2020-03-31
+B|2020|Grocery related|381707000000|1932000000|2020-03-31
+B|2020|Powder sugar and feed and livestock related|70724000000|1616000000|2020-03-31
+B|2020|Housing and real estate related|54975000000|2616000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14694000000|324000000|2020-03-31
-B|2021|Grocery related, Reportable segments [member]|345894000000|-953000000|2021-03-31
-B|2021|Powder sugar and feed and livestock related, Reportable segments [member]|70394000000|1583000000|2021-03-31
-B|2021|Housing and real estate related, Reportable segments [member]|54187000000|2211000000|2021-03-31
+B|2021|Grocery related|345894000000|-953000000|2021-03-31
+B|2021|Powder sugar and feed and livestock related|70394000000|1583000000|2021-03-31
+B|2021|Housing and real estate related|54187000000|2211000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13358000000|153000000|2021-03-31

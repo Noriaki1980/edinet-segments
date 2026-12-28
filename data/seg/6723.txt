@@ -1,12 +1,12 @@
-#|6723|ルネサスエレクトロニクス株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 8 FYs
-B|2018|Automotive, Reportable segment [member]|389683000000|16165000000|2018-12-31
-B|2018|Industrial/Infrastructure/IoT, Reportable segment [member]|346569000000|80547000000|2018-12-31
+#|6723|ルネサスエレクトロニクス株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 8 FYs
+B|2018|Automotive|389683000000|16165000000|2018-12-31
+B|2018|Industrial/Infrastructure/IoT|346569000000|80547000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20251000000|1834000000|2018-12-31
-B|2019|Automotive, Reportable segment [member]|371145000000|30984000000|2019-12-31
-B|2019|Industrial/Infrastructure/IoT, Reportable segment [member]|329705000000|59063000000|2019-12-31
+B|2019|Automotive|371145000000|30984000000|2019-12-31
+B|2019|Industrial/Infrastructure/IoT|329705000000|59063000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17393000000|1619000000|2019-12-31
-B|2020|Automotive, Reportable segment [member]|341001000000|48356000000|2020-12-31
-B|2020|Industrial/Infrastructure/IoT, Reportable segment [member]|363609000000|89702000000|2020-12-31
+B|2020|Automotive|341001000000|48356000000|2020-12-31
+B|2020|Industrial/Infrastructure/IoT|363609000000|89702000000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11063000000|1177000000|2020-12-31
 B|2021|Automotive|462309000000|122443000000|2021-12-31
 B|2021|Industrial/Infrastructure/IoT|515547000000|167071000000|2021-12-31

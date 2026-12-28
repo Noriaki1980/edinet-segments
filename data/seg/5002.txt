@@ -1,7 +1,7 @@
 #|5002|昭和シェル石油株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2017-12-31 · 2 FYs
-B|2016|Oil business, Reportable segments [member]|1595529000000|53842000000|2016-12-31
-B|2016|Energy solution business, Reportable segments [member]|121300000000|-9173000000|2016-12-31
+B|2016|Oil business|1595529000000|53842000000|2016-12-31
+B|2016|Energy solution business|121300000000|-9173000000|2016-12-31
 B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9245000000|1746000000|2016-12-31
-B|2017|Oil business, Reportable segments [member]|1921302000000|84812000000|2017-12-31
-B|2017|Energy solution business, Reportable segments [member]|114554000000|-7824000000|2017-12-31
+B|2017|Oil business|1921302000000|84812000000|2017-12-31
+B|2017|Energy solution business|114554000000|-7824000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10078000000|1478000000|2017-12-31

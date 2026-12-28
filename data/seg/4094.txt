@@ -1,12 +1,12 @@
-#|4094|日本化学産業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Chemicals, Reportable segment [member]|18762665000|2294208000|2018-03-31
-B|2018|Building materials, Reportable segment [member]|3388274000|973453000|2018-03-31
-B|2019|Chemicals, Reportable segment [member]|20427951000|2412370000|2019-03-31
-B|2019|Building materials, Reportable segment [member]|3528070000|991632000|2019-03-31
-B|2020|Chemicals, Reportable segment [member]|17750965000|1908719000|2020-03-31
-B|2020|Building materials, Reportable segment [member]|3770123000|1083087000|2020-03-31
-B|2021|Chemicals, Reportable segment [member]|16180138000|2091196000|2021-03-31
-B|2021|Building materials, Reportable segment [member]|3461924000|927132000|2021-03-31
+#|4094|日本化学産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Chemicals|18762665000|2294208000|2018-03-31
+B|2018|Building materials|3388274000|973453000|2018-03-31
+B|2019|Chemicals|20427951000|2412370000|2019-03-31
+B|2019|Building materials|3528070000|991632000|2019-03-31
+B|2020|Chemicals|17750965000|1908719000|2020-03-31
+B|2020|Building materials|3770123000|1083087000|2020-03-31
+B|2021|Chemicals|16180138000|2091196000|2021-03-31
+B|2021|Building materials|3461924000|927132000|2021-03-31
 B|2022|Chemicals|19785437000|3816146000|2022-03-31
 B|2022|Building materials|3930676000|1121321000|2022-03-31
 B|2023|Chemicals|20099071000|2797931000|2023-03-31

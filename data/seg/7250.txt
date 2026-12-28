@@ -1,28 +1,28 @@
 #|7250|太平洋工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
-B|2017|Pressing and plastic products business, Reportable segments [member]|70876000000|2542000000|2017-03-31
-B|2017|Valve products business, Reportable segments [member]|32620000000|6120000000|2017-03-31
+B|2017|Pressing and plastic products business|70876000000|2542000000|2017-03-31
+B|2017|Valve products business|32620000000|6120000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|173000000|19000000|2017-03-31
-B|2018|Pressing and plastic products business, Reportable segments [member]|83241000000|2047000000|2018-03-31
-B|2018|Valve products business, Reportable segments [member]|34293000000|5946000000|2018-03-31
+B|2018|Pressing and plastic products business|83241000000|2047000000|2018-03-31
+B|2018|Valve products business|34293000000|5946000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|223000000|26000000|2018-03-31
-B|2019|Pressing and plastic products business, Reportable segments [member]|100471000000|4278000000|2019-03-31
-B|2019|Valve products business, Reportable segments [member]|44270000000|6001000000|2019-03-31
+B|2019|Pressing and plastic products business|100471000000|4278000000|2019-03-31
+B|2019|Valve products business|44270000000|6001000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|288000000|9000000|2019-03-31
-B|2020|Pressing and plastic products business, Reportable segments [member]|113862000000|3873000000|2020-03-31
-B|2020|Valve products business, Reportable segments [member]|51854000000|6571000000|2020-03-31
+B|2020|Pressing and plastic products business|113862000000|3873000000|2020-03-31
+B|2020|Valve products business|51854000000|6571000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|253000000|32000000|2020-03-31
-B|2021|Pressing and plastic products business, Reportable segments [member]|104511000000|3912000000|2021-03-31
-B|2021|Valve products business, Reportable segments [member]|45718000000|4998000000|2021-03-31
+B|2021|Pressing and plastic products business|104511000000|3912000000|2021-03-31
+B|2021|Valve products business|45718000000|4998000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|178000000|5000000|2021-03-31
-B|2022|Pressing and plastic products business, Reportable segments [member]|114284000000|4922000000|2022-03-31
+B|2022|Pressing and plastic products business|114284000000|4922000000|2022-03-31
 B|2022|Valve products business|49991000000|5828000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|196000000|-31000000|2022-03-31
-B|2023|Pressing and plastic products business, Reportable segments [member]|136806000000|4977000000|2023-03-31
+B|2023|Pressing and plastic products business|136806000000|4977000000|2023-03-31
 B|2023|Valve products business|54207000000|4258000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|240000000|8000000|2023-03-31
-B|2024|Pressing and plastic products business, Reportable segments [member]|149952000000|10393000000|2024-03-31
-B|2024|Valve products business, Reportable segments [member]|57150000000|4118000000|2024-03-31
+B|2024|Pressing and plastic products business|149952000000|10393000000|2024-03-31
+B|2024|Valve products business|57150000000|4118000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|246000000|-98000000|2024-03-31
 B|2025|Pressing and plastic products business|148638000000|8167000000|2025-03-31
-B|2025|Valve products business, Reportable segments [member]|57251000000|5545000000|2025-03-31
+B|2025|Valve products business|57251000000|5545000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|239000000|-61000000|2025-03-31

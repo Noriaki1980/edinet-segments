@@ -1,4 +1,4 @@
-#|8144|株式会社デンキョーグループホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8144|株式会社デンキョーグループホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Home appliance wholesale business|36591000000|13000000|2018-03-31
 B|2018|Household products wholesale business|6555000000|-144000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1566000000|44000000|2018-03-31

@@ -1,4 +1,4 @@
-#|4440|株式会社ヴィッツ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-08-31 · 9 FYs
+#|4440|株式会社ヴィッツ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 9 FYs
 B|2018|Embedded Systems|1489763000|263211000|2018-08-31
 B|2018|Systems Engineering|670542000|194644000|2018-08-31
 B|2018|Functional Safety development|180201000|65576000|2018-08-31
@@ -29,5 +29,5 @@ B|2025|Software Business Areas|3982658000|505370000|2025-08-31
 B|2025|Sensing Business Areas|861558000|41753000|2025-08-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12393000|-7662000|2025-08-31
 B|2026|Software Business Areas|4843619000|629783000|2026-08-31
-B|2026|Sensing Business Areas, Reportable segment [member]|781306000|34080000|2026-08-31
+B|2026|Sensing Business Areas|781306000|34080000|2026-08-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|165517000|-30003000|2026-08-31

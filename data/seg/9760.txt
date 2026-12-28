@@ -1,23 +1,23 @@
-#|9760|株式会社進学会ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Private preparatory school related, Reportable segments [member]|4275956000|281824000|2018-03-31
-B|2018|Sports, Reportable segments [member]|606446000|78602000|2018-03-31
-B|2018|Leasing, Reportable segments [member]|445575000|161193000|2018-03-31
-B|2018|Finance, Reportable segment [member]|979682000|-363187000|2018-03-31
+#|9760|株式会社進学会ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Private preparatory school related|4275956000|281824000|2018-03-31
+B|2018|Sports|606446000|78602000|2018-03-31
+B|2018|Leasing|445575000|161193000|2018-03-31
+B|2018|Finance|979682000|-363187000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|316988000|28515000|2018-03-31
-B|2019|Private preparatory school related, Reportable segments [member]|3735854000|-24876000|2019-03-31
-B|2019|Sports, Reportable segments [member]|585011000|71170000|2019-03-31
-B|2019|Leasing, Reportable segments [member]|477480000|177654000|2019-03-31
-B|2019|Finance, Reportable segment [member]|1755040000|-729226000|2019-03-31
+B|2019|Private preparatory school related|3735854000|-24876000|2019-03-31
+B|2019|Sports|585011000|71170000|2019-03-31
+B|2019|Leasing|477480000|177654000|2019-03-31
+B|2019|Finance|1755040000|-729226000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|333083000|34789000|2019-03-31
-B|2020|Private preparatory school related, Reportable segments [member]|3183630000|-56292000|2020-03-31
-B|2020|Sports, Reportable segments [member]|567025000|131948000|2020-03-31
-B|2020|Leasing, Reportable segments [member]|525400000|227932000|2020-03-31
-B|2020|Finance, Reportable segment [member]|2451462000|-1260846000|2020-03-31
+B|2020|Private preparatory school related|3183630000|-56292000|2020-03-31
+B|2020|Sports|567025000|131948000|2020-03-31
+B|2020|Leasing|525400000|227932000|2020-03-31
+B|2020|Finance|2451462000|-1260846000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|456255000|91638000|2020-03-31
-B|2021|Education related, Reportable segment [member]|2545187000|170638000|2021-03-31
-B|2021|Leasing, Reportable segments [member]|540627000|240571000|2021-03-31
-B|2021|Finance, Reportable segment [member]|8006608000|-4165923000|2021-03-31
-B|2021|Sports, Reportable segments [member]|400562000|27147000|2021-03-31
+B|2021|Education related|2545187000|170638000|2021-03-31
+B|2021|Leasing|540627000|240571000|2021-03-31
+B|2021|Finance|8006608000|-4165923000|2021-03-31
+B|2021|Sports|400562000|27147000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|367902000|84027000|2021-03-31
 B|2022|Education related|2128348000|84059000|2022-03-31
 B|2022|Sports|399243000|26517000|2022-03-31
@@ -27,20 +27,20 @@ B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2023|Education related|1634058000|-127728000|2023-03-31
 B|2023|Sports|376832000|-11661000|2023-03-31
 B|2023|Leasing|551227000|260615000|2023-03-31
-B|2023|Finance, Reportable segment [member]|3663972000|-1298165000|2023-03-31
+B|2023|Finance|3663972000|-1298165000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|439396000|101416000|2023-03-31
 B|2024|Education related|1492528000|-182409000|2024-03-31
 B|2024|Sports|361457000|-19774000|2024-03-31
 B|2024|Leasing|548527000|261342000|2024-03-31
-B|2024|Finance, Reportable segment [member]|1915133000|-1114035000|2024-03-31
+B|2024|Finance|1915133000|-1114035000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|407221000|89850000|2024-03-31
 B|2025|Education related|1167332000|-226024000|2025-03-31
 B|2025|Sports|342990000|-28392000|2025-03-31
 B|2025|Real estate|784177000|354165000|2025-03-31
-B|2025|Finance, Reportable segment [member]|3535200000|-217871000|2025-03-31
+B|2025|Finance|3535200000|-217871000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|416257000|85089000|2025-03-31
 B|2026|Education related|1048277000|-122867000|2026-03-31
 B|2026|Sports|329483000|-37128000|2026-03-31
-B|2026|Real estate, Reportable segment [member]|1301745000|365383000|2026-03-31
+B|2026|Real estate|1301745000|365383000|2026-03-31
 B|2026|Finance|3634458000|-1455393000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|391483000|109318000|2026-03-31

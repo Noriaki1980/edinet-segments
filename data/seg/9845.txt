@@ -1,9 +1,9 @@
-#|9845|株式会社パーカーコーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Machinery, Reportable segments [member]|3913000000|333000000|2018-03-31
-B|2018|Synthetic Materials , Reportable segments[member]|17338000000|1648000000|2018-03-31
-B|2018|Chemical, Reportable segments[member]|6464000000|596000000|2018-03-31
-B|2018|Acoustic Materials , Reportable segments[member]|15242000000|564000000|2018-03-31
-B|2018|Chemical and Engineering , Reportable segments [member]|4005000000|287000000|2018-03-31
+#|9845|株式会社パーカーコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Machinery|3913000000|333000000|2018-03-31
+B|2018|Synthetic Materials|17338000000|1648000000|2018-03-31
+B|2018|Chemical|6464000000|596000000|2018-03-31
+B|2018|Acoustic Materials|15242000000|564000000|2018-03-31
+B|2018|Chemical and Engineering|4005000000|287000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2496000000|173000000|2018-03-31
 B|2019|Synthetic Materials|17168000000|1372000000|2019-03-31
 B|2019|Chemical|6783000000|535000000|2019-03-31

@@ -1,23 +1,23 @@
-#|5989|株式会社エイチワン|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Japan, Reportable segment [member]|41446000000||2018-03-31
-B|2018|North America, Reportable segment [member]|81998000000||2018-03-31
-B|2018|China, Reportable segment [member]|47364000000||2018-03-31
-B|2018|Asia and Oceania, Reportable segment [member]|30191000000||2018-03-31
-B|2019|Japan, Reportable segment [member]|45397000000||2019-03-31
-B|2019|North America, Reportable segment [member]|80956000000||2019-03-31
-B|2019|China, Reportable segment [member]|43224000000||2019-03-31
-B|2019|Asia and Oceania, Reportable segment [member]|27139000000||2019-03-31
-B|2020|Japan, Reportable segment [member]|41743000000||2020-03-31
-B|2020|North America, Reportable segment [member]|76627000000||2020-03-31
-B|2020|China, Reportable segment [member]|39166000000||2020-03-31
-B|2020|Asia and Oceania, Reportable segment [member]|25123000000||2020-03-31
-B|2021|Japan, Reportable segment [member]|37862000000||2021-03-31
-B|2021|North America, Reportable segment [member]|57529000000||2021-03-31
-B|2021|China, Reportable segment [member]|53700000000||2021-03-31
-B|2021|Asia and Oceania, Reportable segment [member]|14835000000||2021-03-31
-B|2022|Japan, Reportable segment [member]|34781000000||2022-03-31
+#|5989|株式会社エイチワン|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan|41446000000||2018-03-31
+B|2018|North America|81998000000||2018-03-31
+B|2018|China|47364000000||2018-03-31
+B|2018|Asia and Oceania|30191000000||2018-03-31
+B|2019|Japan|45397000000||2019-03-31
+B|2019|North America|80956000000||2019-03-31
+B|2019|China|43224000000||2019-03-31
+B|2019|Asia and Oceania|27139000000||2019-03-31
+B|2020|Japan|41743000000||2020-03-31
+B|2020|North America|76627000000||2020-03-31
+B|2020|China|39166000000||2020-03-31
+B|2020|Asia and Oceania|25123000000||2020-03-31
+B|2021|Japan|37862000000||2021-03-31
+B|2021|North America|57529000000||2021-03-31
+B|2021|China|53700000000||2021-03-31
+B|2021|Asia and Oceania|14835000000||2021-03-31
+B|2022|Japan|34781000000||2022-03-31
 B|2022|North America|57159000000||2022-03-31
-B|2022|China, Reportable segment [member]|55987000000||2022-03-31
+B|2022|China|55987000000||2022-03-31
 B|2022|Asia and Oceania|22659000000||2022-03-31
 B|2023|Japan|41583000000||2023-03-31
 B|2023|North America|98866000000||2023-03-31
@@ -27,9 +27,9 @@ B|2024|Japan|47729000000||2024-03-31
 B|2024|North America|100219000000||2024-03-31
 B|2024|China|51341000000||2024-03-31
 B|2024|Asia and Oceania|33439000000||2024-03-31
-B|2025|Japan, Reportable segment [member]|48439000000||2025-03-31
+B|2025|Japan|48439000000||2025-03-31
 B|2025|North America|115425000000||2025-03-31
-B|2025|China, Reportable segment [member]|38557000000||2025-03-31
+B|2025|China|38557000000||2025-03-31
 B|2025|Asia|25722000000||2025-03-31
 B|2026|Japan|46318000000|5074000000|2026-03-31
 B|2026|North America|112577000000|5860000000|2026-03-31

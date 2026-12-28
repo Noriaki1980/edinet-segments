@@ -1,4 +1,4 @@
-#|1768|株式会社ソネック|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|1768|株式会社ソネック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Construction projects|13667785000|756451000|2018-03-31
 B|2018|Transportation business|213062000|41127000|2018-03-31
 B|2019|Construction projects|14740477000|848431000|2019-03-31

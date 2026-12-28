@@ -1,4 +1,4 @@
-#|2004|昭和産業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|2004|昭和産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Flour milling business|65006000000|2376000000|2018-03-31
 B|2018|Vegetable Oils, Pasta and Premix Business|77571000000|2185000000|2018-03-31
 B|2018|Starches and sweeteners business|32836000000|1040000000|2018-03-31
@@ -38,9 +38,9 @@ B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2024|Food business|282328000000|12849000000|2024-03-31
 B|2024|Animal feed business|59462000000|713000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4567000000|1320000000|2024-03-31
-B|2025|Food business, Reportable segment [member]|273533000000|10975000000|2025-03-31
+B|2025|Food business|273533000000|10975000000|2025-03-31
 B|2025|Animal feed business|56162000000|485000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4729000000|1428000000|2025-03-31
-B|2026|Food business, Reportable segment [member]|271828000000|11323000000|2026-03-31
+B|2026|Food business|271828000000|11323000000|2026-03-31
 B|2026|Animal feed business|58740000000|1005000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4844000000|1389000000|2026-03-31

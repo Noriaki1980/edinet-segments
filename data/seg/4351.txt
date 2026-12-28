@@ -1,4 +1,4 @@
-#|4351|株式会社山田再生系債権回収総合事務所|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+#|4351|株式会社山田再生系債権回収総合事務所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Servicing Business|625921000|337186000|2017-12-31
 B|2017|Temporary Personnel Business|1166848000|176397000|2017-12-31
 B|2017|Realty Solution Business|294678000|17954000|2017-12-31

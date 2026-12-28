@@ -1,4 +1,4 @@
-#|8230|株式会社はせがわ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 5 FYs
+#|8230|株式会社はせがわ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 5 FYs
 B|2020|East Japan|12950769000|-33585000|2020-03-31
 B|2020|West Japan|3548308000|-71680000|2020-03-31
 B|2020|Buddhist altar and Grave|16499077000|-105266000|2020-03-31

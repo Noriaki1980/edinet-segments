@@ -1,4 +1,4 @@
-#|2683|株式会社魚喜|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
+#|2683|株式会社魚喜|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Fresh fish business|10393202000|411444000|2020-02-28
 B|2020|Food and drink business|977044000|76710000|2020-02-28
 B|2020|Real estate business|415197000|47518000|2020-02-28
@@ -16,13 +16,13 @@ B|2023|Food and drink business|853560000|30394000|2023-02-28
 B|2023|Real estate business|326548000|21340000|2023-02-28
 B|2024|Fresh fish business|8732249000|454275000|2024-02-28
 B|2024|Food and drink business|791843000|39930000|2024-02-28
-B|2024|Real estate business, Reportable segment [member]|331487000|20351000|2024-02-28
+B|2024|Real estate business|331487000|20351000|2024-02-28
 B|2024|Fresh fish business|8732249000|454275000|2024-02-29
 B|2024|Food and drink business|791843000|39930000|2024-02-29
 B|2024|Real estate business|331487000|20351000|2024-02-29
 B|2025|Fresh fish business|8700874000|534054000|2025-02-28
 B|2025|Food and drink business|862131000|30513000|2025-02-28
-B|2025|Real estate business, Reportable segment [member]|371083000|34595000|2025-02-28
+B|2025|Real estate business|371083000|34595000|2025-02-28
 B|2026|Fresh fish business|8199492000|610485000|2026-02-28
 B|2026|Food and drink business|890777000|14712000|2026-02-28
 B|2026|Real estate business|402357000|23055000|2026-02-28

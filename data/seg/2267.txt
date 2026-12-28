@@ -1,27 +1,27 @@
-#|2267|株式会社ヤクルト本社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Japan, Food and Beverages, Reportable segments [member]|189213000000|17029000000|2018-03-31
-B|2018|The Americas, Food and Beverages, Reportable segments [member]|50158000000|11279000000|2018-03-31
-B|2018|Asia and Oceania, Food and Beverages, Reportable segments [member]|109852000000|30093000000|2018-03-31
-B|2018|Europe, Food and Beverages, Reportable segments [member]|8342000000|664000000|2018-03-31
-B|2018|Pharmaceuticals,Reportable segments [member]|25661000000|1322000000|2018-03-31
+#|2267|株式会社ヤクルト本社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan, Food and Beverages|189213000000|17029000000|2018-03-31
+B|2018|The Americas, Food and Beverages|50158000000|11279000000|2018-03-31
+B|2018|Asia and Oceania, Food and Beverages|109852000000|30093000000|2018-03-31
+B|2018|Europe, Food and Beverages|8342000000|664000000|2018-03-31
+B|2018|Pharmaceuticals|25661000000|1322000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18340000000|950000000|2018-03-31
-B|2019|Pharmaceuticals,Reportable segments [member]|21696000000|-1803000000|2019-03-31
-B|2019|Japan, Food and Beverages, Reportable segments [member]|186879000000|16431000000|2019-03-31
-B|2019|The Americas, Food and Beverages, Reportable segments [member]|48907000000|11837000000|2019-03-31
-B|2019|Asia and Oceania, Food and Beverages, Reportable segments [member]|120784000000|35156000000|2019-03-31
-B|2019|Europe, Food and Beverages, Reportable segments [member]|8673000000|518000000|2019-03-31
+B|2019|Pharmaceuticals|21696000000|-1803000000|2019-03-31
+B|2019|Japan, Food and Beverages|186879000000|16431000000|2019-03-31
+B|2019|The Americas, Food and Beverages|48907000000|11837000000|2019-03-31
+B|2019|Asia and Oceania, Food and Beverages|120784000000|35156000000|2019-03-31
+B|2019|Europe, Food and Beverages|8673000000|518000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20075000000|1180000000|2019-03-31
-B|2020|Pharmaceuticals,Reportable segments [member]|19670000000|-811000000|2020-03-31
-B|2020|Japan, Food and Beverages, Reportable segments [member]|186682000000|18209000000|2020-03-31
-B|2020|The Americas, Food and Beverages, Reportable segments [member]|48746000000|12360000000|2020-03-31
-B|2020|Asia and Oceania, Food and Beverages, Reportable segments [member]|122317000000|31853000000|2020-03-31
-B|2020|Europe, Food and Beverages, Reportable segments [member]|7940000000|332000000|2020-03-31
+B|2020|Pharmaceuticals|19670000000|-811000000|2020-03-31
+B|2020|Japan, Food and Beverages|186682000000|18209000000|2020-03-31
+B|2020|The Americas, Food and Beverages|48746000000|12360000000|2020-03-31
+B|2020|Asia and Oceania, Food and Beverages|122317000000|31853000000|2020-03-31
+B|2020|Europe, Food and Beverages|7940000000|332000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20646000000|2049000000|2020-03-31
-B|2021|Pharmaceuticals,Reportable segments [member]|18123000000|191000000|2021-03-31
-B|2021|Japan, Food and Beverages, Reportable segments [member]|186518000000|23767000000|2021-03-31
-B|2021|The Americas, Food and Beverages, Reportable segments [member]|41877000000|10389000000|2021-03-31
-B|2021|Asia and Oceania, Food and Beverages, Reportable segments [member]|114966000000|26384000000|2021-03-31
-B|2021|Europe, Food and Beverages, Reportable segments [member]|8564000000|648000000|2021-03-31
+B|2021|Pharmaceuticals|18123000000|191000000|2021-03-31
+B|2021|Japan, Food and Beverages|186518000000|23767000000|2021-03-31
+B|2021|The Americas, Food and Beverages|41877000000|10389000000|2021-03-31
+B|2021|Asia and Oceania, Food and Beverages|114966000000|26384000000|2021-03-31
+B|2021|Europe, Food and Beverages|8564000000|648000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15656000000|-142000000|2021-03-31
 B|2022|Pharmaceuticals|16992000000|2634000000|2022-03-31
 B|2022|Japan, Food and Beverages|195725000000|28243000000|2022-03-31
@@ -29,7 +29,7 @@ B|2022|The Americas, Food and Beverages|47388000000|12554000000|2022-03-31
 B|2022|Asia and Oceania, Food and Beverages|128199000000|24808000000|2022-03-31
 B|2022|Europe, Food and Beverages|9413000000|622000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17397000000|-745000000|2022-03-31
-B|2023|Pharmaceuticals,Reportable segments [member]|12763000000|-192000000|2023-03-31
+B|2023|Pharmaceuticals|12763000000|-192000000|2023-03-31
 B|2023|Japan, Food and Beverages|231859000000|47443000000|2023-03-31
 B|2023|The Americas, Food and Beverages|64920000000|15974000000|2023-03-31
 B|2023|Asia and Oceania, Food and Beverages|140465000000|18711000000|2023-03-31
@@ -45,7 +45,7 @@ B|2025|The Americas, Food and Beverages|91822000000|25769000000|2025-03-31
 B|2025|Asia and Oceania, Food and Beverages|134803000000|10794000000|2025-03-31
 B|2025|Europe, Food and Beverages|12130000000|143000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27078000000|80000000|2025-03-31
-B|2026|Japan, Food and Beverages, Reportable segments [member]|220386000000|27668000000|2026-03-31
+B|2026|Japan, Food and Beverages|220386000000|27668000000|2026-03-31
 B|2026|The Americas, Food and Beverages|91120000000|23798000000|2026-03-31
 B|2026|Asia and Oceania, Food and Beverages|136209000000|12611000000|2026-03-31
 B|2026|Europe, Food and Beverages|12694000000|-91000000|2026-03-31

@@ -1,4 +1,4 @@
-#|4385|株式会社メルカリ|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 5 FYs
+#|4385|株式会社メルカリ|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 5 FYs
 B|2022|Japan Region|99757000000|16624000000|2022-06-30
 B|2022|US|41611000000|-12135000000|2022-06-30
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5680000000|-214000000|2022-06-30

@@ -1,12 +1,12 @@
-#|2984|ヤマイチエステート株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 6 FYs
-B|2021|Real estate development and leasing, Reportable segment [member]|2483073000|734433000|2021-03-31
-B|2021|Real estate development and sales, Reportable segment [member]|5673906000|1135683000|2021-03-31
-B|2021|Condominiums, Reportable segment [member]|6606362000|481138000|2021-03-31
+#|2984|ヤマイチエステート株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Real estate development and leasing|2483073000|734433000|2021-03-31
+B|2021|Real estate development and sales|5673906000|1135683000|2021-03-31
+B|2021|Condominiums|6606362000|481138000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|261216000|72107000|2021-03-31
-B|2022|Real estate development and leasing, Reportable segment [member]|2412308000|804894000|2022-03-31
+B|2022|Real estate development and leasing|2412308000|804894000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|269761000|83714000|2022-03-31
-B|2022|Real estate development and sales, Reportable segment [member]|5982440000|1888029000|2022-03-31
-B|2022|Condominiums, Reportable segment [member]|10513232000|684621000|2022-03-31
+B|2022|Real estate development and sales|5982440000|1888029000|2022-03-31
+B|2022|Condominiums|10513232000|684621000|2022-03-31
 B|2023|Real estate development and leasing|2466090000|824055000|2023-03-31
 B|2023|Real estate development and sales|5609457000|1318252000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|268038000|66252000|2023-03-31

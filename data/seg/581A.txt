@@ -1,4 +1,4 @@
-#|581A|GO株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-05-31 · 2 FYs
+#|581A|GO株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 2 FYs
 B|2025|GO segment|27256000000|8494000000|2025-05-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4178000000|13000000|2025-05-31
 B|2026|GO segment|37782000000|14835000000|2026-05-31

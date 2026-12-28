@@ -1,4 +1,4 @@
-#|8165|株式会社千趣会|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+#|8165|株式会社千趣会|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Mail-order business|101279000000|-5707000000|2017-12-31
 B|2017|Bridal business|18132000000|963000000|2017-12-31
 B|2017|Corporates business|4833000000|375000000|2017-12-31

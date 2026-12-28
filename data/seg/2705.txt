@@ -1,33 +1,33 @@
-#|2705|株式会社大戸屋ホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Domestic company store, Reportable segments [member]|14564976000|90995000|2018-03-31
-B|2018|Domestic franchise, Reportable segments [member]|8188280000|1059059000|2018-03-31
-B|2018|Overseas company store, Reportable segments [member]|2963752000|-75166000|2018-03-31
-B|2018|Overseas franchise, Reportable segments [member]|207991000|83876000|2018-03-31
+#|2705|株式会社大戸屋ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Domestic company store|14564976000|90995000|2018-03-31
+B|2018|Domestic franchise|8188280000|1059059000|2018-03-31
+B|2018|Overseas company store|2963752000|-75166000|2018-03-31
+B|2018|Overseas franchise|207991000|83876000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|340329000|46251000|2018-03-31
-B|2019|Domestic franchise, Reportable segments [member]|7874116000|1014812000|2019-03-31
-B|2019|Domestic company store, Reportable segments [member]|14340949000|-178399000|2019-03-31
-B|2019|Overseas company store, Reportable segments [member]|2966079000|46878000|2019-03-31
-B|2019|Overseas franchise, Reportable segments [member]|231629000|109309000|2019-03-31
+B|2019|Domestic franchise|7874116000|1014812000|2019-03-31
+B|2019|Domestic company store|14340949000|-178399000|2019-03-31
+B|2019|Overseas company store|2966079000|46878000|2019-03-31
+B|2019|Overseas franchise|231629000|109309000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|316309000|38429000|2019-03-31
-B|2020|Domestic company store, Reportable segments [member]|13509937000|-862604000|2020-03-31
-B|2020|Domestic franchise, Reportable segments [member]|7534131000|863395000|2020-03-31
-B|2020|Overseas company store, Reportable segments [member]|2967285000|12382000|2020-03-31
-B|2020|Overseas franchise, Reportable segments [member]|224275000|112236000|2020-03-31
+B|2020|Domestic company store|13509937000|-862604000|2020-03-31
+B|2020|Domestic franchise|7534131000|863395000|2020-03-31
+B|2020|Overseas company store|2967285000|12382000|2020-03-31
+B|2020|Overseas franchise|224275000|112236000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|344033000|38717000|2020-03-31
-B|2021|Domestic company store, Reportable segments [member]|9112979000|-2378977000|2021-03-31
-B|2021|Domestic franchise, Reportable segments [member]|4884104000|313217000|2021-03-31
-B|2021|Overseas company store, Reportable segments [member]|1788304000|-373803000|2021-03-31
-B|2021|Overseas franchise, Reportable segments [member]|174320000|67723000|2021-03-31
+B|2021|Domestic company store|9112979000|-2378977000|2021-03-31
+B|2021|Domestic franchise|4884104000|313217000|2021-03-31
+B|2021|Overseas company store|1788304000|-373803000|2021-03-31
+B|2021|Overseas franchise|174320000|67723000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|179459000|-2534000|2021-03-31
-B|2022|Domestic company store, Reportable segments [member]|10796000000|-728000000|2022-03-31
-B|2022|Domestic franchise, Reportable segments [member]|5559000000|858000000|2022-03-31
-B|2022|Overseas company store, Reportable segments [member]|2117000000|-244000000|2022-03-31
-B|2022|Overseas franchise, Reportable segments [member]|164000000|73000000|2022-03-31
+B|2022|Domestic company store|10796000000|-728000000|2022-03-31
+B|2022|Domestic franchise|5559000000|858000000|2022-03-31
+B|2022|Overseas company store|2117000000|-244000000|2022-03-31
+B|2022|Overseas franchise|164000000|73000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|195000000|8000000|2022-03-31
-B|2023|Domestic company store, Reportable segments [member]|13349000000|-397000000|2023-03-31
-B|2023|Domestic franchise, Reportable segments [member]|7104000000|1260000000|2023-03-31
-B|2023|Overseas company store, Reportable segments [member]|2709000000|-148000000|2023-03-31
-B|2023|Overseas franchise, Reportable segments [member]|272000000|115000000|2023-03-31
+B|2023|Domestic company store|13349000000|-397000000|2023-03-31
+B|2023|Domestic franchise|7104000000|1260000000|2023-03-31
+B|2023|Overseas company store|2709000000|-148000000|2023-03-31
+B|2023|Overseas franchise|272000000|115000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|410000000|79000000|2023-03-31
 B|2024|Domestic company store|16514000000|643000000|2024-03-31
 B|2024|Domestic franchise|7621000000|1622000000|2024-03-31

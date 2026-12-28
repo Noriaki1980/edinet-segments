@@ -1,16 +1,16 @@
-#|7417|株式会社南陽|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Construction machinery, Reportable segments[member]|12999000000|1477000000|2018-03-31
-B|2018|Industrial machine, Reportable segments[member]|22771000000|1358000000|2018-03-31
-B|2018|Macadamizing, Reportable segments[member]|408000000|13000000|2018-03-31
-B|2019|Construction machinery, Reportable segments[member]|13087000000|1703000000|2019-03-31
-B|2019|Industrial machine, Reportable segments[member]|25024000000|1377000000|2019-03-31
-B|2019|Macadamizing, Reportable segments[member]|443000000|24000000|2019-03-31
-B|2020|Construction machinery, Reportable segments[member]|12914000000|1527000000|2020-03-31
-B|2020|Industrial machine, Reportable segments[member]|20928000000|1040000000|2020-03-31
-B|2020|Macadamizing, Reportable segments[member]|476000000|25000000|2020-03-31
-B|2021|Construction machinery, Reportable segments[member]|12945000000|1347000000|2021-03-31
-B|2021|Industrial machine, Reportable segments[member]|18972000000|941000000|2021-03-31
-B|2021|Macadamizing, Reportable segments[member]|488000000|60000000|2021-03-31
+#|7417|株式会社南陽|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction machinery|12999000000|1477000000|2018-03-31
+B|2018|Industrial machine|22771000000|1358000000|2018-03-31
+B|2018|Macadamizing|408000000|13000000|2018-03-31
+B|2019|Construction machinery|13087000000|1703000000|2019-03-31
+B|2019|Industrial machine|25024000000|1377000000|2019-03-31
+B|2019|Macadamizing|443000000|24000000|2019-03-31
+B|2020|Construction machinery|12914000000|1527000000|2020-03-31
+B|2020|Industrial machine|20928000000|1040000000|2020-03-31
+B|2020|Macadamizing|476000000|25000000|2020-03-31
+B|2021|Construction machinery|12945000000|1347000000|2021-03-31
+B|2021|Industrial machine|18972000000|941000000|2021-03-31
+B|2021|Macadamizing|488000000|60000000|2021-03-31
 B|2022|Construction machinery|13387000000|1681000000|2022-03-31
 B|2022|Industrial machine|20962000000|1254000000|2022-03-31
 B|2022|Macadamizing|468000000|-14000000|2022-03-31
@@ -24,5 +24,5 @@ B|2025|Construction machinery|13673000000|1894000000|2025-03-31
 B|2025|Industrial machine|22304000000|1681000000|2025-03-31
 B|2025|Macadamizing|556000000|8000000|2025-03-31
 B|2026|Construction machinery|14390000000|2118000000|2026-03-31
-B|2026|Industrial machine, Reportable segments[member]|21988000000|1418000000|2026-03-31
+B|2026|Industrial machine|21988000000|1418000000|2026-03-31
 B|2026|Macadamizing|436000000|47000000|2026-03-31

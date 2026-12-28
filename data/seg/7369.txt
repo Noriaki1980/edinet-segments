@@ -1,4 +1,4 @@
-#|7369|株式会社メイホーホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 7 FYs
+#|7369|株式会社メイホーホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 7 FYs
 B|2020|Construction related business|2569631000|371858000|2020-06-30
 B|2020|Human resource related business|990876000|94882000|2020-06-30
 B|2020|Construction business|1108359000|96254000|2020-06-30

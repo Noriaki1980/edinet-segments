@@ -1,4 +1,4 @@
-#|2492|株式会社インフォマート|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+#|2492|株式会社インフォマート|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Ordering System|4127099000|1913251000|2017-12-31
 B|2017|Foods Standards Databese|1268525000|537942000|2017-12-31
 B|2017|ES Transaction System|1278288000|-621156000|2017-12-31

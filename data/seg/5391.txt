@@ -1,28 +1,28 @@
-#|5391|株式会社エーアンドエーマテリアル|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Construction and building materials, Reportable segments [member]|17334000000|2425000000|2018-03-31
-B|2018|Industrial goods and engineering, Reportable segments [member]|21826000000|1149000000|2018-03-31
+#|5391|株式会社エーアンドエーマテリアル|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction and building materials|17334000000|2425000000|2018-03-31
+B|2018|Industrial goods and engineering|21826000000|1149000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|47000000|31000000|2018-03-31
-B|2019|Construction and building materials, Reportable segments [member]|18972000000|2840000000|2019-03-31
-B|2019|Industrial goods and engineering, Reportable segments [member]|22262000000|1085000000|2019-03-31
+B|2019|Construction and building materials|18972000000|2840000000|2019-03-31
+B|2019|Industrial goods and engineering|22262000000|1085000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50000000|29000000|2019-03-31
-B|2020|Construction and building materials, Reportable segments [member]|20120000000|3422000000|2020-03-31
-B|2020|Industrial goods and engineering, Reportable segments [member]|22597000000|1213000000|2020-03-31
+B|2020|Construction and building materials|20120000000|3422000000|2020-03-31
+B|2020|Industrial goods and engineering|22597000000|1213000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44000000|17000000|2020-03-31
-B|2021|Construction and building materials, Reportable segments [member]|16387000000|2238000000|2021-03-31
-B|2021|Industrial goods and engineering, Reportable segments [member]|20771000000|560000000|2021-03-31
+B|2021|Construction and building materials|16387000000|2238000000|2021-03-31
+B|2021|Industrial goods and engineering|20771000000|560000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45000000|21000000|2021-03-31
-B|2022|Construction and building materials, Reportable segments [member]|15837000000|2010000000|2022-03-31
-B|2022|Industrial goods and engineering, Reportable segments [member]|20032000000|651000000|2022-03-31
+B|2022|Construction and building materials|15837000000|2010000000|2022-03-31
+B|2022|Industrial goods and engineering|20032000000|651000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54000000|27000000|2022-03-31
-B|2023|Construction and building materials, Reportable segments [member]|16369000000|1823000000|2023-03-31
+B|2023|Construction and building materials|16369000000|1823000000|2023-03-31
 B|2023|Industrial goods and engineering|22774000000|994000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56000000|30000000|2023-03-31
-B|2024|Construction and building materials, Reportable segments [member]|17584000000|2640000000|2024-03-31
+B|2024|Construction and building materials|17584000000|2640000000|2024-03-31
 B|2024|Industrial goods and engineering|23637000000|1153000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|59000000|35000000|2024-03-31
 B|2025|Construction and building materials|18688000000|2450000000|2025-03-31
 B|2025|Industrial goods and engineering|24675000000|1414000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|57000000|35000000|2025-03-31
-B|2026|Construction and building materials, Reportable segments [member]|23067000000|2253000000|2026-03-31
+B|2026|Construction and building materials|23067000000|2253000000|2026-03-31
 B|2026|Industrial goods and engineering|22575000000|1323000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56000000|35000000|2026-03-31

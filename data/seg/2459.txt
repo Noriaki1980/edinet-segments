@@ -1,15 +1,15 @@
-#|2459|アウンコンサルティング株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2022-05-31 · 7 FYs
-B|2016|Marketing business, Reportable segment [member]|1837859000|163877000|2016-05-31
-B|2016|Asset business, Reportable segment [member]|24055000|-8501000|2016-05-31
-B|2017|Marketing business, Reportable segment [member]|1878379000|207051000|2017-05-31
-B|2017|Asset business, Reportable segment [member]|36851000|-17773000|2017-05-31
-B|2018|Marketing business, Reportable segment [member]|1794576000|167391000|2018-05-31
-B|2018|Asset business, Reportable segment [member]|102298000|-302000|2018-05-31
-B|2019|Marketing business, Reportable segment [member]|1776049000|158616000|2019-05-31
-B|2019|Asset business, Reportable segment [member]|103341000|7226000|2019-05-31
-B|2020|Marketing business, Reportable segment [member]|1909825000|197429000|2020-05-31
-B|2020|Asset business, Reportable segment [member]|18089000|-35731000|2020-05-31
-B|2021|Marketing business, Reportable segment [member]|1005096000|1200000|2021-05-31
-B|2021|Asset business, Reportable segment [member]|27754000|-27463000|2021-05-31
+#|2459|アウンコンサルティング株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-05-31 · 7 FYs
+B|2016|Marketing business|1837859000|163877000|2016-05-31
+B|2016|Asset business|24055000|-8501000|2016-05-31
+B|2017|Marketing business|1878379000|207051000|2017-05-31
+B|2017|Asset business|36851000|-17773000|2017-05-31
+B|2018|Marketing business|1794576000|167391000|2018-05-31
+B|2018|Asset business|102298000|-302000|2018-05-31
+B|2019|Marketing business|1776049000|158616000|2019-05-31
+B|2019|Asset business|103341000|7226000|2019-05-31
+B|2020|Marketing business|1909825000|197429000|2020-05-31
+B|2020|Asset business|18089000|-35731000|2020-05-31
+B|2021|Marketing business|1005096000|1200000|2021-05-31
+B|2021|Asset business|27754000|-27463000|2021-05-31
 B|2022|Marketing business|497229000|95280000|2022-05-31
 B|2022|Asset business|3034000|-14377000|2022-05-31

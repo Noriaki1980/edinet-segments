@@ -1,45 +1,45 @@
-#|6653|株式会社正興電機製作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Power systems business unit, Reportable segments[member]|4334000000|105000000|2017-12-31
-B|2017|Environmental energy and control systems business unit, Reportable segments[member]|11347000000|597000000|2017-12-31
-B|2017|IT system solutions business unit, Reportable segments[member]|1019000000|23000000|2017-12-31
+#|6653|株式会社正興電機製作所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Power systems business unit|4334000000|105000000|2017-12-31
+B|2017|Environmental energy and control systems business unit|11347000000|597000000|2017-12-31
+B|2017|IT system solutions business unit|1019000000|23000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3301000000|109000000|2017-12-31
-B|2018|Power systems business unit, Reportable segments[member]|5003000000|374000000|2018-12-31
-B|2018|Environmental energy and control systems business unit, Reportable segments[member]|12147000000|235000000|2018-12-31
-B|2018|IT system solutions business unit, Reportable segments[member]|996000000|95000000|2018-12-31
-B|2018|Services and Engineering Business Unit, Reportable segment [member]|2606000000|68000000|2018-12-31
+B|2018|Power systems business unit|5003000000|374000000|2018-12-31
+B|2018|Environmental energy and control systems business unit|12147000000|235000000|2018-12-31
+B|2018|IT system solutions business unit|996000000|95000000|2018-12-31
+B|2018|Services and Engineering Business Unit|2606000000|68000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1588000000|122000000|2018-12-31
-B|2019|Power systems business unit, Reportable segments[member]|5414000000|410000000|2019-12-31
-B|2019|Environmental energy and control systems business unit, Reportable segments[member]|11710000000|164000000|2019-12-31
-B|2019|IT system solutions business unit, Reportable segments[member]|1226000000|76000000|2019-12-31
+B|2019|Power systems business unit|5414000000|410000000|2019-12-31
+B|2019|Environmental energy and control systems business unit|11710000000|164000000|2019-12-31
+B|2019|IT system solutions business unit|1226000000|76000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1573000000|153000000|2019-12-31
-B|2019|Services and Engineering Business Unit, Reportable segment [member]|4589000000|102000000|2019-12-31
-B|2020|Power systems business unit, Reportable segments[member]|5950000000|492000000|2020-12-31
-B|2020|Environmental energy and control systems business unit, Reportable segments[member]|11731000000|556000000|2020-12-31
-B|2020|IT system solutions business unit, Reportable segments[member]|1237000000|73000000|2020-12-31
+B|2019|Services and Engineering Business Unit|4589000000|102000000|2019-12-31
+B|2020|Power systems business unit|5950000000|492000000|2020-12-31
+B|2020|Environmental energy and control systems business unit|11731000000|556000000|2020-12-31
+B|2020|IT system solutions business unit|1237000000|73000000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1536000000|81000000|2020-12-31
-B|2020|Services and Engineering Business Unit, Reportable segment [member]|2927000000|120000000|2020-12-31
-B|2021|Power systems business unit, Reportable segments[member]|7388000000|607000000|2021-12-31
-B|2021|Environmental energy and control systems business unit, Reportable segments[member]|11065000000|426000000|2021-12-31
-B|2021|IT system solutions business unit, Reportable segments[member]|1182000000|156000000|2021-12-31
+B|2020|Services and Engineering Business Unit|2927000000|120000000|2020-12-31
+B|2021|Power systems business unit|7388000000|607000000|2021-12-31
+B|2021|Environmental energy and control systems business unit|11065000000|426000000|2021-12-31
+B|2021|IT system solutions business unit|1182000000|156000000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1937000000|116000000|2021-12-31
-B|2021|Services and Engineering Business Unit, Reportable segment [member]|3022000000|99000000|2021-12-31
-B|2022|Power systems business unit, Reportable segments[member]|6910000000|672000000|2022-12-31
+B|2021|Services and Engineering Business Unit|3022000000|99000000|2021-12-31
+B|2022|Power systems business unit|6910000000|672000000|2022-12-31
 B|2022|Environmental energy and control systems business unit|10916000000|349000000|2022-12-31
 B|2022|IT system solutions business unit|1185000000|149000000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2018000000|244000000|2022-12-31
 B|2022|Services and Engineering Business Unit|3975000000|25000000|2022-12-31
-B|2023|Power systems business unit, Reportable segments[member]|6939000000|699000000|2023-12-31
+B|2023|Power systems business unit|6939000000|699000000|2023-12-31
 B|2023|Environmental energy and control systems business unit|10963000000|301000000|2023-12-31
 B|2023|IT system solutions business unit|1414000000|188000000|2023-12-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3086000000|380000000|2023-12-31
 B|2023|Services and Engineering Business Unit|4665000000|52000000|2023-12-31
 B|2024|Power systems business unit|8286000000|1045000000|2024-12-31
 B|2024|Environmental energy and control systems business unit|11880000000|338000000|2024-12-31
-B|2024|IT system solutions business unit, Reportable segments[member]|1565000000|228000000|2024-12-31
+B|2024|IT system solutions business unit|1565000000|228000000|2024-12-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2413000000|339000000|2024-12-31
 B|2024|Services and Engineering Business Unit|4953000000|63000000|2024-12-31
 B|2025|Power systems business unit|8247000000|1237000000|2025-12-31
 B|2025|Environmental energy and control systems business unit|12994000000|739000000|2025-12-31
-B|2025|IT system solutions business unit, Reportable segments[member]|1570000000|113000000|2025-12-31
+B|2025|IT system solutions business unit|1570000000|113000000|2025-12-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2426000000|388000000|2025-12-31
 B|2025|Services and Engineering Business Unit|6141000000|135000000|2025-12-31

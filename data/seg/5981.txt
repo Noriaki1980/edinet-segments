@@ -1,35 +1,35 @@
-#|5981|東京製綱株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Steel cable and wire related, Reportable segments [member]|27531000000|1912000000|2018-03-31
-B|2018|Steel code related, Reportable segments [member]|11436000000|534000000|2018-03-31
-B|2018|Development products related, Reportable segments [member]|14799000000|-401000000|2018-03-31
-B|2018|Real estate related, Reportable segments [member]|1215000000|329000000|2018-03-31
+#|5981|東京製綱株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Steel cable and wire related|27531000000|1912000000|2018-03-31
+B|2018|Steel code related|11436000000|534000000|2018-03-31
+B|2018|Development products related|14799000000|-401000000|2018-03-31
+B|2018|Real estate related|1215000000|329000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8553000000|719000000|2018-03-31
-B|2019|Steel cable and wire related, Reportable segments [member]|28084000000|1523000000|2019-03-31
-B|2019|Steel code related, Reportable segments [member]|10811000000|-939000000|2019-03-31
-B|2019|Development products related, Reportable segments [member]|14482000000|-737000000|2019-03-31
+B|2019|Steel cable and wire related|28084000000|1523000000|2019-03-31
+B|2019|Steel code related|10811000000|-939000000|2019-03-31
+B|2019|Development products related|14482000000|-737000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9387000000|678000000|2019-03-31
-B|2019|Real estate related, Reportable segments [member]|1201000000|329000000|2019-03-31
-B|2020|Steel cable and wire related, Reportable segments [member]|27266000000|1411000000|2020-03-31
-B|2020|Steel code related, Reportable segments [member]|9717000000|-1660000000|2020-03-31
-B|2020|Development products related, Reportable segments [member]|15810000000|-255000000|2020-03-31
+B|2019|Real estate related|1201000000|329000000|2019-03-31
+B|2020|Steel cable and wire related|27266000000|1411000000|2020-03-31
+B|2020|Steel code related|9717000000|-1660000000|2020-03-31
+B|2020|Development products related|15810000000|-255000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9006000000|505000000|2020-03-31
-B|2020|Real estate related, Reportable segments [member]|1288000000|318000000|2020-03-31
-B|2021|Steel cable and wire related, Reportable segments [member]|25698000000|1260000000|2021-03-31
-B|2021|Steel code related, Reportable segments [member]|7458000000|-1111000000|2021-03-31
-B|2021|Development products related, Reportable segments [member]|17613000000|-134000000|2021-03-31
-B|2021|Industrial machinery related, Reportable segment [member]|3197000000|82000000|2021-03-31
-B|2021|Energy and Real estate related, Reportable segment [member]|5214000000|602000000|2021-03-31
-B|2022|Steel cable and wire related, Reportable segments [member]|25202000000|1167000000|2022-03-31
-B|2022|Steel code related, Reportable segments [member]|8605000000|-827000000|2022-03-31
-B|2022|Development products related, Reportable segments [member]|18943000000|215000000|2022-03-31
-B|2022|Industrial machinery related, Reportable segment [member]|4252000000|460000000|2022-03-31
-B|2022|Energy and Real estate related, Reportable segment [member]|6776000000|605000000|2022-03-31
-B|2023|Steel cable and wire related, Reportable segments [member]|27156000000|2005000000|2023-03-31
-B|2023|Steel code related, Reportable segments [member]|9341000000|-849000000|2023-03-31
-B|2023|Development products related, Reportable segments [member]|19173000000|1289000000|2023-03-31
-B|2023|Industrial machinery related, Reportable segment [member]|4055000000|352000000|2023-03-31
-B|2023|Energy and Real estate related, Reportable segment [member]|7408000000|507000000|2023-03-31
-B|2024|Steel cable and wire related, Reportable segments [member]|27987000000|2640000000|2024-03-31
+B|2020|Real estate related|1288000000|318000000|2020-03-31
+B|2021|Steel cable and wire related|25698000000|1260000000|2021-03-31
+B|2021|Steel code related|7458000000|-1111000000|2021-03-31
+B|2021|Development products related|17613000000|-134000000|2021-03-31
+B|2021|Industrial machinery related|3197000000|82000000|2021-03-31
+B|2021|Energy and Real estate related|5214000000|602000000|2021-03-31
+B|2022|Steel cable and wire related|25202000000|1167000000|2022-03-31
+B|2022|Steel code related|8605000000|-827000000|2022-03-31
+B|2022|Development products related|18943000000|215000000|2022-03-31
+B|2022|Industrial machinery related|4252000000|460000000|2022-03-31
+B|2022|Energy and Real estate related|6776000000|605000000|2022-03-31
+B|2023|Steel cable and wire related|27156000000|2005000000|2023-03-31
+B|2023|Steel code related|9341000000|-849000000|2023-03-31
+B|2023|Development products related|19173000000|1289000000|2023-03-31
+B|2023|Industrial machinery related|4055000000|352000000|2023-03-31
+B|2023|Energy and Real estate related|7408000000|507000000|2023-03-31
+B|2024|Steel cable and wire related|27987000000|2640000000|2024-03-31
 B|2024|Steel code related|7479000000|-242000000|2024-03-31
 B|2024|Development products related|18054000000|770000000|2024-03-31
 B|2024|Industrial machinery related|4083000000|317000000|2024-03-31
@@ -39,7 +39,7 @@ B|2025|Steel code related|5513000000|1000000|2025-03-31
 B|2025|Development products related|17710000000|767000000|2025-03-31
 B|2025|Industrial machinery related|3711000000|209000000|2025-03-31
 B|2025|Energy and Real estate related|6984000000|367000000|2025-03-31
-B|2026|Steel cable and wire related, Reportable segments [member]|28229000000|2533000000|2026-03-31
+B|2026|Steel cable and wire related|28229000000|2533000000|2026-03-31
 B|2026|Steel code related|4750000000|-606000000|2026-03-31
 B|2026|Development products related|19869000000|2178000000|2026-03-31
 B|2026|Industrial machinery related|4451000000|275000000|2026-03-31

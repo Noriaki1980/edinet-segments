@@ -1,4 +1,4 @@
-#|3076|あいホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+#|3076|あいホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Security Equipment|12101000000|4644000000|2018-06-30
 B|2018|Card Equipment and Other Office Equipment|6364000000|926000000|2018-06-30
 B|2018|Peripheral Computer Equipment|15987000000|1901000000|2018-06-30

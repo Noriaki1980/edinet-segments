@@ -1,28 +1,28 @@
-#|4097|高圧ガス工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Gas business, Reportable segments[member]|60751845000|4856958000|2018-03-31
-B|2018|Chemical products business, Reportable segments[member]|18349482000|1234761000|2018-03-31
-B|2018|Other business, Reportable segments[member]|592102000|-33846000|2018-03-31
-B|2019|Gas business, Reportable segments[member]|63900551000|5001338000|2019-03-31
-B|2019|Chemical products business, Reportable segments[member]|17577528000|1111967000|2019-03-31
-B|2019|Other business, Reportable segments[member]|3193448000|119435000|2019-03-31
-B|2020|Gas business, Reportable segments[member]|62668314000|5129041000|2020-03-31
-B|2020|Chemical products business, Reportable segments[member]|17872227000|1316605000|2020-03-31
-B|2020|Other business, Reportable segments[member]|3057660000|6372000|2020-03-31
-B|2021|Gas business, Reportable segments[member]|56945091000|4128107000|2021-03-31
-B|2021|Chemical products business, Reportable segments[member]|16876097000|1476863000|2021-03-31
-B|2021|Other business, Reportable segments[member]|2732779000|-8318000|2021-03-31
-B|2022|Gas business, Reportable segments[member]|60594834000|4452212000|2022-03-31
-B|2022|Chemical products business, Reportable segments[member]|18501742000|1572679000|2022-03-31
-B|2022|Other business, Reportable segments[member]|3015999000|55046000|2022-03-31
-B|2023|Gas business, Reportable segments[member]|66994276000|5690379000|2023-03-31
-B|2023|Chemical products business, Reportable segments[member]|20658226000|937076000|2023-03-31
-B|2023|Other business, Reportable segments[member]|3253786000|-31616000|2023-03-31
-B|2024|Gas business, Reportable segments[member]|68304000000|6126000000|2024-03-31
-B|2024|Chemical products business, Reportable segments[member]|20521000000|1240000000|2024-03-31
-B|2024|Other business, Reportable segments[member]|3738000000|24000000|2024-03-31
-B|2025|Gas business, Reportable segments[member]|72807000000|6594000000|2025-03-31
+#|4097|高圧ガス工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Gas business|60751845000|4856958000|2018-03-31
+B|2018|Chemical products business|18349482000|1234761000|2018-03-31
+B|2018|Other business|592102000|-33846000|2018-03-31
+B|2019|Gas business|63900551000|5001338000|2019-03-31
+B|2019|Chemical products business|17577528000|1111967000|2019-03-31
+B|2019|Other business|3193448000|119435000|2019-03-31
+B|2020|Gas business|62668314000|5129041000|2020-03-31
+B|2020|Chemical products business|17872227000|1316605000|2020-03-31
+B|2020|Other business|3057660000|6372000|2020-03-31
+B|2021|Gas business|56945091000|4128107000|2021-03-31
+B|2021|Chemical products business|16876097000|1476863000|2021-03-31
+B|2021|Other business|2732779000|-8318000|2021-03-31
+B|2022|Gas business|60594834000|4452212000|2022-03-31
+B|2022|Chemical products business|18501742000|1572679000|2022-03-31
+B|2022|Other business|3015999000|55046000|2022-03-31
+B|2023|Gas business|66994276000|5690379000|2023-03-31
+B|2023|Chemical products business|20658226000|937076000|2023-03-31
+B|2023|Other business|3253786000|-31616000|2023-03-31
+B|2024|Gas business|68304000000|6126000000|2024-03-31
+B|2024|Chemical products business|20521000000|1240000000|2024-03-31
+B|2024|Other business|3738000000|24000000|2024-03-31
+B|2025|Gas business|72807000000|6594000000|2025-03-31
 B|2025|Chemical products business|21568000000|856000000|2025-03-31
 B|2025|Other business|3885000000|93000000|2025-03-31
-B|2026|Gas business, Reportable segments[member]|72797000000|6949000000|2026-03-31
+B|2026|Gas business|72797000000|6949000000|2026-03-31
 B|2026|Chemical products business|21694000000|756000000|2026-03-31
 B|2026|Other business|3509000000|-91000000|2026-03-31

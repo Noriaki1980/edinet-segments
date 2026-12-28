@@ -1,28 +1,28 @@
-#|6617|株式会社東光高岳|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Electric Equipment, Reportable segments [member]|52117000000|3896000000|2018-03-31
-B|2018|Metering, Reportable segments [member]|32103000000|2919000000|2018-03-31
-B|2018|Energy Solution, Reportable segments[member]|5406000000|-96000000|2018-03-31
-B|2018|Information and Applied Optics Inspection System, Reportable segments[member]|3798000000|-151000000|2018-03-31
+#|6617|株式会社東光高岳|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electric Equipment|52117000000|3896000000|2018-03-31
+B|2018|Metering|32103000000|2919000000|2018-03-31
+B|2018|Energy Solution|5406000000|-96000000|2018-03-31
+B|2018|Information and Applied Optics Inspection System|3798000000|-151000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1884000000|503000000|2018-03-31
-B|2019|Electric Equipment, Reportable segments [member]|52881000000|4242000000|2019-03-31
-B|2019|Metering, Reportable segments [member]|29465000000|2529000000|2019-03-31
-B|2019|Energy Solution, Reportable segments[member]|1888000000|-360000000|2019-03-31
-B|2019|Information and Applied Optics Inspection System, Reportable segments[member]|5018000000|-7000000|2019-03-31
+B|2019|Electric Equipment|52881000000|4242000000|2019-03-31
+B|2019|Metering|29465000000|2529000000|2019-03-31
+B|2019|Energy Solution|1888000000|-360000000|2019-03-31
+B|2019|Information and Applied Optics Inspection System|5018000000|-7000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1629000000|453000000|2019-03-31
-B|2020|Electric Equipment, Reportable segments [member]|53554000000|5171000000|2020-03-31
-B|2020|Metering, Reportable segments [member]|29642000000|1171000000|2020-03-31
-B|2020|Energy Solution, Reportable segments[member]|2794000000|-293000000|2020-03-31
-B|2020|Information and Applied Optics Inspection System, Reportable segments[member]|5069000000|113000000|2020-03-31
+B|2020|Electric Equipment|53554000000|5171000000|2020-03-31
+B|2020|Metering|29642000000|1171000000|2020-03-31
+B|2020|Energy Solution|2794000000|-293000000|2020-03-31
+B|2020|Information and Applied Optics Inspection System|5069000000|113000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2280000000|504000000|2020-03-31
-B|2021|Electric Equipment, Reportable segments [member]|52668000000|5937000000|2021-03-31
-B|2021|Metering, Reportable segments [member]|30361000000|1273000000|2021-03-31
-B|2021|Energy Solution, Reportable segments[member]|2456000000|-318000000|2021-03-31
-B|2021|Information and Applied Optics Inspection System, Reportable segments[member]|4410000000|-21000000|2021-03-31
+B|2021|Electric Equipment|52668000000|5937000000|2021-03-31
+B|2021|Metering|30361000000|1273000000|2021-03-31
+B|2021|Energy Solution|2456000000|-318000000|2021-03-31
+B|2021|Information and Applied Optics Inspection System|4410000000|-21000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2043000000|688000000|2021-03-31
-B|2022|Electric Equipment, Reportable segments [member]|57664000000|6355000000|2022-03-31
-B|2022|Metering, Reportable segments [member]|24247000000|1721000000|2022-03-31
-B|2022|Energy Solution, Reportable segments[member]|2768000000|-119000000|2022-03-31
-B|2022|Information and Applied Optics Inspection System, Reportable segments[member]|4805000000|532000000|2022-03-31
+B|2022|Electric Equipment|57664000000|6355000000|2022-03-31
+B|2022|Metering|24247000000|1721000000|2022-03-31
+B|2022|Energy Solution|2768000000|-119000000|2022-03-31
+B|2022|Information and Applied Optics Inspection System|4805000000|532000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2450000000|660000000|2022-03-31
 B|2023|Electric Equipment|56944000000|5214000000|2023-03-31
 B|2023|Metering|27953000000|2337000000|2023-03-31
@@ -31,7 +31,7 @@ B|2023|Applied Optics Inspection System|4150000000|1496000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|992000000|667000000|2023-03-31
 B|2024|Electric Equipment|62120000000|6978000000|2024-03-31
 B|2024|Metering|30601000000|4659000000|2024-03-31
-B|2024|GX, Reportable segment [member]|10334000000|313000000|2024-03-31
+B|2024|GX|10334000000|313000000|2024-03-31
 B|2024|Applied Optics Inspection System|3346000000|775000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|975000000|648000000|2024-03-31
 B|2025|Electric Equipment|59878000000|6210000000|2025-03-31
@@ -40,7 +40,7 @@ B|2025|Green Transformation Solution|10553000000|-206000000|2025-03-31
 B|2025|Applied Optics Inspection System|1979000000|238000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|978000000|633000000|2025-03-31
 B|2026|Electric Equipment|63864000000|9595000000|2026-03-31
-B|2026|Metering, Reportable segments [member]|33212000000|4591000000|2026-03-31
-B|2026|GX, Reportable segment [member]|12370000000|493000000|2026-03-31
+B|2026|Metering|33212000000|4591000000|2026-03-31
+B|2026|GX|12370000000|493000000|2026-03-31
 B|2026|Applied Optics Inspection System|1666000000|97000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|979000000|622000000|2026-03-31

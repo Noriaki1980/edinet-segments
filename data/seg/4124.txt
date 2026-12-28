@@ -1,8 +1,8 @@
-#|4124|大阪油化工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 7 FYs
-B|2020|Commissioned distillation, Reportable segment [member]|914922000|320851000|2020-09-30
-B|2020|Plant services, Reportable segment [member]|135845000|-8202000|2020-09-30
-B|2021|Commissioned distillation, Reportable segment [member]|1067732000|391574000|2021-09-30
-B|2021|Plant services, Reportable segment [member]|148398000|-46644000|2021-09-30
+#|4124|大阪油化工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 7 FYs
+B|2020|Commissioned distillation|914922000|320851000|2020-09-30
+B|2020|Plant services|135845000|-8202000|2020-09-30
+B|2021|Commissioned distillation|1067732000|391574000|2021-09-30
+B|2021|Plant services|148398000|-46644000|2021-09-30
 B|2022|Commissioned distillation|1113340000|414908000|2022-09-30
 B|2022|Plant services|66803000|-42172000|2022-09-30
 B|2023|Commissioned distillation|1088685000|400046000|2023-09-30
@@ -12,4 +12,4 @@ B|2024|Plant services|112632000|-36374000|2024-09-30
 B|2025|Commissioned distillation|1098992000|467471000|2025-09-30
 B|2025|Plant services|79081000|-48488000|2025-09-30
 B|2026|Commissioned distillation|1075992000|464754000|2026-09-30
-B|2026|Plant services, Reportable segment [member]|296395000|48914000|2026-09-30
+B|2026|Plant services|296395000|48914000|2026-09-30

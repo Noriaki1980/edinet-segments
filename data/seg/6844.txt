@@ -1,4 +1,4 @@
-#|6844|新電元工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6844|新電元工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Devices business|34275000000|4315000000|2018-03-31
 B|2018|Car electronics business|49090000000|7716000000|2018-03-31
 B|2018|Next generation energy business|7595000000|-1944000000|2018-03-31

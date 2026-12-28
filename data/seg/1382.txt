@@ -1,4 +1,4 @@
-#|1382|株式会社ホーブ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+#|1382|株式会社ホーブ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Strawberry and fruit business|3456813000|122179000|2018-06-30
 B|2018|Seeds and seedlings business|41406000|3342000|2018-06-30
 B|2018|Seed potato business|282422000|-31896000|2018-06-30

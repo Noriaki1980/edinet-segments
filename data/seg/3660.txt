@@ -1,20 +1,20 @@
-#|3660|株式会社アイスタイル|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
-B|2018|On platform business, Reportable segment [member]|7335000000|2645000000|2018-06-30
-B|2018|Beauty service business, Reportable segment [member]|12142000000|621000000|2018-06-30
-B|2018|Global business, Reportable segment [member]|7646000000|-11000000|2018-06-30
-B|2018|Other business, Reportable segment [member]|1346000000|436000000|2018-06-30
-B|2019|On platform business, Reportable segment [member]|7635000000|2254000000|2019-06-30
-B|2019|Beauty service business, Reportable segment [member]|14274000000|559000000|2019-06-30
-B|2019|Global business, Reportable segment [member]|9141000000|-27000000|2019-06-30
-B|2019|Other business, Reportable segment [member]|1142000000|76000000|2019-06-30
-B|2020|On platform business, Reportable segment [member]|7720000000|1194000000|2020-06-30
-B|2020|Beauty service business, Reportable segment [member]|15300000000|-685000000|2020-06-30
-B|2020|Global business, Reportable segment [member]|6168000000|-789000000|2020-06-30
-B|2020|Other business, Reportable segment [member]|1376000000|-213000000|2020-06-30
-B|2021|On platform business, Reportable segment [member]|6981000000|1313000000|2021-06-30
-B|2021|Beauty service business, Reportable segment [member]|18260000000|-271000000|2021-06-30
-B|2021|Global business, Reportable segment [member]|4660000000|-157000000|2021-06-30
-B|2021|Other business, Reportable segment [member]|1049000000|-18000000|2021-06-30
+#|3660|株式会社アイスタイル|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
+B|2018|On platform business|7335000000|2645000000|2018-06-30
+B|2018|Beauty service business|12142000000|621000000|2018-06-30
+B|2018|Global business|7646000000|-11000000|2018-06-30
+B|2018|Other business|1346000000|436000000|2018-06-30
+B|2019|On platform business|7635000000|2254000000|2019-06-30
+B|2019|Beauty service business|14274000000|559000000|2019-06-30
+B|2019|Global business|9141000000|-27000000|2019-06-30
+B|2019|Other business|1142000000|76000000|2019-06-30
+B|2020|On platform business|7720000000|1194000000|2020-06-30
+B|2020|Beauty service business|15300000000|-685000000|2020-06-30
+B|2020|Global business|6168000000|-789000000|2020-06-30
+B|2020|Other business|1376000000|-213000000|2020-06-30
+B|2021|On platform business|6981000000|1313000000|2021-06-30
+B|2021|Beauty service business|18260000000|-271000000|2021-06-30
+B|2021|Global business|4660000000|-157000000|2021-06-30
+B|2021|Other business|1049000000|-18000000|2021-06-30
 B|2022|On platform business|7317000000|903000000|2022-06-30
 B|2022|Beauty service business|21902000000|338000000|2022-06-30
 B|2022|Global business|4247000000|-209000000|2022-06-30
@@ -26,12 +26,12 @@ B|2023|Other business|1338000000|-13000000|2023-06-30
 B|2024|Marketing Solution business|8344000000|1617000000|2024-06-30
 B|2024|Retail business|42145000000|2636000000|2024-06-30
 B|2024|Global business|3935000000|-209000000|2024-06-30
-B|2024|Other business, Reportable segment [member]|1661000000|252000000|2024-06-30
+B|2024|Other business|1661000000|252000000|2024-06-30
 B|2025|Marketing Solution business|9651000000|2822000000|2025-06-30
 B|2025|Retail business|53463000000|3115000000|2025-06-30
 B|2025|Global business|4174000000|-176000000|2025-06-30
-B|2025|Other business, Reportable segment [member]|1480000000|188000000|2025-06-30
-B|2026|Marketing Solution business, Reportable segment [member]|12083000000|3516000000|2026-06-30
+B|2025|Other business|1480000000|188000000|2025-06-30
+B|2026|Marketing Solution business|12083000000|3516000000|2026-06-30
 B|2026|Retail business|61695000000|3599000000|2026-06-30
 B|2026|Global business|5757000000|-356000000|2026-06-30
 B|2026|Other business|2272000000|191000000|2026-06-30

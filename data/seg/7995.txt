@@ -1,4 +1,4 @@
-#|7995|株式会社バルカー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|7995|株式会社バルカー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Seal Business|32425000000|4741000000|2018-03-31
 B|2018|High Performance Plastics Business|12446000000|492000000|2018-03-31
 B|2018|Other Business|2720000000|140000000|2018-03-31

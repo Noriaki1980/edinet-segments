@@ -1,21 +1,21 @@
-#|4619|日本特殊塗料株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Paint coating related, Reportable segments [member]|16124000000|448000000|2018-03-31
-B|2018|Automobile products related, Reportable segments [member]|41122000000|2830000000|2018-03-31
+#|4619|日本特殊塗料株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Paint coating related|16124000000|448000000|2018-03-31
+B|2018|Automobile products related|41122000000|2830000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13000000|6000000|2018-03-31
-B|2019|Paint coating related, Reportable segments [member]|15973000000|107000000|2019-03-31
-B|2019|Automobile products related, Reportable segments [member]|43430000000|2858000000|2019-03-31
+B|2019|Paint coating related|15973000000|107000000|2019-03-31
+B|2019|Automobile products related|43430000000|2858000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13000000|6000000|2019-03-31
-B|2020|Paint coating related, Reportable segments [member]|16191000000|277000000|2020-03-31
-B|2020|Automobile products related, Reportable segments [member]|40985000000|2543000000|2020-03-31
+B|2020|Paint coating related|16191000000|277000000|2020-03-31
+B|2020|Automobile products related|40985000000|2543000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13000000|6000000|2020-03-31
-B|2021|Paint coating related, Reportable segments [member]|14846000000|199000000|2021-03-31
-B|2021|Automobile products related, Reportable segments [member]|33143000000|650000000|2021-03-31
+B|2021|Paint coating related|14846000000|199000000|2021-03-31
+B|2021|Automobile products related|33143000000|650000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15000000|8000000|2021-03-31
-B|2022|Paint coating related, Reportable segments [member]|19351000000|373000000|2022-03-31
-B|2022|Automobile products related, Reportable segments [member]|35412000000|1100000000|2022-03-31
+B|2022|Paint coating related|19351000000|373000000|2022-03-31
+B|2022|Automobile products related|35412000000|1100000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15000000|7000000|2022-03-31
-B|2023|Paint coating related, Reportable segments [member]|20565000000|-113000000|2023-03-31
-B|2023|Automobile products related, Reportable segments [member]|40157000000|1737000000|2023-03-31
+B|2023|Paint coating related|20565000000|-113000000|2023-03-31
+B|2023|Automobile products related|40157000000|1737000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15000000|7000000|2023-03-31
 B|2024|Paint coating related|20612000000|456000000|2024-03-31
 B|2024|Automobile products related|44066000000|3439000000|2024-03-31

@@ -1,18 +1,18 @@
-#|3024|クリエイト株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Pipes and engineering plastics, Reportable segments [member]|30772671000|400615000|2018-03-31
-B|2018|Construction related, Reportable segment [member]|278160000|-53718000|2018-03-31
-B|2019|Pipes and engineering plastics, Reportable segments [member]|31781454000|330264000|2019-03-31
-B|2019|Construction related, Reportable segment [member]|306146000|-19201000|2019-03-31
-B|2020|Pipes and engineering plastics, Reportable segments [member]|31675704000|248142000|2020-03-31
-B|2020|Construction related, Reportable segment [member]|321832000|-19788000|2020-03-31
-B|2021|Pipes and engineering plastics, Reportable segments [member]|29348362000|-46770000|2021-03-31
-B|2021|Construction related, Reportable segment [member]|281605000|-33252000|2021-03-31
-B|2022|Pipes and engineering plastics, Reportable segments [member]|31334622000|343591000|2022-03-31
-B|2022|Construction related, Reportable segment [member]|191032000|-72547000|2022-03-31
-B|2023|Pipes and engineering plastics, Reportable segments [member]|34398015000|672019000|2023-03-31
+#|3024|クリエイト株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Pipes and engineering plastics|30772671000|400615000|2018-03-31
+B|2018|Construction related|278160000|-53718000|2018-03-31
+B|2019|Pipes and engineering plastics|31781454000|330264000|2019-03-31
+B|2019|Construction related|306146000|-19201000|2019-03-31
+B|2020|Pipes and engineering plastics|31675704000|248142000|2020-03-31
+B|2020|Construction related|321832000|-19788000|2020-03-31
+B|2021|Pipes and engineering plastics|29348362000|-46770000|2021-03-31
+B|2021|Construction related|281605000|-33252000|2021-03-31
+B|2022|Pipes and engineering plastics|31334622000|343591000|2022-03-31
+B|2022|Construction related|191032000|-72547000|2022-03-31
+B|2023|Pipes and engineering plastics|34398015000|672019000|2023-03-31
 B|2023|Construction related|407621000|-16041000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|75554000|26103000|2023-03-31
-B|2024|Pipes and engineering plastics, Reportable segments [member]|35191738000|780812000|2024-03-31
+B|2024|Pipes and engineering plastics|35191738000|780812000|2024-03-31
 B|2024|Construction related|341182000|-490493000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|327613000|124495000|2024-03-31
 B|2025|Pipes and engineering plastics|36089187000|627611000|2025-03-31

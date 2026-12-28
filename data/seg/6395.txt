@@ -1,27 +1,27 @@
-#|6395|株式会社タダノ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2019|Japan, Reportable segments [member]|110740000000|15723000000|2019-03-31
-B|2019|Europe, Reportable segments [member]|21870000000|-1123000000|2019-03-31
-B|2019|America, Reportable segments [member]|40700000000|1529000000|2019-03-31
+#|6395|株式会社タダノ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2019|Japan|110740000000|15723000000|2019-03-31
+B|2019|Europe|21870000000|-1123000000|2019-03-31
+B|2019|America|40700000000|1529000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15139000000|294000000|2019-03-31
-B|2020|Japan, Reportable segments [member]|121414000000|17048000000|2020-03-31
-B|2020|Europe, Reportable segments [member]|32074000000|-4702000000|2020-03-31
-B|2020|America, Reportable segments [member]|58708000000|3719000000|2020-03-31
+B|2020|Japan|121414000000|17048000000|2020-03-31
+B|2020|Europe|32074000000|-4702000000|2020-03-31
+B|2020|America|58708000000|3719000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15753000000|-14000000|2020-03-31
-B|2021|Japan, Reportable segments [member]|102508000000|8272000000|2021-03-31
-B|2021|Europe, Reportable segments [member]|33393000000|-12557000000|2021-03-31
-B|2021|America, Reportable segments [member]|37137000000|-238000000|2021-03-31
+B|2021|Japan|102508000000|8272000000|2021-03-31
+B|2021|Europe|33393000000|-12557000000|2021-03-31
+B|2021|America|37137000000|-238000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13000000000|213000000|2021-03-31
-B|2021|Japan, Reportable segments [member]|100941000000|12241000000|2021-12-31
-B|2021|Europe, Reportable segments [member]|36986000000|-9489000000|2021-12-31
-B|2021|America, Reportable segments [member]|46839000000|1664000000|2021-12-31
+B|2021|Japan|100941000000|12241000000|2021-12-31
+B|2021|Europe|36986000000|-9489000000|2021-12-31
+B|2021|America|46839000000|1664000000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20893000000|752000000|2021-12-31
-B|2022|Japan, Reportable segments [member]|100941000000|12241000000|2022-03-31
-B|2022|Europe, Reportable segments [member]|36986000000|-9489000000|2022-03-31
-B|2022|America, Reportable segments [member]|46839000000|1664000000|2022-03-31
+B|2022|Japan|100941000000|12241000000|2022-03-31
+B|2022|Europe|36986000000|-9489000000|2022-03-31
+B|2022|America|46839000000|1664000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20893000000|752000000|2022-03-31
-B|2022|Japan, Reportable segments [member]|74530000000|9775000000|2022-12-31
-B|2022|Europe, Reportable segments [member]|36467000000|-9949000000|2022-12-31
-B|2022|America, Reportable segments [member]|61267000000|5048000000|2022-12-31
+B|2022|Japan|74530000000|9775000000|2022-12-31
+B|2022|Europe|36467000000|-9949000000|2022-12-31
+B|2022|America|61267000000|5048000000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20667000000|1933000000|2022-12-31
 B|2023|Japan|121294000000|26202000000|2023-12-31
 B|2023|Europe|43834000000|-13834000000|2023-12-31
@@ -29,12 +29,12 @@ B|2023|America|93874000000|7101000000|2023-12-31
 B|2023|Oceania|15119000000|2097000000|2023-12-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6144000000|876000000|2023-12-31
 B|2024|Japan|132755000000|27181000000|2024-12-31
-B|2024|Europe, Reportable segments [member]|32404000000|-11526000000|2024-12-31
+B|2024|Europe|32404000000|-11526000000|2024-12-31
 B|2024|America|104121000000|6481000000|2024-12-31
 B|2024|Oceania|15552000000|1343000000|2024-12-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6666000000|617000000|2024-12-31
 B|2025|Japan|147728000000|20169000000|2025-12-31
 B|2025|Europe|44539000000|-3278000000|2025-12-31
-B|2025|America, Reportable segments [member]|140748000000|2515000000|2025-12-31
+B|2025|America|140748000000|2515000000|2025-12-31
 B|2025|Oceania|10611000000|478000000|2025-12-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5849000000|387000000|2025-12-31

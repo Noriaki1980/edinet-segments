@@ -1,19 +1,19 @@
-#|3195|株式会社ジェネレーションパス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-10-31 · 9 FYs
-B|2017|EC Marketing business, Reportable segments [member]|6424170000|98956000|2017-10-31
-B|2017|Product planning-related business, Reportable segments [member]|1154003000|125346000|2017-10-31
+#|3195|株式会社ジェネレーションパス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
+B|2017|EC Marketing business|6424170000|98956000|2017-10-31
+B|2017|Product planning-related business|1154003000|125346000|2017-10-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54738000|15743000|2017-10-31
-B|2018|EC Marketing business, Reportable segments [member]|6907871000|349925000|2018-10-31
-B|2018|Product planning-related business, Reportable segments [member]|1315048000|79723000|2018-10-31
-B|2018|Act interior group business, Reportable segments [member]|462548000|13631000|2018-10-31
+B|2018|EC Marketing business|6907871000|349925000|2018-10-31
+B|2018|Product planning-related business|1315048000|79723000|2018-10-31
+B|2018|Act interior group business|462548000|13631000|2018-10-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|92654000|16668000|2018-10-31
-B|2019|EC Marketing business, Reportable segments [member]|7620624000|149301000|2019-10-31
-B|2019|Product planning-related business, Reportable segments [member]|2005781000|108285000|2019-10-31
+B|2019|EC Marketing business|7620624000|149301000|2019-10-31
+B|2019|Product planning-related business|2005781000|108285000|2019-10-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|39975000|20640000|2019-10-31
-B|2020|EC Marketing business, Reportable segments [member]|9901216000|424863000|2020-10-31
-B|2020|Product planning-related business, Reportable segments [member]|2594467000|84297000|2020-10-31
+B|2020|EC Marketing business|9901216000|424863000|2020-10-31
+B|2020|Product planning-related business|2594467000|84297000|2020-10-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|102101000|26868000|2020-10-31
-B|2021|EC Marketing business, Reportable segments [member]|10864934000|360101000|2021-10-31
-B|2021|Product planning-related business, Reportable segments [member]|2253097000|-32103000|2021-10-31
+B|2021|EC Marketing business|10864934000|360101000|2021-10-31
+B|2021|Product planning-related business|2253097000|-32103000|2021-10-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|106088000|22804000|2021-10-31
 B|2022|Product planning-related business|3352949000|98179000|2022-10-31
 B|2022|EC Marketing business|12466676000|267798000|2022-10-31

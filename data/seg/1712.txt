@@ -1,4 +1,4 @@
-#|1712|株式会社ダイセキ環境ソリューション|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-02-28 · 9 FYs
+#|1712|株式会社ダイセキ環境ソリューション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-02-28 · 9 FYs
 B|2019|Soil Investigation and Measures Business|11789365000|1297970000|2019-02-28
 B|2019|Gypsum Board Recycle Business|1514947000|299827000|2019-02-28
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|888828000|117520000|2019-02-28
@@ -11,7 +11,7 @@ B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2021|Soil Investigation and Measures Business|12027000000|1291000000|2021-02-28
 B|2021|Gypsum Board Recycle Business|1874000000|424000000|2021-02-28
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1004000000|163000000|2021-02-28
-B|2022|SoilInvestigationAndMeasuresBusiness, Reportable segment [member]|14089000000|2090000000|2022-02-28
+B|2022|SoilInvestigationAndMeasuresBusiness|14089000000|2090000000|2022-02-28
 B|2022|GypsumBoardRecycleBusiness|2172000000|618000000|2022-02-28
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|819000000|88000000|2022-02-28
 B|2023|SoilInvestigationAndMeasuresBusiness|13291000000|1385000000|2023-02-28
@@ -19,7 +19,7 @@ B|2023|GypsumBoardRecycleBusiness|2310000000|653000000|2023-02-28
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|809000000|79000000|2023-02-28
 B|2024|SoilInvestigationAndMeasuresBusiness|19413000000|2732000000|2024-02-28
 B|2024|Resource Recycling Business|4736000000|1006000000|2024-02-28
-B|2024|SoilInvestigationAndMeasuresBusiness, Reportable segment [member]|19413000000|2732000000|2024-02-29
+B|2024|SoilInvestigationAndMeasuresBusiness|19413000000|2732000000|2024-02-29
 B|2024|Resource Recycling Business|4736000000|1006000000|2024-02-29
 B|2025|SoilInvestigationAndMeasuresBusiness|14322000000|1990000000|2025-02-28
 B|2025|Resource Recycling Business|5622000000|1081000000|2025-02-28

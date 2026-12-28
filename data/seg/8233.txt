@@ -1,4 +1,4 @@
-#|8233|株式会社髙島屋|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+#|8233|株式会社髙島屋|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Department Store|784775000000|6938000000|2020-02-28
 B|2020|Commercial Property Development|45531000000|9922000000|2020-02-28
 B|2020|Finance|17457000000|4878000000|2020-02-28

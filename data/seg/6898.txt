@@ -1,18 +1,18 @@
-#|6898|トミタ電機株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-01-31 · 9 FYs
-B|2018|Electronic parts materials business, Reportable segments [member]|1414157000|-24570000|2018-01-31
-B|2018|Real estate lease business, Reportable segments [member]|67621000|45358000|2018-01-31
-B|2019|Electronic parts materials business, Reportable segments [member]|1351422000|-162777000|2019-01-31
-B|2019|Real estate lease business, Reportable segments [member]|68980000|47881000|2019-01-31
-B|2020|Electronic parts materials business, Reportable segments [member]|1018007000|-250496000|2020-01-31
-B|2020|Real estate lease business, Reportable segments [member]|70667000|48373000|2020-01-31
-B|2021|Electronic parts materials business, Reportable segments [member]|1020706000|-170379000|2021-01-31
-B|2021|Real estate lease business, Reportable segments [member]|61358000|40679000|2021-01-31
+#|6898|トミタ電機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Electronic parts materials business|1414157000|-24570000|2018-01-31
+B|2018|Real estate lease business|67621000|45358000|2018-01-31
+B|2019|Electronic parts materials business|1351422000|-162777000|2019-01-31
+B|2019|Real estate lease business|68980000|47881000|2019-01-31
+B|2020|Electronic parts materials business|1018007000|-250496000|2020-01-31
+B|2020|Real estate lease business|70667000|48373000|2020-01-31
+B|2021|Electronic parts materials business|1020706000|-170379000|2021-01-31
+B|2021|Real estate lease business|61358000|40679000|2021-01-31
 B|2022|Electronic parts materials business|1765193000|84911000|2022-01-31
 B|2022|Real estate lease business|63346000|43220000|2022-01-31
 B|2023|Electronic parts materials business|1939030000|96351000|2023-01-31
 B|2023|Real estate lease business|65221000|47198000|2023-01-31
 B|2024|Electronic parts materials business|1427204000|-74768000|2024-01-31
-B|2024|Real estate lease business, Reportable segments [member]|65189000|47034000|2024-01-31
+B|2024|Real estate lease business|65189000|47034000|2024-01-31
 B|2025|Electronic parts materials business|1356739000|-217865000|2025-01-31
 B|2025|Real estate lease business|65189000|46248000|2025-01-31
 B|2026|Electronic parts materials business|1536036000|-112073000|2026-01-31

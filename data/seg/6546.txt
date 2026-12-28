@@ -1,24 +1,24 @@
-#|6546|フルテック株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2018|Automatic door-related, Reportable segment [member]|7201828000|1745662000|2018-03-31
-B|2018|Fixture-related, Reportable segment [member]|2913296000|-119390000|2018-03-31
+#|6546|フルテック株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2018|Automatic door-related|7201828000|1745662000|2018-03-31
+B|2018|Fixture-related|2913296000|-119390000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|752207000|105417000|2018-03-31
-B|2018|Automatic door-related, Reportable segment [member]|5328944000|1260660000|2018-12-31
-B|2018|Fixture-related, Reportable segment [member]|1884011000|-13798000|2018-12-31
+B|2018|Automatic door-related|5328944000|1260660000|2018-12-31
+B|2018|Fixture-related|1884011000|-13798000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|487502000|73597000|2018-12-31
-B|2019|Automatic door-related, Reportable segment [member]|7513287000|1942336000|2019-12-31
-B|2019|Fixture-related, Reportable segment [member]|3167917000|19899000|2019-12-31
+B|2019|Automatic door-related|7513287000|1942336000|2019-12-31
+B|2019|Fixture-related|3167917000|19899000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|779902000|119594000|2019-12-31
-B|2020|Automatic door-related, Reportable segment [member]|7535607000|1912082000|2020-12-31
-B|2020|Fixture-related, Reportable segment [member]|3443394000|-111384000|2020-12-31
+B|2020|Automatic door-related|7535607000|1912082000|2020-12-31
+B|2020|Fixture-related|3443394000|-111384000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|691587000|63949000|2020-12-31
 B|2021|Automatic door-related|7832418000|2070736000|2021-12-31
-B|2021|Fixture-related, Reportable segment [member]|3160047000|-57634000|2021-12-31
+B|2021|Fixture-related|3160047000|-57634000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|513652000|46554000|2021-12-31
 B|2022|Automatic door-related|7976425000|1897576000|2022-12-31
 B|2022|Fixture-related|3420425000|-438624000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|540534000|46756000|2022-12-31
 B|2023|Automatic door-related|8421983000|2160229000|2023-12-31
-B|2023|Fixture-related, Reportable segment [member]|3700008000|-98756000|2023-12-31
+B|2023|Fixture-related|3700008000|-98756000|2023-12-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|662513000|46341000|2023-12-31
 B|2024|Automatic door-related|8437759000|2184402000|2024-12-31
 B|2024|Fixture-related|4392265000|307480000|2024-12-31

@@ -1,4 +1,4 @@
-#|9362|兵機海運株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2023-03-31 · 7 FYs
+#|9362|兵機海運株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 7 FYs
 B|2017|Marine transportation service|7266000000|176000000|2017-03-31
 B|2017|Port carry service and Warehouse service|5203000000|17000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|0|2017-03-31

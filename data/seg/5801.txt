@@ -1,31 +1,31 @@
-#|5801|古河電気工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Infrastructure, Reportable segment [member]|284113000000|12752000000|2018-03-31
-B|2018|Automotive products and materials, Reportable segment [member]|502521000000|18210000000|2018-03-31
-B|2018|Functional products, Reportable segment [member]|144198000000|13992000000|2018-03-31
-B|2018|Service and developments, etc., Reportable segment [member]|36501000000|-209000000|2018-03-31
-B|2019|Infrastructure, Reportable segment [member]|282250000000|7430000000|2019-03-31
-B|2019|Automotive products and materials, Reportable segment [member]|536675000000|19706000000|2019-03-31
-B|2019|Functional products, Reportable segment [member]|140748000000|13539000000|2019-03-31
-B|2019|Service and developments, etc., Reportable segment [member]|31916000000|55000000|2019-03-31
-B|2020|Infrastructure, Reportable segment [member]|276039000000|1710000000|2020-03-31
-B|2020|Automotive products and materials, Reportable segment [member]|493734000000|14818000000|2020-03-31
-B|2020|Functional products, Reportable segment [member]|110478000000|7467000000|2020-03-31
-B|2020|Service and developments, etc., Reportable segment [member]|34187000000|-349000000|2020-03-31
-B|2021|Infrastructure, Reportable segment [member]|255513000000|-2129000000|2021-03-31
-B|2021|Automotive products and materials, Reportable segment [member]|423026000000|5858000000|2021-03-31
-B|2021|Functional products, Reportable segment [member]|108648000000|6298000000|2021-03-31
-B|2021|Service and developments, etc., Reportable segment [member]|24412000000|-1707000000|2021-03-31
-B|2022|Infrastructure, Reportable segment [member]|293773000000|5184000000|2022-03-31
-B|2022|Automotive products and materials, Reportable segment [member]|488849000000|123000000|2022-03-31
-B|2022|Functional products, Reportable segment [member]|123715000000|7583000000|2022-03-31
-B|2022|Service and developments, etc., Reportable segment [member]|24157000000|-1368000000|2022-03-31
-B|2023|Infrastructure, Reportable segment [member]|320080000000|8609000000|2023-03-31
-B|2023|Automotive products and materials, Reportable segment [member]|599496000000|4694000000|2023-03-31
-B|2023|Functional products, Reportable segment [member]|120289000000|4179000000|2023-03-31
-B|2023|Service and developments, etc., Reportable segment [member]|26459000000|-2109000000|2023-03-31
+#|5801|古河電気工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Infrastructure|284113000000|12752000000|2018-03-31
+B|2018|Automotive products and materials|502521000000|18210000000|2018-03-31
+B|2018|Functional products|144198000000|13992000000|2018-03-31
+B|2018|Service and developments, etc.|36501000000|-209000000|2018-03-31
+B|2019|Infrastructure|282250000000|7430000000|2019-03-31
+B|2019|Automotive products and materials|536675000000|19706000000|2019-03-31
+B|2019|Functional products|140748000000|13539000000|2019-03-31
+B|2019|Service and developments, etc.|31916000000|55000000|2019-03-31
+B|2020|Infrastructure|276039000000|1710000000|2020-03-31
+B|2020|Automotive products and materials|493734000000|14818000000|2020-03-31
+B|2020|Functional products|110478000000|7467000000|2020-03-31
+B|2020|Service and developments, etc.|34187000000|-349000000|2020-03-31
+B|2021|Infrastructure|255513000000|-2129000000|2021-03-31
+B|2021|Automotive products and materials|423026000000|5858000000|2021-03-31
+B|2021|Functional products|108648000000|6298000000|2021-03-31
+B|2021|Service and developments, etc.|24412000000|-1707000000|2021-03-31
+B|2022|Infrastructure|293773000000|5184000000|2022-03-31
+B|2022|Automotive products and materials|488849000000|123000000|2022-03-31
+B|2022|Functional products|123715000000|7583000000|2022-03-31
+B|2022|Service and developments, etc.|24157000000|-1368000000|2022-03-31
+B|2023|Infrastructure|320080000000|8609000000|2023-03-31
+B|2023|Automotive products and materials|599496000000|4694000000|2023-03-31
+B|2023|Functional products|120289000000|4179000000|2023-03-31
+B|2023|Service and developments, etc.|26459000000|-2109000000|2023-03-31
 B|2024|Infrastructure|274455000000|-11252000000|2024-03-31
 B|2024|Automotive products and materials|644084000000|18702000000|2024-03-31
-B|2024|Functional products, Reportable segment [member]|110983000000|5509000000|2024-03-31
+B|2024|Functional products|110983000000|5509000000|2024-03-31
 B|2024|Service and developments, etc.|27004000000|-1904000000|2024-03-31
 B|2025|Infrastructure|304526000000|4528000000|2025-03-31
 B|2025|Automotive products and materials|727694000000|32295000000|2025-03-31

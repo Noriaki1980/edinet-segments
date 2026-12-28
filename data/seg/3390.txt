@@ -1,15 +1,15 @@
-#|3390|ＩＮＥＳＴ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2022-03-31 · 6 FYs
-B|2017|System, Reportable segments [member]|426000000|-32000000|2017-03-31
-B|2017|Direct sale, Reportable segments [member]|2457000000|228000000|2017-03-31
-B|2018|System, Reportable segments [member]|337000000|-574000000|2018-03-31
-B|2018|Direct sale, Reportable segments [member]|2726000000|355000000|2018-03-31
-B|2019|System, Reportable segments [member]|586000000|-455000000|2019-03-31
-B|2019|Direct sale, Reportable segments [member]|2122000000|148000000|2019-03-31
-B|2019|AdvertisementSolutionReportableSegmentsMember, Reportable segment [member]|898000000|30000000|2019-03-31
-B|2020|System, Reportable segments [member]|840000000|-310000000|2020-03-31
-B|2020|Direct sale, Reportable segments [member]|1368000000|136000000|2020-03-31
-B|2020|AdvertisementSolutionReportableSegmentsMember, Reportable segment [member]|758000000|-137000000|2020-03-31
-B|2021|Corporate Business, Reportable segment [member]|3853000000|157000000|2021-03-31
-B|2021|Personal business, Reportable segment [member]|2646000000|131000000|2021-03-31
-B|2022|Corporate Business, Reportable segment [member]|3291000000|433000000|2022-03-31
-B|2022|Personal business, Reportable segment [member]|3335000000|228000000|2022-03-31
+#|3390|ＩＮＥＳＴ株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+B|2017|System|426000000|-32000000|2017-03-31
+B|2017|Direct sale|2457000000|228000000|2017-03-31
+B|2018|System|337000000|-574000000|2018-03-31
+B|2018|Direct sale|2726000000|355000000|2018-03-31
+B|2019|System|586000000|-455000000|2019-03-31
+B|2019|Direct sale|2122000000|148000000|2019-03-31
+B|2019|AdvertisementSolutionReportableSegmentsMember|898000000|30000000|2019-03-31
+B|2020|System|840000000|-310000000|2020-03-31
+B|2020|Direct sale|1368000000|136000000|2020-03-31
+B|2020|AdvertisementSolutionReportableSegmentsMember|758000000|-137000000|2020-03-31
+B|2021|Corporate Business|3853000000|157000000|2021-03-31
+B|2021|Personal business|2646000000|131000000|2021-03-31
+B|2022|Corporate Business|3291000000|433000000|2022-03-31
+B|2022|Personal business|3335000000|228000000|2022-03-31

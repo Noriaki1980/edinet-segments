@@ -1,13 +1,13 @@
-#|2362|株式会社夢真ホールディングス|IFRS|JPY|updated 2026-12-26 · latest FYE 2020-09-30 · 4 FYs
-B|2017|Architect placement, Reportable segments [member]|22607678000|2877177000|2017-09-30
-B|2017|Engineer placement, Reportable segments[member]|7367986000|177685000|2017-09-30
+#|2362|株式会社夢真ホールディングス|IFRS|JPY|updated 2026-12-28 · latest FYE 2020-09-30 · 4 FYs
+B|2017|Architect placement|22607678000|2877177000|2017-09-30
+B|2017|Engineer placement|7367986000|177685000|2017-09-30
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|534764000|-561702000|2017-09-30
-B|2018|Architect placement, Reportable segments [member]|29609178000|4980631000|2018-09-30
-B|2018|Engineer placement, Reportable segments[member]|10378646000|465173000|2018-09-30
+B|2018|Architect placement|29609178000|4980631000|2018-09-30
+B|2018|Engineer placement|10378646000|465173000|2018-09-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|431601000|-116263000|2018-09-30
-B|2019|Architect placement, Reportable segments [member]|35890089000|5904125000|2019-09-30
-B|2019|Engineer placement, Reportable segments[member]|15386241000|133390000|2019-09-30
+B|2019|Architect placement|35890089000|5904125000|2019-09-30
+B|2019|Engineer placement|15386241000|133390000|2019-09-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1228951000|-239148000|2019-09-30
-B|2020|Architect placement, Reportable segment [member]|37921160000|6585728000|2020-09-30
-B|2020|Engineer placement, Reportable segment [member]|19848270000|653654000|2020-09-30
+B|2020|Architect placement|37921160000|6585728000|2020-09-30
+B|2020|Engineer placement|19848270000|653654000|2020-09-30
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|899776000|-241300000|2020-09-30

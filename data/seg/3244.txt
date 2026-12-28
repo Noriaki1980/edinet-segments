@@ -1,31 +1,31 @@
-#|3244|サムティ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2023-11-30 · 8 FYs
-B|2016|Real estate, Reportable segments[member]|43773000000|8071000000|2016-11-30
-B|2016|Real estate leasing business, Reportable segments[member]|7016000000|2281000000|2016-11-30
+#|3244|サムティ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-11-30 · 8 FYs
+B|2016|Real estate|43773000000|8071000000|2016-11-30
+B|2016|Real estate leasing business|7016000000|2281000000|2016-11-30
 B|2016|Other|1619000000|393000000|2016-11-30
-B|2017|Real estate, Reportable segments[member]|51467000000|10600000000|2017-11-30
-B|2017|Real estate leasing business, Reportable segments[member]|7380000000|2094000000|2017-11-30
+B|2017|Real estate|51467000000|10600000000|2017-11-30
+B|2017|Real estate leasing business|7380000000|2094000000|2017-11-30
 B|2017|Other|1630000000|243000000|2017-11-30
-B|2018|Real estate, Reportable segments[member]|75138000000|15547000000|2018-11-30
-B|2018|Real estate leasing business, Reportable segments[member]|6806000000|1907000000|2018-11-30
+B|2018|Real estate|75138000000|15547000000|2018-11-30
+B|2018|Real estate leasing business|6806000000|1907000000|2018-11-30
 B|2018|Other|2329000000|83000000|2018-11-30
-B|2019|Real estate, Reportable segments[member]|74793000000|17272000000|2019-11-30
-B|2019|Real estate leasing business, Reportable segments[member]|6666000000|2462000000|2019-11-30
+B|2019|Real estate|74793000000|17272000000|2019-11-30
+B|2019|Real estate leasing business|6666000000|2462000000|2019-11-30
 B|2019|Other|4092000000|75000000|2019-11-30
-B|2020|Real estate, Reportable segments[member]|90026000000|18938000000|2020-11-30
-B|2020|Real estate leasing business, Reportable segments[member]|8243000000|3780000000|2020-11-30
+B|2020|Real estate|90026000000|18938000000|2020-11-30
+B|2020|Real estate leasing business|8243000000|3780000000|2020-11-30
 B|2020|Other|2850000000|-460000000|2020-11-30
-B|2021|Real estate development business, Reportable segment [member]|38863000000|9863000000|2021-11-30
-B|2021|Real estate solution business, Reportable segment [member]|37128000000|3042000000|2021-11-30
-B|2021|Overseas Business, Reportable segment [member]|595000000|298000000|2021-11-30
-B|2021|Real estate leasing business, Reportable segments[member]|7949000000|3779000000|2021-11-30
-B|2021|Hotel Business, Reportable segment [member]|2689000000|-2596000000|2021-11-30
-B|2021|Real estate management, Reportable segment [member]|3233000000|550000000|2021-11-30
+B|2021|Real estate development business|38863000000|9863000000|2021-11-30
+B|2021|Real estate solution business|37128000000|3042000000|2021-11-30
+B|2021|Overseas Business|595000000|298000000|2021-11-30
+B|2021|Real estate leasing business|7949000000|3779000000|2021-11-30
+B|2021|Hotel Business|2689000000|-2596000000|2021-11-30
+B|2021|Real estate management|3233000000|550000000|2021-11-30
 B|2022|Real estate development business|73488000000|15637000000|2022-11-30
 B|2022|Real estate solution business|28656000000|3928000000|2022-11-30
 B|2022|Overseas Business|7463000000|-593000000|2022-11-30
 B|2022|Real estate leasing business|8704000000|4168000000|2022-11-30
 B|2022|Hotel Business|6348000000|-2742000000|2022-11-30
-B|2022|Real estate management, Reportable segment [member]|3808000000|775000000|2022-11-30
+B|2022|Real estate management|3808000000|775000000|2022-11-30
 B|2023|Real estate development business|102627000000|16193000000|2023-11-30
 B|2023|Real estate solution business|53523000000|6554000000|2023-11-30
 B|2023|Overseas Business|16640000000|1237000000|2023-11-30

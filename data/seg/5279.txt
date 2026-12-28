@@ -1,4 +1,4 @@
-#|5279|日本興業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|5279|日本興業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Civil construction materials business unit|7510338000|151899000|2018-03-31
 B|2018|Landscape materials business unit|3561830000|51880000|2018-03-31
 B|2018|Garden and exterior business unit|1200441000|22972000|2018-03-31

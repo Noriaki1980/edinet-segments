@@ -1,22 +1,22 @@
 #|8515|アイフル株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
-B|2017|Aiful, Reportable segments[member]|58330000000|15000000|2017-03-31
-B|2017|Life card, Reportable segments[member]|28690000000|10000000|2017-03-31
+B|2017|Aiful|58330000000|15000000|2017-03-31
+B|2017|Life card|28690000000|10000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4430000000|0|2017-03-31
-B|2018|Aiful, Reportable segments[member]|64652000000|2437000000|2018-03-31
-B|2018|Life card, Reportable segments[member]|42855000000|2746000000|2018-03-31
-B|2018|AIRA and AIFUL Public Company Limited, Reportable segment [member]|2977000000|-2013000000|2018-03-31
+B|2018|Aiful|64652000000|2437000000|2018-03-31
+B|2018|Life card|42855000000|2746000000|2018-03-31
+B|2018|AIRA and AIFUL Public Company Limited|2977000000|-2013000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4904000000|-608000000|2018-03-31
-B|2019|Aiful, Reportable segments[member]|70979000000|5208000000|2019-03-31
-B|2019|Life card, Reportable segments[member]|32698000000|2822000000|2019-03-31
-B|2019|AIRA and AIFUL Public Company Limited, Reportable segment [member]|5901000000|-2313000000|2019-03-31
+B|2019|Aiful|70979000000|5208000000|2019-03-31
+B|2019|Life card|32698000000|2822000000|2019-03-31
+B|2019|AIRA and AIFUL Public Company Limited|5901000000|-2313000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5749000000|2073000000|2019-03-31
-B|2020|Aiful, Reportable segments[member]|77491000000|1639000000|2020-03-31
-B|2020|Life card, Reportable segments[member]|33492000000|1136000000|2020-03-31
-B|2020|AIRA and AIFUL Public Company Limited, Reportable segment [member]|6519000000|-2174000000|2020-03-31
+B|2020|Aiful|77491000000|1639000000|2020-03-31
+B|2020|Life card|33492000000|1136000000|2020-03-31
+B|2020|AIRA and AIFUL Public Company Limited|6519000000|-2174000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9534000000|-505000000|2020-03-31
-B|2021|Aiful, Reportable segments[member]|78635000000|9583000000|2021-03-31
-B|2021|Life card, Reportable segments[member]|31443000000|3139000000|2021-03-31
-B|2021|AIRA and AIFUL Public Company Limited, Reportable segment [member]|5957000000|-1285000000|2021-03-31
+B|2021|Aiful|78635000000|9583000000|2021-03-31
+B|2021|Life card|31443000000|3139000000|2021-03-31
+B|2021|AIRA and AIFUL Public Company Limited|5957000000|-1285000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11444000000|1993000000|2021-03-31
 B|2022|Aiful|82898000000|7912000000|2022-03-31
 B|2022|Life card|31196000000|1755000000|2022-03-31

@@ -1,4 +1,4 @@
-#|9143|ＳＧホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|9143|ＳＧホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Delivery|824174000000|51369000000|2018-03-31
 B|2018|Logistics|140416000000|1627000000|2018-03-31
 B|2018|Real estate|10671000000|5597000000|2018-03-31
@@ -33,6 +33,6 @@ B|2025|Real estate|23976000000|10518000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52786000000|1893000000|2025-03-31
 B|2026|Delivery|1048510000000|70140000000|2026-03-31
 B|2026|Logistics|202798000000|6278000000|2026-03-31
-B|2026|Global logistics, Reportable segment [member]|321596000000|137000000|2026-03-31
+B|2026|Global logistics|321596000000|137000000|2026-03-31
 B|2026|Real estate|15434000000|10374000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56421000000|2637000000|2026-03-31

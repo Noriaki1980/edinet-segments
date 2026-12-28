@@ -1,27 +1,27 @@
-#|7859|株式会社アルメディオ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Archive businessr, Reportable segments [member]|1453633000|83048000|2018-03-31
-B|2018|Heat insulator, Reportable segments[member]|1524907000|223451000|2018-03-31
-B|2018|Dustrial Solution, Reportable segment [member]|172463000|84861000|2018-03-31
-B|2018|WEB Business, Reportable segment [member]|390443000|-116251000|2018-03-31
+#|7859|株式会社アルメディオ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Archive businessr|1453633000|83048000|2018-03-31
+B|2018|Heat insulator|1524907000|223451000|2018-03-31
+B|2018|Dustrial Solution|172463000|84861000|2018-03-31
+B|2018|WEB Business|390443000|-116251000|2018-03-31
 B|2018|Other|151000|-13293000|2018-03-31
-B|2019|Archive businessr, Reportable segments [member]|1330965000|136476000|2019-03-31
-B|2019|Heat insulator, Reportable segments[member]|1483892000|195700000|2019-03-31
-B|2019|Dustrial Solution, Reportable segment [member]|131037000|71444000|2019-03-31
-B|2019|WEB Business, Reportable segment [member]|162826000|-67045000|2019-03-31
+B|2019|Archive businessr|1330965000|136476000|2019-03-31
+B|2019|Heat insulator|1483892000|195700000|2019-03-31
+B|2019|Dustrial Solution|131037000|71444000|2019-03-31
+B|2019|WEB Business|162826000|-67045000|2019-03-31
 B|2019|Other|319000|-57601000|2019-03-31
-B|2020|Heat insulator, Reportable segments[member]|1559258000|234519000|2020-03-31
+B|2020|Heat insulator|1559258000|234519000|2020-03-31
 B|2020|Other|4086000|-95678000|2020-03-31
-B|2020|Archive businessr, Reportable segments [member]|1109813000|141728000|2020-03-31
-B|2020|Dustrial Solution, Reportable segment [member]|78525000|28309000|2020-03-31
-B|2021|Heat insulator, Reportable segments[member]|1724168000|222685000|2021-03-31
+B|2020|Archive businessr|1109813000|141728000|2020-03-31
+B|2020|Dustrial Solution|78525000|28309000|2020-03-31
+B|2021|Heat insulator|1724168000|222685000|2021-03-31
 B|2021|Other|8136000|-130782000|2021-03-31
-B|2021|Archive businessr, Reportable segments [member]|885290000|109817000|2021-03-31
-B|2021|Dustrial Solution, Reportable segment [member]|63868000|21226000|2021-03-31
+B|2021|Archive businessr|885290000|109817000|2021-03-31
+B|2021|Dustrial Solution|63868000|21226000|2021-03-31
 B|2022|Heat insulator|2192870000|280147000|2022-03-31
 B|2022|Other|15801000|-141838000|2022-03-31
 B|2022|Archive business|1003760000|123375000|2022-03-31
 B|2022|Dustrial Solution|53904000|33600000|2022-03-31
-B|2023|Heat insulator, Reportable segments[member]|3958783000|859022000|2023-03-31
+B|2023|Heat insulator|3958783000|859022000|2023-03-31
 B|2023|Nano Material|22382000|-223055000|2023-03-31
 B|2023|Archive business|923010000|113923000|2023-03-31
 B|2023|Dustrial Solution|36449000|18081000|2023-03-31

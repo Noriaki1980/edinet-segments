@@ -1,4 +1,4 @@
-#|3150|株式会社グリムス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|3150|株式会社グリムス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Energy cost sollution project|4037290000|1223169000|2018-03-31
 B|2018|Smart house project|3533806000|220297000|2018-03-31
 B|2018|Retail electricity project|1388764000|36326000|2018-03-31

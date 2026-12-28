@@ -1,4 +1,4 @@
-#|6503|三菱電機株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6503|三菱電機株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Energy and Electric Systems|1244941000000|65457000000|2018-03-31
 B|2018|Industrial Automation Systems|1431713000000|187350000000|2018-03-31
 B|2018|Information and Communication Systems|390915000000|11340000000|2018-03-31

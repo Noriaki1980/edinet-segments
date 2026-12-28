@@ -1,8 +1,8 @@
 #|5907|ＪＦＥコンテイナー株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
-B|2017|Steel drum, Reportable segments[member]|27090516000|3076836000|2017-03-31
-B|2017|High pressure gas cylinder, Reportable segments [member]|356915000|-186717000|2017-03-31
-B|2018|Steel drum, Reportable segments[member]|30468832000|2794000000|2018-03-31
-B|2018|High pressure gas cylinder, Reportable segments [member]|294683000|-131992000|2018-03-31
+B|2017|Steel drum|27090516000|3076836000|2017-03-31
+B|2017|High pressure gas cylinder|356915000|-186717000|2017-03-31
+B|2018|Steel drum|30468832000|2794000000|2018-03-31
+B|2018|High pressure gas cylinder|294683000|-131992000|2018-03-31
 B|2019|Steel drum|30302980000|2557064000|2019-03-31
 B|2019|High pressure gas cylinder|243033000|-144171000|2019-03-31
 B|2020|Steel drum|29402256000|2659154000|2020-03-31

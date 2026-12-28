@@ -1,55 +1,55 @@
-#|4410|ハリマ化成グループ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Resins and tall oil products, Reportable segments[member]|19086556000|1176100000|2018-03-31
-B|2018|Paper chemicals, Reportable segments[member]|17334479000|1749207000|2018-03-31
-B|2018|Electronic material, Reportable segments[member]|5633930000|404437000|2018-03-31
-B|2018|Lawter, Reportable segments[member]|29700118000|1272086000|2018-03-31
+#|4410|ハリマ化成グループ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Resins and tall oil products|19086556000|1176100000|2018-03-31
+B|2018|Paper chemicals|17334479000|1749207000|2018-03-31
+B|2018|Electronic material|5633930000|404437000|2018-03-31
+B|2018|Lawter|29700118000|1272086000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1605061000|-19291000|2018-03-31
 B|2018|Adjustments|-50043000|-571919000|2018-03-31
-B|2019|Resins and tall oil products, Reportable segments[member]|20309261000|1375522000|2019-03-31
-B|2019|Paper chemicals, Reportable segments[member]|19949678000|1881802000|2019-03-31
-B|2019|Electronic material, Reportable segments[member]|5737474000|421391000|2019-03-31
-B|2019|Lawter, Reportable segments[member]|30979763000|1502683000|2019-03-31
+B|2019|Resins and tall oil products|20309261000|1375522000|2019-03-31
+B|2019|Paper chemicals|19949678000|1881802000|2019-03-31
+B|2019|Electronic material|5737474000|421391000|2019-03-31
+B|2019|Lawter|30979763000|1502683000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1580174000|-48997000|2019-03-31
 B|2019|Adjustments|32732000|-465085000|2019-03-31
-B|2020|Resins and tall oil products, Reportable segments[member]|18188348000|419073000|2020-03-31
-B|2020|Paper chemicals, Reportable segments[member]|18928383000|1838722000|2020-03-31
-B|2020|Electronic material, Reportable segments[member]|5297842000|157554000|2020-03-31
-B|2020|Lawter, Reportable segments[member]|27655267000|1654694000|2020-03-31
+B|2020|Resins and tall oil products|18188348000|419073000|2020-03-31
+B|2020|Paper chemicals|18928383000|1838722000|2020-03-31
+B|2020|Electronic material|5297842000|157554000|2020-03-31
+B|2020|Lawter|27655267000|1654694000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1726122000|140461000|2020-03-31
 B|2020|Adjustments|3129000|-457673000|2020-03-31
-B|2021|Resins and tall oil products, Reportable segments[member]|14783648000|-490595000|2021-03-31
-B|2021|Paper chemicals, Reportable segments[member]|18481288000|1987791000|2021-03-31
-B|2021|Electronic material, Reportable segments[member]|5005477000|272216000|2021-03-31
-B|2021|Lawter, Reportable segments[member]|23068621000|386134000|2021-03-31
+B|2021|Resins and tall oil products|14783648000|-490595000|2021-03-31
+B|2021|Paper chemicals|18481288000|1987791000|2021-03-31
+B|2021|Electronic material|5005477000|272216000|2021-03-31
+B|2021|Lawter|23068621000|386134000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1525429000|26078000|2021-03-31
 B|2021|Adjustments|-13651000|-604771000|2021-03-31
-B|2022|Resins and tall oil products, Reportable segments[member]|17566058000|90983000|2022-03-31
-B|2022|Paper chemicals, Reportable segments[member]|21174052000|1650790000|2022-03-31
-B|2022|Electronic material, Reportable segments[member]|6304064000|658186000|2022-03-31
-B|2022|Lawter, Reportable segments[member]|29518728000|1721511000|2022-03-31
+B|2022|Resins and tall oil products|17566058000|90983000|2022-03-31
+B|2022|Paper chemicals|21174052000|1650790000|2022-03-31
+B|2022|Electronic material|6304064000|658186000|2022-03-31
+B|2022|Lawter|29518728000|1721511000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1524527000|-11852000|2022-03-31
 B|2022|Adjustments|5629000|-858723000|2022-03-31
-B|2023|Resins and tall oil products, Reportable segments[member]|19251992000|35041000|2023-03-31
-B|2023|Paper chemicals, Reportable segments[member]|24933606000|1534571000|2023-03-31
-B|2023|Electronic material, Reportable segments[member]|9241617000|163928000|2023-03-31
-B|2023|Lawter, Reportable segments[member]|38797732000|1315525000|2023-03-31
+B|2023|Resins and tall oil products|19251992000|35041000|2023-03-31
+B|2023|Paper chemicals|24933606000|1534571000|2023-03-31
+B|2023|Electronic material|9241617000|163928000|2023-03-31
+B|2023|Lawter|38797732000|1315525000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2559476000|-101182000|2023-03-31
 B|2023|Adjustments|-273553000|-1241553000|2023-03-31
-B|2024|Resins and tall oil products, Reportable segments [member]|21436000000|211000000|2024-03-31
-B|2024|Paper chemicals, Reportable segments[member]|24627000000|1548000000|2024-03-31
-B|2024|Electronic material, Reportable segments[member]|11585000000|582000000|2024-03-31
-B|2024|Lawter, Reportable segments[member]|31181000000|-1675000000|2024-03-31
+B|2024|Resins and tall oil products|21436000000|211000000|2024-03-31
+B|2024|Paper chemicals|24627000000|1548000000|2024-03-31
+B|2024|Electronic material|11585000000|582000000|2024-03-31
+B|2024|Lawter|31181000000|-1675000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3701000000|-29000000|2024-03-31
 B|2024|Adjustments|-202000000|-849000000|2024-03-31
 B|2025|Resins and tall oil products|21088000000|410000000|2025-03-31
 B|2025|Paper chemicals|27924000000|2123000000|2025-03-31
-B|2025|Electronic material, Reportable segments[member]|13299000000|382000000|2025-03-31
+B|2025|Electronic material|13299000000|382000000|2025-03-31
 B|2025|Lawter|34852000000|622000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3868000000|17000000|2025-03-31
 B|2025|Adjustments|-27000000|-1472000000|2025-03-31
 B|2026|Resins and tall oil products|21420000000|1489000000|2026-03-31
 B|2026|Paper chemicals|28716000000|2538000000|2026-03-31
 B|2026|Electronic material|13718000000|374000000|2026-03-31
-B|2026|Lawter, Reportable segments[member]|35931000000|38000000|2026-03-31
+B|2026|Lawter|35931000000|38000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3946000000|-9000000|2026-03-31
 B|2026|Adjustments|28000000|-1147000000|2026-03-31

@@ -1,4 +1,4 @@
-#|4260|株式会社ハイブリッドテクノロジーズ|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 2 FYs
+#|4260|株式会社ハイブリッドテクノロジーズ|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 2 FYs
 B|2025|Japan Digital Transformation Domain|2719899000|528157000|2025-09-30
 B|2025|IT Talent and HR Domain|304844000|29426000|2025-09-30
 B|2026|Japan Digital Transformation Domain|2188747000|70206000|2026-09-30

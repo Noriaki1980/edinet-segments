@@ -1,13 +1,13 @@
-#|6574|株式会社コンヴァノ|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Nail business, Reportable segment [member]|1998287000|143629000|2018-03-31
-B|2018|Media business, Reportable segment [member]|10893000|410000|2018-03-31
-B|2019|Nail business, Reportable segment [member]|2228300000|145238000|2019-03-31
-B|2019|Media business, Reportable segment [member]|19840000|4397000|2019-03-31
-B|2020|Nail business, Reportable segment [member]|2388178000|169016000|2020-03-31
-B|2020|Media business, Reportable segment [member]|26208000|3896000|2020-03-31
-B|2021|Nail business, Reportable segment [member]|1606769000|-308715000|2021-03-31
-B|2021|Media business, Reportable segment [member]|9236000|-4594000|2021-03-31
-B|2022|Nail business, Reportable segment [member]|2129621000|92470000|2022-03-31
+#|6574|株式会社コンヴァノ|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Nail business|1998287000|143629000|2018-03-31
+B|2018|Media business|10893000|410000|2018-03-31
+B|2019|Nail business|2228300000|145238000|2019-03-31
+B|2019|Media business|19840000|4397000|2019-03-31
+B|2020|Nail business|2388178000|169016000|2020-03-31
+B|2020|Media business|26208000|3896000|2020-03-31
+B|2021|Nail business|1606769000|-308715000|2021-03-31
+B|2021|Media business|9236000|-4594000|2021-03-31
+B|2022|Nail business|2129621000|92470000|2022-03-31
 B|2022|Media business|13305000|-3843000|2022-03-31
 B|2023|Nail business|2320646000|-32193000|2023-03-31
 B|2023|Media business|9454000|-3658000|2023-03-31

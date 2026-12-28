@@ -1,4 +1,4 @@
-#|9934|因幡電機産業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|9934|因幡電機産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Electrical Equipment and Materials Division|171896000000|0|2018-03-31
 B|2018|Industrial Solutions Division|31834000000|0|2018-03-31
 B|2018|Proprietary Products Division|54376000000|2000000|2018-03-31

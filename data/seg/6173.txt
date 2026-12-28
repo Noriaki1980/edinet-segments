@@ -1,17 +1,17 @@
 #|6173|株式会社アクアライン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-02-28 · 9 FYs
-B|2019|Water supply product emergency repair service business, Reportable segment [member]|5096701000|185551000|2019-02-28
-B|2019|Mineral water business, Reportable segment [member]|648971000|31961000|2019-02-28
-B|2019|Healthcare business, Reportable segment [member]|51821000|-36323000|2019-02-28
-B|2020|Water supply product emergency repair service business, Reportable segment [member]|5101273000|-46780000|2020-02-28
-B|2020|Mineral water business, Reportable segment [member]|852143000|43335000|2020-02-28
-B|2020|Fitness business, Reportable segment [member]|55048000|-15806000|2020-02-28
-B|2020|Water supply product emergency repair service business, Reportable segment [member]|5101273000|-46780000|2020-02-29
-B|2020|Mineral water business, Reportable segment [member]|852143000|43335000|2020-02-29
-B|2020|Healthcare business, Reportable segment [member]|55048000|-15806000|2020-02-29
-B|2021|Water supply product emergency repair service business, Reportable segment [member]|5243807000|-229392000|2021-02-28
-B|2021|AdMediaService, Reportable segment [member]|151474000|-234870000|2021-02-28
-B|2021|Mineral water business, Reportable segment [member]|581657000|24861000|2021-02-28
-B|2021|Fitness business, Reportable segment [member]|48393000|-7577000|2021-02-28
+B|2019|Water supply product emergency repair service business|5096701000|185551000|2019-02-28
+B|2019|Mineral water business|648971000|31961000|2019-02-28
+B|2019|Healthcare business|51821000|-36323000|2019-02-28
+B|2020|Water supply product emergency repair service business|5101273000|-46780000|2020-02-28
+B|2020|Mineral water business|852143000|43335000|2020-02-28
+B|2020|Fitness business|55048000|-15806000|2020-02-28
+B|2020|Water supply product emergency repair service business|5101273000|-46780000|2020-02-29
+B|2020|Mineral water business|852143000|43335000|2020-02-29
+B|2020|Healthcare business|55048000|-15806000|2020-02-29
+B|2021|Water supply product emergency repair service business|5243807000|-229392000|2021-02-28
+B|2021|AdMediaService|151474000|-234870000|2021-02-28
+B|2021|Mineral water business|581657000|24861000|2021-02-28
+B|2021|Fitness business|48393000|-7577000|2021-02-28
 B|2022|Water supply product service business|2398850000|-83368000|2022-02-28
 B|2022|Water supply product service support business|1556083000|-384669000|2022-02-28
 B|2022|AdMediaService|382438000|-82747000|2022-02-28
@@ -19,7 +19,7 @@ B|2022|Mineral water business|870941000|54322000|2022-02-28
 B|2022|Fitness business|51996000|-3158000|2022-02-28
 B|2023|Water supply product service support business|3011401000|-343488000|2023-02-28
 B|2023|AdMediaService|248274000|-14818000|2023-02-28
-B|2023|Mineral water business, Reportable segment [member]|1264528000|102661000|2023-02-28
+B|2023|Mineral water business|1264528000|102661000|2023-02-28
 B|2023|Fitness business|51283000|-1379000|2023-02-28
 B|2024|Water supply product service support business|2783271000|-421856000|2024-02-28
 B|2024|AdMediaService|436194000|-57575000|2024-02-28

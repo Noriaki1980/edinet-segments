@@ -1,16 +1,16 @@
-#|8338|株式会社筑波銀行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-03-31 · 5 FYs
-B|2017|Banking, Reportable segments [member]|40614000000|5308000000|2017-03-31
-B|2017|Credit guarantee, Credit administration consignee, Reportable segments [member]|425000000|472000000|2017-03-31
+#|8338|株式会社筑波銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Banking|40614000000|5308000000|2017-03-31
+B|2017|Credit guarantee, Credit administration consignee|425000000|472000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|147000000|52000000|2017-03-31
-B|2018|Banking, Reportable segments [member]|40037000000|4459000000|2018-03-31
-B|2018|Credit guarantee, Credit administration consignee, Reportable segments [member]|455000000|569000000|2018-03-31
+B|2018|Banking|40037000000|4459000000|2018-03-31
+B|2018|Credit guarantee, Credit administration consignee|455000000|569000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|113000000|-12000000|2018-03-31
-B|2019|Banking, Reportable segments [member]|37551000000|1796000000|2019-03-31
-B|2019|Credit guarantee, Credit administration consignee, Reportable segments [member]|434000000|305000000|2019-03-31
+B|2019|Banking|37551000000|1796000000|2019-03-31
+B|2019|Credit guarantee, Credit administration consignee|434000000|305000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|132000000|-41000000|2019-03-31
-B|2020|Banking, Reportable segments [member]|37259000000|2351000000|2020-03-31
-B|2020|Credit guarantee, Credit administration consignee, Reportable segments [member]|421000000|393000000|2020-03-31
+B|2020|Banking|37259000000|2351000000|2020-03-31
+B|2020|Credit guarantee, Credit administration consignee|421000000|393000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|139000000|17000000|2020-03-31
-B|2021|Banking, Reportable segments [member]|35261000000|2128000000|2021-03-31
-B|2021|Credit guarantee, Credit administration consignee, Reportable segments [member]|401000000|548000000|2021-03-31
+B|2021|Banking|35261000000|2128000000|2021-03-31
+B|2021|Credit guarantee, Credit administration consignee|401000000|548000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|129000000|63000000|2021-03-31

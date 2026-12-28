@@ -1,12 +1,12 @@
-#|9509|北海道電力株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Electric power, Reportable segments [member]|701526000000|27400000000|2018-03-31
+#|9509|北海道電力株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electric power|701526000000|27400000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31524000000|5644000000|2018-03-31
-B|2019|Electric power, Reportable segments [member]|719642000000|37543000000|2019-03-31
+B|2019|Electric power|719642000000|37543000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32596000000|4454000000|2019-03-31
-B|2020|Electric power, Reportable segments [member]|712670000000|36609000000|2020-03-31
+B|2020|Electric power|712670000000|36609000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35798000000|6210000000|2020-03-31
-B|2021|HokkaidoElectricPower, Reportable segment [member]|601307000000|36226000000|2021-03-31
-B|2021|HokkaidoElectricPowerNetwork, Reportable segment [member]|101563000000|1197000000|2021-03-31
+B|2021|HokkaidoElectricPower|601307000000|36226000000|2021-03-31
+B|2021|HokkaidoElectricPowerNetwork|101563000000|1197000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37919000000|4745000000|2021-03-31
 B|2022|HokkaidoElectricPower|527116000000|12000000000|2022-03-31
 B|2022|HokkaidoElectricPowerNetwork|98351000000|-4444000000|2022-03-31
@@ -20,6 +20,6 @@ B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2025|HokkaidoElectricPower|730209000000|53689000000|2025-03-31
 B|2025|HokkaidoElectricPowerNetwork|131126000000|1115000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40717000000|12172000000|2025-03-31
-B|2026|HokkaidoElectricPower, Reportable segment [member]|677591000000|44618000000|2026-03-31
+B|2026|HokkaidoElectricPower|677591000000|44618000000|2026-03-31
 B|2026|HokkaidoElectricPowerNetwork|140521000000|2520000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37870000000|19057000000|2026-03-31

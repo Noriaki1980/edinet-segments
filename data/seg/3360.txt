@@ -1,31 +1,31 @@
-#|3360|シップヘルスケアホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Medical supplies, Reportable segments [member]|274058000000|4161000000|2018-03-31
-B|2018|Life care, Reportable segments [member]|22724000000|955000000|2018-03-31
-B|2018|Dispensing pharmacy, Reportable segments [member]|25789000000|2826000000|2018-03-31
+#|3360|シップヘルスケアホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Medical supplies|274058000000|4161000000|2018-03-31
+B|2018|Life care|22724000000|955000000|2018-03-31
+B|2018|Dispensing pharmacy|25789000000|2826000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4929000000|303000000|2018-03-31
-B|2019|Medical supplies, Reportable segments [member]|290363000000|4191000000|2019-03-31
-B|2019|Life care, Reportable segments [member]|23500000000|1625000000|2019-03-31
-B|2019|Dispensing pharmacy, Reportable segments [member]|25585000000|2193000000|2019-03-31
+B|2019|Medical supplies|290363000000|4191000000|2019-03-31
+B|2019|Life care|23500000000|1625000000|2019-03-31
+B|2019|Dispensing pharmacy|25585000000|2193000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5157000000|421000000|2019-03-31
-B|2020|Medical supplies, Reportable segments [member]|325664000000|5035000000|2020-03-31
-B|2020|Life care, Reportable segments [member]|23929000000|1770000000|2020-03-31
-B|2020|Dispensing pharmacy, Reportable segments [member]|27050000000|2661000000|2020-03-31
+B|2020|Medical supplies|325664000000|5035000000|2020-03-31
+B|2020|Life care|23929000000|1770000000|2020-03-31
+B|2020|Dispensing pharmacy|27050000000|2661000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7062000000|449000000|2020-03-31
-B|2021|Medical supplies, Reportable segments [member]|337244000000|6715000000|2021-03-31
-B|2021|Life care, Reportable segments [member]|24571000000|2237000000|2021-03-31
-B|2021|Dispensing pharmacy, Reportable segments [member]|27070000000|2884000000|2021-03-31
+B|2021|Medical supplies|337244000000|6715000000|2021-03-31
+B|2021|Life care|24571000000|2237000000|2021-03-31
+B|2021|Dispensing pharmacy|27070000000|2884000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8309000000|591000000|2021-03-31
-B|2022|Medical supplies, Reportable segments [member]|360635000000|6209000000|2022-03-31
-B|2022|Life care, Reportable segments [member]|25247000000|2407000000|2022-03-31
-B|2022|Dispensing pharmacy, Reportable segments [member]|28930000000|3200000000|2022-03-31
+B|2022|Medical supplies|360635000000|6209000000|2022-03-31
+B|2022|Life care|25247000000|2407000000|2022-03-31
+B|2022|Dispensing pharmacy|28930000000|3200000000|2022-03-31
 B|2023|Medical supplies|386335000000|6666000000|2023-03-31
 B|2023|Life care|33581000000|2055000000|2023-03-31
-B|2023|Dispensing pharmacy, Reportable segments [member]|30499000000|3256000000|2023-03-31
+B|2023|Dispensing pharmacy|30499000000|3256000000|2023-03-31
 B|2024|Medical supplies|428451000000|6513000000|2024-03-31
-B|2024|Life care, Reportable segments [member]|36099000000|2606000000|2024-03-31
+B|2024|Life care|36099000000|2606000000|2024-03-31
 B|2024|Dispensing pharmacy|32719000000|3530000000|2024-03-31
 B|2025|Medical supplies|474919000000|6970000000|2025-03-31
-B|2025|Life care, Reportable segments [member]|36674000000|2189000000|2025-03-31
+B|2025|Life care|36674000000|2189000000|2025-03-31
 B|2025|Dispensing pharmacy|33468000000|3426000000|2025-03-31
 B|2026|Medical supplies|509569000000|7484000000|2026-03-31
 B|2026|Life care|37322000000|2216000000|2026-03-31

@@ -1,16 +1,16 @@
-#|5410|合同製鐵株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2017|Metal, Reportable segments [member]|98980000000|2023000000|2017-03-31
+#|5410|合同製鐵株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2017|Metal|98980000000|2023000000|2017-03-31
 B|2017|Other|485000000|326000000|2017-03-31
-B|2018|Metal, Reportable segments [member]|129306000000|1468000000|2018-03-31
+B|2018|Metal|129306000000|1468000000|2018-03-31
 B|2018|Other|473000000|313000000|2018-03-31
-B|2020|Metal, Reportable segments [member]|153011000000|10421000000|2020-03-31
-B|2020|Agricultural materials, Reportable segment [member]|12245000000|-33000000|2020-03-31
+B|2020|Metal|153011000000|10421000000|2020-03-31
+B|2020|Agricultural materials|12245000000|-33000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2785000000|172000000|2020-03-31
-B|2021|Metal, Reportable segments [member]|137840000000|7103000000|2021-03-31
-B|2021|Agricultural materials, Reportable segment [member]|11943000000|171000000|2021-03-31
+B|2021|Metal|137840000000|7103000000|2021-03-31
+B|2021|Agricultural materials|11943000000|171000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3000000000|248000000|2021-03-31
-B|2022|Metal, Reportable segments [member]|187874000000|-1657000000|2022-03-31
-B|2022|Agricultural materials, Reportable segment [member]|13004000000|275000000|2022-03-31
+B|2022|Metal|187874000000|-1657000000|2022-03-31
+B|2022|Agricultural materials|13004000000|275000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3322000000|238000000|2022-03-31
 B|2023|Metal|216920000000|14907000000|2023-03-31
 B|2023|Agricultural materials|14774000000|838000000|2023-03-31

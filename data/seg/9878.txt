@@ -1,4 +1,4 @@
-#|9878|株式会社　セキド|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-03-20 · 3 FYs
+#|9878|株式会社　セキド|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-20 · 3 FYs
 B|2022|Fashion retail sales division|5118044000|88225000|2022-03-20
 B|2022|Cosmetic wholesale division|2391349000|462784000|2022-03-20
 B|2022|Store lease section|44474000|32776000|2022-03-20

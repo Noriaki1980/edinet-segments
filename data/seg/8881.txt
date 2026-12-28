@@ -1,8 +1,8 @@
-#|8881|株式会社日神グループホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Real estate, Reportable segments[member]|28718677000|1501204000|2018-03-31
-B|2018|Construction, Reportable segments[member]|39206630000|3649718000|2018-03-31
-B|2018|Real estate management, Reportable segments[member]|12867803000|1517416000|2018-03-31
-B|2018|Golf course, Reportable segments[member]|663940000|-9000000|2018-03-31
+#|8881|株式会社日神グループホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Real estate|28718677000|1501204000|2018-03-31
+B|2018|Construction|39206630000|3649718000|2018-03-31
+B|2018|Real estate management|12867803000|1517416000|2018-03-31
+B|2018|Golf course|663940000|-9000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45010000|-101805000|2018-03-31
 B|2019|Real estate|28039173000|1922816000|2019-03-31
 B|2019|Construction|38313986000|3276852000|2019-03-31

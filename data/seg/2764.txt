@@ -1,15 +1,15 @@
-#|2764|株式会社ひらまつ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-03-31 · 6 FYs
-B|2020|Restaurant, Reportable segment [member]|8068097000|934579000|2020-03-31
-B|2020|Hotel, Reportable segment [member]|1715014000|-282096000|2020-03-31
+#|2764|株式会社ひらまつ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 6 FYs
+B|2020|Restaurant|8068097000|934579000|2020-03-31
+B|2020|Hotel|1715014000|-282096000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|104063000|-19668000|2020-03-31
-B|2021|Restaurant, Reportable segment [member]|3939436000|-935960000|2021-03-31
-B|2021|Hotel, Reportable segment [member]|2190851000|-415419000|2021-03-31
+B|2021|Restaurant|3939436000|-935960000|2021-03-31
+B|2021|Hotel|2190851000|-415419000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|136073000|-45583000|2021-03-31
 B|2022|Restaurant|5731987000|-527753000|2022-03-31
-B|2022|Hotel, Reportable segment [member]|3333550000|-362945000|2022-03-31
+B|2022|Hotel|3333550000|-362945000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|156454000|62664000|2022-03-31
 B|2023|Restaurant|8141353000|699777000|2023-03-31
-B|2023|Hotel, Reportable segment [member]|4061101000|-90591000|2023-03-31
+B|2023|Hotel|4061101000|-90591000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|174056000|66115000|2023-03-31
 B|2024|Restaurant|9029783000|999057000|2024-03-31
 B|2024|Hotel|4544233000|170155000|2024-03-31

@@ -1,16 +1,16 @@
-#|1789|株式会社ETSホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2023-09-30 · 8 FYs
-B|2016|Electrical construction, Reportable segments[member]|5556758000|124873000|2016-09-30
-B|2016|Building management and janitorial services, Reportable segments[member]|913356000|51137000|2016-09-30
-B|2017|Electrical construction, Reportable segments[member]|4773120000|399292000|2017-09-30
-B|2017|Building management and janitorial services, Reportable segments[member]|724355000|-18059000|2017-09-30
-B|2018|Electrical construction, Reportable segments[member]|5261213000|212799000|2018-09-30
-B|2018|Building management and janitorial services, Reportable segments[member]|980041000|-28513000|2018-09-30
-B|2019|Electrical construction, Reportable segments[member]|4665410000|157593000|2019-09-30
-B|2019|Building management and janitorial services, Reportable segments[member]|853195000|2923000|2019-09-30
-B|2020|Electrical construction, Reportable segments[member]|5025975000|149152000|2020-09-30
-B|2020|Building management and janitorial services, Reportable segments[member]|674343000|-914000|2020-09-30
-B|2021|Electrical construction, Reportable segments[member]|4316551000|191002000|2021-09-30
-B|2021|Building management and janitorial services, Reportable segments[member]|584002000|66242000|2021-09-30
+#|1789|株式会社ETSホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-09-30 · 8 FYs
+B|2016|Electrical construction|5556758000|124873000|2016-09-30
+B|2016|Building management and janitorial services|913356000|51137000|2016-09-30
+B|2017|Electrical construction|4773120000|399292000|2017-09-30
+B|2017|Building management and janitorial services|724355000|-18059000|2017-09-30
+B|2018|Electrical construction|5261213000|212799000|2018-09-30
+B|2018|Building management and janitorial services|980041000|-28513000|2018-09-30
+B|2019|Electrical construction|4665410000|157593000|2019-09-30
+B|2019|Building management and janitorial services|853195000|2923000|2019-09-30
+B|2020|Electrical construction|5025975000|149152000|2020-09-30
+B|2020|Building management and janitorial services|674343000|-914000|2020-09-30
+B|2021|Electrical construction|4316551000|191002000|2021-09-30
+B|2021|Building management and janitorial services|584002000|66242000|2021-09-30
 B|2022|Electrical construction|5660525000|246102000|2022-09-30
 B|2022|Building management and janitorial services|991923000|85482000|2022-09-30
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35958000|-20256000|2022-09-30

@@ -1,27 +1,27 @@
-#|3769|GMOペイメントゲートウェイ株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
-B|2018|Payment Processing Business, Reportable segment [member]|14801499000|8064804000|2018-09-30
-B|2018|Money Service Business, Reportable segment [member]|6254505000|1377684000|2018-09-30
-B|2018|Payment enhancement business, Reportable segment [member]|5361315000|-177971000|2018-09-30
-B|2019|Payment Processing Business, Reportable segment [member]|18811705000|10031752000|2019-09-30
-B|2019|Money Service Business, Reportable segment [member]|7478106000|1972558000|2019-09-30
-B|2019|Payment enhancement business, Reportable segment [member]|5832082000|-1151178000|2019-09-30
-B|2020|Payment Processing Business, Reportable segment [member]|23028517000|11581232000|2020-09-30
-B|2020|Money Service Business, Reportable segment [member]|9416169000|1799806000|2020-09-30
-B|2020|Payment enhancement business, Reportable segment [member]|601716000|77496000|2020-09-30
-B|2021|Payment Processing Business, Reportable segment [member]|30798812000|14424791000|2021-09-30
-B|2021|Money Service Business, Reportable segment [member]|10151451000|2093180000|2021-09-30
-B|2021|Payment enhancement business, Reportable segment [member]|716970000|-106886000|2021-09-30
-B|2022|Payment Processing Business, Reportable segment [member]|37954521000|17539462000|2022-09-30
-B|2022|Money Service Business, Reportable segment [member]|11402183000|2466696000|2022-09-30
-B|2022|Payment enhancement business, Reportable segment [member]|941650000|174462000|2022-09-30
+#|3769|GMOペイメントゲートウェイ株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Payment Processing Business|14801499000|8064804000|2018-09-30
+B|2018|Money Service Business|6254505000|1377684000|2018-09-30
+B|2018|Payment enhancement business|5361315000|-177971000|2018-09-30
+B|2019|Payment Processing Business|18811705000|10031752000|2019-09-30
+B|2019|Money Service Business|7478106000|1972558000|2019-09-30
+B|2019|Payment enhancement business|5832082000|-1151178000|2019-09-30
+B|2020|Payment Processing Business|23028517000|11581232000|2020-09-30
+B|2020|Money Service Business|9416169000|1799806000|2020-09-30
+B|2020|Payment enhancement business|601716000|77496000|2020-09-30
+B|2021|Payment Processing Business|30798812000|14424791000|2021-09-30
+B|2021|Money Service Business|10151451000|2093180000|2021-09-30
+B|2021|Payment enhancement business|716970000|-106886000|2021-09-30
+B|2022|Payment Processing Business|37954521000|17539462000|2022-09-30
+B|2022|Money Service Business|11402183000|2466696000|2022-09-30
+B|2022|Payment enhancement business|941650000|174462000|2022-09-30
 B|2023|Payment Processing Business|47881802000|21101322000|2023-09-30
 B|2023|Money Service Business|14088563000|2751650000|2023-09-30
-B|2023|Payment enhancement business, Reportable segment [member]|1148751000|288842000|2023-09-30
+B|2023|Payment enhancement business|1148751000|288842000|2023-09-30
 B|2024|Payment Processing Business|55817514000|25214399000|2024-09-30
 B|2024|Money Service Business|16461934000|4104615000|2024-09-30
-B|2024|Payment enhancement business, Reportable segment [member]|1505605000|373678000|2024-09-30
+B|2024|Payment enhancement business|1505605000|373678000|2024-09-30
 B|2025|Payment Processing Business|61549788000|29779631000|2025-09-30
-B|2025|Money Service Business, Reportable segment [member]|19187216000|5407577000|2025-09-30
+B|2025|Money Service Business|19187216000|5407577000|2025-09-30
 B|2025|Payment enhancement business|1762380000|418053000|2025-09-30
 B|2026|Payment Processing Business|70697000000|34063000000|2026-09-30
 B|2026|Money Service Business|22656000000|7558000000|2026-09-30

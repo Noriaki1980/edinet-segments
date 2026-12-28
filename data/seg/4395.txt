@@ -1,4 +1,4 @@
-#|4395|株式会社アクリート|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 4 FYs
+#|4395|株式会社アクリート|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 4 FYs
 B|2022|Domestic Messaging service|4826086000|1180917000|2022-12-31
 B|2022|Overseas Messaging service|1364517000|-8029000|2022-12-31
 B|2023|Domestic Messaging service|3854008000|335799000|2023-12-31

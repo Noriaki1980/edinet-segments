@@ -1,4 +1,4 @@
-#|2743|ピクセルカンパニーズ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-12-31 · 9 FYs
+#|2743|ピクセルカンパニーズ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-12-31 · 9 FYs
 B|2016|office supply|10142050000|160597000|2016-12-31
 B|2016|Renewable energy|3512462000|7780000|2016-12-31
 B|2016|Fintech, Internet of Things|2114179000|42212000|2016-12-31
@@ -28,7 +28,7 @@ B|2022|System innovation business|548148000|-68883000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|90000|-7644000|2022-12-31
 B|2023|System innovation business|581813000|5712000|2023-12-31
 B|2023|Development|27609000|-20124000|2023-12-31
-B|2024|Data center business, Reportable segment [member]|242637000|-59464000|2024-12-31
+B|2024|Data center business|242637000|-59464000|2024-12-31
 B|2024|System innovation business|646085000|53455000|2024-12-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|459000|-5436000|2024-12-31
 B|2024|Adjustments|-2126000|-592689000|2024-12-31

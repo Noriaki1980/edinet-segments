@@ -1,13 +1,13 @@
-#|9818|大丸エナウィン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Living, Reportable segments [member]|11928630000|905120000|2018-03-31
-B|2018|Aqua, Reportable segments [member]|947215000|-27698000|2018-03-31
-B|2018|Medical and industrial gas, Reportable segments [member]|3689051000|-72028000|2018-03-31
-B|2019|Living, Reportable segments [member]|12150853000|780830000|2019-03-31
-B|2019|Aqua, Reportable segments [member]|1059081000|-66964000|2019-03-31
-B|2019|Medical and industrial gas, Reportable segments [member]|4036079000|113860000|2019-03-31
-B|2020|Living, Reportable segments [member]|11998683000|735919000|2020-03-31
-B|2020|Aqua, Reportable segments [member]|1268016000|22232000|2020-03-31
-B|2020|Medical and industrial gas, Reportable segments [member]|5268513000|81913000|2020-03-31
+#|9818|大丸エナウィン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Living|11928630000|905120000|2018-03-31
+B|2018|Aqua|947215000|-27698000|2018-03-31
+B|2018|Medical and industrial gas|3689051000|-72028000|2018-03-31
+B|2019|Living|12150853000|780830000|2019-03-31
+B|2019|Aqua|1059081000|-66964000|2019-03-31
+B|2019|Medical and industrial gas|4036079000|113860000|2019-03-31
+B|2020|Living|11998683000|735919000|2020-03-31
+B|2020|Aqua|1268016000|22232000|2020-03-31
+B|2020|Medical and industrial gas|5268513000|81913000|2020-03-31
 B|2021|Living|13812287000|834338000|2021-03-31
 B|2021|Aqua|1254685000|32792000|2021-03-31
 B|2021|Medical and industrial gas|6350918000|123959000|2021-03-31

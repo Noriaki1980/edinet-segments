@@ -1,4 +1,4 @@
-#|2180|株式会社サニーサイドアップグループ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-06-30 · 9 FYs
+#|2180|株式会社サニーサイドアップグループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-06-30 · 9 FYs
 B|2017|communication segment|5715087000|595758000|2017-06-30
 B|2017|sales promotion merchandising segment|2588414000|34102000|2017-06-30
 B|2017|sport segment|1302821000|172202000|2017-06-30

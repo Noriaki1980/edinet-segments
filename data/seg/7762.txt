@@ -1,4 +1,4 @@
-#|7762|シチズン時計株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|7762|シチズン時計株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Watches and Clocks|163718000000|16183000000|2018-03-31
 B|2018|Machine tools|64049000000|10443000000|2018-03-31
 B|2018|Devices and Components|65596000000|2782000000|2018-03-31
@@ -14,20 +14,20 @@ B|2020|Machine tools|58545000000|7261000000|2020-03-31
 B|2020|Devices and Components|55946000000|926000000|2020-03-31
 B|2020|Electronic Products|16875000000|-257000000|2020-03-31
 B|2020|Other Products|5543000000|41000000|2020-03-31
-B|2021|Watches and Clocks, Reportable segment [member]|95625000000|-8192000000|2021-03-31
-B|2021|Machine tools, Reportable segment [member]|46707000000|2935000000|2021-03-31
-B|2021|Devices and Components, Reportable segment [member]|45919000000|-493000000|2021-03-31
-B|2021|Electronic Products and others, Reportable segment [member]|18389000000|394000000|2021-03-31
-B|2022|Watches and Clocks, Reportable segment [member]|131072000000|10305000000|2022-03-31
-B|2022|Machine tools, Reportable segment [member]|81011000000|12591000000|2022-03-31
-B|2022|Devices and Components, Reportable segment [member]|50045000000|2864000000|2022-03-31
-B|2022|Electronic Products and others, Reportable segment [member]|19288000000|1172000000|2022-03-31
-B|2023|Watches and Clocks, Reportable segment [member]|150002000000|16632000000|2023-03-31
-B|2023|Machine tools, Reportable segment [member]|86171000000|12203000000|2023-03-31
-B|2023|Devices and Components, Reportable segment [member]|44737000000|-818000000|2023-03-31
-B|2023|Electronic Products and others, Reportable segment [member]|20454000000|1145000000|2023-03-31
+B|2021|Watches and Clocks|95625000000|-8192000000|2021-03-31
+B|2021|Machine tools|46707000000|2935000000|2021-03-31
+B|2021|Devices and Components|45919000000|-493000000|2021-03-31
+B|2021|Electronic Products and others|18389000000|394000000|2021-03-31
+B|2022|Watches and Clocks|131072000000|10305000000|2022-03-31
+B|2022|Machine tools|81011000000|12591000000|2022-03-31
+B|2022|Devices and Components|50045000000|2864000000|2022-03-31
+B|2022|Electronic Products and others|19288000000|1172000000|2022-03-31
+B|2023|Watches and Clocks|150002000000|16632000000|2023-03-31
+B|2023|Machine tools|86171000000|12203000000|2023-03-31
+B|2023|Devices and Components|44737000000|-818000000|2023-03-31
+B|2023|Electronic Products and others|20454000000|1145000000|2023-03-31
 B|2024|Watches and Clocks|166205000000|19851000000|2024-03-31
-B|2024|Machine tools, Reportable segment [member]|81629000000|9029000000|2024-03-31
+B|2024|Machine tools|81629000000|9029000000|2024-03-31
 B|2024|Devices and Components|42487000000|463000000|2024-03-31
 B|2024|Electronic Products and others|22507000000|1588000000|2024-03-31
 B|2025|Watches and Clocks|177121000000|17886000000|2025-03-31
@@ -35,5 +35,5 @@ B|2025|Machine tools|74318000000|5669000000|2025-03-31
 B|2025|Devices and Components|40464000000|479000000|2025-03-31
 B|2025|Electronic Products and others|24981000000|2760000000|2025-03-31
 B|2026|Watches and Clocks|197061000000|25072000000|2026-03-31
-B|2026|Machine tools, Reportable segment [member]|86292000000|7736000000|2026-03-31
+B|2026|Machine tools|86292000000|7736000000|2026-03-31
 B|2026|Devices and Components|63455000000|3766000000|2026-03-31

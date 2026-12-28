@@ -1,4 +1,4 @@
-#|1352|株式会社ホウスイ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2021-03-31 · 5 FYs
+#|1352|株式会社ホウスイ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Stock freezer business|5078000000|484000000|2017-03-31
 B|2017|Marine food|68683000000|316000000|2017-03-31
 B|2018|Stock freezer business|5166000000|489000000|2018-03-31

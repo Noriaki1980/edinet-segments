@@ -1,4 +1,4 @@
-#|4421|株式会社ディ・アイ・システム|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
+#|4421|株式会社ディ・アイ・システム|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
 B|2018|System integration business|3143339000|665292000|2018-09-30
 B|2018|Educational business|212532000|92469000|2018-09-30
 B|2019|System integration business|3673416000|776124000|2019-09-30

@@ -1,13 +1,13 @@
-#|7042|株式会社アクセスグループ・ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2019|Recruitment promotion support business, Reportable segment [member]|1641981000|58937000|2019-09-30
-B|2019|Educational institution promotion support business, Reportable segment [member]|1072823000|-17254000|2019-09-30
-B|2019|Sales promotion business, Reportable segment [member]|1845582000|87000|2019-09-30
-B|2020|Sales promotion business, Reportable segment [member]|1311475000|-57622000|2020-09-30
-B|2020|Recruitment promotion support business, Reportable segment [member]|1563355000|-88196000|2020-09-30
-B|2020|Educational institution promotion support business, Reportable segment [member]|914238000|-78828000|2020-09-30
-B|2021|Support for recruitment, Reportable segment [member]|1015521000|-225907000|2021-09-30
-B|2021|Support for educational institutions, Reportable segment [member]|1029495000|45466000|2021-09-30
-B|2021|Support for promotional activities, Reportable segment [member]|1238115000|-60376000|2021-09-30
+#|7042|株式会社アクセスグループ・ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2019|Recruitment promotion support business|1641981000|58937000|2019-09-30
+B|2019|Educational institution promotion support business|1072823000|-17254000|2019-09-30
+B|2019|Sales promotion business|1845582000|87000|2019-09-30
+B|2020|Sales promotion business|1311475000|-57622000|2020-09-30
+B|2020|Recruitment promotion support business|1563355000|-88196000|2020-09-30
+B|2020|Educational institution promotion support business|914238000|-78828000|2020-09-30
+B|2021|Support for recruitment|1015521000|-225907000|2021-09-30
+B|2021|Support for educational institutions|1029495000|45466000|2021-09-30
+B|2021|Support for promotional activities|1238115000|-60376000|2021-09-30
 B|2022|Support for promotional activities|1481597000|32254000|2022-03-31
 B|2022|Support for recruitment|1100309000|11532000|2022-03-31
 B|2022|Support for educational institutions|1101659000|35338000|2022-03-31

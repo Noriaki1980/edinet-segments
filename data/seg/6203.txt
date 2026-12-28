@@ -1,4 +1,4 @@
-#|6203|豊和工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6203|豊和工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Machine tool and Accessories|8616000000|-393000000|2018-03-31
 B|2018|Firearms|3067000000|-175000000|2018-03-31
 B|2018|Sweepers|2145000000|140000000|2018-03-31

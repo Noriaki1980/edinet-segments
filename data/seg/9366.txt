@@ -1,8 +1,8 @@
-#|9366|株式会社サンリツ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Packing, Reportable segments[member]|12086245000|1232730000|2018-03-31
-B|2018|Transportation, Reportable segments[member]|2434984000|73177000|2018-03-31
-B|2018|Warehousing, Reportable segments[member]|1819988000|330272000|2018-03-31
-B|2018|Building leasing, Reportable segments[member]|282648000|106943000|2018-03-31
+#|9366|株式会社サンリツ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Packing|12086245000|1232730000|2018-03-31
+B|2018|Transportation|2434984000|73177000|2018-03-31
+B|2018|Warehousing|1819988000|330272000|2018-03-31
+B|2018|Building leasing|282648000|106943000|2018-03-31
 B|2019|Packing|12871990000|1413026000|2019-03-31
 B|2019|Warehousing|1967650000|312053000|2019-03-31
 B|2019|Building leasing|281541000|112656000|2019-03-31

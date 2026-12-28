@@ -1,5 +1,5 @@
-#|2694|株式会社焼肉坂井ホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2018-03-31 · 2 FYs
-B|2017|Food service business, Reportable segments [member]|24788232000|1336079000|2017-03-31
-B|2017|Education business, Reportable segments [member]|1951505000|173990000|2017-03-31
-B|2018|Food service business, Reportable segments [member]|23861125000|1235917000|2018-03-31
-B|2018|Education business, Reportable segments [member]|1500023000|90198000|2018-03-31
+#|2694|株式会社焼肉坂井ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2018-03-31 · 2 FYs
+B|2017|Food service business|24788232000|1336079000|2017-03-31
+B|2017|Education business|1951505000|173990000|2017-03-31
+B|2018|Food service business|23861125000|1235917000|2018-03-31
+B|2018|Education business|1500023000|90198000|2018-03-31

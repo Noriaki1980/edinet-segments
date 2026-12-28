@@ -1,4 +1,4 @@
-#|7320|Solvvy株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 6 FYs
+#|7320|Solvvy株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 6 FYs
 B|2021|Business Process Outsourcing|1002363000|449295000|2021-06-30
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|120295000|-9843000|2021-06-30
 B|2022|Business Process Outsourcing|1244080000|541542000|2022-06-30

@@ -1,4 +1,4 @@
-#|8566|リコーリース株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8566|リコーリース株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Lease and Installment sales|294360000000|13929000000|2018-03-31
 B|2018|Financial services|7345000000|3414000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2636000000|234000000|2018-03-31

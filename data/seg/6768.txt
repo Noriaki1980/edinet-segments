@@ -1,4 +1,4 @@
-#|6768|株式会社タムラ製作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6768|株式会社タムラ製作所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Electronic Components|55874000000|2197000000|2018-03-31
 B|2018|Electronic Chemicals / FA Systems|25378000000|3244000000|2018-03-31
 B|2018|Information Equipment|4224000000|490000000|2018-03-31

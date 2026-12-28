@@ -1,27 +1,27 @@
-#|4031|片倉コープアグリ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Fertilizer, Reportable segments[member]|29227000000|1736000000|2018-03-31
-B|2018|Chemical products, Reportable segment [member]|5446000000|358000000|2018-03-31
-B|2018|Real estate, Reportable segments[member]|603000000|348000000|2018-03-31
+#|4031|片倉コープアグリ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Fertilizer|29227000000|1736000000|2018-03-31
+B|2018|Chemical products|5446000000|358000000|2018-03-31
+B|2018|Real estate|603000000|348000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2057000000|-59000000|2018-03-31
-B|2019|Fertilizer, Reportable segments[member]|29790000000|1567000000|2019-03-31
-B|2019|Chemical products, Reportable segment [member]|5833000000|398000000|2019-03-31
-B|2019|Real estate, Reportable segments[member]|607000000|375000000|2019-03-31
+B|2019|Fertilizer|29790000000|1567000000|2019-03-31
+B|2019|Chemical products|5833000000|398000000|2019-03-31
+B|2019|Real estate|607000000|375000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2102000000|-70000000|2019-03-31
-B|2020|Fertilizer, Reportable segments[member]|29566000000|1725000000|2020-03-31
-B|2020|Chemical products, Reportable segment [member]|5162000000|414000000|2020-03-31
-B|2020|Real estate, Reportable segments[member]|608000000|374000000|2020-03-31
+B|2020|Fertilizer|29566000000|1725000000|2020-03-31
+B|2020|Chemical products|5162000000|414000000|2020-03-31
+B|2020|Real estate|608000000|374000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2224000000|-41000000|2020-03-31
-B|2021|Fertilizer, Reportable segments[member]|28419000000|1517000000|2021-03-31
-B|2021|Chemical products, Reportable segment [member]|4541000000|395000000|2021-03-31
-B|2021|Real estate, Reportable segments[member]|534000000|298000000|2021-03-31
+B|2021|Fertilizer|28419000000|1517000000|2021-03-31
+B|2021|Chemical products|4541000000|395000000|2021-03-31
+B|2021|Real estate|534000000|298000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1949000000|-47000000|2021-03-31
-B|2022|Fertilizer, Reportable segments[member]|30760000000|1274000000|2022-03-31
-B|2022|Chemical products, Reportable segment [member]|5761000000|624000000|2022-03-31
-B|2022|Real estate, Reportable segments[member]|389000000|143000000|2022-03-31
+B|2022|Fertilizer|30760000000|1274000000|2022-03-31
+B|2022|Chemical products|5761000000|624000000|2022-03-31
+B|2022|Real estate|389000000|143000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2049000000|51000000|2022-03-31
-B|2023|Fertilizer, Reportable segments[member]|41734000000|3820000000|2023-03-31
-B|2023|Chemical products, Reportable segment [member]|6950000000|600000000|2023-03-31
-B|2023|Real estate, Reportable segments[member]|418000000|173000000|2023-03-31
+B|2023|Fertilizer|41734000000|3820000000|2023-03-31
+B|2023|Chemical products|6950000000|600000000|2023-03-31
+B|2023|Real estate|418000000|173000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1927000000|73000000|2023-03-31
 B|2024|Fertilizer|33637000000|-560000000|2024-03-31
 B|2024|Chemical products|5366000000|522000000|2024-03-31

@@ -1,31 +1,31 @@
-#|6455|株式会社モリタホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Ambulance, Reportable segments [member]|49781000000|5527000000|2018-03-31
-B|2018|Disaster prevention, Reportable segments [member]|21261000000|2101000000|2018-03-31
-B|2018|Industrial machinery, Reportable segments [member]|4127000000|191000000|2018-03-31
-B|2018|Environmental automobile, Reportable segments [member]|10331000000|611000000|2018-03-31
-B|2019|Ambulance, Reportable segments [member]|54626000000|6255000000|2019-03-31
-B|2019|Disaster prevention, Reportable segments [member]|21626000000|2117000000|2019-03-31
-B|2019|Industrial machinery, Reportable segments [member]|4709000000|381000000|2019-03-31
-B|2019|Environmental automobile, Reportable segments [member]|10561000000|781000000|2019-03-31
-B|2020|Ambulance, Reportable segments [member]|51014000000|5715000000|2020-03-31
-B|2020|Disaster prevention, Reportable segments [member]|19774000000|1718000000|2020-03-31
-B|2020|Industrial machinery, Reportable segments [member]|5375000000|508000000|2020-03-31
-B|2020|Environmental automobile, Reportable segments [member]|10756000000|881000000|2020-03-31
-B|2021|Ambulance, Reportable segments [member]|51784000000|6621000000|2021-03-31
-B|2021|Disaster prevention, Reportable segments [member]|18035000000|988000000|2021-03-31
-B|2021|Industrial machinery, Reportable segments [member]|3977000000|308000000|2021-03-31
-B|2021|Environmental automobile, Reportable segments [member]|10870000000|882000000|2021-03-31
-B|2022|Ambulance, Reportable segments [member]|49128000000|5467000000|2022-03-31
-B|2022|Disaster prevention, Reportable segments [member]|19426000000|1306000000|2022-03-31
-B|2022|Industrial machinery, Reportable segments [member]|5157000000|620000000|2022-03-31
-B|2022|Environmental automobile, Reportable segments [member]|9890000000|716000000|2022-03-31
+#|6455|株式会社モリタホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Ambulance|49781000000|5527000000|2018-03-31
+B|2018|Disaster prevention|21261000000|2101000000|2018-03-31
+B|2018|Industrial machinery|4127000000|191000000|2018-03-31
+B|2018|Environmental automobile|10331000000|611000000|2018-03-31
+B|2019|Ambulance|54626000000|6255000000|2019-03-31
+B|2019|Disaster prevention|21626000000|2117000000|2019-03-31
+B|2019|Industrial machinery|4709000000|381000000|2019-03-31
+B|2019|Environmental automobile|10561000000|781000000|2019-03-31
+B|2020|Ambulance|51014000000|5715000000|2020-03-31
+B|2020|Disaster prevention|19774000000|1718000000|2020-03-31
+B|2020|Industrial machinery|5375000000|508000000|2020-03-31
+B|2020|Environmental automobile|10756000000|881000000|2020-03-31
+B|2021|Ambulance|51784000000|6621000000|2021-03-31
+B|2021|Disaster prevention|18035000000|988000000|2021-03-31
+B|2021|Industrial machinery|3977000000|308000000|2021-03-31
+B|2021|Environmental automobile|10870000000|882000000|2021-03-31
+B|2022|Ambulance|49128000000|5467000000|2022-03-31
+B|2022|Disaster prevention|19426000000|1306000000|2022-03-31
+B|2022|Industrial machinery|5157000000|620000000|2022-03-31
+B|2022|Environmental automobile|9890000000|716000000|2022-03-31
 B|2023|Ambulance|44869000000|1771000000|2023-03-31
 B|2023|Disaster prevention|20829000000|2023000000|2023-03-31
 B|2023|Industrial machinery|5887000000|702000000|2023-03-31
 B|2023|Environmental automobile|9758000000|586000000|2023-03-31
 B|2024|Ambulance|54379000000|4716000000|2024-03-31
 B|2024|Disaster prevention|23772000000|3272000000|2024-03-31
-B|2024|Industrial machinery, Reportable segments [member]|6185000000|718000000|2024-03-31
+B|2024|Industrial machinery|6185000000|718000000|2024-03-31
 B|2024|Environmental automobile|10868000000|748000000|2024-03-31
 B|2025|Ambulance|66415000000|6834000000|2025-03-31
 B|2025|Disaster prevention|26619000000|5013000000|2025-03-31
@@ -33,5 +33,5 @@ B|2025|Industrial machinery|6363000000|854000000|2025-03-31
 B|2025|Environmental automobile|12344000000|1027000000|2025-03-31
 B|2026|Ambulance|71689000000|8167000000|2026-03-31
 B|2026|Disaster prevention|24959000000|5148000000|2026-03-31
-B|2026|Industrial machinery, Reportable segments [member]|6476000000|896000000|2026-03-31
+B|2026|Industrial machinery|6476000000|896000000|2026-03-31
 B|2026|Environmental automobile|13469000000|1254000000|2026-03-31

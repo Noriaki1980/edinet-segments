@@ -1,18 +1,18 @@
-#|6772|東京コスモス電機株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Adjustable resistor, Reportable segments [member]|3894331000|563068000|2018-03-31
-B|2018|Electric parts for automobile, Reportable segments [member]|5968914000|326207000|2018-03-31
+#|6772|東京コスモス電機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Adjustable resistor|3894331000|563068000|2018-03-31
+B|2018|Electric parts for automobile|5968914000|326207000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|376429000|99052000|2018-03-31
-B|2019|Adjustable resistor, Reportable segments [member]|4108849000|572649000|2019-03-31
-B|2019|Electric parts for automobile, Reportable segments [member]|5832980000|347679000|2019-03-31
+B|2019|Adjustable resistor|4108849000|572649000|2019-03-31
+B|2019|Electric parts for automobile|5832980000|347679000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|295831000|59789000|2019-03-31
-B|2020|Adjustable resistor, Reportable segments [member]|3244014000|442119000|2020-03-31
-B|2020|Electric parts for automobile, Reportable segments [member]|5487021000|250113000|2020-03-31
+B|2020|Adjustable resistor|3244014000|442119000|2020-03-31
+B|2020|Electric parts for automobile|5487021000|250113000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|202869000|41734000|2020-03-31
-B|2021|Adjustable resistor, Reportable segments [member]|3425554000|518130000|2021-03-31
-B|2021|Electric parts for automobile, Reportable segments [member]|4211772000|48868000|2021-03-31
+B|2021|Adjustable resistor|3425554000|518130000|2021-03-31
+B|2021|Electric parts for automobile|4211772000|48868000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|227798000|100023000|2021-03-31
-B|2022|Adjustable resistor, Reportable segments [member]|4431782000|1026478000|2022-03-31
-B|2022|Electric parts for automobile, Reportable segments [member]|4777534000|357470000|2022-03-31
+B|2022|Adjustable resistor|4431782000|1026478000|2022-03-31
+B|2022|Electric parts for automobile|4777534000|357470000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|301966000|60722000|2022-03-31
 B|2023|Adjustable resistor|4794392000|1440558000|2023-03-31
 B|2023|Electric parts for automobile|5520264000|508733000|2023-03-31

@@ -1,14 +1,14 @@
-#|3504|株式会社丸八ホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Bedding and home furnishing products business, Reportable segments [member]|16823894000|1900577000|2018-03-31
-B|2018|Real estate leasing business, Reportable segments [member]|927819000|333355000|2018-03-31
-B|2019|Bedding and home furnishing products business, Reportable segments [member]|13902183000|1081792000|2019-03-31
-B|2019|Real estate leasing business, Reportable segments [member]|956807000|509781000|2019-03-31
-B|2020|Bedding and home furnishing products business, Reportable segments [member]|12585838000|968821000|2020-03-31
-B|2020|Real estate leasing business, Reportable segments [member]|989146000|433370000|2020-03-31
-B|2021|Bedding and home furnishing products business, Reportable segments [member]|11797434000|1183414000|2021-03-31
-B|2021|Real estate leasing business, Reportable segments [member]|1019527000|585170000|2021-03-31
-B|2022|Bedding and home furnishing products business, Reportable segments [member]|11314793000|1766614000|2022-03-31
-B|2022|Real estate leasing business, Reportable segments [member]|1008068000|523769000|2022-03-31
+#|3504|株式会社丸八ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Bedding and home furnishing products business|16823894000|1900577000|2018-03-31
+B|2018|Real estate leasing business|927819000|333355000|2018-03-31
+B|2019|Bedding and home furnishing products business|13902183000|1081792000|2019-03-31
+B|2019|Real estate leasing business|956807000|509781000|2019-03-31
+B|2020|Bedding and home furnishing products business|12585838000|968821000|2020-03-31
+B|2020|Real estate leasing business|989146000|433370000|2020-03-31
+B|2021|Bedding and home furnishing products business|11797434000|1183414000|2021-03-31
+B|2021|Real estate leasing business|1019527000|585170000|2021-03-31
+B|2022|Bedding and home furnishing products business|11314793000|1766614000|2022-03-31
+B|2022|Real estate leasing business|1008068000|523769000|2022-03-31
 B|2023|Bedding and home furnishing products business|11070375000|1554444000|2023-03-31
 B|2023|Real estate leasing business|1034795000|503033000|2023-03-31
 B|2024|Bedding and home furnishing products business|10755215000|1399108000|2024-03-31

@@ -1,4 +1,4 @@
-#|2445|株式会社タカミヤ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|2445|株式会社タカミヤ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|business of selling|10667459000|1192210000|2018-03-31
 B|2018|rental business|21226845000|1705934000|2018-03-31
 B|2018|Overseas business|4220511000|149805000|2018-03-31

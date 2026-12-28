@@ -1,21 +1,21 @@
-#|6113|株式会社 アマダ|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Metalworking Machinery, Reportable segments [member]|249214000000|29218000000|2018-03-31
-B|2018|Metalworking Machine Tools, Reportable segments [member]|50118000000|8329000000|2018-03-31
+#|6113|株式会社 アマダ|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Metalworking Machinery|249214000000|29218000000|2018-03-31
+B|2018|Metalworking Machine Tools|50118000000|8329000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1322000000|417000000|2018-03-31
-B|2019|Metalworking Machinery, Reportable segment [member]|272872000000|35691000000|2019-03-31
-B|2019|Metalworking Machine Tools, Reportable segment [member]|64269000000|9277000000|2019-03-31
+B|2019|Metalworking Machinery|272872000000|35691000000|2019-03-31
+B|2019|Metalworking Machine Tools|64269000000|9277000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1033000000|347000000|2019-03-31
-B|2020|Metalworking Machinery, Reportable segment [member]|257126000000|27537000000|2020-03-31
-B|2020|Metalworking Machine Tools, Reportable segment [member]|61744000000|6510000000|2020-03-31
+B|2020|Metalworking Machinery|257126000000|27537000000|2020-03-31
+B|2020|Metalworking Machine Tools|61744000000|6510000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1240000000|633000000|2020-03-31
-B|2021|Metalworking Machinery, Reportable segment [member]|203087000000|21440000000|2021-03-31
-B|2021|Metalworking Machine Tools, Reportable segment [member]|46176000000|3608000000|2021-03-31
+B|2021|Metalworking Machinery|203087000000|21440000000|2021-03-31
+B|2021|Metalworking Machine Tools|46176000000|3608000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1184000000|1656000000|2021-03-31
-B|2022|Metalworking Machinery, Reportable segment [member]|255892000000|31176000000|2022-03-31
-B|2022|Metalworking Machine Tools, Reportable segment [member]|55513000000|6676000000|2022-03-31
+B|2022|Metalworking Machinery|255892000000|31176000000|2022-03-31
+B|2022|Metalworking Machine Tools|55513000000|6676000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1252000000|685000000|2022-03-31
 B|2023|Metalworking Machinery|301371000000|41513000000|2023-03-31
-B|2023|Metalworking Machine Tools, Reportable segment [member]|63028000000|7632000000|2023-03-31
+B|2023|Metalworking Machine Tools|63028000000|7632000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1286000000|721000000|2023-03-31
 B|2024|Metalworking Machinery|334617000000|48430000000|2024-03-31
 B|2024|Metalworking Machine Tools|67582000000|7353000000|2024-03-31
@@ -23,6 +23,6 @@ B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2025|Metalworking Machinery|330201000000|40396000000|2025-03-31
 B|2025|Metalworking Machine Tools|65213000000|6899000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1255000000|1780000000|2025-03-31
-B|2026|Metalworking Machinery, Reportable segment [member]|326485000000|37333000000|2026-03-31
+B|2026|Metalworking Machinery|326485000000|37333000000|2026-03-31
 B|2026|Metalworking Machine Tools|88345000000|9161000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22541000000|-1696000000|2026-03-31

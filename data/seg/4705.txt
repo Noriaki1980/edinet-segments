@@ -1,36 +1,36 @@
-#|4705|株式会社クリップコーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Education, Reportable segments[member]|2351586000|227294000|2018-03-31
-B|2018|Sports, Reportable segments [member]|589882000|38662000|2018-03-31
-B|2018|Food and beverage, Reportable segments [member]|216704000|-56666000|2018-03-31
+#|4705|株式会社クリップコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Education|2351586000|227294000|2018-03-31
+B|2018|Sports|589882000|38662000|2018-03-31
+B|2018|Food and beverage|216704000|-56666000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|147494000|-10810000|2018-03-31
-B|2019|Education, Reportable segments[member]|2535954000|290666000|2019-03-31
-B|2019|Sports, Reportable segments [member]|572852000|-24991000|2019-03-31
-B|2019|Food and beverage, Reportable segments [member]|210840000|-55520000|2019-03-31
+B|2019|Education|2535954000|290666000|2019-03-31
+B|2019|Sports|572852000|-24991000|2019-03-31
+B|2019|Food and beverage|210840000|-55520000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|113759000|-18469000|2019-03-31
-B|2020|Education, Reportable segments[member]|2476911000|318848000|2020-03-31
-B|2020|Sports, Reportable segments [member]|581590000|-50617000|2020-03-31
-B|2020|Food and beverage, Reportable segments [member]|209050000|-49052000|2020-03-31
+B|2020|Education|2476911000|318848000|2020-03-31
+B|2020|Sports|581590000|-50617000|2020-03-31
+B|2020|Food and beverage|209050000|-49052000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|92419000|119000|2020-03-31
-B|2021|Education, Reportable segments[member]|2332501000|266616000|2021-03-31
-B|2021|Sports, Reportable segments [member]|440041000|12308000|2021-03-31
-B|2021|Food and beverage, Reportable segments [member]|199685000|-33745000|2021-03-31
+B|2021|Education|2332501000|266616000|2021-03-31
+B|2021|Sports|440041000|12308000|2021-03-31
+B|2021|Food and beverage|199685000|-33745000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|224555000|-28734000|2021-03-31
 B|2022|Education|2452011000|347075000|2022-03-31
 B|2022|Sports|413779000|8563000|2022-03-31
-B|2022|Food and beverage, Reportable segments [member]|182347000|-35990000|2022-03-31
+B|2022|Food and beverage|182347000|-35990000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|156882000|-14337000|2022-03-31
 B|2023|Education|2317414000|222041000|2023-03-31
 B|2023|Sports|335961000|18923000|2023-03-31
-B|2023|Food and beverage, Reportable segments [member]|175561000|-43129000|2023-03-31
+B|2023|Food and beverage|175561000|-43129000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|103730000|-21968000|2023-03-31
 B|2024|Education|2368043000|118867000|2024-03-31
-B|2024|Sports, Reportable segments [member]|307020000|6579000|2024-03-31
+B|2024|Sports|307020000|6579000|2024-03-31
 B|2024|Food and beverage|169553000|-50109000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|192107000|-28901000|2024-03-31
 B|2025|Education|2338558000|64866000|2025-03-31
 B|2025|Food and beverage|154140000|-41652000|2025-03-31
 B|2025|Lifelong Education|58111000|-25338000|2025-03-31
-B|2025|Sports, Reportable segments [member]|287480000|15459000|2025-03-31
+B|2025|Sports|287480000|15459000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|199802000|-11506000|2025-03-31
 B|2026|Education|2258989000|33404000|2026-03-31
 B|2026|Sports|238407000|5395000|2026-03-31

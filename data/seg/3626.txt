@@ -1,4 +1,4 @@
-#|3626|ＴＩＳ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|3626|ＴＩＳ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|IT Infrastructure Services|128196000000|11743000000|2018-03-31
 B|2018|Financial IT Services|92650000000|8042000000|2018-03-31
 B|2018|Industrial IT Services|179846000000|12835000000|2018-03-31

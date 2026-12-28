@@ -1,4 +1,4 @@
-#|3678|株式会社メディアドゥ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
+#|3678|株式会社メディアドゥ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
 B|2020|E-book distribution business|64529000000|1861000000|2020-02-28
 B|2020|Other|1329000000|-286000000|2020-02-28
 B|2020|Adjustments|0|279000000|2020-02-28

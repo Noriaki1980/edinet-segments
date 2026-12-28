@@ -1,15 +1,15 @@
-#|9769|株式会社 学究社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Education, Reportable segments [member]|9946687000|1538673000|2018-03-31
-B|2018|Real estate business, Reportable segment [member]|14998000|7238000|2018-03-31
+#|9769|株式会社 学究社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Education|9946687000|1538673000|2018-03-31
+B|2018|Real estate business|14998000|7238000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|342456000|34139000|2018-03-31
-B|2019|Education, Reportable segments [member]|10134269000|1212747000|2019-03-31
-B|2019|Real estate business, Reportable segment [member]|25326000|10946000|2019-03-31
+B|2019|Education|10134269000|1212747000|2019-03-31
+B|2019|Real estate business|25326000|10946000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|409033000|64872000|2019-03-31
-B|2020|Education, Reportable segments [member]|10410658000|1390559000|2020-03-31
-B|2020|Real estate business, Reportable segment [member]|73645000|29073000|2020-03-31
+B|2020|Education|10410658000|1390559000|2020-03-31
+B|2020|Real estate business|73645000|29073000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|436539000|68851000|2020-03-31
-B|2021|Education, Reportable segments [member]|10746522000|1784223000|2021-03-31
-B|2021|Real estate business, Reportable segment [member]|87727000|25430000|2021-03-31
+B|2021|Education|10746522000|1784223000|2021-03-31
+B|2021|Real estate business|87727000|25430000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|455323000|53190000|2021-03-31
 B|2022|Education|11756213000|2216337000|2022-03-31
 B|2022|Real estate business|110761000|40266000|2022-03-31
@@ -18,7 +18,7 @@ B|2023|Education|12273565000|2616437000|2023-03-31
 B|2023|Real estate business|116681000|67810000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|596197000|80237000|2023-03-31
 B|2024|Education|12514748000|2532036000|2024-03-31
-B|2024|Real estate business, Reportable segment [member]|76529000|69521000|2024-03-31
+B|2024|Real estate business|76529000|69521000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|606931000|92994000|2024-03-31
 B|2025|Education|12626938000|2421731000|2025-03-31
 B|2025|Real estate business|75247000|76878000|2025-03-31

@@ -1,4 +1,4 @@
-#|1840|株式会社　土屋ホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-10-31 · 9 FYs
+#|1840|株式会社　土屋ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
 B|2017|Housing business|17991716000|-195968000|2017-10-31
 B|2017|Enlargement of a building and renovation business|3625482000|27316000|2017-10-31
 B|2017|Real estate business|2231397000|270683000|2017-10-31

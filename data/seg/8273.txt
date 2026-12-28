@@ -1,28 +1,28 @@
-#|8273|株式会社イズミ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
-B|2020|Retail business, Reportable segments [member]|722257000000|26607000000|2020-02-28
-B|2020|Retail-related business, Reportable segments [member]|18720000000|4351000000|2020-02-28
+#|8273|株式会社イズミ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Retail business|722257000000|26607000000|2020-02-28
+B|2020|Retail-related business|18720000000|4351000000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3371000000|1064000000|2020-02-28
-B|2020|Retail business, Reportable segments [member]|722257000000|26607000000|2020-02-29
-B|2020|Retail-related business, Reportable segments [member]|18720000000|4351000000|2020-02-29
+B|2020|Retail business|722257000000|26607000000|2020-02-29
+B|2020|Retail-related business|18720000000|4351000000|2020-02-29
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3371000000|1064000000|2020-02-29
-B|2021|Retail business, Reportable segments [member]|659325000000|31217000000|2021-02-28
-B|2021|Retail-related business, Reportable segments [member]|16977000000|3458000000|2021-02-28
+B|2021|Retail business|659325000000|31217000000|2021-02-28
+B|2021|Retail-related business|16977000000|3458000000|2021-02-28
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3475000000|1172000000|2021-02-28
-B|2022|Retail business, Reportable segments [member]|656211000000|29589000000|2022-02-28
-B|2022|Retail-related business, Reportable segments [member]|17318000000|4321000000|2022-02-28
+B|2022|Retail business|656211000000|29589000000|2022-02-28
+B|2022|Retail-related business|17318000000|4321000000|2022-02-28
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3269000000|1004000000|2022-02-28
-B|2023|Retail business, Reportable segments [member]|443355000000|28609000000|2023-02-28
-B|2023|Retail-related business, Reportable segments [member]|13260000000|4664000000|2023-02-28
+B|2023|Retail business|443355000000|28609000000|2023-02-28
+B|2023|Retail-related business|13260000000|4664000000|2023-02-28
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3523000000|632000000|2023-02-28
-B|2024|Retail business, Reportable segments [member]|453321000000|25403000000|2024-02-28
+B|2024|Retail business|453321000000|25403000000|2024-02-28
 B|2024|Retail-related business|14506000000|5702000000|2024-02-28
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3338000000|650000000|2024-02-28
 B|2024|Retail business|453321000000|25403000000|2024-02-29
-B|2024|Retail-related business, Reportable segments [member]|14506000000|5702000000|2024-02-29
+B|2024|Retail-related business|14506000000|5702000000|2024-02-29
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3338000000|650000000|2024-02-29
-B|2025|Retail business, Reportable segments [member]|505808000000|19671000000|2025-02-28
+B|2025|Retail business|505808000000|19671000000|2025-02-28
 B|2025|Retail-related business|15260000000|5510000000|2025-02-28
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3073000000|574000000|2025-02-28
-B|2026|Retail business, Reportable segments [member]|549787000000|20782000000|2026-02-28
+B|2026|Retail business|549787000000|20782000000|2026-02-28
 B|2026|Retail-related business|16536000000|5997000000|2026-02-28
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2988000000|703000000|2026-02-28

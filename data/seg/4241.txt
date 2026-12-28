@@ -1,16 +1,16 @@
-#|4241|株式会社 アテクト|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|PIM, Reportable segments[member]|67952000|14505000|2018-03-31
-B|2018|Sanitary survey equipment, Reportable segments[member]|1525404000|77468000|2018-03-31
-B|2018|Semiconductor materials, Reportable segments[member]|1075678000|68550000|2018-03-31
-B|2019|PIM, Reportable segments[member]|113875000|43567000|2019-03-31
-B|2019|Sanitary survey equipment, Reportable segments[member]|1533205000|49074000|2019-03-31
-B|2019|Semiconductor materials, Reportable segments[member]|1308797000|116578000|2019-03-31
-B|2020|PIM, Reportable segments[member]|115192000|44271000|2020-03-31
-B|2020|Sanitary survey equipment, Reportable segments[member]|1570709000|49640000|2020-03-31
-B|2020|Semiconductor materials, Reportable segments[member]|1292087000|63296000|2020-03-31
-B|2021|PIM, Reportable segments[member]|83469000|28704000|2021-03-31
-B|2021|Sanitary survey equipment, Reportable segments[member]|1536771000|63158000|2021-03-31
-B|2021|Semiconductor materials, Reportable segments[member]|1235321000|70285000|2021-03-31
+#|4241|株式会社 アテクト|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|PIM|67952000|14505000|2018-03-31
+B|2018|Sanitary survey equipment|1525404000|77468000|2018-03-31
+B|2018|Semiconductor materials|1075678000|68550000|2018-03-31
+B|2019|PIM|113875000|43567000|2019-03-31
+B|2019|Sanitary survey equipment|1533205000|49074000|2019-03-31
+B|2019|Semiconductor materials|1308797000|116578000|2019-03-31
+B|2020|PIM|115192000|44271000|2020-03-31
+B|2020|Sanitary survey equipment|1570709000|49640000|2020-03-31
+B|2020|Semiconductor materials|1292087000|63296000|2020-03-31
+B|2021|PIM|83469000|28704000|2021-03-31
+B|2021|Sanitary survey equipment|1536771000|63158000|2021-03-31
+B|2021|Semiconductor materials|1235321000|70285000|2021-03-31
 B|2022|Semiconductor materials|1246840000|129218000|2022-03-31
 B|2022|Sanitary survey equipment|1678772000|146101000|2022-03-31
 B|2022|PIM|149093000|45796000|2022-03-31

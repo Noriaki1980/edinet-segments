@@ -1,21 +1,21 @@
-#|4824|株式会社メディアシーク|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-06-30 · 9 FYs
-B|2017|Corporate enterprise, Reportable segments[member]|1154333000|94205000|2017-07-31
-B|2017|Consumer business, Reportable segments[member]|373265000|80785000|2017-07-31
-B|2018|Corporate enterprise, Reportable segments[member]|1180154000|-8170000|2018-07-31
-B|2018|Consumer business, Reportable segments[member]|321973000|61839000|2018-07-31
+#|4824|株式会社メディアシーク|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-06-30 · 9 FYs
+B|2017|Corporate enterprise|1154333000|94205000|2017-07-31
+B|2017|Consumer business|373265000|80785000|2017-07-31
+B|2018|Corporate enterprise|1180154000|-8170000|2018-07-31
+B|2018|Consumer business|321973000|61839000|2018-07-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|84000|-38040000|2018-07-31
-B|2019|Corporate enterprise, Reportable segments[member]|1499345000|25112000|2019-07-31
-B|2019|Consumer business, Reportable segments[member]|357219000|58916000|2019-07-31
+B|2019|Corporate enterprise|1499345000|25112000|2019-07-31
+B|2019|Consumer business|357219000|58916000|2019-07-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26000|-21385000|2019-07-31
-B|2020|Corporate enterprise, Reportable segments[member]|1885563000|159529000|2020-07-31
-B|2020|Consumer business, Reportable segments[member]|419848000|80386000|2020-07-31
-B|2021|Corporate enterprise, Reportable segments[member]|1272801000|251115000|2021-07-31
-B|2021|Consumer business, Reportable segments[member]|503661000|208774000|2021-07-31
-B|2021|New business, Reportable segment [member]|2234000|-90343000|2021-07-31
-B|2022|Corporate DX, Reportable segment [member]|346999000|121776000|2022-07-31
-B|2022|Image Analysis and AI, Reportable segment [member]|317902000|156951000|2022-07-31
-B|2022|Life Style DX, Reportable segment [member]|221480000|14249000|2022-07-31
-B|2022|BrainTech and DTx, Reportable segment [member]|692000|-24874000|2022-07-31
+B|2020|Corporate enterprise|1885563000|159529000|2020-07-31
+B|2020|Consumer business|419848000|80386000|2020-07-31
+B|2021|Corporate enterprise|1272801000|251115000|2021-07-31
+B|2021|Consumer business|503661000|208774000|2021-07-31
+B|2021|New business|2234000|-90343000|2021-07-31
+B|2022|Corporate DX|346999000|121776000|2022-07-31
+B|2022|Image Analysis and AI|317902000|156951000|2022-07-31
+B|2022|Life Style DX|221480000|14249000|2022-07-31
+B|2022|BrainTech and DTx|692000|-24874000|2022-07-31
 B|2023|Corporate DX|289055000|99155000|2023-06-30
 B|2023|Image Analysis and AI|283945000|102248000|2023-06-30
 B|2023|Life Style DX|296279000|90842000|2023-06-30

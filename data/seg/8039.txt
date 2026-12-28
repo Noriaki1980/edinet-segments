@@ -1,4 +1,4 @@
-#|8039|築地魚市場株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8039|築地魚市場株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Marine product wholesale business|78230000000|-364000000|2018-03-31
 B|2018|Stock freezer business|415000000|36000000|2018-03-31
 B|2018|Lease of immovable property business|156000000|92000000|2018-03-31

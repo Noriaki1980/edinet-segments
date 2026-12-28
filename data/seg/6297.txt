@@ -1,14 +1,14 @@
 #|6297|鉱研工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
-B|2017|Boring machine related, Reportable segments [member]|4246679000|90766000|2017-03-31
-B|2017|Work execution related, Reportable segments [member]|2549044000|94556000|2017-03-31
-B|2018|Boring machine related, Reportable segments [member]|3911554000|-166083000|2018-03-31
-B|2018|Work execution related, Reportable segments [member]|3537017000|238486000|2018-03-31
-B|2019|Boring machine related, Reportable segments [member]|3917164000|-25013000|2019-03-31
-B|2019|Work execution related, Reportable segments [member]|3220133000|298131000|2019-03-31
-B|2020|Boring machine related, Reportable segments [member]|3994285000|-87825000|2020-03-31
-B|2020|Work execution related, Reportable segments [member]|3606390000|503034000|2020-03-31
-B|2021|Boring machine related, Reportable segments [member]|4076331000|-70446000|2021-03-31
-B|2021|Work execution related, Reportable segments [member]|3464723000|333364000|2021-03-31
+B|2017|Boring machine related|4246679000|90766000|2017-03-31
+B|2017|Work execution related|2549044000|94556000|2017-03-31
+B|2018|Boring machine related|3911554000|-166083000|2018-03-31
+B|2018|Work execution related|3537017000|238486000|2018-03-31
+B|2019|Boring machine related|3917164000|-25013000|2019-03-31
+B|2019|Work execution related|3220133000|298131000|2019-03-31
+B|2020|Boring machine related|3994285000|-87825000|2020-03-31
+B|2020|Work execution related|3606390000|503034000|2020-03-31
+B|2021|Boring machine related|4076331000|-70446000|2021-03-31
+B|2021|Work execution related|3464723000|333364000|2021-03-31
 B|2022|Boring machine related|4144309000|105679000|2022-03-31
 B|2022|Work execution related|3195293000|214323000|2022-03-31
 B|2023|Boring machine related|4956221000|44030000|2023-03-31

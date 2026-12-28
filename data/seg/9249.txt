@@ -1,26 +1,26 @@
-#|9249|日本エコシステム株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 7 FYs
-B|2020|Public service business, Reportable segment [member]|3167505000|212508000|2020-09-30
-B|2020|Environment business, Reportable segment [member]|559079000|49540000|2020-09-30
-B|2020|Transport infrastructure business, Reportable segment [member]|1846099000|539165000|2020-09-30
+#|9249|日本エコシステム株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 7 FYs
+B|2020|Public service business|3167505000|212508000|2020-09-30
+B|2020|Environment business|559079000|49540000|2020-09-30
+B|2020|Transport infrastructure business|1846099000|539165000|2020-09-30
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|549907000|80524000|2020-09-30
-B|2021|Environment business, Reportable segment [member]|635962000|5222000|2021-09-30
+B|2021|Environment business|635962000|5222000|2021-09-30
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|619469000|131429000|2021-09-30
-B|2021|Public service business, Reportable segment [member]|3353676000|466376000|2021-09-30
-B|2021|Transport infrastructure business, Reportable segment [member]|2376849000|705225000|2021-09-30
-B|2022|Environment business, Reportable segment [member]|872542000|72696000|2022-09-30
-B|2022|Public service business, Reportable segment [member]|3484941000|549397000|2022-09-30
-B|2022|Transport infrastructure business, Reportable segment [member]|2530056000|692957000|2022-09-30
+B|2021|Public service business|3353676000|466376000|2021-09-30
+B|2021|Transport infrastructure business|2376849000|705225000|2021-09-30
+B|2022|Environment business|872542000|72696000|2022-09-30
+B|2022|Public service business|3484941000|549397000|2022-09-30
+B|2022|Transport infrastructure business|2530056000|692957000|2022-09-30
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|333114000|27979000|2022-09-30
-B|2023|Public service business, Reportable segment [member]|3654260000|564111000|2023-09-30
-B|2023|Environment business, Reportable segment [member]|731815000|66262000|2023-09-30
-B|2023|Transport infrastructure business, Reportable segment [member]|2881026000|756648000|2023-09-30
+B|2023|Public service business|3654260000|564111000|2023-09-30
+B|2023|Environment business|731815000|66262000|2023-09-30
+B|2023|Transport infrastructure business|2881026000|756648000|2023-09-30
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|310460000|34928000|2023-09-30
-B|2024|Public service business, Reportable segment [member]|4407533000|651978000|2024-09-30
+B|2024|Public service business|4407533000|651978000|2024-09-30
 B|2024|Environment business|1044845000|162580000|2024-09-30
 B|2024|Transport infrastructure business|3465196000|779112000|2024-09-30
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|384270000|34892000|2024-09-30
-B|2025|Public service business, Reportable segment [member]|5194160000|505826000|2025-09-30
-B|2025|Environment business, Reportable segment [member]|1307326000|294206000|2025-09-30
+B|2025|Public service business|5194160000|505826000|2025-09-30
+B|2025|Environment business|1307326000|294206000|2025-09-30
 B|2025|Transport infrastructure business|4368298000|717647000|2025-09-30
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|391546000|-19995000|2025-09-30
 B|2026|Facility business|5613770000|694902000|2026-09-30

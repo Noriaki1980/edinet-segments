@@ -1,4 +1,4 @@
-#|6754|アンリツ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6754|アンリツ株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Test and Measurement|54433000000|2147000000|2018-03-31
 B|2018|PQA|22549000000|1969000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8984000000|1458000000|2018-03-31

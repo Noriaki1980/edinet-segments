@@ -1,28 +1,28 @@
-#|4187|大阪有機化学工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-11-30 · 9 FYs
-B|2017|Chemical products, Reportable segments[member]|11046487000|792249000|2017-11-30
-B|2017|Electronics materials, Reportable segments[member]|9396375000|1779871000|2017-11-30
-B|2017|Specialty chemicals, Reportable segments[member]|6119344000|643514000|2017-11-30
-B|2018|Chemical products, Reportable segments[member]|12079369000|632542000|2018-11-30
-B|2018|Electronics materials, Reportable segments[member]|10371396000|2194754000|2018-11-30
-B|2018|Specialty chemicals, Reportable segments[member]|6806841000|830963000|2018-11-30
-B|2019|Chemical products, Reportable segments[member]|11636706000|793330000|2019-11-30
-B|2019|Electronics materials, Reportable segments[member]|10660935000|2097762000|2019-11-30
-B|2019|Specialty chemicals, Reportable segments[member]|6340926000|787113000|2019-11-30
-B|2020|Chemical products, Reportable segments[member]|9843741000|648503000|2020-11-30
-B|2020|Electronics materials, Reportable segments[member]|12568666000|2803086000|2020-11-30
-B|2020|Specialty chemicals, Reportable segments[member]|6268782000|1020831000|2020-11-30
-B|2021|Chemical products, Reportable segments[member]|12057373000|938715000|2021-11-30
-B|2021|Electronics materials, Reportable segments[member]|14508444000|3430372000|2021-11-30
-B|2021|Specialty chemicals, Reportable segments[member]|8462137000|1490015000|2021-11-30
-B|2022|Chemical products, Reportable segments[member]|11039396000|813908000|2022-11-30
-B|2022|Electronics materials, Reportable segments[member]|15220939000|3800093000|2022-11-30
-B|2022|Specialty chemicals, Reportable segments[member]|5976490000|1299412000|2022-11-30
+#|4187|大阪有機化学工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Chemical products|11046487000|792249000|2017-11-30
+B|2017|Electronics materials|9396375000|1779871000|2017-11-30
+B|2017|Specialty chemicals|6119344000|643514000|2017-11-30
+B|2018|Chemical products|12079369000|632542000|2018-11-30
+B|2018|Electronics materials|10371396000|2194754000|2018-11-30
+B|2018|Specialty chemicals|6806841000|830963000|2018-11-30
+B|2019|Chemical products|11636706000|793330000|2019-11-30
+B|2019|Electronics materials|10660935000|2097762000|2019-11-30
+B|2019|Specialty chemicals|6340926000|787113000|2019-11-30
+B|2020|Chemical products|9843741000|648503000|2020-11-30
+B|2020|Electronics materials|12568666000|2803086000|2020-11-30
+B|2020|Specialty chemicals|6268782000|1020831000|2020-11-30
+B|2021|Chemical products|12057373000|938715000|2021-11-30
+B|2021|Electronics materials|14508444000|3430372000|2021-11-30
+B|2021|Specialty chemicals|8462137000|1490015000|2021-11-30
+B|2022|Chemical products|11039396000|813908000|2022-11-30
+B|2022|Electronics materials|15220939000|3800093000|2022-11-30
+B|2022|Specialty chemicals|5976490000|1299412000|2022-11-30
 B|2023|Chemical products|10301599000|947965000|2023-11-30
 B|2023|Electronics materials|12777275000|1663999000|2023-11-30
-B|2023|Specialty chemicals, Reportable segments[member]|5828311000|973719000|2023-11-30
+B|2023|Specialty chemicals|5828311000|973719000|2023-11-30
 B|2024|Chemical products|12513661000|1978158000|2024-11-30
 B|2024|Electronics materials|14374208000|1869677000|2024-11-30
-B|2024|Specialty chemicals, Reportable segments[member]|5810939000|771349000|2024-11-30
+B|2024|Specialty chemicals|5810939000|771349000|2024-11-30
 B|2025|Chemical products|13326097000|2197379000|2025-11-30
-B|2025|Electronics materials, Reportable segments[member]|16676004000|2779568000|2025-11-30
-B|2025|Specialty chemicals, Reportable segments[member]|6263589000|1233482000|2025-11-30
+B|2025|Electronics materials|16676004000|2779568000|2025-11-30
+B|2025|Specialty chemicals|6263589000|1233482000|2025-11-30

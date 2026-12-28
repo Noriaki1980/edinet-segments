@@ -1,33 +1,33 @@
-#|8093|極東貿易株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8093|極東貿易株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Basic Industries Division|20676000000|-57000000|2018-03-31
 B|2018|Electronics and Control Systems Division|9928000000|-49000000|2018-03-31
 B|2018|Industrial Materials Division|15972000000|211000000|2018-03-31
 B|2018|Machine Compornents Division|15503000000|704000000|2018-03-31
-B|2019|Basic Industries Division, Reportable segment [member]|24937000000|11000000|2019-03-31
-B|2019|Electronics and Control Systems Division, Reportable segment [member]|12568000000|185000000|2019-03-31
-B|2019|Industrial Materials Division, Reportable segment [member]|14994000000|298000000|2019-03-31
-B|2019|Machine Compornents Division, Reportable segment [member]|15473000000|584000000|2019-03-31
-B|2020|Basic Industries Division, Reportable segment [member]|20687000000|60000000|2020-03-31
-B|2020|Electronics and Control Systems Division, Reportable segment [member]|9820000000|170000000|2020-03-31
-B|2020|Industrial Materials Division, Reportable segment [member]|15501000000|323000000|2020-03-31
-B|2020|Machine Compornents Division, Reportable segment [member]|14378000000|322000000|2020-03-31
-B|2021|Basic Industries Division, Reportable segment [member]|21539000000|-14000000|2021-03-31
-B|2021|Electronics and Control Systems Division, Reportable segment [member]|10142000000|128000000|2021-03-31
-B|2021|Industrial Materials Division, Reportable segment [member]|12753000000|135000000|2021-03-31
-B|2021|Machine Compornents Division, Reportable segment [member]|12970000000|109000000|2021-03-31
+B|2019|Basic Industries Division|24937000000|11000000|2019-03-31
+B|2019|Electronics and Control Systems Division|12568000000|185000000|2019-03-31
+B|2019|Industrial Materials Division|14994000000|298000000|2019-03-31
+B|2019|Machine Compornents Division|15473000000|584000000|2019-03-31
+B|2020|Basic Industries Division|20687000000|60000000|2020-03-31
+B|2020|Electronics and Control Systems Division|9820000000|170000000|2020-03-31
+B|2020|Industrial Materials Division|15501000000|323000000|2020-03-31
+B|2020|Machine Compornents Division|14378000000|322000000|2020-03-31
+B|2021|Basic Industries Division|21539000000|-14000000|2021-03-31
+B|2021|Electronics and Control Systems Division|10142000000|128000000|2021-03-31
+B|2021|Industrial Materials Division|12753000000|135000000|2021-03-31
+B|2021|Machine Compornents Division|12970000000|109000000|2021-03-31
 B|2022|Basic Industries Division|8718000000|20000000|2022-03-31
 B|2022|Electronics and Control Systems Division|3829000000|4000000|2022-03-31
 B|2022|Industrial Materials Division|10875000000|132000000|2022-03-31
 B|2022|Machine Compornents Division|16281000000|611000000|2022-03-31
 B|2023|Industrial Systems Division|11591000000|-6000000|2023-03-31
 B|2023|Industrial Materials Division|13039000000|228000000|2023-03-31
-B|2023|Machine Compornents Division, Reportable segment [member]|18026000000|780000000|2023-03-31
+B|2023|Machine Compornents Division|18026000000|780000000|2023-03-31
 B|2024|Industrial Systems Division|12323000000|212000000|2024-03-31
 B|2024|Industrial Materials Division|13157000000|194000000|2024-03-31
-B|2024|Machine Compornents Division, Reportable segment [member]|18180000000|705000000|2024-03-31
+B|2024|Machine Compornents Division|18180000000|705000000|2024-03-31
 B|2025|Industrial Systems Division|14744000000|1038000000|2025-03-31
 B|2025|Industrial Materials Division|19444000000|141000000|2025-03-31
-B|2025|Machine Compornents Division, Reportable segment [member]|18792000000|858000000|2025-03-31
+B|2025|Machine Compornents Division|18792000000|858000000|2025-03-31
 B|2026|Industrial Systems Division|16475000000|1185000000|2026-03-31
 B|2026|Industrial Materials Division|27993000000|620000000|2026-03-31
 B|2026|Machine Compornents Division|20069000000|791000000|2026-03-31

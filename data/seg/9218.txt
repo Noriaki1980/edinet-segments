@@ -1,4 +1,4 @@
-#|9218|株式会社メンタルヘルステクノロジーズ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 6 FYs
+#|9218|株式会社メンタルヘルステクノロジーズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 6 FYs
 B|2020|Mental health solution business|738132000|-47448000|2020-12-31
 B|2020|Medical career support business|120891000|-56459000|2020-12-31
 B|2020|IT solution business|88016000|-4872000|2020-12-31
@@ -15,6 +15,6 @@ B|2024|Mental health solution business|2566944000|657600000|2024-12-31
 B|2024|Medical work shift business|2406227000|266869000|2024-12-31
 B|2024|Medical career support business|115059000|22532000|2024-12-31
 B|2024|Digital marketing business|46543000|15692000|2024-12-31
-B|2025|Mental health solution business, Reportable segment [member]|3053543000|890302000|2025-12-31
+B|2025|Mental health solution business|3053543000|890302000|2025-12-31
 B|2025|Medical work shift business|3269460000|265937000|2025-12-31
 B|2025|Other|112357000|119000|2025-12-31

@@ -1,4 +1,4 @@
-#|5036|日本ビジネスシステムズ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 4 FYs
+#|5036|日本ビジネスシステムズ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 4 FYs
 B|2023|Cloud Integration|23015000000|3537000000|2023-09-30
 B|2023|Cloud Service|15389000000|1983000000|2023-09-30
 B|2023|Licence and Products|74381000000|2045000000|2023-09-30

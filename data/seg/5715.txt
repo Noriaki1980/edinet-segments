@@ -1,4 +1,4 @@
-#|5715|古河機械金属株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|5715|古河機械金属株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Industrial Machinery|15871000000|1005000000|2018-03-31
 B|2018|Rockdrill Machinery|30199000000|1782000000|2018-03-31
 B|2018|UNIC Machinery|27381000000|2295000000|2018-03-31

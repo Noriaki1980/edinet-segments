@@ -1,4 +1,4 @@
-#|1928|積水ハウス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-01-31 · 9 FYs
+#|1928|積水ハウス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 9 FYs
 B|2018|Custom Detached Houses|371171000000|48043000000|2018-01-31
 B|2018|Rental Housing|442845000000|60883000000|2018-01-31
 B|2018|Remodeling|136843000000|19760000000|2018-01-31
@@ -26,25 +26,25 @@ B|2020|Condominiums|103984000000|10134000000|2020-01-31
 B|2020|Urban Redevelopment|131920000000|17045000000|2020-01-31
 B|2020|Overseas|389866000000|44551000000|2020-01-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|148922000000|4229000000|2020-01-31
-B|2021|Custom Detached Houses, Reportable segment [member]|323332000000|32231000000|2021-01-31
-B|2021|Rental Housing, Reportable segment [member]|358745000000|47052000000|2021-01-31
-B|2021|Architectural / Civil Engineering, Reportable segment [member]|302837000000|16051000000|2021-01-31
-B|2021|Remodeling, Reportable segment [member]|141090000000|20479000000|2021-01-31
-B|2021|Real Estate Management Fees, Reportable segment [member]|557632000000|43869000000|2021-01-31
-B|2021|Houses for Sale, Reportable segment [member]|139151000000|7586000000|2021-01-31
-B|2021|Condominiums, Reportable segment [member]|77091000000|8817000000|2021-01-31
-B|2021|Urban Redevelopment, Reportable segment [member]|104953000000|16565000000|2021-01-31
-B|2021|Overseas, Reportable segment [member]|370686000000|39708000000|2021-01-31
+B|2021|Custom Detached Houses|323332000000|32231000000|2021-01-31
+B|2021|Rental Housing|358745000000|47052000000|2021-01-31
+B|2021|Architectural / Civil Engineering|302837000000|16051000000|2021-01-31
+B|2021|Remodeling|141090000000|20479000000|2021-01-31
+B|2021|Real Estate Management Fees|557632000000|43869000000|2021-01-31
+B|2021|Houses for Sale|139151000000|7586000000|2021-01-31
+B|2021|Condominiums|77091000000|8817000000|2021-01-31
+B|2021|Urban Redevelopment|104953000000|16565000000|2021-01-31
+B|2021|Overseas|370686000000|39708000000|2021-01-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|71384000000|-2480000000|2021-01-31
-B|2022|Custom Detached Houses, Reportable segment [member]|352732000000|42475000000|2022-01-31
-B|2022|Rental Housing, Reportable segment [member]|384022000000|56047000000|2022-01-31
-B|2022|Architectural / Civil Engineering, Reportable segment [member]|261930000000|15146000000|2022-01-31
-B|2022|Remodeling, Reportable segment [member]|156167000000|25546000000|2022-01-31
-B|2022|Real Estate Management Fees, Reportable segment [member]|584969000000|50480000000|2022-01-31
-B|2022|Houses for Sale, Reportable segment [member]|191488000000|14548000000|2022-01-31
-B|2022|Condominiums, Reportable segment [member]|90612000000|12486000000|2022-01-31
-B|2022|Urban Redevelopment, Reportable segment [member]|102736000000|11276000000|2022-01-31
-B|2022|Overseas, Reportable segment [member]|388936000000|50147000000|2022-01-31
+B|2022|Custom Detached Houses|352732000000|42475000000|2022-01-31
+B|2022|Rental Housing|384022000000|56047000000|2022-01-31
+B|2022|Architectural / Civil Engineering|261930000000|15146000000|2022-01-31
+B|2022|Remodeling|156167000000|25546000000|2022-01-31
+B|2022|Real Estate Management Fees|584969000000|50480000000|2022-01-31
+B|2022|Houses for Sale|191488000000|14548000000|2022-01-31
+B|2022|Condominiums|90612000000|12486000000|2022-01-31
+B|2022|Urban Redevelopment|102736000000|11276000000|2022-01-31
+B|2022|Overseas|388936000000|50147000000|2022-01-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|75984000000|-1208000000|2022-01-31
 B|2023|Custom Detached Houses|352463000000|38309000000|2023-01-31
 B|2023|Rental Housing|426116000000|58407000000|2023-01-31
@@ -52,16 +52,16 @@ B|2023|Architectural / Civil Engineering|298777000000|13214000000|2023-01-31
 B|2023|Remodeling|165910000000|27561000000|2023-01-31
 B|2023|Real Estate Management Fees|619271000000|50659000000|2023-01-31
 B|2023|Houses for Sale|238252000000|20777000000|2023-01-31
-B|2023|Condominiums, Reportable segment [member]|90883000000|13403000000|2023-01-31
+B|2023|Condominiums|90883000000|13403000000|2023-01-31
 B|2023|Urban Redevelopment|135320000000|15051000000|2023-01-31
-B|2023|Overseas, Reportable segment [member]|521124000000|73860000000|2023-01-31
+B|2023|Overseas|521124000000|73860000000|2023-01-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|80715000000|-439000000|2023-01-31
 B|2024|Custom Detached Houses|470782000000|41065000000|2024-01-31
 B|2024|Rental housing and commercial buildings|518971000000|78016000000|2024-01-31
 B|2024|Architectural / Civil Engineering|269456000000|12904000000|2024-01-31
 B|2024|Rental housing management|640704000000|50180000000|2024-01-31
 B|2024|Remodeling|173194000000|23482000000|2024-01-31
-B|2024|Development, Reportable segment [member]|511107000000|64821000000|2024-01-31
+B|2024|Development|511107000000|64821000000|2024-01-31
 B|2024|Overseas|511055000000|48898000000|2024-01-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7656000000|2654000000|2024-01-31
 B|2024|Adjustments|4312000000|-51067000000|2024-01-31
@@ -69,16 +69,16 @@ B|2025|Custom Detached Houses|478998000000|46069000000|2025-01-31
 B|2025|Rental housing and commercial buildings|536984000000|81796000000|2025-01-31
 B|2025|Architectural / Civil Engineering|322456000000|15218000000|2025-01-31
 B|2025|Rental housing management|680651000000|56804000000|2025-01-31
-B|2025|Remodeling, Reportable segment [member]|182369000000|26624000000|2025-01-31
-B|2025|Development, Reportable segment [member]|567145000000|70285000000|2025-01-31
+B|2025|Remodeling|182369000000|26624000000|2025-01-31
+B|2025|Development|567145000000|70285000000|2025-01-31
 B|2025|Overseas|1278511000000|78945000000|2025-01-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6570000000|2466000000|2025-01-31
 B|2025|Adjustments|4894000000|-46844000000|2025-01-31
-B|2026|Custom Detached Houses, Reportable segment [member]|478799000000|48035000000|2026-01-31
+B|2026|Custom Detached Houses|478799000000|48035000000|2026-01-31
 B|2026|Rental housing and commercial buildings|558082000000|87826000000|2026-01-31
 B|2026|Architectural / Civil Engineering|298344000000|22049000000|2026-01-31
 B|2026|Rental housing management|707428000000|68996000000|2026-01-31
-B|2026|Remodeling, Reportable segment [member]|186719000000|27966000000|2026-01-31
+B|2026|Remodeling|186719000000|27966000000|2026-01-31
 B|2026|Development|670240000000|94970000000|2026-01-31
 B|2026|Overseas|1286358000000|39102000000|2026-01-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6215000000|3203000000|2026-01-31

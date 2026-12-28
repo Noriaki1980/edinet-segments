@@ -1,12 +1,12 @@
-#|6788|株式会社日本トリム|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Water health care, Reportable segments [member]|13046069000|1629749000|2018-03-31
-B|2018|Medical related, Reportable segments [member]|981915000|-23335000|2018-03-31
-B|2019|Water health care, Reportable segments [member]|13922371000|2153614000|2019-03-31
-B|2019|Medical related, Reportable segments [member]|1256889000|96478000|2019-03-31
-B|2020|Water health care, Reportable segments [member]|14233217000|1971952000|2020-03-31
-B|2020|Medical related, Reportable segments [member]|1883579000|331321000|2020-03-31
-B|2021|Water health care, Reportable segments [member]|13276001000|2118671000|2021-03-31
-B|2021|Medical related, Reportable segments [member]|1635157000|68888000|2021-03-31
+#|6788|株式会社日本トリム|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Water health care|13046069000|1629749000|2018-03-31
+B|2018|Medical related|981915000|-23335000|2018-03-31
+B|2019|Water health care|13922371000|2153614000|2019-03-31
+B|2019|Medical related|1256889000|96478000|2019-03-31
+B|2020|Water health care|14233217000|1971952000|2020-03-31
+B|2020|Medical related|1883579000|331321000|2020-03-31
+B|2021|Water health care|13276001000|2118671000|2021-03-31
+B|2021|Medical related|1635157000|68888000|2021-03-31
 B|2022|Water health care|14367738000|1821600000|2022-03-31
 B|2022|Medical related|1909222000|177347000|2022-03-31
 B|2023|Water health care|15665165000|2130277000|2023-03-31
@@ -16,4 +16,4 @@ B|2024|Medical related|2636909000|392383000|2024-03-31
 B|2025|Water health care|19565707000|2895811000|2025-03-31
 B|2025|Medical related|2898123000|389825000|2025-03-31
 B|2026|Water health care|21135156000|2711685000|2026-03-31
-B|2026|Medical related, Reportable segments [member]|3024206000|228851000|2026-03-31
+B|2026|Medical related|3024206000|228851000|2026-03-31

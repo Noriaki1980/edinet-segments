@@ -1,4 +1,4 @@
-#|6696|株式会社トラース・オン・プロダクト|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-01-31 · 1 FYs
+#|6696|株式会社トラース・オン・プロダクト|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 1 FYs
 B|2026|TraaS Business|143162000|69024000|2026-01-31
 B|2026|Product Sales Business|219019000|116218000|2026-01-31
 B|2026|Technical service|123761000|36860000|2026-01-31

@@ -1,19 +1,19 @@
 #|6670|株式会社ＭＣＪ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
-B|2017|Personal computer related business, Reportable segments [member]|105290277000|7391588000|2017-03-31
-B|2017|Entertainment business, Reportable segments [member]|3437643000|293632000|2017-03-31
-B|2018|Personal computer related business, Reportable segments [member]|121081189000|8689983000|2018-03-31
-B|2018|Entertainment business, Reportable segments [member]|3463561000|246631000|2018-03-31
-B|2019|Personal computer related business, Reportable segments [member]|133742426000|10012279000|2019-03-31
-B|2019|Entertainment business, Reportable segments [member]|3522163000|119042000|2019-03-31
-B|2020|Personal computer related business, Reportable segments [member]|149812000000|14262000000|2020-03-31
-B|2020|Entertainment business, Reportable segments [member]|3922000000|-98000000|2020-03-31
-B|2021|Personal computer related business, Reportable segments [member]|170793000000|17219000000|2021-03-31
-B|2021|Entertainment business, Reportable segments [member]|3380000000|-867000000|2021-03-31
+B|2017|Personal computer related business|105290277000|7391588000|2017-03-31
+B|2017|Entertainment business|3437643000|293632000|2017-03-31
+B|2018|Personal computer related business|121081189000|8689983000|2018-03-31
+B|2018|Entertainment business|3463561000|246631000|2018-03-31
+B|2019|Personal computer related business|133742426000|10012279000|2019-03-31
+B|2019|Entertainment business|3522163000|119042000|2019-03-31
+B|2020|Personal computer related business|149812000000|14262000000|2020-03-31
+B|2020|Entertainment business|3922000000|-98000000|2020-03-31
+B|2021|Personal computer related business|170793000000|17219000000|2021-03-31
+B|2021|Entertainment business|3380000000|-867000000|2021-03-31
 B|2022|Personal computer related business|187154000000|14352000000|2022-03-31
 B|2022|Entertainment business|4093000000|-174000000|2022-03-31
 B|2023|Personal computer related business|186261000000|14657000000|2023-03-31
 B|2023|Entertainment business|4815000000|141000000|2023-03-31
 B|2024|Personal computer related business|181681000000|17456000000|2024-03-31
-B|2024|Entertainment business, Reportable segments [member]|5774000000|511000000|2024-03-31
+B|2024|Entertainment business|5774000000|511000000|2024-03-31
 B|2025|Personal computer related business|200761000000|19129000000|2025-03-31
 B|2025|Entertainment business|6409000000|683000000|2025-03-31

@@ -1,24 +1,24 @@
-#|2281|プリマハム株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Meat processing business headquarters, Reportable segments [member]|269380000000|11687000000|2018-03-31
-B|2018|Meat business headquarters, Reportable segments[member]|124663000000|1207000000|2018-03-31
+#|2281|プリマハム株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Meat processing business headquarters|269380000000|11687000000|2018-03-31
+B|2018|Meat business headquarters|124663000000|1207000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|491000000|236000000|2018-03-31
-B|2019|Meat processing business headquarters, Reportable segments [member]|278714000000|12200000000|2019-03-31
-B|2019|Meat business headquarters, Reportable segments[member]|133820000000|755000000|2019-03-31
+B|2019|Meat processing business headquarters|278714000000|12200000000|2019-03-31
+B|2019|Meat business headquarters|133820000000|755000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|487000000|212000000|2019-03-31
-B|2020|Meat processing business headquarters, Reportable segments [member]|285795000000|13857000000|2020-03-31
-B|2020|Meat business headquarters, Reportable segments [member]|131719000000|1528000000|2020-03-31
+B|2020|Meat processing business headquarters|285795000000|13857000000|2020-03-31
+B|2020|Meat business headquarters|131719000000|1528000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|545000000|265000000|2020-03-31
-B|2021|Meat processing business headquarters, Reportable segments [member]|293334000000|17711000000|2021-03-31
-B|2021|Meat business headquarters, Reportable segments [member]|139719000000|3613000000|2021-03-31
+B|2021|Meat processing business headquarters|293334000000|17711000000|2021-03-31
+B|2021|Meat business headquarters|139719000000|3613000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|518000000|148000000|2021-03-31
-B|2022|Meat processing business headquarters, Reportable segments [member]|285571000000|14069000000|2022-03-31
-B|2022|Meat business headquarters, Reportable segments [member]|133539000000|221000000|2022-03-31
+B|2022|Meat processing business headquarters|285571000000|14069000000|2022-03-31
+B|2022|Meat business headquarters|133539000000|221000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|480000000|228000000|2022-03-31
 B|2023|Meat processing business headquarters|300654000000|10245000000|2023-03-31
 B|2023|Meat business headquarters|129556000000|-183000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|529000000|232000000|2023-03-31
 B|2024|Meat processing business headquarters|312216000000|11113000000|2024-03-31
-B|2024|Meat business headquarters, Reportable segments [member]|135634000000|843000000|2024-03-31
+B|2024|Meat business headquarters|135634000000|843000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|578000000|268000000|2024-03-31
 B|2025|Meat processing business headquarters|313495000000|7920000000|2025-03-31
 B|2025|Meat business headquarters|144182000000|1204000000|2025-03-31

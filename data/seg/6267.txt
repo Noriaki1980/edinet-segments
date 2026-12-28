@@ -1,19 +1,19 @@
-#|6267|ゼネラルパッカー株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-07-31 · 9 FYs
-B|2018|Package machine, Reportable segment [member]|6163977000|354949000|2018-07-31
-B|2018|Production machine, Reportable segment [member]|934117000|16559000|2018-07-31
-B|2019|Package machine, Reportable segment [member]|6929106000|683663000|2019-07-31
-B|2019|Production machine, Reportable segment [member]|1398184000|57036000|2019-07-31
-B|2020|Package machine, Reportable segment [member]|7434692000|765677000|2020-07-31
-B|2020|Production machine, Reportable segment [member]|1088036000|68761000|2020-07-31
-B|2021|Package machine, Reportable segment [member]|8053673000|1092157000|2021-07-31
-B|2021|Production machine, Reportable segment [member]|733592000|-57732000|2021-07-31
-B|2022|Package machine, Reportable segment [member]|7543580000|1049767000|2022-07-31
-B|2022|Production machine, Reportable segment [member]|1100083000|75726000|2022-07-31
+#|6267|ゼネラルパッカー株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-07-31 · 9 FYs
+B|2018|Package machine|6163977000|354949000|2018-07-31
+B|2018|Production machine|934117000|16559000|2018-07-31
+B|2019|Package machine|6929106000|683663000|2019-07-31
+B|2019|Production machine|1398184000|57036000|2019-07-31
+B|2020|Package machine|7434692000|765677000|2020-07-31
+B|2020|Production machine|1088036000|68761000|2020-07-31
+B|2021|Package machine|8053673000|1092157000|2021-07-31
+B|2021|Production machine|733592000|-57732000|2021-07-31
+B|2022|Package machine|7543580000|1049767000|2022-07-31
+B|2022|Production machine|1100083000|75726000|2022-07-31
 B|2023|Package machine|7802759000|884147000|2023-07-31
 B|2023|Production machine|1251955000|45877000|2023-07-31
 B|2024|Package machine|8541375000|952607000|2024-07-31
-B|2024|Production machine, Reportable segment [member]|1312464000|47015000|2024-07-31
+B|2024|Production machine|1312464000|47015000|2024-07-31
 B|2025|Package machine|9107457000|1051837000|2025-07-31
-B|2025|Production machine, Reportable segment [member]|1000954000|21439000|2025-07-31
+B|2025|Production machine|1000954000|21439000|2025-07-31
 B|2026|Package machine|10036184000|1227015000|2026-07-31
 B|2026|Production machine|1162207000|71767000|2026-07-31

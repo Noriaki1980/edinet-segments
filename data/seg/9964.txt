@@ -1,9 +1,9 @@
 #|9964|株式会社アイ・テック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
-B|2017|Sales and processing project of steel materials, Reportable segments [member]|50236688000|2643197000|2017-03-31
-B|2017|Steel frame construction contracting project, Reportable segments [member]|16856492000|2094783000|2017-03-31
+B|2017|Sales and processing project of steel materials|50236688000|2643197000|2017-03-31
+B|2017|Steel frame construction contracting project|16856492000|2094783000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|327458000|82096000|2017-03-31
-B|2018|Sales and processing project of steel materials, Reportable segments [member]|58536319000|3347855000|2018-03-31
-B|2018|Steel frame construction contracting project, Reportable segments [member]|14050368000|1271546000|2018-03-31
+B|2018|Sales and processing project of steel materials|58536319000|3347855000|2018-03-31
+B|2018|Steel frame construction contracting project|14050368000|1271546000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|240105000|77696000|2018-03-31
 B|2019|Sales and processing project of steel materials|71133858000|3699672000|2019-03-31
 B|2019|Steel frame construction contracting project|18458789000|1150568000|2019-03-31

@@ -1,31 +1,31 @@
-#|8078|阪和興業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Steel business, Reportable segments [member]|920269000000|20324000000|2018-03-31
-B|2018|Metal raw materials business, Reportable segments [member]|198330000000|4958000000|2018-03-31
-B|2018|Nonferrous metal business, Reportable segments [member]|97356000000|2038000000|2018-03-31
-B|2018|Grocery business, Reportable segments [member]|98876000000|1057000000|2018-03-31
-B|2018|Petroleum and chemical business, Reportable segments [member]|233926000000|2164000000|2018-03-31
-B|2018|Oversea -sales subsidiary, Reportable segments [member]|167388000000|950000000|2018-03-31
+#|8078|阪和興業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Steel business|920269000000|20324000000|2018-03-31
+B|2018|Metal raw materials business|198330000000|4958000000|2018-03-31
+B|2018|Nonferrous metal business|97356000000|2038000000|2018-03-31
+B|2018|Grocery business|98876000000|1057000000|2018-03-31
+B|2018|Petroleum and chemical business|233926000000|2164000000|2018-03-31
+B|2018|Oversea -sales subsidiary|167388000000|950000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|74970000000|691000000|2018-03-31
-B|2019|Steel business, Reportable segments [member]|1037297000000|17393000000|2019-03-31
-B|2019|Metal raw materials business, Reportable segments [member]|274839000000|6386000000|2019-03-31
-B|2019|Nonferrous metal business, Reportable segments [member]|95445000000|950000000|2019-03-31
-B|2019|Grocery business, Reportable segments [member]|100093000000|1543000000|2019-03-31
-B|2019|Petroleum and chemical business, Reportable segments [member]|233664000000|2165000000|2019-03-31
-B|2019|Oversea -sales subsidiary, Reportable segments [member]|253495000000|1024000000|2019-03-31
+B|2019|Steel business|1037297000000|17393000000|2019-03-31
+B|2019|Metal raw materials business|274839000000|6386000000|2019-03-31
+B|2019|Nonferrous metal business|95445000000|950000000|2019-03-31
+B|2019|Grocery business|100093000000|1543000000|2019-03-31
+B|2019|Petroleum and chemical business|233664000000|2165000000|2019-03-31
+B|2019|Oversea -sales subsidiary|253495000000|1024000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|79763000000|966000000|2019-03-31
-B|2020|Steel business, Reportable segments [member]|994269000000|14628000000|2020-03-31
-B|2020|Primary metal business, Reportable segment [member]|255660000000|-30506000000|2020-03-31
-B|2020|Metal Recycling business, Reportable segment [member]|77609000000|2302000000|2020-03-31
-B|2020|Grocery business, Reportable segments [member]|100615000000|-144000000|2020-03-31
-B|2020|Petroleum and chemical business, Reportable segments [member]|201763000000|4177000000|2020-03-31
-B|2020|Oversea -sales subsidiary, Reportable segments [member]|195325000000|466000000|2020-03-31
+B|2020|Steel business|994269000000|14628000000|2020-03-31
+B|2020|Primary metal business|255660000000|-30506000000|2020-03-31
+B|2020|Metal Recycling business|77609000000|2302000000|2020-03-31
+B|2020|Grocery business|100615000000|-144000000|2020-03-31
+B|2020|Petroleum and chemical business|201763000000|4177000000|2020-03-31
+B|2020|Oversea -sales subsidiary|195325000000|466000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|82248000000|1400000000|2020-03-31
-B|2021|Steel business, Reportable segments [member]|901199000000|18911000000|2021-03-31
-B|2021|Primary metal business, Reportable segment [member]|230880000000|3804000000|2021-03-31
-B|2021|Metal Recycling business, Reportable segment [member]|77699000000|766000000|2021-03-31
-B|2021|Grocery business, Reportable segments [member]|99697000000|2141000000|2021-03-31
-B|2021|Energy and Living Materials business, Reportable segment [member]|176043000000|5548000000|2021-03-31
-B|2021|Oversea -sales subsidiary, Reportable segments [member]|175160000000|1715000000|2021-03-31
+B|2021|Steel business|901199000000|18911000000|2021-03-31
+B|2021|Primary metal business|230880000000|3804000000|2021-03-31
+B|2021|Metal Recycling business|77699000000|766000000|2021-03-31
+B|2021|Grocery business|99697000000|2141000000|2021-03-31
+B|2021|Energy and Living Materials business|176043000000|5548000000|2021-03-31
+B|2021|Oversea -sales subsidiary|175160000000|1715000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|84821000000|1455000000|2021-03-31
 B|2022|Steel business|983651000000|35958000000|2022-03-31
 B|2022|Primary metal business|195597000000|7247000000|2022-03-31
@@ -42,21 +42,21 @@ B|2023|Energy and Living Materials business|349216000000|11574000000|2023-03-31
 B|2023|Oversea -sales subsidiary|404976000000|7278000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|142160000000|3083000000|2023-03-31
 B|2024|Steel business|1216177000000|25617000000|2024-03-31
-B|2024|Primary metal business, Reportable segment [member]|216332000000|8670000000|2024-03-31
+B|2024|Primary metal business|216332000000|8670000000|2024-03-31
 B|2024|Metal Recycling business|113954000000|1134000000|2024-03-31
-B|2024|Grocery business, Reportable segments [member]|122113000000|1331000000|2024-03-31
+B|2024|Grocery business|122113000000|1331000000|2024-03-31
 B|2024|Energy and Living Materials business|338607000000|6563000000|2024-03-31
 B|2024|Oversea -sales subsidiary|312437000000|7820000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|112358000000|3609000000|2024-03-31
 B|2025|Steel business|1112851000000|33130000000|2025-03-31
 B|2025|Primary metal business|170363000000|6084000000|2025-03-31
-B|2025|Metal Recycling business, Reportable segment [member]|218755000000|3098000000|2025-03-31
+B|2025|Metal Recycling business|218755000000|3098000000|2025-03-31
 B|2025|Grocery business|138213000000|2306000000|2025-03-31
 B|2025|Energy and Living Materials business|383776000000|10425000000|2025-03-31
-B|2025|Oversea -sales subsidiary, Reportable segments [member]|400473000000|8278000000|2025-03-31
+B|2025|Oversea -sales subsidiary|400473000000|8278000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|130081000000|2402000000|2025-03-31
 B|2026|Steel business|1034009000000|38707000000|2026-03-31
-B|2026|Primary metal business, Reportable segment [member]|224285000000|-150000000|2026-03-31
+B|2026|Primary metal business|224285000000|-150000000|2026-03-31
 B|2026|Metal Recycling business|281236000000|1302000000|2026-03-31
 B|2026|Grocery business|148793000000|3041000000|2026-03-31
 B|2026|Energy and Living Materials business|379018000000|8541000000|2026-03-31

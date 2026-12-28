@@ -1,16 +1,16 @@
 #|8342|株式会社青森銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
-B|2017|Banking, Reportable segments[member]|38194000000|6784000000|2017-03-31
-B|2017|Leasing, Reportable segments[member]|4627000000|418000000|2017-03-31
+B|2017|Banking|38194000000|6784000000|2017-03-31
+B|2017|Leasing|4627000000|418000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5162000000|582000000|2017-03-31
-B|2018|Banking, Reportable segments[member]|34669000000|5723000000|2018-03-31
-B|2018|Leasing, Reportable segments[member]|4852000000|466000000|2018-03-31
+B|2018|Banking|34669000000|5723000000|2018-03-31
+B|2018|Leasing|4852000000|466000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5057000000|457000000|2018-03-31
-B|2019|Banking, Reportable segments[member]|33232000000|4784000000|2019-03-31
-B|2019|Leasing, Reportable segments[member]|4809000000|405000000|2019-03-31
+B|2019|Banking|33232000000|4784000000|2019-03-31
+B|2019|Leasing|4809000000|405000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4942000000|272000000|2019-03-31
-B|2020|Banking, Reportable segments[member]|32813000000|1805000000|2020-03-31
-B|2020|Leasing, Reportable segments[member]|4910000000|438000000|2020-03-31
+B|2020|Banking|32813000000|1805000000|2020-03-31
+B|2020|Leasing|4910000000|438000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5279000000|462000000|2020-03-31
-B|2021|Banking, Reportable segments[member]|30831000000|2962000000|2021-03-31
-B|2021|Leasing, Reportable segments[member]|5034000000|479000000|2021-03-31
+B|2021|Banking|30831000000|2962000000|2021-03-31
+B|2021|Leasing|5034000000|479000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5484000000|691000000|2021-03-31

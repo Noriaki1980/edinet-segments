@@ -1,21 +1,21 @@
-#|3433|トーカロ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Thermal spray processing(Non-consolidated), Reportable segment [member]|26183422000|6009373000|2018-03-31
-B|2018|Domestic subsidiaries, Reportable segment [member]|2312115000|502424000|2018-03-31
+#|3433|トーカロ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Thermal spray processing(Non-consolidated)|26183422000|6009373000|2018-03-31
+B|2018|Domestic subsidiaries|2312115000|502424000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5613786000|1101067000|2018-03-31
-B|2019|Thermal spray processing(Non-consolidated), Reportable segment [member]|30400000000|6515000000|2019-03-31
-B|2019|Domestic subsidiaries, Reportable segment [member]|2493000000|545000000|2019-03-31
+B|2019|Thermal spray processing(Non-consolidated)|30400000000|6515000000|2019-03-31
+B|2019|Domestic subsidiaries|2493000000|545000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6665000000|1216000000|2019-03-31
-B|2020|Thermal spray processing(Non-consolidated), Reportable segment [member]|28221000000|5273000000|2020-03-31
-B|2020|Domestic subsidiaries, Reportable segment [member]|2364000000|491000000|2020-03-31
-B|2020|Oversea subsidiaries, Reportable segment [member]|4925000000|1056000000|2020-03-31
+B|2020|Thermal spray processing(Non-consolidated)|28221000000|5273000000|2020-03-31
+B|2020|Domestic subsidiaries|2364000000|491000000|2020-03-31
+B|2020|Oversea subsidiaries|4925000000|1056000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2384000000|266000000|2020-03-31
-B|2021|Thermal spray processing(Non-consolidated), Reportable segment [member]|30141000000|6760000000|2021-03-31
-B|2021|Domestic subsidiaries, Reportable segment [member]|2018000000|406000000|2021-03-31
-B|2021|Oversea subsidiaries, Reportable segment [member]|4800000000|1297000000|2021-03-31
+B|2021|Thermal spray processing(Non-consolidated)|30141000000|6760000000|2021-03-31
+B|2021|Domestic subsidiaries|2018000000|406000000|2021-03-31
+B|2021|Oversea subsidiaries|4800000000|1297000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2112000000|135000000|2021-03-31
 B|2022|Thermal spray processing(Non-consolidated)|33043000000|8086000000|2022-03-31
 B|2022|Domestic subsidiaries|2399000000|471000000|2022-03-31
-B|2022|Oversea subsidiaries, Reportable segment [member]|5695000000|1537000000|2022-03-31
+B|2022|Oversea subsidiaries|5695000000|1537000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2502000000|468000000|2022-03-31
 B|2022|Adjustments|171000000|7000000|2022-03-31
 B|2023|Thermal spray processing(Non-consolidated)|36184000000|8341000000|2023-03-31
@@ -25,12 +25,12 @@ B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2023|Adjustments|177000000|188000000|2023-03-31
 B|2024|Thermal spray processing(Non-consolidated)|33859000000|6284000000|2024-03-31
 B|2024|Domestic subsidiaries|2457000000|492000000|2024-03-31
-B|2024|Oversea subsidiaries, Reportable segment [member]|7257000000|1892000000|2024-03-31
+B|2024|Oversea subsidiaries|7257000000|1892000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3019000000|534000000|2024-03-31
 B|2024|Adjustments|141000000|457000000|2024-03-31
 B|2025|Thermal spray processing(Non-consolidated)|39213000000|8868000000|2025-03-31
 B|2025|Domestic subsidiaries|2656000000|349000000|2025-03-31
-B|2025|Oversea subsidiaries, Reportable segment [member]|9319000000|3330000000|2025-03-31
+B|2025|Oversea subsidiaries|9319000000|3330000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2880000000|422000000|2025-03-31
 B|2025|Adjustments|161000000|-409000000|2025-03-31
 B|2026|Thermal spray processing(Non-consolidated)|40709000000|8802000000|2026-03-31

@@ -1,4 +1,4 @@
-#|4819|株式会社デジタルガレージ|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|4819|株式会社デジタルガレージ|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Marketing Technology business|34938000000||2018-03-31
 B|2018|Financial Technology business|20956000000|10000000|2018-03-31
 B|2018|Incubation Technology business|3123000000|787000000|2018-03-31

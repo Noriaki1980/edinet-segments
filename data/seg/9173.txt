@@ -1,29 +1,29 @@
-#|9173|東海汽船株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Development of shipping business, Reportable segments [member]|8432683000|847549000|2017-12-31
-B|2017|Commarcial, cooking, drinking and eating business, Reportable segments [member]|1335157000|125590000|2017-12-31
-B|2017|Restaurant business, Reportable segments [member]|1027823000|34993000|2017-12-31
-B|2017|Hotel, Reportable segments [member]|357631000|14890000|2017-12-31
-B|2017|Transportation of passenger car business, Reportable segments [member]|289360000|-18805000|2017-12-31
-B|2018|Development of shipping business, Reportable segments [member]|8472335000|498328000|2018-12-31
-B|2018|Commarcial, cooking, drinking and eating business, Reportable segments [member]|1324752000|125780000|2018-12-31
-B|2018|Restaurant business, Reportable segments [member]|1000913000|24534000|2018-12-31
-B|2018|Hotel, Reportable segments [member]|364485000|-8570000|2018-12-31
-B|2018|Transportation of passenger car business, Reportable segments [member]|297225000|-27121000|2018-12-31
-B|2019|Development of shipping business, Reportable segments [member]|8240449000|320630000|2019-12-31
-B|2019|Commarcial, cooking, drinking and eating business, Reportable segments [member]|1306091000|127273000|2019-12-31
-B|2019|Restaurant business, Reportable segments [member]|904534000|-39211000|2019-12-31
-B|2019|Hotel, Reportable segments [member]|370554000|17335000|2019-12-31
-B|2019|Transportation of passenger car business, Reportable segments [member]|293021000|-14495000|2019-12-31
-B|2020|Development of shipping business, Reportable segments [member]|7450318000|213641000|2020-12-31
-B|2020|Commarcial, cooking, drinking and eating business, Reportable segments [member]|1019488000|98817000|2020-12-31
-B|2020|Restaurant business, Reportable segments [member]|66787000|-191723000|2020-12-31
-B|2020|Hotel, Reportable segments [member]|203282000|-45609000|2020-12-31
-B|2020|Transportation of passenger car business, Reportable segments [member]|231017000|-47700000|2020-12-31
+#|9173|東海汽船株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Development of shipping business|8432683000|847549000|2017-12-31
+B|2017|Commarcial, cooking, drinking and eating business|1335157000|125590000|2017-12-31
+B|2017|Restaurant business|1027823000|34993000|2017-12-31
+B|2017|Hotel|357631000|14890000|2017-12-31
+B|2017|Transportation of passenger car business|289360000|-18805000|2017-12-31
+B|2018|Development of shipping business|8472335000|498328000|2018-12-31
+B|2018|Commarcial, cooking, drinking and eating business|1324752000|125780000|2018-12-31
+B|2018|Restaurant business|1000913000|24534000|2018-12-31
+B|2018|Hotel|364485000|-8570000|2018-12-31
+B|2018|Transportation of passenger car business|297225000|-27121000|2018-12-31
+B|2019|Development of shipping business|8240449000|320630000|2019-12-31
+B|2019|Commarcial, cooking, drinking and eating business|1306091000|127273000|2019-12-31
+B|2019|Restaurant business|904534000|-39211000|2019-12-31
+B|2019|Hotel|370554000|17335000|2019-12-31
+B|2019|Transportation of passenger car business|293021000|-14495000|2019-12-31
+B|2020|Development of shipping business|7450318000|213641000|2020-12-31
+B|2020|Commarcial, cooking, drinking and eating business|1019488000|98817000|2020-12-31
+B|2020|Restaurant business|66787000|-191723000|2020-12-31
+B|2020|Hotel|203282000|-45609000|2020-12-31
+B|2020|Transportation of passenger car business|231017000|-47700000|2020-12-31
 B|2021|Development of shipping business|9439789000|619109000|2021-12-31
 B|2021|Commarcial, cooking, drinking and eating business|983227000|89175000|2021-12-31
 B|2021|Hotel|170034000|-54799000|2021-12-31
 B|2021|Transportation of passenger car business|217400000|-27468000|2021-12-31
-B|2022|Development of shipping business, Reportable segments [member]|12155428000|850874000|2022-12-31
+B|2022|Development of shipping business|12155428000|850874000|2022-12-31
 B|2022|Commarcial, cooking, drinking and eating business|1262063000|87236000|2022-12-31
 B|2022|Hotel|262827000|-8172000|2022-12-31
 B|2022|Transportation of passenger car business|249647000|-4244000|2022-12-31
@@ -31,11 +31,11 @@ B|2023|Development of shipping business|11413797000|-255803000|2023-12-31
 B|2023|Commarcial, cooking, drinking and eating business|1220722000|109494000|2023-12-31
 B|2023|Hotel|294495000|5136000|2023-12-31
 B|2023|Transportation of passenger car business|247303000|-9458000|2023-12-31
-B|2024|Development of shipping business, Reportable segments [member]|12849513000|952975000|2024-12-31
-B|2024|Commarcial, cooking, drinking and eating business, Reportable segments [member]|1165674000|112932000|2024-12-31
+B|2024|Development of shipping business|12849513000|952975000|2024-12-31
+B|2024|Commarcial, cooking, drinking and eating business|1165674000|112932000|2024-12-31
 B|2024|Hotel|319084000|10605000|2024-12-31
 B|2024|Transportation of passenger car business|270351000|14899000|2024-12-31
-B|2025|Development of shipping business, Reportable segments [member]|12482000000|875453000|2025-12-31
+B|2025|Development of shipping business|12482000000|875453000|2025-12-31
 B|2025|Commarcial, cooking, drinking and eating business|1182507000|116958000|2025-12-31
-B|2025|Hotel, Reportable segments [member]|345215000|14694000|2025-12-31
+B|2025|Hotel|345215000|14694000|2025-12-31
 B|2025|Transportation of passenger car business|278745000|19576000|2025-12-31

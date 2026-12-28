@@ -1,4 +1,4 @@
-#|6286|靜甲株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6286|靜甲株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Industrial machinery|6288586000|615586000|2018-03-31
 B|2018|Cold forging|1640715000|112578000|2018-03-31
 B|2018|Electric apparatus|4883053000|361959000|2018-03-31

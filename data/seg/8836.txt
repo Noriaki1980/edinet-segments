@@ -1,9 +1,9 @@
-#|8836|株式会社ＲＩＳＥ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 4 FYs
+#|8836|株式会社ＲＩＳＥ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 4 FYs
 B|2023|Real estate leasing|161000000|-13000000|2023-03-31
-B|2023|Real estate management, Reportable segment [member]|178000000|66000000|2023-03-31
+B|2023|Real estate management|178000000|66000000|2023-03-31
 B|2024|Real estate leasing|165000000|-21000000|2024-03-31
-B|2024|Real estate management, Reportable segment [member]|183000000|79000000|2024-03-31
+B|2024|Real estate management|183000000|79000000|2024-03-31
 B|2025|Real estate leasing|172000000|-21000000|2025-03-31
 B|2025|Real estate management|211000000|102000000|2025-03-31
 B|2026|Real estate leasing|174000000|-17000000|2026-03-31
-B|2026|Real estate management, Reportable segment [member]|258000000|109000000|2026-03-31
+B|2026|Real estate management|258000000|109000000|2026-03-31

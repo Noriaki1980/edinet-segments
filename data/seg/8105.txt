@@ -1,4 +1,4 @@
-#|8105|Bitcoin Japan株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8105|Bitcoin Japan株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|wasou|1901262000|-39375000|2018-03-31
 B|2018|sinsou|571096000|23957000|2018-03-31
 B|2018|yousou|3053901000|116343000|2018-03-31

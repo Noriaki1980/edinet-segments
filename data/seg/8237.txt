@@ -1,15 +1,15 @@
-#|8237|株式会社松屋|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
-B|2020|Department, Reportable segments[member]|81372000000|1013000000|2020-02-28
-B|2020|Restaurant, Reportable segments[member]|4878000000|-124000000|2020-02-28
-B|2020|Building total service and advertisement, Reportable segments[member]|2897000000|60000000|2020-02-28
+#|8237|株式会社松屋|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Department|81372000000|1013000000|2020-02-28
+B|2020|Restaurant|4878000000|-124000000|2020-02-28
+B|2020|Building total service and advertisement|2897000000|60000000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|710000000|58000000|2020-02-28
-B|2020|Department, Reportable segments[member]|81372000000|1013000000|2020-02-29
-B|2020|Restaurant, Reportable segments[member]|4878000000|-124000000|2020-02-29
-B|2020|Building total service and advertisement, Reportable segments[member]|2897000000|60000000|2020-02-29
+B|2020|Department|81372000000|1013000000|2020-02-29
+B|2020|Restaurant|4878000000|-124000000|2020-02-29
+B|2020|Building total service and advertisement|2897000000|60000000|2020-02-29
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|710000000|58000000|2020-02-29
-B|2021|Department, Reportable segments[member]|47111000000|-3230000000|2021-02-28
-B|2021|Restaurant, Reportable segments[member]|2715000000|-508000000|2021-02-28
-B|2021|Building total service and advertisement, Reportable segments[member]|2308000000|-93000000|2021-02-28
+B|2021|Department|47111000000|-3230000000|2021-02-28
+B|2021|Restaurant|2715000000|-508000000|2021-02-28
+B|2021|Building total service and advertisement|2308000000|-93000000|2021-02-28
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|594000000|0|2021-02-28
 B|2022|Department|59176000000|-1738000000|2022-02-28
 B|2022|Restaurant|2252000000|-490000000|2022-02-28
@@ -23,7 +23,7 @@ B|2024|Department|34331000000|2884000000|2024-02-28
 B|2024|Restaurant|3235000000|-56000000|2024-02-28
 B|2024|Building total service and advertisement|2118000000|-10000000|2024-02-28
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1565000000|205000000|2024-02-28
-B|2024|Department, Reportable segments[member]|34331000000|2884000000|2024-02-29
+B|2024|Department|34331000000|2884000000|2024-02-29
 B|2024|Restaurant|3235000000|-56000000|2024-02-29
 B|2024|Building total service and advertisement|2118000000|-10000000|2024-02-29
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1565000000|205000000|2024-02-29

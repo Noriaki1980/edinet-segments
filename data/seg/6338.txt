@@ -1,4 +1,4 @@
-#|6338|株式会社タカトリ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-09-30 · 9 FYs
+#|6338|株式会社タカトリ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-09-30 · 9 FYs
 B|2017|Electronic equipment|6684072000|384688000|2017-09-30
 B|2017|Textile equipment|458600000|-29476000|2017-09-30
 B|2017|Medical equipment|10864000|-124331000|2017-09-30

@@ -1,25 +1,25 @@
-#|8129|東邦ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Medical products retail, Reportable segments [member]|1113903000000|17155000000|2018-03-31
-B|2018|Dispensing pharmacy, Reportable segments [member]|97651000000|3564000000|2018-03-31
-B|2018|Clinical pharmacology units support, Reportable segments [member]|323000000|89000000|2018-03-31
-B|2018|Information system sales, Reportable segments [member]|1463000000|64000000|2018-03-31
-B|2019|Medical products retail, Reportable segments [member]|1127836000000|16084000000|2019-03-31
-B|2019|Dispensing pharmacy, Reportable segments [member]|92926000000|1425000000|2019-03-31
-B|2019|Clinical pharmacology units support, Reportable segments [member]|280000000|55000000|2019-03-31
-B|2019|Information system sales, Reportable segments [member]|1156000000|36000000|2019-03-31
-B|2020|Medical products retail, Reportable segments [member]|1166422000000|18011000000|2020-03-31
-B|2020|Dispensing pharmacy, Reportable segments [member]|95896000000|2700000000|2020-03-31
-B|2020|Clinical pharmacology units support, Reportable segments [member]|256000000|-126000000|2020-03-31
-B|2020|Information system sales, Reportable segments [member]|1133000000|29000000|2020-03-31
-B|2021|Medical products retail, Reportable segments [member]|1116229000000|3970000000|2021-03-31
-B|2021|Dispensing pharmacy, Reportable segments [member]|91089000000|2688000000|2021-03-31
-B|2021|Medical products manufacturing and sales, Reportable segment [member]|2250000000|729000000|2021-03-31
-B|2021|Clinical pharmacology units support, Reportable segments [member]|235000000|-140000000|2021-03-31
-B|2021|Information system sales, Reportable segments [member]|469000000|-540000000|2021-03-31
+#|8129|東邦ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Medical products retail|1113903000000|17155000000|2018-03-31
+B|2018|Dispensing pharmacy|97651000000|3564000000|2018-03-31
+B|2018|Clinical pharmacology units support|323000000|89000000|2018-03-31
+B|2018|Information system sales|1463000000|64000000|2018-03-31
+B|2019|Medical products retail|1127836000000|16084000000|2019-03-31
+B|2019|Dispensing pharmacy|92926000000|1425000000|2019-03-31
+B|2019|Clinical pharmacology units support|280000000|55000000|2019-03-31
+B|2019|Information system sales|1156000000|36000000|2019-03-31
+B|2020|Medical products retail|1166422000000|18011000000|2020-03-31
+B|2020|Dispensing pharmacy|95896000000|2700000000|2020-03-31
+B|2020|Clinical pharmacology units support|256000000|-126000000|2020-03-31
+B|2020|Information system sales|1133000000|29000000|2020-03-31
+B|2021|Medical products retail|1116229000000|3970000000|2021-03-31
+B|2021|Dispensing pharmacy|91089000000|2688000000|2021-03-31
+B|2021|Medical products manufacturing and sales|2250000000|729000000|2021-03-31
+B|2021|Clinical pharmacology units support|235000000|-140000000|2021-03-31
+B|2021|Information system sales|469000000|-540000000|2021-03-31
 B|2022|Medical products retail|1168155000000|9967000000|2022-03-31
 B|2022|Dispensing pharmacy|91786000000|2963000000|2022-03-31
 B|2022|Medical products manufacturing and sales|1899000000|884000000|2022-03-31
-B|2022|Other related business [member]|4329000000|395000000|2022-03-31
+B|2022|Other related business|4329000000|395000000|2022-03-31
 B|2023|Medical products retail|1289136000000|10443000000|2023-03-31
 B|2023|Dispensing pharmacy|92337000000|2431000000|2023-03-31
 B|2023|Medical products manufacturing and sales|2105000000|864000000|2023-03-31
@@ -28,11 +28,11 @@ B|2024|Medical products retail|1375794000000|19453000000|2024-03-31
 B|2024|Dispensing pharmacy|93774000000|1546000000|2024-03-31
 B|2024|Medical products manufacturing and sales|2442000000|755000000|2024-03-31
 B|2024|Other related business|4701000000|448000000|2024-03-31
-B|2025|Medical products retail, Reportable segments [member]|1415289000000|19033000000|2025-03-31
+B|2025|Medical products retail|1415289000000|19033000000|2025-03-31
 B|2025|Dispensing pharmacy|95531000000|852000000|2025-03-31
 B|2025|Medical products manufacturing and sales|2615000000|729000000|2025-03-31
 B|2025|Other related business|5059000000|655000000|2025-03-31
 B|2026|Medical products retail|1444698000000|16820000000|2026-03-31
 B|2026|Dispensing pharmacy|100535000000|1397000000|2026-03-31
-B|2026|Medical products manufacturing and sales, Reportable segment [member]|2654000000|282000000|2026-03-31
+B|2026|Medical products manufacturing and sales|2654000000|282000000|2026-03-31
 B|2026|Other related business|5475000000|832000000|2026-03-31

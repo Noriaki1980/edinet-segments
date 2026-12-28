@@ -1,4 +1,4 @@
-#|4022|ラサ工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|4022|ラサ工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Chemicals|19459000000|1988000000|2018-03-31
 B|2018|Machinery|5104000000|563000000|2018-03-31
 B|2018|Electronic Materials|1641000000|368000000|2018-03-31
@@ -32,6 +32,6 @@ B|2025|Machinery|4491000000|119000000|2025-03-31
 B|2025|Electronic Materials|1574000000|244000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1186000000|764000000|2025-03-31
 B|2026|Chemicals|39956000000|5531000000|2026-03-31
-B|2026|Machinery, Reportable segment [member]|4197000000|405000000|2026-03-31
+B|2026|Machinery|4197000000|405000000|2026-03-31
 B|2026|Electronic Materials|2395000000|696000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1176000000|746000000|2026-03-31

@@ -1,4 +1,4 @@
-#|5940|不二サッシ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|5940|不二サッシ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Construction Material|70904000000|2555000000|2018-03-31
 B|2018|Aluminium Extrusion and Processed Products|21845000000|398000000|2018-03-31
 B|2018|Environmental Engineering|3353000000|204000000|2018-03-31

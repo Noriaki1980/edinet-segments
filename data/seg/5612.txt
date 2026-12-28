@@ -1,16 +1,16 @@
-#|5612|日本鋳鉄管株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Ductile cast iron related, Reportable segments [member]|11008000000|-293000000|2018-03-31
-B|2018|Plastic conduit and gas related, Reportable segments[member]|1975000000|369000000|2018-03-31
-B|2019|Ductile cast iron related, Reportable segments [member]|10954000000|-1300000000|2019-03-31
-B|2019|Plastic conduit and gas related, Reportable segments[member]|1923000000|273000000|2019-03-31
-B|2020|Ductile cast iron related, Reportable segments [member]|11722000000|305000000|2020-03-31
-B|2020|Plastic conduit and gas related, Reportable segments[member]|1853000000|215000000|2020-03-31
-B|2021|Ductile cast iron related, Reportable segments [member]|12887000000|463000000|2021-03-31
-B|2021|Plastic conduit and gas related, Reportable segments[member]|1775000000|231000000|2021-03-31
-B|2022|Ductile cast iron related, Reportable segments [member]|13342000000|106000000|2022-03-31
-B|2022|Plastic conduit and gas related, Reportable segments[member]|1843000000|278000000|2022-03-31
-B|2023|Ductile cast iron related, Reportable segments [member]|15436000000|353000000|2023-03-31
-B|2023|Plastic conduit and gas related, Reportable segments[member]|1851000000|162000000|2023-03-31
+#|5612|日本鋳鉄管株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Ductile cast iron related|11008000000|-293000000|2018-03-31
+B|2018|Plastic conduit and gas related|1975000000|369000000|2018-03-31
+B|2019|Ductile cast iron related|10954000000|-1300000000|2019-03-31
+B|2019|Plastic conduit and gas related|1923000000|273000000|2019-03-31
+B|2020|Ductile cast iron related|11722000000|305000000|2020-03-31
+B|2020|Plastic conduit and gas related|1853000000|215000000|2020-03-31
+B|2021|Ductile cast iron related|12887000000|463000000|2021-03-31
+B|2021|Plastic conduit and gas related|1775000000|231000000|2021-03-31
+B|2022|Ductile cast iron related|13342000000|106000000|2022-03-31
+B|2022|Plastic conduit and gas related|1843000000|278000000|2022-03-31
+B|2023|Ductile cast iron related|15436000000|353000000|2023-03-31
+B|2023|Plastic conduit and gas related|1851000000|162000000|2023-03-31
 B|2024|Ductile cast iron related|14747000000|521000000|2024-03-31
 B|2024|Plastic conduit and gas related|2111000000|345000000|2024-03-31
 B|2025|Ductile cast iron related|14678000000|41000000|2025-03-31

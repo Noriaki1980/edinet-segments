@@ -1,17 +1,17 @@
-#|7746|岡本硝子株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Optics, Reportable segments[member]|3746465000|713713000|2018-03-31
-B|2018|Lighting, Reportable segments[member]|793341000|6202000|2018-03-31
+#|7746|岡本硝子株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Optics|3746465000|713713000|2018-03-31
+B|2018|Lighting|793341000|6202000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1251160000|-39295000|2018-03-31
-B|2019|Optics, Reportable segments[member]|3513374000|752444000|2019-03-31
-B|2019|Lighting, Reportable segments[member]|789906000|26300000|2019-03-31
+B|2019|Optics|3513374000|752444000|2019-03-31
+B|2019|Lighting|789906000|26300000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1775663000|73505000|2019-03-31
-B|2020|Optics, Reportable segments[member]|2915611000|351501000|2020-03-31
-B|2020|Lighting, Reportable segments[member]|674485000|12066000|2020-03-31
-B|2020|Functional Thin Film and Glass segment, Reportable segment [member]|1143363000|107131000|2020-03-31
+B|2020|Optics|2915611000|351501000|2020-03-31
+B|2020|Lighting|674485000|12066000|2020-03-31
+B|2020|Functional Thin Film and Glass segment|1143363000|107131000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|755427000|85035000|2020-03-31
-B|2021|Optics, Reportable segments[member]|1765228000|-232585000|2021-03-31
-B|2021|Lighting, Reportable segments[member]|554332000|-6725000|2021-03-31
-B|2021|Functional Thin Film and Glass segment, Reportable segment [member]|1286418000|61312000|2021-03-31
+B|2021|Optics|1765228000|-232585000|2021-03-31
+B|2021|Lighting|554332000|-6725000|2021-03-31
+B|2021|Functional Thin Film and Glass segment|1286418000|61312000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|803283000|111300000|2021-03-31
 B|2022|Optics|2300738000|383036000|2022-03-31
 B|2022|Lighting|821966000|37712000|2022-03-31
@@ -21,8 +21,8 @@ B|2023|Optics|2275562000|381676000|2023-03-31
 B|2023|Lighting|724148000|38052000|2023-03-31
 B|2023|Functional Thin Film and Glass segment|1256127000|74584000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|630902000|109877000|2023-03-31
-B|2024|Optics, Reportable segments[member]|1968214000|327302000|2024-03-31
-B|2024|Lighting, Reportable segments[member]|508223000|-2485000|2024-03-31
+B|2024|Optics|1968214000|327302000|2024-03-31
+B|2024|Lighting|508223000|-2485000|2024-03-31
 B|2024|Functional Thin Film and Glass segment|1288706000|53217000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|818313000|166133000|2024-03-31
 B|2025|Optics|2024297000|383754000|2025-03-31
@@ -31,5 +31,5 @@ B|2025|Functional Thin Film and Glass segment|1367920000|93880000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|770098000|180822000|2025-03-31
 B|2026|Optics|2060241000|211867000|2026-03-31
 B|2026|Lighting|438329000|5247000|2026-03-31
-B|2026|Functional Thin Film and Glass segment, Reportable segment [member]|1338463000|2587000|2026-03-31
+B|2026|Functional Thin Film and Glass segment|1338463000|2587000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|894272000|222375000|2026-03-31

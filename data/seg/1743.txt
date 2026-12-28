@@ -1,4 +1,4 @@
-#|1743|コーアツ工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-09-30 · 9 FYs
+#|1743|コーアツ工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-09-30 · 9 FYs
 B|2016|Construction business|5427857000|309870000|2016-09-30
 B|2016|Concrete products business|1168010000|3783000|2016-09-30
 B|2016|Real estate business|78938000|18411000|2016-09-30
@@ -33,7 +33,7 @@ B|2022|Selling electricity business|102883000|51527000|2022-09-30
 B|2023|Concrete products business|1040420000|-112992000|2023-09-30
 B|2023|Construction business|8642123000|754259000|2023-09-30
 B|2023|Real estate business|69669000|51164000|2023-09-30
-B|2023|Selling electricity business, Reportable segment [member]|92305000|40666000|2023-09-30
+B|2023|Selling electricity business|92305000|40666000|2023-09-30
 B|2024|Concrete products business|956670000|51423000|2024-09-30
 B|2024|Construction business|10939111000|771035000|2024-09-30
 B|2024|Real estate business|67842000|50579000|2024-09-30

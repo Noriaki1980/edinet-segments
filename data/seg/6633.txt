@@ -1,18 +1,18 @@
-#|6633|株式会社ＣＧＳホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|CAD, CAM system, etc. business, Reportable segments[member]|3528508000|288277000|2017-12-31
-B|2017|Mold manufacturing business, Reportable segments[member]|554776000|40572000|2017-12-31
-B|2018|CAD, CAM system, etc. business, Reportable segments[member]|3522027000|196391000|2018-12-31
-B|2018|Mold manufacturing business, Reportable segments[member]|544750000|33677000|2018-12-31
-B|2019|CAD, CAM system, etc. business, Reportable segments[member]|3527168000|240203000|2019-12-31
-B|2019|Mold manufacturing business, Reportable segments[member]|670137000|69264000|2019-12-31
-B|2020|CAD, CAM system, etc. business, Reportable segments[member]|3127766000|136688000|2020-12-31
-B|2020|Mold manufacturing business, Reportable segments[member]|557031000|55548000|2020-12-31
+#|6633|株式会社ＣＧＳホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|CAD, CAM system, etc. business|3528508000|288277000|2017-12-31
+B|2017|Mold manufacturing business|554776000|40572000|2017-12-31
+B|2018|CAD, CAM system, etc. business|3522027000|196391000|2018-12-31
+B|2018|Mold manufacturing business|544750000|33677000|2018-12-31
+B|2019|CAD, CAM system, etc. business|3527168000|240203000|2019-12-31
+B|2019|Mold manufacturing business|670137000|69264000|2019-12-31
+B|2020|CAD, CAM system, etc. business|3127766000|136688000|2020-12-31
+B|2020|Mold manufacturing business|557031000|55548000|2020-12-31
 B|2021|CAD, CAM system, etc. business|3219284000|243560000|2021-12-31
 B|2021|Mold manufacturing business|525557000|32980000|2021-12-31
 B|2022|CAD, CAM system, etc. business|3417162000|300348000|2022-12-31
-B|2022|Mold manufacturing business, Reportable segments[member]|1004363000|155012000|2022-12-31
+B|2022|Mold manufacturing business|1004363000|155012000|2022-12-31
 B|2023|CAD, CAM system, etc. business|3341255000|74558000|2023-12-31
-B|2023|Mold manufacturing business, Reportable segments[member]|484801000|16235000|2023-12-31
+B|2023|Mold manufacturing business|484801000|16235000|2023-12-31
 B|2024|CAD, CAM system, etc. business|3478691000|162292000|2024-12-31
 B|2024|Mold manufacturing business|448867000|-3795000|2024-12-31
 B|2025|CAD, CAM system, etc. business|4132941000|244292000|2025-12-31

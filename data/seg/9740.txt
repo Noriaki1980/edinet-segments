@@ -1,19 +1,19 @@
-#|9740|セントラル警備保障株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
-B|2020|Security, Reportable segments [member]|66162500000|3870218000|2020-02-28
-B|2020|Building management and real estate, Reportable segments [member]|1651581000|386701000|2020-02-28
-B|2020|Security, Reportable segments [member]|66162500000|3870218000|2020-02-29
-B|2020|Building management and real estate, Reportable segments [member]|1651581000|386701000|2020-02-29
-B|2021|Security, Reportable segments [member]|65738875000|4176570000|2021-02-28
-B|2021|Building management and real estate, Reportable segments [member]|1704349000|405818000|2021-02-28
+#|9740|セントラル警備保障株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Security|66162500000|3870218000|2020-02-28
+B|2020|Building management and real estate|1651581000|386701000|2020-02-28
+B|2020|Security|66162500000|3870218000|2020-02-29
+B|2020|Building management and real estate|1651581000|386701000|2020-02-29
+B|2021|Security|65738875000|4176570000|2021-02-28
+B|2021|Building management and real estate|1704349000|405818000|2021-02-28
 B|2022|Security|67398240000|4766697000|2022-02-28
 B|2022|Building management and real estate|1672669000|407636000|2022-02-28
 B|2023|Security|63000831000|3564540000|2023-02-28
 B|2023|Building management and real estate|1823367000|411120000|2023-02-28
-B|2024|Security, Reportable segments [member]|66207353000|3945154000|2024-02-28
+B|2024|Security|66207353000|3945154000|2024-02-28
 B|2024|Building management and real estate|1803482000|378444000|2024-02-28
 B|2024|Security|66207353000|3945154000|2024-02-29
-B|2024|Building management and real estate, Reportable segments [member]|1803482000|378444000|2024-02-29
-B|2025|Security, Reportable segments [member]|69576977000|3959694000|2025-02-28
+B|2024|Building management and real estate|1803482000|378444000|2024-02-29
+B|2025|Security|69576977000|3959694000|2025-02-28
 B|2025|Building management and real estate|1840657000|370186000|2025-02-28
 B|2026|Security|76781100000|4166618000|2026-02-28
 B|2026|Building management and real estate|1964071000|325395000|2026-02-28

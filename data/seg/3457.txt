@@ -1,4 +1,4 @@
-#|3457|株式会社And Doホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+#|3457|株式会社And Doホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Franchise business|2413286000|1481039000|2018-06-30
 B|2018|House-Leaseback Bussiness|5719006000|769948000|2018-06-30
 B|2018|Real Estate Finance Business|529047000|142706000|2018-06-30

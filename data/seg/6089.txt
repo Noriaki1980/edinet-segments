@@ -1,9 +1,9 @@
-#|6089|株式会社ウィルグループ|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Sales Outsourcing Business, Reportable segments [member]|21654000000|1749000000|2018-03-31
-B|2018|Call Center Outsourcing Business, Reportable segments [member]|13178000000|704000000|2018-03-31
-B|2018|Factory Outsourcing Business, Reportable segments [member]|16994000000|891000000|2018-03-31
-B|2018|Care support business, Reportable segment [member]|7140000000|-16000000|2018-03-31
-B|2018|Overseas human resource business, Reportable segment [member]|13170000000|352000000|2018-03-31
+#|6089|株式会社ウィルグループ|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Sales Outsourcing Business|21654000000|1749000000|2018-03-31
+B|2018|Call Center Outsourcing Business|13178000000|704000000|2018-03-31
+B|2018|Factory Outsourcing Business|16994000000|891000000|2018-03-31
+B|2018|Care support business|7140000000|-16000000|2018-03-31
+B|2018|Overseas human resource business|13170000000|352000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7059000000|246000000|2018-03-31
 B|2019|Sales Outsourcing Business|22207000000|1537000000|2019-03-31
 B|2019|Call Center Outsourcing Business|15724000000|833000000|2019-03-31

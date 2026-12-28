@@ -1,11 +1,11 @@
-#|2767|円谷フィールズホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 5 FYs
+#|2767|円谷フィールズホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 5 FYs
 B|2022|Content and digital|8851000000|1465000000|2022-03-31
 B|2022|PS business|83715000000|1750000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2333000000|92000000|2022-03-31
 B|2023|Content and digital|14029000000|4378000000|2023-03-31
 B|2023|PS business|100805000000|7714000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2290000000|75000000|2023-03-31
-B|2024|Content and digital, Reportable segment [member]|14998000000|3781000000|2024-03-31
+B|2024|Content and digital|14998000000|3781000000|2024-03-31
 B|2024|PS business|125328000000|10412000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1597000000|19000000|2024-03-31
 B|2025|Content and digital|16008000000|2835000000|2025-03-31

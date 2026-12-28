@@ -1,42 +1,42 @@
-#|8214|株式会社ＡＯＫＩホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Fashion, Reportable segments[member]|118442000000|8526000000|2018-03-31
-B|2018|Anniversaire and Bridal, Reportable segments[member]|27157000000|2809000000|2018-03-31
-B|2018|Karaoke Facility Operations, Reportable segments[member]|18687000000|765000000|2018-03-31
-B|2018|Cafe Complex Operations, Reportable segments[member]|34129000000|2071000000|2018-03-31
-B|2019|Fashion, Reportable segments[member]|114401000000|7222000000|2019-03-31
-B|2019|Anniversaire and Bridal, Reportable segments[member]|25413000000|2169000000|2019-03-31
-B|2019|Karaoke Facility Operations, Reportable segments[member]|17305000000|1022000000|2019-03-31
-B|2019|Cafe Complex Operations, Reportable segments[member]|36797000000|2158000000|2019-03-31
-B|2020|Fashion, Reportable segments[member]|98351000000|2886000000|2020-03-31
-B|2020|Anniversaire and Bridal, Reportable segments[member]|22260000000|439000000|2020-03-31
-B|2020|Entertainment, Reportable segment [member]|58388000000|2672000000|2020-03-31
-B|2020|Real estate lease, Reportable segment [member]|1220000000|668000000|2020-03-31
-B|2021|Fashion, Reportable segments[member]|85372000000|1499000000|2021-03-31
-B|2021|Anniversaire and Bridal, Reportable segments[member]|8033000000|-3088000000|2021-03-31
-B|2021|Entertainment, Reportable segment [member]|48499000000|-5190000000|2021-03-31
-B|2021|Real estate lease, Reportable segment [member]|1173000000|678000000|2021-03-31
+#|8214|株式会社ＡＯＫＩホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Fashion|118442000000|8526000000|2018-03-31
+B|2018|Anniversaire and Bridal|27157000000|2809000000|2018-03-31
+B|2018|Karaoke Facility Operations|18687000000|765000000|2018-03-31
+B|2018|Cafe Complex Operations|34129000000|2071000000|2018-03-31
+B|2019|Fashion|114401000000|7222000000|2019-03-31
+B|2019|Anniversaire and Bridal|25413000000|2169000000|2019-03-31
+B|2019|Karaoke Facility Operations|17305000000|1022000000|2019-03-31
+B|2019|Cafe Complex Operations|36797000000|2158000000|2019-03-31
+B|2020|Fashion|98351000000|2886000000|2020-03-31
+B|2020|Anniversaire and Bridal|22260000000|439000000|2020-03-31
+B|2020|Entertainment|58388000000|2672000000|2020-03-31
+B|2020|Real estate lease|1220000000|668000000|2020-03-31
+B|2021|Fashion|85372000000|1499000000|2021-03-31
+B|2021|Anniversaire and Bridal|8033000000|-3088000000|2021-03-31
+B|2021|Entertainment|48499000000|-5190000000|2021-03-31
+B|2021|Real estate lease|1173000000|678000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|91000000|64000000|2021-03-31
 B|2022|Fashion|88642000000|4795000000|2022-03-31
 B|2022|Anniversaire and Bridal|7973000000|-580000000|2022-03-31
 B|2022|Entertainment|56990000000|590000000|2022-03-31
-B|2022|Real estate lease, Reportable segment [member]|1259000000|883000000|2022-03-31
+B|2022|Real estate lease|1259000000|883000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50000000|18000000|2022-03-31
-B|2023|Fashion, Reportable segments[member]|94519000000|6662000000|2023-03-31
+B|2023|Fashion|94519000000|6662000000|2023-03-31
 B|2023|Anniversaire and Bridal|9405000000|385000000|2023-03-31
 B|2023|Entertainment|70863000000|3333000000|2023-03-31
-B|2023|Real estate lease, Reportable segment [member]|1342000000|746000000|2023-03-31
+B|2023|Real estate lease|1342000000|746000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38000000|5000000|2023-03-31
 B|2024|Fashion|100035000000|8082000000|2024-03-31
 B|2024|Entertainment|75530000000|5454000000|2024-03-31
 B|2024|Anniversaire and Bridal|10255000000|57000000|2024-03-31
 B|2024|Real estate lease|1791000000|1312000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|104000000|-1000000|2024-03-31
-B|2025|Fashion, Reportable segments[member]|102620000000|8690000000|2025-03-31
+B|2025|Fashion|102620000000|8690000000|2025-03-31
 B|2025|Entertainment|76025000000|5991000000|2025-03-31
 B|2025|Anniversaire and Bridal|11705000000|541000000|2025-03-31
 B|2025|Real estate lease|2135000000|1587000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|201000000|-2000000|2025-03-31
-B|2026|Fashion, Reportable segments[member]|102892000000|8508000000|2026-03-31
+B|2026|Fashion|102892000000|8508000000|2026-03-31
 B|2026|Entertainment|76762000000|7267000000|2026-03-31
 B|2026|Anniversaire and Bridal|12436000000|874000000|2026-03-31
 B|2026|Real estate lease|2202000000|1544000000|2026-03-31

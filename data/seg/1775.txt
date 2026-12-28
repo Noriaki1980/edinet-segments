@@ -1,27 +1,27 @@
-#|1775|富士古河Ｅ＆Ｃ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-03-31 · 8 FYs
-B|2017|Industrial plant business, Reportable segments [member]|22174000000|2384000000|2017-03-31
-B|2017|Industrial air conditioning business, Reportable segments [member]|20661000000|1685000000|2017-03-31
-B|2017|Electric facilities and construction business, Reportable segments [member]|22229000000|2465000000|2017-03-31
-B|2017|Power grid and information technology business, Reportable segments [member]|5192000000|195000000|2017-03-31
-B|2017|Global business, Reportable segments [member]|6169000000|44000000|2017-03-31
+#|1775|富士古河Ｅ＆Ｃ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Industrial plant business|22174000000|2384000000|2017-03-31
+B|2017|Industrial air conditioning business|20661000000|1685000000|2017-03-31
+B|2017|Electric facilities and construction business|22229000000|2465000000|2017-03-31
+B|2017|Power grid and information technology business|5192000000|195000000|2017-03-31
+B|2017|Global business|6169000000|44000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2044000000|493000000|2017-03-31
-B|2018|Industrial plant business, Reportable segments [member]|21558000000|2221000000|2018-03-31
-B|2018|Industrial air conditioning business, Reportable segments [member]|23017000000|1482000000|2018-03-31
-B|2018|Electric facilities and construction business, Reportable segments [member]|20778000000|1325000000|2018-03-31
-B|2018|Power grid and information technology business, Reportable segments [member]|6424000000|357000000|2018-03-31
-B|2018|Global business, Reportable segments [member]|7016000000|342000000|2018-03-31
+B|2018|Industrial plant business|21558000000|2221000000|2018-03-31
+B|2018|Industrial air conditioning business|23017000000|1482000000|2018-03-31
+B|2018|Electric facilities and construction business|20778000000|1325000000|2018-03-31
+B|2018|Power grid and information technology business|6424000000|357000000|2018-03-31
+B|2018|Global business|7016000000|342000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1450000000|363000000|2018-03-31
-B|2019|Industrial plant business, Reportable segments [member]|26955000000|2792000000|2019-03-31
-B|2019|Industrial air conditioning business, Reportable segments [member]|23769000000|1488000000|2019-03-31
-B|2019|Electric facilities and construction business, Reportable segments [member]|22308000000|2116000000|2019-03-31
-B|2019|Power grid and information technology business, Reportable segments [member]|6012000000|324000000|2019-03-31
-B|2019|Global business, Reportable segments [member]|7208000000|20000000|2019-03-31
+B|2019|Industrial plant business|26955000000|2792000000|2019-03-31
+B|2019|Industrial air conditioning business|23769000000|1488000000|2019-03-31
+B|2019|Electric facilities and construction business|22308000000|2116000000|2019-03-31
+B|2019|Power grid and information technology business|6012000000|324000000|2019-03-31
+B|2019|Global business|7208000000|20000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1646000000|493000000|2019-03-31
-B|2020|Electricity installation work business, Reportable segments [member]|59116000000|4457000000|2020-03-31
-B|2020|Air Conditioning Systems, Reportable segments [member]|21260000000|995000000|2020-03-31
+B|2020|Electricity installation work business|59116000000|4457000000|2020-03-31
+B|2020|Air Conditioning Systems|21260000000|995000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1608000000|476000000|2020-03-31
-B|2021|Electricity installation work business, Reportable segments [member]|51450000000|3798000000|2021-03-31
-B|2021|Air Conditioning Systems, Reportable segments [member]|21365000000|1680000000|2021-03-31
+B|2021|Electricity installation work business|51450000000|3798000000|2021-03-31
+B|2021|Air Conditioning Systems|21365000000|1680000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1353000000|438000000|2021-03-31
 B|2022|Electricity installation work business|58078000000|4422000000|2022-03-31
 B|2022|Air Conditioning Systems|22316000000|1515000000|2022-03-31

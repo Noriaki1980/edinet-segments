@@ -1,17 +1,17 @@
-#|7994|株式会社オカムラ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Office Furniture business, Reportable segment[member]|128515000000|9782000000|2018-03-31
-B|2018|Store Displays business, Reportable segment[member]|95956000000|2487000000|2018-03-31
+#|7994|株式会社オカムラ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Office Furniture business|128515000000|9782000000|2018-03-31
+B|2018|Store Displays business|95956000000|2487000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17280000000|872000000|2018-03-31
-B|2019|Office Furniture business, Reportable segment[member]|134504000000|10288000000|2019-03-31
-B|2019|Store Displays business, Reportable segment[member]|95363000000|792000000|2019-03-31
+B|2019|Office Furniture business|134504000000|10288000000|2019-03-31
+B|2019|Store Displays business|95363000000|792000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18057000000|1337000000|2019-03-31
-B|2020|Office Furniture business, Reportable segment[member]|137074000000|9734000000|2020-03-31
-B|2020|Store Displays business, Reportable segment[member]|95186000000|1816000000|2020-03-31
-B|2020|Material Handling Systems business, Reportable segment [member]|16113000000|1770000000|2020-03-31
+B|2020|Office Furniture business|137074000000|9734000000|2020-03-31
+B|2020|Store Displays business|95186000000|1816000000|2020-03-31
+B|2020|Material Handling Systems business|16113000000|1770000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4796000000|69000000|2020-03-31
-B|2021|Office Furniture business, Reportable segment[member]|130783000000|10059000000|2021-03-31
-B|2021|Store Displays business, Reportable segment[member]|94329000000|2968000000|2021-03-31
-B|2021|Material Handling Systems business, Reportable segment [member]|14764000000|1266000000|2021-03-31
+B|2021|Office Furniture business|130783000000|10059000000|2021-03-31
+B|2021|Store Displays business|94329000000|2968000000|2021-03-31
+B|2021|Material Handling Systems business|14764000000|1266000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4577000000|-119000000|2021-03-31
 B|2022|Office Furniture business|140599000000|13782000000|2022-03-31
 B|2022|Store Displays business|102674000000|2740000000|2022-03-31
@@ -26,7 +26,7 @@ B|2024|Store Displays business|111682000000|5173000000|2024-03-31
 B|2024|Material Handling Systems business|18387000000|918000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6532000000|253000000|2024-03-31
 B|2025|Office Furniture business|167397000000|17367000000|2025-03-31
-B|2025|Store Displays business, Reportable segment[member]|118305000000|4792000000|2025-03-31
+B|2025|Store Displays business|118305000000|4792000000|2025-03-31
 B|2025|Material Handling Systems business|22599000000|1619000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6224000000|156000000|2025-03-31
 B|2026|Office Furniture business|191852000000|22630000000|2026-03-31

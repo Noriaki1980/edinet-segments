@@ -1,4 +1,4 @@
-#|1848|株式会社富士ピー・エス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|1848|株式会社富士ピー・エス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2017|civil engineering and construction industry|15311000000|1874000000|2017-03-31
 B|2017|construction industry|6074000000|1106000000|2017-03-31
 B|2017|property rental industry|241000000|125000000|2017-03-31

@@ -1,4 +1,4 @@
-#|3341|日本調剤株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-03-31 · 9 FYs
+#|3341|日本調剤株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Dispensing pharmacy business|189315000000|9560000000|2017-03-31
 B|2017|Pharmaceutical manufacturing and sales business|24184000000|1719000000|2017-03-31
 B|2017|Medical professional staffing and placement business|9968000000|1710000000|2017-03-31
@@ -8,21 +8,21 @@ B|2018|Medical professional staffing and placement business|11408000000|18420000
 B|2019|Pharmaceutical manufacturing and sales business|24231000000|1885000000|2019-03-31
 B|2019|Dispensing pharmacy business|208610000000|8707000000|2019-03-31
 B|2019|Medical professional staffing and placement business|12845000000|1478000000|2019-03-31
-B|2020|Dispensing pharmacy business, Reportable segment [member]|230989000000|9785000000|2020-03-31
-B|2020|Pharmaceutical manufacturing and sales business, Reportable segment [member]|24899000000|1301000000|2020-03-31
-B|2020|Medical professional staffing and placement business, Reportable segment [member]|12631000000|1851000000|2020-03-31
-B|2021|Dispensing pharmacy business, Reportable segment [member]|244072000000|10585000000|2021-03-31
-B|2021|Pharmaceutical manufacturing and sales business, Reportable segment [member]|26526000000|2350000000|2021-03-31
-B|2021|Medical professional staffing and placement business, Reportable segment [member]|8352000000|712000000|2021-03-31
+B|2020|Dispensing pharmacy business|230989000000|9785000000|2020-03-31
+B|2020|Pharmaceutical manufacturing and sales business|24899000000|1301000000|2020-03-31
+B|2020|Medical professional staffing and placement business|12631000000|1851000000|2020-03-31
+B|2021|Dispensing pharmacy business|244072000000|10585000000|2021-03-31
+B|2021|Pharmaceutical manufacturing and sales business|26526000000|2350000000|2021-03-31
+B|2021|Medical professional staffing and placement business|8352000000|712000000|2021-03-31
 B|2022|Dispensing pharmacy business|265624000000|13009000000|2022-03-31
 B|2022|Pharmaceutical manufacturing and sales business|26789000000|-53000000|2022-03-31
 B|2022|Medical professional staffing and placement business|6979000000|576000000|2022-03-31
 B|2023|Dispensing pharmacy business|280161000000|14666000000|2023-03-31
 B|2023|Pharmaceutical manufacturing and sales business|25103000000|-1392000000|2023-03-31
-B|2023|Medical professional staffing and placement business, Reportable segment [member]|8052000000|758000000|2023-03-31
+B|2023|Medical professional staffing and placement business|8052000000|758000000|2023-03-31
 B|2024|Dispensing pharmacy business|302805000000|15189000000|2024-03-31
 B|2024|Pharmaceutical manufacturing and sales business|27632000000|250000000|2024-03-31
-B|2024|Medical professional staffing and placement business, Reportable segment [member]|9873000000|937000000|2024-03-31
+B|2024|Medical professional staffing and placement business|9873000000|937000000|2024-03-31
 B|2025|Dispensing pharmacy business|321951000000|13446000000|2025-03-31
 B|2025|Pharmaceutical manufacturing and sales business|27381000000|-630000000|2025-03-31
-B|2025|Medical professional staffing and placement business, Reportable segment [member]|11179000000|937000000|2025-03-31
+B|2025|Medical professional staffing and placement business|11179000000|937000000|2025-03-31

@@ -1,4 +1,4 @@
-#|2321|株式会社ソフトフロントホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 5 FYs
+#|2321|株式会社ソフトフロントホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 5 FYs
 B|2017|Sales of Communication Software|271000000|-527502000|2017-03-31
 B|2017|Sales of Good Style Company Business|384968000|-97536000|2017-03-31
 B|2017|Sales of Fudemame Business|1073671000|45720000|2017-03-31

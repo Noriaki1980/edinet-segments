@@ -1,4 +1,4 @@
-#|3857|株式会社ラック|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-03-31 · 8 FYs
+#|3857|株式会社ラック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
 B|2017|security solution services|11783462000|2588696000|2017-03-31
 B|2017|system integration services|25326227000|2197250000|2017-03-31
 B|2018|security solution services|13333027000|2239653000|2018-03-31

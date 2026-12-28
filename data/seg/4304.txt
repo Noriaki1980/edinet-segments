@@ -1,4 +1,4 @@
-#|4304|株式会社Ｅストアー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-03-31 · 3 FYs
+#|4304|株式会社Ｅストアー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 3 FYs
 B|2023|E-commerce|5932414000|630943000|2023-03-31
 B|2023|Hands-on incubation|3516987000|269082000|2023-03-31
 B|2024|E-commerce|6121200000|722676000|2024-03-31

@@ -1,20 +1,20 @@
-#|3762|テクマトリックス株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Information infrastructure, Reportable segments [member]|15839367000|1553208000|2018-03-31
-B|2018|Application service, Reportable segments [member]|7672659000|349546000|2018-03-31
-B|2019|Information infrastructure, Reportable segments [member]|16957584000|1777893000|2019-03-31
-B|2019|Application service, Reportable segments [member]|8460865000|640970000|2019-03-31
-B|2020|Information infrastructure, Reportable segments [member]|19006737000|2280735000|2020-03-31
-B|2020|Application service, Reportable segments [member]|9546507000|747568000|2020-03-31
-B|2021|Information infrastructure, Reportable segment [member]|20943188000|2741740000|2021-03-31
-B|2021|Application service, Reportable segment [member]|9985317000|841777000|2021-03-31
-B|2022|Information infrastructure, Reportable segment [member]|24711247000|3054819000|2022-03-31
-B|2022|Application service, Reportable segment [member]|11802371000|679688000|2022-03-31
-B|2023|Information infrastructure, Reportable segment [member]|29305598000|3125487000|2023-03-31
-B|2023|Application service, Reportable segment [member]|7300580000|-20995000|2023-03-31
-B|2023|Medical system business, Reportable segment [member]|9344434000|1993907000|2023-03-31
+#|3762|テクマトリックス株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Information infrastructure|15839367000|1553208000|2018-03-31
+B|2018|Application service|7672659000|349546000|2018-03-31
+B|2019|Information infrastructure|16957584000|1777893000|2019-03-31
+B|2019|Application service|8460865000|640970000|2019-03-31
+B|2020|Information infrastructure|19006737000|2280735000|2020-03-31
+B|2020|Application service|9546507000|747568000|2020-03-31
+B|2021|Information infrastructure|20943188000|2741740000|2021-03-31
+B|2021|Application service|9985317000|841777000|2021-03-31
+B|2022|Information infrastructure|24711247000|3054819000|2022-03-31
+B|2022|Application service|11802371000|679688000|2022-03-31
+B|2023|Information infrastructure|29305598000|3125487000|2023-03-31
+B|2023|Application service|7300580000|-20995000|2023-03-31
+B|2023|Medical system business|9344434000|1993907000|2023-03-31
 B|2024|Information infrastructure|35005743000|3973177000|2024-03-31
 B|2024|Application service|8205210000|317061000|2024-03-31
-B|2024|Medical system business, Reportable segment [member]|10092363000|1559925000|2024-03-31
+B|2024|Medical system business|10092363000|1559925000|2024-03-31
 B|2025|Information infrastructure|45585696000|5273654000|2025-03-31
 B|2025|Application service|9177349000|141511000|2025-03-31
 B|2025|Medical system business|10119210000|1253132000|2025-03-31

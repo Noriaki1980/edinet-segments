@@ -1,4 +1,4 @@
-#|416A|富士ユナイトホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 1 FYs
+#|416A|富士ユナイトホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 1 FYs
 B|2026|Recycle Business|1605000000|265000000|2026-03-31
 B|2026|Retail Business of the Home Fuel Oil|2631000000|271000000|2026-03-31
 B|2026|Renewable energy business|561000000|-177000000|2026-03-31

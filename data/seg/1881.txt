@@ -1,31 +1,31 @@
-#|1881|株式会社ＮＩＰＰＯ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2021-03-31 · 5 FYs
-B|2017|Pavement engineering, Reportable segments [member]|172831000000|21709000000|2017-03-31
-B|2017|General engineering, Reportable segment [member]|66594000000|4659000000|2017-03-31
-B|2017|Construction, Reportable segments [member]|64819000000|5837000000|2017-03-31
-B|2017|Manufacturing and sales, Reportable segments [member]|60151000000|14592000000|2017-03-31
-B|2017|Development, Reportable segments [member]|21214000000|3169000000|2017-03-31
+#|1881|株式会社ＮＩＰＰＯ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Pavement engineering|172831000000|21709000000|2017-03-31
+B|2017|General engineering|66594000000|4659000000|2017-03-31
+B|2017|Construction|64819000000|5837000000|2017-03-31
+B|2017|Manufacturing and sales|60151000000|14592000000|2017-03-31
+B|2017|Development|21214000000|3169000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8003000000|1123000000|2017-03-31
-B|2018|Pavement engineering, Reportable segments [member]|185377000000|20830000000|2018-03-31
-B|2018|General engineering, Reportable segment [member]|66417000000|5053000000|2018-03-31
-B|2018|Construction, Reportable segments [member]|64348000000|4524000000|2018-03-31
-B|2018|Manufacturing and sales, Reportable segments [member]|61731000000|11630000000|2018-03-31
-B|2018|Development, Reportable segments [member]|19238000000|3176000000|2018-03-31
+B|2018|Pavement engineering|185377000000|20830000000|2018-03-31
+B|2018|General engineering|66417000000|5053000000|2018-03-31
+B|2018|Construction|64348000000|4524000000|2018-03-31
+B|2018|Manufacturing and sales|61731000000|11630000000|2018-03-31
+B|2018|Development|19238000000|3176000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7040000000|1000000000|2018-03-31
-B|2019|Pavement engineering, Reportable segments [member]|198076000000|21437000000|2019-03-31
-B|2019|General engineering, Reportable segment [member]|64246000000|4822000000|2019-03-31
-B|2019|Construction, Reportable segments [member]|65741000000|5683000000|2019-03-31
-B|2019|Manufacturing and sales, Reportable segments [member]|61493000000|10676000000|2019-03-31
-B|2019|Development, Reportable segments [member]|18558000000|3197000000|2019-03-31
+B|2019|Pavement engineering|198076000000|21437000000|2019-03-31
+B|2019|General engineering|64246000000|4822000000|2019-03-31
+B|2019|Construction|65741000000|5683000000|2019-03-31
+B|2019|Manufacturing and sales|61493000000|10676000000|2019-03-31
+B|2019|Development|18558000000|3197000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5119000000|615000000|2019-03-31
-B|2020|Pavement engineering, Reportable segments [member]|199491000000|20972000000|2020-03-31
-B|2020|General engineering, Reportable segment [member]|80196000000|5835000000|2020-03-31
-B|2020|Construction, Reportable segments [member]|63829000000|3790000000|2020-03-31
-B|2020|Manufacturing and sales, Reportable segments [member]|61272000000|10150000000|2020-03-31
-B|2020|Development, Reportable segments [member]|19616000000|2752000000|2020-03-31
+B|2020|Pavement engineering|199491000000|20972000000|2020-03-31
+B|2020|General engineering|80196000000|5835000000|2020-03-31
+B|2020|Construction|63829000000|3790000000|2020-03-31
+B|2020|Manufacturing and sales|61272000000|10150000000|2020-03-31
+B|2020|Development|19616000000|2752000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4660000000|783000000|2020-03-31
-B|2021|Pavement engineering, Reportable segments [member]|214490000000|28113000000|2021-03-31
-B|2021|General engineering, Reportable segment [member]|76688000000|8164000000|2021-03-31
-B|2021|Construction, Reportable segments [member]|74960000000|2200000000|2021-03-31
-B|2021|Manufacturing and sales, Reportable segments [member]|58523000000|11678000000|2021-03-31
-B|2021|Development, Reportable segments [member]|17094000000|1737000000|2021-03-31
+B|2021|Pavement engineering|214490000000|28113000000|2021-03-31
+B|2021|General engineering|76688000000|8164000000|2021-03-31
+B|2021|Construction|74960000000|2200000000|2021-03-31
+B|2021|Manufacturing and sales|58523000000|11678000000|2021-03-31
+B|2021|Development|17094000000|1737000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3962000000|736000000|2021-03-31

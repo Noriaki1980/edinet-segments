@@ -1,4 +1,4 @@
-#|9060|日本ロジテム株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|9060|日本ロジテム株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Tracking business|21075929000|1189775000|2018-03-31
 B|2018|Center business|8578673000|213505000|2018-03-31
 B|2018|Assets business|9733616000|738063000|2018-03-31

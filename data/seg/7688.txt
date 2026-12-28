@@ -1,5 +1,5 @@
 #|7688|ミアヘルサ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 1 FYs
-B|2021|Medicine business, Reportable segment [member]|8730579000|568581000|2021-03-31
-B|2021|Nursing care business, Reportable segment [member]|3237918000|149584000|2021-03-31
-B|2021|Nurturing business, Reportable segment [member]|3926261000|355934000|2021-03-31
+B|2021|Medicine business|8730579000|568581000|2021-03-31
+B|2021|Nursing care business|3237918000|149584000|2021-03-31
+B|2021|Nurturing business|3926261000|355934000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|859782000|36190000|2021-03-31

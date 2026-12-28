@@ -1,6 +1,6 @@
-#|4937|株式会社Waqoo|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 5 FYs
-B|2022|Direct to Consumer business, Reportable segment [member]|2531368000|122956000|2022-09-30
-B|2022|Medical support, Reportable segment [member]|200008000|156266000|2022-09-30
+#|4937|株式会社Waqoo|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 5 FYs
+B|2022|Direct to Consumer business|2531368000|122956000|2022-09-30
+B|2022|Medical support|200008000|156266000|2022-09-30
 B|2023|Direct to Consumer business|1559809000|679347000|2023-09-30
 B|2023|Medical support|166504000|-48247000|2023-09-30
 B|2024|Direct to Consumer business|1316329000|385502000|2024-09-30

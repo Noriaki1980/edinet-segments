@@ -1,9 +1,9 @@
-#|8550|株式会社栃木銀行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 7 FYs
-B|2020|Banking, Reportable segments [member]|39757000000|3951000000|2020-03-31
-B|2020|Financial instruments business, Reportable segment [member]|1446000000|114000000|2020-03-31
+#|8550|株式会社栃木銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Banking|39757000000|3951000000|2020-03-31
+B|2020|Financial instruments business|1446000000|114000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1257000000|369000000|2020-03-31
-B|2021|Banking, Reportable segments [member]|36128000000|3404000000|2021-03-31
-B|2021|Financial instruments business, Reportable segment [member]|2554000000|792000000|2021-03-31
+B|2021|Banking|36128000000|3404000000|2021-03-31
+B|2021|Financial instruments business|2554000000|792000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1555000000|350000000|2021-03-31
 B|2022|Banking|37008000000|4394000000|2022-03-31
 B|2022|Financial instruments business|3023000000|871000000|2022-03-31

@@ -1,23 +1,23 @@
-#|2901|株式会社ウェルディッシュ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-08-31 · 9 FYs
-B|2019|Beverage, Reportable segments[member]|165153000|9223000|2019-03-31
-B|2019|Delicacy, Reportable segments[member]|201691000|-12084000|2019-03-31
-B|2019|Internet shopping business, Reportable segment [member]|2269206000|-148970000|2019-03-31
+#|2901|株式会社ウェルディッシュ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-08-31 · 9 FYs
+B|2019|Beverage|165153000|9223000|2019-03-31
+B|2019|Delicacy|201691000|-12084000|2019-03-31
+B|2019|Internet shopping business|2269206000|-148970000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|85172000|-7626000|2019-03-31
-B|2020|Beverage, Reportable segments[member]|151376000|1683000|2020-03-31
-B|2020|Delicacy, Reportable segments[member]|198110000|-1229000|2020-03-31
-B|2020|Internet shopping business, Reportable segment [member]|1984639000|-44752000|2020-03-31
-B|2020|Restaurant, Reportable segment [member]|290793000|-16189000|2020-03-31
+B|2020|Beverage|151376000|1683000|2020-03-31
+B|2020|Delicacy|198110000|-1229000|2020-03-31
+B|2020|Internet shopping business|1984639000|-44752000|2020-03-31
+B|2020|Restaurant|290793000|-16189000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2750000|-114000|2020-03-31
-B|2021|Beverage, Reportable segments[member]|145725000|-1076000|2021-03-31
-B|2021|Delicacy, Reportable segments[member]|195451000|-4379000|2021-03-31
-B|2021|Internet shopping business, Reportable segment [member]|2499199000|24829000|2021-03-31
-B|2021|Restaurant, Reportable segment [member]|9353000|-28034000|2021-03-31
+B|2021|Beverage|145725000|-1076000|2021-03-31
+B|2021|Delicacy|195451000|-4379000|2021-03-31
+B|2021|Internet shopping business|2499199000|24829000|2021-03-31
+B|2021|Restaurant|9353000|-28034000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2940000|61000|2021-03-31
 B|2022|Beverage|102451000|-6766000|2022-03-31
 B|2022|Delicacy|234223000|-18637000|2022-03-31
-B|2022|Internet shopping business, Reportable segment [member]|2060968000|22298000|2022-03-31
+B|2022|Internet shopping business|2060968000|22298000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14433000|-6098000|2022-03-31
-B|2023|Food, Reportable segment [member]|287144000|-18984000|2023-03-31
+B|2023|Food|287144000|-18984000|2023-03-31
 B|2023|Internet shopping business|2065534000|22648000|2023-03-31
 B|2023|Cosmetics|516803000|-66505000|2023-03-31
 B|2023|General merchandise|102957000|11754000|2023-03-31

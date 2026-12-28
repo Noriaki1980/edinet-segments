@@ -1,4 +1,4 @@
-#|4382|HEROZ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-04-30 · 4 FYs
+#|4382|HEROZ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-04-30 · 4 FYs
 B|2023|AI/Digital Transformation business|1683993000|494976000|2023-04-30
 B|2023|AI Security business|1296679000|380452000|2023-04-30
 B|2024|AI/Digital Transformation business|2201968000|677064000|2024-04-30

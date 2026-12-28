@@ -1,46 +1,46 @@
-#|6630|ヤーマン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2019|On-line business, Reportable segments[member]|3383094000|1407829000|2019-04-30
-B|2019|Store sales, Reportable segments[member]|9644014000|3687255000|2019-04-30
-B|2019|Direct sales, Reportable segments[member]|5914429000|2740345000|2019-04-30
-B|2019|Overseas business, Reportable segment [member]|7545161000|3353396000|2019-04-30
+#|6630|ヤーマン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2019|On-line business|3383094000|1407829000|2019-04-30
+B|2019|Store sales|9644014000|3687255000|2019-04-30
+B|2019|Direct sales|5914429000|2740345000|2019-04-30
+B|2019|Overseas business|7545161000|3353396000|2019-04-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|765671000|-20839000|2019-04-30
-B|2020|On-line business, Reportable segments[member]|4418156000|1678352000|2020-04-30
-B|2020|Store sales, Reportable segments[member]|6827885000|2045803000|2020-04-30
-B|2020|Direct sales, Reportable segments[member]|5844244000|2131251000|2020-04-30
-B|2020|Overseas business, Reportable segment [member]|4903788000|1631437000|2020-04-30
+B|2020|On-line business|4418156000|1678352000|2020-04-30
+B|2020|Store sales|6827885000|2045803000|2020-04-30
+B|2020|Direct sales|5844244000|2131251000|2020-04-30
+B|2020|Overseas business|4903788000|1631437000|2020-04-30
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|981682000|-141994000|2020-04-30
-B|2021|On-line business, Reportable segments[member]|4948139000|1997879000|2021-04-30
-B|2021|Store sales, Reportable segments[member]|7605477000|2003063000|2021-04-30
-B|2021|Direct sales, Reportable segments[member]|12059489000|5982630000|2021-04-30
-B|2021|Overseas business, Reportable segment [member]|10997975000|3012776000|2021-04-30
+B|2021|On-line business|4948139000|1997879000|2021-04-30
+B|2021|Store sales|7605477000|2003063000|2021-04-30
+B|2021|Direct sales|12059489000|5982630000|2021-04-30
+B|2021|Overseas business|10997975000|3012776000|2021-04-30
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1019944000|-31843000|2021-04-30
-B|2022|On-line business, Reportable segments[member]|5202558000|2132183000|2022-04-30
-B|2022|Store sales, Reportable segments[member]|8398828000|2508504000|2022-04-30
-B|2022|Direct sales, Reportable segments[member]|11566164000|5844464000|2022-04-30
-B|2022|Overseas business, Reportable segment [member]|14522404000|4385218000|2022-04-30
+B|2022|On-line business|5202558000|2132183000|2022-04-30
+B|2022|Store sales|8398828000|2508504000|2022-04-30
+B|2022|Direct sales|11566164000|5844464000|2022-04-30
+B|2022|Overseas business|14522404000|4385218000|2022-04-30
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1253238000|499783000|2022-04-30
-B|2023|On-line business, Reportable segments[member]|6666868000|2299568000|2023-04-30
-B|2023|Store sales, Reportable segments[member]|7953879000|1826322000|2023-04-30
-B|2023|Direct sales, Reportable segments[member]|9922142000|4587896000|2023-04-30
-B|2023|Overseas business, Reportable segment [member]|17894298000|6870475000|2023-04-30
+B|2023|On-line business|6666868000|2299568000|2023-04-30
+B|2023|Store sales|7953879000|1826322000|2023-04-30
+B|2023|Direct sales|9922142000|4587896000|2023-04-30
+B|2023|Overseas business|17894298000|6870475000|2023-04-30
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|559119000|268460000|2023-04-30
 B|2024|On-line business|4215101000|911684000|2024-04-30
-B|2024|Store sales, Reportable segments[member]|7473231000|994756000|2024-04-30
+B|2024|Store sales|7473231000|994756000|2024-04-30
 B|2024|Direct sales|8498350000|2672589000|2024-04-30
-B|2024|Overseas business, Reportable segment [member]|11256694000|3067354000|2024-04-30
+B|2024|Overseas business|11256694000|3067354000|2024-04-30
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|580451000|301349000|2024-04-30
 B|2024|On-line business|3330000000|958000000|2024-12-31
-B|2024|Store sales, Reportable segments[member]|8068000000|1575000000|2024-12-31
+B|2024|Store sales|8068000000|1575000000|2024-12-31
 B|2024|Direct sales|7521000000|1065000000|2024-12-31
 B|2024|Overseas business|5858000000|1332000000|2024-12-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|261000000|287000000|2024-12-31
 B|2025|On-line business|3330000000|1003000000|2025-04-30
 B|2025|Store sales|8068000000|1878000000|2025-04-30
 B|2025|Direct sales|6313000000|1732000000|2025-04-30
-B|2025|Overseas business, Reportable segment [member]|5858000000|1341000000|2025-04-30
+B|2025|Overseas business|5858000000|1341000000|2025-04-30
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1469000000|92000000|2025-04-30
 B|2025|On-line business|1475000000|397000000|2025-12-31
-B|2025|Store sales, Reportable segments[member]|4953000000|875000000|2025-12-31
+B|2025|Store sales|4953000000|875000000|2025-12-31
 B|2025|Direct sales|4855000000|449000000|2025-12-31
 B|2025|Overseas business|5427000000|443000000|2025-12-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|533000000|373000000|2025-12-31

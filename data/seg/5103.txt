@@ -1,26 +1,26 @@
-#|5103|昭和ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Digital finance, Reportable segments [member]|9546073000|2496581000|2018-03-31
-B|2018|Sports, Reportable segments[member]|1561286000|77702000|2018-03-31
-B|2018|Content, Reportable segments[member]|454616000|-55922000|2018-03-31
-B|2018|Rubber, Reportable segments[member]|1511116000|-175928000|2018-03-31
+#|5103|昭和ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Digital finance|9546073000|2496581000|2018-03-31
+B|2018|Sports|1561286000|77702000|2018-03-31
+B|2018|Content|454616000|-55922000|2018-03-31
+B|2018|Rubber|1511116000|-175928000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|169211000|-398619000|2018-03-31
-B|2019|Rubber, Reportable segments[member]|1664532000|-73960000|2019-03-31
-B|2019|Sports, Reportable segments[member]|1375644000|149056000|2019-03-31
-B|2019|Food business, Reportable segments [member]|1986095000|-17030000|2019-03-31
-B|2019|Digital finance, Reportable segments [member]|9446586000|1610804000|2019-03-31
-B|2019|Content, Reportable segments[member]|455695000|-79841000|2019-03-31
+B|2019|Rubber|1664532000|-73960000|2019-03-31
+B|2019|Sports|1375644000|149056000|2019-03-31
+B|2019|Food business|1986095000|-17030000|2019-03-31
+B|2019|Digital finance|9446586000|1610804000|2019-03-31
+B|2019|Content|455695000|-79841000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|90219000|-179219000|2019-03-31
-B|2020|Rubber, Reportable segments[member]|1573821000|-111380000|2020-03-31
-B|2020|Sports, Reportable segments[member]|1133146000|78842000|2020-03-31
-B|2020|Food business, Reportable segments [member]|4132683000|80332000|2020-03-31
-B|2020|Digital finance, Reportable segments [member]|8179344000|414508000|2020-03-31
-B|2020|Content, Reportable segments[member]|460040000|-6042000|2020-03-31
+B|2020|Rubber|1573821000|-111380000|2020-03-31
+B|2020|Sports|1133146000|78842000|2020-03-31
+B|2020|Food business|4132683000|80332000|2020-03-31
+B|2020|Digital finance|8179344000|414508000|2020-03-31
+B|2020|Content|460040000|-6042000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|600000|-116071000|2020-03-31
-B|2021|Rubber, Reportable segments[member]|1671719000|-47333000|2021-03-31
-B|2021|Sports, Reportable segments[member]|1030983000|77030000|2021-03-31
-B|2021|Food business, Reportable segments [member]|4217698000|184216000|2021-03-31
-B|2021|Digital finance, Reportable segments [member]|6173406000|707526000|2021-03-31
-B|2021|Content, Reportable segments[member]|566633000|181136000|2021-03-31
+B|2021|Rubber|1671719000|-47333000|2021-03-31
+B|2021|Sports|1030983000|77030000|2021-03-31
+B|2021|Food business|4217698000|184216000|2021-03-31
+B|2021|Digital finance|6173406000|707526000|2021-03-31
+B|2021|Content|566633000|181136000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|600000|-33553000|2021-03-31
 B|2022|Rubber|1677378000|24220000|2022-03-31
 B|2022|Sports|1059574000|19747000|2022-03-31
@@ -29,7 +29,7 @@ B|2022|Digital finance|2188638000|-47377000|2022-03-31
 B|2022|Content|591018000|204175000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|600000|-51234000|2022-03-31
 B|2023|Rubber|1648001000|25867000|2023-03-31
-B|2023|Sports, Reportable segments[member]|1072583000|11226000|2023-03-31
+B|2023|Sports|1072583000|11226000|2023-03-31
 B|2023|Food business|4137919000|159407000|2023-03-31
 B|2023|Content|712435000|268479000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12317000|-43065000|2023-03-31
@@ -38,12 +38,12 @@ B|2024|Sports|1170944000|28390000|2024-03-31
 B|2024|Food business|4438872000|217476000|2024-03-31
 B|2024|Content|738114000|228121000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23401000|-125455000|2024-03-31
-B|2025|Rubber, Reportable segments[member]|2225821000|146304000|2025-03-31
+B|2025|Rubber|2225821000|146304000|2025-03-31
 B|2025|Sports|1160348000|-30473000|2025-03-31
 B|2025|Food business|4446504000|238413000|2025-03-31
 B|2025|Content|767471000|245615000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19676000|-98459000|2025-03-31
-B|2026|Rubber, Reportable segments[member]|1721560000|44790000|2026-03-31
+B|2026|Rubber|1721560000|44790000|2026-03-31
 B|2026|Sports|1216832000|-56123000|2026-03-31
 B|2026|Food business|4770368000|244402000|2026-03-31
 B|2026|Content|814647000|181538000|2026-03-31

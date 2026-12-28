@@ -1,18 +1,18 @@
-#|6625|JALCOホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Money lending business, Reportable segments [member]|138129000|111878000|2018-03-31
-B|2018|Real estate rental business, Reportable segments [member]|393741000|110439000|2018-03-31
+#|6625|JALCOホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Money lending business|138129000|111878000|2018-03-31
+B|2018|Real estate rental business|393741000|110439000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20973000|20973000|2018-03-31
-B|2019|Real estate rental business, Reportable segments [member]|742249000|257090000|2019-03-31
-B|2019|Money lending business, Reportable segments [member]|351757000|253971000|2019-03-31
+B|2019|Real estate rental business|742249000|257090000|2019-03-31
+B|2019|Money lending business|351757000|253971000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|64368000|46564000|2019-03-31
-B|2020|Money lending business, Reportable segments [member]|365052000|253593000|2020-03-31
-B|2020|Real estate rental business, Reportable segments [member]|1358776000|428333000|2020-03-31
+B|2020|Money lending business|365052000|253593000|2020-03-31
+B|2020|Real estate rental business|1358776000|428333000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|790000|-4128000|2020-03-31
-B|2021|Money lending business, Reportable segments [member]|290972000|206943000|2021-03-31
-B|2021|Real estate rental business, Reportable segments [member]|1814070000|649461000|2021-03-31
-B|2021|AMUSEMENT, Reportable segment [member]|548348000|46191000|2021-03-31
+B|2021|Money lending business|290972000|206943000|2021-03-31
+B|2021|Real estate rental business|1814070000|649461000|2021-03-31
+B|2021|AMUSEMENT|548348000|46191000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|63618000|4054000|2021-03-31
-B|2022|Money lending business, Reportable segments [member]|518474000|417480000|2022-03-31
+B|2022|Money lending business|518474000|417480000|2022-03-31
 B|2022|Real estate rental business|2192190000|783530000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|72105000|-60472000|2022-03-31
 B|2023|Money lending business|402792000|139489000|2023-03-31
@@ -26,7 +26,7 @@ B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2025|Real estate business|6547876000|671038000|2025-03-31
 B|2025|Money lending business|289193000|116494000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21940000|2142000|2025-03-31
-B|2026|Real estate rental business, Reportable segments [member]|14700813000|1060067000|2026-03-31
+B|2026|Real estate rental business|14700813000|1060067000|2026-03-31
 B|2026|Money lending business|284897000|98986000|2026-03-31
 B|2026|M and A Consulting Buisiness|2010062000|1712971000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|223000|-1053000|2026-03-31

@@ -1,19 +1,19 @@
-#|3551|ダイニック株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Printing related information, Reportable segments [member]|17104749000|971193000|2018-03-31
-B|2018|Housing environment related, Reportable segments [member]|13725014000|452268000|2018-03-31
-B|2018|Packing related, Reportable segments [member]|6239694000|382303000|2018-03-31
+#|3551|ダイニック株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Printing related information|17104749000|971193000|2018-03-31
+B|2018|Housing environment related|13725014000|452268000|2018-03-31
+B|2018|Packing related|6239694000|382303000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2951055000|146350000|2018-03-31
-B|2019|Printing related information, Reportable segments [member]|17133211000|991294000|2019-03-31
-B|2019|Housing environment related, Reportable segments [member]|13824390000|459796000|2019-03-31
-B|2019|Packing related, Reportable segments [member]|6519163000|352266000|2019-03-31
+B|2019|Printing related information|17133211000|991294000|2019-03-31
+B|2019|Housing environment related|13824390000|459796000|2019-03-31
+B|2019|Packing related|6519163000|352266000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2949418000|139793000|2019-03-31
-B|2020|Printing related information, Reportable segments [member]|17386258000|914769000|2020-03-31
-B|2020|Housing environment related, Reportable segments [member]|14113138000|534591000|2020-03-31
-B|2020|Packing related, Reportable segments [member]|6653482000|425108000|2020-03-31
+B|2020|Printing related information|17386258000|914769000|2020-03-31
+B|2020|Housing environment related|14113138000|534591000|2020-03-31
+B|2020|Packing related|6653482000|425108000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2713237000|128260000|2020-03-31
-B|2021|Printing related information, Reportable segments [member]|15294931000|872661000|2021-03-31
-B|2021|Housing environment related, Reportable segments [member]|11862398000|328776000|2021-03-31
-B|2021|Packing related, Reportable segments [member]|6316916000|442519000|2021-03-31
+B|2021|Printing related information|15294931000|872661000|2021-03-31
+B|2021|Housing environment related|11862398000|328776000|2021-03-31
+B|2021|Packing related|6316916000|442519000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2390800000|113932000|2021-03-31
 B|2022|Printing related information|17569658000|1427177000|2022-03-31
 B|2022|Housing environment related|12398238000|418126000|2022-03-31
@@ -25,13 +25,13 @@ B|2023|Packing related|7189147000|241586000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2181906000|88478000|2023-03-31
 B|2024|Printing related information|18906716000|1467146000|2024-03-31
 B|2024|Housing environment related|13712367000|378892000|2024-03-31
-B|2024|Packing related, Reportable segments [member]|7235214000|176327000|2024-03-31
+B|2024|Packing related|7235214000|176327000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2246945000|96930000|2024-03-31
 B|2025|Printing related information|22216352000|2293232000|2025-03-31
 B|2025|Housing environment related|12232125000|303940000|2025-03-31
 B|2025|Packing related|7682980000|406549000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1941499000|32669000|2025-03-31
-B|2026|Printing related information, Reportable segments [member]|22381380000|2291791000|2026-03-31
+B|2026|Printing related information|22381380000|2291791000|2026-03-31
 B|2026|Housing environment related|11908531000|421367000|2026-03-31
 B|2026|Packing related|7990641000|424876000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1946606000|18851000|2026-03-31

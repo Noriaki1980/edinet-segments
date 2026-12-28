@@ -1,4 +1,4 @@
-#|6492|岡野バルブ製造株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2020-11-30 · 5 FYs
+#|6492|岡野バルブ製造株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-11-30 · 5 FYs
 B|2016|Valve manufacturing business|4770076000|417787000|2016-11-30
 B|2016|Valve maintenance business|2730925000|272926000|2016-11-30
 B|2017|Valve manufacturing business|4882094000|396935000|2017-11-30

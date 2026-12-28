@@ -1,26 +1,26 @@
-#|7287|日本精機株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Automobile and general measurement, Reportable segment [member]|206422000000|11300000000|2018-03-31
-B|2018|Component, Reportable segment [member]|17564000000|-491000000|2018-03-31
-B|2018|Automobile selling, Reportable segment [member]|22826000000|1140000000|2018-03-31
+#|7287|日本精機株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automobile and general measurement|206422000000|11300000000|2018-03-31
+B|2018|Component|17564000000|-491000000|2018-03-31
+B|2018|Automobile selling|22826000000|1140000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16351000000|2667000000|2018-03-31
-B|2019|Automobile and general measurement, Reportable segment [member]|206237000000|11509000000|2019-03-31
-B|2019|Component, Reportable segment [member]|15454000000|-956000000|2019-03-31
-B|2019|Automobile selling, Reportable segment [member]|24563000000|1253000000|2019-03-31
+B|2019|Automobile and general measurement|206237000000|11509000000|2019-03-31
+B|2019|Component|15454000000|-956000000|2019-03-31
+B|2019|Automobile selling|24563000000|1253000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16983000000|2638000000|2019-03-31
-B|2020|Automobile and general measurement, Reportable segment [member]|192798000000|7111000000|2020-03-31
-B|2020|Component, Reportable segment [member]|15172000000|-2139000000|2020-03-31
-B|2020|Automobile selling, Reportable segment [member]|22226000000|913000000|2020-03-31
+B|2020|Automobile and general measurement|192798000000|7111000000|2020-03-31
+B|2020|Component|15172000000|-2139000000|2020-03-31
+B|2020|Automobile selling|22226000000|913000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16142000000|1958000000|2020-03-31
-B|2021|Automobile and general measurement, Reportable segment [member]|163708000000|2836000000|2021-03-31
-B|2021|Component, Reportable segment [member]|14120000000|-1294000000|2021-03-31
-B|2021|Resin materials, Reportable segment [member]|8852000000|1063000000|2021-03-31
-B|2021|Automobile selling, Reportable segment [member]|21005000000|789000000|2021-03-31
+B|2021|Automobile and general measurement|163708000000|2836000000|2021-03-31
+B|2021|Component|14120000000|-1294000000|2021-03-31
+B|2021|Resin materials|8852000000|1063000000|2021-03-31
+B|2021|Automobile selling|21005000000|789000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9239000000|622000000|2021-03-31
-B|2022|In-vehicle parts business, Reportable segment [member]|170818000000|-5857000000|2022-03-31
-B|2022|Consumer parts business, Reportable segment [member]|12444000000|138000000|2022-03-31
-B|2022|Resin compound business, Reportable segment [member]|8626000000|421000000|2022-03-31
-B|2022|Display business, Reportable segment [member]|1614000000|-95000000|2022-03-31
-B|2022|Automotive sales business, Reportable segment [member]|22427000000|957000000|2022-03-31
+B|2022|In-vehicle parts business|170818000000|-5857000000|2022-03-31
+B|2022|Consumer parts business|12444000000|138000000|2022-03-31
+B|2022|Resin compound business|8626000000|421000000|2022-03-31
+B|2022|Display business|1614000000|-95000000|2022-03-31
+B|2022|Automotive sales business|22427000000|957000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7689000000|520000000|2022-03-31
 B|2023|In-vehicle parts business|216483000000|1179000000|2023-03-31
 B|2023|Consumer parts business|19419000000|1349000000|2023-03-31

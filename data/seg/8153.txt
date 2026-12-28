@@ -1,25 +1,25 @@
-#|8153|株式会社モスフードサービス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|MOS Burger Business, Reportable segments [member]|67772000000|6274000000|2018-03-31
-B|2018|Restaurant Business, Reportable segments [member]|2878000000|-689000000|2018-03-31
-B|2018|Other business, Reportable segments [member]|737000000|220000000|2018-03-31
-B|2019|MOS Burger Business, Reportable segments [member]|62743000000|2990000000|2019-03-31
-B|2019|Restaurant Business, Reportable segments [member]|2766000000|-602000000|2019-03-31
-B|2019|Other business, Reportable segments [member]|754000000|215000000|2019-03-31
-B|2020|MOS Burger Business, Reportable segments [member]|65424000000|3537000000|2020-03-31
-B|2020|Restaurant Business, Reportable segments [member]|2794000000|-744000000|2020-03-31
-B|2020|Other business, Reportable segments [member]|766000000|244000000|2020-03-31
-B|2021|DomesticMOS Burger Business, Reportable segment [member]|59098000000|4120000000|2021-03-31
-B|2021|Overseas Business, Reportable segment [member]|10575000000|66000000|2021-03-31
-B|2021|Restaurant Business, Reportable segments [member]|1495000000|-928000000|2021-03-31
-B|2021|Other business, Reportable segments [member]|803000000|285000000|2021-03-31
-B|2022|DomesticMOS Burger Business, Reportable segment [member]|63407000000|5310000000|2022-03-31
-B|2022|Overseas Business, Reportable segment [member]|12697000000|277000000|2022-03-31
-B|2022|Restaurant Business, Reportable segments [member]|1473000000|-346000000|2022-03-31
-B|2022|Other business, Reportable segments [member]|869000000|347000000|2022-03-31
+#|8153|株式会社モスフードサービス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|MOS Burger Business|67772000000|6274000000|2018-03-31
+B|2018|Restaurant Business|2878000000|-689000000|2018-03-31
+B|2018|Other business|737000000|220000000|2018-03-31
+B|2019|MOS Burger Business|62743000000|2990000000|2019-03-31
+B|2019|Restaurant Business|2766000000|-602000000|2019-03-31
+B|2019|Other business|754000000|215000000|2019-03-31
+B|2020|MOS Burger Business|65424000000|3537000000|2020-03-31
+B|2020|Restaurant Business|2794000000|-744000000|2020-03-31
+B|2020|Other business|766000000|244000000|2020-03-31
+B|2021|DomesticMOS Burger Business|59098000000|4120000000|2021-03-31
+B|2021|Overseas Business|10575000000|66000000|2021-03-31
+B|2021|Restaurant Business|1495000000|-928000000|2021-03-31
+B|2021|Other business|803000000|285000000|2021-03-31
+B|2022|DomesticMOS Burger Business|63407000000|5310000000|2022-03-31
+B|2022|Overseas Business|12697000000|277000000|2022-03-31
+B|2022|Restaurant Business|1473000000|-346000000|2022-03-31
+B|2022|Other business|869000000|347000000|2022-03-31
 B|2023|DomesticMOS Burger Business|66713000000|2062000000|2023-03-31
 B|2023|Overseas Business|15634000000|-251000000|2023-03-31
 B|2023|Restaurant Business|1792000000|-211000000|2023-03-31
-B|2023|Other business, Reportable segments [member]|919000000|682000000|2023-03-31
+B|2023|Other business|919000000|682000000|2023-03-31
 B|2024|DomesticMOS Burger Business|73380000000|5862000000|2024-03-31
 B|2024|Overseas Business|16813000000|23000000|2024-03-31
 B|2024|Restaurant Business|1838000000|-92000000|2024-03-31
@@ -27,7 +27,7 @@ B|2024|Other business|1026000000|499000000|2024-03-31
 B|2025|DomesticMOS Burger Business|76626000000|6389000000|2025-03-31
 B|2025|Overseas Business|16608000000|486000000|2025-03-31
 B|2025|Restaurant Business|1805000000|-109000000|2025-03-31
-B|2025|Other business, Reportable segments [member]|1144000000|591000000|2025-03-31
+B|2025|Other business|1144000000|591000000|2025-03-31
 B|2026|DomesticMOS Burger Business|83993000000|7876000000|2026-03-31
 B|2026|Overseas Business|15477000000|328000000|2026-03-31
 B|2026|Other business|1287000000|568000000|2026-03-31

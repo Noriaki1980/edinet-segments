@@ -1,18 +1,18 @@
-#|8601|株式会社大和証券グループ本社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Retail, Reportable segments [member]|187941000000|51331000000|2018-03-31
-B|2018|Wholesale, Reportable segments [member]|170862000000|45373000000|2018-03-31
-B|2018|Asset management, Reportable segments [member]|72354000000|29119000000|2018-03-31
-B|2018|Investment, Reportable segments [member]|27923000000|24499000000|2018-03-31
+#|8601|株式会社大和証券グループ本社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Retail|187941000000|51331000000|2018-03-31
+B|2018|Wholesale|170862000000|45373000000|2018-03-31
+B|2018|Asset management|72354000000|29119000000|2018-03-31
+B|2018|Investment|27923000000|24499000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25750000000|367000000|2018-03-31
-B|2019|Retail, Reportable segments [member]|160686000000|24674000000|2019-03-31
-B|2019|Wholesale, Reportable segments [member]|158222000000|25400000000|2019-03-31
-B|2019|Asset management, Reportable segments [member]|67968000000|28359000000|2019-03-31
-B|2019|Investment, Reportable segments [member]|2444000000|-1093000000|2019-03-31
+B|2019|Retail|160686000000|24674000000|2019-03-31
+B|2019|Wholesale|158222000000|25400000000|2019-03-31
+B|2019|Asset management|67968000000|28359000000|2019-03-31
+B|2019|Investment|2444000000|-1093000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34866000000|6844000000|2019-03-31
-B|2020|Retail, Reportable segments [member]|144824000000|6405000000|2020-03-31
-B|2020|Wholesale, Reportable segments [member]|170777000000|38034000000|2020-03-31
-B|2020|Asset management, Reportable segments [member]|64733000000|26580000000|2020-03-31
-B|2020|Investment, Reportable segments [member]|4153000000|-877000000|2020-03-31
+B|2020|Retail|144824000000|6405000000|2020-03-31
+B|2020|Wholesale|170777000000|38034000000|2020-03-31
+B|2020|Asset management|64733000000|26580000000|2020-03-31
+B|2020|Investment|4153000000|-877000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26128000000|1444000000|2020-03-31
 B|2021|Retail|150290000000|20070000000|2021-03-31
 B|2021|Wholesale|215368000000|74737000000|2021-03-31

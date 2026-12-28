@@ -1,18 +1,18 @@
 #|9099|株式会社Ｃ＆Ｆロジホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
-B|2017|Distribution Center, Reportable segments [member]|31465000000|3879000000|2017-03-31
-B|2017|Transfer Center, Reportable segments [member]|70749000000|4037000000|2017-03-31
+B|2017|Distribution Center|31465000000|3879000000|2017-03-31
+B|2017|Transfer Center|70749000000|4037000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1591000000|295000000|2017-03-31
-B|2018|Distribution Center, Reportable segments [member]|32175000000|4072000000|2018-03-31
-B|2018|Transfer Center, Reportable segments [member]|70244000000|4213000000|2018-03-31
+B|2018|Distribution Center|32175000000|4072000000|2018-03-31
+B|2018|Transfer Center|70244000000|4213000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1746000000|289000000|2018-03-31
-B|2019|Distribution Center, Reportable segments [member]|33898000000|3619000000|2019-03-31
-B|2019|Transfer Center, Reportable segments [member]|71836000000|4460000000|2019-03-31
+B|2019|Distribution Center|33898000000|3619000000|2019-03-31
+B|2019|Transfer Center|71836000000|4460000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1876000000|286000000|2019-03-31
-B|2020|Transfer Center, Reportable segments [member]|72708000000|4591000000|2020-03-31
-B|2020|Distribution Center, Reportable segments [member]|36118000000|4269000000|2020-03-31
+B|2020|Transfer Center|72708000000|4591000000|2020-03-31
+B|2020|Distribution Center|36118000000|4269000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1849000000|270000000|2020-03-31
-B|2021|Transfer Center, Reportable segments [member]|71619000000|4056000000|2021-03-31
-B|2021|Distribution Center, Reportable segments [member]|37006000000|5170000000|2021-03-31
+B|2021|Transfer Center|71619000000|4056000000|2021-03-31
+B|2021|Distribution Center|37006000000|5170000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1823000000|207000000|2021-03-31
 B|2022|Transfer Center|71147000000|3091000000|2022-03-31
 B|2022|Distribution Center|37964000000|5432000000|2022-03-31

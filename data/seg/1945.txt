@@ -1,4 +1,4 @@
-#|1945|株式会社東京エネシス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|1945|株式会社東京エネシス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Facility and Equipment Work|67538000000|9089000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1055000000|230000000|2018-03-31
 B|2019|Facility and Equipment Work|67598000000|5168000000|2019-03-31

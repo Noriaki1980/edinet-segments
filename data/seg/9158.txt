@@ -1,4 +1,4 @@
-#|9158|株式会社シーユーシー|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 5 FYs
+#|9158|株式会社シーユーシー|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 5 FYs
 B|2022|Management Support|17187000000|1401000000|2022-03-31
 B|2022|In-homeNursing/Hospice|17364000000|2728000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|764000000|159000000|2022-03-31

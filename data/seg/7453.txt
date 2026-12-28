@@ -1,4 +1,4 @@
-#|7453|株式会社良品計画|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-08-31 · 9 FYs
+#|7453|株式会社良品計画|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 9 FYs
 B|2019|Domestic Business|269835000000|19002000000|2019-08-31
 B|2019|East Asia business|124701000000|22968000000|2019-08-31
 B|2019|Europe and US business|28630000000|-989000000|2019-08-31

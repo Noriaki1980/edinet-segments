@@ -1,4 +1,4 @@
-#|3423|株式会社エスイー|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|3423|株式会社エスイー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Construction Material and Equipment Business|8676547000|559418000|2018-03-31
 B|2018|Architectural Construction Material Business|8724061000|426431000|2018-03-31
 B|2018|Construction Consulting Business|678793000|45781000|2018-03-31

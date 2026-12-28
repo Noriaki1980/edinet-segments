@@ -1,4 +1,4 @@
-#|1999|サイタホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+#|1999|サイタホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Construction business|2980471000|379153000|2018-06-30
 B|2018|Crushed stone business|1844679000|383584000|2018-06-30
 B|2018|Liquor business|289426000|-36883000|2018-06-30

@@ -1,4 +1,4 @@
-#|4812|株式会社電通総研|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+#|4812|株式会社電通総研|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Financial Solutions|21413000000|1821000000|2017-12-31
 B|2017|Business Solutions|17033000000|-169000000|2017-12-31
 B|2017|Engineering Solutions|25530000000|1359000000|2017-12-31

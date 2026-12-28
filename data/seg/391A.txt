@@ -1,4 +1,4 @@
-#|391A|株式会社山忠|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-04-30 · 3 FYs
+#|391A|株式会社山忠|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-04-30 · 3 FYs
 B|2024|Development segment|3891204000|528292000|2024-04-30
 B|2024|Stock segment|572952000|154580000|2024-04-30
 B|2024|Hotel segment|1068466000|128822000|2024-04-30

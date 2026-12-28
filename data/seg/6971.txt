@@ -1,4 +1,4 @@
-#|6971|京セラ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6971|京セラ株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Industrial and Automotive Components Group|287620000000||2018-03-31
 B|2018|Semiconductor Components Group|257237000000||2018-03-31
 B|2018|Electronic Devices Group|305145000000||2018-03-31

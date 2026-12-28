@@ -1,16 +1,16 @@
-#|6430|ダイコク電機株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Information system, Reportable segments [member]|24826964000|2435278000|2018-03-31
-B|2018|Control system, Reportable segments [member]|9266197000|433645000|2018-03-31
-B|2019|Information system, Reportable segments [member]|24474683000|2725361000|2019-03-31
-B|2019|Control system, Reportable segments [member]|6691524000|488643000|2019-03-31
-B|2020|Information system, Reportable segments [member]|26354991000|3104580000|2020-03-31
-B|2020|Control system, Reportable segments [member]|6567383000|78490000|2020-03-31
-B|2021|Information system, Reportable segments [member]|17462506000|1939936000|2021-03-31
-B|2021|Control system, Reportable segments [member]|5766268000|-15440000|2021-03-31
-B|2022|Information system, Reportable segments [member]|18647533000|2171723000|2022-03-31
-B|2022|Control system, Reportable segments [member]|5742517000|537665000|2022-03-31
-B|2023|Information system, Reportable segments [member]|26209586000|5490431000|2023-03-31
-B|2023|Control system, Reportable segments [member]|5614737000|140746000|2023-03-31
+#|6430|ダイコク電機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Information system|24826964000|2435278000|2018-03-31
+B|2018|Control system|9266197000|433645000|2018-03-31
+B|2019|Information system|24474683000|2725361000|2019-03-31
+B|2019|Control system|6691524000|488643000|2019-03-31
+B|2020|Information system|26354991000|3104580000|2020-03-31
+B|2020|Control system|6567383000|78490000|2020-03-31
+B|2021|Information system|17462506000|1939936000|2021-03-31
+B|2021|Control system|5766268000|-15440000|2021-03-31
+B|2022|Information system|18647533000|2171723000|2022-03-31
+B|2022|Control system|5742517000|537665000|2022-03-31
+B|2023|Information system|26209586000|5490431000|2023-03-31
+B|2023|Control system|5614737000|140746000|2023-03-31
 B|2024|Information system|49412082000|14603626000|2024-03-31
 B|2024|Amusement|4449456000|-390347000|2024-03-31
 B|2025|Information system|52126762000|14406275000|2025-03-31

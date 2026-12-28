@@ -1,4 +1,4 @@
-#|2317|株式会社システナ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|2317|株式会社システナ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Solution Design Business|18445000000|2657000000|2018-03-31
 B|2018|Financial Application Infrastructure System Business|4600000000|662000000|2018-03-31
 B|2018|IT Services Business|6905000000|820000000|2018-03-31

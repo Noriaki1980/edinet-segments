@@ -1,17 +1,17 @@
-#|6554|株式会社エスユーエス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
-B|2018|Technologist dispatching, Reportable segment [member]|6664764000|523901000|2018-09-30
-B|2018|Consulting, Reportable segment [member]|423288000|57907000|2018-09-30
+#|6554|株式会社エスユーエス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Technologist dispatching|6664764000|523901000|2018-09-30
+B|2018|Consulting|423288000|57907000|2018-09-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18828000|-30149000|2018-09-30
-B|2019|Technologist dispatching, Reportable segment [member]|7583944000|497195000|2019-09-30
-B|2019|Consulting, Reportable segment [member]|457583000|39060000|2019-09-30
+B|2019|Technologist dispatching|7583944000|497195000|2019-09-30
+B|2019|Consulting|457583000|39060000|2019-09-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|75599000|-41308000|2019-09-30
-B|2020|Technologist dispatching, Reportable segment [member]|8397609000|292837000|2020-09-30
-B|2020|Consulting, Reportable segment [member]|498163000|38918000|2020-09-30
-B|2020|AR/VR, Reportable segment [member]|1180000|-64516000|2020-09-30
+B|2020|Technologist dispatching|8397609000|292837000|2020-09-30
+B|2020|Consulting|498163000|38918000|2020-09-30
+B|2020|AR/VR|1180000|-64516000|2020-09-30
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70098000|-59107000|2020-09-30
-B|2021|Technologist dispatching, Reportable segment [member]|8641996000|336309000|2021-09-30
-B|2021|Consulting, Reportable segment [member]|583361000|68308000|2021-09-30
-B|2021|AR/VR, Reportable segment [member]|75866000|-204934000|2021-09-30
+B|2021|Technologist dispatching|8641996000|336309000|2021-09-30
+B|2021|Consulting|583361000|68308000|2021-09-30
+B|2021|AR/VR|75866000|-204934000|2021-09-30
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|118614000|-4666000|2021-09-30
 B|2022|Solution|9550411000|743262000|2022-09-30
 B|2022|Consulting|691007000|95317000|2022-09-30

@@ -1,4 +1,4 @@
-#|9832|株式会社オートバックスセブン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|9832|株式会社オートバックスセブン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Domestic AUTOBACS Business|177886000000|16546000000|2018-03-31
 B|2018|Overseas Business|9156000000|-537000000|2018-03-31
 B|2018|Used Car Buying, Car Dealer and BtoB Business|23601000000|-1612000000|2018-03-31

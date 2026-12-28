@@ -1,4 +1,4 @@
-#|6770|アルプスアルパイン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6770|アルプスアルパイン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Electronic components|514031000000|52929000000|2018-03-31
 B|2018|Automotive Infotainment|267638000000|13735000000|2018-03-31
 B|2018|Logistics|64666000000|4932000000|2018-03-31
@@ -15,13 +15,13 @@ B|2021|Electronic components|396042000000|11408000000|2021-03-31
 B|2021|Automotive Infotainment|240616000000|-3947000000|2021-03-31
 B|2021|Logistics|69213000000|4725000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12140000000|1041000000|2021-03-31
-B|2022|Electronic components, Reportable segment [member]|476572000000|32273000000|2022-03-31
-B|2022|Automotive Infotainment, Reportable segment [member]|234314000000|-4519000000|2022-03-31
-B|2022|Logistics, Reportable segment [member]|78908000000|6021000000|2022-03-31
+B|2022|Electronic components|476572000000|32273000000|2022-03-31
+B|2022|Automotive Infotainment|234314000000|-4519000000|2022-03-31
+B|2022|Logistics|78908000000|6021000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13060000000|1583000000|2022-03-31
-B|2023|Component Segment, Reportable segment [member]|329040000000|38322000000|2023-03-31
-B|2023|Sensor and Communication Segment, Reportable segment [member]|85525000000|-1588000000|2023-03-31
-B|2023|Module and System Segment, Reportable segment [member]|481384000000|-6619000000|2023-03-31
+B|2023|Component Segment|329040000000|38322000000|2023-03-31
+B|2023|Sensor and Communication Segment|85525000000|-1588000000|2023-03-31
+B|2023|Module and System Segment|481384000000|-6619000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37162000000|3603000000|2023-03-31
 B|2024|Component Segment|305281000000|20474000000|2024-03-31
 B|2024|Sensor and Communication Segment|84086000000|-1498000000|2024-03-31

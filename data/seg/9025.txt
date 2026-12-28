@@ -1,4 +1,4 @@
-#|9025|鴻池運輸株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|9025|鴻池運輸株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Integrated solutions business|192065000000|14014000000|2018-03-31
 B|2018|Domestic logistics business|49028000000|1723000000|2018-03-31
 B|2018|International logistics business|35667000000|970000000|2018-03-31

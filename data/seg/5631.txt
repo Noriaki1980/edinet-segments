@@ -1,4 +1,4 @@
-#|5631|株式会社日本製鋼所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|5631|株式会社日本製鋼所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Steel and Energy Products|40891000000|-1544000000|2018-03-31
 B|2018|Industrial Machinery Products|170267000000|23834000000|2018-03-31
 B|2018|Real Estate and Other Businesses|1797000000|820000000|2018-03-31

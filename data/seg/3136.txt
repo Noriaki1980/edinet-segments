@@ -1,13 +1,13 @@
-#|3136|株式会社エコノス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2020-03-31 · 4 FYs
-B|2017|Reuse, Reportable segments [member]|3742465000|320033000|2017-03-31
-B|2017|Low carbon, Reportable segments [member]|163402000|-110056000|2017-03-31
+#|3136|株式会社エコノス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Reuse|3742465000|320033000|2017-03-31
+B|2017|Low carbon|163402000|-110056000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12509000|-8254000|2017-03-31
-B|2018|Reuse, Reportable segments [member]|3661780000|288843000|2018-03-31
-B|2018|Low carbon, Reportable segments [member]|128611000|-41043000|2018-03-31
+B|2018|Reuse|3661780000|288843000|2018-03-31
+B|2018|Low carbon|128611000|-41043000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38193000|-24008000|2018-03-31
-B|2019|Reuse, Reportable segments [member]|3567073000|333574000|2019-03-31
-B|2019|Low carbon, Reportable segments [member]|265016000|23997000|2019-03-31
+B|2019|Reuse|3567073000|333574000|2019-03-31
+B|2019|Low carbon|265016000|23997000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38524000|1650000|2019-03-31
-B|2020|Reuse, Reportable segments [member]|3644609000|183577000|2020-03-31
-B|2020|Low carbon, Reportable segments [member]|283137000|46258000|2020-03-31
+B|2020|Reuse|3644609000|183577000|2020-03-31
+B|2020|Low carbon|283137000|46258000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49044000|-19105000|2020-03-31

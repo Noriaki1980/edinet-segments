@@ -1,4 +1,4 @@
-#|6315|ＴＯＷＡ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6315|ＴＯＷＡ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Semiconductor equipment|29579011000|3502279000|2018-03-31
 B|2018|Fine plastic mold|1431939000|180157000|2018-03-31
 B|2019|Semiconductor equipment|24825092000|540558000|2019-03-31

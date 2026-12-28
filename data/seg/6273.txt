@@ -1,11 +1,11 @@
-#|6273|ＳＭＣ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-03-31 · 5 FYs
-B|2017|Automatic control equipment, Reportable segments[member]|485723000000|145633000000|2017-03-31
+#|6273|ＳＭＣ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Automatic control equipment|485723000000|145633000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1902000000|158000000|2017-03-31
-B|2018|Automatic control equipment, Reportable segments[member]|589044000000|197902000000|2018-03-31
+B|2018|Automatic control equipment|589044000000|197902000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1991000000|189000000|2018-03-31
-B|2019|Automatic control equipment, Reportable segments[member]|574803000000|185287000000|2019-03-31
+B|2019|Automatic control equipment|574803000000|185287000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2144000000|219000000|2019-03-31
-B|2020|Automatic control equipment, Reportable segments[member]|523754000000|150693000000|2020-03-31
+B|2020|Automatic control equipment|523754000000|150693000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2246000000|220000000|2020-03-31
-B|2021|Automatic control equipment, Reportable segments[member]|550398000000|159201000000|2021-03-31
+B|2021|Automatic control equipment|550398000000|159201000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1779000000|152000000|2021-03-31

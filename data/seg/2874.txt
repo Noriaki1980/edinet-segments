@@ -1,4 +1,4 @@
-#|2874|横浜冷凍株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
+#|2874|横浜冷凍株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Refrigerated Warehousing Business|26344000000|6069000000|2018-09-30
 B|2018|Food Sales Business|145370000000|1202000000|2018-09-30
 B|2018|Other|57000000|54000000|2018-09-30

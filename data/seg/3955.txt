@@ -1,12 +1,12 @@
-#|3955|株式会社イムラ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-01-31 · 9 FYs
-B|2018|Envelopes, Reportable segments [member]|17764000000|330000000|2018-01-31
-B|2018|Mailing services, Reportable segments [member]|3081000000|62000000|2018-01-31
+#|3955|株式会社イムラ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Envelopes|17764000000|330000000|2018-01-31
+B|2018|Mailing services|3081000000|62000000|2018-01-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1779000000|104000000|2018-01-31
-B|2019|Envelopes, Reportable segments [member]|17864000000|399000000|2019-01-31
-B|2019|Mailing services, Reportable segments [member]|3100000000|-100000000|2019-01-31
+B|2019|Envelopes|17864000000|399000000|2019-01-31
+B|2019|Mailing services|3100000000|-100000000|2019-01-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1680000000|85000000|2019-01-31
-B|2020|Package solutions, Reportable segment [member]|18027000000|403000000|2020-01-31
-B|2020|Mailing services, Reportable segments [member]|3586000000|155000000|2020-01-31
+B|2020|Package solutions|18027000000|403000000|2020-01-31
+B|2020|Mailing services|3586000000|155000000|2020-01-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1807000000|109000000|2020-01-31
 B|2021|Package solutions|16091000000|626000000|2021-01-31
 B|2021|Mailing services|3509000000|202000000|2021-01-31

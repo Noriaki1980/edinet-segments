@@ -1,52 +1,52 @@
-#|8059|第一実業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Plant and energy, Reportable segments [member]|63803000000|752000000|2018-03-31
-B|2018|Industrial machinery, Reportable segments [member]|51752000000|1913000000|2018-03-31
-B|2018|Electronics, Reportable segments [member]|58490000000|2891000000|2018-03-31
-B|2018|Pharmaceuticals business, Reportable segments [member]|8165000000|667000000|2018-03-31
-B|2018|Aviation business, Reportable segments [member]|3415000000|209000000|2018-03-31
+#|8059|第一実業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Plant and energy|63803000000|752000000|2018-03-31
+B|2018|Industrial machinery|51752000000|1913000000|2018-03-31
+B|2018|Electronics|58490000000|2891000000|2018-03-31
+B|2018|Pharmaceuticals business|8165000000|667000000|2018-03-31
+B|2018|Aviation business|3415000000|209000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|57000000|-49000000|2018-03-31
-B|2019|Industrial machinery, Reportable segments [member]|52987000000|2578000000|2019-03-31
-B|2019|Pharmaceuticals business, Reportable segments [member]|9814000000|955000000|2019-03-31
+B|2019|Industrial machinery|52987000000|2578000000|2019-03-31
+B|2019|Pharmaceuticals business|9814000000|955000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|94000000|3000000|2019-03-31
-B|2019|Plant and energy, Reportable segments [member]|35701000000|753000000|2019-03-31
-B|2019|Electronics, Reportable segments [member]|59029000000|2855000000|2019-03-31
-B|2019|Aviation business, Reportable segments [member]|4262000000|288000000|2019-03-31
-B|2020|Industrial machinery, Reportable segments [member]|24806000000|454000000|2020-03-31
-B|2020|Pharmaceuticals business, Reportable segments [member]|10294000000|1128000000|2020-03-31
-B|2020|Plant and energy, Reportable segments [member]|42835000000|1112000000|2020-03-31
-B|2020|Electronics, Reportable segments [member]|40875000000|2228000000|2020-03-31
-B|2020|Construction in progress - automobile, Reportable segment [member]|35746000000|1491000000|2020-03-31
-B|2020|Aviation business, Reportable segments [member]|6775000000|534000000|2020-03-31
+B|2019|Plant and energy|35701000000|753000000|2019-03-31
+B|2019|Electronics|59029000000|2855000000|2019-03-31
+B|2019|Aviation business|4262000000|288000000|2019-03-31
+B|2020|Industrial machinery|24806000000|454000000|2020-03-31
+B|2020|Pharmaceuticals business|10294000000|1128000000|2020-03-31
+B|2020|Plant and energy|42835000000|1112000000|2020-03-31
+B|2020|Electronics|40875000000|2228000000|2020-03-31
+B|2020|Construction in progress - automobile|35746000000|1491000000|2020-03-31
+B|2020|Aviation business|6775000000|534000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|142000000|-21000000|2020-03-31
-B|2021|Healthcare business, Reportable segment [member]|10650000000|1107000000|2021-03-31
-B|2021|Plant and energy, Reportable segments [member]|39690000000|1533000000|2021-03-31
-B|2021|Industrial machinery, Reportable segments [member]|17682000000|-68000000|2021-03-31
-B|2021|Electronics, Reportable segments [member]|35272000000|1973000000|2021-03-31
-B|2021|Construction in progress - automobile, Reportable segment [member]|31421000000|992000000|2021-03-31
-B|2021|Aviation business, Reportable segments [member]|5057000000|352000000|2021-03-31
+B|2021|Healthcare business|10650000000|1107000000|2021-03-31
+B|2021|Plant and energy|39690000000|1533000000|2021-03-31
+B|2021|Industrial machinery|17682000000|-68000000|2021-03-31
+B|2021|Electronics|35272000000|1973000000|2021-03-31
+B|2021|Construction in progress - automobile|31421000000|992000000|2021-03-31
+B|2021|Aviation business|5057000000|352000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|254000000|1000000|2021-03-31
-B|2022|Healthcare business, Reportable segment [member]|11189000000|1161000000|2022-03-31
-B|2022|Industrial machinery, Reportable segments [member]|19275000000|646000000|2022-03-31
-B|2022|Plant and energy business, Reportable segments [member]|11881000000|610000000|2022-03-31
-B|2022|Energy solutions business, Reportable segments [member]|19004000000|696000000|2022-03-31
-B|2022|Electronics business, Reportable segments [member]|52098000000|3125000000|2022-03-31
-B|2022|Construction in progress - automobile, Reportable segment [member]|31980000000|1238000000|2022-03-31
-B|2022|Aviation Social infrastructure business, Reportable segment [member]|2466000000|-79000000|2022-03-31
+B|2022|Healthcare business|11189000000|1161000000|2022-03-31
+B|2022|Industrial machinery|19275000000|646000000|2022-03-31
+B|2022|Plant and energy business|11881000000|610000000|2022-03-31
+B|2022|Energy solutions business|19004000000|696000000|2022-03-31
+B|2022|Electronics business|52098000000|3125000000|2022-03-31
+B|2022|Construction in progress - automobile|31980000000|1238000000|2022-03-31
+B|2022|Aviation Social infrastructure business|2466000000|-79000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|179000000|-118000000|2022-03-31
-B|2023|Healthcare business, Reportable segment [member]|11435000000|1192000000|2023-03-31
-B|2023|Plant and energy business, Reportable segments [member]|17192000000|855000000|2023-03-31
-B|2023|Energy solutions business, Reportable segments [member]|18509000000|-68000000|2023-03-31
-B|2023|Industrial machinery, Reportable segments [member]|23766000000|642000000|2023-03-31
-B|2023|Electronics business, Reportable segments [member]|48561000000|3215000000|2023-03-31
-B|2023|Construction in progress - automobile, Reportable segment [member]|31459000000|909000000|2023-03-31
-B|2023|Aviation Social infrastructure business, Reportable segment [member]|2518000000|-45000000|2023-03-31
+B|2023|Healthcare business|11435000000|1192000000|2023-03-31
+B|2023|Plant and energy business|17192000000|855000000|2023-03-31
+B|2023|Energy solutions business|18509000000|-68000000|2023-03-31
+B|2023|Industrial machinery|23766000000|642000000|2023-03-31
+B|2023|Electronics business|48561000000|3215000000|2023-03-31
+B|2023|Construction in progress - automobile|31459000000|909000000|2023-03-31
+B|2023|Aviation Social infrastructure business|2518000000|-45000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|231000000|-93000000|2023-03-31
 B|2024|Healthcare business|12780000000|998000000|2024-03-31
 B|2024|Electronics business|50441000000|2873000000|2024-03-31
 B|2024|Plant and energy business|15723000000|406000000|2024-03-31
 B|2024|Energy solutions business|34188000000|1033000000|2024-03-31
-B|2024|Industrial machinery, Reportable segments [member]|27897000000|1076000000|2024-03-31
-B|2024|Construction in progress - automobile, Reportable segment [member]|38819000000|1873000000|2024-03-31
+B|2024|Industrial machinery|27897000000|1076000000|2024-03-31
+B|2024|Construction in progress - automobile|38819000000|1873000000|2024-03-31
 B|2024|Aviation Social infrastructure business|7528000000|491000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|410000000|25000000|2024-03-31
 B|2025|Healthcare business|15742000000|1656000000|2025-03-31
@@ -54,13 +54,13 @@ B|2025|Plant and energy business|23856000000|1843000000|2025-03-31
 B|2025|Energy solutions business|54101000000|2684000000|2025-03-31
 B|2025|Industrial machinery|29505000000|890000000|2025-03-31
 B|2025|Electronics business|50044000000|2694000000|2025-03-31
-B|2025|Construction in progress - automobile, Reportable segment [member]|40742000000|2186000000|2025-03-31
+B|2025|Construction in progress - automobile|40742000000|2186000000|2025-03-31
 B|2025|Aviation Social infrastructure business|7639000000|511000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|122000000|4000000|2025-03-31
 B|2026|Healthcare business|23826000000|2400000000|2026-03-31
 B|2026|Plant and energy business|22415000000|1625000000|2026-03-31
 B|2026|Energy solutions business|40044000000|2644000000|2026-03-31
-B|2026|Industrial machinery, Reportable segments [member]|27210000000|740000000|2026-03-31
+B|2026|Industrial machinery|27210000000|740000000|2026-03-31
 B|2026|Electronics business|51073000000|2747000000|2026-03-31
 B|2026|Construction in progress - automobile|42508000000|2581000000|2026-03-31
 B|2026|Aviation Social infrastructure business|11990000000|1049000000|2026-03-31

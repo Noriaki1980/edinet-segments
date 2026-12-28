@@ -1,9 +1,9 @@
-#|2475|ＷＤＢホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Human resource, Reportable segments [member]|34174280000|4173792000|2018-03-31
-B|2018|CRO business, Reportable segments [member]|2916485000|307887000|2018-03-31
+#|2475|ＷＤＢホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Human resource|34174280000|4173792000|2018-03-31
+B|2018|CRO business|2916485000|307887000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|909005000|89285000|2018-03-31
-B|2019|Human resource, Reportable segments [member]|37175871000|5058617000|2019-03-31
-B|2019|CRO business, Reportable segments [member]|3641537000|158936000|2019-03-31
+B|2019|Human resource|37175871000|5058617000|2019-03-31
+B|2019|CRO business|3641537000|158936000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|752370000|67139000|2019-03-31
 B|2020|Human resource|38614614000|5077451000|2020-03-31
 B|2020|CRO business|4144856000|314243000|2020-03-31

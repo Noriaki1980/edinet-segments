@@ -1,20 +1,20 @@
-#|9506|東北電力株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Electricity, Reportable segments [member]|1854398000000|84087000000|2018-03-31
-B|2018|Construction, Reportable segments [member]|128903000000|15129000000|2018-03-31
+#|9506|東北電力株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electricity|1854398000000|84087000000|2018-03-31
+B|2018|Construction|128903000000|15129000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|88077000000|10716000000|2018-03-31
-B|2019|Electricity, Reportable segments [member]|2012748000000|64899000000|2019-03-31
-B|2019|Construction, Reportable segments [member]|132590000000|10837000000|2019-03-31
+B|2019|Electricity|2012748000000|64899000000|2019-03-31
+B|2019|Construction|132590000000|10837000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|98975000000|10777000000|2019-03-31
-B|2020|Electricity, Reportable segments [member]|2022411000000|101114000000|2020-03-31
-B|2020|Construction, Reportable segments [member]|126217000000|8712000000|2020-03-31
+B|2020|Electricity|2022411000000|101114000000|2020-03-31
+B|2020|Construction|126217000000|8712000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|97740000000|9702000000|2020-03-31
-B|2021|Power Generation Sales, Reportable segment [member]|1648953000000|13975000000|2021-03-31
-B|2021|Power Transmission and distribution, Reportable segment [member]|421054000000|40937000000|2021-03-31
-B|2021|Construction, Reportable segments [member]|130592000000|10365000000|2021-03-31
+B|2021|Power Generation Sales|1648953000000|13975000000|2021-03-31
+B|2021|Power Transmission and distribution|421054000000|40937000000|2021-03-31
+B|2021|Construction|130592000000|10365000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|86202000000|10743000000|2021-03-31
-B|2022|Power Generation Sales, Reportable segment [member]|1498107000000|-83017000000|2022-03-31
-B|2022|Power Transmission and distribution, Reportable segment [member]|348934000000|40945000000|2022-03-31
-B|2022|Construction, Reportable segments [member]|157454000000|11744000000|2022-03-31
+B|2022|Power Generation Sales|1498107000000|-83017000000|2022-03-31
+B|2022|Power Transmission and distribution|348934000000|40945000000|2022-03-31
+B|2022|Construction|157454000000|11744000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|99951000000|10006000000|2022-03-31
 B|2023|Power Generation Sales|2100247000000|-218478000000|2023-03-31
 B|2023|Power Transmission and distribution|617661000000|11388000000|2023-03-31

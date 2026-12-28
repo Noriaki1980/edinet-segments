@@ -1,16 +1,16 @@
-#|3664|株式会社モブキャストホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 8 FYs
-B|2018|Mobile game business, Reportable segment [member]|5415479000|-368864000|2018-12-31
-B|2018|Motor sports business, Reportable segment [member]|1780441000|199814000|2018-12-31
+#|3664|株式会社モブキャストホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 8 FYs
+B|2018|Mobile game business|5415479000|-368864000|2018-12-31
+B|2018|Motor sports business|1780441000|199814000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49661000|-13329000|2018-12-31
-B|2019|Mobile game business, Reportable segment [member]|3460666000|-349507000|2019-12-31
-B|2019|Motor sports business, Reportable segment [member]|2403129000|-211283000|2019-12-31
-B|2019|Kitchen miscellaneous goods, Reportable segment [member]|727353000|44306000|2019-12-31
+B|2019|Mobile game business|3460666000|-349507000|2019-12-31
+B|2019|Motor sports business|2403129000|-211283000|2019-12-31
+B|2019|Kitchen miscellaneous goods|727353000|44306000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|90481000|-58793000|2019-12-31
-B|2020|Mobile game business, Reportable segment [member]|2928509000|-21685000|2020-12-31
-B|2020|Motor sports business, Reportable segment [member]|1083764000|-42697000|2020-12-31
-B|2020|Kitchen miscellaneous goods, Reportable segment [member]|2634939000|14579000|2020-12-31
+B|2020|Mobile game business|2928509000|-21685000|2020-12-31
+B|2020|Motor sports business|1083764000|-42697000|2020-12-31
+B|2020|Kitchen miscellaneous goods|2634939000|14579000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11527000|-29700000|2020-12-31
-B|2021|Mobile game business, Reportable segment [member]|1747304000|94881000|2021-12-31
+B|2021|Mobile game business|1747304000|94881000|2021-12-31
 B|2021|Kitchen miscellaneous goods business|2767237000|-72804000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22556000|-2129000|2021-12-31
 B|2022|Mobile game business|769573000|-18443000|2022-12-31
@@ -21,7 +21,7 @@ B|2023|Lifestyle IP business|2817681000|42406000|2023-12-31
 B|2023|IP investment development business|3976000|-162528000|2023-12-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5071000|2028000|2023-12-31
 B|2024|IP investment development business|256133000|166216000|2024-12-31
-B|2024|Lifestyle IP business, Reportable segment [member]|2773465000|22614000|2024-12-31
+B|2024|Lifestyle IP business|2773465000|22614000|2024-12-31
 B|2024|Digital IP business|33092000|-54787000|2024-12-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8450000|3380000|2024-12-31
 B|2025|IP investment development business|11247000|-72859000|2025-12-31

@@ -1,4 +1,4 @@
-#|8167|株式会社リテールパートナーズ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+#|8167|株式会社リテールパートナーズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Supermarket|211354311000|4544588000|2020-02-28
 B|2020|Discount store|17381509000|242972000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|78961000|8354000|2020-02-28

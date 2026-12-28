@@ -1,13 +1,13 @@
-#|2982|株式会社ＡＤワークスグループ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 6 FYs
-B|2020|Stock type fee business, Reportable segments[member]|3306724000|568547000|2020-12-31
-B|2020|Real estate, Reportable segments[member]|13534073000|1048320000|2020-12-31
-B|2021|Stock type fee business, Reportable segments[member]|4642396000|652117000|2021-12-31
-B|2021|Real estate, Reportable segments[member]|20318761000|1496082000|2021-12-31
-B|2022|Real estate, Reportable segments[member]|22314082000|1711617000|2022-12-31
-B|2022|Stock type fee business, Reportable segments[member]|5542046000|1235998000|2022-12-31
-B|2023|Real estate, Reportable segments[member]|35660590000|2766215000|2023-12-31
-B|2023|Stock type fee business, Reportable segments[member]|5681970000|1289894000|2023-12-31
+#|2982|株式会社ＡＤワークスグループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 6 FYs
+B|2020|Stock type fee business|3306724000|568547000|2020-12-31
+B|2020|Real estate|13534073000|1048320000|2020-12-31
+B|2021|Stock type fee business|4642396000|652117000|2021-12-31
+B|2021|Real estate|20318761000|1496082000|2021-12-31
+B|2022|Real estate|22314082000|1711617000|2022-12-31
+B|2022|Stock type fee business|5542046000|1235998000|2022-12-31
+B|2023|Real estate|35660590000|2766215000|2023-12-31
+B|2023|Stock type fee business|5681970000|1289894000|2023-12-31
 B|2024|Real estate|44305645000|3907451000|2024-12-31
-B|2024|Stock type fee business, Reportable segments[member]|5605256000|1142640000|2024-12-31
+B|2024|Stock type fee business|5605256000|1142640000|2024-12-31
 B|2025|Real estate|62436728000|6361721000|2025-12-31
 B|2025|Stock type fee business|5095236000|1205161000|2025-12-31

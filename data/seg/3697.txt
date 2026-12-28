@@ -1,20 +1,20 @@
-#|3697|株式会社ＳＨＩＦＴ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-08-31 · 9 FYs
-B|2018|Enterprise Market, Reportable segment [member]|11276603000|2610429000|2018-08-31
-B|2018|Entertainment Market, Reportable segment [member]|1516076000|400412000|2018-08-31
-B|2019|Enterprise Market, Reportable segment [member]|17378649000|4235435000|2019-08-31
-B|2019|Entertainment Market, Reportable segment [member]|2153310000|465820000|2019-08-31
-B|2020|Enterprise Market, Reportable segment [member]|25994799000|4448657000|2020-08-31
-B|2020|Entertainment Market, Reportable segment [member]|2717377000|430334000|2020-08-31
-B|2021|Enterprise Market, Reportable segment [member]|42860697000|6746805000|2021-08-31
-B|2021|Entertainment Market, Reportable segment [member]|3143871000|696531000|2021-08-31
+#|3697|株式会社ＳＨＩＦＴ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Enterprise Market|11276603000|2610429000|2018-08-31
+B|2018|Entertainment Market|1516076000|400412000|2018-08-31
+B|2019|Enterprise Market|17378649000|4235435000|2019-08-31
+B|2019|Entertainment Market|2153310000|465820000|2019-08-31
+B|2020|Enterprise Market|25994799000|4448657000|2020-08-31
+B|2020|Entertainment Market|2717377000|430334000|2020-08-31
+B|2021|Enterprise Market|42860697000|6746805000|2021-08-31
+B|2021|Entertainment Market|3143871000|696531000|2021-08-31
 B|2022|Enterprise Market|60287778000|10510246000|2022-08-31
 B|2022|Entertainment Market|4585467000|1191020000|2022-08-31
 B|2023|Software Testing Related Services|58173000000|14511000000|2023-08-31
 B|2023|Software Development Related Services|24388000000|1933000000|2023-08-31
-B|2023|Other Proximate Services, Reportable segment [member]|5467000000|338000000|2023-08-31
+B|2023|Other Proximate Services|5467000000|338000000|2023-08-31
 B|2024|Software Testing Related Services|71133000000|16166000000|2024-08-31
-B|2024|Software Development Related Services, Reportable segment [member]|32316000000|1831000000|2024-08-31
-B|2024|Other Proximate Services, Reportable segment [member]|7178000000|170000000|2024-08-31
+B|2024|Software Development Related Services|32316000000|1831000000|2024-08-31
+B|2024|Other Proximate Services|7178000000|170000000|2024-08-31
 B|2025|Software Testing Related Services|83437000000|21518000000|2025-08-31
 B|2025|Software Development Related Services|37118000000|2610000000|2025-08-31
 B|2025|Other Proximate Services|9264000000|736000000|2025-08-31

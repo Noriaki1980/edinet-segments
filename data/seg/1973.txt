@@ -1,4 +1,4 @@
-#|1973|ＮＥＣネッツエスアイ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-03-31 · 8 FYs
+#|1973|ＮＥＣネッツエスアイ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Corporate network|107366000000|8823000000|2017-03-31
 B|2017|Carrier network|61579000000|3569000000|2017-03-31
 B|2017|Social infrastructure|82362000000|6029000000|2017-03-31

@@ -1,37 +1,37 @@
-#|3847|パシフィックシステム株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-03-31 · 9 FYs
-B|2017|Machine and other sales, Reportable segments [member]|1607522000|33995000|2017-03-31
-B|2017|Software development, Reportable segments [member]|1631504000|331477000|2017-03-31
-B|2017|System sales, Reportable segments [member]|2618832000|331214000|2017-03-31
-B|2017|System operation and management, Reportable segments [member]|3019925000|873936000|2017-03-31
-B|2018|Machine and other sales, Reportable segments [member]|1828507000|79340000|2018-03-31
-B|2018|Software development, Reportable segments [member]|1587428000|345546000|2018-03-31
-B|2018|System sales, Reportable segments [member]|3114381000|428540000|2018-03-31
-B|2018|System operation and management, Reportable segments [member]|3094392000|904160000|2018-03-31
-B|2019|Machine and other sales, Reportable segments [member]|2019291000|119747000|2019-03-31
-B|2019|Software development, Reportable segments [member]|1941363000|439537000|2019-03-31
-B|2019|System sales, Reportable segments [member]|3308275000|409593000|2019-03-31
-B|2019|System operation and management, Reportable segments [member]|3154290000|985216000|2019-03-31
-B|2020|Machine and other sales, Reportable segments [member]|2550826000|185208000|2020-03-31
-B|2020|Software development, Reportable segments [member]|2282593000|376366000|2020-03-31
-B|2020|System sales, Reportable segments [member]|2779500000|264078000|2020-03-31
-B|2020|System operation and management, Reportable segments [member]|3200280000|1012388000|2020-03-31
-B|2021|Machine and other sales, Reportable segments [member]|2735171000|224682000|2021-03-31
-B|2021|Software development, Reportable segments [member]|2186482000|405696000|2021-03-31
-B|2021|System sales, Reportable segments [member]|2511140000|203882000|2021-03-31
-B|2021|System operation and management, Reportable segments [member]|3155222000|960800000|2021-03-31
+#|3847|パシフィックシステム株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Machine and other sales|1607522000|33995000|2017-03-31
+B|2017|Software development|1631504000|331477000|2017-03-31
+B|2017|System sales|2618832000|331214000|2017-03-31
+B|2017|System operation and management|3019925000|873936000|2017-03-31
+B|2018|Machine and other sales|1828507000|79340000|2018-03-31
+B|2018|Software development|1587428000|345546000|2018-03-31
+B|2018|System sales|3114381000|428540000|2018-03-31
+B|2018|System operation and management|3094392000|904160000|2018-03-31
+B|2019|Machine and other sales|2019291000|119747000|2019-03-31
+B|2019|Software development|1941363000|439537000|2019-03-31
+B|2019|System sales|3308275000|409593000|2019-03-31
+B|2019|System operation and management|3154290000|985216000|2019-03-31
+B|2020|Machine and other sales|2550826000|185208000|2020-03-31
+B|2020|Software development|2282593000|376366000|2020-03-31
+B|2020|System sales|2779500000|264078000|2020-03-31
+B|2020|System operation and management|3200280000|1012388000|2020-03-31
+B|2021|Machine and other sales|2735171000|224682000|2021-03-31
+B|2021|Software development|2186482000|405696000|2021-03-31
+B|2021|System sales|2511140000|203882000|2021-03-31
+B|2021|System operation and management|3155222000|960800000|2021-03-31
 B|2022|Machine and other sales|2275041000|219996000|2022-03-31
-B|2022|Software development, Reportable segments [member]|2050352000|323132000|2022-03-31
+B|2022|Software development|2050352000|323132000|2022-03-31
 B|2022|System sales|2926852000|348890000|2022-03-31
 B|2022|System operation and management|3391294000|1090563000|2022-03-31
 B|2023|Machine and other sales|1585522000|111302000|2023-03-31
-B|2023|Software development, Reportable segments [member]|1454597000|167539000|2023-03-31
+B|2023|Software development|1454597000|167539000|2023-03-31
 B|2023|System sales|2976023000|313283000|2023-03-31
 B|2023|System operation and management|3589051000|1164707000|2023-03-31
-B|2024|Machine and other sales, Reportable segments [member]|2270162000|193264000|2024-03-31
+B|2024|Machine and other sales|2270162000|193264000|2024-03-31
 B|2024|Software development|1487296000|335958000|2024-03-31
-B|2024|System sales, Reportable segments [member]|3455333000|529638000|2024-03-31
+B|2024|System sales|3455333000|529638000|2024-03-31
 B|2024|System operation and management|3712535000|1101592000|2024-03-31
-B|2025|Machine and other sales, Reportable segments [member]|2441686000|267620000|2025-03-31
+B|2025|Machine and other sales|2441686000|267620000|2025-03-31
 B|2025|Software development|1483741000|344586000|2025-03-31
-B|2025|System sales, Reportable segments [member]|3464515000|532669000|2025-03-31
+B|2025|System sales|3464515000|532669000|2025-03-31
 B|2025|System operation and management|3964237000|1150527000|2025-03-31

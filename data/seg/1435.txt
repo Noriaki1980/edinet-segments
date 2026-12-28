@@ -1,19 +1,19 @@
-#|1435|株式会社robot home|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
-B|2017|TATERU Apartment business, Reportable segment [member]|65824555000|8085808000|2017-12-31
-B|2017|TATERU Funding business, Reportable segment [member]|67041000|-25625000|2017-12-31
-B|2017|TATERU bnb business, Reportable segment [member]|106794000|-59364000|2017-12-31
+#|1435|株式会社robot home|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|TATERU Apartment business|65824555000|8085808000|2017-12-31
+B|2017|TATERU Funding business|67041000|-25625000|2017-12-31
+B|2017|TATERU bnb business|106794000|-59364000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1018065000|-72063000|2017-12-31
-B|2018|TATERU Apartment business, Reportable segment [member]|76586671000|2299033000|2018-12-31
-B|2018|TATERU Funding business, Reportable segment [member]|565787000|381171000|2018-12-31
-B|2018|TATERU bnb business, Reportable segment [member]|544796000|117312000|2018-12-31
-B|2018|Robot Home business, Reportable segment [member]|1199469000|520753000|2018-12-31
+B|2018|TATERU Apartment business|76586671000|2299033000|2018-12-31
+B|2018|TATERU Funding business|565787000|381171000|2018-12-31
+B|2018|TATERU bnb business|544796000|117312000|2018-12-31
+B|2018|Robot Home business|1199469000|520753000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|252616000|60543000|2018-12-31
-B|2019|TATERU Apartment business, Reportable segment [member]|17701283000|-6987427000|2019-12-31
-B|2019|Smart hotel usiness, Reportable segment [member]|557831000|-362017000|2019-12-31
-B|2019|Robot Home business, Reportable segment [member]|507902000|2398000|2019-12-31
+B|2019|TATERU Apartment business|17701283000|-6987427000|2019-12-31
+B|2019|Smart hotel usiness|557831000|-362017000|2019-12-31
+B|2019|Robot Home business|507902000|2398000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|61270000|-143423000|2019-12-31
-B|2020|KANRY business, Reportable segment [member]|2994977000|949130000|2020-12-31
-B|2020|TATERU business, Reportable segment [member]|3152101000|-473947000|2020-12-31
+B|2020|KANRY business|2994977000|949130000|2020-12-31
+B|2020|TATERU business|3152101000|-473947000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24000|-26674000|2020-12-31
 B|2021|PMplatform business|3114916000|1170294000|2021-12-31
 B|2021|Real estate consulting business|580657000|-83665000|2021-12-31

@@ -1,20 +1,20 @@
-#|7987|ナカバヤシ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Printing and assembling books related, Reportable segments [member]|29265000000|497000000|2018-03-31
-B|2018|Stationary related, Reportable segments [member]|12403000000|809000000|2018-03-31
-B|2018|Environmental and office equipment related, Reportable segments [member]|7055000000|554000000|2018-03-31
-B|2018|Digital gadjet related, Reportable segments [member]|5282000000|446000000|2018-03-31
-B|2018|Baby and medical related, Reportable segments [member]|1454000000|21000000|2018-03-31
-B|2018|Electric generation related, Reportable segment [member]|1531000000|199000000|2018-03-31
+#|7987|ナカバヤシ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Printing and assembling books related|29265000000|497000000|2018-03-31
+B|2018|Stationary related|12403000000|809000000|2018-03-31
+B|2018|Environmental and office equipment related|7055000000|554000000|2018-03-31
+B|2018|Digital gadjet related|5282000000|446000000|2018-03-31
+B|2018|Baby and medical related|1454000000|21000000|2018-03-31
+B|2018|Electric generation related|1531000000|199000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2609000000|172000000|2018-03-31
-B|2019|Business process solution, Reportable segment [member]|35151000000|629000000|2019-03-31
-B|2019|Consumer communication, Reportable segment [member]|19692000000|1015000000|2019-03-31
-B|2019|Office appliance, Reportable segment [member]|7491000000|467000000|2019-03-31
-B|2019|Energy, Reportable segment [member]|1607000000|237000000|2019-03-31
+B|2019|Business process solution|35151000000|629000000|2019-03-31
+B|2019|Consumer communication|19692000000|1015000000|2019-03-31
+B|2019|Office appliance|7491000000|467000000|2019-03-31
+B|2019|Energy|1607000000|237000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|112000000|-26000000|2019-03-31
-B|2020|Business process solution, Reportable segment [member]|36124000000|1110000000|2020-03-31
-B|2020|Consumer communication, Reportable segment [member]|20129000000|873000000|2020-03-31
-B|2020|Office appliance, Reportable segment [member]|7423000000|449000000|2020-03-31
-B|2020|Energy, Reportable segment [member]|1502000000|175000000|2020-03-31
+B|2020|Business process solution|36124000000|1110000000|2020-03-31
+B|2020|Consumer communication|20129000000|873000000|2020-03-31
+B|2020|Office appliance|7423000000|449000000|2020-03-31
+B|2020|Energy|1502000000|175000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|129000000|-64000000|2020-03-31
 B|2021|Business process solution|32996000000|665000000|2021-03-31
 B|2021|Consumer communication|21280000000|1402000000|2021-03-31

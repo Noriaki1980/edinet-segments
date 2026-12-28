@@ -1,4 +1,4 @@
-#|5344|株式会社ＭＡＲＵＷＡ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|5344|株式会社ＭＡＲＵＷＡ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Ceramic components|29306056000|9423381000|2018-03-31
 B|2018|Lighting equipment|9206995000|797398000|2018-03-31
 B|2019|Ceramic components|32212149000|9679106000|2019-03-31

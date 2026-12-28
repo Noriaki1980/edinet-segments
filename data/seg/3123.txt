@@ -1,19 +1,19 @@
-#|3123|サイボー株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Textiles, Reportable segments [member]|4710901000|-103652000|2018-03-31
-B|2018|Real estate businesses, Reportable segments[member]|2415462000|-116784000|2018-03-31
-B|2018|Golf driving range, Reportable segments [member]|906177000|46547000|2018-03-31
+#|3123|サイボー株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Textiles|4710901000|-103652000|2018-03-31
+B|2018|Real estate businesses|2415462000|-116784000|2018-03-31
+B|2018|Golf driving range|906177000|46547000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|278694000|39394000|2018-03-31
-B|2019|Textiles, Reportable segments [member]|4996889000|-41387000|2019-03-31
-B|2019|Real estate businesses, Reportable segments[member]|2205633000|-141003000|2019-03-31
-B|2019|Golf driving range, Reportable segments [member]|871749000|73209000|2019-03-31
+B|2019|Textiles|4996889000|-41387000|2019-03-31
+B|2019|Real estate businesses|2205633000|-141003000|2019-03-31
+B|2019|Golf driving range|871749000|73209000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|364251000|17447000|2019-03-31
-B|2020|Textiles, Reportable segments [member]|4413719000|-72976000|2020-03-31
-B|2020|Real estate businesses, Reportable segments[member]|1987981000|696971000|2020-03-31
-B|2020|Golf driving range, Reportable segments [member]|894530000|80456000|2020-03-31
+B|2020|Textiles|4413719000|-72976000|2020-03-31
+B|2020|Real estate businesses|1987981000|696971000|2020-03-31
+B|2020|Golf driving range|894530000|80456000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|304842000|33672000|2020-03-31
-B|2021|Textiles, Reportable segments [member]|3444231000|-12921000|2021-03-31
-B|2021|Real estate businesses, Reportable segments[member]|2074619000|690527000|2021-03-31
-B|2021|Golf driving range, Reportable segments [member]|833910000|31441000|2021-03-31
+B|2021|Textiles|3444231000|-12921000|2021-03-31
+B|2021|Real estate businesses|2074619000|690527000|2021-03-31
+B|2021|Golf driving range|833910000|31441000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|376462000|34797000|2021-03-31
 B|2022|Textiles|4334746000|79385000|2022-03-31
 B|2022|Real estate businesses|3220003000|385233000|2022-03-31

@@ -1,4 +1,4 @@
-#|6890|株式会社フェローテック|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6890|株式会社フェローテック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Equipment Related|44150085000|7294732000|2018-03-31
 B|2018|Photovoltaic|20938687000|-1592857000|2018-03-31
 B|2018|Electronic Device|12701200000|3006758000|2018-03-31

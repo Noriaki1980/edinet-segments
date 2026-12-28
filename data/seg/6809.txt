@@ -1,25 +1,25 @@
-#|6809|ＴＯＡ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Japan, Reportable segments [member]|27299000000|5384000000|2018-03-31
-B|2018|America, Reportable segments [member]|3856000000|158000000|2018-03-31
-B|2018|Europe,Middle East and Africa, Reportable segments [member]|4796000000|425000000|2018-03-31
-B|2018|Asia and Pacific, Reportable segments [member]|6725000000|858000000|2018-03-31
-B|2018|China and East Asia, Reportable segments [member]|1502000000|216000000|2018-03-31
-B|2019|Japan, Reportable segments [member]|28454000000|5670000000|2019-03-31
-B|2019|Asia and Pacific, Reportable segments [member]|7185000000|977000000|2019-03-31
-B|2019|Europe,Middle East and Africa, Reportable segments [member]|5306000000|578000000|2019-03-31
-B|2019|America, Reportable segments [member]|3666000000|179000000|2019-03-31
-B|2019|China and East Asia, Reportable segments [member]|1725000000|206000000|2019-03-31
-B|2020|Japan, Reportable segments [member]|29412000000|6775000000|2020-03-31
-B|2020|Asia and Pacific, Reportable segments [member]|7455000000|1373000000|2020-03-31
-B|2020|Europe,Middle East and Africa, Reportable segments [member]|4381000000|513000000|2020-03-31
-B|2020|America, Reportable segments [member]|2148000000|138000000|2020-03-31
-B|2020|China and East Asia, Reportable segments [member]|1670000000|181000000|2020-03-31
-B|2021|Japan, Reportable segments [member]|27562000000|6139000000|2021-03-31
-B|2021|Asia and Pacific, Reportable segments [member]|5927000000|1010000000|2021-03-31
-B|2021|Europe,Middle East and Africa, Reportable segments [member]|3895000000|313000000|2021-03-31
-B|2021|America, Reportable segments [member]|1640000000|33000000|2021-03-31
-B|2021|China and East Asia, Reportable segments [member]|1549000000|165000000|2021-03-31
-B|2022|Japan, Reportable segments [member]|25994000000|5541000000|2022-03-31
+#|6809|ＴＯＡ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan|27299000000|5384000000|2018-03-31
+B|2018|America|3856000000|158000000|2018-03-31
+B|2018|Europe,Middle East and Africa|4796000000|425000000|2018-03-31
+B|2018|Asia and Pacific|6725000000|858000000|2018-03-31
+B|2018|China and East Asia|1502000000|216000000|2018-03-31
+B|2019|Japan|28454000000|5670000000|2019-03-31
+B|2019|Asia and Pacific|7185000000|977000000|2019-03-31
+B|2019|Europe,Middle East and Africa|5306000000|578000000|2019-03-31
+B|2019|America|3666000000|179000000|2019-03-31
+B|2019|China and East Asia|1725000000|206000000|2019-03-31
+B|2020|Japan|29412000000|6775000000|2020-03-31
+B|2020|Asia and Pacific|7455000000|1373000000|2020-03-31
+B|2020|Europe,Middle East and Africa|4381000000|513000000|2020-03-31
+B|2020|America|2148000000|138000000|2020-03-31
+B|2020|China and East Asia|1670000000|181000000|2020-03-31
+B|2021|Japan|27562000000|6139000000|2021-03-31
+B|2021|Asia and Pacific|5927000000|1010000000|2021-03-31
+B|2021|Europe,Middle East and Africa|3895000000|313000000|2021-03-31
+B|2021|America|1640000000|33000000|2021-03-31
+B|2021|China and East Asia|1549000000|165000000|2021-03-31
+B|2022|Japan|25994000000|5541000000|2022-03-31
 B|2022|Asia and Pacific|6418000000|1133000000|2022-03-31
 B|2022|Europe,Middle East and Africa|4518000000|580000000|2022-03-31
 B|2022|America|2081000000|127000000|2022-03-31

@@ -1,4 +1,4 @@
-#|3101|東洋紡株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|3101|東洋紡株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Films and Functional Polymers|148667000000|13713000000|2018-03-31
 B|2018|Industrial Materials|63454000000|4262000000|2018-03-31
 B|2018|Helthcare|35723000000|5179000000|2018-03-31

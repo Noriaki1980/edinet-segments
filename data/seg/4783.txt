@@ -1,19 +1,19 @@
-#|4783|ＮＣＤ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|System development, Reportable segments [member]|5738744000|549678000|2018-03-31
-B|2018|Support and service, Reportable segments [member]|4524665000|267219000|2018-03-31
-B|2018|Parking system, Reportable segments [member]|5948820000|925569000|2018-03-31
+#|4783|ＮＣＤ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|System development|5738744000|549678000|2018-03-31
+B|2018|Support and service|4524665000|267219000|2018-03-31
+B|2018|Parking system|5948820000|925569000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24839000|-87405000|2018-03-31
-B|2019|System development, Reportable segments [member]|6329456000|726297000|2019-03-31
-B|2019|Support and service, Reportable segments [member]|4611731000|374502000|2019-03-31
-B|2019|Parking system, Reportable segments [member]|6026866000|883869000|2019-03-31
+B|2019|System development|6329456000|726297000|2019-03-31
+B|2019|Support and service|4611731000|374502000|2019-03-31
+B|2019|Parking system|6026866000|883869000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|39606000|-63492000|2019-03-31
-B|2020|System development, Reportable segments [member]|7073439000|799076000|2020-03-31
-B|2020|Parking system, Reportable segments [member]|6693591000|944426000|2020-03-31
-B|2020|Support and service, Reportable segments [member]|4568625000|224005000|2020-03-31
+B|2020|System development|7073439000|799076000|2020-03-31
+B|2020|Parking system|6693591000|944426000|2020-03-31
+B|2020|Support and service|4568625000|224005000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54351000|-14377000|2020-03-31
-B|2021|System development, Reportable segments [member]|7405595000|928997000|2021-03-31
-B|2021|Parking system, Reportable segments [member]|5060979000|13941000|2021-03-31
-B|2021|Support and service, Reportable segments [member]|5072818000|481679000|2021-03-31
+B|2021|System development|7405595000|928997000|2021-03-31
+B|2021|Parking system|5060979000|13941000|2021-03-31
+B|2021|Support and service|5072818000|481679000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23758000|-3032000|2021-03-31
 B|2022|System development|8365233000|1020991000|2022-03-31
 B|2022|Parking system|6073772000|451470000|2022-03-31
@@ -32,6 +32,6 @@ B|2025|System development|12699516000|1867049000|2025-03-31
 B|2025|Support and service|9409949000|1029637000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22107000|8465000|2025-03-31
 B|2026|Parking system|8128447000|1142537000|2026-03-31
-B|2026|System development, Reportable segments [member]|12729259000|942707000|2026-03-31
+B|2026|System development|12729259000|942707000|2026-03-31
 B|2026|Support and service|9961364000|631194000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|48322000|-77508000|2026-03-31

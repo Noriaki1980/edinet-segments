@@ -1,36 +1,36 @@
-#|7868|株式会社広済堂ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Information, Reportable segments [member]|27797000000|117000000|2018-03-31
-B|2018|Funeral hall, Reportable segments [member]|8658000000|2523000000|2018-03-31
+#|7868|株式会社広済堂ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Information|27797000000|117000000|2018-03-31
+B|2018|Funeral hall|8658000000|2523000000|2018-03-31
 B|2018|Other|6000000|-4000000|2018-03-31
-B|2019|Information, Reportable segments [member]|27437000000|86000000|2019-03-31
-B|2019|Funeral hall, Reportable segments [member]|8745000000|2678000000|2019-03-31
+B|2019|Information|27437000000|86000000|2019-03-31
+B|2019|Funeral hall|8745000000|2678000000|2019-03-31
 B|2019|Other|12000000|2000000|2019-03-31
-B|2020|Information, Reportable segments [member]|19544000000|5000000|2020-03-31
-B|2020|Human resources, Reportable segments [member]|6791000000|207000000|2020-03-31
-B|2020|Funeral hall, Reportable segments [member]|8735000000|2564000000|2020-03-31
+B|2020|Information|19544000000|5000000|2020-03-31
+B|2020|Human resources|6791000000|207000000|2020-03-31
+B|2020|Funeral hall|8735000000|2564000000|2020-03-31
 B|2020|Other|17000000|-8000000|2020-03-31
-B|2021|Information, Reportable segments [member]|18496000000|163000000|2021-03-31
-B|2021|Human resources, Reportable segments [member]|4663000000|-65000000|2021-03-31
-B|2021|Funeral hall, Reportable segments [member]|8333000000|2437000000|2021-03-31
+B|2021|Information|18496000000|163000000|2021-03-31
+B|2021|Human resources|4663000000|-65000000|2021-03-31
+B|2021|Funeral hall|8333000000|2437000000|2021-03-31
 B|2021|Other|4000000|2000000|2021-03-31
-B|2022|Information, Reportable segments [member]|19120000000|377000000|2022-03-31
-B|2022|Human resources, Reportable segments [member]|6856000000|341000000|2022-03-31
-B|2022|Funeral hall, Reportable segments [member]|9384000000|3083000000|2022-03-31
-B|2023|Funeral hall, Reportable segments [member]|11943000000|4200000000|2023-03-31
-B|2023|Information, Reportable segments [member]|18047000000|833000000|2023-03-31
-B|2023|Human resources, Reportable segments [member]|6677000000|133000000|2023-03-31
-B|2024|Public Funeral Services Segment, Reportable segment [member]|5536000000|1102000000|2024-03-31
-B|2024|Profit-Generating Funeral Services Segment, Reportable segment [member]|9284000000|4130000000|2024-03-31
-B|2024|Asset Consulting Segment, Reportable segment [member]|459000000|286000000|2024-03-31
-B|2024|Information, Reportable segments [member]|15168000000|311000000|2024-03-31
-B|2024|Human resources, Reportable segments [member]|5755000000|59000000|2024-03-31
-B|2025|Public Funeral Services Segment, Reportable segment [member]|5986000000|1249000000|2025-03-31
+B|2022|Information|19120000000|377000000|2022-03-31
+B|2022|Human resources|6856000000|341000000|2022-03-31
+B|2022|Funeral hall|9384000000|3083000000|2022-03-31
+B|2023|Funeral hall|11943000000|4200000000|2023-03-31
+B|2023|Information|18047000000|833000000|2023-03-31
+B|2023|Human resources|6677000000|133000000|2023-03-31
+B|2024|Public Funeral Services Segment|5536000000|1102000000|2024-03-31
+B|2024|Profit-Generating Funeral Services Segment|9284000000|4130000000|2024-03-31
+B|2024|Asset Consulting Segment|459000000|286000000|2024-03-31
+B|2024|Information|15168000000|311000000|2024-03-31
+B|2024|Human resources|5755000000|59000000|2024-03-31
+B|2025|Public Funeral Services Segment|5986000000|1249000000|2025-03-31
 B|2025|Profit-Generating Funeral Services Segment|10442000000|4288000000|2025-03-31
 B|2025|Asset Consulting Segment|1796000000|1447000000|2025-03-31
-B|2025|Information, Reportable segments [member]|14793000000|394000000|2025-03-31
+B|2025|Information|14793000000|394000000|2025-03-31
 B|2025|Human resources|5282000000|-158000000|2025-03-31
-B|2026|Public Funeral Services Segment, Reportable segment [member]|5428000000|1191000000|2026-03-31
+B|2026|Public Funeral Services Segment|5428000000|1191000000|2026-03-31
 B|2026|Profit-Generating Funeral Services Segment|10490000000|3628000000|2026-03-31
-B|2026|Information, Reportable segments [member]|14972000000|655000000|2026-03-31
-B|2026|Human resources, Reportable segments [member]|5048000000|-71000000|2026-03-31
+B|2026|Information|14972000000|655000000|2026-03-31
+B|2026|Human resources|5048000000|-71000000|2026-03-31
 B|2026|Asset Consulting Segment|288000000|-56000000|2026-03-31

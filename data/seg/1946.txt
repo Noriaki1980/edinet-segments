@@ -1,15 +1,15 @@
-#|1946|株式会社トーエネック|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Equipment installation, Reportable segments [member]|198794000000|12812000000|2018-03-31
-B|2018|Energy business, Reportable segment [member]|4328000000|1139000000|2018-03-31
+#|1946|株式会社トーエネック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Equipment installation|198794000000|12812000000|2018-03-31
+B|2018|Energy business|4328000000|1139000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4074000000|664000000|2018-03-31
-B|2019|Equipment installation, Reportable segments [member]|209321000000|14954000000|2019-03-31
-B|2019|Energy business, Reportable segment [member]|5296000000|1430000000|2019-03-31
+B|2019|Equipment installation|209321000000|14954000000|2019-03-31
+B|2019|Energy business|5296000000|1430000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4366000000|650000000|2019-03-31
-B|2020|Equipment installation, Reportable segments [member]|212668000000|15777000000|2020-03-31
-B|2020|Energy business, Reportable segment [member]|7611000000|2206000000|2020-03-31
+B|2020|Equipment installation|212668000000|15777000000|2020-03-31
+B|2020|Energy business|7611000000|2206000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4563000000|714000000|2020-03-31
-B|2021|Equipment installation, Reportable segments [member]|201325000000|17414000000|2021-03-31
-B|2021|Energy business, Reportable segment [member]|10286000000|3149000000|2021-03-31
+B|2021|Equipment installation|201325000000|17414000000|2021-03-31
+B|2021|Energy business|10286000000|3149000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4065000000|650000000|2021-03-31
 B|2022|Equipment installation|203614000000|15839000000|2022-03-31
 B|2022|Energy business|11582000000|3350000000|2022-03-31

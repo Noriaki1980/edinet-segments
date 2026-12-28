@@ -1,4 +1,4 @@
-#|7011|三菱重工業株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|7011|三菱重工業株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Power Systems|1476636000000|108980000000|2018-03-31
 B|2018|Industry and Infrastructure|1874181000000|40853000000|2018-03-31
 B|2018|Aircraft, Defense and Space|720005000000|-15133000000|2018-03-31

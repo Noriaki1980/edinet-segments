@@ -1,9 +1,9 @@
-#|3465|ケイアイスター不動産株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Houses for Sale, Reportable segments [member]|48978370000|5460272000|2018-03-31
-B|2018|Order house business, Reportable segments [member]|3823934000|753713000|2018-03-31
-B|2018|Pre-owned Housing business, Reportable segments [member]|1522284000|63139000|2018-03-31
-B|2018|Yokatown subsidiary company business, Reportable segments [member]|7597581000|583551000|2018-03-31
-B|2018|Asahihousing subsidiary company business, Reportable segment [member]|1679124000|-38570000|2018-03-31
+#|3465|ケイアイスター不動産株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Houses for Sale|48978370000|5460272000|2018-03-31
+B|2018|Order house business|3823934000|753713000|2018-03-31
+B|2018|Pre-owned Housing business|1522284000|63139000|2018-03-31
+B|2018|Yokatown subsidiary company business|7597581000|583551000|2018-03-31
+B|2018|Asahihousing subsidiary company business|1679124000|-38570000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|505906000|238512000|2018-03-31
 B|2019|Yokatown subsidiary company business|12231250000|1118805000|2019-03-31
 B|2019|Houses for Sale|73223726000|5755919000|2019-03-31

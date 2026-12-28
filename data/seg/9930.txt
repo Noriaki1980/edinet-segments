@@ -1,12 +1,12 @@
-#|9930|北沢産業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Commercial kitchen equipment, Reportable segments [member]|17395366000|900719000|2018-03-31
-B|2018|Leasing, Reportable segments [member]|340570000|202191000|2018-03-31
-B|2019|Commercial kitchen equipment, Reportable segments [member]|16855478000|750727000|2019-03-31
-B|2019|Leasing, Reportable segments [member]|339256000|216799000|2019-03-31
-B|2020|Commercial kitchen equipment, Reportable segments [member]|16062587000|782046000|2020-03-31
-B|2020|Leasing, Reportable segments [member]|336724000|206686000|2020-03-31
-B|2021|Commercial kitchen equipment, Reportable segments [member]|13964056000|477906000|2021-03-31
-B|2021|Leasing, Reportable segments [member]|334870000|213734000|2021-03-31
+#|9930|北沢産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Commercial kitchen equipment|17395366000|900719000|2018-03-31
+B|2018|Leasing|340570000|202191000|2018-03-31
+B|2019|Commercial kitchen equipment|16855478000|750727000|2019-03-31
+B|2019|Leasing|339256000|216799000|2019-03-31
+B|2020|Commercial kitchen equipment|16062587000|782046000|2020-03-31
+B|2020|Leasing|336724000|206686000|2020-03-31
+B|2021|Commercial kitchen equipment|13964056000|477906000|2021-03-31
+B|2021|Leasing|334870000|213734000|2021-03-31
 B|2022|Commercial kitchen equipment|15265729000|813896000|2022-03-31
 B|2022|Leasing|336380000|208768000|2022-03-31
 B|2023|Commercial kitchen equipment|15884952000|1146623000|2023-03-31
@@ -14,6 +14,6 @@ B|2023|Leasing|337063000|211336000|2023-03-31
 B|2024|Commercial kitchen equipment|16135066000|1472954000|2024-03-31
 B|2024|Leasing|336871000|213580000|2024-03-31
 B|2025|Commercial kitchen equipment|15222750000|1430395000|2025-03-31
-B|2025|Leasing, Reportable segments [member]|338789000|186510000|2025-03-31
+B|2025|Leasing|338789000|186510000|2025-03-31
 B|2026|Commercial kitchen equipment|13697622000|1117768000|2026-03-31
 B|2026|Leasing|333635000|189326000|2026-03-31

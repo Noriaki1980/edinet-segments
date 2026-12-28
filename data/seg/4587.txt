@@ -1,9 +1,9 @@
-#|4587|ペプチドリーム株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 4 FYs
+#|4587|ペプチドリーム株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 4 FYs
 B|2022|Drug Discovery and Development Business|15406109000|9179911000|2022-12-31
 B|2022|Radiopharmaceuticals Business|11446321000|235908000|2022-12-31
 B|2023|Drug Discovery and Development Business|12702965000|6387902000|2023-12-31
 B|2023|Radiopharmaceuticals Business|16009228000|475145000|2023-12-31
-B|2024|Drug Discovery and Development Business, Reportable segment [member]|31313392000|20957312000|2024-12-31
+B|2024|Drug Discovery and Development Business|31313392000|20957312000|2024-12-31
 B|2024|Radiopharmaceuticals Business|15363130000|246528000|2024-12-31
 B|2025|Drug Discovery and Development Business|2793300000|-5357999000|2025-12-31
 B|2025|Radiopharmaceuticals Business|15727934000|434803000|2025-12-31

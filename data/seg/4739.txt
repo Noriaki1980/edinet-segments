@@ -1,41 +1,41 @@
-#|4739|伊藤忠テクノソリューションズ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2023-03-31 · 6 FYs
-B|2018|Distribution and enterprise, Reportable segment [member]|141222000000|44000000|2018-03-31
-B|2018|Information technology, Reportable segment [member]|151158000000|58000000|2018-03-31
-B|2018|Regional and Social Infrastructure, Reportable segment [member]|53883000000|3000000|2018-03-31
-B|2018|Finance, Reportable segment [member]|39189000000|16000000|2018-03-31
-B|2018|IT services, Reportable segment [member]|10824000000|11000000|2018-03-31
+#|4739|伊藤忠テクノソリューションズ株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 6 FYs
+B|2018|Distribution and enterprise|141222000000|44000000|2018-03-31
+B|2018|Information technology|151158000000|58000000|2018-03-31
+B|2018|Regional and Social Infrastructure|53883000000|3000000|2018-03-31
+B|2018|Finance|39189000000|16000000|2018-03-31
+B|2018|IT services|10824000000|11000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33346000000|48000000|2018-03-31
-B|2019|Information technology, Reportable segment [member]|168860000000|66000000|2019-03-31
+B|2019|Information technology|168860000000|66000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36903000000|87000000|2019-03-31
-B|2019|IT services, Reportable segment [member]|11340000000|9000000|2019-03-31
-B|2019|Distribution and enterprise, Reportable segment [member]|145002000000|47000000|2019-03-31
-B|2019|Regional and Social Infrastructure, Reportable segment [member]|49291000000|8000000|2019-03-31
-B|2019|Finance, Reportable segment [member]|40560000000|21000000|2019-03-31
-B|2020|Information technology, Reportable segment [member]|173480000000|67000000|2020-03-31
+B|2019|IT services|11340000000|9000000|2019-03-31
+B|2019|Distribution and enterprise|145002000000|47000000|2019-03-31
+B|2019|Regional and Social Infrastructure|49291000000|8000000|2019-03-31
+B|2019|Finance|40560000000|21000000|2019-03-31
+B|2020|Information technology|173480000000|67000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40456000000|126000000|2020-03-31
-B|2020|IT services, Reportable segment [member]|11010000000|5000000|2020-03-31
-B|2020|Enterprise, Reportable segment [member]|131087000000|34000000|2020-03-31
-B|2020|Distribution, Reportable segment [member]|46258000000|31000000|2020-03-31
-B|2020|Regional and Social Infrastructure, Reportable segment [member]|60683000000|24000000|2020-03-31
-B|2020|Finance, Reportable segment [member]|24041000000|18000000|2020-03-31
-B|2021|Information technology, Reportable segment [member]|178636000000|81000000|2021-03-31
+B|2020|IT services|11010000000|5000000|2020-03-31
+B|2020|Enterprise|131087000000|34000000|2020-03-31
+B|2020|Distribution|46258000000|31000000|2020-03-31
+B|2020|Regional and Social Infrastructure|60683000000|24000000|2020-03-31
+B|2020|Finance|24041000000|18000000|2020-03-31
+B|2021|Information technology|178636000000|81000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37968000000|350000000|2021-03-31
-B|2021|IT services, Reportable segment [member]|10043000000|5000000|2021-03-31
-B|2021|Enterprise, Reportable segment [member]|115125000000|20000000|2021-03-31
-B|2021|Distribution, Reportable segment [member]|51430000000|43000000|2021-03-31
-B|2021|Regional and Social Infrastructure, Reportable segment [member]|62100000000|26000000|2021-03-31
-B|2021|Finance, Reportable segment [member]|24574000000|2000000|2021-03-31
-B|2022|Information technology, Reportable segment [member]|188719000000|182000000|2022-03-31
+B|2021|IT services|10043000000|5000000|2021-03-31
+B|2021|Enterprise|115125000000|20000000|2021-03-31
+B|2021|Distribution|51430000000|43000000|2021-03-31
+B|2021|Regional and Social Infrastructure|62100000000|26000000|2021-03-31
+B|2021|Finance|24574000000|2000000|2021-03-31
+B|2022|Information technology|188719000000|182000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44264000000|163000000|2022-03-31
-B|2022|IT services, Reportable segment [member]|10790000000|53000000|2022-03-31
-B|2022|Enterprise, Reportable segment [member]|127340000000|22000000|2022-03-31
-B|2022|Distribution, Reportable segment [member]|52922000000|39000000|2022-03-31
-B|2022|Regional and Social Infrastructure, Reportable segment [member]|70081000000|35000000|2022-03-31
-B|2022|Finance, Reportable segment [member]|28240000000|3000000|2022-03-31
+B|2022|IT services|10790000000|53000000|2022-03-31
+B|2022|Enterprise|127340000000|22000000|2022-03-31
+B|2022|Distribution|52922000000|39000000|2022-03-31
+B|2022|Regional and Social Infrastructure|70081000000|35000000|2022-03-31
+B|2022|Finance|28240000000|3000000|2022-03-31
 B|2023|Information technology|173346000000|230000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|58928000000|305000000|2023-03-31
-B|2023|IT services, Reportable segment [member]|11738000000|133000000|2023-03-31
-B|2023|Enterprise, Reportable segment [member]|110140000000|13000000|2023-03-31
+B|2023|IT services|11738000000|133000000|2023-03-31
+B|2023|Enterprise|110140000000|13000000|2023-03-31
 B|2023|Distribution|63786000000|31000000|2023-03-31
 B|2023|Regional and Social Infrastructure|103233000000|39000000|2023-03-31
 B|2023|Finance|49762000000|5000000|2023-03-31

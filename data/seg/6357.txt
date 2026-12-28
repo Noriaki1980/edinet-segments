@@ -1,25 +1,25 @@
-#|6357|三精テクノロジーズ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Product manufacturing related, Reportable segments [member]|17131273000|2022570000|2018-03-31
-B|2018|Maintenance and repair related, Reportable segments [member]|10062618000|1368853000|2018-03-31
+#|6357|三精テクノロジーズ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Product manufacturing related|17131273000|2022570000|2018-03-31
+B|2018|Maintenance and repair related|10062618000|1368853000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|83178000|14899000|2018-03-31
-B|2019|Product manufacturing related, Reportable segments [member]|41162764000|4068225000|2019-03-31
-B|2019|Maintenance and repair related, Reportable segments [member]|11544823000|1604406000|2019-03-31
+B|2019|Product manufacturing related|41162764000|4068225000|2019-03-31
+B|2019|Maintenance and repair related|11544823000|1604406000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|87239000|15127000|2019-03-31
-B|2020|Amusement Rides, Reportable segment [member]|23464306000|125093000|2020-03-31
-B|2020|Stage Equipment, Reportable segment [member]|16386403000|3440350000|2020-03-31
-B|2020|Elevators, Reportable segment [member]|5143690000|808269000|2020-03-31
+B|2020|Amusement Rides|23464306000|125093000|2020-03-31
+B|2020|Stage Equipment|16386403000|3440350000|2020-03-31
+B|2020|Elevators|5143690000|808269000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|83168000|10497000|2020-03-31
-B|2021|Amusement Rides, Reportable segment [member]|18167902000|385546000|2021-03-31
-B|2021|Stage Equipment, Reportable segment [member]|12785619000|1470950000|2021-03-31
-B|2021|Elevators, Reportable segment [member]|5533714000|940913000|2021-03-31
+B|2021|Amusement Rides|18167902000|385546000|2021-03-31
+B|2021|Stage Equipment|12785619000|1470950000|2021-03-31
+B|2021|Elevators|5533714000|940913000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50436000|-24858000|2021-03-31
 B|2022|Amusement Rides|15069170000|-819712000|2022-03-31
 B|2022|Stage Equipment|13253645000|2093612000|2022-03-31
-B|2022|Elevators, Reportable segment [member]|6022686000|1204817000|2022-03-31
+B|2022|Elevators|6022686000|1204817000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|58847000|-20645000|2022-03-31
 B|2023|Amusement Rides|18892973000|-157567000|2023-03-31
 B|2023|Stage Equipment|14976242000|2446291000|2023-03-31
-B|2023|Elevators, Reportable segment [member]|6713892000|1291316000|2023-03-31
+B|2023|Elevators|6713892000|1291316000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|100608000|13104000|2023-03-31
 B|2024|Amusement Rides|30440216000|1098099000|2024-03-31
 B|2024|Stage Equipment|15238355000|2471862000|2024-03-31

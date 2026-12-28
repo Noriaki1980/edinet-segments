@@ -1,27 +1,27 @@
-#|3865|北越コーポレーション株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Paper pulp, Reportable segments[member]|242082000000|8808000000|2018-03-31
-B|2018|Packaging and paper processing, Reportable segments[member]|19428000000|1128000000|2018-03-31
+#|3865|北越コーポレーション株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Paper pulp|242082000000|8808000000|2018-03-31
+B|2018|Packaging and paper processing|19428000000|1128000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7589000000|815000000|2018-03-31
-B|2019|Paper pulp, Reportable segments[member]|248253000000|7956000000|2019-03-31
-B|2019|Packaging and paper processing, Reportable segments[member]|19192000000|841000000|2019-03-31
+B|2019|Paper pulp|248253000000|7956000000|2019-03-31
+B|2019|Packaging and paper processing|19192000000|841000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8361000000|709000000|2019-03-31
-B|2020|Paper pulp, Reportable segments[member]|237895000000|9321000000|2020-03-31
-B|2020|Packaging and paper processing, Reportable segments[member]|18227000000|418000000|2020-03-31
+B|2020|Paper pulp|237895000000|9321000000|2020-03-31
+B|2020|Packaging and paper processing|18227000000|418000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8494000000|890000000|2020-03-31
-B|2021|Paper pulp, Reportable segments[member]|198770000000|673000000|2021-03-31
-B|2021|Packaging and paper processing, Reportable segments[member]|15599000000|89000000|2021-03-31
-B|2021|Wood material, Reportable segment [member]|3419000000|317000000|2021-03-31
-B|2021|Engineering, Reportable segment [member]|911000000|228000000|2021-03-31
-B|2021|Logistics, Reportable segment [member]|829000000|-159000000|2021-03-31
+B|2021|Paper pulp|198770000000|673000000|2021-03-31
+B|2021|Packaging and paper processing|15599000000|89000000|2021-03-31
+B|2021|Wood material|3419000000|317000000|2021-03-31
+B|2021|Engineering|911000000|228000000|2021-03-31
+B|2021|Logistics|829000000|-159000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2922000000|-60000000|2021-03-31
-B|2022|Paper pulp, Reportable segments[member]|240002000000|19241000000|2022-03-31
-B|2022|Packaging and paper processing, Reportable segments[member]|13609000000|-71000000|2022-03-31
+B|2022|Paper pulp|240002000000|19241000000|2022-03-31
+B|2022|Packaging and paper processing|13609000000|-71000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8004000000|759000000|2022-03-31
-B|2023|Paper pulp, Reportable segments[member]|279109000000|16092000000|2023-03-31
-B|2023|Packaging and paper processing, Reportable segments[member]|13740000000|-3000000|2023-03-31
+B|2023|Paper pulp|279109000000|16092000000|2023-03-31
+B|2023|Packaging and paper processing|13740000000|-3000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8355000000|694000000|2023-03-31
-B|2024|Paper pulp, Reportable segments[member]|272972000000|13681000000|2024-03-31
-B|2024|Packaging and paper processing, Reportable segments[member]|15697000000|282000000|2024-03-31
+B|2024|Paper pulp|272972000000|13681000000|2024-03-31
+B|2024|Packaging and paper processing|15697000000|282000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8387000000|866000000|2024-03-31
 B|2025|Paper pulp|280243000000|18251000000|2025-03-31
 B|2025|Packaging and paper processing|16655000000|228000000|2025-03-31

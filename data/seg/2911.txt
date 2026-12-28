@@ -1,5 +1,5 @@
-#|2911|旭松食品株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2018-03-31 · 2 FYs
-B|2017|Grocery business, Reportable segments [member]|8627899000|1585109000|2017-03-31
+#|2911|旭松食品株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2018-03-31 · 2 FYs
+B|2017|Grocery business|8627899000|1585109000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33321000|26120000|2017-03-31
-B|2018|Grocery business, Reportable segments [member]|8271374000|1464824000|2018-03-31
+B|2018|Grocery business|8271374000|1464824000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17325000|4995000|2018-03-31

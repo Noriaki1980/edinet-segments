@@ -1,13 +1,13 @@
-#|4113|田岡化学工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Chemistry, Reportable segments[member]|21327342000|2029045000|2018-03-31
+#|4113|田岡化学工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Chemistry|21327342000|2029045000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|516455000|46713000|2018-03-31
-B|2019|Chemistry, Reportable segments[member]|23938527000|2515571000|2019-03-31
+B|2019|Chemistry|23938527000|2515571000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|519045000|34715000|2019-03-31
-B|2020|Chemistry, Reportable segments[member]|25122640000|2631851000|2020-03-31
+B|2020|Chemistry|25122640000|2631851000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|548961000|57774000|2020-03-31
-B|2021|Chemistry, Reportable segments[member]|31512346000|3961156000|2021-03-31
+B|2021|Chemistry|31512346000|3961156000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|545096000|54168000|2021-03-31
-B|2022|Chemistry, Reportable segments[member]|31774482000|2658535000|2022-03-31
+B|2022|Chemistry|31774482000|2658535000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|599534000|51379000|2022-03-31
 B|2023|Chemistry|29545642000|398526000|2023-03-31
 B|2023|Analytical Services|620879000|51502000|2023-03-31

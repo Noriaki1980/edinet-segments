@@ -1,4 +1,4 @@
-#|8142|株式会社トーホー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-01-31 · 9 FYs
+#|8142|株式会社トーホー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 9 FYs
 B|2018|Distributor business|139458000000|1841000000|2018-01-31
 B|2018|Cash and carry business|41547000000|336000000|2018-01-31
 B|2018|Food supermarket business|21268000000|-322000000|2018-01-31
@@ -7,22 +7,22 @@ B|2019|Distributor business|143066000000|1431000000|2019-01-31
 B|2019|Cash and carry business|40564000000|479000000|2019-01-31
 B|2019|Food supermarket business|20778000000|-371000000|2019-01-31
 B|2019|Food solution|13257000000|97000000|2019-01-31
-B|2020|Distributor business, Reportable segments [member]|156863000000|1240000000|2020-01-31
-B|2020|Cash and carry business, Reportable segments [member]|39975000000|391000000|2020-01-31
-B|2020|Food supermarket business, Reportable segments [member]|19700000000|-344000000|2020-01-31
-B|2020|Food solution, Reportable segments [member]|14727000000|146000000|2020-01-31
-B|2021|Distributor business, Reportable segments [member]|116273000000|-4185000000|2021-01-31
-B|2021|Cash and carry business, Reportable segments [member]|39019000000|768000000|2021-01-31
-B|2021|Food supermarket business, Reportable segments [member]|18832000000|-135000000|2021-01-31
-B|2021|Food solution, Reportable segments [member]|12092000000|410000000|2021-01-31
-B|2022|Distributor business, Reportable segments [member]|123475000000|-1011000000|2022-01-31
-B|2022|Cash and carry business, Reportable segments [member]|35870000000|551000000|2022-01-31
-B|2022|Food supermarket business, Reportable segments [member]|17568000000|-384000000|2022-01-31
-B|2022|Food solution, Reportable segments [member]|11653000000|397000000|2022-01-31
-B|2023|Distributor business, Reportable segments [member]|148283000000|2809000000|2023-01-31
-B|2023|Cash and carry business, Reportable segments [member]|38644000000|953000000|2023-01-31
-B|2023|Food supermarket business, Reportable segments [member]|16145000000|-728000000|2023-01-31
-B|2023|Food solution, Reportable segments [member]|12499000000|615000000|2023-01-31
+B|2020|Distributor business|156863000000|1240000000|2020-01-31
+B|2020|Cash and carry business|39975000000|391000000|2020-01-31
+B|2020|Food supermarket business|19700000000|-344000000|2020-01-31
+B|2020|Food solution|14727000000|146000000|2020-01-31
+B|2021|Distributor business|116273000000|-4185000000|2021-01-31
+B|2021|Cash and carry business|39019000000|768000000|2021-01-31
+B|2021|Food supermarket business|18832000000|-135000000|2021-01-31
+B|2021|Food solution|12092000000|410000000|2021-01-31
+B|2022|Distributor business|123475000000|-1011000000|2022-01-31
+B|2022|Cash and carry business|35870000000|551000000|2022-01-31
+B|2022|Food supermarket business|17568000000|-384000000|2022-01-31
+B|2022|Food solution|11653000000|397000000|2022-01-31
+B|2023|Distributor business|148283000000|2809000000|2023-01-31
+B|2023|Cash and carry business|38644000000|953000000|2023-01-31
+B|2023|Food supermarket business|16145000000|-728000000|2023-01-31
+B|2023|Food solution|12499000000|615000000|2023-01-31
 B|2024|Distributor business|172864000000|5864000000|2024-01-31
 B|2024|Cash and carry business|43524000000|1828000000|2024-01-31
 B|2024|Food supermarket business|15145000000|-688000000|2024-01-31
@@ -31,6 +31,6 @@ B|2025|Distributor business|184037000000|6224000000|2025-01-31
 B|2025|Cash and carry business|44860000000|1707000000|2025-01-31
 B|2025|Food supermarket business|4651000000|-835000000|2025-01-31
 B|2025|Food solution|12917000000|399000000|2025-01-31
-B|2026|Distributor business, Reportable segments [member]|200910000000|5810000000|2026-01-31
+B|2026|Distributor business|200910000000|5810000000|2026-01-31
 B|2026|Cash and carry business|45644000000|1543000000|2026-01-31
 B|2026|Food solution|13193000000|500000000|2026-01-31

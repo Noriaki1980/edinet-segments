@@ -1,27 +1,27 @@
-#|5706|三井金属株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Engineered Materials Sector, Reportable Segments [member]|160293000000|30611000000|2018-03-31
-B|2018|Metals sector, Reportable segments [member]|158165000000|5530000000|2018-03-31
-B|2018|Automotive parts and components, Reportable segments [member]|102039000000|5513000000|2018-03-31
-B|2018|Affiliates coordination strategic sector, Reportable segments [member]|90880000000|6833000000|2018-03-31
+#|5706|三井金属株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Engineered Materials Sector|160293000000|30611000000|2018-03-31
+B|2018|Metals sector|158165000000|5530000000|2018-03-31
+B|2018|Automotive parts and components|102039000000|5513000000|2018-03-31
+B|2018|Affiliates coordination strategic sector|90880000000|6833000000|2018-03-31
 B|2018|Adjustments|7834000000|-37250000000|2018-03-31
-B|2019|Engineered Materials Sector, Reportable Segments [member]|158950000000|16608000000|2019-03-31
-B|2019|Metals sector, Reportable segments [member]|142796000000|-6039000000|2019-03-31
-B|2019|Automotive parts and components, Reportable segments [member]|104026000000|4689000000|2019-03-31
-B|2019|Affiliates coordination strategic sector, Reportable segments [member]|89825000000|4881000000|2019-03-31
+B|2019|Engineered Materials Sector|158950000000|16608000000|2019-03-31
+B|2019|Metals sector|142796000000|-6039000000|2019-03-31
+B|2019|Automotive parts and components|104026000000|4689000000|2019-03-31
+B|2019|Affiliates coordination strategic sector|89825000000|4881000000|2019-03-31
 B|2019|Adjustments|2102000000|-2385000000|2019-03-31
-B|2020|Engineered Materials Sector, Reportable Segments [member]|160673000000|13394000000|2020-03-31
-B|2020|Metals sector, Reportable segments [member]|139850000000|-1472000000|2020-03-31
-B|2020|Automotive parts and components, Reportable segments [member]|90581000000|469000000|2020-03-31
-B|2020|Affiliates coordination strategic sector, Reportable segments [member]|82405000000|1445000000|2020-03-31
+B|2020|Engineered Materials Sector|160673000000|13394000000|2020-03-31
+B|2020|Metals sector|139850000000|-1472000000|2020-03-31
+B|2020|Automotive parts and components|90581000000|469000000|2020-03-31
+B|2020|Affiliates coordination strategic sector|82405000000|1445000000|2020-03-31
 B|2020|Adjustments|-400000000|-4519000000|2020-03-31
-B|2021|Engineered Materials Sector, Reportable Segments [member]|197730000000|26522000000|2021-03-31
-B|2021|Metals sector, Reportable segments [member]|161724000000|22824000000|2021-03-31
-B|2021|Automotive parts and components, Reportable segments [member]|81079000000|1912000000|2021-03-31
-B|2021|Affiliates coordination strategic sector, Reportable segments [member]|86792000000|2564000000|2021-03-31
+B|2021|Engineered Materials Sector|197730000000|26522000000|2021-03-31
+B|2021|Metals sector|161724000000|22824000000|2021-03-31
+B|2021|Automotive parts and components|81079000000|1912000000|2021-03-31
+B|2021|Affiliates coordination strategic sector|86792000000|2564000000|2021-03-31
 B|2021|Adjustments|-4390000000|-2559000000|2021-03-31
 B|2022|Engineered Materials Sector|239981000000|27653000000|2022-03-31
-B|2022|Metals sector, Reportable segments [member]|188667000000|35414000000|2022-03-31
-B|2022|Automotive parts and components, Reportable segments [member]|78830000000|521000000|2022-03-31
+B|2022|Metals sector|188667000000|35414000000|2022-03-31
+B|2022|Automotive parts and components|78830000000|521000000|2022-03-31
 B|2022|Affiliates coordination strategic sector|108209000000|3143000000|2022-03-31
 B|2022|Adjustments|17658000000|-742000000|2022-03-31
 B|2023|Engineered Materials Sector|105985000000|10706000000|2023-03-31
@@ -31,12 +31,12 @@ B|2023|Other Business sector|101884000000|736000000|2023-03-31
 B|2023|Adjustments|26087000000|-3838000000|2023-03-31
 B|2024|Engineered Materials Sector|118568000000|16419000000|2024-03-31
 B|2024|Metals sector|211026000000|16071000000|2024-03-31
-B|2024|Mobility, Reportable segment [member]|216837000000|11282000000|2024-03-31
+B|2024|Mobility|216837000000|11282000000|2024-03-31
 B|2024|Other Business sector|84671000000|3173000000|2024-03-31
 B|2024|Adjustments|15593000000|-2432000000|2024-03-31
 B|2025|Engineered Materials Sector|146347000000|25210000000|2025-03-31
 B|2025|Metals sector|247416000000|44455000000|2025-03-31
-B|2025|Mobility, Reportable segment [member]|203633000000|14698000000|2025-03-31
+B|2025|Mobility|203633000000|14698000000|2025-03-31
 B|2025|Other Business sector|94061000000|2879000000|2025-03-31
 B|2025|Adjustments|20885000000|-10834000000|2025-03-31
 B|2026|Engineered Materials Sector|319553000000|66542000000|2026-03-31

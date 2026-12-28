@@ -1,27 +1,27 @@
 #|9681|株式会社東京ドーム|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-01-31 · 4 FYs
-B|2017|Tokyo dome city, Reporting segments [member]|65718000000|16207000000|2017-01-31
-B|2017|Logistics, Reporting segments [member]|7135000000|-65000000|2017-01-31
-B|2017|Real estate, Reporting segments [member]|1571000000|579000000|2017-01-31
-B|2017|Atami, Reporting segments [member]|3397000000|-119000000|2017-01-31
-B|2017|Sapporo, Reporting segments [member]|2800000000|17000000|2017-01-31
-B|2017|Velodrome, Reporting segments [member]|2112000000|66000000|2017-01-31
+B|2017|Tokyo dome city, Reporting segments|65718000000|16207000000|2017-01-31
+B|2017|Logistics, Reporting segments|7135000000|-65000000|2017-01-31
+B|2017|Real estate, Reporting segments|1571000000|579000000|2017-01-31
+B|2017|Atami, Reporting segments|3397000000|-119000000|2017-01-31
+B|2017|Sapporo, Reporting segments|2800000000|17000000|2017-01-31
+B|2017|Velodrome, Reporting segments|2112000000|66000000|2017-01-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5027000000|122000000|2017-01-31
-B|2018|Tokyo dome city, Reporting segments [member]|64667000000|15748000000|2018-01-31
-B|2018|Logistics, Reporting segments [member]|7796000000|32000000|2018-01-31
-B|2018|Real estate, Reporting segments [member]|1570000000|555000000|2018-01-31
-B|2018|Atami, Reporting segments [member]|2240000000|-544000000|2018-01-31
-B|2018|Sapporo, Reporting segments [member]|581000000|-58000000|2018-01-31
-B|2018|Velodrome, Reporting segments [member]|1686000000|-166000000|2018-01-31
+B|2018|Tokyo dome city, Reporting segments|64667000000|15748000000|2018-01-31
+B|2018|Logistics, Reporting segments|7796000000|32000000|2018-01-31
+B|2018|Real estate, Reporting segments|1570000000|555000000|2018-01-31
+B|2018|Atami, Reporting segments|2240000000|-544000000|2018-01-31
+B|2018|Sapporo, Reporting segments|581000000|-58000000|2018-01-31
+B|2018|Velodrome, Reporting segments|1686000000|-166000000|2018-01-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5144000000|190000000|2018-01-31
-B|2019|Tokyo dome city, Reporting segments [member]|67474000000|15632000000|2019-01-31
-B|2019|Logistics, Reporting segments [member]|8073000000|19000000|2019-01-31
-B|2019|Real estate, Reporting segments [member]|1579000000|504000000|2019-01-31
-B|2019|Atami, Reporting segments [member]|2369000000|-570000000|2019-01-31
-B|2019|Velodrome, Reporting segments [member]|2077000000|106000000|2019-01-31
+B|2019|Tokyo dome city, Reporting segments|67474000000|15632000000|2019-01-31
+B|2019|Logistics, Reporting segments|8073000000|19000000|2019-01-31
+B|2019|Real estate, Reporting segments|1579000000|504000000|2019-01-31
+B|2019|Atami, Reporting segments|2369000000|-570000000|2019-01-31
+B|2019|Velodrome, Reporting segments|2077000000|106000000|2019-01-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5474000000|35000000|2019-01-31
-B|2020|Tokyo dome city, Reporting segments [member]|69129000000|16052000000|2020-01-31
-B|2020|Logistics, Reporting segments [member]|8632000000|87000000|2020-01-31
-B|2020|Real estate, Reporting segments [member]|1613000000|602000000|2020-01-31
-B|2020|Atami, Reporting segments [member]|4142000000|-886000000|2020-01-31
-B|2020|Velodrome, Reporting segments [member]|2109000000|216000000|2020-01-31
+B|2020|Tokyo dome city, Reporting segments|69129000000|16052000000|2020-01-31
+B|2020|Logistics, Reporting segments|8632000000|87000000|2020-01-31
+B|2020|Real estate, Reporting segments|1613000000|602000000|2020-01-31
+B|2020|Atami, Reporting segments|4142000000|-886000000|2020-01-31
+B|2020|Velodrome, Reporting segments|2109000000|216000000|2020-01-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5930000000|-32000000|2020-01-31

@@ -1,36 +1,36 @@
-#|8630|ＳＯＭＰＯホールディングス株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Domestic P And C insurance business, Reportable segments [member]|2218407000000|2218407000000|2018-03-31
-B|2018|Domestic life insurance business, Reportable segments [member]|341998000000|341998000000|2018-03-31
-B|2018|Nursing care and healthcare business, Reportable segments [member]|125047000000|127883000000|2018-03-31
-B|2018|Overseas insurance business, Reportable segments [member]|641347000000|641347000000|2018-03-31
+#|8630|ＳＯＭＰＯホールディングス株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Domestic P And C insurance business|2218407000000|2218407000000|2018-03-31
+B|2018|Domestic life insurance business|341998000000|341998000000|2018-03-31
+B|2018|Nursing care and healthcare business|125047000000|127883000000|2018-03-31
+B|2018|Overseas insurance business|641347000000|641347000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9304000000|20232000000|2018-03-31
 B|2018|Adjustments|433946000000|420183000000|2018-03-31
-B|2019|Domestic P And C insurance business, Reportable segments [member]|2198702000000|2198702000000|2019-03-31
-B|2019|Overseas insurance business, Reportable segments [member]|523972000000|523972000000|2019-03-31
-B|2019|Domestic life insurance business, Reportable segments [member]|345086000000|345086000000|2019-03-31
-B|2019|Nursing care and healthcare business, Reportable segments [member]|127405000000|127515000000|2019-03-31
+B|2019|Domestic P And C insurance business|2198702000000|2198702000000|2019-03-31
+B|2019|Overseas insurance business|523972000000|523972000000|2019-03-31
+B|2019|Domestic life insurance business|345086000000|345086000000|2019-03-31
+B|2019|Nursing care and healthcare business|127405000000|127515000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13250000000|29236000000|2019-03-31
 B|2019|Adjustments|434622000000|418526000000|2019-03-31
-B|2020|Domestic P And C insurance business, Reportable segments [member]|2235825000000|2235825000000|2020-03-31
-B|2020|Overseas insurance business, Reportable segments [member]|597397000000|597397000000|2020-03-31
-B|2020|Domestic life insurance business, Reportable segments [member]|348324000000|348324000000|2020-03-31
-B|2020|Nursing care and healthcare business, Reportable segments [member]|134289000000|134473000000|2020-03-31
+B|2020|Domestic P And C insurance business|2235825000000|2235825000000|2020-03-31
+B|2020|Overseas insurance business|597397000000|597397000000|2020-03-31
+B|2020|Domestic life insurance business|348324000000|348324000000|2020-03-31
+B|2020|Nursing care and healthcare business|134289000000|134473000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13179000000|25674000000|2020-03-31
 B|2020|Adjustments|431350000000|418671000000|2020-03-31
-B|2021|Domestic P And C insurance business, Reportable segments [member]|2196574000000|2196574000000|2021-03-31
-B|2021|Overseas insurance business, Reportable segments [member]|732860000000|732860000000|2021-03-31
-B|2021|Domestic life insurance business, Reportable segments [member]|340291000000|340291000000|2021-03-31
-B|2021|Nursing care and healthcare business, Reportable segments [member]|138425000000|138618000000|2021-03-31
+B|2021|Domestic P And C insurance business|2196574000000|2196574000000|2021-03-31
+B|2021|Overseas insurance business|732860000000|732860000000|2021-03-31
+B|2021|Domestic life insurance business|340291000000|340291000000|2021-03-31
+B|2021|Nursing care and healthcare business|138425000000|138618000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12195000000|25953000000|2021-03-31
 B|2021|Adjustments|425977000000|412026000000|2021-03-31
 B|2022|Domestic P And C insurance business|2217148000000|2217148000000|2022-03-31
 B|2022|Overseas insurance business|1005247000000|1005247000000|2022-03-31
 B|2022|Domestic life insurance business|318501000000|318501000000|2022-03-31
-B|2022|Nursing care and senior business, Reportable segments [member]|136661000000|136663000000|2022-03-31
+B|2022|Nursing care and senior business|136661000000|136663000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|89999000000|106558000000|2022-03-31
 B|2022|Adjustments|399938000000|383377000000|2022-03-31
 B|2023|Domestic P And C insurance business|2290596000000|2290596000000|2023-03-31
-B|2023|Overseas insurance business, Reportable segments [member]|1386039000000|1386039000000|2023-03-31
+B|2023|Overseas insurance business|1386039000000|1386039000000|2023-03-31
 B|2023|Domestic life insurance business|310834000000|310834000000|2023-03-31
 B|2023|Nursing care and senior business|151646000000|151683000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36801000000|55176000000|2023-03-31
@@ -49,7 +49,7 @@ B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2025|Adjustments|140000000|-605000000|2025-03-31
 B|2026|Domestic P And C insurance business|2685496000000|268112000000|2026-03-31
 B|2026|Overseas insurance business|2428717000000|294489000000|2026-03-31
-B|2026|Domestic life insurance business, Reportable segment [member]|258707000000|68605000000|2026-03-31
+B|2026|Domestic life insurance business|258707000000|68605000000|2026-03-31
 B|2026|Nursing care business|186207000000|7951000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|41989000000|1319000000|2026-03-31
 B|2026|Adjustments|378000000|-391000000|2026-03-31

@@ -1,21 +1,21 @@
-#|3515|株式会社フジコー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-03-31 · 5 FYs
-B|2017|Ecology and energy materials, Reportable segments [member]|1801811000|116898000|2017-03-31
-B|2017|Industrial materials, Reportable segments [member]|3313060000|526156000|2017-03-31
-B|2017|Interior and exterior materials and car interior materials, Reportable segments [member]|3308555000|281714000|2017-03-31
+#|3515|株式会社フジコー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Ecology and energy materials|1801811000|116898000|2017-03-31
+B|2017|Industrial materials|3313060000|526156000|2017-03-31
+B|2017|Interior and exterior materials and car interior materials|3308555000|281714000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|502919000|-4177000|2017-03-31
-B|2018|Ecology and energy materials, Reportable segments [member]|2041784000|121357000|2018-03-31
-B|2018|Industrial materials, Reportable segments [member]|3392681000|732129000|2018-03-31
-B|2018|Interior and exterior materials and car interior materials, Reportable segments [member]|3140527000|256212000|2018-03-31
+B|2018|Ecology and energy materials|2041784000|121357000|2018-03-31
+B|2018|Industrial materials|3392681000|732129000|2018-03-31
+B|2018|Interior and exterior materials and car interior materials|3140527000|256212000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|522594000|6432000|2018-03-31
-B|2019|Ecology and energy materials, Reportable segments [member]|2012815000|76502000|2019-03-31
-B|2019|Industrial materials, Reportable segments [member]|3280665000|520602000|2019-03-31
-B|2019|Interior and exterior materials and car interior materials, Reportable segments [member]|3067815000|184607000|2019-03-31
+B|2019|Ecology and energy materials|2012815000|76502000|2019-03-31
+B|2019|Industrial materials|3280665000|520602000|2019-03-31
+B|2019|Interior and exterior materials and car interior materials|3067815000|184607000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|479471000|-12186000|2019-03-31
-B|2020|Ecology and energy materials, Reportable segments [member]|1847625000|65017000|2020-03-31
-B|2020|Industrial materials, Reportable segments [member]|3257802000|455059000|2020-03-31
-B|2020|Interior and exterior materials and car interior materials, Reportable segments [member]|2927708000|114910000|2020-03-31
+B|2020|Ecology and energy materials|1847625000|65017000|2020-03-31
+B|2020|Industrial materials|3257802000|455059000|2020-03-31
+B|2020|Interior and exterior materials and car interior materials|2927708000|114910000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|486395000|11857000|2020-03-31
-B|2021|Ecology and energy materials, Reportable segments [member]|1845963000|154728000|2021-03-31
-B|2021|Industrial materials, Reportable segments [member]|3046036000|502302000|2021-03-31
-B|2021|Interior and exterior materials and car interior materials, Reportable segments [member]|1897386000|-2644000|2021-03-31
+B|2021|Ecology and energy materials|1845963000|154728000|2021-03-31
+B|2021|Industrial materials|3046036000|502302000|2021-03-31
+B|2021|Interior and exterior materials and car interior materials|1897386000|-2644000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|329497000|-22844000|2021-03-31

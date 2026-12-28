@@ -1,23 +1,23 @@
-#|7458|株式会社第一興商|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Commercial karaoke, Reportable segments [member]|64430000000|14333000000|2018-03-31
-B|2018|Karaoke cabin and restaurant, Reportable segments [member]|61009000000|7956000000|2018-03-31
-B|2018|Music software, Reportable segments [member]|7799000000|-33000000|2018-03-31
+#|7458|株式会社第一興商|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Commercial karaoke|64430000000|14333000000|2018-03-31
+B|2018|Karaoke cabin and restaurant|61009000000|7956000000|2018-03-31
+B|2018|Music software|7799000000|-33000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8130000000|1659000000|2018-03-31
-B|2019|Commercial karaoke, Reportable segments [member]|63444000000|12926000000|2019-03-31
-B|2019|Karaoke cabin and restaurant, Reportable segments [member]|63799000000|8001000000|2019-03-31
-B|2019|Music software, Reportable segments [member]|7788000000|-84000000|2019-03-31
+B|2019|Commercial karaoke|63444000000|12926000000|2019-03-31
+B|2019|Karaoke cabin and restaurant|63799000000|8001000000|2019-03-31
+B|2019|Music software|7788000000|-84000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8801000000|1581000000|2019-03-31
-B|2020|Commercial karaoke, Reportable segments [member]|65366000000|13742000000|2020-03-31
-B|2020|Karaoke cabin and restaurant, Reportable segments [member]|63710000000|6255000000|2020-03-31
-B|2020|Music software, Reportable segments [member]|7651000000|174000000|2020-03-31
+B|2020|Commercial karaoke|65366000000|13742000000|2020-03-31
+B|2020|Karaoke cabin and restaurant|63710000000|6255000000|2020-03-31
+B|2020|Music software|7651000000|174000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9568000000|1547000000|2020-03-31
-B|2021|Commercial karaoke, Reportable segments [member]|51695000000|10935000000|2021-03-31
-B|2021|Karaoke cabin and restaurant, Reportable segments [member]|25722000000|-12088000000|2021-03-31
-B|2021|Music software, Reportable segments [member]|6548000000|254000000|2021-03-31
+B|2021|Commercial karaoke|51695000000|10935000000|2021-03-31
+B|2021|Karaoke cabin and restaurant|25722000000|-12088000000|2021-03-31
+B|2021|Music software|6548000000|254000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9350000000|553000000|2021-03-31
-B|2022|Commercial karaoke, Reportable segments [member]|53188000000|12186000000|2022-03-31
-B|2022|Karaoke cabin and restaurant, Reportable segments [member]|24402000000|-11299000000|2022-03-31
-B|2022|Music software, Reportable segments [member]|6029000000|79000000|2022-03-31
+B|2022|Commercial karaoke|53188000000|12186000000|2022-03-31
+B|2022|Karaoke cabin and restaurant|24402000000|-11299000000|2022-03-31
+B|2022|Music software|6029000000|79000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11166000000|1006000000|2022-03-31
 B|2023|Commercial karaoke|57731000000|13593000000|2023-03-31
 B|2023|Karaoke cabin and restaurant|51584000000|-59000000|2023-03-31
@@ -32,6 +32,6 @@ B|2025|Karaoke cabin and restaurant|66550000000|6345000000|2025-03-31
 B|2025|Music software|5552000000|325000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18627000000|2372000000|2025-03-31
 B|2026|Commercial karaoke|65278000000|11922000000|2026-03-31
-B|2026|Karaoke cabin and restaurant, Reportable segments [member]|71003000000|6633000000|2026-03-31
+B|2026|Karaoke cabin and restaurant|71003000000|6633000000|2026-03-31
 B|2026|Music software|5459000000|140000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21208000000|2812000000|2026-03-31

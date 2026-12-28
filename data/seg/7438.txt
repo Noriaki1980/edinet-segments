@@ -1,4 +1,4 @@
-#|7438|コンドーテック株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|7438|コンドーテック株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Industrial materials|30262552000|2030094000|2018-03-31
 B|2018|Structural steel materials|14410532000|1338030000|2018-03-31
 B|2018|Electrical equipment|8138621000|183791000|2018-03-31

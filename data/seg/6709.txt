@@ -1,9 +1,9 @@
 #|6709|明星電気株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
-B|2017|Weather and Disaster Business, Reportable segments [member]|4667452000|-420278000|2017-03-31
-B|2017|Space and Defense Business, Reportable segments [member]|2791282000|167520000|2017-03-31
-B|2018|Weather and Disaster Business, Reportable segments [member]|4217504000|41406000|2018-03-31
-B|2018|Space and Defense Business, Reportable segments [member]|2309575000|37094000|2018-03-31
-B|2019|Weather and Disaster Business, Reportable segments [member]|4846310000|228711000|2019-03-31
-B|2019|Space and Defense Business, Reportable segments [member]|1806859000|107654000|2019-03-31
-B|2020|Weather and Disaster Business, Reportable segments [member]|6050517000|542191000|2020-03-31
-B|2020|Space and Defense Business, Reportable segments [member]|2054803000|96328000|2020-03-31
+B|2017|Weather and Disaster Business|4667452000|-420278000|2017-03-31
+B|2017|Space and Defense Business|2791282000|167520000|2017-03-31
+B|2018|Weather and Disaster Business|4217504000|41406000|2018-03-31
+B|2018|Space and Defense Business|2309575000|37094000|2018-03-31
+B|2019|Weather and Disaster Business|4846310000|228711000|2019-03-31
+B|2019|Space and Defense Business|1806859000|107654000|2019-03-31
+B|2020|Weather and Disaster Business|6050517000|542191000|2020-03-31
+B|2020|Space and Defense Business|2054803000|96328000|2020-03-31

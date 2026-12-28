@@ -1,15 +1,15 @@
-#|9402|中部日本放送株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Broadcasting related, Reportable segments [member]|30750000000|1644000000|2018-03-31
-B|2018|Real estate related, Reportable segments [member]|1725000000|1068000000|2018-03-31
+#|9402|中部日本放送株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Broadcasting related|30750000000|1644000000|2018-03-31
+B|2018|Real estate related|1725000000|1068000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1460000000|89000000|2018-03-31
-B|2019|Broadcasting related, Reportable segments [member]|30709000000|1229000000|2019-03-31
-B|2019|Real estate related, Reportable segments [member]|1747000000|1076000000|2019-03-31
+B|2019|Broadcasting related|30709000000|1229000000|2019-03-31
+B|2019|Real estate related|1747000000|1076000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1590000000|112000000|2019-03-31
-B|2020|Broadcasting related, Reportable segments [member]|29750000000|429000000|2020-03-31
-B|2020|Real estate related, Reportable segments [member]|1758000000|1053000000|2020-03-31
+B|2020|Broadcasting related|29750000000|429000000|2020-03-31
+B|2020|Real estate related|1758000000|1053000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1586000000|99000000|2020-03-31
-B|2021|Broadcasting related, Reportable segments [member]|25248000000|-544000000|2021-03-31
-B|2021|Real estate related, Reportable segments [member]|1734000000|1059000000|2021-03-31
+B|2021|Broadcasting related|25248000000|-544000000|2021-03-31
+B|2021|Real estate related|1734000000|1059000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1174000000|-82000000|2021-03-31
 B|2022|Media contents related|30053000000|888000000|2022-03-31
 B|2022|Real estate related|1714000000|871000000|2022-03-31
@@ -23,6 +23,6 @@ B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2025|Media contents related|30490000000|359000000|2025-03-31
 B|2025|Real estate related|1862000000|1079000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|943000000|107000000|2025-03-31
-B|2026|Media contents related, Reportable segment [member]|32062000000|758000000|2026-03-31
+B|2026|Media contents related|32062000000|758000000|2026-03-31
 B|2026|Real estate related|1905000000|1147000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|975000000|135000000|2026-03-31

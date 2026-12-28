@@ -1,34 +1,34 @@
-#|7590|株式会社タカショー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-01-20 · 9 FYs
-B|2018|Japan, Reportable segments[member]|15411602000|646368000|2018-01-20
-B|2018|Europe, Reportable segments[member]|1079191000|-104818000|2018-01-20
-B|2018|China, Reportable segments[member]|604431000|255264000|2018-01-20
-B|2018|Korea, Reportable segments [member]|74383000|-50213000|2018-01-20
+#|7590|株式会社タカショー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-20 · 9 FYs
+B|2018|Japan|15411602000|646368000|2018-01-20
+B|2018|Europe|1079191000|-104818000|2018-01-20
+B|2018|China|604431000|255264000|2018-01-20
+B|2018|Korea|74383000|-50213000|2018-01-20
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|319913000|3583000|2018-01-20
-B|2019|Japan, Reportable segments[member]|15410530000|508868000|2019-01-20
-B|2019|Europe, Reportable segments[member]|864444000|-244355000|2019-01-20
-B|2019|China, Reportable segments[member]|866330000|192424000|2019-01-20
-B|2019|Korea, Reportable segments [member]|98270000|-33689000|2019-01-20
-B|2019|America, Reportable segment [member]|348999000|1209000|2019-01-20
+B|2019|Japan|15410530000|508868000|2019-01-20
+B|2019|Europe|864444000|-244355000|2019-01-20
+B|2019|China|866330000|192424000|2019-01-20
+B|2019|Korea|98270000|-33689000|2019-01-20
+B|2019|America|348999000|1209000|2019-01-20
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|170696000|7381000|2019-01-20
-B|2020|Japan, Reportable segments[member]|15495406000|569088000|2020-01-20
-B|2020|Europe, Reportable segments[member]|438560000|-329349000|2020-01-20
-B|2020|China, Reportable segments[member]|894360000|188414000|2020-01-20
-B|2020|Korea, Reportable segments [member]|120861000|-22340000|2020-01-20
-B|2020|America, Reportable segment [member]|268923000|-14266000|2020-01-20
+B|2020|Japan|15495406000|569088000|2020-01-20
+B|2020|Europe|438560000|-329349000|2020-01-20
+B|2020|China|894360000|188414000|2020-01-20
+B|2020|Korea|120861000|-22340000|2020-01-20
+B|2020|America|268923000|-14266000|2020-01-20
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|139832000|-11562000|2020-01-20
-B|2021|Japan, Reportable segments[member]|15857181000|809893000|2021-01-20
-B|2021|Europe, Reportable segments[member]|753973000|-99428000|2021-01-20
-B|2021|China, Reportable segments[member]|1058368000|314494000|2021-01-20
-B|2021|Korea, Reportable segments [member]|154513000|-9078000|2021-01-20
-B|2021|America, Reportable segment [member]|402819000|23382000|2021-01-20
+B|2021|Japan|15857181000|809893000|2021-01-20
+B|2021|Europe|753973000|-99428000|2021-01-20
+B|2021|China|1058368000|314494000|2021-01-20
+B|2021|Korea|154513000|-9078000|2021-01-20
+B|2021|America|402819000|23382000|2021-01-20
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|259478000|17478000|2021-01-20
-B|2022|Japan, Reportable segments[member]|17026616000|1092154000|2022-01-20
-B|2022|Europe, Reportable segments[member]|981339000|-66470000|2022-01-20
-B|2022|China, Reportable segments[member]|1349928000|512085000|2022-01-20
-B|2022|America, Reportable segment [member]|937417000|32036000|2022-01-20
+B|2022|Japan|17026616000|1092154000|2022-01-20
+B|2022|Europe|981339000|-66470000|2022-01-20
+B|2022|China|1349928000|512085000|2022-01-20
+B|2022|America|937417000|32036000|2022-01-20
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|285026000|-2753000|2022-01-20
-B|2022|Korea, Reportable segments [member]|200849000|4204000|2022-01-20
-B|2023|Japan, Reportable segments[member]|17750933000|885733000|2023-01-20
+B|2022|Korea|200849000|4204000|2022-01-20
+B|2023|Japan|17750933000|885733000|2023-01-20
 B|2023|Europe|499338000|-283045000|2023-01-20
 B|2023|China|1142459000|221923000|2023-01-20
 B|2023|Korea|181113000|-23121000|2023-01-20
@@ -37,18 +37,18 @@ B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2024|Japan|17259842000|502319000|2024-01-20
 B|2024|Europe|432093000|-476501000|2024-01-20
 B|2024|China|872867000|56125000|2024-01-20
-B|2024|Korea, Reportable segments [member]|214834000|-23792000|2024-01-20
+B|2024|Korea|214834000|-23792000|2024-01-20
 B|2024|America|387645000|-231013000|2024-01-20
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|244082000|-47146000|2024-01-20
 B|2025|Japan|17285079000|549008000|2025-01-20
 B|2025|Europe|666780000|-322976000|2025-01-20
-B|2025|China, Reportable segments[member]|943324000|-137715000|2025-01-20
-B|2025|Korea, Reportable segments [member]|198128000|-57287000|2025-01-20
+B|2025|China|943324000|-137715000|2025-01-20
+B|2025|Korea|198128000|-57287000|2025-01-20
 B|2025|America|537803000|-253409000|2025-01-20
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|258901000|-44429000|2025-01-20
 B|2026|Japan|17661131000|900353000|2026-01-20
 B|2026|Europe|595025000|-384961000|2026-01-20
-B|2026|China, Reportable segments[member]|1028976000|51189000|2026-01-20
+B|2026|China|1028976000|51189000|2026-01-20
 B|2026|America|477332000|-365928000|2026-01-20
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|321874000|-37252000|2026-01-20
-B|2026|Korea, Reportable segments [member]|162059000|-62595000|2026-01-20
+B|2026|Korea|162059000|-62595000|2026-01-20

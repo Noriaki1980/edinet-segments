@@ -1,4 +1,4 @@
-#|7823|株式会社アートネイチャー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|7823|株式会社アートネイチャー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Men's business|21573000000|14544000000|2018-03-31
 B|2018|Lady's business|11515000000|8032000000|2018-03-31
 B|2018|Ladies' ready-made wig business|3102000000|2367000000|2018-03-31
@@ -11,24 +11,24 @@ B|2020|Men's business|22369000000|14619000000|2020-03-31
 B|2020|Lady's business|11737000000|7959000000|2020-03-31
 B|2020|Ladies' ready-made wig business|3982000000|3535000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1394000000|1118000000|2020-03-31
-B|2021|Men's business, Reportable segments [member]|21322000000|13590000000|2021-03-31
-B|2021|Lady's business, Reportable segment [member]|9344000000|6038000000|2021-03-31
-B|2021|Ladies' ready-made wig business, Reportable segment [member]|3715000000|3227000000|2021-03-31
+B|2021|Men's business|21322000000|13590000000|2021-03-31
+B|2021|Lady's business|9344000000|6038000000|2021-03-31
+B|2021|Ladies' ready-made wig business|3715000000|3227000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1485000000|1128000000|2021-03-31
-B|2022|Men's business, Reportable segments [member]|22660000000|14775000000|2022-03-31
-B|2022|Lady's business, Reportable segment [member]|11786000000|8106000000|2022-03-31
-B|2022|Ladies' ready-made wig business, Reportable segment [member]|4441000000|3645000000|2022-03-31
+B|2022|Men's business|22660000000|14775000000|2022-03-31
+B|2022|Lady's business|11786000000|8106000000|2022-03-31
+B|2022|Ladies' ready-made wig business|4441000000|3645000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1548000000|1331000000|2022-03-31
-B|2023|Men's business, Reportable segments [member]|23237000000|14888000000|2023-03-31
-B|2023|Lady's business, Reportable segment [member]|13023000000|8803000000|2023-03-31
-B|2023|Ladies' ready-made wig business, Reportable segment [member]|5172000000|4150000000|2023-03-31
+B|2023|Men's business|23237000000|14888000000|2023-03-31
+B|2023|Lady's business|13023000000|8803000000|2023-03-31
+B|2023|Ladies' ready-made wig business|5172000000|4150000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1775000000|1443000000|2023-03-31
 B|2024|Men's business|22814000000|14502000000|2024-03-31
-B|2024|Lady's business, Reportable segment [member]|12788000000|8378000000|2024-03-31
+B|2024|Lady's business|12788000000|8378000000|2024-03-31
 B|2024|Ladies' ready-made wig business|5658000000|4559000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1589000000|1442000000|2024-03-31
 B|2025|Men's business|23167000000|14608000000|2025-03-31
-B|2025|Lady's business, Reportable segment [member]|12570000000|7976000000|2025-03-31
+B|2025|Lady's business|12570000000|7976000000|2025-03-31
 B|2025|Ladies' ready-made wig business|6076000000|4919000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1526000000|1407000000|2025-03-31
 B|2026|Men's business|23274000000|14779000000|2026-03-31

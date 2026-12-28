@@ -1,19 +1,19 @@
-#|3580|小松マテーレ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Fiber, Reportable segments [member]|37937000000|2028000000|2018-03-31
-B|2018|Logistics and product sales business, Reportable segments [member]|741000000|106000000|2018-03-31
-B|2019|Fiber, Reportable segments [member]|38363000000|2071000000|2019-03-31
-B|2019|Logistics and product sales business, Reportable segments [member]|715000000|86000000|2019-03-31
-B|2020|Fiber, Reportable segments [member]|35906000000|1594000000|2020-03-31
-B|2020|Logistics and product sales business, Reportable segments [member]|618000000|31000000|2020-03-31
-B|2021|Fiber, Reportable segments [member]|29400000000|1355000000|2021-03-31
-B|2021|Logistics and product sales business, Reportable segments [member]|617000000|48000000|2021-03-31
-B|2022|Fiber, Reportable segments [member]|30990000000|1547000000|2022-03-31
-B|2022|Other business, Reportable segment [member]|459000000|31000000|2022-03-31
+#|3580|小松マテーレ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Fiber|37937000000|2028000000|2018-03-31
+B|2018|Logistics and product sales business|741000000|106000000|2018-03-31
+B|2019|Fiber|38363000000|2071000000|2019-03-31
+B|2019|Logistics and product sales business|715000000|86000000|2019-03-31
+B|2020|Fiber|35906000000|1594000000|2020-03-31
+B|2020|Logistics and product sales business|618000000|31000000|2020-03-31
+B|2021|Fiber|29400000000|1355000000|2021-03-31
+B|2021|Logistics and product sales business|617000000|48000000|2021-03-31
+B|2022|Fiber|30990000000|1547000000|2022-03-31
+B|2022|Other business|459000000|31000000|2022-03-31
 B|2023|Fiber|34974000000|1515000000|2023-03-31
 B|2023|Other business|463000000|78000000|2023-03-31
 B|2024|Fiber|36147000000|1763000000|2024-03-31
 B|2024|Other business|522000000|80000000|2024-03-31
 B|2025|Fiber|39015000000|2090000000|2025-03-31
-B|2025|Other business, Reportable segment [member]|511000000|78000000|2025-03-31
+B|2025|Other business|511000000|78000000|2025-03-31
 B|2026|Fiber|41063000000|2432000000|2026-03-31
-B|2026|Other business, Reportable segment [member]|499000000|57000000|2026-03-31
+B|2026|Other business|499000000|57000000|2026-03-31

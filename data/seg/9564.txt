@@ -1,4 +1,4 @@
-#|9564|株式会社FCE|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 6 FYs
+#|9564|株式会社FCE|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 6 FYs
 B|2021|Education and training|1885192000|205724000|2021-09-30
 B|2021|DX promotion|1419786000|65902000|2021-09-30
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|217787000|16388000|2021-09-30
@@ -15,5 +15,5 @@ B|2025|Education and training|2593982000|149065000|2025-09-30
 B|2025|DX promotion|3426325000|884154000|2025-09-30
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|79540000|-13628000|2025-09-30
 B|2026|Education and training|2611458000|115112000|2026-09-30
-B|2026|DX promotion, Reportable segment [member]|4252029000|1007347000|2026-09-30
+B|2026|DX promotion|4252029000|1007347000|2026-09-30
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|87151000|2692000|2026-09-30

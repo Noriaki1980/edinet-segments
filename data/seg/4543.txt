@@ -1,4 +1,4 @@
-#|4543|テルモ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|4543|テルモ株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Cardiac and Vascular Company|324001000000|83643000000|2018-03-31
 B|2018|General Hospital Company|158848000000|26760000000|2018-03-31
 B|2018|Blood Management Company|104697000000|15072000000|2018-03-31
@@ -15,13 +15,13 @@ B|2021|Cardiac and Vascular Company|328549000000|74399000000|2021-03-31
 B|2021|General Hospital Company|175545000000|25739000000|2021-03-31
 B|2021|Blood and Cell Technologies Company|109491000000|19088000000|2021-03-31
 B|2021|Adjustments|256000000|-3300000000|2021-03-31
-B|2022|Cardiac and Vascular Company, Reportable segment [member]|397130000000|93227000000|2022-03-31
-B|2022|Blood and Cell Technologies Company, Reportable segment [member]|120586000000|20841000000|2022-03-31
-B|2022|Medical Care Solutions Company, Reportable segment [member]|185335000000|23604000000|2022-03-31
+B|2022|Cardiac and Vascular Company|397130000000|93227000000|2022-03-31
+B|2022|Blood and Cell Technologies Company|120586000000|20841000000|2022-03-31
+B|2022|Medical Care Solutions Company|185335000000|23604000000|2022-03-31
 B|2022|Adjustments|251000000|-3232000000|2022-03-31
-B|2023|Cardiac and Vascular Company, Reportable segment [member]|480610000000|112155000000|2023-03-31
-B|2023|Blood and Cell Technologies Company, Reportable segment [member]|147605000000|11163000000|2023-03-31
-B|2023|Medical Care Solutions Company, Reportable segment [member]|191749000000|14848000000|2023-03-31
+B|2023|Cardiac and Vascular Company|480610000000|112155000000|2023-03-31
+B|2023|Blood and Cell Technologies Company|147605000000|11163000000|2023-03-31
+B|2023|Medical Care Solutions Company|191749000000|14848000000|2023-03-31
 B|2023|Adjustments|243000000|-142000000|2023-03-31
 B|2024|Cardiac and Vascular Company|555716000000|123850000000|2024-03-31
 B|2024|Medical Care Solutions Company|197569000000|19789000000|2024-03-31

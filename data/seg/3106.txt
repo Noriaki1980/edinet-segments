@@ -1,4 +1,4 @@
-#|3106|倉敷紡績株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|3106|倉敷紡績株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Textile Business Division|64099000000|695000000|2018-03-31
 B|2018|Chemical Products Division|62170000000|2360000000|2018-03-31
 B|2018|Advance Technology Division|20620000000|1191000000|2018-03-31

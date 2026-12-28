@@ -1,21 +1,21 @@
-#|8242|エイチ・ツー・オー リテイリング株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Department, Reportable segments[member]|446225000000|18020000000|2018-03-31
-B|2018|Kobe takatsuki business, Reportable segment [member]|23379000000|603000000|2018-03-31
-B|2018|Supermarket business, Reportable segment [member]|386552000000|1104000000|2018-03-31
-B|2018|Shopping center business, Reportable segment [member]|10367000000|4985000000|2018-03-31
+#|8242|エイチ・ツー・オー リテイリング株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Department|446225000000|18020000000|2018-03-31
+B|2018|Kobe takatsuki business|23379000000|603000000|2018-03-31
+B|2018|Supermarket business|386552000000|1104000000|2018-03-31
+B|2018|Shopping center business|10367000000|4985000000|2018-03-31
 B|2018|Other|55346000000|3098000000|2018-03-31
-B|2019|Department, Reportable segments[member]|451840000000|17582000000|2019-03-31
-B|2019|Kobe takatsuki business, Reportable segment [member]|42767000000|301000000|2019-03-31
-B|2019|Supermarket business, Reportable segment [member]|367580000000|-438000000|2019-03-31
-B|2019|Shopping center business, Reportable segment [member]|8736000000|4281000000|2019-03-31
+B|2019|Department|451840000000|17582000000|2019-03-31
+B|2019|Kobe takatsuki business|42767000000|301000000|2019-03-31
+B|2019|Supermarket business|367580000000|-438000000|2019-03-31
+B|2019|Shopping center business|8736000000|4281000000|2019-03-31
 B|2019|Other|55948000000|5030000000|2019-03-31
-B|2020|Department, Reportable segments[member]|473225000000|11486000000|2020-03-31
-B|2020|Supermarket business, Reportable segment [member]|354115000000|-2503000000|2020-03-31
-B|2020|Shopping center business, Reportable segment [member]|8725000000|4141000000|2020-03-31
+B|2020|Department|473225000000|11486000000|2020-03-31
+B|2020|Supermarket business|354115000000|-2503000000|2020-03-31
+B|2020|Shopping center business|8725000000|4141000000|2020-03-31
 B|2020|Other|61222000000|2903000000|2020-03-31
-B|2021|Department, Reportable segments[member]|347768000000|-1903000000|2021-03-31
-B|2021|Supermarket business, Reportable segment [member]|281116000000|4170000000|2021-03-31
-B|2021|Shopping center business, Reportable segment [member]|63262000000|-113000000|2021-03-31
+B|2021|Department|347768000000|-1903000000|2021-03-31
+B|2021|Supermarket business|281116000000|4170000000|2021-03-31
+B|2021|Shopping center business|63262000000|-113000000|2021-03-31
 B|2021|Other|47051000000|-2690000000|2021-03-31
 B|2022|Department|131446000000|939000000|2022-03-31
 B|2022|Supermarket business|313068000000|5326000000|2022-03-31

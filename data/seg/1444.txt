@@ -1,4 +1,4 @@
-#|1444|株式会社ニッソウ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-07-31 · 4 FYs
+#|1444|株式会社ニッソウ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-07-31 · 4 FYs
 B|2023|Remodeling Business|4044770000|147962000|2023-07-31
 B|2023|Real Estate Business|121742000|-1399000|2023-07-31
 B|2024|Remodeling Business|4404066000|42195000|2024-07-31

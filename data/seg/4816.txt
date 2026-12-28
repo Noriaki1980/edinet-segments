@@ -1,31 +1,31 @@
-#|4816|東映アニメーション株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Video production and selling, Reportable segments [member]|16206297000|2423018000|2018-03-31
-B|2018|Copyright, Reportable segments[member]|23951600000|11439931000|2018-03-31
-B|2018|Goods selling, Reportable segments[member]|4766124000|123246000|2018-03-31
+#|4816|東映アニメーション株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Video production and selling|16206297000|2423018000|2018-03-31
+B|2018|Copyright|23951600000|11439931000|2018-03-31
+B|2018|Goods selling|4766124000|123246000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1068023000|-59255000|2018-03-31
-B|2019|Video production and selling, Reportable segments [member]|19525000000|4147000000|2019-03-31
-B|2019|Copyright, Reportable segments[member]|30041000000|14360000000|2019-03-31
-B|2019|Goods selling, Reportable segments[member]|5166000000|129000000|2019-03-31
+B|2019|Video production and selling|19525000000|4147000000|2019-03-31
+B|2019|Copyright|30041000000|14360000000|2019-03-31
+B|2019|Goods selling|5166000000|129000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|968000000|-42000000|2019-03-31
-B|2020|Video production and selling, Reportable segments [member]|19920000000|4533000000|2020-03-31
-B|2020|Copyright, Reportable segments[member]|29585000000|14503000000|2020-03-31
-B|2020|Goods selling, Reportable segments[member]|4401000000|-7000000|2020-03-31
+B|2020|Video production and selling|19920000000|4533000000|2020-03-31
+B|2020|Copyright|29585000000|14503000000|2020-03-31
+B|2020|Goods selling|4401000000|-7000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|911000000|-26000000|2020-03-31
-B|2021|Video production and selling, Reportable segments [member]|19762000000|4798000000|2021-03-31
-B|2021|Copyright, Reportable segments[member]|28920000000|14257000000|2021-03-31
-B|2021|Goods selling, Reportable segments[member]|2465000000|-183000000|2021-03-31
+B|2021|Video production and selling|19762000000|4798000000|2021-03-31
+B|2021|Copyright|28920000000|14257000000|2021-03-31
+B|2021|Goods selling|2465000000|-183000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|446000000|-191000000|2021-03-31
-B|2022|Video production and selling, Reportable segments [member]|20763000000|5753000000|2022-03-31
-B|2022|Copyright, Reportable segments[member]|32932000000|15957000000|2022-03-31
-B|2022|Goods selling, Reportable segments[member]|2231000000|-189000000|2022-03-31
+B|2022|Video production and selling|20763000000|5753000000|2022-03-31
+B|2022|Copyright|32932000000|15957000000|2022-03-31
+B|2022|Goods selling|2231000000|-189000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1094000000|-253000000|2022-03-31
-B|2023|Video production and selling, Reportable segments [member]|37258000000|10680000000|2023-03-31
-B|2023|Copyright, Reportable segments[member]|41959000000|20945000000|2023-03-31
-B|2023|Goods selling, Reportable segments[member]|6139000000|648000000|2023-03-31
+B|2023|Video production and selling|37258000000|10680000000|2023-03-31
+B|2023|Copyright|41959000000|20945000000|2023-03-31
+B|2023|Goods selling|6139000000|648000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2098000000|103000000|2023-03-31
-B|2024|Video production and selling, Reportable segments [member]|34819000000|6832000000|2024-03-31
-B|2024|Copyright, Reportable segments[member]|39419000000|18956000000|2024-03-31
-B|2024|Goods selling, Reportable segments[member]|10624000000|1825000000|2024-03-31
+B|2024|Video production and selling|34819000000|6832000000|2024-03-31
+B|2024|Copyright|39419000000|18956000000|2024-03-31
+B|2024|Goods selling|10624000000|1825000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3791000000|134000000|2024-03-31
 B|2025|Video production and selling|37311000000|10379000000|2025-03-31
 B|2025|Copyright|50306000000|25924000000|2025-03-31

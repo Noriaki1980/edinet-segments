@@ -1,4 +1,4 @@
-#|3408|サカイオーベックス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-03-31 · 5 FYs
+#|3408|サカイオーベックス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Dying|12474141000|737903000|2017-03-31
 B|2017|Textile products selling|7224753000|401216000|2017-03-31
 B|2017|Control Device|1885471000|282047000|2017-03-31
@@ -15,7 +15,7 @@ B|2020|Dying|12220322000|924866000|2020-03-31
 B|2020|Textile products selling|8933627000|459716000|2020-03-31
 B|2020|Control Device|2802740000|463099000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3605131000|298701000|2020-03-31
-B|2021|Dying, Reportable segment [member]|10088907000|207957000|2021-03-31
-B|2021|Textile products selling, Reportable segment [member]|5634880000|253543000|2021-03-31
-B|2021|Control Device, Reportable segment [member]|3452476000|490001000|2021-03-31
+B|2021|Dying|10088907000|207957000|2021-03-31
+B|2021|Textile products selling|5634880000|253543000|2021-03-31
+B|2021|Control Device|3452476000|490001000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2721086000|-126561000|2021-03-31

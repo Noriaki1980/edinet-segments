@@ -1,15 +1,15 @@
-#|9367|大東港運株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Import and export service, Reportable segment [member]|18078825000|1472265000|2018-03-31
-B|2018|Steel distribution, Reportable segment [member]|1521306000|85226000|2018-03-31
+#|9367|大東港運株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Import and export service|18078825000|1472265000|2018-03-31
+B|2018|Steel distribution|1521306000|85226000|2018-03-31
 B|2018|Other|1616102000|137463000|2018-03-31
-B|2019|Import and export service, Reportable segment [member]|18831101000|1643131000|2019-03-31
-B|2019|Steel distribution, Reportable segment [member]|1545677000|89443000|2019-03-31
+B|2019|Import and export service|18831101000|1643131000|2019-03-31
+B|2019|Steel distribution|1545677000|89443000|2019-03-31
 B|2019|Other|2024867000|144023000|2019-03-31
-B|2020|Import and export service, Reportable segment [member]|19371563000|1711884000|2020-03-31
-B|2020|Steel distribution, Reportable segment [member]|1601993000|106438000|2020-03-31
+B|2020|Import and export service|19371563000|1711884000|2020-03-31
+B|2020|Steel distribution|1601993000|106438000|2020-03-31
 B|2020|Other|2132535000|122124000|2020-03-31
-B|2021|Import and export service, Reportable segment [member]|19103927000|1846488000|2021-03-31
-B|2021|Steel distribution, Reportable segment [member]|1376844000|53806000|2021-03-31
+B|2021|Import and export service|19103927000|1846488000|2021-03-31
+B|2021|Steel distribution|1376844000|53806000|2021-03-31
 B|2021|Other|1766994000|3880000|2021-03-31
 B|2022|Import and export service|13134527000|2030936000|2022-03-31
 B|2022|Steel distribution|1686867000|127543000|2022-03-31

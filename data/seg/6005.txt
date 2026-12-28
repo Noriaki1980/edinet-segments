@@ -1,4 +1,4 @@
-#|6005|三浦工業株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6005|三浦工業株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Boiler sales business|58194000000|4539000000|2018-03-31
 B|2018|Maintenance business|29609000000|7896000000|2018-03-31
 B|2018|Laundry business|13880000000|55000000|2018-03-31

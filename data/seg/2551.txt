@@ -1,18 +1,18 @@
-#|2551|マルサンアイ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-20 · 9 FYs
-B|2018|Miso, Reportable segments[member]|4780007000|403801000|2018-09-20
-B|2018|Soymilk, Reportable segments[member]|19406842000|3835728000|2018-09-20
+#|2551|マルサンアイ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-20 · 9 FYs
+B|2018|Miso|4780007000|403801000|2018-09-20
+B|2018|Soymilk|19406842000|3835728000|2018-09-20
 B|2018|Other|2135673000|208308000|2018-09-20
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18055000|18055000|2018-09-20
-B|2019|Miso, Reportable segments[member]|4958723000|288308000|2019-09-20
-B|2019|Soymilk, Reportable segments[member]|20262963000|4150506000|2019-09-20
+B|2019|Miso|4958723000|288308000|2019-09-20
+B|2019|Soymilk|20262963000|4150506000|2019-09-20
 B|2019|Other|2133525000|172128000|2019-09-20
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18664000|18664000|2019-09-20
-B|2020|Miso, Reportable segments[member]|4755483000|82590000|2020-09-20
-B|2020|Soymilk, Reportable segments[member]|22477909000|4911074000|2020-09-20
+B|2020|Miso|4755483000|82590000|2020-09-20
+B|2020|Soymilk|22477909000|4911074000|2020-09-20
 B|2020|Other|2213975000|172770000|2020-09-20
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18891000|18891000|2020-09-20
-B|2021|Miso, Reportable segments[member]|4700273000|-4571000|2021-09-20
-B|2021|Soymilk, Reportable segments[member]|23093962000|4944097000|2021-09-20
+B|2021|Miso|4700273000|-4571000|2021-09-20
+B|2021|Soymilk|23093962000|4944097000|2021-09-20
 B|2021|Other|2278176000|-78229000|2021-09-20
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18700000|18700000|2021-09-20
 B|2022|Miso|4604269000|117486000|2022-09-20

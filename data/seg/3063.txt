@@ -1,33 +1,33 @@
-#|3063|株式会社ジェイグループホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
-B|2020|Restaurant Business, Reportable segments [member]|12161226000|517956000|2020-02-28
-B|2020|Real Estate, Reportable segments [member]|829527000|460277000|2020-02-28
-B|2020|Bridal Business, Reportable segments [member]|764580000|4181000|2020-02-28
+#|3063|株式会社ジェイグループホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Restaurant Business|12161226000|517956000|2020-02-28
+B|2020|Real Estate|829527000|460277000|2020-02-28
+B|2020|Bridal Business|764580000|4181000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|455371000|-12771000|2020-02-28
-B|2020|Restaurant Business, Reportable segments [member]|12161226000|517956000|2020-02-29
-B|2020|Real Estate, Reportable segments [member]|829527000|460277000|2020-02-29
-B|2020|Bridal Business, Reportable segments [member]|764580000|4181000|2020-02-29
+B|2020|Restaurant Business|12161226000|517956000|2020-02-29
+B|2020|Real Estate|829527000|460277000|2020-02-29
+B|2020|Bridal Business|764580000|4181000|2020-02-29
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|455371000|-12771000|2020-02-29
-B|2021|Restaurant Business, Reportable segments [member]|3344827000|-1857552000|2021-02-28
-B|2021|Real Estate, Reportable segments [member]|2928082000|1207989000|2021-02-28
-B|2021|Bridal Business, Reportable segments [member]|265756000|-109362000|2021-02-28
+B|2021|Restaurant Business|3344827000|-1857552000|2021-02-28
+B|2021|Real Estate|2928082000|1207989000|2021-02-28
+B|2021|Bridal Business|265756000|-109362000|2021-02-28
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|162096000|-5026000|2021-02-28
-B|2022|Restaurant Business, Reportable segments [member]|3148672000|-1173904000|2022-02-28
+B|2022|Restaurant Business|3148672000|-1173904000|2022-02-28
 B|2022|Real Estate|884670000|158721000|2022-02-28
 B|2022|Bridal Business|257558000|-63190000|2022-02-28
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|412879000|-49880000|2022-02-28
-B|2023|Restaurant Business, Reportable segments [member]|7138098000|-657196000|2023-02-28
+B|2023|Restaurant Business|7138098000|-657196000|2023-02-28
 B|2023|Real Estate|301975000|161243000|2023-02-28
 B|2023|Bridal Business|322177000|-56001000|2023-02-28
 B|2023|Temporary employee placement|66165000|-108550000|2023-02-28
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|185061000|-44618000|2023-02-28
 B|2024|Restaurant Business|9759575000|1159953000|2024-02-28
-B|2024|Real Estate, Reportable segments [member]|390001000|133792000|2024-02-28
+B|2024|Real Estate|390001000|133792000|2024-02-28
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|283652000|-111424000|2024-02-28
 B|2024|Restaurant Business|9759575000|1159953000|2024-02-29
 B|2024|Real Estate|390001000|133792000|2024-02-29
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|283652000|-111424000|2024-02-29
 B|2025|Restaurant Business|10073135000|1270419000|2025-02-28
-B|2025|Real Estate, Reportable segments [member]|422364000|108322000|2025-02-28
+B|2025|Real Estate|422364000|108322000|2025-02-28
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|246958000|-106948000|2025-02-28
 B|2026|Restaurant Business|11335991000|1240229000|2026-02-28
 B|2026|Real Estate|1506950000|678674000|2026-02-28

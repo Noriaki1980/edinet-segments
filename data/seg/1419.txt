@@ -1,38 +1,38 @@
-#|1419|タマホーム株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 9 FYs
-B|2018|Housing, Reportable segments[member]|141847000000|2444000000|2018-05-31
-B|2018|Real estate, Reportable segments[member]|18019000000|1383000000|2018-05-31
-B|2018|Financing, Reportable segments[member]|1163000000|516000000|2018-05-31
-B|2018|Energy business, Reportable segments [member]|880000000|330000000|2018-05-31
+#|1419|タマホーム株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Housing|141847000000|2444000000|2018-05-31
+B|2018|Real estate|18019000000|1383000000|2018-05-31
+B|2018|Financing|1163000000|516000000|2018-05-31
+B|2018|Energy business|880000000|330000000|2018-05-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6004000000|-53000000|2018-05-31
-B|2019|Housing, Reportable segments[member]|151647000000|801000000|2019-05-31
-B|2019|Real estate, Reportable segments[member]|26640000000|5553000000|2019-05-31
-B|2019|Financing, Reportable segments[member]|1165000000|432000000|2019-05-31
-B|2019|Energy business, Reportable segments [member]|882000000|327000000|2019-05-31
+B|2019|Housing|151647000000|801000000|2019-05-31
+B|2019|Real estate|26640000000|5553000000|2019-05-31
+B|2019|Financing|1165000000|432000000|2019-05-31
+B|2019|Energy business|882000000|327000000|2019-05-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6538000000|135000000|2019-05-31
-B|2020|Housing, Reportable segments[member]|167099000000|3775000000|2020-05-31
-B|2020|Real estate, Reportable segments[member]|33427000000|4726000000|2020-05-31
-B|2020|Financing, Reportable segments[member]|1434000000|564000000|2020-05-31
-B|2020|Energy business, Reportable segments [member]|791000000|206000000|2020-05-31
+B|2020|Housing|167099000000|3775000000|2020-05-31
+B|2020|Real estate|33427000000|4726000000|2020-05-31
+B|2020|Financing|1434000000|564000000|2020-05-31
+B|2020|Energy business|791000000|206000000|2020-05-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6454000000|513000000|2020-05-31
-B|2021|Housing, Reportable segments[member]|174630000000|6030000000|2021-05-31
-B|2021|Real estate, Reportable segments[member]|34751000000|3241000000|2021-05-31
-B|2021|Financing, Reportable segments[member]|1550000000|671000000|2021-05-31
-B|2021|Energy business, Reportable segments [member]|821000000|243000000|2021-05-31
+B|2021|Housing|174630000000|6030000000|2021-05-31
+B|2021|Real estate|34751000000|3241000000|2021-05-31
+B|2021|Financing|1550000000|671000000|2021-05-31
+B|2021|Energy business|821000000|243000000|2021-05-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6338000000|731000000|2021-05-31
-B|2022|Housing, Reportable segments[member]|192715000000|5272000000|2022-05-31
-B|2022|Real estate, Reportable segments[member]|39328000000|4696000000|2022-05-31
-B|2022|Financing, Reportable segments[member]|1484000000|622000000|2022-05-31
-B|2022|Energy business, Reportable segments [member]|844000000|279000000|2022-05-31
+B|2022|Housing|192715000000|5272000000|2022-05-31
+B|2022|Real estate|39328000000|4696000000|2022-05-31
+B|2022|Financing|1484000000|622000000|2022-05-31
+B|2022|Energy business|844000000|279000000|2022-05-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6386000000|961000000|2022-05-31
-B|2023|Housing, Reportable segments[member]|201708000000|8935000000|2023-05-31
-B|2023|Real estate, Reportable segments[member]|45404000000|2637000000|2023-05-31
-B|2023|Financing, Reportable segments[member]|1144000000|232000000|2023-05-31
-B|2023|Energy business, Reportable segments [member]|837000000|270000000|2023-05-31
+B|2023|Housing|201708000000|8935000000|2023-05-31
+B|2023|Real estate|45404000000|2637000000|2023-05-31
+B|2023|Financing|1144000000|232000000|2023-05-31
+B|2023|Energy business|837000000|270000000|2023-05-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6970000000|1126000000|2023-05-31
-B|2024|Housing, Reportable segments[member]|185125000000|7780000000|2024-05-31
-B|2024|Real estate, Reportable segments[member]|54792000000|3339000000|2024-05-31
-B|2024|Financing, Reportable segments[member]|1026000000|207000000|2024-05-31
-B|2024|Energy business, Reportable segments [member]|772000000|206000000|2024-05-31
+B|2024|Housing|185125000000|7780000000|2024-05-31
+B|2024|Real estate|54792000000|3339000000|2024-05-31
+B|2024|Financing|1026000000|207000000|2024-05-31
+B|2024|Energy business|772000000|206000000|2024-05-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6015000000|986000000|2024-05-31
 B|2025|Housing|146130000000|330000000|2025-05-31
 B|2025|Real estate|47816000000|2418000000|2025-05-31
@@ -41,6 +41,6 @@ B|2025|Energy business|833000000|266000000|2025-05-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5120000000|909000000|2025-05-31
 B|2026|Housing|135902000000|-1066000000|2026-05-31
 B|2026|Real estate|54917000000|3581000000|2026-05-31
-B|2026|Financing, Reportable segments[member]|965000000|252000000|2026-05-31
-B|2026|Energy business, Reportable segments [member]|804000000|249000000|2026-05-31
+B|2026|Financing|965000000|252000000|2026-05-31
+B|2026|Energy business|804000000|249000000|2026-05-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5149000000|813000000|2026-05-31

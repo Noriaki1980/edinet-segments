@@ -1,18 +1,18 @@
-#|7739|キヤノン電子株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Component, Reportable segments [member]|47650000000|8437000000|2017-12-31
-B|2017|Electronic information equipment, Reportable segments [member]|26495000000|3818000000|2017-12-31
+#|7739|キヤノン電子株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Component|47650000000|8437000000|2017-12-31
+B|2017|Electronic information equipment|26495000000|3818000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9623000000|456000000|2017-12-31
-B|2018|Component, Reportable segments [member]|51075000000|8509000000|2018-12-31
-B|2018|Electronic information equipment, Reportable segments [member]|29488000000|3804000000|2018-12-31
+B|2018|Component|51075000000|8509000000|2018-12-31
+B|2018|Electronic information equipment|29488000000|3804000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10203000000|-42000000|2018-12-31
-B|2019|Component, Reportable segments [member]|48366000000|7492000000|2019-12-31
-B|2019|Electronic information equipment, Reportable segments [member]|29930000000|3183000000|2019-12-31
+B|2019|Component|48366000000|7492000000|2019-12-31
+B|2019|Electronic information equipment|29930000000|3183000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10861000000|-75000000|2019-12-31
-B|2020|Component, Reportable segments [member]|41610000000|6857000000|2020-12-31
-B|2020|Electronic information equipment, Reportable segments [member]|23296000000|2443000000|2020-12-31
+B|2020|Component|41610000000|6857000000|2020-12-31
+B|2020|Electronic information equipment|23296000000|2443000000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9705000000|-916000000|2020-12-31
-B|2021|Component, Reportable segments [member]|45909000000|7133000000|2021-12-31
-B|2021|Electronic information equipment, Reportable segments [member]|26199000000|3186000000|2021-12-31
+B|2021|Component|45909000000|7133000000|2021-12-31
+B|2021|Electronic information equipment|26199000000|3186000000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10504000000|-1874000000|2021-12-31
 B|2022|Component|57029000000|9399000000|2022-12-31
 B|2022|Electronic information equipment|29145000000|3483000000|2022-12-31

@@ -1,26 +1,26 @@
-#|1716|第一カッター興業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
-B|2018|Cutting and drill work, Reportable segments [member]|13927907000|2720431000|2018-06-30
-B|2018|Building maintenance, Reportable segments [member]|296752000|14187000|2018-06-30
-B|2018|Reuse and Recycling, Reportable segment [member]|2058994000|84412000|2018-06-30
-B|2019|Cutting and drill work, Reportable segments [member]|12654211000|2317996000|2019-06-30
-B|2019|Building maintenance, Reportable segments [member]|337643000|36845000|2019-06-30
-B|2019|Reuse and Recycling, Reportable segment [member]|1879946000|1876000|2019-06-30
-B|2020|Cutting and drill work, Reportable segments [member]|15311694000|2853051000|2020-06-30
-B|2020|Building maintenance, Reportable segments [member]|358646000|25599000|2020-06-30
-B|2020|Reuse and Recycling, Reportable segment [member]|1769735000|92890000|2020-06-30
-B|2021|Cutting and drill work, Reportable segments [member]|16898047000|3240341000|2021-06-30
-B|2021|Building maintenance, Reportable segments [member]|430222000|41437000|2021-06-30
-B|2021|Reuse and Recycling, Reportable segment [member]|2009522000|208065000|2021-06-30
-B|2022|Cutting and drill work, Reportable segments [member]|18295300000|3192688000|2022-06-30
-B|2022|Building maintenance, Reportable segments [member]|469920000|56840000|2022-06-30
-B|2022|Reuse and Recycling, Reportable segment [member]|2183923000|134519000|2022-06-30
-B|2023|Cutting and drill work, Reportable segments [member]|19552494000|3469248000|2023-06-30
-B|2023|Building maintenance, Reportable segments [member]|475990000|42037000|2023-06-30
-B|2023|Reuse and Recycling, Reportable segment [member]|2135909000|181409000|2023-06-30
+#|1716|第一カッター興業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Cutting and drill work|13927907000|2720431000|2018-06-30
+B|2018|Building maintenance|296752000|14187000|2018-06-30
+B|2018|Reuse and Recycling|2058994000|84412000|2018-06-30
+B|2019|Cutting and drill work|12654211000|2317996000|2019-06-30
+B|2019|Building maintenance|337643000|36845000|2019-06-30
+B|2019|Reuse and Recycling|1879946000|1876000|2019-06-30
+B|2020|Cutting and drill work|15311694000|2853051000|2020-06-30
+B|2020|Building maintenance|358646000|25599000|2020-06-30
+B|2020|Reuse and Recycling|1769735000|92890000|2020-06-30
+B|2021|Cutting and drill work|16898047000|3240341000|2021-06-30
+B|2021|Building maintenance|430222000|41437000|2021-06-30
+B|2021|Reuse and Recycling|2009522000|208065000|2021-06-30
+B|2022|Cutting and drill work|18295300000|3192688000|2022-06-30
+B|2022|Building maintenance|469920000|56840000|2022-06-30
+B|2022|Reuse and Recycling|2183923000|134519000|2022-06-30
+B|2023|Cutting and drill work|19552494000|3469248000|2023-06-30
+B|2023|Building maintenance|475990000|42037000|2023-06-30
+B|2023|Reuse and Recycling|2135909000|181409000|2023-06-30
 B|2024|Cutting and drill work|20030964000|3698943000|2024-06-30
 B|2024|Building maintenance|516353000|25140000|2024-06-30
 B|2024|Reuse and Recycling|371018000|-27105000|2024-06-30
-B|2025|Cutting and drill work, Reportable segments [member]|19614445000|2763420000|2025-06-30
+B|2025|Cutting and drill work|19614445000|2763420000|2025-06-30
 B|2025|Building maintenance|614133000|56507000|2025-06-30
 B|2026|Cutting and drill work|19421893000|2836204000|2026-06-30
 B|2026|Building maintenance|667951000|52693000|2026-06-30

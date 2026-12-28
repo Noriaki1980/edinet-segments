@@ -1,13 +1,13 @@
-#|4250|株式会社フロンティア|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-11-30 · 6 FYs
-B|2020|Sales of private label products, Reportable segment [member]|918765000|153050000|2020-11-30
-B|2020|OEM/ODM, Reportable segment [member]|562108000|24865000|2020-11-30
-B|2021|Sales of private label products, Reportable segment [member]|1033821000|169008000|2021-11-30
-B|2021|OEM/ODM, Reportable segment [member]|642733000|33130000|2021-11-30
+#|4250|株式会社フロンティア|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-11-30 · 6 FYs
+B|2020|Sales of private label products|918765000|153050000|2020-11-30
+B|2020|OEM/ODM|562108000|24865000|2020-11-30
+B|2021|Sales of private label products|1033821000|169008000|2021-11-30
+B|2021|OEM/ODM|642733000|33130000|2021-11-30
 B|2022|Sales of private label products|1070951000|122901000|2022-11-30
 B|2022|OEM/ODM|846705000|56497000|2022-11-30
-B|2023|Sales of private label products, Reportable segment [member]|1354668000|186752000|2023-11-30
-B|2023|OEM/ODM, Reportable segment [member]|806621000|52251000|2023-11-30
-B|2024|Sales of private label products, Reportable segment [member]|1260707000|126640000|2024-11-30
-B|2024|OEM/ODM, Reportable segment [member]|374227000|25076000|2024-11-30
+B|2023|Sales of private label products|1354668000|186752000|2023-11-30
+B|2023|OEM/ODM|806621000|52251000|2023-11-30
+B|2024|Sales of private label products|1260707000|126640000|2024-11-30
+B|2024|OEM/ODM|374227000|25076000|2024-11-30
 B|2025|Sales of private label products|1460012000|239186000|2025-11-30
 B|2025|OEM/ODM|226918000|16808000|2025-11-30

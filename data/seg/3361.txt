@@ -1,12 +1,12 @@
-#|3361|株式会社トーエル|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-04-30 · 9 FYs
+#|3361|株式会社トーエル|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-04-30 · 9 FYs
 B|2018|the energy business|17344962000|2447043000|2018-04-30
 B|2018|The water business|5886472000|1050891000|2018-04-30
-B|2019|The energy business, Reportable segments [member]|17440749000|2371124000|2019-04-30
-B|2019|The water business, Reportable segments [member]|6268335000|1053190000|2019-04-30
-B|2020|The energy business, Reportable segments [member]|16444792000|2367095000|2020-04-30
-B|2020|The water business, Reportable segments [member]|6572192000|719862000|2020-04-30
-B|2021|The energy business, Reportable segments [member]|15983899000|2349099000|2021-04-30
-B|2021|The water business, Reportable segments [member]|6481750000|942162000|2021-04-30
+B|2019|The energy business|17440749000|2371124000|2019-04-30
+B|2019|The water business|6268335000|1053190000|2019-04-30
+B|2020|The energy business|16444792000|2367095000|2020-04-30
+B|2020|The water business|6572192000|719862000|2020-04-30
+B|2021|The energy business|15983899000|2349099000|2021-04-30
+B|2021|The water business|6481750000|942162000|2021-04-30
 B|2022|The energy business|19453049000|2258025000|2022-04-30
 B|2022|The water business|6468337000|1070507000|2022-04-30
 B|2023|The energy business|21262606000|2428843000|2023-04-30

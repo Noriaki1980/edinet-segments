@@ -1,31 +1,31 @@
-#|6059|株式会社ウチヤマホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Care nursing, Reportable segments[member]|16139137000|1176921000|2018-03-31
-B|2018|Karaoke, Reportable segments[member]|7628476000|904217000|2018-03-31
-B|2018|Food and beverage, Reportable segments[member]|1757235000|13838000|2018-03-31
-B|2018|Real estate business, Reportable segments[member]|623329000|139804000|2018-03-31
+#|6059|株式会社ウチヤマホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Care nursing|16139137000|1176921000|2018-03-31
+B|2018|Karaoke|7628476000|904217000|2018-03-31
+B|2018|Food and beverage|1757235000|13838000|2018-03-31
+B|2018|Real estate business|623329000|139804000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|254450000|-32250000|2018-03-31
-B|2019|Care nursing, Reportable segments[member]|17894145000|1238951000|2019-03-31
-B|2019|Karaoke, Reportable segments[member]|7302477000|880618000|2019-03-31
-B|2019|Food and beverage, Reportable segments[member]|1586380000|51848000|2019-03-31
+B|2019|Care nursing|17894145000|1238951000|2019-03-31
+B|2019|Karaoke|7302477000|880618000|2019-03-31
+B|2019|Food and beverage|1586380000|51848000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|228830000|-53660000|2019-03-31
-B|2019|Real estate business, Reportable segments[member]|197478000|20046000|2019-03-31
-B|2020|Care nursing, Reportable segments[member]|19050915000|1106496000|2020-03-31
-B|2020|Karaoke, Reportable segments[member]|6832737000|569271000|2020-03-31
-B|2020|Food and beverage, Reportable segments[member]|1249241000|-5119000|2020-03-31
+B|2019|Real estate business|197478000|20046000|2019-03-31
+B|2020|Care nursing|19050915000|1106496000|2020-03-31
+B|2020|Karaoke|6832737000|569271000|2020-03-31
+B|2020|Food and beverage|1249241000|-5119000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|206328000|-76881000|2020-03-31
-B|2020|Real estate business, Reportable segments[member]|2955853000|556820000|2020-03-31
-B|2021|Care nursing, Reportable segments[member]|20005764000|1495533000|2021-03-31
-B|2021|Karaoke, Reportable segments[member]|3169417000|-1271276000|2021-03-31
-B|2021|Food and beverage, Reportable segments[member]|341805000|-227207000|2021-03-31
+B|2020|Real estate business|2955853000|556820000|2020-03-31
+B|2021|Care nursing|20005764000|1495533000|2021-03-31
+B|2021|Karaoke|3169417000|-1271276000|2021-03-31
+B|2021|Food and beverage|341805000|-227207000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|119775000|-103326000|2021-03-31
-B|2021|Real estate business, Reportable segments[member]|158907000|30940000|2021-03-31
+B|2021|Real estate business|158907000|30940000|2021-03-31
 B|2022|Care nursing|20553491000|1302373000|2022-03-31
 B|2022|Real estate business|1205856000|284732000|2022-03-31
 B|2022|Karaoke|2769962000|-987012000|2022-03-31
-B|2022|Food and beverage, Reportable segments[member]|263142000|-155408000|2022-03-31
+B|2022|Food and beverage|263142000|-155408000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|165705000|-118594000|2022-03-31
 B|2023|Care nursing|21458826000|860762000|2023-03-31
-B|2023|Real estate business, Reportable segments[member]|527273000|146319000|2023-03-31
+B|2023|Real estate business|527273000|146319000|2023-03-31
 B|2023|Karaoke|4256009000|-769497000|2023-03-31
 B|2023|Food and beverage|499075000|-64915000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|170376000|-97572000|2023-03-31
@@ -40,7 +40,7 @@ B|2025|Karaoke|4390007000|-311028000|2025-03-31
 B|2025|Food and beverage|646524000|23085000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|71304000|53196000|2025-03-31
 B|2026|Care nursing|24457839000|1773479000|2026-03-31
-B|2026|Real estate business, Reportable segments[member]|325528000|42047000|2026-03-31
+B|2026|Real estate business|325528000|42047000|2026-03-31
 B|2026|Karaoke|4110959000|-17968000|2026-03-31
 B|2026|Food and beverage|581251000|-4434000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|102184000|73688000|2026-03-31

@@ -1,23 +1,23 @@
-#|2120|株式会社LIFULL|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
-B|2018|LIFULL HOME'S business, Reportable segment [member]|28602177000|3864941000|2018-09-30
-B|2018|Global business, Reportable segment [member]|3861345000|490116000|2018-09-30
+#|2120|株式会社LIFULL|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+B|2018|LIFULL HOME'S business|28602177000|3864941000|2018-09-30
+B|2018|Global business|3861345000|490116000|2018-09-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2101393000|-186330000|2018-09-30
-B|2019|LIFULL HOME'S business, Reportable segment [member]|29656494000|3311615000|2019-09-30
-B|2019|Global business, Reportable segment [member]|7680145000|951200000|2019-09-30
+B|2019|LIFULL HOME'S business|29656494000|3311615000|2019-09-30
+B|2019|Global business|7680145000|951200000|2019-09-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1960370000|-340858000|2019-09-30
-B|2020|LIFULL HOME'S business, Reportable segment [member]|27136272000|3910463000|2020-09-30
-B|2020|Global business, Reportable segment [member]|6377627000|807703000|2020-09-30
+B|2020|LIFULL HOME'S business|27136272000|3910463000|2020-09-30
+B|2020|Global business|6377627000|807703000|2020-09-30
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1888857000|-396933000|2020-09-30
-B|2021|LIFULL HOME'S business, Reportable segment [member]|26693086000|2364272000|2021-09-30
-B|2021|Global business, Reportable segment [member]|7019119000|1577535000|2021-09-30
+B|2021|LIFULL HOME'S business|26693086000|2364272000|2021-09-30
+B|2021|Global business|7019119000|1577535000|2021-09-30
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2144971000|-679033000|2021-09-30
-B|2022|LIFULL HOME'S business, Reportable segment [member]|26067629000|349381000|2022-09-30
-B|2022|Global business, Reportable segment [member]|6938101000|576753000|2022-09-30
+B|2022|LIFULL HOME'S business|26067629000|349381000|2022-09-30
+B|2022|Global business|6938101000|576753000|2022-09-30
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2725061000|-661486000|2022-09-30
 B|2023|LIFULL HOME'S business|23158000000|2644000000|2023-09-30
-B|2023|Global business, Reportable segment [member]|8320000000|3000000|2023-09-30
+B|2023|Global business|8320000000|3000000|2023-09-30
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4926000000|-204000000|2023-09-30
-B|2024|LIFULL HOME'S business, Reportable segment [member]|24024000000|2673000000|2024-09-30
+B|2024|LIFULL HOME'S business|24024000000|2673000000|2024-09-30
 B|2024|Global business|8154000000|-1464000000|2024-09-30
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2288000000|-421000000|2024-09-30
 B|2025|LIFULL HOME'S business|25530000000|4322000000|2025-09-30

@@ -1,12 +1,12 @@
-#|5105|ＴＯＹＯ　ＴＩＲＥ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Tire business, Reportable segments [member]|327092000000|46047000000|2017-12-31
-B|2017|Divertech business, Reportable segments [member]|77837000000|-851000000|2017-12-31
+#|5105|ＴＯＹＯ　ＴＩＲＥ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Tire business|327092000000|46047000000|2017-12-31
+B|2017|Divertech business|77837000000|-851000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70000000|151000000|2017-12-31
-B|2018|Tire business, Reportable segments [member]|341693000000|46879000000|2018-12-31
-B|2018|Automotive Parts Business, Reportable segment [member]|51466000000|-4537000000|2018-12-31
+B|2018|Tire business|341693000000|46879000000|2018-12-31
+B|2018|Automotive Parts Business|51466000000|-4537000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|60000000|80000000|2018-12-31
-B|2019|Tire business, Reportable segments [member]|332837000000|41393000000|2019-12-31
-B|2019|Automotive Parts Business, Reportable segment [member]|44551000000|-2919000000|2019-12-31
+B|2019|Tire business|332837000000|41393000000|2019-12-31
+B|2019|Automotive Parts Business|44551000000|-2919000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|68000000|14000000|2019-12-31
 B|2020|Tire business|306608000000|38342000000|2020-12-31
 B|2020|Automotive Parts Business|37110000000|-2020000000|2020-12-31

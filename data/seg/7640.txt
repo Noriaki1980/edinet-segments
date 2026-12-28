@@ -1,34 +1,34 @@
-#|7640|株式会社トップカルチャー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-10-31 · 9 FYs
-B|2017|TSUTAYA bookstore business, Reportable segments[member]|30397184000|224207000|2017-10-31
+#|7640|株式会社トップカルチャー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
+B|2017|TSUTAYA bookstore business|30397184000|224207000|2017-10-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|859837000|11236000|2017-10-31
-B|2018|TSUTAYA bookstore business, Reportable segments[member]|31482008000|-1205862000|2018-10-31
+B|2018|TSUTAYA bookstore business|31482008000|-1205862000|2018-10-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|775709000|-11343000|2018-10-31
-B|2019|TSUTAYA bookstore business, Reportable segments[member]|30537071000|119002000|2019-10-31
-B|2019|Sports-related business, Reportable segment [member]|215189000|-17135000|2019-10-31
-B|2019|Home-visit nursing business, Reportable segment [member]|40008000|-18218000|2019-10-31
+B|2019|TSUTAYA bookstore business|30537071000|119002000|2019-10-31
+B|2019|Sports-related business|215189000|-17135000|2019-10-31
+B|2019|Home-visit nursing business|40008000|-18218000|2019-10-31
 B|2019|Other|393261000|4011000|2019-10-31
-B|2020|TSUTAYA bookstore business, Reportable segments[member]|29453616000|345767000|2020-10-31
-B|2020|Sports-related business, Reportable segment [member]|182649000|14000|2020-10-31
-B|2020|Home-visit nursing business, Reportable segment [member]|90008000|16232000|2020-10-31
+B|2020|TSUTAYA bookstore business|29453616000|345767000|2020-10-31
+B|2020|Sports-related business|182649000|14000|2020-10-31
+B|2020|Home-visit nursing business|90008000|16232000|2020-10-31
 B|2020|Other|401038000|3774000|2020-10-31
-B|2021|TSUTAYA bookstore business, Reportable segments[member]|25727022000|260527000|2021-10-31
-B|2021|Sports-related business, Reportable segment [member]|193055000|12555000|2021-10-31
-B|2021|Home-visit nursing business, Reportable segment [member]|106145000|14805000|2021-10-31
+B|2021|TSUTAYA bookstore business|25727022000|260527000|2021-10-31
+B|2021|Sports-related business|193055000|12555000|2021-10-31
+B|2021|Home-visit nursing business|106145000|14805000|2021-10-31
 B|2021|Other|380863000|1949000|2021-10-31
 B|2022|TSUTAYA bookstore business|20467152000|-228212000|2022-10-31
 B|2022|Sports-related business|186188000|4690000|2022-10-31
-B|2022|Home-visit nursing business, Reportable segment [member]|116276000|6571000|2022-10-31
+B|2022|Home-visit nursing business|116276000|6571000|2022-10-31
 B|2022|Other|135941000|3968000|2022-10-31
 B|2023|TSUTAYA bookstore business|17859800000|-886764000|2023-10-31
 B|2023|Game Trading Card business|342533000|7455000|2023-10-31
 B|2023|Sports-related business|202668000|10804000|2023-10-31
 B|2023|Home-visit nursing business|122286000|407000|2023-10-31
-B|2023|Food Business, Reportable segment [member]|426244000|15958000|2023-10-31
+B|2023|Food Business|426244000|15958000|2023-10-31
 B|2024|TSUTAYA bookstore business|16487197000|-609989000|2024-10-31
 B|2024|Game Trading Card business|384667000|-13106000|2024-10-31
-B|2024|Sports-related business, Reportable segment [member]|216833000|12281000|2024-10-31
+B|2024|Sports-related business|216833000|12281000|2024-10-31
 B|2024|Home-visit nursing business|180299000|21346000|2024-10-31
-B|2024|Food Business, Reportable segment [member]|1145029000|47648000|2024-10-31
+B|2024|Food Business|1145029000|47648000|2024-10-31
 B|2025|TSUTAYA bookstore business|15172489000|-586736000|2025-10-31
 B|2025|Game Trading Card business|513507000|48086000|2025-10-31
 B|2025|Sports-related business|228578000|27078000|2025-10-31

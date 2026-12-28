@@ -1,12 +1,12 @@
-#|7886|ヤマト モビリティ ＆ Mfg.株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Plastic molding, Reportable segments[member]|12467609000|-154670000|2018-03-31
-B|2018|Logistics equipment, Reportable segments[member]|2181546000|66153000|2018-03-31
-B|2019|Plastic molding, Reportable segments[member]|12596576000|-138147000|2019-03-31
-B|2019|Logistics equipment, Reportable segments[member]|3447817000|79840000|2019-03-31
-B|2020|Plastic molding, Reportable segments[member]|13583200000|123712000|2020-03-31
-B|2020|Logistics equipment, Reportable segments[member]|2276456000|104942000|2020-03-31
-B|2021|Plastic molding, Reportable segments[member]|11020081000|-594577000|2021-03-31
-B|2021|Logistics equipment, Reportable segments[member]|1946681000|43537000|2021-03-31
+#|7886|ヤマト モビリティ ＆ Mfg.株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Plastic molding|12467609000|-154670000|2018-03-31
+B|2018|Logistics equipment|2181546000|66153000|2018-03-31
+B|2019|Plastic molding|12596576000|-138147000|2019-03-31
+B|2019|Logistics equipment|3447817000|79840000|2019-03-31
+B|2020|Plastic molding|13583200000|123712000|2020-03-31
+B|2020|Logistics equipment|2276456000|104942000|2020-03-31
+B|2021|Plastic molding|11020081000|-594577000|2021-03-31
+B|2021|Logistics equipment|1946681000|43537000|2021-03-31
 B|2022|Plastic molding|12076932000|-250281000|2022-03-31
 B|2022|Logistics equipment|2160398000|-17266000|2022-03-31
 B|2023|Plastic molding|13343465000|168110000|2023-03-31

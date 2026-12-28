@@ -1,43 +1,43 @@
-#|4220|リケンテクノス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Compound, Reportable segments [member]|66279670000|5108885000|2018-03-31
-B|2018|Film, Reportable segments [member]|13064571000|-239401000|2018-03-31
-B|2018|Food Wrapping Film, Reportable segments [member]|11481226000|790795000|2018-03-31
+#|4220|リケンテクノス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Compound|66279670000|5108885000|2018-03-31
+B|2018|Film|13064571000|-239401000|2018-03-31
+B|2018|Food Wrapping Film|11481226000|790795000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3775665000|-43356000|2018-03-31
-B|2019|Compound, Reportable segments [member]|67967748000|5215256000|2019-03-31
-B|2019|Film, Reportable segments [member]|14355223000|-53355000|2019-03-31
-B|2019|Food Wrapping Film, Reportable segments [member]|11523247000|671023000|2019-03-31
+B|2019|Compound|67967748000|5215256000|2019-03-31
+B|2019|Film|14355223000|-53355000|2019-03-31
+B|2019|Food Wrapping Film|11523247000|671023000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3967741000|117050000|2019-03-31
-B|2020|Daily Life and Healthcare, Reportable segment [member]|24308394000|1860082000|2020-03-31
-B|2020|Electronics, Reportable segment [member]|20883426000|282607000|2020-03-31
-B|2020|Transportation, Reportable segment [member]|29758873000|2740784000|2020-03-31
-B|2020|Building and Construction, Reportable segment [member]|23290521000|561227000|2020-03-31
+B|2020|Daily Life and Healthcare|24308394000|1860082000|2020-03-31
+B|2020|Electronics|20883426000|282607000|2020-03-31
+B|2020|Transportation|29758873000|2740784000|2020-03-31
+B|2020|Building and Construction|23290521000|561227000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|567455000|40147000|2020-03-31
-B|2021|Daily Life and Healthcare, Reportable segment [member]|25037406000|2740934000|2021-03-31
-B|2021|Electronics, Reportable segment [member]|17430259000|379442000|2021-03-31
-B|2021|Transportation, Reportable segment [member]|24310922000|2146604000|2021-03-31
-B|2021|Building and Construction, Reportable segment [member]|21033635000|-33580000|2021-03-31
+B|2021|Daily Life and Healthcare|25037406000|2740934000|2021-03-31
+B|2021|Electronics|17430259000|379442000|2021-03-31
+B|2021|Transportation|24310922000|2146604000|2021-03-31
+B|2021|Building and Construction|21033635000|-33580000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|412217000|2251000|2021-03-31
-B|2022|Daily Life and Healthcare, Reportable segment [member]|30688631000|1856535000|2022-03-31
-B|2022|Electronics, Reportable segment [member]|21493631000|439229000|2022-03-31
-B|2022|Transportation, Reportable segment [member]|32457128000|2737512000|2022-03-31
-B|2022|Building and Construction, Reportable segment [member]|25154398000|1131128000|2022-03-31
+B|2022|Daily Life and Healthcare|30688631000|1856535000|2022-03-31
+B|2022|Electronics|21493631000|439229000|2022-03-31
+B|2022|Transportation|32457128000|2737512000|2022-03-31
+B|2022|Building and Construction|25154398000|1131128000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|129915000|23776000|2022-03-31
-B|2023|Daily Life and Healthcare, Reportable segment [member]|33492275000|1477868000|2023-03-31
+B|2023|Daily Life and Healthcare|33492275000|1477868000|2023-03-31
 B|2023|Electronics|24626546000|996951000|2023-03-31
 B|2023|Transportation|38090253000|3858284000|2023-03-31
 B|2023|Building and Construction|27186503000|1050595000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|102412000|32062000|2023-03-31
-B|2024|Daily Life and Healthcare, Reportable segment [member]|34055970000|2735531000|2024-03-31
+B|2024|Daily Life and Healthcare|34055970000|2735531000|2024-03-31
 B|2024|Electronics|25022093000|1262681000|2024-03-31
-B|2024|Transportation, Reportable segment [member]|40004145000|3647389000|2024-03-31
+B|2024|Transportation|40004145000|3647389000|2024-03-31
 B|2024|Building and Construction|26601003000|1055320000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|55903000|77765000|2024-03-31
-B|2025|Daily Life and Healthcare, Reportable segment [member]|36809056000|3522377000|2025-03-31
+B|2025|Daily Life and Healthcare|36809056000|3522377000|2025-03-31
 B|2025|Electronics|24689147000|978295000|2025-03-31
-B|2025|Transportation, Reportable segment [member]|41120587000|4869803000|2025-03-31
+B|2025|Transportation|41120587000|4869803000|2025-03-31
 B|2025|Building and Construction|25450816000|1011652000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|71536000|217308000|2025-03-31
-B|2026|Daily Life and Healthcare, Reportable segment [member]|36474347000|3941167000|2026-03-31
+B|2026|Daily Life and Healthcare|36474347000|3941167000|2026-03-31
 B|2026|Electronics|25692831000|1835855000|2026-03-31
 B|2026|Transportation|42842310000|4456476000|2026-03-31
 B|2026|Building and Construction|26333209000|1041226000|2026-03-31

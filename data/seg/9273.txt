@@ -1,4 +1,4 @@
-#|9273|コーア商事ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+#|9273|コーア商事ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Drug Substance Sales Business|11328350000|1610717000|2018-06-30
 B|2018|Pharmaceutical Marketing Business|3496733000|-324891000|2018-06-30
 B|2019|Drug Substance Sales Business|10877890000|1609945000|2019-06-30

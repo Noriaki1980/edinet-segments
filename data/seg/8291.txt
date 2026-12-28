@@ -1,24 +1,24 @@
-#|8291|日産東京販売ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-03-31 · 8 FYs
-B|2017|Automobile related, Reportable segments [member]|140140000000|5371000000|2017-03-31
-B|2017|Information system related, Reportable segments [member]|8974000000|371000000|2017-03-31
+#|8291|日産東京販売ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Automobile related|140140000000|5371000000|2017-03-31
+B|2017|Information system related|8974000000|371000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|410000000|125000000|2017-03-31
-B|2018|Automobile related, Reportable segments [member]|142705000000|4812000000|2018-03-31
-B|2018|Information system related, Reportable segments [member]|8920000000|523000000|2018-03-31
+B|2018|Automobile related|142705000000|4812000000|2018-03-31
+B|2018|Information system related|8920000000|523000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|397000000|130000000|2018-03-31
-B|2019|Automobile related, Reportable segments [member]|147938000000|4911000000|2019-03-31
-B|2019|Information system related, Reportable segments [member]|7525000000|556000000|2019-03-31
+B|2019|Automobile related|147938000000|4911000000|2019-03-31
+B|2019|Information system related|7525000000|556000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|337000000|134000000|2019-03-31
-B|2020|Automobile related, Reportable segments [member]|144579000000|4525000000|2020-03-31
-B|2020|Information system related, Reportable segments [member]|8241000000|553000000|2020-03-31
+B|2020|Automobile related|144579000000|4525000000|2020-03-31
+B|2020|Information system related|8241000000|553000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|326000000|131000000|2020-03-31
-B|2021|Automobile related, Reportable segments [member]|133295000000|3766000000|2021-03-31
-B|2021|Information system related, Reportable segments [member]|6823000000|364000000|2021-03-31
+B|2021|Automobile related|133295000000|3766000000|2021-03-31
+B|2021|Information system related|6823000000|364000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|323000000|129000000|2021-03-31
-B|2022|Automobile related, Reportable segments [member]|131533000000|4748000000|2022-03-31
-B|2022|Information system related, Reportable segments [member]|6486000000|423000000|2022-03-31
+B|2022|Automobile related|131533000000|4748000000|2022-03-31
+B|2022|Information system related|6486000000|423000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|358000000|144000000|2022-03-31
-B|2023|Automobile related, Reportable segments [member]|129673000000|6667000000|2023-03-31
-B|2023|Information system related, Reportable segments [member]|7605000000|612000000|2023-03-31
+B|2023|Automobile related|129673000000|6667000000|2023-03-31
+B|2023|Information system related|7605000000|612000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|380000000|153000000|2023-03-31
 B|2024|Automobile related|144959000000|9529000000|2024-03-31
 B|2024|Information system related|3599000000|228000000|2024-03-31

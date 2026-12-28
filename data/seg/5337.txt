@@ -1,13 +1,13 @@
-#|5337|ダントーホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Construction ceramics business, etc, Reportable segments[member]|5256000000|-568000000|2017-12-31
-B|2017|Real estate leasing business, Reportable segments[member]|225000000|178000000|2017-12-31
-B|2018|Construction ceramics business, etc, Reportable segments[member]|5250000000|-755000000|2018-12-31
-B|2018|Real estate business, Reportable segments [member]|586000000|385000000|2018-12-31
-B|2019|Real estate business, Reportable segments [member]|991000000|332000000|2019-12-31
-B|2019|Construction ceramics business, etc, Reportable segments[member]|5152000000|-816000000|2019-12-31
-B|2020|Real estate business, Reportable segments [member]|384000000|-70000000|2020-12-31
-B|2020|Construction ceramics business, etc, Reportable segments[member]|4597000000|-847000000|2020-12-31
-B|2020|House financing business, Reportable segment [member]|434000000|-260000000|2020-12-31
+#|5337|ダントーホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Construction ceramics business, etc|5256000000|-568000000|2017-12-31
+B|2017|Real estate leasing business|225000000|178000000|2017-12-31
+B|2018|Construction ceramics business, etc|5250000000|-755000000|2018-12-31
+B|2018|Real estate business|586000000|385000000|2018-12-31
+B|2019|Real estate business|991000000|332000000|2019-12-31
+B|2019|Construction ceramics business, etc|5152000000|-816000000|2019-12-31
+B|2020|Real estate business|384000000|-70000000|2020-12-31
+B|2020|Construction ceramics business, etc|4597000000|-847000000|2020-12-31
+B|2020|House financing business|434000000|-260000000|2020-12-31
 B|2021|Real estate business|457000000|-57000000|2021-12-31
 B|2021|Construction ceramics business, etc|4378000000|-658000000|2021-12-31
 B|2021|House financing business|182000000|-179000000|2021-12-31

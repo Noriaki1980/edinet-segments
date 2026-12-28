@@ -1,4 +1,4 @@
-#|7701|株式会社　島津製作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|7701|株式会社　島津製作所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Measurement equipment|231561000000|37046000000|2018-03-31
 B|2018|Medical equipment|65916000000|2701000000|2018-03-31
 B|2018|Aircraft equipment|27639000000|479000000|2018-03-31

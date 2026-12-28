@@ -1,28 +1,28 @@
-#|8399|株式会社　琉球銀行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Banking business, Reportable segments [member]|41480000000|10759000000|2018-03-31
-B|2018|Leasing business, Reportable segments [member]|17254000000|774000000|2018-03-31
+#|8399|株式会社　琉球銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Banking business|41480000000|10759000000|2018-03-31
+B|2018|Leasing business|17254000000|774000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4291000000|1062000000|2018-03-31
-B|2019|Banking business, Reportable segments [member]|41077000000|7397000000|2019-03-31
-B|2019|Leasing business, Reportable segments [member]|16734000000|520000000|2019-03-31
+B|2019|Banking business|41077000000|7397000000|2019-03-31
+B|2019|Leasing business|16734000000|520000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4305000000|1142000000|2019-03-31
-B|2020|Banking business, Reportable segments [member]|41532000000|5374000000|2020-03-31
-B|2020|Leasing business, Reportable segments [member]|16897000000|573000000|2020-03-31
+B|2020|Banking business|41532000000|5374000000|2020-03-31
+B|2020|Leasing business|16897000000|573000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4305000000|1372000000|2020-03-31
-B|2021|Banking business, Reportable segments [member]|36533000000|2295000000|2021-03-31
-B|2021|Leasing business, Reportable segments [member]|16993000000|364000000|2021-03-31
-B|2021|Credit card business, Reportable segment [member]|3000000000|882000000|2021-03-31
-B|2021|Credit guarantee business, Reportable segment [member]|741000000|666000000|2021-03-31
+B|2021|Banking business|36533000000|2295000000|2021-03-31
+B|2021|Leasing business|16993000000|364000000|2021-03-31
+B|2021|Credit card business|3000000000|882000000|2021-03-31
+B|2021|Credit guarantee business|741000000|666000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10000000|18000000|2021-03-31
-B|2022|Banking business, Reportable segments [member]|37220000000|6996000000|2022-03-31
-B|2022|Leasing business, Reportable segments [member]|15960000000|535000000|2022-03-31
-B|2022|Credit card business, Reportable segment [member]|3068000000|668000000|2022-03-31
-B|2022|Credit guarantee business, Reportable segment [member]|749000000|791000000|2022-03-31
+B|2022|Banking business|37220000000|6996000000|2022-03-31
+B|2022|Leasing business|15960000000|535000000|2022-03-31
+B|2022|Credit card business|3068000000|668000000|2022-03-31
+B|2022|Credit guarantee business|749000000|791000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12000000|15000000|2022-03-31
 B|2023|Banking business|39935000000|7261000000|2023-03-31
-B|2023|Leasing business, Reportable segments [member]|15414000000|513000000|2023-03-31
+B|2023|Leasing business|15414000000|513000000|2023-03-31
 B|2023|Credit card business|2966000000|450000000|2023-03-31
 B|2023|Credit guarantee business|582000000|636000000|2023-03-31
-B|2023|IT, Reportable segment [member]|1186000000|111000000|2023-03-31
+B|2023|IT|1186000000|111000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7000000|8000000|2023-03-31
 B|2024|Banking business|42670000000|6894000000|2024-03-31
 B|2024|Leasing business|16997000000|539000000|2024-03-31
@@ -34,7 +34,7 @@ B|2025|Banking business|44054000000|6965000000|2025-03-31
 B|2025|Leasing business|18532000000|556000000|2025-03-31
 B|2025|Credit card business|3096000000|766000000|2025-03-31
 B|2025|Credit guarantee business|470000000|505000000|2025-03-31
-B|2025|IT, Reportable segment [member]|3035000000|100000000|2025-03-31
+B|2025|IT|3035000000|100000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3000000|14000000|2025-03-31
 B|2026|Banking business|54192000000|11792000000|2026-03-31
 B|2026|Leasing business|19527000000|784000000|2026-03-31

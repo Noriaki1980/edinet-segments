@@ -1,4 +1,4 @@
-#|3358|Trailhead Global Holdings株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 3 FYs
+#|3358|Trailhead Global Holdings株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 3 FYs
 B|2017|Food service business|1644520000|102319000|2017-03-31
 B|2017|Real estate leasing business|65631000|24765000|2017-03-31
 B|2017|External sales business|54930000|-43338000|2017-03-31

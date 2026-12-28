@@ -1,21 +1,21 @@
-#|5915|株式会社駒井ハルテック|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Bridge, Reportable segments[member]|12815000000|794000000|2018-03-31
-B|2018|Steel frame, Reportable segments[member]|22602000000|1993000000|2018-03-31
-B|2018|Real estate, Reportable segments [member]|430000000|329000000|2018-03-31
+#|5915|株式会社駒井ハルテック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Bridge|12815000000|794000000|2018-03-31
+B|2018|Steel frame|22602000000|1993000000|2018-03-31
+B|2018|Real estate|430000000|329000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|462000000|-188000000|2018-03-31
-B|2019|Bridge, Reportable segments[member]|14437000000|844000000|2019-03-31
-B|2019|Steel frame, Reportable segments[member]|27866000000|2337000000|2019-03-31
+B|2019|Bridge|14437000000|844000000|2019-03-31
+B|2019|Steel frame|27866000000|2337000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1284000000|-163000000|2019-03-31
-B|2019|Real estate, Reportable segments [member]|412000000|312000000|2019-03-31
-B|2020|Bridge, Reportable segments[member]|15390000000|857000000|2020-03-31
-B|2020|Steel frame, Reportable segments[member]|19282000000|656000000|2020-03-31
-B|2020|Renewable Energy and Overseas Business, Reportable segments [member]|228000000|-400000000|2020-03-31
-B|2020|Real estate, Reportable segments [member]|406000000|288000000|2020-03-31
+B|2019|Real estate|412000000|312000000|2019-03-31
+B|2020|Bridge|15390000000|857000000|2020-03-31
+B|2020|Steel frame|19282000000|656000000|2020-03-31
+B|2020|Renewable Energy and Overseas Business|228000000|-400000000|2020-03-31
+B|2020|Real estate|406000000|288000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|146000000|-20000000|2020-03-31
-B|2021|Bridge, Reportable segments[member]|13167000000|633000000|2021-03-31
-B|2021|Steel frame, Reportable segments[member]|15780000000|811000000|2021-03-31
-B|2021|Renewable Energy and Overseas Business, Reportable segments [member]|815000000|60000000|2021-03-31
-B|2021|Real estate, Reportable segments [member]|406000000|309000000|2021-03-31
+B|2021|Bridge|13167000000|633000000|2021-03-31
+B|2021|Steel frame|15780000000|811000000|2021-03-31
+B|2021|Renewable Energy and Overseas Business|815000000|60000000|2021-03-31
+B|2021|Real estate|406000000|309000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|123000000|-34000000|2021-03-31
 B|2022|Bridge|12374000000|1544000000|2022-03-31
 B|2022|Steel frame|16487000000|1236000000|2022-03-31
@@ -39,6 +39,6 @@ B|2025|Real estate|407000000|323000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|123000000|-9000000|2025-03-31
 B|2026|Bridge|13170000000|2151000000|2026-03-31
 B|2026|Steel frame|20508000000|873000000|2026-03-31
-B|2026|Renewable Energy and Overseas Business, Reportable segments [member]|190000000|-599000000|2026-03-31
+B|2026|Renewable Energy and Overseas Business|190000000|-599000000|2026-03-31
 B|2026|Real estate|410000000|328000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|134000000|-7000000|2026-03-31

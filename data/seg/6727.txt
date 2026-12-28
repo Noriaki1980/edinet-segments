@@ -1,4 +1,4 @@
-#|6727|株式会社ワコム|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6727|株式会社ワコム|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Brand Business|48173062000|6469681000|2018-03-31
 B|2018|Technology Solution Business|33647857000|5677803000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|441948000|-65318000|2018-03-31

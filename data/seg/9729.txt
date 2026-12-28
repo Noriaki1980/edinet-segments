@@ -1,37 +1,37 @@
-#|9729|株式会社トーカイ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Healthy life service, Reportable segments[member]|53665000000|5646000000|2018-03-31
-B|2018|Dispensing service, Reportable segments[member]|43042000000|3509000000|2018-03-31
-B|2018|Ecology service, Reportable segments[member]|12473000000|425000000|2018-03-31
+#|9729|株式会社トーカイ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Healthy life service|53665000000|5646000000|2018-03-31
+B|2018|Dispensing service|43042000000|3509000000|2018-03-31
+B|2018|Ecology service|12473000000|425000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|204000000|32000000|2018-03-31
-B|2019|Healthy life service, Reportable segments[member]|60529000000|5744000000|2019-03-31
-B|2019|Dispensing service, Reportable segments[member]|41817000000|2493000000|2019-03-31
-B|2019|Ecology service, Reportable segments[member]|13791000000|955000000|2019-03-31
+B|2019|Healthy life service|60529000000|5744000000|2019-03-31
+B|2019|Dispensing service|41817000000|2493000000|2019-03-31
+B|2019|Ecology service|13791000000|955000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|211000000|35000000|2019-03-31
-B|2020|Healthy life service, Reportable segments[member]|61953000000|6074000000|2020-03-31
-B|2020|Dispensing service, Reportable segments[member]|45053000000|2917000000|2020-03-31
-B|2020|Ecology service, Reportable segments[member]|13596000000|967000000|2020-03-31
+B|2020|Healthy life service|61953000000|6074000000|2020-03-31
+B|2020|Dispensing service|45053000000|2917000000|2020-03-31
+B|2020|Ecology service|13596000000|967000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|206000000|29000000|2020-03-31
-B|2021|Healthy life service, Reportable segments[member]|60631000000|5403000000|2021-03-31
-B|2021|Dispensing service, Reportable segments[member]|44098000000|3006000000|2021-03-31
-B|2021|Ecology service, Reportable segments[member]|13072000000|944000000|2021-03-31
+B|2021|Healthy life service|60631000000|5403000000|2021-03-31
+B|2021|Dispensing service|44098000000|3006000000|2021-03-31
+B|2021|Ecology service|13072000000|944000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|206000000|31000000|2021-03-31
-B|2022|Healthy life service, Reportable segments[member]|63517000000|6312000000|2022-03-31
-B|2022|Dispensing service, Reportable segments[member]|46561000000|3097000000|2022-03-31
-B|2022|Ecology service, Reportable segments[member]|13194000000|1101000000|2022-03-31
+B|2022|Healthy life service|63517000000|6312000000|2022-03-31
+B|2022|Dispensing service|46561000000|3097000000|2022-03-31
+B|2022|Ecology service|13194000000|1101000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|211000000|34000000|2022-03-31
 B|2023|Healthy life service|67088000000|6663000000|2023-03-31
-B|2023|Dispensing service, Reportable segments[member]|49334000000|2680000000|2023-03-31
+B|2023|Dispensing service|49334000000|2680000000|2023-03-31
 B|2023|Ecology service|13559000000|1032000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|202000000|16000000|2023-03-31
 B|2024|Healthy life service|71352000000|6618000000|2024-03-31
 B|2024|Dispensing service|52287000000|2795000000|2024-03-31
 B|2024|Ecology service|14396000000|1258000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|185000000|0|2024-03-31
-B|2025|Healthy life service, Reportable segments[member]|76935000000|7143000000|2025-03-31
+B|2025|Healthy life service|76935000000|7143000000|2025-03-31
 B|2025|Dispensing service|58049000000|2378000000|2025-03-31
-B|2025|Ecology service, Reportable segments[member]|14389000000|1230000000|2025-03-31
+B|2025|Ecology service|14389000000|1230000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|168000000|-11000000|2025-03-31
 B|2026|Healthy life service|81799000000|8546000000|2026-03-31
 B|2026|Dispensing service|62870000000|2430000000|2026-03-31
-B|2026|Ecology service, Reportable segments[member]|14837000000|1232000000|2026-03-31
+B|2026|Ecology service|14837000000|1232000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|157000000|-23000000|2026-03-31

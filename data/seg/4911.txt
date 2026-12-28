@@ -1,67 +1,67 @@
-#|4911|株式会社資生堂|IFRS|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Japan business, Reportable segments [member]|431026000000|83154000000|2017-12-31
-B|2017|China business, Reportable segments [member]|144266000000|11329000000|2017-12-31
-B|2017|Asia pacific business, Reportable segments [member]|54169000000|5745000000|2017-12-31
-B|2017|Americas business, Reportable segments [member]|140413000000|-10288000000|2017-12-31
-B|2017|EMEA business, Reportable segments [member]|128418000000|-3181000000|2017-12-31
-B|2017|Travel retail business, Reportable segments [member]|44495000000|12361000000|2017-12-31
-B|2017|Professional business, Reportable segments [member]|47959000000|2958000000|2017-12-31
+#|4911|株式会社資生堂|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Japan business|431026000000|83154000000|2017-12-31
+B|2017|China business|144266000000|11329000000|2017-12-31
+B|2017|Asia pacific business|54169000000|5745000000|2017-12-31
+B|2017|Americas business|140413000000|-10288000000|2017-12-31
+B|2017|EMEA business|128418000000|-3181000000|2017-12-31
+B|2017|Travel retail business|44495000000|12361000000|2017-12-31
+B|2017|Professional business|47959000000|2958000000|2017-12-31
 B|2017|Other|14314000000|-12926000000|2017-12-31
-B|2018|Japan business, Reportable segments [member]|454558000000|91430000000|2018-12-31
-B|2018|China business, Reportable segments [member]|190799000000|24514000000|2018-12-31
-B|2018|Asia pacific business, Reportable segments [member]|68120000000|7808000000|2018-12-31
-B|2018|Americas business, Reportable segments [member]|131733000000|-14775000000|2018-12-31
-B|2018|EMEA business, Reportable segments [member]|113164000000|-7988000000|2018-12-31
-B|2018|Travel retail business, Reportable segments [member]|87621000000|17606000000|2018-12-31
-B|2018|Professional business, Reportable segments [member]|20324000000|817000000|2018-12-31
+B|2018|Japan business|454558000000|91430000000|2018-12-31
+B|2018|China business|190799000000|24514000000|2018-12-31
+B|2018|Asia pacific business|68120000000|7808000000|2018-12-31
+B|2018|Americas business|131733000000|-14775000000|2018-12-31
+B|2018|EMEA business|113164000000|-7988000000|2018-12-31
+B|2018|Travel retail business|87621000000|17606000000|2018-12-31
+B|2018|Professional business|20324000000|817000000|2018-12-31
 B|2018|Other|28503000000|-6029000000|2018-12-31
-B|2019|Japan business, Reportable segments [member]|451587000000|91094000000|2019-12-31
-B|2019|China business, Reportable segments [member]|216241000000|29225000000|2019-12-31
-B|2019|Asia pacific business, Reportable segments [member]|69835000000|7426000000|2019-12-31
-B|2019|Americas business, Reportable segments [member]|124323000000|-11385000000|2019-12-31
-B|2019|EMEA business, Reportable segments [member]|118417000000|-2187000000|2019-12-31
-B|2019|Travel retail business, Reportable segments [member]|102204000000|22091000000|2019-12-31
-B|2019|Professional business, Reportable segments [member]|14685000000|336000000|2019-12-31
+B|2019|Japan business|451587000000|91094000000|2019-12-31
+B|2019|China business|216241000000|29225000000|2019-12-31
+B|2019|Asia pacific business|69835000000|7426000000|2019-12-31
+B|2019|Americas business|124323000000|-11385000000|2019-12-31
+B|2019|EMEA business|118417000000|-2187000000|2019-12-31
+B|2019|Travel retail business|102204000000|22091000000|2019-12-31
+B|2019|Professional business|14685000000|336000000|2019-12-31
 B|2019|Other|34252000000|-11148000000|2019-12-31
-B|2020|Japan business, Reportable segments [member]|303035000000|10473000000|2020-12-31
-B|2020|China business, Reportable segments [member]|235804000000|18386000000|2020-12-31
-B|2020|Asia pacific business, Reportable segments [member]|59173000000|3248000000|2020-12-31
-B|2020|Americas business, Reportable segments [member]|91410000000|-22254000000|2020-12-31
-B|2020|EMEA business, Reportable segments [member]|94280000000|-13231000000|2020-12-31
-B|2020|Travel retail business, Reportable segments [member]|98501000000|14640000000|2020-12-31
-B|2020|Professional business, Reportable segments [member]|12755000000|-34000000|2020-12-31
+B|2020|Japan business|303035000000|10473000000|2020-12-31
+B|2020|China business|235804000000|18386000000|2020-12-31
+B|2020|Asia pacific business|59173000000|3248000000|2020-12-31
+B|2020|Americas business|91410000000|-22254000000|2020-12-31
+B|2020|EMEA business|94280000000|-13231000000|2020-12-31
+B|2020|Travel retail business|98501000000|14640000000|2020-12-31
+B|2020|Professional business|12755000000|-34000000|2020-12-31
 B|2020|Other|25927000000|3475000000|2020-12-31
-B|2021|Japan business, Reportable segments [member]|276173000000|9579000000|2021-12-31
-B|2021|China business, Reportable segments [member]|274721000000|1177000000|2021-12-31
-B|2021|Asia pacific business, Reportable segments [member]|65003000000|3737000000|2021-12-31
-B|2021|Americas business, Reportable segments [member]|121369000000|-13207000000|2021-12-31
-B|2021|EMEA business, Reportable segments [member]|117040000000|2461000000|2021-12-31
-B|2021|Travel retail business, Reportable segments [member]|120460000000|21950000000|2021-12-31
-B|2021|Professional business, Reportable segments [member]|15866000000|757000000|2021-12-31
+B|2021|Japan business|276173000000|9579000000|2021-12-31
+B|2021|China business|274721000000|1177000000|2021-12-31
+B|2021|Asia pacific business|65003000000|3737000000|2021-12-31
+B|2021|Americas business|121369000000|-13207000000|2021-12-31
+B|2021|EMEA business|117040000000|2461000000|2021-12-31
+B|2021|Travel retail business|120460000000|21950000000|2021-12-31
+B|2021|Professional business|15866000000|757000000|2021-12-31
 B|2021|Other|44528000000|30977000000|2021-12-31
-B|2022|Japan business, Reportable segment [member]|237565000000|-13089000000|2022-12-31
-B|2022|China business, Reportable segment [member]|258226000000|-3941000000|2022-12-31
-B|2022|Asia pacific business, Reportable segment [member]|68017000000|4716000000|2022-12-31
-B|2022|Americas business, Reportable segment [member]|137916000000|7660000000|2022-12-31
-B|2022|EMEA business, Reportable segment [member]|128440000000|6926000000|2022-12-31
-B|2022|Travel retail business, Reportable segment [member]|163650000000|37678000000|2022-12-31
-B|2022|Professional business, Reportable segment [member]|9337000000|750000000|2022-12-31
+B|2022|Japan business|237565000000|-13089000000|2022-12-31
+B|2022|China business|258226000000|-3941000000|2022-12-31
+B|2022|Asia pacific business|68017000000|4716000000|2022-12-31
+B|2022|Americas business|137916000000|7660000000|2022-12-31
+B|2022|EMEA business|128440000000|6926000000|2022-12-31
+B|2022|Travel retail business|163650000000|37678000000|2022-12-31
+B|2022|Professional business|9337000000|750000000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|64200000000|6078000000|2022-12-31
 B|2023|Japan business|259900000000|1840000000|2023-12-31
-B|2023|China business, Reportable segment [member]|247921000000|6967000000|2023-12-31
+B|2023|China business|247921000000|6967000000|2023-12-31
 B|2023|Asia pacific business|67283000000|5069000000|2023-12-31
 B|2023|Americas business|110294000000|11200000000|2023-12-31
 B|2023|EMEA business|116949000000|3345000000|2023-12-31
 B|2023|Travel retail business|132525000000|17111000000|2023-12-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38163000000|-23330000000|2023-12-31
 B|2024|Japan business|283776000000|28072000000|2024-12-31
-B|2024|China business, Reportable segment [member]|249952000000|12271000000|2024-12-31
+B|2024|China business|249952000000|12271000000|2024-12-31
 B|2024|Asia pacific business|71650000000|6006000000|2024-12-31
 B|2024|Americas business|118547000000|242000000|2024-12-31
 B|2024|EMEA business|132665000000|3677000000|2024-12-31
 B|2024|Travel retail business|107834000000|5006000000|2024-12-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26158000000|-24912000000|2024-12-31
-B|2025|Japan business, Reportable segment [member]|295343000000|38972000000|2025-12-31
+B|2025|Japan business|295343000000|38972000000|2025-12-31
 B|2025|China and travel retail business|342244000000|64525000000|2025-12-31
 B|2025|Asia pacific business|73290000000|5079000000|2025-12-31
 B|2025|Americas business|106584000000|-11566000000|2025-12-31

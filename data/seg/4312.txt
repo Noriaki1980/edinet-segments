@@ -1,15 +1,15 @@
-#|4312|サイバネットシステム株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2022-12-31 · 7 FYs
-B|2016|CAE Solution service business, Reportable segments[member]|13165744000|2252985000|2016-12-31
-B|2016|IT Solution service business, Reportable segments[member]|2865859000|361146000|2016-12-31
-B|2017|CAE Solution service business, Reportable segments[member]|14901213000|2732314000|2017-12-31
-B|2017|IT Solution service business, Reportable segments[member]|3085911000|324801000|2017-12-31
-B|2018|CAE Solution service business, Reportable segments[member]|16345042000|2687820000|2018-12-31
-B|2018|IT Solution service business, Reportable segments[member]|3374001000|396775000|2018-12-31
-B|2019|CAE Solution service business, Reportable segments[member]|17497225000|3285907000|2019-12-31
-B|2019|IT Solution service business, Reportable segments[member]|3853420000|296676000|2019-12-31
-B|2020|CAE Solution service business, Reportable segments[member]|17570551000|4239091000|2020-12-31
-B|2020|IT Solution service business, Reportable segments[member]|4094457000|338980000|2020-12-31
-B|2021|CAE Solution service business, Reportable segments[member]|18503073000|4056904000|2021-12-31
-B|2021|IT Solution service business, Reportable segments[member]|4194468000|594288000|2021-12-31
+#|4312|サイバネットシステム株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-12-31 · 7 FYs
+B|2016|CAE Solution service business|13165744000|2252985000|2016-12-31
+B|2016|IT Solution service business|2865859000|361146000|2016-12-31
+B|2017|CAE Solution service business|14901213000|2732314000|2017-12-31
+B|2017|IT Solution service business|3085911000|324801000|2017-12-31
+B|2018|CAE Solution service business|16345042000|2687820000|2018-12-31
+B|2018|IT Solution service business|3374001000|396775000|2018-12-31
+B|2019|CAE Solution service business|17497225000|3285907000|2019-12-31
+B|2019|IT Solution service business|3853420000|296676000|2019-12-31
+B|2020|CAE Solution service business|17570551000|4239091000|2020-12-31
+B|2020|IT Solution service business|4094457000|338980000|2020-12-31
+B|2021|CAE Solution service business|18503073000|4056904000|2021-12-31
+B|2021|IT Solution service business|4194468000|594288000|2021-12-31
 B|2022|Simulation solution service|15784926000|2628170000|2022-12-31
-B|2022|IT Solution service business, Reportable segments[member]|4151478000|525091000|2022-12-31
+B|2022|IT Solution service business|4151478000|525091000|2022-12-31

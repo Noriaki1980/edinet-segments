@@ -1,29 +1,29 @@
-#|2146|ＵＴグループ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Manufacturing business, Reportable segment [member]|60822963000|4324191000|2018-03-31
-B|2018|Solution business, Reportable segment [member]|10272922000|721000000|2018-03-31
-B|2018|Engineering business, Reportable segment [member]|10655618000|238649000|2018-03-31
-B|2019|Manufacturing business, Reportable segment [member]|74880000000|6213000000|2019-03-31
-B|2019|Solution business, Reportable segment [member]|12171000000|918000000|2019-03-31
-B|2019|Engineering business, Reportable segment [member]|14051000000|1074000000|2019-03-31
-B|2020|Manufacturing business, Reportable segment [member]|70336000000|5951000000|2020-03-31
-B|2020|Solution business, Reportable segment [member]|13925000000|1031000000|2020-03-31
-B|2020|Engineering business, Reportable segment [member]|16929000000|1152000000|2020-03-31
-B|2021|Manufacturing business, Reportable segment [member]|69201000000|3437000000|2021-03-31
-B|2021|Solution business, Reportable segment [member]|29711000000|1309000000|2021-03-31
-B|2021|Engineering business, Reportable segment [member]|16218000000|2431000000|2021-03-31
-B|2022|Manufacturing business, Reportable segment [member]|104957000000|2628000000|2022-03-31
-B|2022|Solution business, Reportable segment [member]|35020000000|1168000000|2022-03-31
-B|2022|Engineering business, Reportable segment [member]|16792000000|2485000000|2022-03-31
-B|2023|Manufacturing business, Reportable segment [member]|82086000000|10988000000|2023-03-31
-B|2023|Area Business, Reportable segment [member]|51207000000|1902000000|2023-03-31
-B|2023|Solution business, Reportable segment [member]|18634000000|146000000|2023-03-31
-B|2023|Engineering business, Reportable segment [member]|9040000000|1131000000|2023-03-31
-B|2023|Overseas Business, Reportable segment [member]|9663000000|326000000|2023-03-31
+#|2146|ＵＴグループ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Manufacturing business|60822963000|4324191000|2018-03-31
+B|2018|Solution business|10272922000|721000000|2018-03-31
+B|2018|Engineering business|10655618000|238649000|2018-03-31
+B|2019|Manufacturing business|74880000000|6213000000|2019-03-31
+B|2019|Solution business|12171000000|918000000|2019-03-31
+B|2019|Engineering business|14051000000|1074000000|2019-03-31
+B|2020|Manufacturing business|70336000000|5951000000|2020-03-31
+B|2020|Solution business|13925000000|1031000000|2020-03-31
+B|2020|Engineering business|16929000000|1152000000|2020-03-31
+B|2021|Manufacturing business|69201000000|3437000000|2021-03-31
+B|2021|Solution business|29711000000|1309000000|2021-03-31
+B|2021|Engineering business|16218000000|2431000000|2021-03-31
+B|2022|Manufacturing business|104957000000|2628000000|2022-03-31
+B|2022|Solution business|35020000000|1168000000|2022-03-31
+B|2022|Engineering business|16792000000|2485000000|2022-03-31
+B|2023|Manufacturing business|82086000000|10988000000|2023-03-31
+B|2023|Area Business|51207000000|1902000000|2023-03-31
+B|2023|Solution business|18634000000|146000000|2023-03-31
+B|2023|Engineering business|9040000000|1131000000|2023-03-31
+B|2023|Overseas Business|9663000000|326000000|2023-03-31
 B|2024|Manufacturing business|65454000000|6900000000|2024-03-31
 B|2024|Area Business|63490000000|1381000000|2024-03-31
 B|2024|Solution business|17871000000|-53000000|2024-03-31
 B|2024|Engineering business|9303000000|1088000000|2024-03-31
-B|2024|Overseas Business, Reportable segment [member]|10910000000|62000000|2024-03-31
+B|2024|Overseas Business|10910000000|62000000|2024-03-31
 B|2025|Manufacturing business|65924000000|5521000000|2025-03-31
 B|2025|Area Business|67234000000|971000000|2025-03-31
 B|2025|Solution business|22101000000|654000000|2025-03-31
@@ -33,4 +33,4 @@ B|2025|Adjustments|67000000|-29000000|2025-03-31
 B|2026|Motor energy business|52036000000|4691000000|2026-03-31
 B|2026|Semiconductor business|37572000000|3422000000|2026-03-31
 B|2026|Agent business|62580000000|1989000000|2026-03-31
-B|2026|Next career business, Reportable segment [member]|14665000000|554000000|2026-03-31
+B|2026|Next career business|14665000000|554000000|2026-03-31

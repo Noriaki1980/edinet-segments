@@ -1,27 +1,27 @@
-#|6171|株式会社土木管理総合試験所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 8 FYs
-B|2018|Integrated testing service,Reportable segments|4984921000|992317000|2018-12-31
-B|2018|Ground reinforcement service,Reportable segments|506503000|42024000|2018-12-31
+#|6171|株式会社土木管理総合試験所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 8 FYs
+B|2018|Integrated testing service|4984921000|992317000|2018-12-31
+B|2018|Ground reinforcement service|506503000|42024000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|171598000|6821000|2018-12-31
-B|2019|Integrated testing service,Reportable segments|5292669000|1050397000|2019-12-31
-B|2019|Ground reinforcement service,Reportable segments|647260000|60231000|2019-12-31
+B|2019|Integrated testing service|5292669000|1050397000|2019-12-31
+B|2019|Ground reinforcement service|647260000|60231000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|126332000|-692000|2019-12-31
-B|2020|Integrated testing service,Reportable segments|5513554000|1047487000|2020-12-31
-B|2020|Ground reinforcement service,Reportable segments|567525000|39780000|2020-12-31
+B|2020|Integrated testing service|5513554000|1047487000|2020-12-31
+B|2020|Ground reinforcement service|567525000|39780000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|126900000|-2892000|2020-12-31
-B|2021|Integrated testing service,Reportable segments|6279127000|1161053000|2021-12-31
-B|2021|Ground reinforcement service,Reportable segments|570774000|39411000|2021-12-31
+B|2021|Integrated testing service|6279127000|1161053000|2021-12-31
+B|2021|Ground reinforcement service|570774000|39411000|2021-12-31
 B|2021|Software development and sales|438881000|68601000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52500000|2430000|2021-12-31
-B|2022|Integrated testing service,Reportable segments|5871785000|1084308000|2022-12-31
-B|2022|Ground reinforcement service,Reportable segments|555782000|31093000|2022-12-31
+B|2022|Integrated testing service|5871785000|1084308000|2022-12-31
+B|2022|Ground reinforcement service|555782000|31093000|2022-12-31
 B|2022|Software development and sales|531290000|158224000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|39912000|6449000|2022-12-31
-B|2023|Integrated testing service,Reportable segments|6214191000|1163942000|2023-12-31
-B|2023|Ground reinforcement service,Reportable segments|485785000|23167000|2023-12-31
+B|2023|Integrated testing service|6214191000|1163942000|2023-12-31
+B|2023|Ground reinforcement service|485785000|23167000|2023-12-31
 B|2023|Software development and sales|582646000|132647000|2023-12-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44010000|4468000|2023-12-31
-B|2024|Integrated testing service,Reportable segments|6121970000|1242634000|2024-12-31
-B|2024|Ground reinforcement service,Reportable segments|533940000|34787000|2024-12-31
+B|2024|Integrated testing service|6121970000|1242634000|2024-12-31
+B|2024|Ground reinforcement service|533940000|34787000|2024-12-31
 B|2024|Software development and sales|638697000|193390000|2024-12-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51440000|75000|2024-12-31
 B|2025|Integrated testing service|6129159000|1252414000|2025-12-31

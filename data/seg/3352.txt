@@ -1,4 +1,4 @@
-#|3352|株式会社バッファロー|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 7 FYs
+#|3352|株式会社バッファロー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 7 FYs
 B|2020|Autobacks segment|9005461000|792374000|2020-03-31
 B|2020|Restaurant business segment|62226000|-25186000|2020-03-31
 B|2021|Autobacks segment|9184315000|722574000|2021-03-31

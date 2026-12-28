@@ -1,4 +1,4 @@
-#|2801|キッコーマン株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|2801|キッコーマン株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Domestic Foods-Manufacturing and Sales|170907000000|10385000000|2018-03-31
 B|2018|Domestic Others|7579000000|1465000000|2018-03-31
 B|2018|Overseas Foods-Manufacturing and Sales|78043000000|17791000000|2018-03-31

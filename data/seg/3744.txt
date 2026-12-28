@@ -1,15 +1,15 @@
-#|3744|サイオス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Open systems infrastructure business, Reportable segments[member]|6834028000|143339000|2017-12-31
-B|2017|Application business, Reportable segment [member]|5636154000|177401000|2017-12-31
+#|3744|サイオス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Open systems infrastructure business|6834028000|143339000|2017-12-31
+B|2017|Application business|5636154000|177401000|2017-12-31
 B|2017|Adjustments|120000|120000|2017-12-31
-B|2018|Open systems infrastructure business, Reportable segments[member]|7231026000|115632000|2018-12-31
-B|2018|Application business, Reportable segment [member]|5568514000|174966000|2018-12-31
+B|2018|Open systems infrastructure business|7231026000|115632000|2018-12-31
+B|2018|Application business|5568514000|174966000|2018-12-31
 B|2018|Adjustments|210000|210000|2018-12-31
-B|2019|Open systems infrastructure business, Reportable segments[member]|7695447000|58918000|2019-12-31
-B|2019|Application business, Reportable segment [member]|5991227000|-4221000|2019-12-31
+B|2019|Open systems infrastructure business|7695447000|58918000|2019-12-31
+B|2019|Application business|5991227000|-4221000|2019-12-31
 B|2019|Adjustments|240000|240000|2019-12-31
-B|2020|Open systems infrastructure business, Reportable segments[member]|8883868000|244046000|2020-12-31
-B|2020|Application business, Reportable segment [member]|5957630000|-8115000|2020-12-31
+B|2020|Open systems infrastructure business|8883868000|244046000|2020-12-31
+B|2020|Application business|5957630000|-8115000|2020-12-31
 B|2020|Adjustments|240000|240000|2020-12-31
 B|2021|Open systems infrastructure business|9588328000|352955000|2021-12-31
 B|2021|Application business|6136443000|4738000|2021-12-31

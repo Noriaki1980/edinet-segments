@@ -1,15 +1,15 @@
-#|4581|大正製薬ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2023-03-31 · 7 FYs
+#|4581|大正製薬ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 7 FYs
 B|2017|Self-Medication Operation Group|179992000000|30106000000|2017-03-31
 B|2017|Prescription Pharmaceutical Operation Group|99781000000|3352000000|2017-03-31
 B|2018|Self-Medication Operation Group|183996000000|30162000000|2018-03-31
 B|2018|Prescription Pharmaceutical Operation Group|96096000000|8207000000|2018-03-31
-B|2019|Self-Medication Operation Group, Reportable segments [member]|180123000000|30287000000|2019-03-31
-B|2019|Prescription Pharmaceutical Operation Group, Reportable segments [member]|81428000000|2685000000|2019-03-31
-B|2020|Self-Medication Operation Group, Reportable segments [member]|220027000000|19017000000|2020-03-31
-B|2020|Prescription Pharmaceutical Operation Group, Reportable segments [member]|68500000000|4144000000|2020-03-31
-B|2021|Self-Medication Operation Group, Reportable segments [member]|226878000000|19395000000|2021-03-31
-B|2021|Prescription Pharmaceutical Operation Group, Reportable segments [member]|55101000000|2495000000|2021-03-31
-B|2022|Self-Medication Operation Group, Reportable segments [member]|229659000000|14128000000|2022-03-31
-B|2022|Prescription Pharmaceutical Operation Group, Reportable segments [member]|38543000000|-1319000000|2022-03-31
-B|2023|Self-Medication Operation Group, Reportable segments [member]|263711000000|29388000000|2023-03-31
+B|2019|Self-Medication Operation Group|180123000000|30287000000|2019-03-31
+B|2019|Prescription Pharmaceutical Operation Group|81428000000|2685000000|2019-03-31
+B|2020|Self-Medication Operation Group|220027000000|19017000000|2020-03-31
+B|2020|Prescription Pharmaceutical Operation Group|68500000000|4144000000|2020-03-31
+B|2021|Self-Medication Operation Group|226878000000|19395000000|2021-03-31
+B|2021|Prescription Pharmaceutical Operation Group|55101000000|2495000000|2021-03-31
+B|2022|Self-Medication Operation Group|229659000000|14128000000|2022-03-31
+B|2022|Prescription Pharmaceutical Operation Group|38543000000|-1319000000|2022-03-31
+B|2023|Self-Medication Operation Group|263711000000|29388000000|2023-03-31
 B|2023|Prescription Pharmaceutical Operation Group|37669000000|-4513000000|2023-03-31

@@ -1,39 +1,39 @@
-#|4350|株式会社メディカルシステムネットワーク|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Medicine and other network, Reportable segments [member]|1136000000|1949000000|2018-03-31
-B|2018|Dispensing pharmacy, Reportable segments [member]|87160000000|3060000000|2018-03-31
-B|2018|Rental facility related, Reportable segments [member]|1483000000|-182000000|2018-03-31
-B|2018|lunch catering business, Reportable segments [member]|4103000000|45000000|2018-03-31
+#|4350|株式会社メディカルシステムネットワーク|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Medicine and other network|1136000000|1949000000|2018-03-31
+B|2018|Dispensing pharmacy|87160000000|3060000000|2018-03-31
+B|2018|Rental facility related|1483000000|-182000000|2018-03-31
+B|2018|lunch catering business|4103000000|45000000|2018-03-31
 B|2018|Other|92000000|-97000000|2018-03-31
-B|2019|Medicine and other network, Reportable segments [member]|1552000000|2331000000|2019-03-31
-B|2019|Dispensing pharmacy, Reportable segments [member]|90703000000|1068000000|2019-03-31
-B|2019|Rental facility related, Reportable segments [member]|2645000000|-84000000|2019-03-31
-B|2019|lunch catering business, Reportable segments [member]|3161000000|34000000|2019-03-31
+B|2019|Medicine and other network|1552000000|2331000000|2019-03-31
+B|2019|Dispensing pharmacy|90703000000|1068000000|2019-03-31
+B|2019|Rental facility related|2645000000|-84000000|2019-03-31
+B|2019|lunch catering business|3161000000|34000000|2019-03-31
 B|2019|Other|169000000|-136000000|2019-03-31
-B|2020|Community pharmacy network segment, Reportable segment [member]|99616000000|3743000000|2020-03-31
-B|2020|Rental facility related, Reportable segments [member]|2661000000|45000000|2020-03-31
-B|2020|lunch catering business, Reportable segments [member]|2797000000|-43000000|2020-03-31
+B|2020|Community pharmacy network segment|99616000000|3743000000|2020-03-31
+B|2020|Rental facility related|2661000000|45000000|2020-03-31
+B|2020|lunch catering business|2797000000|-43000000|2020-03-31
 B|2020|Other|165000000|-71000000|2020-03-31
-B|2021|Community pharmacy network segment, Reportable segment [member]|99211000000|5703000000|2021-03-31
-B|2021|Rental facility related, Reportable segments [member]|2342000000|32000000|2021-03-31
+B|2021|Community pharmacy network segment|99211000000|5703000000|2021-03-31
+B|2021|Rental facility related|2342000000|32000000|2021-03-31
 B|2021|Other|229000000|-31000000|2021-03-31
-B|2021|lunch catering business, Reportable segments [member]|2474000000|-21000000|2021-03-31
-B|2022|Community pharmacy network segment, Reportable segment [member]|101457000000|6117000000|2022-03-31
-B|2022|Rental facility related, Reportable segments [member]|2599000000|39000000|2022-03-31
+B|2021|lunch catering business|2474000000|-21000000|2021-03-31
+B|2022|Community pharmacy network segment|101457000000|6117000000|2022-03-31
+B|2022|Rental facility related|2599000000|39000000|2022-03-31
 B|2022|Other|305000000|-12000000|2022-03-31
-B|2022|lunch catering business, Reportable segments [member]|2322000000|1000000|2022-03-31
+B|2022|lunch catering business|2322000000|1000000|2022-03-31
 B|2023|Community pharmacy network segment|104366000000|5887000000|2023-03-31
 B|2023|Rental facility related|2590000000|-92000000|2023-03-31
 B|2023|Other|304000000|-22000000|2023-03-31
 B|2023|lunch catering business|2289000000|-65000000|2023-03-31
-B|2024|Community pharmacy network segment, Reportable segment [member]|109854000000|6433000000|2024-03-31
+B|2024|Community pharmacy network segment|109854000000|6433000000|2024-03-31
 B|2024|Rental facility related|2833000000|158000000|2024-03-31
 B|2024|Other|314000000|-43000000|2024-03-31
 B|2024|lunch catering business|2359000000|-43000000|2024-03-31
-B|2025|Community pharmacy network segment, Reportable segment [member]|116918000000|5626000000|2025-03-31
+B|2025|Community pharmacy network segment|116918000000|5626000000|2025-03-31
 B|2025|Rental facility related|2767000000|190000000|2025-03-31
 B|2025|lunch catering business|2359000000|10000000|2025-03-31
 B|2025|Other|342000000|-29000000|2025-03-31
-B|2026|Community pharmacy network segment, Reportable segment [member]|127140000000|6025000000|2026-03-31
-B|2026|Rental facility related, Reportable segments [member]|2421000000|155000000|2026-03-31
+B|2026|Community pharmacy network segment|127140000000|6025000000|2026-03-31
+B|2026|Rental facility related|2421000000|155000000|2026-03-31
 B|2026|Other|336000000|-22000000|2026-03-31
-B|2026|lunch catering business, Reportable segments [member]|2287000000|-18000000|2026-03-31
+B|2026|lunch catering business|2287000000|-18000000|2026-03-31

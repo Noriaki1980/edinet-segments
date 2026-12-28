@@ -1,55 +1,55 @@
-#|7932|株式会社ニッピ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Collagen casing and material, Reportable segments[member]|8752000000|123000000|2018-03-31
-B|2018|Gelatin and peptide related, Reportable segments[member]|9521000000|1104000000|2018-03-31
-B|2018|Cosmetics, Reportable segments[member]|4008000000|108000000|2018-03-31
-B|2018|Leather related, Reportable segments[member]|11308000000|515000000|2018-03-31
-B|2018|Real estate and lease, Reportable segments[member]|775000000|1439000000|2018-03-31
-B|2018|Foodstuff and other, Reportable segments[member]|7771000000|179000000|2018-03-31
-B|2019|Collagen casing and material, Reportable segments[member]|9242000000|-800000000|2019-03-31
-B|2019|Gelatin and peptide related, Reportable segments[member]|9932000000|870000000|2019-03-31
-B|2019|Cosmetics, Reportable segments[member]|4407000000|143000000|2019-03-31
-B|2019|Leather related, Reportable segments[member]|10834000000|324000000|2019-03-31
-B|2019|Foodstuff and other, Reportable segments[member]|8457000000|171000000|2019-03-31
-B|2019|Real estate and lease, Reportable segments[member]|776000000|1483000000|2019-03-31
-B|2020|Collagen casing and material, Reportable segments[member]|9585000000|664000000|2020-03-31
-B|2020|Gelatin and peptide related, Reportable segments[member]|9970000000|883000000|2020-03-31
-B|2020|Cosmetics, Reportable segments[member]|4639000000|180000000|2020-03-31
-B|2020|Leather related, Reportable segments[member]|9569000000|335000000|2020-03-31
-B|2020|Foodstuff and other, Reportable segments[member]|7906000000|229000000|2020-03-31
-B|2020|Real estate and lease, Reportable segments[member]|740000000|1016000000|2020-03-31
-B|2021|Collagen casing and material, Reportable segments[member]|8268000000|1034000000|2021-03-31
-B|2021|Gelatin and peptide related, Reportable segments[member]|9119000000|278000000|2021-03-31
-B|2021|Cosmetics, Reportable segments[member]|5204000000|312000000|2021-03-31
-B|2021|Leather related, Reportable segments[member]|5174000000|-128000000|2021-03-31
-B|2021|Real estate and lease, Reportable segments[member]|732000000|700000000|2021-03-31
-B|2021|Foodstuff and other, Reportable segments[member]|7096000000|162000000|2021-03-31
+#|7932|株式会社ニッピ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Collagen casing and material|8752000000|123000000|2018-03-31
+B|2018|Gelatin and peptide related|9521000000|1104000000|2018-03-31
+B|2018|Cosmetics|4008000000|108000000|2018-03-31
+B|2018|Leather related|11308000000|515000000|2018-03-31
+B|2018|Real estate and lease|775000000|1439000000|2018-03-31
+B|2018|Foodstuff and other|7771000000|179000000|2018-03-31
+B|2019|Collagen casing and material|9242000000|-800000000|2019-03-31
+B|2019|Gelatin and peptide related|9932000000|870000000|2019-03-31
+B|2019|Cosmetics|4407000000|143000000|2019-03-31
+B|2019|Leather related|10834000000|324000000|2019-03-31
+B|2019|Foodstuff and other|8457000000|171000000|2019-03-31
+B|2019|Real estate and lease|776000000|1483000000|2019-03-31
+B|2020|Collagen casing and material|9585000000|664000000|2020-03-31
+B|2020|Gelatin and peptide related|9970000000|883000000|2020-03-31
+B|2020|Cosmetics|4639000000|180000000|2020-03-31
+B|2020|Leather related|9569000000|335000000|2020-03-31
+B|2020|Foodstuff and other|7906000000|229000000|2020-03-31
+B|2020|Real estate and lease|740000000|1016000000|2020-03-31
+B|2021|Collagen casing and material|8268000000|1034000000|2021-03-31
+B|2021|Gelatin and peptide related|9119000000|278000000|2021-03-31
+B|2021|Cosmetics|5204000000|312000000|2021-03-31
+B|2021|Leather related|5174000000|-128000000|2021-03-31
+B|2021|Real estate and lease|732000000|700000000|2021-03-31
+B|2021|Foodstuff and other|7096000000|162000000|2021-03-31
 B|2022|Collagen casing and material|8879000000|1279000000|2022-03-31
 B|2022|Gelatin and peptide related|10385000000|579000000|2022-03-31
 B|2022|Cosmetics|6012000000|725000000|2022-03-31
 B|2022|Leather related|6324000000|-133000000|2022-03-31
 B|2022|Foodstuff and other|6890000000|168000000|2022-03-31
-B|2022|Real estate and lease, Reportable segments[member]|856000000|651000000|2022-03-31
+B|2022|Real estate and lease|856000000|651000000|2022-03-31
 B|2023|Collagen casing and material|9334000000|379000000|2023-03-31
-B|2023|Gelatin and peptide related, Reportable segments[member]|12263000000|712000000|2023-03-31
+B|2023|Gelatin and peptide related|12263000000|712000000|2023-03-31
 B|2023|Cosmetics|6544000000|872000000|2023-03-31
 B|2023|Leather related|7315000000|113000000|2023-03-31
 B|2023|Foodstuff and other|8492000000|304000000|2023-03-31
-B|2023|Real estate and lease, Reportable segments[member]|860000000|656000000|2023-03-31
+B|2023|Real estate and lease|860000000|656000000|2023-03-31
 B|2024|Collagen casing and material|9497000000|969000000|2024-03-31
-B|2024|Gelatin and peptide related, Reportable segments[member]|13923000000|1612000000|2024-03-31
+B|2024|Gelatin and peptide related|13923000000|1612000000|2024-03-31
 B|2024|Cosmetics|7588000000|1042000000|2024-03-31
-B|2024|Leather related, Reportable segments[member]|7593000000|359000000|2024-03-31
+B|2024|Leather related|7593000000|359000000|2024-03-31
 B|2024|Foodstuff and other|9382000000|424000000|2024-03-31
 B|2024|Real estate and lease|1061000000|849000000|2024-03-31
 B|2025|Collagen casing and material|9328000000|1165000000|2025-03-31
-B|2025|Gelatin and peptide related, Reportable segments[member]|13242000000|1592000000|2025-03-31
+B|2025|Gelatin and peptide related|13242000000|1592000000|2025-03-31
 B|2025|Cosmetics|7704000000|1015000000|2025-03-31
 B|2025|Leather related|7227000000|210000000|2025-03-31
 B|2025|Real estate and lease|1061000000|837000000|2025-03-31
 B|2025|Foodstuff and other|10577000000|591000000|2025-03-31
 B|2026|Collagen casing and material|9236000000|812000000|2026-03-31
 B|2026|Gelatin and peptide related|12585000000|2376000000|2026-03-31
-B|2026|Cosmetics, Reportable segments[member]|8256000000|1339000000|2026-03-31
+B|2026|Cosmetics|8256000000|1339000000|2026-03-31
 B|2026|Leather related|5852000000|167000000|2026-03-31
 B|2026|Foodstuff and other|10263000000|567000000|2026-03-31
 B|2026|Real estate and lease|1058000000|827000000|2026-03-31

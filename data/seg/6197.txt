@@ -1,4 +1,4 @@
-#|6197|株式会社ソラスト|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6197|株式会社ソラスト|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Medical support services|53601346000|5601099000|2018-03-31
 B|2018|Nursing care and child care services|20095442000|1046572000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|632471000|-328625000|2018-03-31

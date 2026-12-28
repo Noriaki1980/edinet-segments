@@ -1,19 +1,19 @@
-#|7446|東北化学薬品株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
-B|2018|Pharmaceutical products, Reportable segments[member]|15396457000|1321356000|2018-09-30
-B|2018|Reagent for clinical test, Reportable segments[member]|12421143000|1197195000|2018-09-30
-B|2018|Food, Reportable segments[member]|3352101000|277837000|2018-09-30
+#|7446|東北化学薬品株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Pharmaceutical products|15396457000|1321356000|2018-09-30
+B|2018|Reagent for clinical test|12421143000|1197195000|2018-09-30
+B|2018|Food|3352101000|277837000|2018-09-30
 B|2018|Other|560860000|69176000|2018-09-30
-B|2019|Pharmaceutical products, Reportable segments[member]|14864478000|1258465000|2019-09-30
-B|2019|Reagent for clinical test, Reportable segments[member]|12270343000|1149379000|2019-09-30
-B|2019|Food, Reportable segments[member]|3340517000|264119000|2019-09-30
+B|2019|Pharmaceutical products|14864478000|1258465000|2019-09-30
+B|2019|Reagent for clinical test|12270343000|1149379000|2019-09-30
+B|2019|Food|3340517000|264119000|2019-09-30
 B|2019|Other|538513000|85545000|2019-09-30
-B|2020|Pharmaceutical products, Reportable segments[member]|15451442000|1277710000|2020-09-30
-B|2020|Reagent for clinical test, Reportable segments[member]|11927750000|1168665000|2020-09-30
-B|2020|Food, Reportable segments[member]|3211930000|255776000|2020-09-30
+B|2020|Pharmaceutical products|15451442000|1277710000|2020-09-30
+B|2020|Reagent for clinical test|11927750000|1168665000|2020-09-30
+B|2020|Food|3211930000|255776000|2020-09-30
 B|2020|Other|449550000|78428000|2020-09-30
-B|2021|Pharmaceutical products, Reportable segments[member]|17818150000|1411863000|2021-09-30
-B|2021|Reagent for clinical test, Reportable segments[member]|14670796000|1433973000|2021-09-30
-B|2021|Food, Reportable segments[member]|3315054000|261288000|2021-09-30
+B|2021|Pharmaceutical products|17818150000|1411863000|2021-09-30
+B|2021|Reagent for clinical test|14670796000|1433973000|2021-09-30
+B|2021|Food|3315054000|261288000|2021-09-30
 B|2021|Other|417461000|67924000|2021-09-30
 B|2022|Pharmaceutical products|18005751000|1584421000|2022-09-30
 B|2022|Reagent for clinical test|15637986000|1577069000|2022-09-30
@@ -26,7 +26,7 @@ B|2023|Other|369579000|59925000|2023-09-30
 B|2024|Industry sales group|16098573000|1578019000|2024-09-30
 B|2024|Medical sales group|14125187000|1335498000|2024-09-30
 B|2024|Academia, Life science sales group|1931915000|226099000|2024-09-30
-B|2025|Industry sales group, Reportable segment [member]|17859225000|1662368000|2025-09-30
+B|2025|Industry sales group|17859225000|1662368000|2025-09-30
 B|2025|Medical sales group|14144235000|1322887000|2025-09-30
 B|2025|Academia, Life science sales group|2439164000|300797000|2025-09-30
 B|2026|Industry sales group|18928788000|1814860000|2026-09-30

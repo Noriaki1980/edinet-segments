@@ -1,12 +1,12 @@
-#|2191|テラ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2020-12-31 · 5 FYs
-B|2016|Cell Therapy Business, Reportable segments [member]|807078000|-517186000|2016-12-31
-B|2016|Medical Support Business, Reportable segments [member]|994758000|-10345000|2016-12-31
-B|2017|Cell Therapy Business, Reportable segments [member]|518505000|49544000|2017-12-31
-B|2017|Medical Support Business, Reportable segments [member]|439139000|-37774000|2017-12-31
-B|2018|Cell Therapy Business, Reportable segments [member]|367191000|-440998000|2018-12-31
-B|2018|Medical Support Business, Reportable segments [member]|79019000|-22480000|2018-12-31
-B|2018|Pharmaceutical Business, Reportable segments [member]|70000000|-223912000|2018-12-31
-B|2019|Cell Therapy Business, Reportable segments [member]|167082000|-765217000|2019-12-31
-B|2019|Medical Support Business, Reportable segments [member]|35100000|-12398000|2019-12-31
-B|2020|Cell Therapy Business, Reportable segments [member]|76360000|-1419153000|2020-12-31
+#|2191|テラ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-12-31 · 5 FYs
+B|2016|Cell Therapy Business|807078000|-517186000|2016-12-31
+B|2016|Medical Support Business|994758000|-10345000|2016-12-31
+B|2017|Cell Therapy Business|518505000|49544000|2017-12-31
+B|2017|Medical Support Business|439139000|-37774000|2017-12-31
+B|2018|Cell Therapy Business|367191000|-440998000|2018-12-31
+B|2018|Medical Support Business|79019000|-22480000|2018-12-31
+B|2018|Pharmaceutical Business|70000000|-223912000|2018-12-31
+B|2019|Cell Therapy Business|167082000|-765217000|2019-12-31
+B|2019|Medical Support Business|35100000|-12398000|2019-12-31
+B|2020|Cell Therapy Business|76360000|-1419153000|2020-12-31
 B|2020|Adjustments|0|304180000|2020-12-31

@@ -1,21 +1,21 @@
-#|4997|日本農薬株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2019|Agrochemicals, Reportable segments[member]|57395000000|2444000000|2019-03-31
-B|2019|Chemicals other than agrochemicals, Reportable segments[member]|3943000000|1276000000|2019-03-31
+#|4997|日本農薬株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2019|Agrochemicals|57395000000|2444000000|2019-03-31
+B|2019|Chemicals other than agrochemicals|3943000000|1276000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1921000000|418000000|2019-03-31
-B|2019|Agrochemicals, Reportable segments[member]|57395000000|2444000000|2019-09-30
-B|2019|Chemicals other than agrochemicals, Reportable segments[member]|3943000000|1276000000|2019-09-30
+B|2019|Agrochemicals|57395000000|2444000000|2019-09-30
+B|2019|Chemicals other than agrochemicals|3943000000|1276000000|2019-09-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1921000000|418000000|2019-09-30
-B|2020|Agrochemicals, Reportable segments[member]|32740000000|3507000000|2020-03-31
-B|2020|Chemicals other than agrochemicals, Reportable segments[member]|1855000000|639000000|2020-03-31
+B|2020|Agrochemicals|32740000000|3507000000|2020-03-31
+B|2020|Chemicals other than agrochemicals|1855000000|639000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1078000000|258000000|2020-03-31
-B|2021|Agrochemicals, Reportable segments[member]|65386000000|5998000000|2021-03-31
-B|2021|Chemicals other than agrochemicals, Reportable segments[member]|4279000000|1470000000|2021-03-31
+B|2021|Agrochemicals|65386000000|5998000000|2021-03-31
+B|2021|Chemicals other than agrochemicals|4279000000|1470000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1859000000|382000000|2021-03-31
-B|2022|Agrochemicals, Reportable segments[member]|76801000000|6240000000|2022-03-31
-B|2022|Chemicals other than agrochemicals, Reportable segments[member]|3465000000|960000000|2022-03-31
+B|2022|Agrochemicals|76801000000|6240000000|2022-03-31
+B|2022|Chemicals other than agrochemicals|3465000000|960000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1643000000|301000000|2022-03-31
-B|2023|Agrochemicals, Reportable segments[member]|96552000000|8410000000|2023-03-31
-B|2023|Chemicals other than agrochemicals, Reportable segments[member]|3766000000|948000000|2023-03-31
+B|2023|Agrochemicals|96552000000|8410000000|2023-03-31
+B|2023|Chemicals other than agrochemicals|3766000000|948000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1770000000|330000000|2023-03-31
 B|2024|Agrochemicals|97552000000|7160000000|2024-03-31
 B|2024|Chemicals other than agrochemicals|3756000000|889000000|2024-03-31
@@ -24,5 +24,5 @@ B|2025|Agrochemicals|94571000000|8730000000|2025-03-31
 B|2025|Chemicals other than agrochemicals|3520000000|476000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1874000000|317000000|2025-03-31
 B|2026|Agrochemicals|105455000000|10666000000|2026-03-31
-B|2026|Chemicals other than agrochemicals, Reportable segments[member]|4173000000|769000000|2026-03-31
+B|2026|Chemicals other than agrochemicals|4173000000|769000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2193000000|429000000|2026-03-31

@@ -1,24 +1,24 @@
-#|3900|株式会社クラウドワークス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
-B|2017|Direct matching, Reportable segment [member]|679079000|-112711000|2017-09-30
-B|2017|Agent matching, Reportable segment [member]|2246866000|-220353000|2017-09-30
-B|2018|Direct matching, Reportable segment [member]|976623000|53489000|2018-09-30
-B|2018|Agent matching, Reportable segment [member]|3674027000|23942000|2018-09-30
-B|2018|Business solution, Reportable segment [member]|1983798000|79605000|2018-09-30
-B|2018|Fintech, Reportable segment [member]|394000|-54582000|2018-09-30
-B|2019|Direct matching, Reportable segment [member]|1122342000|-63062000|2019-09-30
-B|2019|Agent matching, Reportable segment [member]|4852688000|117671000|2019-09-30
-B|2019|Business solution, Reportable segment [member]|2575653000|23504000|2019-09-30
-B|2019|Fintech, Reportable segment [member]|912000|-93939000|2019-09-30
-B|2019|Investment development business, Reportable segment [member]|198216000|148571000|2019-09-30
-B|2020|Matching business, Reportable segment [member]|6302964000|-249791000|2020-09-30
-B|2020|Project Contract business, Reportable segment [member]|2280574000|80695000|2020-09-30
-B|2020|SaaS business, Reportable segment [member]|71675000|-88780000|2020-09-30
+#|3900|株式会社クラウドワークス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+B|2017|Direct matching|679079000|-112711000|2017-09-30
+B|2017|Agent matching|2246866000|-220353000|2017-09-30
+B|2018|Direct matching|976623000|53489000|2018-09-30
+B|2018|Agent matching|3674027000|23942000|2018-09-30
+B|2018|Business solution|1983798000|79605000|2018-09-30
+B|2018|Fintech|394000|-54582000|2018-09-30
+B|2019|Direct matching|1122342000|-63062000|2019-09-30
+B|2019|Agent matching|4852688000|117671000|2019-09-30
+B|2019|Business solution|2575653000|23504000|2019-09-30
+B|2019|Fintech|912000|-93939000|2019-09-30
+B|2019|Investment development business|198216000|148571000|2019-09-30
+B|2020|Matching business|6302964000|-249791000|2020-09-30
+B|2020|Project Contract business|2280574000|80695000|2020-09-30
+B|2020|SaaS business|71675000|-88780000|2020-09-30
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|73135000|-37767000|2020-09-30
 B|2022|Matching business|10340130000|1182288000|2022-09-30
 B|2022|SaaS business|231553000|-223566000|2022-09-30
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2867000|-25886000|2022-09-30
 B|2023|Matching business|12755174000|1322535000|2023-09-30
-B|2023|SaaS business, Reportable segment [member]|421630000|-197907000|2023-09-30
+B|2023|SaaS business|421630000|-197907000|2023-09-30
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33850000|28908000|2023-09-30
 B|2024|Matching business|16235257000|1351854000|2024-09-30
 B|2024|SaaS business|768251000|-71463000|2024-09-30

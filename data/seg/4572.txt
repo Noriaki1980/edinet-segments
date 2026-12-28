@@ -1,12 +1,12 @@
-#|4572|カルナバイオサイエンス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2023-12-31 · 7 FYs
-B|2016|Drug discovery support business, Reportable segments[member]|712670000|192059000|2016-12-31
-B|2016|Drug discovery business, Reportable segments[member]|98928000|-616036000|2016-12-31
-B|2018|Drug discovery support business, Reportable segments[member]|704691000|117468000|2018-12-31
-B|2018|Drug discovery business, Reportable segments[member]|50000000|-1261987000|2018-12-31
-B|2019|Drug discovery business, Reportable segments[member]|2128000000|577230000|2019-12-31
-B|2019|Drug discovery support business, Reportable segments[member]|1079423000|400547000|2019-12-31
-B|2020|Drug discovery business, Reportable segments[member]|53025000|-1515809000|2020-12-31
-B|2020|Drug discovery support business, Reportable segments[member]|1080321000|458741000|2020-12-31
+#|4572|カルナバイオサイエンス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-12-31 · 7 FYs
+B|2016|Drug discovery support business|712670000|192059000|2016-12-31
+B|2016|Drug discovery business|98928000|-616036000|2016-12-31
+B|2018|Drug discovery support business|704691000|117468000|2018-12-31
+B|2018|Drug discovery business|50000000|-1261987000|2018-12-31
+B|2019|Drug discovery business|2128000000|577230000|2019-12-31
+B|2019|Drug discovery support business|1079423000|400547000|2019-12-31
+B|2020|Drug discovery business|53025000|-1515809000|2020-12-31
+B|2020|Drug discovery support business|1080321000|458741000|2020-12-31
 B|2021|Drug discovery business|1128000000|-820156000|2021-12-31
 B|2021|Drug discovery support business|889529000|289021000|2021-12-31
 B|2022|Drug discovery business|286045000|-1722641000|2022-12-31

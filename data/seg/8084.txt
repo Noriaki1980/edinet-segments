@@ -1,20 +1,20 @@
-#|8084|株式会社RYODEN|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|FA systems, Reportable segment [member]|45843000000|1926000000|2018-03-31
-B|2018|Cooling and heating systems, Reportable segment [member]|25696000000|528000000|2018-03-31
-B|2018|IT and facilities systems, Reportable segment [member]|6318000000|131000000|2018-03-31
-B|2018|Electronics, Reportable segments [member]|158635000000|2492000000|2018-03-31
-B|2019|FA systems, Reportable segment [member]|46594000000|2000000000|2019-03-31
-B|2019|Electronics, Reportable segments [member]|157440000000|2464000000|2019-03-31
-B|2019|Cooling and heating systems, Reportable segment [member]|27414000000|1139000000|2019-03-31
-B|2019|ICT and facilities systems, Reportable segment [member]|8863000000|163000000|2019-03-31
-B|2020|FA systems, Reportable segment [member]|41460000000|1312000000|2020-03-31
-B|2020|Electronics, Reportable segments [member]|146136000000|2194000000|2020-03-31
-B|2020|Cooling and heating systems, Reportable segment [member]|31500000000|1580000000|2020-03-31
-B|2020|ICT and facilities systems, Reportable segment [member]|10990000000|627000000|2020-03-31
-B|2021|FA systems, Reportable segment [member]|35713000000|572000000|2021-03-31
-B|2021|ICT systems, Reportable segment [member]|7605000000|292000000|2021-03-31
-B|2021|Electronics, Reportable segments [member]|126243000000|1616000000|2021-03-31
-B|2021|Cooling and heating / building systems, Reportable segment [member]|27278000000|1197000000|2021-03-31
+#|8084|株式会社RYODEN|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|FA systems|45843000000|1926000000|2018-03-31
+B|2018|Cooling and heating systems|25696000000|528000000|2018-03-31
+B|2018|IT and facilities systems|6318000000|131000000|2018-03-31
+B|2018|Electronics|158635000000|2492000000|2018-03-31
+B|2019|FA systems|46594000000|2000000000|2019-03-31
+B|2019|Electronics|157440000000|2464000000|2019-03-31
+B|2019|Cooling and heating systems|27414000000|1139000000|2019-03-31
+B|2019|ICT and facilities systems|8863000000|163000000|2019-03-31
+B|2020|FA systems|41460000000|1312000000|2020-03-31
+B|2020|Electronics|146136000000|2194000000|2020-03-31
+B|2020|Cooling and heating systems|31500000000|1580000000|2020-03-31
+B|2020|ICT and facilities systems|10990000000|627000000|2020-03-31
+B|2021|FA systems|35713000000|572000000|2021-03-31
+B|2021|ICT systems|7605000000|292000000|2021-03-31
+B|2021|Electronics|126243000000|1616000000|2021-03-31
+B|2021|Cooling and heating / building systems|27278000000|1197000000|2021-03-31
 B|2022|FA systems|42985000000|1410000000|2022-03-31
 B|2022|Cooling and heating / building systems|24750000000|1059000000|2022-03-31
 B|2022|ICT systems|6999000000|74000000|2022-03-31

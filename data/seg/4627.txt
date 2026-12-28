@@ -1,4 +1,4 @@
-#|4627|ナトコ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-10-31 · 9 FYs
+#|4627|ナトコ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
 B|2017|Paint business|10256825000|1467704000|2017-10-31
 B|2017|Fine chemical business|1676940000|251937000|2017-10-31
 B|2017|Thinner Business|3871247000|294448000|2017-10-31

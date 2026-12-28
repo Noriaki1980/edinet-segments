@@ -1,4 +1,4 @@
-#|4234|株式会社サンエー化研|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|4234|株式会社サンエー化研|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Flexible packaging|13114795000|598560000|2018-03-31
 B|2018|Industrial materials|7269807000|-789543000|2018-03-31
 B|2018|Functional materials|11690565000|1306813000|2018-03-31

@@ -1,20 +1,20 @@
-#|4784|ＧＭＯインターネット株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Agency business, Reportable segments [member]|24926597000|886226000|2017-12-31
-B|2017|Media ad technology business, Reportable segments [member]|7034996000|365451000|2017-12-31
-B|2018|Agency business, Reportable segments [member]|26220125000|748879000|2018-12-31
-B|2018|Media ad technology business, Reportable segments [member]|7784878000|497520000|2018-12-31
-B|2019|Agency business, Reportable segments [member]|26147969000|854567000|2019-12-31
-B|2019|Media ad technology business, Reportable segments [member]|8390446000|377983000|2019-12-31
-B|2020|Agency business, Reportable segments [member]|24859394000|724563000|2020-12-31
-B|2020|Media ad technology business, Reportable segments [member]|9660154000|406093000|2020-12-31
+#|4784|ＧＭＯインターネット株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Agency business|24926597000|886226000|2017-12-31
+B|2017|Media ad technology business|7034996000|365451000|2017-12-31
+B|2018|Agency business|26220125000|748879000|2018-12-31
+B|2018|Media ad technology business|7784878000|497520000|2018-12-31
+B|2019|Agency business|26147969000|854567000|2019-12-31
+B|2019|Media ad technology business|8390446000|377983000|2019-12-31
+B|2020|Agency business|24859394000|724563000|2020-12-31
+B|2020|Media ad technology business|9660154000|406093000|2020-12-31
 B|2021|Agency business|25553299000|776252000|2021-12-31
 B|2021|Media ad technology business|8971332000|494489000|2021-12-31
 B|2022|Agency business|10371290000|1060264000|2022-12-31
 B|2022|Media ad technology business|6257722000|470849000|2022-12-31
 B|2023|Agency business|9918198000|477067000|2023-12-31
 B|2023|Media ad technology business|4985641000|306212000|2023-12-31
-B|2024|Internet advertising business, Reportable segment [member]|11567393000|1068742000|2024-12-31
+B|2024|Internet advertising business|11567393000|1068742000|2024-12-31
 B|2024|Internet media business|1430336000|151236000|2024-12-31
 B|2025|Internet infrastructure|65864000000|8631000000|2025-12-31
-B|2025|Online advertising and media, Reportable segment [member]|12490000000|201000000|2025-12-31
+B|2025|Online advertising and media|12490000000|201000000|2025-12-31
 B|2025|Other|193000000|113000000|2025-12-31

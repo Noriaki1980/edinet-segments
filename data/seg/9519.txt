@@ -1,19 +1,19 @@
-#|9519|株式会社レノバ|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Renewable Energy Generation, Reportable segment [member]|10448000000|6847000000|2018-05-31
-B|2018|Renewable Energy Development and Operation, Reportable segment [member]|1291000000|1238000000|2018-05-31
-B|2019|Renewable Energy Generation, Reportable segment [member]|11622000000|7484000000|2019-03-31
-B|2019|Renewable Energy Development and Operation, Reportable segment [member]|2476000000|2837000000|2019-03-31
-B|2020|Renewable Energy Generation, Reportable segment [member]|14605000000|9825000000|2020-03-31
-B|2020|Renewable Energy Development and Operation, Reportable segment [member]|4844000000|6658000000|2020-03-31
-B|2021|Renewable Energy Generation, Reportable segment [member]|17651000000||2021-03-31
-B|2021|Renewable Energy Development and Operation, Reportable segment [member]|2902000000||2021-03-31
-B|2022|Renewable Energy Generation, Reportable segment [member]|27887000000||2022-03-31
-B|2022|Renewable Energy Development and Operation, Reportable segment [member]|1320000000||2022-03-31
-B|2023|Renewable Energy Generation, Reportable segment [member]|32072000000||2023-03-31
-B|2023|Renewable Energy Development and Operation, Reportable segment [member]|1509000000||2023-03-31
+#|9519|株式会社レノバ|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Renewable Energy Generation|10448000000|6847000000|2018-05-31
+B|2018|Renewable Energy Development and Operation|1291000000|1238000000|2018-05-31
+B|2019|Renewable Energy Generation|11622000000|7484000000|2019-03-31
+B|2019|Renewable Energy Development and Operation|2476000000|2837000000|2019-03-31
+B|2020|Renewable Energy Generation|14605000000|9825000000|2020-03-31
+B|2020|Renewable Energy Development and Operation|4844000000|6658000000|2020-03-31
+B|2021|Renewable Energy Generation|17651000000||2021-03-31
+B|2021|Renewable Energy Development and Operation|2902000000||2021-03-31
+B|2022|Renewable Energy Generation|27887000000||2022-03-31
+B|2022|Renewable Energy Development and Operation|1320000000||2022-03-31
+B|2023|Renewable Energy Generation|32072000000||2023-03-31
+B|2023|Renewable Energy Development and Operation|1509000000||2023-03-31
 B|2024|Renewable Energy Generation|44331000000||2024-03-31
-B|2024|Renewable Energy Development and Operation, Reportable segment [member]|417000000||2024-03-31
-B|2025|Renewable energy power generation etc. business, Reportable segment [member]|68292000000||2025-03-31
+B|2024|Renewable Energy Development and Operation|417000000||2024-03-31
+B|2025|Renewable energy power generation etc. business|68292000000||2025-03-31
 B|2025|Development and operation business|1954000000||2025-03-31
-B|2026|Renewable energy power generation etc. business, Reportable segment [member]|86429000000||2026-03-31
+B|2026|Renewable energy power generation etc. business|86429000000||2026-03-31
 B|2026|Development and operation business|1193000000||2026-03-31

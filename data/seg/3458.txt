@@ -1,4 +1,4 @@
-#|3458|株式会社シーアールイー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-07-31 · 9 FYs
+#|3458|株式会社シーアールイー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-07-31 · 9 FYs
 B|2016|Real estate management business|15252518000|1521488000|2016-07-31
 B|2016|Logistics investment business|17533904000|3514547000|2016-07-31
 B|2016|Asset management business|1056301000|216911000|2016-07-31

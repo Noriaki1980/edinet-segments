@@ -1,31 +1,31 @@
 #|7623|株式会社サンオータス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-04-30 · 9 FYs
-B|2017|Energy project, Reportable segments[member]|9554826000|-13805000|2017-04-30
-B|2017|Automobile, Reportable segments[member]|19537107000|-73605000|2017-04-30
-B|2017|Life support project, Reportable segments[member]|186147000|-46111000|2017-04-30
-B|2017|Real estate related, Reportable segments[member]|424146000|114650000|2017-04-30
-B|2018|Energy project, Reportable segments[member]|9245456000|112680000|2018-04-30
-B|2018|Automobile, Reportable segments[member]|20219454000|128213000|2018-04-30
-B|2018|Life support project, Reportable segments[member]|166871000|-5458000|2018-04-30
-B|2018|Real estate related, Reportable segments[member]|424893000|146921000|2018-04-30
-B|2019|Energy project, Reportable segments[member]|10308012000|333938000|2019-04-30
-B|2019|Automobile, Reportable segments[member]|19484501000|-145852000|2019-04-30
-B|2019|Life support project, Reportable segments[member]|202595000|27702000|2019-04-30
-B|2019|Real estate related, Reportable segments[member]|418283000|130975000|2019-04-30
-B|2020|Energy project, Reportable segments[member]|9302314000|362207000|2020-04-30
-B|2020|Automobile, Reportable segments[member]|17441537000|-210476000|2020-04-30
-B|2020|Life support project, Reportable segments[member]|181716000|940000|2020-04-30
-B|2020|Real estate related, Reportable segments[member]|408154000|120853000|2020-04-30
-B|2021|Energy project, Reportable segments[member]|8464240000|397401000|2021-04-30
-B|2021|Automobile, Reportable segments[member]|5640443000|58744000|2021-04-30
-B|2021|Life support project, Reportable segments[member]|157139000|-26381000|2021-04-30
-B|2021|Real estate related, Reportable segments[member]|467867000|128225000|2021-04-30
+B|2017|Energy project|9554826000|-13805000|2017-04-30
+B|2017|Automobile|19537107000|-73605000|2017-04-30
+B|2017|Life support project|186147000|-46111000|2017-04-30
+B|2017|Real estate related|424146000|114650000|2017-04-30
+B|2018|Energy project|9245456000|112680000|2018-04-30
+B|2018|Automobile|20219454000|128213000|2018-04-30
+B|2018|Life support project|166871000|-5458000|2018-04-30
+B|2018|Real estate related|424893000|146921000|2018-04-30
+B|2019|Energy project|10308012000|333938000|2019-04-30
+B|2019|Automobile|19484501000|-145852000|2019-04-30
+B|2019|Life support project|202595000|27702000|2019-04-30
+B|2019|Real estate related|418283000|130975000|2019-04-30
+B|2020|Energy project|9302314000|362207000|2020-04-30
+B|2020|Automobile|17441537000|-210476000|2020-04-30
+B|2020|Life support project|181716000|940000|2020-04-30
+B|2020|Real estate related|408154000|120853000|2020-04-30
+B|2021|Energy project|8464240000|397401000|2021-04-30
+B|2021|Automobile|5640443000|58744000|2021-04-30
+B|2021|Life support project|157139000|-26381000|2021-04-30
+B|2021|Real estate related|467867000|128225000|2021-04-30
 B|2022|Energy project|9999057000|387347000|2022-04-30
 B|2022|Automobile|5522790000|105112000|2022-04-30
 B|2022|Life support project|166399000|-11874000|2022-04-30
 B|2022|Real estate related|451223000|124090000|2022-04-30
-B|2023|Energy project, Reportable segments[member]|10261091000|395934000|2023-04-30
+B|2023|Energy project|10261091000|395934000|2023-04-30
 B|2023|Automobile|5293319000|98453000|2023-04-30
-B|2023|Life support project, Reportable segments[member]|162776000|-22436000|2023-04-30
+B|2023|Life support project|162776000|-22436000|2023-04-30
 B|2023|Real estate related|456924000|123706000|2023-04-30
 B|2024|Energy project|10565550000|402688000|2024-04-30
 B|2024|Automobile|5439960000|61297000|2024-04-30

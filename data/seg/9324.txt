@@ -1,4 +1,4 @@
-#|9324|安田倉庫株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|9324|安田倉庫株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Logistics Service|37513000000|2384000000|2018-03-31
 B|2018|Real Estate Service|5455000000|1714000000|2018-03-31
 B|2019|Logistics Service|39614000000|3159000000|2019-03-31

@@ -1,19 +1,19 @@
-#|7879|株式会社ノダ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-11-30 · 9 FYs
-B|2017|Housing construction materials, Reportable segments[member]|40802569000|2839448000|2017-11-30
-B|2017|Plywood, Reportable segments[member]|26095204000|3079614000|2017-11-30
-B|2018|Housing construction materials, Reportable segments[member]|40382545000|2397763000|2018-11-30
-B|2018|Plywood, Reportable segments[member]|25834195000|2818402000|2018-11-30
-B|2019|Housing construction materials, Reportable segments[member]|41962005000|2646065000|2019-11-30
-B|2019|Plywood, Reportable segments[member]|25857486000|2421976000|2019-11-30
-B|2020|Housing construction materials, Reportable segments[member]|38926058000|2389272000|2020-11-30
-B|2020|Plywood, Reportable segments[member]|23357961000|1843104000|2020-11-30
-B|2021|Housing construction materials, Reportable segments[member]|40490031000|2838794000|2021-11-30
-B|2021|Plywood, Reportable segments[member]|24096488000|2535891000|2021-11-30
+#|7879|株式会社ノダ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Housing construction materials|40802569000|2839448000|2017-11-30
+B|2017|Plywood|26095204000|3079614000|2017-11-30
+B|2018|Housing construction materials|40382545000|2397763000|2018-11-30
+B|2018|Plywood|25834195000|2818402000|2018-11-30
+B|2019|Housing construction materials|41962005000|2646065000|2019-11-30
+B|2019|Plywood|25857486000|2421976000|2019-11-30
+B|2020|Housing construction materials|38926058000|2389272000|2020-11-30
+B|2020|Plywood|23357961000|1843104000|2020-11-30
+B|2021|Housing construction materials|40490031000|2838794000|2021-11-30
+B|2021|Plywood|24096488000|2535891000|2021-11-30
 B|2022|Housing construction materials|45330344000|2547584000|2022-11-30
 B|2022|Plywood|35681675000|9204310000|2022-11-30
-B|2023|Housing construction materials, Reportable segments[member]|42350975000|442293000|2023-11-30
+B|2023|Housing construction materials|42350975000|442293000|2023-11-30
 B|2023|Plywood|30876795000|5997017000|2023-11-30
-B|2024|Housing construction materials, Reportable segments[member]|40329009000|-10608000|2024-11-30
+B|2024|Housing construction materials|40329009000|-10608000|2024-11-30
 B|2024|Plywood|26710436000|2210505000|2024-11-30
 B|2025|Wooden building materials|39804960000|808880000|2025-11-30
 B|2025|Plywood|24881759000|898814000|2025-11-30

@@ -1,36 +1,36 @@
-#|1911|住友林業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
-B|2019|Timber and Building Materials Business, Reportable segments [member]|464091000000|7980000000|2019-03-31
+#|1911|住友林業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2019|Timber and Building Materials Business|464091000000|7980000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26882000000|5203000000|2019-03-31
-B|2019|Housing and Construction Division, Reportable segments [member]|452234000000|21598000000|2019-03-31
-B|2019|Overseas Housing and Real Estate Division, Reportable segments [member]|364365000000|25812000000|2019-03-31
+B|2019|Housing and Construction Division|452234000000|21598000000|2019-03-31
+B|2019|Overseas Housing and Real Estate Division|364365000000|25812000000|2019-03-31
 B|2019|Adjustments|1321000000|-9158000000|2019-03-31
-B|2019|Timber and Building Materials Business, Reportable segments [member]|202525000000|6095000000|2019-12-31
-B|2019|Housing and Construction Division, Reportable segments [member]|473151000000|22570000000|2019-12-31
-B|2019|Overseas Housing and Real Estate Division, Reportable segments [member]|398780000000|34541000000|2019-12-31
-B|2019|Environment and Resources Division, Reportable segments [member]|16248000000|3551000000|2019-12-31
+B|2019|Timber and Building Materials Business|202525000000|6095000000|2019-12-31
+B|2019|Housing and Construction Division|473151000000|22570000000|2019-12-31
+B|2019|Overseas Housing and Real Estate Division|398780000000|34541000000|2019-12-31
+B|2019|Environment and Resources Division|16248000000|3551000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12765000000|1484000000|2019-12-31
 B|2019|Adjustments|625000000|-9419000000|2019-12-31
-B|2020|Timber and Building Materials Business, Reportable segments [member]|202525000000|6095000000|2020-03-31
-B|2020|Housing and Construction Division, Reportable segments [member]|473151000000|22570000000|2020-03-31
-B|2020|Overseas Housing and Real Estate Division, Reportable segments [member]|398780000000|34541000000|2020-03-31
-B|2020|Environment and Resources Division, Reportable segments [member]|16248000000|3551000000|2020-03-31
+B|2020|Timber and Building Materials Business|202525000000|6095000000|2020-03-31
+B|2020|Housing and Construction Division|473151000000|22570000000|2020-03-31
+B|2020|Overseas Housing and Real Estate Division|398780000000|34541000000|2020-03-31
+B|2020|Environment and Resources Division|16248000000|3551000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12765000000|1484000000|2020-03-31
 B|2020|Adjustments|625000000|-9419000000|2020-03-31
-B|2020|Timber and Building Materials Business, Reportable segments [member]|131112000000|2334000000|2020-12-31
-B|2020|Housing and Construction Division, Reportable segments [member]|332007000000|8454000000|2020-12-31
-B|2020|Overseas Housing and Real Estate Division, Reportable segments [member]|351842000000|44032000000|2020-12-31
-B|2020|Environment and Resources Division, Reportable segments [member]|14233000000|1683000000|2020-12-31
+B|2020|Timber and Building Materials Business|131112000000|2334000000|2020-12-31
+B|2020|Housing and Construction Division|332007000000|8454000000|2020-12-31
+B|2020|Overseas Housing and Real Estate Division|351842000000|44032000000|2020-12-31
+B|2020|Environment and Resources Division|14233000000|1683000000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10239000000|757000000|2020-12-31
 B|2020|Adjustments|449000000|-5966000000|2020-12-31
-B|2021|Timber and Building Materials Business, Reportable segments [member]|195800000000|9984000000|2021-12-31
-B|2021|Housing and Construction Division, Reportable segments [member]|510627000000|19641000000|2021-12-31
-B|2021|Overseas Housing and Real Estate Division, Reportable segments [member]|643740000000|104334000000|2021-12-31
-B|2021|Environment and Resources Division, Reportable segments [member]|20987000000|3931000000|2021-12-31
+B|2021|Timber and Building Materials Business|195800000000|9984000000|2021-12-31
+B|2021|Housing and Construction Division|510627000000|19641000000|2021-12-31
+B|2021|Overseas Housing and Real Estate Division|643740000000|104334000000|2021-12-31
+B|2021|Environment and Resources Division|20987000000|3931000000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14181000000|3012000000|2021-12-31
 B|2021|Adjustments|594000000|-3150000000|2021-12-31
 B|2022|Timber and Building Materials Business|253196000000|14878000000|2022-12-31
 B|2022|Housing and Construction Division|533147000000|15899000000|2022-12-31
-B|2022|Overseas Housing and Real Estate Division, Reportable segments [member]|848023000000|161317000000|2022-12-31
+B|2022|Overseas Housing and Real Estate Division|848023000000|161317000000|2022-12-31
 B|2022|Environment and Resources Division|20501000000|1392000000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14241000000|1938000000|2022-12-31
 B|2022|Adjustments|599000000|-429000000|2022-12-31

@@ -1,4 +1,4 @@
-#|4186|東京応化工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2022-12-31 · 7 FYs
+#|4186|東京応化工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-12-31 · 7 FYs
 B|2016|material segment|86558000000|14470000000|2016-12-31
 B|2016|equipment segment|2205000000|-750000000|2016-12-31
 B|2017|material segment|90531000000|12816000000|2017-12-31

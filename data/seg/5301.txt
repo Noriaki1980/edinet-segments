@@ -1,31 +1,31 @@
-#|5301|東海カーボン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+#|5301|東海カーボン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Carbon Black|47828000000|6868000000|2017-12-31
 B|2017|Graphite Electrode|23610000000|1748000000|2017-12-31
 B|2017|Fine Carbon|14447000000|1738000000|2017-12-31
 B|2017|Industrial Furnace and Related Products|6823000000|1342000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13542000000|858000000|2017-12-31
-B|2018|Graphite Electrode [member]|102075000000|56040000000|2018-12-31
-B|2018|Carbon Black [member]|76926000000|10629000000|2018-12-31
-B|2018|Fine Carbon [member]|25403000000|5735000000|2018-12-31
-B|2018|Industrial Furnace and Related Products [member]|11371000000|3043000000|2018-12-31
+B|2018|Graphite Electrode|102075000000|56040000000|2018-12-31
+B|2018|Carbon Black|76926000000|10629000000|2018-12-31
+B|2018|Fine Carbon|25403000000|5735000000|2018-12-31
+B|2018|Industrial Furnace and Related Products|11371000000|3043000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15525000000|1068000000|2018-12-31
-B|2019|Graphite Electrode [member]|91317000000|39388000000|2019-12-31
-B|2019|Carbon Black [member]|101751000000|8512000000|2019-12-31
-B|2019|Fine Carbon [member]|30369000000|6107000000|2019-12-31
-B|2019|Smelting and Lining, Reportable segment [member]|14662000000|-1600000000|2019-12-31
-B|2019|Industrial Furnace and Related Products [member]|12641000000|3227000000|2019-12-31
+B|2019|Graphite Electrode|91317000000|39388000000|2019-12-31
+B|2019|Carbon Black|101751000000|8512000000|2019-12-31
+B|2019|Fine Carbon|30369000000|6107000000|2019-12-31
+B|2019|Smelting and Lining|14662000000|-1600000000|2019-12-31
+B|2019|Industrial Furnace and Related Products|12641000000|3227000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11286000000|-21000000|2019-12-31
-B|2020|Graphite Electrode [member]|37879000000|-5766000000|2020-12-31
-B|2020|Carbon Black [member]|70754000000|3192000000|2020-12-31
-B|2020|Fine Carbon [member]|31775000000|6647000000|2020-12-31
-B|2020|Smelting and Lining, Reportable segment [member]|36421000000|1161000000|2020-12-31
-B|2020|Industrial Furnace and Related Products [member]|13873000000|3765000000|2020-12-31
+B|2020|Graphite Electrode|37879000000|-5766000000|2020-12-31
+B|2020|Carbon Black|70754000000|3192000000|2020-12-31
+B|2020|Fine Carbon|31775000000|6647000000|2020-12-31
+B|2020|Smelting and Lining|36421000000|1161000000|2020-12-31
+B|2020|Industrial Furnace and Related Products|13873000000|3765000000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10837000000|298000000|2020-12-31
-B|2021|Graphite Electrode [member]|40619000000|-400000000|2021-12-31
-B|2021|Carbon Black [member]|99491000000|8783000000|2021-12-31
-B|2021|Fine Carbon [member]|39125000000|9611000000|2021-12-31
-B|2021|Smelting and Lining, Reportable segment [member]|49696000000|1925000000|2021-12-31
-B|2021|Industrial Furnace and Related Products [member]|18019000000|5396000000|2021-12-31
+B|2021|Graphite Electrode|40619000000|-400000000|2021-12-31
+B|2021|Carbon Black|99491000000|8783000000|2021-12-31
+B|2021|Fine Carbon|39125000000|9611000000|2021-12-31
+B|2021|Smelting and Lining|49696000000|1925000000|2021-12-31
+B|2021|Industrial Furnace and Related Products|18019000000|5396000000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11922000000|754000000|2021-12-31
 B|2022|Graphite Electrode|59630000000|8032000000|2022-12-31
 B|2022|Carbon Black|138484000000|12282000000|2022-12-31
@@ -33,7 +33,7 @@ B|2022|Fine Carbon|49393000000|14825000000|2022-12-31
 B|2022|Smelting and Lining|65203000000|1345000000|2022-12-31
 B|2022|Industrial Furnace and Related Products|16272000000|4475000000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11387000000|1108000000|2022-12-31
-B|2023|Graphite Electrode [member]|60235000000|752000000|2023-12-31
+B|2023|Graphite Electrode|60235000000|752000000|2023-12-31
 B|2023|Carbon Black|148423000000|21303000000|2023-12-31
 B|2023|Fine Carbon|45319000000|10617000000|2023-12-31
 B|2023|Smelting and Lining|82820000000|2305000000|2023-12-31
@@ -49,5 +49,5 @@ B|2025|Carbon Black|147093000000|13135000000|2025-12-31
 B|2025|Fine Carbon|55969000000|7704000000|2025-12-31
 B|2025|Smelting and Lining|61751000000|1503000000|2025-12-31
 B|2025|Graphite Electrode|37573000000|2389000000|2025-12-31
-B|2025|Industrial Furnace and Related Products [member]|10728000000|2268000000|2025-12-31
+B|2025|Industrial Furnace and Related Products|10728000000|2268000000|2025-12-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9843000000|617000000|2025-12-31

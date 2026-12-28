@@ -1,4 +1,4 @@
-#|1899|株式会社福田組|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+#|1899|株式会社福田組|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Construction|164020000000|7553000000|2017-12-31
 B|2017|Real Estate|3105000000|579000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|532000000|5000000|2017-12-31
@@ -23,6 +23,6 @@ B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2024|Construction|160406000000|6924000000|2024-12-31
 B|2024|Real Estate|5583000000|871000000|2024-12-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|599000000|31000000|2024-12-31
-B|2025|Construction, Reportable segment [member]|164947000000|7503000000|2025-12-31
-B|2025|Real Estate, Reportable segment [member]|2306000000|390000000|2025-12-31
+B|2025|Construction|164947000000|7503000000|2025-12-31
+B|2025|Real Estate|2306000000|390000000|2025-12-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|707000000|37000000|2025-12-31

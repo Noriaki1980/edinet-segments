@@ -1,4 +1,4 @@
-#|6418|日本金銭機械株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6418|日本金銭機械株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Global gaming|15367489000|2911360000|2018-03-31
 B|2018|Overseas commercial|3797707000|626341000|2018-03-31
 B|2018|Domestic commercial|2664048000|280840000|2018-03-31

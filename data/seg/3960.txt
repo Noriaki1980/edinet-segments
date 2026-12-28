@@ -1,11 +1,11 @@
-#|3960|株式会社バリューデザイン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-06-30 · 5 FYs
-B|2017|House Prepaid Card Business, Reportable segment [member]|1473549000|187269000|2017-06-30
-B|2017|Brand Prepaid Card Business, Reportable segment [member]|264529000|42996000|2017-06-30
-B|2018|House Prepaid Card Business, Reportable segment [member]|1771092000|342966000|2018-06-30
-B|2018|Brand Prepaid Card Business, Reportable segment [member]|282582000|-2003000|2018-06-30
-B|2019|House Prepaid Card Business, Reportable segment [member]|1885817000|347482000|2019-06-30
-B|2019|Brand Prepaid Card Business, Reportable segment [member]|180754000|-31297000|2019-06-30
-B|2020|House Prepaid Card Business, Reportable segment [member]|2323316000|555824000|2020-06-30
-B|2020|Brand Prepaid Card Business, Reportable segment [member]|153934000|-45653000|2020-06-30
-B|2021|House Prepaid Card Business, Reportable segment [member]|2079224000|460473000|2021-06-30
-B|2021|Brand Prepaid Card Business, Reportable segment [member]|143870000|-53269000|2021-06-30
+#|3960|株式会社バリューデザイン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-06-30 · 5 FYs
+B|2017|House Prepaid Card Business|1473549000|187269000|2017-06-30
+B|2017|Brand Prepaid Card Business|264529000|42996000|2017-06-30
+B|2018|House Prepaid Card Business|1771092000|342966000|2018-06-30
+B|2018|Brand Prepaid Card Business|282582000|-2003000|2018-06-30
+B|2019|House Prepaid Card Business|1885817000|347482000|2019-06-30
+B|2019|Brand Prepaid Card Business|180754000|-31297000|2019-06-30
+B|2020|House Prepaid Card Business|2323316000|555824000|2020-06-30
+B|2020|Brand Prepaid Card Business|153934000|-45653000|2020-06-30
+B|2021|House Prepaid Card Business|2079224000|460473000|2021-06-30
+B|2021|Brand Prepaid Card Business|143870000|-53269000|2021-06-30

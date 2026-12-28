@@ -1,4 +1,4 @@
-#|177A|コージンバイオ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 4 FYs
+#|177A|コージンバイオ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 4 FYs
 B|2023|Tissue culture business|1648733000|521519000|2023-03-31
 B|2023|Microbiological business|2396937000|818027000|2023-03-31
 B|2023|Cell process business|697320000|280994000|2023-03-31

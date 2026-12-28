@@ -1,4 +1,4 @@
-#|2398|株式会社ツクイ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2020-03-31 · 4 FYs
+#|2398|株式会社ツクイ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
 B|2017|Home Care Business|55230301000|3316112000|2017-03-31
 B|2017|Pay Nursing Home Business|9831682000|425364000|2017-03-31
 B|2017|Assisted-Living Facilities Business|1579820000|-318596000|2017-03-31

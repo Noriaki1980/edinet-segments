@@ -1,19 +1,19 @@
-#|6445|株式会社ジャノメ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Household machine, Reportable segments [member]|30565000000|1231000000|2018-03-31
-B|2018|Industrial machine, Reportable segments [member]|6932000000|628000000|2018-03-31
-B|2018|Information service, Reportable segments [member]|2527000000|213000000|2018-03-31
+#|6445|株式会社ジャノメ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Household machine|30565000000|1231000000|2018-03-31
+B|2018|Industrial machine|6932000000|628000000|2018-03-31
+B|2018|Information service|2527000000|213000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|753000000|-34000000|2018-03-31
-B|2019|Household machine, Reportable segments [member]|28220000000|733000000|2019-03-31
-B|2019|Industrial machine, Reportable segments [member]|6917000000|203000000|2019-03-31
-B|2019|Information Technology, Reportable segment [member]|2292000000|210000000|2019-03-31
+B|2019|Household machine|28220000000|733000000|2019-03-31
+B|2019|Industrial machine|6917000000|203000000|2019-03-31
+B|2019|Information Technology|2292000000|210000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|723000000|-32000000|2019-03-31
-B|2020|Household machine, Reportable segments [member]|26856000000|1209000000|2020-03-31
-B|2020|Industrial machine, Reportable segments [member]|5789000000|-335000000|2020-03-31
-B|2020|Information Technology, Reportable segment [member]|2180000000|247000000|2020-03-31
+B|2020|Household machine|26856000000|1209000000|2020-03-31
+B|2020|Industrial machine|5789000000|-335000000|2020-03-31
+B|2020|Information Technology|2180000000|247000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|695000000|2000000|2020-03-31
-B|2021|Household machine, Reportable segments [member]|36282000000|4985000000|2021-03-31
-B|2021|Industrial machine, Reportable segments [member]|4794000000|-311000000|2021-03-31
-B|2021|Information Technology, Reportable segment [member]|2100000000|232000000|2021-03-31
+B|2021|Household machine|36282000000|4985000000|2021-03-31
+B|2021|Industrial machine|4794000000|-311000000|2021-03-31
+B|2021|Information Technology|2100000000|232000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|661000000|22000000|2021-03-31
 B|2022|Household machine|34265000000|3413000000|2022-03-31
 B|2022|Industrial machine|5761000000|-119000000|2022-03-31
@@ -26,12 +26,12 @@ B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2024|Household machine|27706000000|1372000000|2024-03-31
 B|2024|Industrial machine|5778000000|-269000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|208000000|118000000|2024-03-31
-B|2024|Information Technology, Reportable segment [member]|2782000000|487000000|2024-03-31
+B|2024|Information Technology|2782000000|487000000|2024-03-31
 B|2025|Household machine|28773000000|2159000000|2025-03-31
 B|2025|Industrial machine|4841000000|-423000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|195000000|88000000|2025-03-31
 B|2025|Information Technology|2529000000|401000000|2025-03-31
-B|2026|Household machine, Reportable segments [member]|29787000000|1854000000|2026-03-31
+B|2026|Household machine|29787000000|1854000000|2026-03-31
 B|2026|Industrial machine|6155000000|-543000000|2026-03-31
 B|2026|Information Technology|2896000000|537000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|128000000|62000000|2026-03-31

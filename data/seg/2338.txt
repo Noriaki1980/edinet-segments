@@ -1,13 +1,13 @@
-#|2338|クオンタムソリューションズ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
-B|2020|System solution, Reportable segments [member]|51940000|113853000|2020-02-28
-B|2020|Eye lash care, Reportable segments [member]|396404000|-20641000|2020-02-28
+#|2338|クオンタムソリューションズ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|System solution|51940000|113853000|2020-02-28
+B|2020|Eye lash care|396404000|-20641000|2020-02-28
 B|2020|Other|448344000|93212000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8456000|-169576000|2020-02-28
-B|2020|Fintech, Reportable segment [member]|8456000|-169576000|2020-02-29
-B|2020|System solution, Reportable segments [member]|51940000|113853000|2020-02-29
-B|2020|Eye lash care, Reportable segments [member]|396404000|-20641000|2020-02-29
-B|2021|System solution, Reportable segments [member]|19193000|-31472000|2021-02-28
-B|2021|Eye lash care, Reportable segments [member]|225272000|-108209000|2021-02-28
+B|2020|Fintech|8456000|-169576000|2020-02-29
+B|2020|System solution|51940000|113853000|2020-02-29
+B|2020|Eye lash care|396404000|-20641000|2020-02-29
+B|2021|System solution|19193000|-31472000|2021-02-28
+B|2021|Eye lash care|225272000|-108209000|2021-02-28
 B|2021|Other|244465000|-139682000|2021-02-28
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1031000|-73991000|2021-02-28
 B|2022|System solution|32200000|-65882000|2022-02-28

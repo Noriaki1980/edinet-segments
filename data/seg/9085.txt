@@ -1,4 +1,4 @@
-#|9085|北海道中央バス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|9085|北海道中央バス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|general passenger automobile traffic|21861739000|540571000|2018-03-31
 B|2018|the building industry|10962932000|640796000|2018-03-31
 B|2018|cleaning business and security service|1764234000|118983000|2018-03-31

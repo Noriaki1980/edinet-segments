@@ -1,4 +1,4 @@
-#|208A|株式会社構造計画研究所ホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 2 FYs
+#|208A|株式会社構造計画研究所ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 2 FYs
 B|2025|Engineering consulting|11969831000|4946713000|2025-06-30
 B|2025|Products service|7597095000|1365604000|2025-06-30
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|570447000|185281000|2025-06-30

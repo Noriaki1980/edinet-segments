@@ -1,4 +1,4 @@
-#|3271|株式会社THEグローバル社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-06-30 · 9 FYs
+#|3271|株式会社THEグローバル社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-06-30 · 9 FYs
 B|2017|Condominium development business|19918931000|1761874000|2017-06-30
 B|2017|Housing development business|10540437000|434730000|2017-06-30
 B|2017|Property agent business|486073000|167455000|2017-06-30

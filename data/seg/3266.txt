@@ -1,25 +1,25 @@
-#|3266|株式会社ファンドクリエーショングループ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-11-30 · 9 FYs
+#|3266|株式会社ファンドクリエーショングループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-11-30 · 9 FYs
 B|2017|Asset management|221000000|22000000|2017-11-30
 B|2017|Real estate investment|1382000000|408000000|2017-11-30
 B|2017|Securities investment|24000000|3000000|2017-11-30
-B|2018|Asset management, Reportable segments [member]|281000000|81000000|2018-11-30
-B|2018|Real estate investment, Reportable segments [member]|872000000|143000000|2018-11-30
-B|2018|Securities investment, Reportable segments [member]|8000000|-25000000|2018-11-30
-B|2019|Asset management, Reportable segments [member]|475000000|260000000|2019-11-30
-B|2019|Real estate investment, Reportable segments [member]|1055000000|104000000|2019-11-30
-B|2019|Securities investment, Reportable segments [member]|57000000|0|2019-11-30
-B|2020|Asset management, Reportable segments [member]|399000000|194000000|2020-11-30
-B|2020|Real estate investment, Reportable segments [member]|1103000000|138000000|2020-11-30
-B|2020|Securities investment, Reportable segments [member]|30000000|-8000000|2020-11-30
-B|2021|Asset management, Reportable segments [member]|729000000|344000000|2021-11-30
-B|2021|Real estate investment, Reportable segments [member]|1433000000|142000000|2021-11-30
-B|2021|Securities investment, Reportable segments [member]|32000000|-4000000|2021-11-30
-B|2022|Asset management, Reportable segments [member]|831000000|437000000|2022-11-30
-B|2022|Real estate investment, Reportable segments [member]|742000000|33000000|2022-11-30
-B|2022|Securities investment, Reportable segments [member]|111000000|91000000|2022-11-30
-B|2023|Asset management, Reportable segments [member]|874000000|398000000|2023-11-30
-B|2023|Real estate investment, Reportable segments [member]|3152000000|189000000|2023-11-30
-B|2023|Securities investment, Reportable segments [member]|109000000|78000000|2023-11-30
+B|2018|Asset management|281000000|81000000|2018-11-30
+B|2018|Real estate investment|872000000|143000000|2018-11-30
+B|2018|Securities investment|8000000|-25000000|2018-11-30
+B|2019|Asset management|475000000|260000000|2019-11-30
+B|2019|Real estate investment|1055000000|104000000|2019-11-30
+B|2019|Securities investment|57000000|0|2019-11-30
+B|2020|Asset management|399000000|194000000|2020-11-30
+B|2020|Real estate investment|1103000000|138000000|2020-11-30
+B|2020|Securities investment|30000000|-8000000|2020-11-30
+B|2021|Asset management|729000000|344000000|2021-11-30
+B|2021|Real estate investment|1433000000|142000000|2021-11-30
+B|2021|Securities investment|32000000|-4000000|2021-11-30
+B|2022|Asset management|831000000|437000000|2022-11-30
+B|2022|Real estate investment|742000000|33000000|2022-11-30
+B|2022|Securities investment|111000000|91000000|2022-11-30
+B|2023|Asset management|874000000|398000000|2023-11-30
+B|2023|Real estate investment|3152000000|189000000|2023-11-30
+B|2023|Securities investment|109000000|78000000|2023-11-30
 B|2024|Asset management|882000000|357000000|2024-11-30
 B|2024|Investment banking|4786000000|410000000|2024-11-30
 B|2025|Asset management|919000000|384000000|2025-11-30

@@ -1,16 +1,16 @@
 #|8806|ダイビル株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
-B|2017|Land and building leasing, Reportable segments [member]|30389000000|11534000000|2017-03-31
-B|2017|Building management, Reportable segments [member]|8571000000|540000000|2017-03-31
+B|2017|Land and building leasing|30389000000|11534000000|2017-03-31
+B|2017|Building management|8571000000|540000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|490000000|190000000|2017-03-31
-B|2018|Land and building leasing, Reportable segments [member]|31146000000|12001000000|2018-03-31
-B|2018|Building management, Reportable segments [member]|8844000000|568000000|2018-03-31
+B|2018|Land and building leasing|31146000000|12001000000|2018-03-31
+B|2018|Building management|8844000000|568000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|408000000|196000000|2018-03-31
-B|2019|Land and building leasing, Reportable segments [member]|30917000000|11407000000|2019-03-31
-B|2019|Building management, Reportable segments [member]|9186000000|533000000|2019-03-31
+B|2019|Land and building leasing|30917000000|11407000000|2019-03-31
+B|2019|Building management|9186000000|533000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|534000000|206000000|2019-03-31
-B|2020|Land and building leasing, Reportable segments [member]|32828000000|12629000000|2020-03-31
-B|2020|Building management, Reportable segments [member]|9146000000|531000000|2020-03-31
+B|2020|Land and building leasing|32828000000|12629000000|2020-03-31
+B|2020|Building management|9146000000|531000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|842000000|186000000|2020-03-31
-B|2021|Land and building leasing, Reportable segments [member]|33544000000|13268000000|2021-03-31
-B|2021|Building management, Reportable segments [member]|8661000000|522000000|2021-03-31
+B|2021|Land and building leasing|33544000000|13268000000|2021-03-31
+B|2021|Building management|8661000000|522000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|703000000|149000000|2021-03-31

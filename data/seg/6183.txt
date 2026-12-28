@@ -1,9 +1,9 @@
-#|6183|株式会社ベルシステム24ホールディングス|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
-B|2020|CRM Business, Reportable segment [member]|125142000000|66000000|2020-02-28
+#|6183|株式会社ベルシステム24ホールディングス|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|CRM Business|125142000000|66000000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1521000000|0|2020-02-28
-B|2020|CRM Business, Reportable segment [member]|125142000000|66000000|2020-02-29
+B|2020|CRM Business|125142000000|66000000|2020-02-29
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1521000000|0|2020-02-29
-B|2021|CRM Business, Reportable segment [member]|134559000000|79000000|2021-02-28
+B|2021|CRM Business|134559000000|79000000|2021-02-28
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1176000000|0|2021-02-28
 B|2022|CRM Business|145460000000|50000000|2022-02-28
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1019000000|0|2022-02-28

@@ -1,51 +1,51 @@
-#|2768|双日株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Automotive, Reportable segment [member]|188118000000|35305000000|2018-03-31
-B|2018|Aerospace and Transportation Project, Reportable segment [member]|34335000000|15699000000|2018-03-31
-B|2018|Machinery and Medical Infrastructure, Reportable segment [member]|116359000000|17987000000|2018-03-31
-B|2018|Metals and Mineral Resources, Reportable segment [member]|116061000000|21085000000|2018-03-31
-B|2018|Metal and resource, Reportable segment [member]|324081000000|29526000000|2018-03-31
-B|2018|Chemicals, Reportable segment [member]|515601000000|44979000000|2018-03-31
-B|2018|Foods and Agriculture Business, Reportable segment [member]|143283000000|19445000000|2018-03-31
-B|2018|Retail and Lifestyle Business, Reportable segment [member]|292463000000|35158000000|2018-03-31
-B|2018|Industrial Infrastructure and Urban Development, Reportable segment [member]|45884000000|8175000000|2018-03-31
+#|2768|双日株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automotive|188118000000|35305000000|2018-03-31
+B|2018|Aerospace and Transportation Project|34335000000|15699000000|2018-03-31
+B|2018|Machinery and Medical Infrastructure|116359000000|17987000000|2018-03-31
+B|2018|Metals and Mineral Resources|116061000000|21085000000|2018-03-31
+B|2018|Metal and resource|324081000000|29526000000|2018-03-31
+B|2018|Chemicals|515601000000|44979000000|2018-03-31
+B|2018|Foods and Agriculture Business|143283000000|19445000000|2018-03-31
+B|2018|Retail and Lifestyle Business|292463000000|35158000000|2018-03-31
+B|2018|Industrial Infrastructure and Urban Development|45884000000|8175000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40270000000|6312000000|2018-03-31
-B|2019|Automotive, Reportable segment [member]|242499000000|42330000000|2019-03-31
-B|2019|Aerospace and Transportation Project, Reportable segment [member]|27811000000|15463000000|2019-03-31
-B|2019|Machinery and Medical Infrastructure, Reportable segment [member]|107010000000|13642000000|2019-03-31
-B|2019|Metals and Mineral Resources, Reportable segment [member]|74791000000|18681000000|2019-03-31
-B|2019|Metal and resource, Reportable segment [member]|383170000000|37638000000|2019-03-31
-B|2019|Chemicals, Reportable segment [member]|505101000000|46366000000|2019-03-31
-B|2019|Foods and Agriculture Business, Reportable segment [member]|128293000000|16404000000|2019-03-31
-B|2019|Retail and Lifestyle Business, Reportable segment [member]|317373000000|38661000000|2019-03-31
-B|2019|Industrial Infrastructure and Urban Development, Reportable segment [member]|33267000000|6957000000|2019-03-31
+B|2019|Automotive|242499000000|42330000000|2019-03-31
+B|2019|Aerospace and Transportation Project|27811000000|15463000000|2019-03-31
+B|2019|Machinery and Medical Infrastructure|107010000000|13642000000|2019-03-31
+B|2019|Metals and Mineral Resources|74791000000|18681000000|2019-03-31
+B|2019|Metal and resource|383170000000|37638000000|2019-03-31
+B|2019|Chemicals|505101000000|46366000000|2019-03-31
+B|2019|Foods and Agriculture Business|128293000000|16404000000|2019-03-31
+B|2019|Retail and Lifestyle Business|317373000000|38661000000|2019-03-31
+B|2019|Industrial Infrastructure and Urban Development|33267000000|6957000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36871000000|5427000000|2019-03-31
-B|2020|Automotive, Reportable segment [member]|225276000000|41150000000|2020-03-31
-B|2020|Aerospace and Transportation Project, Reportable segment [member]|35631000000|15651000000|2020-03-31
-B|2020|Machinery and Medical Infrastructure, Reportable segment [member]|123725000000|14673000000|2020-03-31
-B|2020|Metals and Mineral Resources, Reportable segment [member]|82009000000|25749000000|2020-03-31
-B|2020|Metal and resource, Reportable segment [member]|350519000000|20410000000|2020-03-31
-B|2020|Chemicals, Reportable segment [member]|446429000000|43201000000|2020-03-31
-B|2020|Foods and Agriculture Business, Reportable segment [member]|115219000000|14240000000|2020-03-31
-B|2020|Retail and Lifestyle Business, Reportable segment [member]|310274000000|35456000000|2020-03-31
-B|2020|Industrial Infrastructure and Urban Development, Reportable segment [member]|34480000000|6025000000|2020-03-31
+B|2020|Automotive|225276000000|41150000000|2020-03-31
+B|2020|Aerospace and Transportation Project|35631000000|15651000000|2020-03-31
+B|2020|Machinery and Medical Infrastructure|123725000000|14673000000|2020-03-31
+B|2020|Metals and Mineral Resources|82009000000|25749000000|2020-03-31
+B|2020|Metal and resource|350519000000|20410000000|2020-03-31
+B|2020|Chemicals|446429000000|43201000000|2020-03-31
+B|2020|Foods and Agriculture Business|115219000000|14240000000|2020-03-31
+B|2020|Retail and Lifestyle Business|310274000000|35456000000|2020-03-31
+B|2020|Industrial Infrastructure and Urban Development|34480000000|6025000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31259000000|5479000000|2020-03-31
-B|2021|Automotive, Reportable segment [member]|185413000000|34299000000|2021-03-31
-B|2021|Aerospace and Transportation Project, Reportable segment [member]|26565000000|13569000000|2021-03-31
-B|2021|Machinery and Medical Infrastructure, Reportable segment [member]|110199000000|13444000000|2021-03-31
-B|2021|Metals and Mineral Resources, Reportable segment [member]|57268000000|17843000000|2021-03-31
-B|2021|Metal and resource, Reportable segment [member]|356192000000|12426000000|2021-03-31
-B|2021|Chemicals, Reportable segment [member]|406784000000|37317000000|2021-03-31
-B|2021|Foods and Agriculture Business, Reportable segment [member]|125173000000|18785000000|2021-03-31
-B|2021|Retail and Lifestyle Business, Reportable segment [member]|282027000000|31845000000|2021-03-31
-B|2021|Industrial Infrastructure and Urban Development, Reportable segment [member]|31954000000|6012000000|2021-03-31
+B|2021|Automotive|185413000000|34299000000|2021-03-31
+B|2021|Aerospace and Transportation Project|26565000000|13569000000|2021-03-31
+B|2021|Machinery and Medical Infrastructure|110199000000|13444000000|2021-03-31
+B|2021|Metals and Mineral Resources|57268000000|17843000000|2021-03-31
+B|2021|Metal and resource|356192000000|12426000000|2021-03-31
+B|2021|Chemicals|406784000000|37317000000|2021-03-31
+B|2021|Foods and Agriculture Business|125173000000|18785000000|2021-03-31
+B|2021|Retail and Lifestyle Business|282027000000|31845000000|2021-03-31
+B|2021|Industrial Infrastructure and Urban Development|31954000000|6012000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20906000000|4631000000|2021-03-31
-B|2022|Automotive, Reportable segment [member]|243051000000|45635000000|2022-03-31
-B|2022|Aerospace and Transportation Project, Reportable segment [member]|70020000000|16157000000|2022-03-31
-B|2022|Infrastructure and Healthcare, Reportable segment [member]|61794000000|18999000000|2022-03-31
-B|2022|Metals, Mineral Resources and Recycling, Reportable segment [member]|560460000000|60035000000|2022-03-31
-B|2022|Chemicals, Reportable segment [member]|538299000000|50725000000|2022-03-31
-B|2022|Consumer Industry and Agriculture Business, Reportable segment [member]|291755000000|31264000000|2022-03-31
-B|2022|Retail and Consumer Service, Reportable segment [member]|214586000000|31296000000|2022-03-31
+B|2022|Automotive|243051000000|45635000000|2022-03-31
+B|2022|Aerospace and Transportation Project|70020000000|16157000000|2022-03-31
+B|2022|Infrastructure and Healthcare|61794000000|18999000000|2022-03-31
+B|2022|Metals, Mineral Resources and Recycling|560460000000|60035000000|2022-03-31
+B|2022|Chemicals|538299000000|50725000000|2022-03-31
+B|2022|Consumer Industry and Agriculture Business|291755000000|31264000000|2022-03-31
+B|2022|Retail and Consumer Service|214586000000|31296000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|120785000000|19346000000|2022-03-31
 B|2023|Automotive|298801000000|55430000000|2023-03-31
 B|2023|Aerospace and Transportation Project|69025000000|20344000000|2023-03-31
@@ -58,9 +58,9 @@ B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2024|Automotive|403734000000|60215000000|2024-03-31
 B|2024|Aerospace and Transportation Project|45833000000|19278000000|2024-03-31
 B|2024|Infrastructure and Healthcare|169617000000|33393000000|2024-03-31
-B|2024|Metals, Mineral Resources and Recycling, Reportable segment [member]|484215000000|48288000000|2024-03-31
+B|2024|Metals, Mineral Resources and Recycling|484215000000|48288000000|2024-03-31
 B|2024|Chemicals|559916000000|59681000000|2024-03-31
-B|2024|Consumer Industry and Agriculture Business, Reportable segment [member]|267828000000|34076000000|2024-03-31
+B|2024|Consumer Industry and Agriculture Business|267828000000|34076000000|2024-03-31
 B|2024|Retail and Consumer Service|428578000000|57306000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54925000000|14274000000|2024-03-31
 B|2025|Automotive|433625000000|65474000000|2025-03-31
@@ -68,13 +68,13 @@ B|2025|Aerospace, Transportation and Infrastructure|74290000000|26296000000|2025
 B|2025|Energy Solutions and Healthcare|202338000000|40899000000|2025-03-31
 B|2025|Metals, Mineral Resources and Recycling|479468000000|35942000000|2025-03-31
 B|2025|Chemicals|587202000000|65171000000|2025-03-31
-B|2025|Consumer Industry and Agriculture Business, Reportable segment [member]|264344000000|35081000000|2025-03-31
+B|2025|Consumer Industry and Agriculture Business|264344000000|35081000000|2025-03-31
 B|2025|Retail and Consumer Service|418920000000|65201000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49526000000|13382000000|2025-03-31
 B|2026|Automotive|422749000000|66009000000|2026-03-31
 B|2026|Aerospace, Transportation and Infrastructure|121366000000|27514000000|2026-03-31
-B|2026|Energy Solutions and Healthcare, Reportable segment [member]|348457000000|65859000000|2026-03-31
-B|2026|Metals, Mineral Resources and Recycling, Reportable segment [member]|495084000000|17046000000|2026-03-31
+B|2026|Energy Solutions and Healthcare|348457000000|65859000000|2026-03-31
+B|2026|Metals, Mineral Resources and Recycling|495084000000|17046000000|2026-03-31
 B|2026|Chemicals|608524000000|72542000000|2026-03-31
 B|2026|Consumer Industry and Agriculture Business|264849000000|33499000000|2026-03-31
 B|2026|Retail and Consumer Service|442845000000|70882000000|2026-03-31

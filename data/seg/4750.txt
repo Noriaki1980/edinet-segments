@@ -1,4 +1,4 @@
-#|4750|株式会社ダイサン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-04-20 · 7 FYs
+#|4750|株式会社ダイサン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-04-20 · 7 FYs
 B|2020|Construction Sales|7142359000|2361764000|2020-04-20
 B|2020|Merchandise and finished goods|1351558000|336681000|2020-04-20
 B|2020|Overseas business|928885000|198432000|2020-04-20

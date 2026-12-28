@@ -1,26 +1,26 @@
-#|9635|武蔵野興業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Film, Reportable segments [member]|591104000|-58805000|2018-03-31
-B|2018|Real estate, Reportable segments [member]|574868000|367582000|2018-03-31
-B|2018|Automobile driving school, Reportable segments [member]|320597000|16377000|2018-03-31
-B|2018|Commercial Affairs, Reportable segments [member]|81300000|7733000|2018-03-31
+#|9635|武蔵野興業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Film|591104000|-58805000|2018-03-31
+B|2018|Real estate|574868000|367582000|2018-03-31
+B|2018|Automobile driving school|320597000|16377000|2018-03-31
+B|2018|Commercial Affairs|81300000|7733000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8826000|3120000|2018-03-31
-B|2019|Film, Reportable segments [member]|563961000|-60469000|2019-03-31
-B|2019|Real estate, Reportable segments [member]|724133000|478258000|2019-03-31
-B|2019|Automobile driving school, Reportable segments [member]|311477000|36441000|2019-03-31
-B|2019|Commercial Affairs, Reportable segments [member]|81299000|7724000|2019-03-31
+B|2019|Film|563961000|-60469000|2019-03-31
+B|2019|Real estate|724133000|478258000|2019-03-31
+B|2019|Automobile driving school|311477000|36441000|2019-03-31
+B|2019|Commercial Affairs|81299000|7724000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7948000|2538000|2019-03-31
-B|2020|Film, Reportable segments [member]|543135000|-62061000|2020-03-31
-B|2020|Real estate, Reportable segments [member]|574235000|348448000|2020-03-31
-B|2020|Automobile driving school, Reportable segments [member]|314028000|55929000|2020-03-31
-B|2020|Commercial Affairs, Reportable segments [member]|73498000|7459000|2020-03-31
+B|2020|Film|543135000|-62061000|2020-03-31
+B|2020|Real estate|574235000|348448000|2020-03-31
+B|2020|Automobile driving school|314028000|55929000|2020-03-31
+B|2020|Commercial Affairs|73498000|7459000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7818000|2725000|2020-03-31
-B|2021|Film, Reportable segments [member]|289245000|-82659000|2021-03-31
-B|2021|Real estate, Reportable segments [member]|572909000|346489000|2021-03-31
-B|2021|Automobile driving school, Reportable segments [member]|324156000|97199000|2021-03-31
-B|2021|Commercial Affairs, Reportable segments [member]|41380000|6574000|2021-03-31
+B|2021|Film|289245000|-82659000|2021-03-31
+B|2021|Real estate|572909000|346489000|2021-03-31
+B|2021|Automobile driving school|324156000|97199000|2021-03-31
+B|2021|Commercial Affairs|41380000|6574000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4660000|3591000|2021-03-31
-B|2022|Film, Reportable segments [member]|370555000|-64691000|2022-03-31
-B|2022|Real estate, Reportable segments [member]|573133000|339209000|2022-03-31
+B|2022|Film|370555000|-64691000|2022-03-31
+B|2022|Real estate|573133000|339209000|2022-03-31
 B|2022|Automobile driving school|335610000|72852000|2022-03-31
 B|2022|Commercial Affairs|6549000|6549000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4781000|4514000|2022-03-31
@@ -30,7 +30,7 @@ B|2023|Automobile driving school|372526000|73198000|2023-03-31
 B|2023|Commercial Affairs|8437000|8437000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5821000|5476000|2023-03-31
 B|2024|Film|401328000|-62460000|2024-03-31
-B|2024|Real estate, Reportable segments [member]|576431000|324059000|2024-03-31
+B|2024|Real estate|576431000|324059000|2024-03-31
 B|2024|Automobile driving school|291113000|35311000|2024-03-31
 B|2024|Commercial Affairs|7600000|7600000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5955000|5693000|2024-03-31

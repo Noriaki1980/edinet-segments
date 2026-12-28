@@ -1,4 +1,4 @@
-#|2809|キユーピー株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-11-30 · 9 FYs
+#|2809|キユーピー株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-11-30 · 9 FYs
 B|2017|Condiments products|150435000000|15296000000|2017-11-30
 B|2017|Egg products|100463000000|4368000000|2017-11-30
 B|2017|Delicatessen products|115507000000|3847000000|2017-11-30

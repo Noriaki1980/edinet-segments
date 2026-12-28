@@ -1,25 +1,25 @@
-#|2404|株式会社鉄人化ホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-08-31 · 9 FYs
-B|2018|Karaoke room operation, Reportable segments[member]|7050728000|654590000|2018-08-31
-B|2018|CP, Reportable segments[member]|166293000|110363000|2018-08-31
+#|2404|株式会社鉄人化ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Karaoke room operation|7050728000|654590000|2018-08-31
+B|2018|CP|166293000|110363000|2018-08-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|132701000|-9781000|2018-08-31
-B|2019|Restaurant, Reportable segment [member]|6987361000|758211000|2019-08-31
-B|2019|Media, Reportable segment [member]|145377000|110330000|2019-08-31
+B|2019|Restaurant|6987361000|758211000|2019-08-31
+B|2019|Media|145377000|110330000|2019-08-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33030000|7195000|2019-08-31
-B|2020|Restaurant, Reportable segment [member]|5197276000|-100198000|2020-08-31
-B|2020|Media, Reportable segment [member]|128696000|101985000|2020-08-31
+B|2020|Restaurant|5197276000|-100198000|2020-08-31
+B|2020|Media|128696000|101985000|2020-08-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|206245000|17487000|2020-08-31
-B|2021|Restaurant, Reportable segment [member]|4828597000|314531000|2021-08-31
-B|2021|Media, Reportable segment [member]|109170000|86846000|2021-08-31
+B|2021|Restaurant|4828597000|314531000|2021-08-31
+B|2021|Media|109170000|86846000|2021-08-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|303180000|-44134000|2021-08-31
-B|2022|Karaoke room operation, Reportable segments[member]|3789808000|58339000|2022-08-31
-B|2022|Food Business, Reportable segment [member]|709820000|14113000|2022-08-31
-B|2022|Beauty Business, Reportable segment [member]|1216549000|190991000|2022-08-31
-B|2022|Media, Reportable segment [member]|87668000|71766000|2022-08-31
+B|2022|Karaoke room operation|3789808000|58339000|2022-08-31
+B|2022|Food Business|709820000|14113000|2022-08-31
+B|2022|Beauty Business|1216549000|190991000|2022-08-31
+B|2022|Media|87668000|71766000|2022-08-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|74370000|-39392000|2022-08-31
-B|2023|Karaoke room operation, Reportable segments[member]|3679654000|250078000|2023-08-31
-B|2023|Food Business, Reportable segment [member]|1007551000|64674000|2023-08-31
-B|2023|Beauty Business, Reportable segment [member]|1722512000|166297000|2023-08-31
-B|2023|Media, Reportable segment [member]|75593000|64411000|2023-08-31
+B|2023|Karaoke room operation|3679654000|250078000|2023-08-31
+B|2023|Food Business|1007551000|64674000|2023-08-31
+B|2023|Beauty Business|1722512000|166297000|2023-08-31
+B|2023|Media|75593000|64411000|2023-08-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|106789000|-135973000|2023-08-31
 B|2024|Karaoke room operation|3835055000|456511000|2024-08-31
 B|2024|Food Business|1207466000|56204000|2024-08-31
@@ -32,8 +32,8 @@ B|2025|Beauty Business|1901398000|66451000|2025-08-31
 B|2025|Media content planning business|58316000|48474000|2025-08-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|261911000|-177474000|2025-08-31
 B|2026|Karaoke room operation|3600127000|433916000|2026-08-31
-B|2026|Food Business, Reportable segment [member]|2407762000|167939000|2026-08-31
+B|2026|Food Business|2407762000|167939000|2026-08-31
 B|2026|Beauty Business|2087428000|92883000|2026-08-31
-B|2026|TemporaryStaffingEventAndCampaignSupportServicesReportableSegmentMember, Reportable segment [member]|2283082000|226779000|2026-08-31
+B|2026|TemporaryStaffingEventAndCampaignSupportServicesReportableSegmentMember|2283082000|226779000|2026-08-31
 B|2026|Media content planning business|52575000|45383000|2026-08-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31473000|-296000|2026-08-31

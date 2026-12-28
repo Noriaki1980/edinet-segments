@@ -1,5 +1,5 @@
-#|8254|株式会社さいか屋|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-08-31 · 2 FYs
-B|2025|Department Store Business, Reportable segment [member]|4623963000|666038000|2025-08-31
+#|8254|株式会社さいか屋|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 2 FYs
+B|2025|Department Store Business|4623963000|666038000|2025-08-31
 B|2025|Real estate business|8963000|-2613000|2025-08-31
-B|2026|Department Store Business, Reportable segment [member]|4582983000|626049000|2026-08-31
+B|2026|Department Store Business|4582983000|626049000|2026-08-31
 B|2026|Real estate business|8691000|3142000|2026-08-31

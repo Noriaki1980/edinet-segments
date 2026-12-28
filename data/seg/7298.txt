@@ -1,24 +1,24 @@
 #|7298|八千代工業株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 6 FYs
-B|2018|Japan, Reportable segment [member]|25912000000||2018-03-31
-B|2018|Americas, Reportable segment [member]|43681000000||2018-03-31
-B|2018|China, Reportable segment [member]|37101000000||2018-03-31
-B|2018|Asia, Reportable segment [member]|58869000000||2018-03-31
-B|2019|Japan, Reportable segment [member]|27919000000||2019-03-31
-B|2019|Americas, Reportable segment [member]|39212000000||2019-03-31
-B|2019|China, Reportable segment [member]|33339000000||2019-03-31
-B|2019|Asia, Reportable segment [member]|60690000000||2019-03-31
-B|2020|Japan, Reportable segment [member]|23297000000||2020-03-31
-B|2020|Americas, Reportable segment [member]|36092000000||2020-03-31
-B|2020|China, Reportable segment [member]|36930000000||2020-03-31
-B|2020|Asia, Reportable segment [member]|58309000000||2020-03-31
-B|2021|Japan, Reportable segment [member]|21409000000||2021-03-31
-B|2021|Americas, Reportable segment [member]|29097000000||2021-03-31
-B|2021|China, Reportable segment [member]|57693000000||2021-03-31
-B|2021|Asia, Reportable segment [member]|49033000000||2021-03-31
-B|2022|Japan, Reportable segment [member]|23865000000||2022-03-31
-B|2022|Americas, Reportable segment [member]|28548000000||2022-03-31
-B|2022|China, Reportable segment [member]|53106000000||2022-03-31
-B|2022|Asia, Reportable segment [member]|58711000000||2022-03-31
+B|2018|Japan|25912000000||2018-03-31
+B|2018|Americas|43681000000||2018-03-31
+B|2018|China|37101000000||2018-03-31
+B|2018|Asia|58869000000||2018-03-31
+B|2019|Japan|27919000000||2019-03-31
+B|2019|Americas|39212000000||2019-03-31
+B|2019|China|33339000000||2019-03-31
+B|2019|Asia|60690000000||2019-03-31
+B|2020|Japan|23297000000||2020-03-31
+B|2020|Americas|36092000000||2020-03-31
+B|2020|China|36930000000||2020-03-31
+B|2020|Asia|58309000000||2020-03-31
+B|2021|Japan|21409000000||2021-03-31
+B|2021|Americas|29097000000||2021-03-31
+B|2021|China|57693000000||2021-03-31
+B|2021|Asia|49033000000||2021-03-31
+B|2022|Japan|23865000000||2022-03-31
+B|2022|Americas|28548000000||2022-03-31
+B|2022|China|53106000000||2022-03-31
+B|2022|Asia|58711000000||2022-03-31
 B|2023|Japan|26612000000||2023-03-31
 B|2023|Americas|39762000000||2023-03-31
 B|2023|China|52852000000||2023-03-31

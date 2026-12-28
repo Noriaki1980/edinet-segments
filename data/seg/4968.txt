@@ -1,28 +1,28 @@
-#|4968|荒川化学工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Paper chemicals, Reportable segments[member]|19839000000|934000000|2018-03-31
-B|2018|Coating chemicals, Reportable segment [member]|19150000000|1105000000|2018-03-31
-B|2018|Adhesive materials, Reportable segment [member]|28564000000|2427000000|2018-03-31
-B|2018|Functional materials, Reportable segment [member]|12962000000|670000000|2018-03-31
+#|4968|荒川化学工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Paper chemicals|19839000000|934000000|2018-03-31
+B|2018|Coating chemicals|19150000000|1105000000|2018-03-31
+B|2018|Adhesive materials|28564000000|2427000000|2018-03-31
+B|2018|Functional materials|12962000000|670000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|265000000|24000000|2018-03-31
-B|2019|Paper chemicals, Reportable segments[member]|21295000000|366000000|2019-03-31
-B|2019|Coating chemicals, Reportable segment [member]|18049000000|1051000000|2019-03-31
-B|2019|Adhesive materials, Reportable segment [member]|27698000000|1751000000|2019-03-31
-B|2019|Functional materials, Reportable segment [member]|12192000000|632000000|2019-03-31
+B|2019|Paper chemicals|21295000000|366000000|2019-03-31
+B|2019|Coating chemicals|18049000000|1051000000|2019-03-31
+B|2019|Adhesive materials|27698000000|1751000000|2019-03-31
+B|2019|Functional materials|12192000000|632000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|266000000|26000000|2019-03-31
-B|2020|Paper chemicals, Reportable segments[member]|18912000000|346000000|2020-03-31
-B|2020|Coating chemicals, Reportable segment [member]|16092000000|973000000|2020-03-31
-B|2020|Adhesive materials, Reportable segment [member]|25836000000|1048000000|2020-03-31
-B|2020|Functional materials, Reportable segment [member]|11848000000|385000000|2020-03-31
+B|2020|Paper chemicals|18912000000|346000000|2020-03-31
+B|2020|Coating chemicals|16092000000|973000000|2020-03-31
+B|2020|Adhesive materials|25836000000|1048000000|2020-03-31
+B|2020|Functional materials|11848000000|385000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|277000000|31000000|2020-03-31
-B|2021|Paper chemicals, Reportable segments[member]|17104000000|565000000|2021-03-31
-B|2021|Coating chemicals, Reportable segment [member]|15518000000|1324000000|2021-03-31
-B|2021|Adhesive materials, Reportable segment [member]|25433000000|1344000000|2021-03-31
-B|2021|Functional materials, Reportable segment [member]|12252000000|528000000|2021-03-31
+B|2021|Paper chemicals|17104000000|565000000|2021-03-31
+B|2021|Coating chemicals|15518000000|1324000000|2021-03-31
+B|2021|Adhesive materials|25433000000|1344000000|2021-03-31
+B|2021|Functional materials|12252000000|528000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|263000000|26000000|2021-03-31
-B|2022|Functional coating chemicals, Reportable segment [member]|16226000000|1082000000|2022-03-31
-B|2022|Paper chemicals and environmental business, Reportable segment [member]|18652000000|969000000|2022-03-31
-B|2022|Adhesive and biomass materials, Reportable segment [member]|32530000000|206000000|2022-03-31
-B|2022|Fine chemicals and electronics, Reportable segment [member]|12826000000|552000000|2022-03-31
+B|2022|Functional coating chemicals|16226000000|1082000000|2022-03-31
+B|2022|Paper chemicals and environmental business|18652000000|969000000|2022-03-31
+B|2022|Adhesive and biomass materials|32530000000|206000000|2022-03-31
+B|2022|Fine chemicals and electronics|12826000000|552000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|279000000|45000000|2022-03-31
 B|2023|Functional coating chemicals|15700000000|335000000|2023-03-31
 B|2023|Paper chemicals and environmental business|20991000000|310000000|2023-03-31

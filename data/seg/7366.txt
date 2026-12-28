@@ -1,5 +1,5 @@
-#|7366|株式会社LITALICO|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 5 FYs
-B|2022|LITALICO Works Service, Reportable segment [member]|8556000000|3370000000|2022-03-31
+#|7366|株式会社LITALICO|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 5 FYs
+B|2022|LITALICO Works Service|8556000000|3370000000|2022-03-31
 B|2022|LITALICO Junior Service|6730000000|1322000000|2022-03-31
 B|2022|LITALICO Platform business|1839000000|243000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2611000000|11000000|2022-03-31
@@ -9,14 +9,14 @@ B|2023|LITALICO Platform business|3197000000|1237000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3560000000|150000000|2023-03-31
 B|2024|Works Service|10585000000|3531000000|2024-03-31
 B|2024|Junior Service|9553000000|1710000000|2024-03-31
-B|2024|Platform business, Reportable segment [member]|3817000000|1416000000|2024-03-31
+B|2024|Platform business|3817000000|1416000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5838000000|506000000|2024-03-31
 B|2025|Works Service|12538000000|4598000000|2025-03-31
-B|2025|Junior Service, Reportable segment [member]|9347000000|-79000000|2025-03-31
+B|2025|Junior Service|9347000000|-79000000|2025-03-31
 B|2025|Platform business|4530000000|1369000000|2025-03-31
 B|2025|Overseas business|2840000000|755000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3960000000|516000000|2025-03-31
-B|2026|Works Service, Reportable segment [member]|14162000000|4358000000|2026-03-31
+B|2026|Works Service|14162000000|4358000000|2026-03-31
 B|2026|Junior Service|10951000000|1017000000|2026-03-31
 B|2026|Platform business|5476000000|1789000000|2026-03-31
 B|2026|Overseas business|3655000000|860000000|2026-03-31

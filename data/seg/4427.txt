@@ -1,4 +1,4 @@
-#|4427|株式会社EduLab|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
+#|4427|株式会社EduLab|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
 B|2018|e-Testing/e-Learning|2937778000|1471177000|2018-09-30
 B|2018|Test Operation and System Development|1030688000|213216000|2018-09-30
 B|2019|e-Testing/e-Learning|3812332000|1959159000|2019-09-30

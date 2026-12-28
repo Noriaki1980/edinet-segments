@@ -1,27 +1,27 @@
-#|2151|株式会社タケエイ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2021-03-31 · 5 FYs
-B|2017|Takeei, Reportable segments[member]|13989000000|1390000000|2017-03-31
-B|2017|Hokuriku environmental services, Reportable segments[member]|1277000000|477000000|2017-03-31
-B|2017|Gypro, Reportable segments[member]|712000000|296000000|2017-03-31
-B|2017|Fuji car manufacturing, Reportable segments[member]|4206000000|98000000|2017-03-31
-B|2017|Tsugaru biomass power generation, Reportable segments [member]|1243000000|60000000|2017-03-31
-B|2017|EQUAL ZERO, Reportable segment [member]|1407000000|113000000|2017-03-31
+#|2151|株式会社タケエイ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Takeei|13989000000|1390000000|2017-03-31
+B|2017|Hokuriku environmental services|1277000000|477000000|2017-03-31
+B|2017|Gypro|712000000|296000000|2017-03-31
+B|2017|Fuji car manufacturing|4206000000|98000000|2017-03-31
+B|2017|Tsugaru biomass power generation|1243000000|60000000|2017-03-31
+B|2017|EQUAL ZERO|1407000000|113000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5137000000|98000000|2017-03-31
-B|2018|Takeei, Reportable segments[member]|14478000000|780000000|2018-03-31
-B|2018|Hokuriku environmental services, Reportable segments[member]|1453000000|546000000|2018-03-31
-B|2018|Gypro, Reportable segments[member]|748000000|316000000|2018-03-31
-B|2018|Fuji car manufacturing, Reportable segments[member]|5080000000|338000000|2018-03-31
-B|2018|Tsugaru biomass power generation, Reportable segments [member]|1322000000|108000000|2018-03-31
-B|2018|EQUAL ZERO, Reportable segment [member]|1478000000|107000000|2018-03-31
+B|2018|Takeei|14478000000|780000000|2018-03-31
+B|2018|Hokuriku environmental services|1453000000|546000000|2018-03-31
+B|2018|Gypro|748000000|316000000|2018-03-31
+B|2018|Fuji car manufacturing|5080000000|338000000|2018-03-31
+B|2018|Tsugaru biomass power generation|1322000000|108000000|2018-03-31
+B|2018|EQUAL ZERO|1478000000|107000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6522000000|377000000|2018-03-31
-B|2019|Waste disposal and recycling, Reportable segment [member]|22973000000|1661000000|2019-03-31
-B|2019|Environmental engineering, Reportable segment [member]|4983000000|100000000|2019-03-31
-B|2019|Renewable energy, Reportable segment [member]|3042000000|185000000|2019-03-31
-B|2019|Environmental consulting, Reportable segment [member]|1272000000|165000000|2019-03-31
-B|2020|Waste disposal and recycling, Reportable segment [member]|25662000000|2703000000|2020-03-31
-B|2020|Environmental engineering, Reportable segment [member]|5644000000|219000000|2020-03-31
-B|2020|Renewable energy, Reportable segment [member]|5248000000|200000000|2020-03-31
-B|2020|Environmental consulting, Reportable segment [member]|1158000000|148000000|2020-03-31
-B|2021|Waste disposal and recycling, Reportable segment [member]|24598000000|3468000000|2021-03-31
-B|2021|Renewable energy, Reportable segment [member]|11120000000|325000000|2021-03-31
-B|2021|Environmental engineering, Reportable segment [member]|5229000000|227000000|2021-03-31
-B|2021|Environmental consulting, Reportable segment [member]|1113000000|122000000|2021-03-31
+B|2019|Waste disposal and recycling|22973000000|1661000000|2019-03-31
+B|2019|Environmental engineering|4983000000|100000000|2019-03-31
+B|2019|Renewable energy|3042000000|185000000|2019-03-31
+B|2019|Environmental consulting|1272000000|165000000|2019-03-31
+B|2020|Waste disposal and recycling|25662000000|2703000000|2020-03-31
+B|2020|Environmental engineering|5644000000|219000000|2020-03-31
+B|2020|Renewable energy|5248000000|200000000|2020-03-31
+B|2020|Environmental consulting|1158000000|148000000|2020-03-31
+B|2021|Waste disposal and recycling|24598000000|3468000000|2021-03-31
+B|2021|Renewable energy|11120000000|325000000|2021-03-31
+B|2021|Environmental engineering|5229000000|227000000|2021-03-31
+B|2021|Environmental consulting|1113000000|122000000|2021-03-31

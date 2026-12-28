@@ -1,7 +1,7 @@
-#|5199|不二ラテックス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Medical equipment, Reportable segments[member]|2194404000|-95353000|2018-03-31
-B|2018|Precision equipment, Reportable segments[member]|5100891000|1130150000|2018-03-31
-B|2018|SP Division, Reportable segment [member]|509980000|21940000|2018-03-31
+#|5199|不二ラテックス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Medical equipment|2194404000|-95353000|2018-03-31
+B|2018|Precision equipment|5100891000|1130150000|2018-03-31
+B|2018|SP Division|509980000|21940000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|121963000|17448000|2018-03-31
 B|2019|Medical equipment|2739429000|105156000|2019-03-31
 B|2019|Precision equipment|4984920000|931985000|2019-03-31

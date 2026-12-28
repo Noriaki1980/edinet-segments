@@ -1,4 +1,4 @@
-#|4499|株式会社Speee|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 8 FYs
+#|4499|株式会社Speee|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 8 FYs
 B|2019|MarTech|4871359000|1385616000|2019-09-30
 B|2019|X-Tech|2509529000|333060000|2019-09-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|39892000|-453932000|2019-09-30
@@ -20,5 +20,5 @@ B|2024|financedx|1584000|-440485000|2024-09-30
 B|2025|legacyIndustriesdx|11329566000|976978000|2025-09-30
 B|2025|dxconsulting|5105610000|1835304000|2025-09-30
 B|2026|LegacyIndustriesdx|11438070000|1502414000|2026-09-30
-B|2026|Dxconsulting, Reportable segment [member]|5305952000|1273472000|2026-09-30
+B|2026|Dxconsulting|5305952000|1273472000|2026-09-30
 B|2026|Financedx|36859000|-1697592000|2026-09-30

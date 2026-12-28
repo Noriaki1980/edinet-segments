@@ -1,30 +1,30 @@
-#|5658|日亜鋼業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Ordinary steel wire rods, Reportable segments [member]|9703688000|552154000|2018-03-31
-B|2018|Special steel wire rods, Reportable segments [member]|13976009000|271652000|2018-03-31
-B|2018|Tack wire rods, Reportable segments [member]|3880658000|36465000|2018-03-31
-B|2018|Real estate leasing, Reportable segments [member]|136503000|84855000|2018-03-31
+#|5658|日亜鋼業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Ordinary steel wire rods|9703688000|552154000|2018-03-31
+B|2018|Special steel wire rods|13976009000|271652000|2018-03-31
+B|2018|Tack wire rods|3880658000|36465000|2018-03-31
+B|2018|Real estate leasing|136503000|84855000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|584264000|1812000|2018-03-31
-B|2019|Ordinary steel wire rods, Reportable segments [member]|10302220000|588875000|2019-03-31
-B|2019|Special steel wire rods, Reportable segments [member]|15078659000|171238000|2019-03-31
-B|2019|Tack wire rods, Reportable segments [member]|5109047000|305991000|2019-03-31
-B|2019|Real estate leasing, Reportable segments [member]|136335000|85245000|2019-03-31
+B|2019|Ordinary steel wire rods|10302220000|588875000|2019-03-31
+B|2019|Special steel wire rods|15078659000|171238000|2019-03-31
+B|2019|Tack wire rods|5109047000|305991000|2019-03-31
+B|2019|Real estate leasing|136335000|85245000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|620918000|8950000|2019-03-31
-B|2020|Ordinary steel wire rods, Reportable segments [member]|10001126000|895283000|2020-03-31
-B|2020|Special steel wire rods, Reportable segments [member]|14710804000|-74241000|2020-03-31
-B|2020|Tack wire rods, Reportable segments [member]|5442344000|759165000|2020-03-31
-B|2020|Real estate leasing, Reportable segments [member]|210841000|153189000|2020-03-31
+B|2020|Ordinary steel wire rods|10001126000|895283000|2020-03-31
+B|2020|Special steel wire rods|14710804000|-74241000|2020-03-31
+B|2020|Tack wire rods|5442344000|759165000|2020-03-31
+B|2020|Real estate leasing|210841000|153189000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|573997000|16850000|2020-03-31
-B|2021|Ordinary steel wire rods, Reportable segments [member]|8872694000|843501000|2021-03-31
-B|2021|Special steel wire rods, Reportable segments [member]|13883883000|28902000|2021-03-31
-B|2021|Tack wire rods, Reportable segments [member]|4379254000|478206000|2021-03-31
-B|2021|Real estate leasing, Reportable segments [member]|165268000|91828000|2021-03-31
+B|2021|Ordinary steel wire rods|8872694000|843501000|2021-03-31
+B|2021|Special steel wire rods|13883883000|28902000|2021-03-31
+B|2021|Tack wire rods|4379254000|478206000|2021-03-31
+B|2021|Real estate leasing|165268000|91828000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|515351000|48537000|2021-03-31
 B|2022|Ordinary steel wire rods|8830481000|862010000|2022-03-31
 B|2022|Special steel wire rods|15281281000|204621000|2022-03-31
-B|2022|Tack wire rods, Reportable segments [member]|5820652000|827703000|2022-03-31
+B|2022|Tack wire rods|5820652000|827703000|2022-03-31
 B|2022|Real estate leasing|165634000|102153000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|622741000|16509000|2022-03-31
-B|2023|Ordinary steel wire rods, Reportable segments [member]|9349204000|251133000|2023-03-31
+B|2023|Ordinary steel wire rods|9349204000|251133000|2023-03-31
 B|2023|Special steel wire rods|17094906000|517930000|2023-03-31
 B|2023|Tack wire rods|6833659000|952009000|2023-03-31
 B|2023|Real estate leasing|165588000|105132000|2023-03-31
@@ -35,9 +35,9 @@ B|2024|Tack wire rods|7305408000|708431000|2024-03-31
 B|2024|Real estate leasing|164230000|97966000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|597008000|11771000|2024-03-31
 B|2025|Ordinary steel wire rods|9377009000|312971000|2025-03-31
-B|2025|Special steel wire rods, Reportable segments [member]|16840863000|346863000|2025-03-31
+B|2025|Special steel wire rods|16840863000|346863000|2025-03-31
 B|2025|Tack wire rods|7161335000|574052000|2025-03-31
-B|2025|Real estate leasing, Reportable segments [member]|163841000|99848000|2025-03-31
+B|2025|Real estate leasing|163841000|99848000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|583859000|15739000|2025-03-31
 B|2026|Ordinary steel wire rods|9169922000|498857000|2026-03-31
 B|2026|Special steel wire rods|17243454000|609562000|2026-03-31

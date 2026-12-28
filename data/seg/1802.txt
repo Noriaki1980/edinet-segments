@@ -1,4 +1,4 @@
-#|1802|株式会社大林組|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|1802|株式会社大林組|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Domestic building construction|1014371000000|2658000000|2018-03-31
 B|2018|Overseas building construction|383995000000|-21000000|2018-03-31
 B|2018|Domestic civil engineering|346119000000|4000000|2018-03-31

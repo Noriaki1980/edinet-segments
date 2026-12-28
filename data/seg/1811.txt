@@ -1,4 +1,4 @@
-#|1811|株式会社錢高組|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|1811|株式会社錢高組|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Construction business|122996000000|6047000000|2018-03-31
 B|2018|Real estate business|3008000000|1427000000|2018-03-31
 B|2019|Construction business|125461000000|4685000000|2019-03-31

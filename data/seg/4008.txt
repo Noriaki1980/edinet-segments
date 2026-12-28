@@ -1,26 +1,26 @@
-#|4008|住友精化株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Chemical products, Reportable segments [member]|18293000000|1879000000|2018-03-31
-B|2018|Water-absorbing resin, Reportable segments [member]|71532000000|6023000000|2018-03-31
-B|2018|Gas and engineering, Reportable segments [member]|16057000000|1815000000|2018-03-31
-B|2019|Chemical products, Reportable segments [member]|18641000000|2140000000|2019-03-31
-B|2019|Water-absorbing resin, Reportable segments [member]|74365000000|4912000000|2019-03-31
-B|2019|Gas and engineering, Reportable segments [member]|16627000000|2005000000|2019-03-31
-B|2020|Functional chemical, Reportable segment [member]|18446000000|1991000000|2020-03-31
-B|2020|Water-absorbing resin, Reportable segments [member]|65894000000|3544000000|2020-03-31
-B|2020|Gas and engineering, Reportable segments [member]|15361000000|2228000000|2020-03-31
-B|2021|Water-absorbing resin, Reportable segments [member]|69201000000|5837000000|2021-03-31
-B|2021|Functional chemical, Reportable segment [member]|17940000000|2037000000|2021-03-31
-B|2021|Gas and engineering, Reportable segments [member]|15612000000|2276000000|2021-03-31
+#|4008|住友精化株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Chemical products|18293000000|1879000000|2018-03-31
+B|2018|Water-absorbing resin|71532000000|6023000000|2018-03-31
+B|2018|Gas and engineering|16057000000|1815000000|2018-03-31
+B|2019|Chemical products|18641000000|2140000000|2019-03-31
+B|2019|Water-absorbing resin|74365000000|4912000000|2019-03-31
+B|2019|Gas and engineering|16627000000|2005000000|2019-03-31
+B|2020|Functional chemical|18446000000|1991000000|2020-03-31
+B|2020|Water-absorbing resin|65894000000|3544000000|2020-03-31
+B|2020|Gas and engineering|15361000000|2228000000|2020-03-31
+B|2021|Water-absorbing resin|69201000000|5837000000|2021-03-31
+B|2021|Functional chemical|17940000000|2037000000|2021-03-31
+B|2021|Gas and engineering|15612000000|2276000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|499000000|-60000000|2021-03-31
-B|2022|Water-absorbing resin, Reportable segments [member]|78991000000|2486000000|2022-03-31
-B|2022|Functional chemical, Reportable segment [member]|18553000000|2700000000|2022-03-31
-B|2022|Gas and engineering, Reportable segments [member]|17196000000|2779000000|2022-03-31
+B|2022|Water-absorbing resin|78991000000|2486000000|2022-03-31
+B|2022|Functional chemical|18553000000|2700000000|2022-03-31
+B|2022|Gas and engineering|17196000000|2779000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|842000000|99000000|2022-03-31
-B|2023|Water-absorbing resin, Reportable segments [member]|105554000000|5343000000|2023-03-31
-B|2023|Function material, Reportable segment [member]|37159000000|5043000000|2023-03-31
+B|2023|Water-absorbing resin|105554000000|5343000000|2023-03-31
+B|2023|Function material|37159000000|5043000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|326000000|62000000|2023-03-31
 B|2024|Water-absorbing resin|106423000000|6606000000|2024-03-31
-B|2024|Function material, Reportable segment [member]|36245000000|2915000000|2024-03-31
+B|2024|Function material|36245000000|2915000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|317000000|7000000|2024-03-31
 B|2025|Water-absorbing resin|115542000000|8088000000|2025-03-31
 B|2025|Function material|31789000000|2622000000|2025-03-31

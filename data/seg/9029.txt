@@ -1,45 +1,45 @@
-#|9029|株式会社ヒガシホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Transportation, Reportable segments [member]|14323929000|1276579000|2018-03-31
-B|2018|Warehouse, Reportable segments [member]|4444598000|692689000|2018-03-31
-B|2018|Goods sale, Reportable segments [member]|700333000|2936000|2018-03-31
-B|2018|Welfare, Reportable segments [member]|854955000|-28210000|2018-03-31
+#|9029|株式会社ヒガシホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Transportation|14323929000|1276579000|2018-03-31
+B|2018|Warehouse|4444598000|692689000|2018-03-31
+B|2018|Goods sale|700333000|2936000|2018-03-31
+B|2018|Welfare|854955000|-28210000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|568441000|43663000|2018-03-31
-B|2019|Transportation, Reportable segments [member]|16140950000|1617055000|2019-03-31
-B|2019|Warehouse, Reportable segments [member]|5484085000|587740000|2019-03-31
-B|2019|Goods sale, Reportable segments [member]|678631000|12915000|2019-03-31
-B|2019|Welfare, Reportable segments [member]|852730000|-89086000|2019-03-31
+B|2019|Transportation|16140950000|1617055000|2019-03-31
+B|2019|Warehouse|5484085000|587740000|2019-03-31
+B|2019|Goods sale|678631000|12915000|2019-03-31
+B|2019|Welfare|852730000|-89086000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|343506000|23004000|2019-03-31
-B|2020|Transportation, Reportable segments [member]|17209708000|1834317000|2020-03-31
-B|2020|Warehouse, Reportable segments [member]|5872481000|655864000|2020-03-31
-B|2020|Goods sale, Reportable segments [member]|645423000|10941000|2020-03-31
-B|2020|Welfare, Reportable segments [member]|883831000|6758000|2020-03-31
+B|2020|Transportation|17209708000|1834317000|2020-03-31
+B|2020|Warehouse|5872481000|655864000|2020-03-31
+B|2020|Goods sale|645423000|10941000|2020-03-31
+B|2020|Welfare|883831000|6758000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|500400000|67427000|2020-03-31
-B|2021|Transportation, Reportable segments [member]|16277259000|1679596000|2021-03-31
-B|2021|Warehouse, Reportable segments [member]|6347521000|876503000|2021-03-31
-B|2021|Goods sale, Reportable segments [member]|571626000|10160000|2021-03-31
-B|2021|Welfare, Reportable segments [member]|891895000|129241000|2021-03-31
+B|2021|Transportation|16277259000|1679596000|2021-03-31
+B|2021|Warehouse|6347521000|876503000|2021-03-31
+B|2021|Goods sale|571626000|10160000|2021-03-31
+B|2021|Welfare|891895000|129241000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|348397000|21134000|2021-03-31
-B|2022|Transportation, Reportable segments [member]|17234254000|1797841000|2022-03-31
-B|2022|Warehouse, Reportable segments [member]|7404647000|1118737000|2022-03-31
-B|2022|Goods sale, Reportable segments [member]|2169580000|63636000|2022-03-31
-B|2022|Welfare, Reportable segments [member]|938360000|138464000|2022-03-31
+B|2022|Transportation|17234254000|1797841000|2022-03-31
+B|2022|Warehouse|7404647000|1118737000|2022-03-31
+B|2022|Goods sale|2169580000|63636000|2022-03-31
+B|2022|Welfare|938360000|138464000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|206502000|9852000|2022-03-31
-B|2023|Transportation, Reportable segments [member]|21021030000|2337607000|2023-03-31
-B|2023|Warehouse, Reportable segments [member]|7986736000|955168000|2023-03-31
-B|2023|Goods sale, Reportable segments [member]|4009160000|190150000|2023-03-31
-B|2023|Welfare, Reportable segments [member]|977137000|141251000|2023-03-31
+B|2023|Transportation|21021030000|2337607000|2023-03-31
+B|2023|Warehouse|7986736000|955168000|2023-03-31
+B|2023|Goods sale|4009160000|190150000|2023-03-31
+B|2023|Welfare|977137000|141251000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|813641000|111142000|2023-03-31
-B|2024|Transportation, Reportable segments [member]|22911783000|2800677000|2024-03-31
-B|2024|Warehouse, Reportable segments [member]|10693486000|854943000|2024-03-31
-B|2024|Goods sale, Reportable segments [member]|4435492000|225555000|2024-03-31
-B|2024|Welfare, Reportable segments [member]|1066628000|159275000|2024-03-31
+B|2024|Transportation|22911783000|2800677000|2024-03-31
+B|2024|Warehouse|10693486000|854943000|2024-03-31
+B|2024|Goods sale|4435492000|225555000|2024-03-31
+B|2024|Welfare|1066628000|159275000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1527679000|304628000|2024-03-31
 B|2025|Transportation|25481150000|3138844000|2025-03-31
 B|2025|Warehouse|14040966000|1176348000|2025-03-31
-B|2025|Goods sale, Reportable segments [member]|5061478000|307213000|2025-03-31
+B|2025|Goods sale|5061478000|307213000|2025-03-31
 B|2025|Welfare|1140791000|181042000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2401653000|354538000|2025-03-31
-B|2026|Transportation, Reportable segments [member]|29529807000|3686733000|2026-03-31
+B|2026|Transportation|29529807000|3686733000|2026-03-31
 B|2026|Warehouse|17247044000|1954071000|2026-03-31
 B|2026|Goods sale|6711124000|344390000|2026-03-31
 B|2026|Welfare|1246940000|212782000|2026-03-31

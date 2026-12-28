@@ -1,28 +1,28 @@
-#|3392|デリカフーズホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Vegetables and fruits, Reportable segments [member]|37141443000|692990000|2018-03-31
-B|2018|Logistics, Reportable segments [member]|14541000|841000|2018-03-31
-B|2018|Research and development and Analysis, Reportable segments [member]|96287000|1170000|2018-03-31
-B|2019|Vegetables and fruits, Reportable segments [member]|39335798000|716732000|2019-03-31
-B|2019|Logistics, Reportable segments [member]|32906000|-12749000|2019-03-31
-B|2019|Research and development and Analysis, Reportable segments [member]|79232000|-653000|2019-03-31
-B|2019|Holding company, Reportable segments [member]|277000|176829000|2019-03-31
-B|2020|Vegetables and fruits, Reportable segments [member]|40284485000|585736000|2020-03-31
-B|2020|Logistics, Reportable segments [member]|63818000|8625000|2020-03-31
-B|2020|Research and development and Analysis, Reportable segments [member]|65086000|9509000|2020-03-31
-B|2021|Vegetables and fruits, Reportable segments [member]|31448955000|-1038598000|2021-03-31
-B|2021|Logistics, Reportable segments [member]|215086000|-56709000|2021-03-31
-B|2021|Research and development and Analysis, Reportable segments [member]|61628000|11674000|2021-03-31
+#|3392|デリカフーズホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Vegetables and fruits|37141443000|692990000|2018-03-31
+B|2018|Logistics|14541000|841000|2018-03-31
+B|2018|Research and development and Analysis|96287000|1170000|2018-03-31
+B|2019|Vegetables and fruits|39335798000|716732000|2019-03-31
+B|2019|Logistics|32906000|-12749000|2019-03-31
+B|2019|Research and development and Analysis|79232000|-653000|2019-03-31
+B|2019|Holding company|277000|176829000|2019-03-31
+B|2020|Vegetables and fruits|40284485000|585736000|2020-03-31
+B|2020|Logistics|63818000|8625000|2020-03-31
+B|2020|Research and development and Analysis|65086000|9509000|2020-03-31
+B|2021|Vegetables and fruits|31448955000|-1038598000|2021-03-31
+B|2021|Logistics|215086000|-56709000|2021-03-31
+B|2021|Research and development and Analysis|61628000|11674000|2021-03-31
 B|2022|Vegetables and fruits|39321611000|-322827000|2022-03-31
 B|2022|Logistics|381714000|14812000|2022-03-31
-B|2022|Research and development and Analysis, Reportable segments [member]|84802000|9007000|2022-03-31
+B|2022|Research and development and Analysis|84802000|9007000|2022-03-31
 B|2023|Vegetables and fruits|47348230000|715349000|2023-03-31
-B|2023|Logistics, Reportable segments [member]|488805000|38005000|2023-03-31
+B|2023|Logistics|488805000|38005000|2023-03-31
 B|2023|Research and development and Analysis|88247000|-10465000|2023-03-31
 B|2024|Vegetables and fruits|52107439000|1155008000|2024-03-31
 B|2024|Logistics|630357000|87489000|2024-03-31
 B|2024|Research and development and Analysis|86201000|2661000|2024-03-31
 B|2025|Vegetables and fruits|57832739000|827360000|2025-03-31
-B|2025|Logistics, Reportable segments [member]|847911000|141653000|2025-03-31
+B|2025|Logistics|847911000|141653000|2025-03-31
 B|2025|Research and development and Analysis|81928000|12333000|2025-03-31
 B|2026|Vegetables and fruits|60968557000|2033845000|2026-03-31
 B|2026|Logistics|1201176000|120276000|2026-03-31

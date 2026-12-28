@@ -1,23 +1,23 @@
-#|7983|株式会社ミロク|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-10-31 · 9 FYs
-B|2017|Firearms business, Reportable segments [member]|7879852000|711593000|2017-10-31
-B|2017|Machine tool business, Reportable segments [member]|2587776000|639501000|2017-10-31
-B|2017|Automotive related business, Reportable segments[member]|2078988000|9939000|2017-10-31
+#|7983|株式会社ミロク|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
+B|2017|Firearms business|7879852000|711593000|2017-10-31
+B|2017|Machine tool business|2587776000|639501000|2017-10-31
+B|2017|Automotive related business|2078988000|9939000|2017-10-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3290000|911000|2017-10-31
-B|2018|Firearms business, Reportable segments [member]|7505731000|578860000|2018-10-31
-B|2018|Machine tool business, Reportable segments [member]|2680959000|627012000|2018-10-31
-B|2018|Automotive related business, Reportable segments[member]|3318443000|8177000|2018-10-31
+B|2018|Firearms business|7505731000|578860000|2018-10-31
+B|2018|Machine tool business|2680959000|627012000|2018-10-31
+B|2018|Automotive related business|3318443000|8177000|2018-10-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4390000|1228000|2018-10-31
-B|2019|Firearms business, Reportable segments [member]|8161332000|696866000|2019-10-31
-B|2019|Machine tool business, Reportable segments [member]|3032751000|714696000|2019-10-31
-B|2019|Automotive related business, Reportable segments[member]|4168267000|4726000|2019-10-31
+B|2019|Firearms business|8161332000|696866000|2019-10-31
+B|2019|Machine tool business|3032751000|714696000|2019-10-31
+B|2019|Automotive related business|4168267000|4726000|2019-10-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5761000|-4732000|2019-10-31
-B|2020|Firearms business, Reportable segments [member]|7403560000|390165000|2020-10-31
-B|2020|Machine tool business, Reportable segments [member]|2275080000|424715000|2020-10-31
-B|2020|Automotive related business, Reportable segments[member]|3953710000|2361000|2020-10-31
+B|2020|Firearms business|7403560000|390165000|2020-10-31
+B|2020|Machine tool business|2275080000|424715000|2020-10-31
+B|2020|Automotive related business|3953710000|2361000|2020-10-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3395000|1269000|2020-10-31
-B|2021|Firearms business, Reportable segments [member]|7836886000|312124000|2021-10-31
-B|2021|Machine tool business, Reportable segments [member]|1992642000|305655000|2021-10-31
-B|2021|Automotive related business, Reportable segments[member]|3817357000|2167000|2021-10-31
+B|2021|Firearms business|7836886000|312124000|2021-10-31
+B|2021|Machine tool business|1992642000|305655000|2021-10-31
+B|2021|Automotive related business|3817357000|2167000|2021-10-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6362000|1817000|2021-10-31
 B|2022|Firearms business|9393694000|624892000|2022-10-31
 B|2022|Machine tool business|2038716000|295741000|2022-10-31
