@@ -1,0 +1,36 @@
+#|8230|株式会社はせがわ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 5 FYs
+B|2020|East Japan|12950769000|-33585000|2020-03-31
+B|2020|West Japan|3548308000|-71680000|2020-03-31
+B|2020|Buddhist altar and Grave|16499077000|-105266000|2020-03-31
+B|2020|Ossuary|863148000|161561000|2020-03-31
+B|2020|Food and drink, food, miscellaneous goods|38013000|-144263000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|517680000|-80490000|2020-03-31
+B|2021|East Japan|13417723000|1307510000|2021-03-31
+B|2021|West Japan|3323508000|124626000|2021-03-31
+B|2021|Buddhist altar and Grave|16741231000|1432137000|2021-03-31
+B|2021|Ossuary|584429000|145851000|2021-03-31
+B|2021|Food and drink, food, miscellaneous goods|51048000|-86940000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|462042000|-27413000|2021-03-31
+B|2022|East Japan|14862692000|1294207000|2022-03-31
+B|2022|West Japan|3635217000|165193000|2022-03-31
+B|2022|Buddhist altar and Grave|18497910000|1459401000|2022-03-31
+B|2022|Ossuary|533354000|132241000|2022-03-31
+B|2022|Food and drink, food, miscellaneous goods|74719000|-62201000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|686233000|-17660000|2022-03-31
+B|2025|East Japan|14859000000|989000000|2025-03-31
+B|2025|West Japan|3634000000|271000000|2025-03-31
+B|2025|Buddhist altar and Grave|18494000000|1261000000|2025-03-31
+B|2025|Ossuary|569000000|232000000|2025-03-31
+B|2025|Food and drink, food, miscellaneous goods|285000000|-8000000|2025-03-31
+B|2025|HASEGAWA, LTD.|19349000000|1486000000|2025-03-31
+B|2025|Buddhist altar|818000000|-9000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1059000000|-59000000|2025-03-31
+B|2026|East Japan|14223000000|852000000|2026-03-31
+B|2026|West Japan|3487000000|248000000|2026-03-31
+B|2026|Buddhist altar and Grave|17710000000|1101000000|2026-03-31
+B|2026|Ossuary|306000000|68000000|2026-03-31
+B|2026|Food and drink, food, miscellaneous goods|378000000|-12000000|2026-03-31
+B|2026|Peaceful life support|269000000|-11000000|2026-03-31
+B|2026|HASEGAWA, LTD.|18665000000|1144000000|2026-03-31
+B|2026|Buddhist altar|1539000000|-85000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|917000000|-64000000|2026-03-31

@@ -1,0 +1,25 @@
+#|8167|株式会社リテールパートナーズ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Supermarket|211354311000|4544588000|2020-02-28
+B|2020|Discount store|17381509000|242972000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|78961000|8354000|2020-02-28
+B|2020|Supermarket|211211520000|4380800000|2020-02-29
+B|2020|Discount store|17381509000|242972000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|221752000|172142000|2020-02-29
+B|2021|Supermarket|221897020000|8257653000|2021-02-28
+B|2021|Discount store|19858498000|429103000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|88623000|3223000|2021-02-28
+B|2022|Supermarket|218792880000|5374454000|2022-02-28
+B|2022|Discount store|20216475000|286526000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|510347000|96953000|2022-02-28
+B|2023|Supermarket|216279081000|5140371000|2023-02-28
+B|2023|Discount store|17771822000|419993000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|742231000|127848000|2023-02-28
+B|2024|Supermarket|251377000000|7041000000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|784000000|123000000|2024-02-28
+B|2024|Supermarket|232543122000|6537322000|2024-02-29
+B|2024|Discount store|18834099000|503875000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|784763000|123145000|2024-02-29
+B|2025|Supermarket|265926000000|7162000000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|815000000|114000000|2025-02-28
+B|2026|Supermarket|277290000000|6851000000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|907000000|140000000|2026-02-28

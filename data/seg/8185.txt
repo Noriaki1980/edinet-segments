@@ -1,0 +1,19 @@
+#|8185|株式会社チヨダ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-02-28 · 9 FYs
+B|2019|Shoe Business|90558000000|2901000000|2019-02-28
+B|2019|Casual Clothing Business|28009000000|-1238000000|2019-02-28
+B|2020|Shoe Business, Reportable segments [member]|87920000000|120000000|2020-02-28
+B|2020|Casual Clothing Business, Reportable segments [member]|25610000000|-1357000000|2020-02-28
+B|2020|Shoe Business, Reportable segments [member]|87920000000|120000000|2020-02-29
+B|2020|Casual Clothing Business, Reportable segments [member]|25610000000|-1357000000|2020-02-29
+B|2021|Casual Clothing Business, Reportable segments [member]|19684000000|-1127000000|2021-02-28
+B|2021|Shoe Business, Reportable segments [member]|74543000000|-3345000000|2021-02-28
+B|2022|Shoe Business, Reportable segments [member]|70496000000|-3317000000|2022-02-28
+B|2022|Casual Clothing Business, Reportable segments [member]|18155000000|-1078000000|2022-02-28
+B|2023|Shoe Business|73676000000|-1516000000|2023-02-28
+B|2023|Casual Clothing Business|18443000000|-726000000|2023-02-28
+B|2024|Shoe Business|77910000000|1986000000|2024-02-28
+B|2024|Casual Clothing Business|15409000000|-922000000|2024-02-28
+B|2024|Shoe Business|77910000000|1986000000|2024-02-29
+B|2024|Casual Clothing Business|15409000000|-922000000|2024-02-29
+B|2025|Shoe Business|82076000000|2994000000|2025-02-28
+B|2025|Casual Clothing Business|9758000000|-804000000|2025-02-28

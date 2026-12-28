@@ -1,0 +1,28 @@
+#|8276|株式会社  平和堂|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-20 · 9 FYs
+B|2018|Retail, Reportable segments [member]|417114000000|13616000000|2018-02-20
+B|2018|Retail related, Reportable segments [member]|6051000000|1856000000|2018-02-20
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14966000000|277000000|2018-02-20
+B|2019|Retail, Reportable segments [member]|416252000000|13323000000|2019-02-20
+B|2019|Retail related, Reportable segments [member]|6067000000|1930000000|2019-02-20
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15316000000|409000000|2019-02-20
+B|2020|Retail, Reportable segments [member]|412662000000|12034000000|2020-02-20
+B|2020|Retail related, Reportable segments [member]|5661000000|182000000|2020-02-20
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15318000000|392000000|2020-02-20
+B|2021|Retail, Reportable segments [member]|421177000000|15793000000|2021-02-20
+B|2021|Retail related, Reportable segments [member]|5644000000|460000000|2021-02-20
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12504000000|-72000000|2021-02-20
+B|2022|Retail, Reportable segments [member]|420521000000|16292000000|2022-02-20
+B|2022|Retail related, Reportable segments [member]|6217000000|1005000000|2022-02-20
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13001000000|138000000|2022-02-20
+B|2023|Retail, Reportable segments [member]|394916000000|12787000000|2023-02-20
+B|2023|Retail related, Reportable segments [member]|6425000000|1050000000|2023-02-20
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14333000000|383000000|2023-02-20
+B|2024|Retail, Reportable segments [member]|402636000000|13164000000|2024-02-20
+B|2024|Retail related|6469000000|1105000000|2024-02-20
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16318000000|872000000|2024-02-20
+B|2025|Retail, Reportable segments [member]|421323000000|13058000000|2025-02-20
+B|2025|Retail related|6631000000|1925000000|2025-02-20
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16942000000|765000000|2025-02-20
+B|2026|Retail, Reportable segments [member]|432348000000|12645000000|2026-02-20
+B|2026|Retail related|6867000000|1985000000|2026-02-20
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16793000000|774000000|2026-02-20

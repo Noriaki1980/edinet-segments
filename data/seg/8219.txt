@@ -1,0 +1,59 @@
+#|8219|青山商事株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Business wear business, Reportable segment [member]|188420000000|19064000000|2018-03-31
+B|2018|Casual wear business, Reportable segment [member]|15145000000|-840000000|2018-03-31
+B|2018|Credit card business, Reportable segment [member]|4473000000|1857000000|2018-03-31
+B|2018|Printing and media business, Reportable segment [member]|8446000000|281000000|2018-03-31
+B|2018|Sundry sales business, Reportable segment [member]|15939000000|639000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9971000000|22000000|2018-03-31
+B|2019|Business wear business, Reportable segment [member]|184147000000|13515000000|2019-03-31
+B|2019|Casual wear business, Reportable segment [member]|13608000000|-1390000000|2019-03-31
+B|2019|Credit card business, Reportable segment [member]|4697000000|2088000000|2019-03-31
+B|2019|Printing and media business, Reportable segment [member]|8867000000|133000000|2019-03-31
+B|2019|Sundry sales business, Reportable segment [member]|15816000000|621000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10350000000|63000000|2019-03-31
+B|2020|Business wear business, Reportable segment [member]|153083000000|314000000|2020-03-31
+B|2020|Casual wear business, Reportable segment [member]|10786000000|-2340000000|2020-03-31
+B|2020|Credit card business, Reportable segment [member]|4929000000|2245000000|2020-03-31
+B|2020|Printing and media business, Reportable segment [member]|9092000000|-43000000|2020-03-31
+B|2020|Sundry sales business, Reportable segment [member]|15627000000|586000000|2020-03-31
+B|2020|Food service business, Reportable segment [member]|10121000000|577000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1888000000|-119000000|2020-03-31
+B|2021|Business wear business, Reportable segment [member]|109774000000|-15778000000|2021-03-31
+B|2021|Credit card business, Reportable segment [member]|4602000000|2083000000|2021-03-31
+B|2021|Printing and media business, Reportable segment [member]|8595000000|-354000000|2021-03-31
+B|2021|Sundry sales business, Reportable segment [member]|16432000000|645000000|2021-03-31
+B|2021|Food service business, Reportable segment [member]|9101000000|181000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3745000000|-521000000|2021-03-31
+B|2022|Business wear business, Reportable segment [member]|113218000000|678000000|2022-03-31
+B|2022|Credit card business, Reportable segment [member]|4586000000|1989000000|2022-03-31
+B|2022|Printing and media business, Reportable segment [member]|9413000000|-337000000|2022-03-31
+B|2022|Sundry sales business, Reportable segment [member]|16039000000|488000000|2022-03-31
+B|2022|Franchisee business, Reportable segment [member]|10960000000|211000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1602000000|-230000000|2022-03-31
+B|2023|Business wear business, Reportable segment [member]|126308000000|3156000000|2023-03-31
+B|2023|Credit card business, Reportable segment [member]|4776000000|2205000000|2023-03-31
+B|2023|Printing and media business, Reportable segment [member]|9584000000|514000000|2023-03-31
+B|2023|Sundry sales business, Reportable segment [member]|15731000000|233000000|2023-03-31
+B|2023|Franchisee business, Reportable segment [member]|13157000000|872000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1601000000|-316000000|2023-03-31
+B|2024|Business wear business|133159000000|7807000000|2024-03-31
+B|2024|Credit card business|4793000000|2026000000|2024-03-31
+B|2024|Printing and media business|8659000000|124000000|2024-03-31
+B|2024|Sundry sales business|15231000000|245000000|2024-03-31
+B|2024|Franchisee business|15157000000|1090000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1448000000|-254000000|2024-03-31
+B|2024|Real Estate business|1955000000|557000000|2024-03-31
+B|2025|Business wear business|132993000000|8927000000|2025-03-31
+B|2025|Credit card business|5264000000|1977000000|2025-03-31
+B|2025|Printing and media business|8222000000|-177000000|2025-03-31
+B|2025|Sundry sales business|15113000000|141000000|2025-03-31
+B|2025|Franchisee business|16214000000|1118000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1089000000|-284000000|2025-03-31
+B|2025|Real Estate business|1864000000|578000000|2025-03-31
+B|2026|Business wear business|124224000000|5183000000|2026-03-31
+B|2026|Credit card business|5506000000|2424000000|2026-03-31
+B|2026|Printing and media business|8238000000|50000000|2026-03-31
+B|2026|Sundry sales business|15268000000|155000000|2026-03-31
+B|2026|Franchisee business, Reportable segment [member]|17545000000|1320000000|2026-03-31
+B|2026|Real Estate business|2731000000|1101000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|964000000|-107000000|2026-03-31

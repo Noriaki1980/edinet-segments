@@ -1,0 +1,22 @@
+#|8278|株式会社フジ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2022-02-28 · 7 FYs
+B|2017|Retail, Reportable segments [member]|299391000000|5499000000|2017-02-28
+B|2017|Retail related, Reportable segments [member]|14869000000|1316000000|2017-02-28
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3119000000|582000000|2017-02-28
+B|2018|Retail, Reportable segments [member]|297676000000|5630000000|2018-02-28
+B|2018|Retail related, Reportable segments [member]|15378000000|1204000000|2018-02-28
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3584000000|612000000|2018-02-28
+B|2019|Retail, Reportable segments [member]|294199000000|5910000000|2019-02-28
+B|2019|Retail related, Reportable segments [member]|15378000000|967000000|2019-02-28
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2811000000|468000000|2019-02-28
+B|2020|Retail, Reportable segments [member]|294493000000|5344000000|2020-02-28
+B|2020|Retail related, Reportable segments [member]|15950000000|961000000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3019000000|390000000|2020-02-28
+B|2020|Retail, Reportable segments [member]|294493000000|5344000000|2020-02-29
+B|2020|Retail related, Reportable segments [member]|15950000000|961000000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3019000000|390000000|2020-02-29
+B|2021|Retail, Reportable segments [member]|300219000000|6273000000|2021-02-28
+B|2021|Retail related, Reportable segments [member]|13310000000|64000000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1853000000|-177000000|2021-02-28
+B|2022|Retail, Reportable segments [member]|304943000000|6342000000|2022-02-28
+B|2022|Retail related, Reportable segments [member]|13892000000|1081000000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2031000000|128000000|2022-02-28

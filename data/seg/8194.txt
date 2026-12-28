@@ -1,0 +1,19 @@
+#|8194|株式会社ライフコーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Retail|713878000000|14541000000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|805000000|16000000|2020-02-28
+B|2020|Retail|713878000000|14541000000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|805000000|16000000|2020-02-29
+B|2021|Retail|758255000000|27972000000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|891000000|184000000|2021-02-28
+B|2022|Retail|767376000000|23556000000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|959000000|139000000|2022-02-28
+B|2023|Retail|764327000000|19683000000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1098000000|332000000|2023-02-28
+B|2024|Retail|808497000000|24565000000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1212000000|382000000|2024-02-28
+B|2024|Retail|808497000000|24565000000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1212000000|382000000|2024-02-29
+B|2025|Retail|849186000000|25821000000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1310000000|384000000|2025-02-28
+B|2026|Retail|879911000000|26625000000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1414000000|443000000|2026-02-28

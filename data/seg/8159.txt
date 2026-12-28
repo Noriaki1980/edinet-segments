@@ -1,0 +1,37 @@
+#|8159|株式会社立花エレテック|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|FA system, Reportable segments[member]|104157000000|4710000000|2018-03-31
+B|2018|Semiconductor device, Reportable segments[member]|54773000000|1584000000|2018-03-31
+B|2018|Facilities, Reportable segments[member]|15156000000|197000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4236000000|-98000000|2018-03-31
+B|2019|FA system, Reportable segments[member]|107423000000|4834000000|2019-03-31
+B|2019|Semiconductor device, Reportable segments[member]|54077000000|1600000000|2019-03-31
+B|2019|Facilities, Reportable segments[member]|16811000000|214000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4563000000|-52000000|2019-03-31
+B|2020|FA system, Reportable segments[member]|99946000000|4207000000|2020-03-31
+B|2020|Semiconductor device, Reportable segments[member]|47975000000|1282000000|2020-03-31
+B|2020|Facilities, Reportable segments[member]|17907000000|514000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4711000000|34000000|2020-03-31
+B|2021|FA system, Reportable segments[member]|88071000000|2919000000|2021-03-31
+B|2021|Semiconductor device, Reportable segments[member]|54347000000|868000000|2021-03-31
+B|2021|Facilities, Reportable segments[member]|15381000000|247000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3640000000|-2000000|2021-03-31
+B|2022|FA system|101381000000|4113000000|2022-03-31
+B|2022|Semiconductor device|71599000000|2510000000|2022-03-31
+B|2022|Facilities|15352000000|159000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5097000000|-73000000|2022-03-31
+B|2023|FA system|114917000000|6060000000|2023-03-31
+B|2023|Semiconductor device|89017000000|4071000000|2023-03-31
+B|2023|Facilities|17547000000|227000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5784000000|-42000000|2023-03-31
+B|2024|FA system|118918000000|6262000000|2024-03-31
+B|2024|Semiconductor device|85896000000|4043000000|2024-03-31
+B|2024|Facilities|21011000000|535000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5215000000|-77000000|2024-03-31
+B|2025|FA system|108627000000|4978000000|2025-03-31
+B|2025|Semiconductor device, Reportable segments[member]|84021000000|2508000000|2025-03-31
+B|2025|Facilities|21266000000|709000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6197000000|27000000|2025-03-31
+B|2026|FA system|109865000000|5042000000|2026-03-31
+B|2026|Semiconductor device|89156000000|1446000000|2026-03-31
+B|2026|Facilities, Reportable segments[member]|21720000000|934000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6768000000|88000000|2026-03-31

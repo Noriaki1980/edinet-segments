@@ -1,0 +1,43 @@
+#|8337|株式会社千葉興業銀行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Banking business|41248000000|8424000000|2018-03-31
+B|2018|Leasing business|7866000000|141000000|2018-03-31
+B|2018|Credit guarantee and credit card business|1204000000|1162000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|182000000|96000000|2018-03-31
+B|2018|Adjustments|22000000|-335000000|2018-03-31
+B|2019|Banking business|41652000000|7764000000|2019-03-31
+B|2019|Leasing business|7956000000|104000000|2019-03-31
+B|2019|Credit guarantee and credit card business|1192000000|910000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|227000000|186000000|2019-03-31
+B|2019|Adjustments|-197000000|-631000000|2019-03-31
+B|2020|Banking business|40996000000|5915000000|2020-03-31
+B|2020|Leasing business|8127000000|90000000|2020-03-31
+B|2020|Credit guarantee and credit card business|1227000000|1010000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|270000000|245000000|2020-03-31
+B|2020|Adjustments|-230000000|-536000000|2020-03-31
+B|2021|Banking business|39837000000|6645000000|2021-03-31
+B|2021|Leasing business|8655000000|154000000|2021-03-31
+B|2021|Credit guarantee and credit card business|1205000000|971000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|287000000|79000000|2021-03-31
+B|2022|Banking business|42245000000|8145000000|2022-03-31
+B|2022|Leasing business|7596000000|118000000|2022-03-31
+B|2022|Credit guarantee and credit card business|1352000000|1212000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|220000000|70000000|2022-03-31
+B|2022|Adjustments|-166000000|-541000000|2022-03-31
+B|2023|Banking business|42210000000|8945000000|2023-03-31
+B|2023|Leasing business|7735000000|196000000|2023-03-31
+B|2023|Credit guarantee and credit card business|1166000000|1085000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|245000000|193000000|2023-03-31
+B|2023|Adjustments|-53000000|-750000000|2023-03-31
+B|2024|Banking business|45456000000|13222000000|2024-03-31
+B|2024|Credit guarantee and credit card business|1118000000|965000000|2024-03-31
+B|2024|Leasing business|7883000000|114000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|257000000|97000000|2024-03-31
+B|2024|Adjustments|-130000000|-4150000000|2024-03-31
+B|2025|Banking business|48086000000|10667000000|2025-03-31
+B|2025|Leasing business|8159000000|221000000|2025-03-31
+B|2025|Credit guarantee and credit card business|264000000|227000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|398000000|70000000|2025-03-31
+B|2026|Banking business|60125000000|12295000000|2026-03-31
+B|2026|Leasing business|8482000000|301000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|383000000|142000000|2026-03-31
+B|2026|Adjustments|-118000000|-28000000|2026-03-31

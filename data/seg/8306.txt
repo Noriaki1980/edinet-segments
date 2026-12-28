@@ -1,0 +1,68 @@
+#|8306|株式会社 三菱ＵＦＪフィナンシャル・グループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Retail banking business group [member]|1226863000000|266116000000|2018-03-31
+B|2018|Corporate banking business group [member]|1003169000000|422466000000|2018-03-31
+B|2018|Global business group [member]|1279564000000|422281000000|2018-03-31
+B|2018|Trust assets business group [member]|186670000000|69808000000|2018-03-31
+B|2018|Global markets business group [member]|477154000000|254511000000|2018-03-31
+B|2018|Other [member]|-24778000000|-181446000000|2018-03-31
+B|2019|Retail and commercial banking business group [member]|1521634000000|298821000000|2019-03-31
+B|2019|Japanese corporate and investment banking business group [member]|541508000000|249689000000|2019-03-31
+B|2019|Global corporate and investment banking business group [member]|399732000000|152744000000|2019-03-31
+B|2019|Global commercial banking business group [member]|706898000000|220438000000|2019-03-31
+B|2019|Asset management and investor services business group [member]|202976000000|78398000000|2019-03-31
+B|2019|Global Markets Business Group [member]|472477000000|251218000000|2019-03-31
+B|2019|Other [member]|-32866000000|-179027000000|2019-03-31
+B|2020|Retail and commercial banking business group [member]|1501624000000|298621000000|2020-03-31
+B|2020|Japanese corporate and investment banking business group [member]|551143000000|235326000000|2020-03-31
+B|2020|Global corporate and investment banking business group [member]|376831000000|128969000000|2020-03-31
+B|2020|Global commercial banking business group [member]|804595000000|232758000000|2020-03-31
+B|2020|Asset management and investor services business group [member]|242974000000|71268000000|2020-03-31
+B|2020|Global Markets Business Group [member]|575175000000|343044000000|2020-03-31
+B|2020|Other [member]|15623000000|-135019000000|2020-03-31
+B|2021|Retail and commercial banking business group [member]|1389429000000|259003000000|2021-03-31
+B|2021|Japanese corporate and investment banking business group [member]|559904000000|240550000000|2021-03-31
+B|2021|Global corporate and investment banking business group [member]|426348000000|156463000000|2021-03-31
+B|2021|Global commercial banking business group [member]|783238000000|274207000000|2021-03-31
+B|2021|Asset management and investor services business group [member]|293451000000|83441000000|2021-03-31
+B|2021|Global Markets Business Group [member]|634849000000|400814000000|2021-03-31
+B|2021|Other [member]|-4946000000|-165889000000|2021-03-31
+B|2022|Digital service business group [member]|727040000000|172374000000|2022-03-31
+B|2022|Retail and commercial banking business group [member]|600553000000|104670000000|2022-03-31
+B|2022|Japanese corporate and investment banking business group [member]|620578000000|301431000000|2022-03-31
+B|2022|Global commercial banking business group [member]|781422000000|243430000000|2022-03-31
+B|2022|Asset management and investor services business group [member]|348940000000|107561000000|2022-03-31
+B|2022|Global corporate and investment banking business group [member]|527229000000|238344000000|2022-03-31
+B|2022|Global Markets Business Group [member]|427030000000|177006000000|2022-03-31
+B|2022|Other [member]|27115000000|-112412000000|2022-03-31
+B|2023|Digital service business group [member]|747572000000|214440000000|2023-03-31
+B|2023|Retail and commercial banking business group [member]|614056000000|157280000000|2023-03-31
+B|2023|Japanese corporate and investment banking business group [member]|805684000000|474621000000|2023-03-31
+B|2023|Global commercial banking business group [member]|870584000000|290265000000|2023-03-31
+B|2023|Asset management and investor services business group [member]|360754000000|105130000000|2023-03-31
+B|2023|Global corporate and investment banking business group [member]|712863000000|375987000000|2023-03-31
+B|2023|Global Markets Business Group [member]|408897000000|137118000000|2023-03-31
+B|2023|Other [member]|-4657000000|-177261000000|2023-03-31
+B|2024|Digital service business group|782544000000|245931000000|2024-03-31
+B|2024|Retail and commercial banking business group|709398000000|245419000000|2024-03-31
+B|2024|Japanese corporate and investment banking business group|1013680000000|669841000000|2024-03-31
+B|2024|Global commercial banking business group [member]|684992000000|302130000000|2024-03-31
+B|2024|Asset management and investor services business group|432311000000|125005000000|2024-03-31
+B|2024|Global corporate and investment banking business group [member]|863065000000|501674000000|2024-03-31
+B|2024|Global Markets Business Group|323387000000|23353000000|2024-03-31
+B|2024|Other [member]|-37592000000|-270463000000|2024-03-31
+B|2025|Retail and digital business group|944554000000|277029000000|2025-03-31
+B|2025|Commercial banking and wealth management business group|726557000000|296855000000|2025-03-31
+B|2025|Japanese corporate and investment banking business group|1025616000000|639005000000|2025-03-31
+B|2025|Global commercial banking business group|969328000000|438103000000|2025-03-31
+B|2025|Asset management and investor services business group|534207000000|135494000000|2025-03-31
+B|2025|Global corporate and investment banking business group|913004000000|473068000000|2025-03-31
+B|2025|Global Markets Business Group|-330602000000|-648720000000|2025-03-31
+B|2025|Other|27869000000|-45102000000|2025-03-31
+B|2026|Retail and digital business group|1064642000000|285880000000|2026-03-31
+B|2026|Commercial banking and wealth management business group|866902000000|407977000000|2026-03-31
+B|2026|Japanese corporate and investment banking business group|1125924000000|706964000000|2026-03-31
+B|2026|Global commercial banking business group|904227000000|387559000000|2026-03-31
+B|2026|Asset management and investor services business group|621834000000|152483000000|2026-03-31
+B|2026|Global corporate and investment banking business group [member]|1081474000000|580310000000|2026-03-31
+B|2026|Global Markets Business Group [member]|306905000000|-35453000000|2026-03-31
+B|2026|Other|19340000000|-120337000000|2026-03-31

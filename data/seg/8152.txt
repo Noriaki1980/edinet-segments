@@ -1,0 +1,37 @@
+#|8152|ソマール株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|High-tech materials|17205437000|1225666000|2018-03-31
+B|2018|Environmental materials|4232174000|-17467000|2018-03-31
+B|2018|Food Materials|1022721000|101501000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54180000|4853000|2018-03-31
+B|2019|High-tech materials|17054459000|1018458000|2019-03-31
+B|2019|Environmental materials|4668853000|17408000|2019-03-31
+B|2019|Food Materials|1258769000|112897000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|66009000|6029000|2019-03-31
+B|2020|High-tech materials|15276484000|376119000|2020-03-31
+B|2020|Environmental materials|4315597000|18838000|2020-03-31
+B|2020|Food Materials|1418597000|124841000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|88112000|8693000|2020-03-31
+B|2021|High-tech materials|14486249000|390561000|2021-03-31
+B|2021|Environmental materials|3357749000|11547000|2021-03-31
+B|2021|Food Materials|1468466000|169230000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|60923000|-2165000|2021-03-31
+B|2022|High-tech materials|16560988000|724227000|2022-03-31
+B|2022|Environmental materials|4354777000|75168000|2022-03-31
+B|2022|Food Materials|1706294000|153736000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|106521000|13337000|2022-03-31
+B|2023|High-tech materials|17733603000|721552000|2023-03-31
+B|2023|Environmental materials|4757698000|172434000|2023-03-31
+B|2023|Food Materials|2443839000|143404000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|124791000|-3007000|2023-03-31
+B|2024|High-tech materials|19346184000|1687404000|2024-03-31
+B|2024|Environmental materials|4663589000|204548000|2024-03-31
+B|2024|Food Materials|2539060000|167591000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|101065000|-4236000|2024-03-31
+B|2025|High-tech materials|21049415000|2464271000|2025-03-31
+B|2025|Environmental materials|6716193000|227090000|2025-03-31
+B|2025|Food Materials|2511768000|140091000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|86134000|-19637000|2025-03-31
+B|2026|High-tech materials|22546328000|2554333000|2026-03-31
+B|2026|Environmental materials|5987327000|198954000|2026-03-31
+B|2026|Food Materials|2589481000|128171000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|77078000|-27522000|2026-03-31

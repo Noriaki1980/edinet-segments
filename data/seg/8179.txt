@@ -1,0 +1,50 @@
+#|8179|ロイヤルホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Restaurant Business|61552000000|3000000000|2017-12-31
+B|2017|Contract Food Business|33978000000|1421000000|2017-12-31
+B|2017|Air Catering Business|8447000000|960000000|2017-12-31
+B|2017|Hotel Business|26874000000|4109000000|2017-12-31
+B|2017|Food Business|4549000000|275000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|160000000|59000000|2017-12-31
+B|2018|Restaurant Business|61184000000|2778000000|2018-12-31
+B|2018|Contract Food Business|34810000000|1547000000|2018-12-31
+B|2018|Air Catering Business|8451000000|858000000|2018-12-31
+B|2018|Hotel Business|28594000000|4291000000|2018-12-31
+B|2018|Food Business|4493000000|317000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|167000000|30000000|2018-12-31
+B|2019|Restaurant Business|61972000000|2379000000|2019-12-31
+B|2019|Contract Food Business|34631000000|1425000000|2019-12-31
+B|2019|Air Catering Business|9510000000|1040000000|2019-12-31
+B|2019|Hotel Business|30185000000|3622000000|2019-12-31
+B|2019|Food Business|4093000000|242000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|185000000|39000000|2019-12-31
+B|2020|Restaurant Business|45800000000|-3813000000|2020-12-31
+B|2020|Contract Food Business|18528000000|-2602000000|2020-12-31
+B|2020|Air Catering Business|2313000000|-1879000000|2020-12-31
+B|2020|Hotel Business|13906000000|-6996000000|2020-12-31
+B|2020|Food Business|3574000000|-727000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|181000000|41000000|2020-12-31
+B|2021|Restaurant Business|44522000000|3339000000|2021-12-31
+B|2021|Contract Food Business|17014000000|-336000000|2021-12-31
+B|2021|Hotel Business|16641000000|-2784000000|2021-12-31
+B|2021|Food Business|5223000000|-290000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|572000000|-812000000|2021-12-31
+B|2022|Restaurant Business|52898000000|3881000000|2022-12-31
+B|2022|Contract Food Business|22733000000|1241000000|2022-12-31
+B|2022|Hotel Business|23100000000|1189000000|2022-12-31
+B|2022|Food Business|4953000000|-153000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|329000000|-519000000|2022-12-31
+B|2023|Restaurant Business|61134000000|4198000000|2023-12-31
+B|2023|Contract Food Business|43254000000|2257000000|2023-12-31
+B|2023|Hotel Business|29400000000|2787000000|2023-12-31
+B|2023|Food Business|4873000000|186000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|277000000|-6000000|2023-12-31
+B|2024|Restaurant Business|62269000000|3197000000|2024-12-31
+B|2024|Contract Food Business|49427000000|2747000000|2024-12-31
+B|2024|Hotel Business|34944000000|5424000000|2024-12-31
+B|2024|Food Business|5181000000|107000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|327000000|601000000|2024-12-31
+B|2025|Restaurant Business|65951000000|2337000000|2025-12-31
+B|2025|Contract Food Business|52915000000|2656000000|2025-12-31
+B|2025|Hotel Business|41266000000|6849000000|2025-12-31
+B|2025|Food Business|5045000000|452000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|316000000|973000000|2025-12-31

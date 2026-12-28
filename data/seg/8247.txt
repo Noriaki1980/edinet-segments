@@ -1,0 +1,45 @@
+#|8247|株式会社大和|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Department store business|41496643000|317526000|2020-02-28
+B|2020|Hotel trade|1263795000|-13260000|2020-02-28
+B|2020|Publishing industry|642224000|17310000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|264773000|17115000|2020-02-28
+B|2020|Department store business|41496643000|317526000|2020-02-29
+B|2020|Hotel trade|1263795000|-13260000|2020-02-29
+B|2020|Publishing industry|642224000|17310000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|264773000|17115000|2020-02-29
+B|2021|Department store business|32652038000|-243231000|2021-02-28
+B|2021|Hotel trade|446797000|-364462000|2021-02-28
+B|2021|Publishing industry|640353000|741000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|190966000|-15332000|2021-02-28
+B|2022|Department store business|36138182000|-147091000|2022-02-28
+B|2022|Hotel trade|573350000|-240202000|2022-02-28
+B|2022|Publishing industry|772140000|81309000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|214565000|24624000|2022-02-28
+B|2023|Department store business|13783146000|224449000|2023-02-28
+B|2023|Hotel trade|831616000|-196058000|2023-02-28
+B|2023|Publishing industry|741936000|43386000|2023-02-28
+B|2023|Food and beverage business|319766000|43105000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|175990000|25449000|2023-02-28
+B|2024|Department store business|14233209000|324683000|2024-02-28
+B|2024|Hotel trade|1031730000|-129976000|2024-02-28
+B|2024|Publishing industry|718364000|42219000|2024-02-28
+B|2024|Food and beverage business|347650000|28423000|2024-02-28
+B|2024|Printing business|200097000|18230000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6266000|2006000|2024-02-28
+B|2024|Department store business|14233209000|324683000|2024-02-29
+B|2024|Hotel trade|1031730000|-129976000|2024-02-29
+B|2024|Publishing industry|718364000|42219000|2024-02-29
+B|2024|Food and beverage business|347650000|28423000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|206364000|20237000|2024-02-29
+B|2025|Department store business|13993095000|115537000|2025-02-28
+B|2025|Hotel trade|1147368000|-36841000|2025-02-28
+B|2025|Publishing industry|706952000|24834000|2025-02-28
+B|2025|Food and beverage business|338445000|12195000|2025-02-28
+B|2025|Printing business|217469000|18502000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30737000|10289000|2025-02-28
+B|2026|Department store business|13445686000|158848000|2026-02-28
+B|2026|Hotel trade|1152737000|-28087000|2026-02-28
+B|2026|Publishing industry|764636000|17016000|2026-02-28
+B|2026|Printing business|211152000|9657000|2026-02-28
+B|2026|Human resources services industry|63687000|18643000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|345457000|8571000|2026-02-28

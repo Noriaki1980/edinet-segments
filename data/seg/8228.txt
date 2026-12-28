@@ -1,0 +1,46 @@
+#|8228|株式会社マルイチ産商|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Marine Product Business|127418000000|979000000|2018-03-31
+B|2018|General Food Business|29014000000|170000000|2018-03-31
+B|2018|Livestock Business|31526000000|555000000|2018-03-31
+B|2018|Marusuinaganokensui Group|29727000000|316000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1358000000|88000000|2018-03-31
+B|2019|Marine Product Business|133461000000|866000000|2019-03-31
+B|2019|General Food Business|29336000000|209000000|2019-03-31
+B|2019|Livestock Business|32635000000|471000000|2019-03-31
+B|2019|Marusuinaganokensui Group|28881000000|158000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1323000000|66000000|2019-03-31
+B|2020|Marine Product Business|135104000000|610000000|2020-03-31
+B|2020|General Food Business|29406000000|210000000|2020-03-31
+B|2020|Livestock Business|34617000000|503000000|2020-03-31
+B|2020|Marusuinaganokensui Group|30379000000|506000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1214000000|47000000|2020-03-31
+B|2021|Marine Product Business|137440000000|883000000|2021-03-31
+B|2021|General Food Business|29743000000|-194000000|2021-03-31
+B|2021|Livestock Business|38476000000|478000000|2021-03-31
+B|2021|Marusuinaganokensui Group|31218000000|621000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|993000000|139000000|2021-03-31
+B|2022|Marine Product Business|139279000000|996000000|2022-03-31
+B|2022|General Food Business|27787000000|-315000000|2022-03-31
+B|2022|Livestock Business|38955000000|395000000|2022-03-31
+B|2022|Marusuinaganokensui Group|31274000000|530000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1005000000|170000000|2022-03-31
+B|2023|Marine Product Business|143480000000|933000000|2023-03-31
+B|2023|General Food Business|28621000000|-282000000|2023-03-31
+B|2023|Livestock Business|41506000000|288000000|2023-03-31
+B|2023|Marusuinaganokensui Group|32151000000|628000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|964000000|116000000|2023-03-31
+B|2024|Marine Product Business|149474000000|511000000|2024-03-31
+B|2024|General Food Business|28692000000|-175000000|2024-03-31
+B|2024|Livestock Business|41827000000|326000000|2024-03-31
+B|2024|Marusuinaganokensui Group|33778000000|992000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1031000000|172000000|2024-03-31
+B|2025|Marine Product Business|166560000000|605000000|2025-03-31
+B|2025|General Food Business|28127000000|-364000000|2025-03-31
+B|2025|Livestock Business|40484000000|-203000000|2025-03-31
+B|2025|Marusuinaganokensui Group|32916000000|805000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1051000000|184000000|2025-03-31
+B|2026|Marine Product Business|195587000000|2085000000|2026-03-31
+B|2026|General Food Business|28531000000|-214000000|2026-03-31
+B|2026|Livestock Business|45798000000|-81000000|2026-03-31
+B|2026|Marusuinaganokensui Group|26028000000|667000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1140000000|137000000|2026-03-31

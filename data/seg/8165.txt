@@ -1,0 +1,40 @@
+#|8165|株式会社千趣会|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Mail-order business|101279000000|-5707000000|2017-12-31
+B|2017|Bridal business|18132000000|963000000|2017-12-31
+B|2017|Corporates business|4833000000|375000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1753000000|80000000|2017-12-31
+B|2018|Mail-order business|86452000000|-5633000000|2018-12-31
+B|2018|Bridal business|19386000000|1004000000|2018-12-31
+B|2018|Corporates business|5161000000|339000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2343000000|225000000|2018-12-31
+B|2019|Mail-order business|61300000000|-805000000|2019-12-31
+B|2019|Bridal business|20676000000|971000000|2019-12-31
+B|2019|Corporates business|4757000000|358000000|2019-12-31
+B|2019|Insurance and credit business|574000000|307000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1841000000|-60000000|2019-12-31
+B|2020|Mail-order business|67465000000|2624000000|2020-12-31
+B|2020|Bridal business|8400000000|-3728000000|2020-12-31
+B|2020|Corporates business|5092000000|464000000|2020-12-31
+B|2020|Insurance and credit business|446000000|206000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1881000000|40000000|2020-12-31
+B|2021|Mail-order business|64325000000|894000000|2021-12-31
+B|2021|Corporates business|4732000000|302000000|2021-12-31
+B|2021|Bridal business|1733000000|-1045000000|2021-12-31
+B|2021|Insurance business|420000000|189000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1938000000|7000000|2021-12-31
+B|2022|Mail-order business|52633000000|-8405000000|2022-12-31
+B|2022|Corporates business|4292000000|48000000|2022-12-31
+B|2022|Insurance business|512000000|281000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1477000000|-64000000|2022-12-31
+B|2023|Mail-order business|43142000000|-5950000000|2023-12-31
+B|2023|Corporates business|4115000000|67000000|2023-12-31
+B|2023|Insurance business|537000000|292000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1430000000|32000000|2023-12-31
+B|2024|Mail-order business|39675000000|-4221000000|2024-12-31
+B|2024|Corporates business|3912000000|161000000|2024-12-31
+B|2024|Insurance business|512000000|263000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1500000000|48000000|2024-12-31
+B|2025|Mail-order business|35989000000|-3082000000|2025-12-31
+B|2025|Corporates business|4007000000|253000000|2025-12-31
+B|2025|Insurance business|390000000|142000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1684000000|96000000|2025-12-31

@@ -1,0 +1,42 @@
+#|8244|株式会社近鉄百貨店|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Department store business|258107000000|3221000000|2020-02-28
+B|2020|Wholesale and retail business|15481000000|248000000|2020-02-28
+B|2020|interior decoration business|6389000000|763000000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3487000000|434000000|2020-02-28
+B|2020|Department store business|258107000000|3221000000|2020-02-29
+B|2020|Wholesale and retail business|15481000000|248000000|2020-02-29
+B|2020|interior decoration business|6389000000|763000000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3487000000|434000000|2020-02-29
+B|2021|Department store business|196535000000|-2704000000|2021-02-28
+B|2021|Wholesale and retail business|15368000000|247000000|2021-02-28
+B|2021|interior decoration business|3359000000|131000000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3088000000|236000000|2021-02-28
+B|2022|Department store business|80003000000|-2214000000|2022-02-28
+B|2022|Wholesale and retail business|13302000000|487000000|2022-02-28
+B|2022|interior decoration business|1516000000|46000000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3324000000|329000000|2022-02-28
+B|2023|Department store business|89476000000|594000000|2023-02-28
+B|2023|Wholesale and retail business|12732000000|446000000|2023-02-28
+B|2023|interior decoration business|1913000000|223000000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3438000000|175000000|2023-02-28
+B|2023|real estate rental|287000000|207000000|2023-02-28
+B|2024|Department store business|92480000000|2542000000|2024-02-28
+B|2024|Wholesale and retail business|13539000000|327000000|2024-02-28
+B|2024|interior decoration business|3839000000|893000000|2024-02-28
+B|2024|real estate rental|295000000|223000000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3351000000|108000000|2024-02-28
+B|2024|Department store business|92480000000|2542000000|2024-02-29
+B|2024|Wholesale and retail business|13539000000|327000000|2024-02-29
+B|2024|interior decoration business|3839000000|893000000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3351000000|108000000|2024-02-29
+B|2024|real estate rental|295000000|223000000|2024-02-29
+B|2025|Department store business|93046000000|3921000000|2025-02-28
+B|2025|Wholesale and retail business|14878000000|375000000|2025-02-28
+B|2025|interior decoration business|4037000000|873000000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2853000000|66000000|2025-02-28
+B|2025|real estate rental|291000000|216000000|2025-02-28
+B|2026|Department store business|103168000000|5692000000|2026-02-28
+B|2026|Wholesale and retail business|15024000000|196000000|2026-02-28
+B|2026|interior decoration business|4470000000|788000000|2026-02-28
+B|2026|real estate rental|340000000|241000000|2026-02-28
+B|2026|Other|2446000000|57000000|2026-02-28

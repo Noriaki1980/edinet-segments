@@ -1,0 +1,52 @@
+#|8233|株式会社髙島屋|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Department Store|784775000000|6938000000|2020-02-28
+B|2020|Commercial Property Development|45531000000|9922000000|2020-02-28
+B|2020|Finance|17457000000|4878000000|2020-02-28
+B|2020|Contract and Design|33190000000|1779000000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38138000000|2562000000|2020-02-28
+B|2020|Department Store|784775000000|6938000000|2020-02-29
+B|2020|Commercial Property Development|45531000000|9922000000|2020-02-29
+B|2020|Finance|17457000000|4878000000|2020-02-29
+B|2020|Contract and Design|33190000000|1779000000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38138000000|2562000000|2020-02-29
+B|2021|Department Store|570478000000|-21323000000|2021-02-28
+B|2021|Commercial Property Development|36981000000|5867000000|2021-02-28
+B|2021|Finance|16250000000|4288000000|2021-02-28
+B|2021|Contract and Design|19079000000|-980000000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38108000000|1458000000|2021-02-28
+B|2022|Department Store|648361000000|-6561000000|2022-02-28
+B|2022|Commercial Property Development|41185000000|7279000000|2022-02-28
+B|2022|Finance|16515000000|4358000000|2022-02-28
+B|2022|Contract and Design|16331000000|-504000000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38729000000|1613000000|2022-02-28
+B|2023|Department Store|321220000000|18410000000|2023-02-28
+B|2023|Commercial Property Development|47512000000|9266000000|2023-02-28
+B|2023|Finance|17205000000|4513000000|2023-02-28
+B|2023|Contract and Design|22691000000|16000000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34812000000|1418000000|2023-02-28
+B|2024|Department stores in japan|294281000000|21061000000|2024-02-28
+B|2024|Overseas department stores|32572000000|8007000000|2024-02-28
+B|2024|Commercial property development in japan|38436000000|7861000000|2024-02-28
+B|2024|Overseas commercial property development|13512000000|4126000000|2024-02-28
+B|2024|Finance|17437000000|4609000000|2024-02-28
+B|2024|Contract and Design|27945000000|-731000000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|41948000000|2086000000|2024-02-28
+B|2024|Department Store|338521000000|29650000000|2024-02-29
+B|2024|Commercial Property Development|51948000000|12042000000|2024-02-29
+B|2024|Finance|17437000000|4609000000|2024-02-29
+B|2024|Contract and Design|27945000000|-731000000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30281000000|1491000000|2024-02-29
+B|2025|Department stores in japan|318210000000|28530000000|2025-02-28
+B|2025|Overseas department stores|34287000000|8363000000|2025-02-28
+B|2025|Commercial property development in japan|40833000000|6851000000|2025-02-28
+B|2025|Overseas commercial property development|15434000000|5908000000|2025-02-28
+B|2025|Finance|18851000000|4831000000|2025-02-28
+B|2025|Contract and Design|29997000000|2171000000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40877000000|1977000000|2025-02-28
+B|2026|Department stores in japan|303856000000|24863000000|2026-02-28
+B|2026|Overseas department stores|34310000000|8524000000|2026-02-28
+B|2026|Commercial property development in japan|41767000000|6568000000|2026-02-28
+B|2026|Overseas commercial property development|15738000000|5845000000|2026-02-28
+B|2026|Finance|20699000000|5575000000|2026-02-28
+B|2026|Contract and Design|33240000000|2522000000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|42756000000|2024000000|2026-02-28

@@ -1,0 +1,7 @@
+#|8309|三井住友トラストグループ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2018-03-31 · 2 FYs
+B|2017|Sumitomo Mitsui Trust Bank, Limited, Reportable segments [member]|1228070000000|1244658000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37523000000|125944000000|2017-03-31
+B|2017|Adjustments|-4321000000|-109331000000|2017-03-31
+B|2018|Sumitomo Mitsui Trust Bank, Limited, Reportable segments [member]|1316682000000|1333477000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36684000000|125802000000|2018-03-31
+B|2018|Adjustments|-2420000000|-108333000000|2018-03-31

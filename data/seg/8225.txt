@@ -1,0 +1,66 @@
+#|8225|株式会社　タカチホ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Souvenir wholesale business|6073415000|327596000|2018-03-31
+B|2018|Souvenir retail business|1368907000|65000|2018-03-31
+B|2018|Souvenir production business|210180000|25369000|2018-03-31
+B|2018|Public bath business|1692716000|77205000|2018-03-31
+B|2018|Real estate lease business|108866000|45640000|2018-03-31
+B|2018|Outdoor article retail business|560320000|18346000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|496110000|9063000|2018-03-31
+B|2019|Souvenir wholesale business|6221557000|371615000|2019-03-31
+B|2019|Souvenir retail business|1324040000|-12184000|2019-03-31
+B|2019|Souvenir production business|204624000|27531000|2019-03-31
+B|2019|Public bath business|1676435000|66568000|2019-03-31
+B|2019|Real estate lease business|106648000|47315000|2019-03-31
+B|2019|Outdoor article retail business|570219000|39207000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|409784000|15306000|2019-03-31
+B|2020|Souvenir production business|217059000|37820000|2020-03-31
+B|2020|Souvenir wholesale business|6050372000|255756000|2020-03-31
+B|2020|Souvenir retail business|1104914000|-33095000|2020-03-31
+B|2020|Public bath business|559482000|-69953000|2020-03-31
+B|2020|Real estate lease business|107672000|47082000|2020-03-31
+B|2020|Outdoor article retail business|622549000|52759000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|431128000|4218000|2020-03-31
+B|2020|Adjustments|-1208000|-242842000|2020-03-31
+B|2021|Souvenir wholesale business|2656523000|-350080000|2021-03-31
+B|2021|Souvenir retail business|474985000|-134760000|2021-03-31
+B|2021|Souvenir production business|76623000|-91285000|2021-03-31
+B|2021|Public bath business|196924000|-29483000|2021-03-31
+B|2021|Real estate lease business|109968000|40919000|2021-03-31
+B|2021|Outdoor article retail business|696279000|99921000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|443615000|-13405000|2021-03-31
+B|2022|Souvenir wholesale business|3308191000|-52215000|2022-03-31
+B|2022|Souvenir retail business|464869000|-62553000|2022-03-31
+B|2022|Souvenir production business|80907000|-64185000|2022-03-31
+B|2022|Public bath business|238226000|27856000|2022-03-31
+B|2022|Real estate lease business|123354000|44692000|2022-03-31
+B|2022|Outdoor article retail business|694352000|90880000|2022-03-31
+B|2022|Food service business|73264000|-33705000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|264112000|26130000|2022-03-31
+B|2023|Souvenir wholesale business|5114396000|351559000|2023-03-31
+B|2023|Souvenir retail business|891515000|77262000|2023-03-31
+B|2023|Souvenir production business|131721000|-16156000|2023-03-31
+B|2023|Public bath business|276160000|29851000|2023-03-31
+B|2023|Real estate lease business|125839000|44589000|2023-03-31
+B|2023|Outdoor article retail business|552520000|33553000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|242179000|29222000|2023-03-31
+B|2024|Souvenir wholesale business|6064913000|547860000|2024-03-31
+B|2024|Souvenir retail business|848488000|32364000|2024-03-31
+B|2024|Souvenir production business|158004000|25816000|2024-03-31
+B|2024|Public bath business|307962000|57410000|2024-03-31
+B|2024|Real estate lease business|148717000|53433000|2024-03-31
+B|2024|Outdoor article retail business|436191000|-15802000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51448000|3260000|2024-03-31
+B|2025|Souvenir wholesale business|6616735000|561704000|2025-03-31
+B|2025|Souvenir retail business|800798000|70057000|2025-03-31
+B|2025|Souvenir production business|219276000|39160000|2025-03-31
+B|2025|Public bath business|317971000|49875000|2025-03-31
+B|2025|Real estate lease business|148359000|49768000|2025-03-31
+B|2025|Outdoor article retail business|385270000|-26550000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|48472000|1091000|2025-03-31
+B|2026|Souvenir wholesale business|7994171000|672499000|2026-03-31
+B|2026|Souvenir retail business|683042000|57376000|2026-03-31
+B|2026|Souvenir production business|266696000|59977000|2026-03-31
+B|2026|Public bath business|331527000|44284000|2026-03-31
+B|2026|Real estate lease business|147649000|50131000|2026-03-31
+B|2026|Outdoor article retail business|222554000|-9066000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45548000|-459000|2026-03-31

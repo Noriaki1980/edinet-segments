@@ -1,0 +1,35 @@
+#|8202|ラオックスホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Domestic retail business, Reportable segments [member]|60587512000|1295240000|2017-12-31
+B|2017|Overseas business, Reportable segments [member]|1950882000|16858000|2017-12-31
+B|2017|Other|1753118000|334367000|2017-12-31
+B|2018|Retail, Reportable segment [member]|54558479000|1441986000|2018-12-31
+B|2018|Life fashion, Reportable segment [member]|61641381000|571957000|2018-12-31
+B|2018|Entertainment, Reportable segment [member]|714471000|-803814000|2018-12-31
+B|2018|SC Development, Reportable segment [member]|1080729000|-787920000|2018-12-31
+B|2019|Inbound, Reportable segment [member]|42520000000|1724000000|2019-12-31
+B|2019|Global, Reportable segment [member]|18951000000|-9000000|2019-12-31
+B|2019|Life fashion, Reportable segment [member]|65674000000|-1694000000|2019-12-31
+B|2019|Entertainment, Reportable segment [member]|2373000000|-1475000000|2019-12-31
+B|2020|Inbound, Reportable segment [member]|5939000000|-1582000000|2020-12-31
+B|2020|Global, Reportable segment [member]|20599000000|298000000|2020-12-31
+B|2020|Life fashion, Reportable segment [member]|50645000000|158000000|2020-12-31
+B|2020|Entertainment, Reportable segment [member]|5804000000|-1043000000|2020-12-31
+B|2021|Domestic retail business|2989000000|-853000000|2021-12-31
+B|2021|Overseas business|18097000000|-581000000|2021-12-31
+B|2021|Life fashion|42721000000|670000000|2021-12-31
+B|2021|Asset Business|4341000000|-887000000|2021-12-31
+B|2022|Retail Business|42571000000|863000000|2022-12-31
+B|2022|Overseas business|8165000000|-187000000|2022-12-31
+B|2022|Asset and Services Business|4390000000|388000000|2022-12-31
+B|2023|GIFT, Reportable segment [member]|41092000000|881000000|2023-12-31
+B|2023|Retail Business|15010000000|632000000|2023-12-31
+B|2023|Trading business|2923000000|168000000|2023-12-31
+B|2023|Asset and Services Business|1161000000|-379000000|2023-12-31
+B|2024|GIFTSolution Business|37113000000|1178000000|2024-12-31
+B|2024|Retail Business|22417000000|210000000|2024-12-31
+B|2024|Asset and Services Business|1323000000|-218000000|2024-12-31
+B|2024|Trading business|662000000|13000000|2024-12-31
+B|2025|GIFTSolution Business|34540000000|1126000000|2025-12-31
+B|2025|Retail Business|20841000000|-64000000|2025-12-31
+B|2025|Asset and Services Business|1913000000|224000000|2025-12-31
+B|2025|Trading business|241000000|-45000000|2025-12-31

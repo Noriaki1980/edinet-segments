@@ -1,0 +1,39 @@
+#|8275|株式会社フォーバル|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Forval Business Group|18775148000|1908948000|2018-03-31
+B|2018|Forvaltelecom Business Group|15112250000|710423000|2018-03-31
+B|2018|Mobile Phone Shop Business Group|11060966000|190611000|2018-03-31
+B|2018|General Environment-related Consulting Business Group|5318830000|13227000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1084755000|79050000|2018-03-31
+B|2019|Forval Business Group|21229750000|2148485000|2019-03-31
+B|2019|Forvaltelecom Business Group|18022266000|894523000|2019-03-31
+B|2019|Mobile Phone Shop Business Group|11631921000|67680000|2019-03-31
+B|2019|General Environment-related Consulting Business Group|5434109000|69358000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1202100000|60274000|2019-03-31
+B|2020|Forval Business Group|22244723000|2092006000|2020-03-31
+B|2020|Forvaltelecom Business Group|20727055000|1003012000|2020-03-31
+B|2020|General Environment-related Consulting Business Group|5467155000|74264000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1292585000|74294000|2020-03-31
+B|2021|Forval Business Group|22954050000|1706951000|2021-03-31
+B|2021|Forvaltelecom Business Group|21265344000|846624000|2021-03-31
+B|2021|General Environment-related Consulting Business Group|4052881000|-19000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1516567000|154685000|2021-03-31
+B|2022|Forval Business Group|25157620000|1600140000|2022-03-31
+B|2022|Forvaltelecom Business Group|21309619000|1066536000|2022-03-31
+B|2022|General Environment-related Consulting Business Group|3122345000|-62743000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1945682000|284678000|2022-03-31
+B|2023|Forval Business Group|29375857000|1941211000|2023-03-31
+B|2023|Forvaltelecom Business Group|24283667000|575441000|2023-03-31
+B|2023|General Environment-related Consulting Business Group|3818216000|-80630000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2061179000|265579000|2023-03-31
+B|2024|Forval Business Group|33343066000|2093364000|2024-03-31
+B|2024|Forvaltelecom Business Group|22683600000|1014032000|2024-03-31
+B|2024|General Environment-related Consulting Business Group|5290288000|86282000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2211032000|306254000|2024-03-31
+B|2025|Forval Business Group|37845432000|2629734000|2025-03-31
+B|2025|Forvaltelecom Business Group|25227698000|1155920000|2025-03-31
+B|2025|General Environment-related Consulting Business Group|6346174000|73838000|2025-03-31
+B|2025|Human Capital Management|3209996000|284119000|2025-03-31
+B|2026|Forval Business Group|39455962000|2581976000|2026-03-31
+B|2026|Forvaltelecom Business Group|23453072000|1253118000|2026-03-31
+B|2026|General Environment-related Consulting Business Group|5125394000|-27645000|2026-03-31
+B|2026|Human Capital Management|3490521000|333659000|2026-03-31

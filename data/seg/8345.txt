@@ -1,0 +1,41 @@
+#|8345|株式会社岩手銀行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Banking, Reportable segment [member]|41894000000|8020000000|2018-03-31
+B|2018|Leasing, Reportable segment [member]|4143000000|-130000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1132000000|405000000|2018-03-31
+B|2018|Adjustments|-2000000|-11000000|2018-03-31
+B|2019|Banking, Reportable segment [member]|43423000000|6421000000|2019-03-31
+B|2019|Leasing, Reportable segment [member]|3996000000|-151000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1100000000|294000000|2019-03-31
+B|2020|Banking, Reportable segment [member]|39942000000|5152000000|2020-03-31
+B|2020|Leasing, Reportable segment [member]|4205000000|2000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1096000000|328000000|2020-03-31
+B|2021|Banking, Reportable segment [member]|39870000000|5541000000|2021-03-31
+B|2021|Leasing, Reportable segment [member]|4300000000|-32000000|2021-03-31
+B|2021|Credit card and Credit guarantee, Reportable segment [member]|1317000000|879000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|152000000|0|2021-03-31
+B|2021|Adjustments|-323000000|-232000000|2021-03-31
+B|2022|Banking, Reportable segment [member]|38388000000|8124000000|2022-03-31
+B|2022|Leasing, Reportable segment [member]|4645000000|-463000000|2022-03-31
+B|2022|Credit card and Credit guarantee, Reportable segment [member]|1117000000|716000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|314000000|42000000|2022-03-31
+B|2022|Adjustments|-186000000|-651000000|2022-03-31
+B|2023|Banking, Reportable segment [member]|41454000000|6068000000|2023-03-31
+B|2023|Leasing, Reportable segment [member]|5033000000|335000000|2023-03-31
+B|2023|Credit card and Credit guarantee, Reportable segment [member]|909000000|415000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|513000000|151000000|2023-03-31
+B|2023|Adjustments|-319000000|-514000000|2023-03-31
+B|2024|Banking|38271000000|6625000000|2024-03-31
+B|2024|Leasing|4435000000|198000000|2024-03-31
+B|2024|Credit card and Credit guarantee|865000000|340000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|462000000|102000000|2024-03-31
+B|2024|Adjustments|-149000000|-310000000|2024-03-31
+B|2025|Banking|43260000000|9549000000|2025-03-31
+B|2025|Leasing|4596000000|167000000|2025-03-31
+B|2025|Credit card and Credit guarantee|814000000|202000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|613000000|198000000|2025-03-31
+B|2025|Adjustments|-107000000|-337000000|2025-03-31
+B|2026|Banking|71358000000|12713000000|2026-03-31
+B|2026|Leasing|4771000000|139000000|2026-03-31
+B|2026|Credit card and Credit guarantee, Reportable segment [member]|710000000|-37000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|699000000|147000000|2026-03-31
+B|2026|Adjustments|-44000000|-112000000|2026-03-31

@@ -1,0 +1,43 @@
+#|8344|株式会社山形銀行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Banking, Reportable segments[member]|35957000000|6367000000|2018-03-31
+B|2018|Leasing, Reportable segments[member]|5108000000|-2000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1423000000|640000000|2018-03-31
+B|2019|Banking, Reportable segments[member]|40157000000|5079000000|2019-03-31
+B|2019|Leasing, Reportable segments[member]|5747000000|194000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1471000000|637000000|2019-03-31
+B|2019|Adjustments|-22000000|50000000|2019-03-31
+B|2020|Banking, Reportable segments[member]|36686000000|3892000000|2020-03-31
+B|2020|Leasing, Reportable segments[member]|5887000000|125000000|2020-03-31
+B|2020|Credit guarantee business, Reportable segment [member]|273000000|708000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1193000000|134000000|2020-03-31
+B|2020|Adjustments|0|-226000000|2020-03-31
+B|2021|Banking, Reportable segments[member]|33821000000|4329000000|2021-03-31
+B|2021|Leasing, Reportable segments[member]|5917000000|205000000|2021-03-31
+B|2021|Credit guarantee business, Reportable segment [member]|249000000|686000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1246000000|205000000|2021-03-31
+B|2021|Adjustments|-9000000|-587000000|2021-03-31
+B|2022|Banking, Reportable segments[member]|36631000000|4749000000|2022-03-31
+B|2022|Leasing, Reportable segments[member]|5955000000|261000000|2022-03-31
+B|2022|Credit guarantee business, Reportable segment [member]|227000000|666000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1260000000|294000000|2022-03-31
+B|2022|Adjustments|-48000000|-481000000|2022-03-31
+B|2023|Banking, Reportable segments[member]|43844000000|4984000000|2023-03-31
+B|2023|Leasing, Reportable segments[member]|5879000000|245000000|2023-03-31
+B|2023|Credit guarantee business, Reportable segment [member]|276000000|785000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1360000000|262000000|2023-03-31
+B|2023|Adjustments|-175000000|-741000000|2023-03-31
+B|2024|Banking|47733000000|3419000000|2024-03-31
+B|2024|Leasing|5779000000|229000000|2024-03-31
+B|2024|Credit guarantee business|208000000|711000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1396000000|308000000|2024-03-31
+B|2024|Adjustments|-20000000|-906000000|2024-03-31
+B|2025|Banking|45386000000|5617000000|2025-03-31
+B|2025|Leasing|5784000000|210000000|2025-03-31
+B|2025|Credit guarantee business|241000000|732000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1477000000|364000000|2025-03-31
+B|2025|Adjustments|-28000000|-419000000|2025-03-31
+B|2026|Banking|55168000000|8411000000|2026-03-31
+B|2026|Leasing|6490000000|241000000|2026-03-31
+B|2026|Credit guarantee business, Reportable segment [member]|212000000|629000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1465000000|262000000|2026-03-31
+B|2026|Adjustments|-7000000|-497000000|2026-03-31
