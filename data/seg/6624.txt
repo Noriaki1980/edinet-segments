@@ -1,0 +1,7 @@
+#|6624|田淵電機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Transformer, Reportable segments [member]|9391000000|321000000|2017-03-31
+B|2017|Power supply equipment, Reportable segments [member]|16764000000|-3420000000|2017-03-31
+B|2018|Transformer, Reportable segments [member]|9743000000|24000000|2018-03-31
+B|2018|Power supply equipment, Reportable segments [member]|16674000000|-4228000000|2018-03-31
+B|2019|Transformer, Reportable segments [member]|9661000000|349000000|2019-03-31
+B|2019|Power supply equipment, Reportable segments [member]|13906000000|-1845000000|2019-03-31

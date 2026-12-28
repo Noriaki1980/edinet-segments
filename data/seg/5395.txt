@@ -1,0 +1,25 @@
+#|5395|理研コランダム株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-12-31 · 8 FYs
+B|2016|production sale business of coated abrasives|3640834000|113649000|2016-12-31
+B|2016|production sale business of office automation equipment and materials|635456000|126628000|2016-12-31
+B|2016|real estate lease business|252000000|178980000|2016-12-31
+B|2017|production sale business of coated abrasives|3631220000|-21655000|2017-12-31
+B|2017|production sale business of office automation equipment and materials|667754000|171996000|2017-12-31
+B|2017|real estate lease business|257152000|180854000|2017-12-31
+B|2018|production sale business of coated abrasives|3782282000|12983000|2018-12-31
+B|2018|production sale business of office automation equipment and materials|671210000|158957000|2018-12-31
+B|2018|real estate lease business|268207000|191969000|2018-12-31
+B|2019|production sale business of coated abrasives|3442854000|-131479000|2019-12-31
+B|2019|production sale business of office automation equipment and materials|594431000|116623000|2019-12-31
+B|2019|real estate lease business|269807000|193276000|2019-12-31
+B|2020|production sale business of coated abrasives|2865044000|-91635000|2020-12-31
+B|2020|production sale business of office automation equipment and materials|498665000|101690000|2020-12-31
+B|2020|real estate lease business|145567000|103219000|2020-12-31
+B|2021|production sale business of coated abrasives|3215384000|69745000|2021-12-31
+B|2021|production sale business of office automation equipment and materials|580357000|132775000|2021-12-31
+B|2021|real estate lease business|66682000|37849000|2021-12-31
+B|2022|production sale business of coated abrasives|3453301000|180844000|2022-12-31
+B|2022|production sale business of office automation equipment and materials|415540000|64666000|2022-12-31
+B|2022|real estate lease business|138607000|109657000|2022-12-31
+B|2023|production sale business of coated abrasives|3474878000|82318000|2023-12-31
+B|2023|production sale business of office automation equipment and materials|521395000|126798000|2023-12-31
+B|2023|real estate lease business|188422000|157166000|2023-12-31

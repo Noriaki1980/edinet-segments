@@ -1,0 +1,22 @@
+#|6064|株式会社アクトコール|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-09-30 · 6 FYs
+B|2016|Comprehensive residential tenant services|2083281000|177765000|2016-11-30
+B|2016|Real estate solutions|1199060000|102916000|2016-11-30
+B|2016|Payment agency solutions|560000000|106890000|2016-11-30
+B|2016|Others|219028000|-99533000|2016-11-30
+B|2017|Comprehensive residential tenant services|2331856000|158629000|2017-11-30
+B|2017|Real estate solutions|1061214000|223368000|2017-11-30
+B|2017|Payment agency solutions|724702000|193914000|2017-11-30
+B|2017|Others|190933000|-138971000|2017-11-30
+B|2018|Comprehensive residential tenant services|2730410000|142266000|2018-11-30
+B|2018|Real estate solutions|2187041000|163706000|2018-11-30
+B|2018|Payment agency solutions|907570000|284137000|2018-11-30
+B|2018|Others|172098000|-103153000|2018-11-30
+B|2019|Comprehensive residential tenant services|2949803000|376036000|2019-09-30
+B|2019|Real estate solutions|463541000|84199000|2019-09-30
+B|2019|Payment agency solutions|1129117000|430448000|2019-09-30
+B|2019|Comprehensive residential tenant services|2949803000|376036000|2019-11-30
+B|2019|Real estate solutions|463541000|84199000|2019-11-30
+B|2019|Payment agency solutions|1129117000|430448000|2019-11-30
+B|2020|Comprehensive residential tenant services|2593311000|308184000|2020-09-30
+B|2020|Real estate solutions|265082000|27183000|2020-09-30
+B|2020|Payment agency solutions|1112179000|441480000|2020-09-30

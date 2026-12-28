@@ -1,0 +1,7 @@
+#|6175|株式会社ネットマーケティング|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2018-06-30 · 3 FYs
+B|2016|Advertising business, Reportable segment [member]|7356831000|438166000|2016-06-30
+B|2016|Media business, Reportable segment [member]|1466796000|160608000|2016-06-30
+B|2017|Advertising business, Reportable segment [member]|7457529000|522131000|2017-06-30
+B|2017|Media business, Reportable segment [member]|2410600000|305713000|2017-06-30
+B|2018|Advertising business, Reportable segment [member]|8074260000|620089000|2018-06-30
+B|2018|Media business, Reportable segment [member]|3135670000|447048000|2018-06-30

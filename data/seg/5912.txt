@@ -1,0 +1,13 @@
+#|5912|ＯＳＪＢホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Construction, Reportable segments [member]|44007000000|3095000000|2017-03-31
+B|2017|Steel structure, Reportable segments [member]|7230000000|81000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|76000000|17000000|2017-03-31
+B|2018|Construction, Reportable segments [member]|45284000000|3741000000|2018-03-31
+B|2018|Steel structure, Reportable segments [member]|4215000000|-284000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|79000000|24000000|2018-03-31
+B|2019|Construction, Reportable segments [member]|44703000000|4253000000|2019-03-31
+B|2019|Steel structure, Reportable segments [member]|5572000000|76000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|76000000|29000000|2019-03-31
+B|2020|Construction, Reportable segments [member]|47805000000|4015000000|2020-03-31
+B|2020|Steel structure, Reportable segments [member]|5284000000|147000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|68000000|26000000|2020-03-31

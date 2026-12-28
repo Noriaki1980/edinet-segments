@@ -1,0 +1,13 @@
+#|5456|朝日工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Metal construction materials, Reportable segments[member]|17452000000|1318000000|2017-03-31
+B|2017|Macadam, manufactured sands, and material recycle, Reportable segments[member]|2092000000|127000000|2017-03-31
+B|2017|Agricultural materials, Reportable segments[member]|12723000000|740000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|86000000|17000000|2017-03-31
+B|2018|Metal construction materials, Reportable segments[member]|20995000000|85000000|2018-03-31
+B|2018|Macadam, manufactured sands, and material recycle, Reportable segments[member]|2359000000|139000000|2018-03-31
+B|2018|Agricultural materials, Reportable segments[member]|12464000000|808000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|59000000|15000000|2018-03-31
+B|2019|Metal construction materials, Reportable segments[member]|25465000000|139000000|2019-03-31
+B|2019|Agricultural materials, Reportable segments[member]|12304000000|447000000|2019-03-31
+B|2019|Macadam, manufactured sands, and material recycle, Reportable segments[member]|2540000000|160000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|57000000|13000000|2019-03-31

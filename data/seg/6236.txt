@@ -1,0 +1,30 @@
+#|6236|ＮＣホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Conveyor related, Reportable segments [member]|2647043000|-387330000|2017-03-31
+B|2017|Parking structure device related, Reportable segments [member]|6467576000|685055000|2017-03-31
+B|2017|Worker dispatch business, Reportable segments [member]|302743000|2867000|2017-03-31
+B|2017|Solar power business, Reportable segments [member]|1463378000|8220000|2017-03-31
+B|2018|Conveyor related, Reportable segments [member]|4238728000|-38360000|2018-03-31
+B|2018|Parking structure device related, Reportable segments [member]|7249680000|811436000|2018-03-31
+B|2018|Worker dispatch business, Reportable segments [member]|349859000|13861000|2018-03-31
+B|2018|Solar power business, Reportable segments [member]|1578960000|87819000|2018-03-31
+B|2019|Conveyor related, Reportable segments [member]|5861435000|103092000|2019-03-31
+B|2019|Parking structure device related, Reportable segments [member]|6210544000|857863000|2019-03-31
+B|2019|Worker dispatch business, Reportable segments [member]|301543000|4659000|2019-03-31
+B|2019|Solar power business, Reportable segments [member]|964053000|-9628000|2019-03-31
+B|2020|Conveyor related, Reportable segments [member]|4746863000|470198000|2020-03-31
+B|2020|Parking structure device related, Reportable segments [member]|6705528000|1148378000|2020-03-31
+B|2020|Solar power business, Reportable segments [member]|2116917000|30584000|2020-03-31
+B|2020|Information service business, Reportable segment [member]|380684000|-1802000|2020-03-31
+B|2021|Conveyor related, Reportable segments [member]|4712098000|445455000|2021-03-31
+B|2021|Parking structure device related, Reportable segments [member]|5723503000|1036251000|2021-03-31
+B|2021|Renewable energy solution, Reportable segment [member]|2744156000|257062000|2021-03-31
+B|2021|Information service business, Reportable segment [member]|273744000|-43788000|2021-03-31
+B|2022|Conveyor related|5035851000|546986000|2022-03-31
+B|2022|Parking structure device related|5456176000|686982000|2022-03-31
+B|2022|Renewable energy solution|2921237000|224112000|2022-03-31
+B|2023|Conveyor related|4843385000|725579000|2023-03-31
+B|2023|Parking structure device related|6612209000|627432000|2023-03-31
+B|2023|Renewable energy solution, Reportable segment [member]|2824209000|61836000|2023-03-31
+B|2024|Conveyor related|4479231000|902046000|2024-03-31
+B|2024|Parking structure device related, Reportable segments [member]|6890635000|695245000|2024-03-31
+B|2024|Renewable energy solution|3084251000|230003000|2024-03-31

@@ -1,0 +1,31 @@
+#|6303|株式会社ササクラ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Machinery industry for marine use|2476000000|195000000|2017-03-31
+B|2017|Machinery industry for land use|2720000000|-27000000|2017-03-31
+B|2017|Water treatment and desalination industry|2682000000|-503000000|2017-03-31
+B|2017|Noise control and air conditioning system industry|2341000000|161000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12000000|8000000|2017-03-31
+B|2018|Machinery industry for marine use|2244000000|251000000|2018-03-31
+B|2018|Machinery industry for land use|2385000000|101000000|2018-03-31
+B|2018|Water treatment and desalination industry|3311000000|-948000000|2018-03-31
+B|2018|Noise control and air conditioning system industry|2755000000|275000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12000000|8000000|2018-03-31
+B|2019|Machinery industry for marine use|2360000000|252000000|2019-03-31
+B|2019|Water treatment and desalination industry|17165000000|288000000|2019-03-31
+B|2019|Noise control and air conditioning system industry|2945000000|78000000|2019-03-31
+B|2019|Machinery industry for land use|2819000000|231000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16000000|11000000|2019-03-31
+B|2020|Machinery industry for marine use|2417000000|287000000|2020-03-31
+B|2020|Machinery industry for land use|2565000000|291000000|2020-03-31
+B|2020|Water treatment and desalination industry|3585000000|-274000000|2020-03-31
+B|2020|Noise control and air conditioning system industry|3213000000|407000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13000000|8000000|2020-03-31
+B|2021|Machinery industry for marine use|2123000000|266000000|2021-03-31
+B|2021|Machinery industry for land use|3445000000|210000000|2021-03-31
+B|2021|Water treatment and desalination industry|3799000000|46000000|2021-03-31
+B|2021|Noise control and air conditioning system industry|2549000000|265000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13000000|9000000|2021-03-31
+B|2022|Machinery industry for marine use|2082000000|131000000|2022-03-31
+B|2022|Machinery industry for land use|2429000000|48000000|2022-03-31
+B|2022|Water treatment and desalination industry|3015000000|-81000000|2022-03-31
+B|2022|Noise control and air conditioning system industry|2641000000|443000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13000000|9000000|2022-03-31

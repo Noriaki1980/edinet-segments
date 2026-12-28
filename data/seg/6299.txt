@@ -1,0 +1,21 @@
+#|6299|株式会社神鋼環境ソリューション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Water Treatment Associated Business|32740000000|61000000|2017-03-31
+B|2017|Waste Treatment Associated Business|37175000000|2421000000|2017-03-31
+B|2017|Chemical and Food Machine Associated Business|8781000000|814000000|2017-03-31
+B|2017|Adjustments|0|-286000000|2017-03-31
+B|2018|Water Treatment Associated Business|33364000000|402000000|2018-03-31
+B|2018|Waste Treatment Associated Business|36568000000|2972000000|2018-03-31
+B|2018|Chemical and Food Machine Associated Business|8832000000|1233000000|2018-03-31
+B|2018|Adjustments|0|-759000000|2018-03-31
+B|2019|Water Treatment Associated Business|34922000000|-54000000|2019-03-31
+B|2019|Waste Treatment Associated Business|44916000000|3416000000|2019-03-31
+B|2019|Chemical and Food Machine Associated Business|10303000000|1224000000|2019-03-31
+B|2019|Adjustments|57000000|-810000000|2019-03-31
+B|2020|Water Treatment Associated Business|37155000000|545000000|2020-03-31
+B|2020|Waste Treatment Associated Business|51710000000|2710000000|2020-03-31
+B|2020|Chemical and Food Machine Associated Business|9058000000|951000000|2020-03-31
+B|2020|Adjustments|73000000|-677000000|2020-03-31
+B|2021|Water Treatment Associated Business|42542000000|2264000000|2021-03-31
+B|2021|Waste Treatment Associated Business|58752000000|2745000000|2021-03-31
+B|2021|Chemical and Food Machine Associated Business|10958000000|1363000000|2021-03-31
+B|2021|Adjustments|152000000|-699000000|2021-03-31

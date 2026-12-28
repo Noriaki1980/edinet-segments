@@ -1,0 +1,23 @@
+#|6192|ハイアス・アンド・カンパニー株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-09-30 · 9 FYs
+B|2017|Consulting Business|3972903000|303433000|2017-04-30
+B|2017|Adjustments|-1135000|-1135000|2017-04-30
+B|2018|Consulting Business|4595745000|414672000|2018-04-30
+B|2018|Building Construction Business|64125000|-49279000|2018-04-30
+B|2019|Consulting Business|5602540000|582557000|2019-04-30
+B|2019|Building Construction Business|496995000|-151398000|2019-04-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|193000|1428000|2019-04-30
+B|2020|Consulting Business|6586960000|320656000|2020-04-30
+B|2020|Building Construction Business|1320261000|-137577000|2020-04-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6380000|5499000|2020-04-30
+B|2020|Consulting Business|6305934000|500791000|2020-09-30
+B|2020|Building Construction Business|2027443000|-158064000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|203000|-5972000|2020-09-30
+B|2021|Consulting Business|6305934000|500791000|2021-04-30
+B|2021|Building Construction Business|2027443000|-158064000|2021-04-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|203000|-5972000|2021-04-30
+B|2021|Consulting Business|2715303000|305121000|2021-09-30
+B|2021|Building Construction Business|1044145000|-30569000|2021-09-30
+B|2022|Consulting Business|5550058000|591759000|2022-09-30
+B|2022|Building Construction Business|2666527000|19802000|2022-09-30
+B|2023|Consulting Business|5452994000|528703000|2023-09-30
+B|2023|Building Construction Business|2059149000|39889000|2023-09-30

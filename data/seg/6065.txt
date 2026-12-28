@@ -1,0 +1,9 @@
+#|6065|ライクキッズ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-04-30 · 4 FYs
+B|2017|Nursing service for private|4007553000|179104000|2017-04-30
+B|2017|Public nursery schools|10717237000|1049810000|2017-04-30
+B|2018|Nursing service for private|4170199000|302363000|2018-04-30
+B|2018|Public nursery schools|13606705000|1207652000|2018-04-30
+B|2019|Nursing service for private|3880663000|308485000|2019-04-30
+B|2019|Public nursery schools|16653396000|1501398000|2019-04-30
+B|2020|Public nursery schools|19244571000|1400292000|2020-04-30
+B|2020|Nursing service for private|3722122000|336975000|2020-04-30

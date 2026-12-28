@@ -1,0 +1,24 @@
+#|6461|日本ピストンリング株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 7 FYs
+B|2017|Automobile related products, Reportable segments[member]|45362000000|3921000000|2017-03-31
+B|2017|Vessel and other products, Reportable segments[member]|1895000000|-397000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4863000000|142000000|2017-03-31
+B|2018|Automobile related products, Reportable segments[member]|48531000000|4437000000|2018-03-31
+B|2018|Vessel and other products, Reportable segments[member]|2193000000|-209000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5207000000|209000000|2018-03-31
+B|2019|Automobile related products, Reportable segments[member]|48973000000|3754000000|2019-03-31
+B|2019|Vessel and other products, Reportable segments[member]|2555000000|-233000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5538000000|424000000|2019-03-31
+B|2020|Automobile related products, Reportable segments[member]|47340000000|2487000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5293000000|132000000|2020-03-31
+B|2020|Vessel and other products, Reportable segments[member]|2247000000|-213000000|2020-03-31
+B|2021|Automotive-related bearing parts, Reportable segment [member]|2318000000|61000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|865000000|33000000|2021-03-31
+B|2021|Automotive related products, Reportable segments[member]|38773000000|-24000000|2021-03-31
+B|2021|Vessel and other products, Reportable segments[member]|2168000000|137000000|2021-03-31
+B|2021|RV related products, Reportable segment [member]|1149000000|51000000|2021-03-31
+B|2022|Automobile related products, Reportable segments[member]|43883000000|2632000000|2022-03-31
+B|2022|Vessel and other products, Reportable segments[member]|2356000000|371000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4543000000|177000000|2022-03-31
+B|2023|Automobile related products, Reportable segments[member]|49853000000|2515000000|2023-03-31
+B|2023|Vessel and other products, Reportable segments[member]|2241000000|298000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6429000000|87000000|2023-03-31

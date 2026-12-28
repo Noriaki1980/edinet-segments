@@ -1,0 +1,19 @@
+#|6355|住友精密工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Aerospace and other|31120000000|810000000|2017-03-31
+B|2017|Heat energy and environment|10345000000|-255000000|2017-03-31
+B|2017|Information and Communication Technology|6630000000|175000000|2017-03-31
+B|2018|Aerospace and other|30897000000|1248000000|2018-03-31
+B|2018|Heat energy and environment|8366000000|-271000000|2018-03-31
+B|2018|Information and Communication Technology|7977000000|1057000000|2018-03-31
+B|2019|Aerospace and other|30368000000|1053000000|2019-03-31
+B|2019|Heat energy and environment|9036000000|291000000|2019-03-31
+B|2019|Information and Communication Technology|9586000000|1235000000|2019-03-31
+B|2020|Aerospace and other|31692000000|1755000000|2020-03-31
+B|2020|Heat energy and environment|9032000000|356000000|2020-03-31
+B|2020|Information and Communication Technology|10292000000|1241000000|2020-03-31
+B|2021|Aerospace and other|20116000000|-1228000000|2021-03-31
+B|2021|Heat energy and environment|11130000000|-8000000|2021-03-31
+B|2021|Information and Communication Technology|10211000000|736000000|2021-03-31
+B|2022|Aerospace and other|19549000000|-35000000|2022-03-31
+B|2022|Heat energy and environment|13002000000|642000000|2022-03-31
+B|2022|Information and Communication Technology|11250000000|1280000000|2022-03-31

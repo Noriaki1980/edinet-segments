@@ -1,0 +1,25 @@
+#|6640|Ｉ‐ＰＥＸ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-12-31 · 8 FYs
+B|2016|Electrical and Electronics Components Business|26134000000|1380000000|2016-12-31
+B|2016|Automotive Components Business|18076000000|1367000000|2016-12-31
+B|2016|Equipments Business|1623000000|55000000|2016-12-31
+B|2017|Electrical and Electronics Components Business|29589000000|3349000000|2017-12-31
+B|2017|Automotive Components Business|19457000000|1696000000|2017-12-31
+B|2017|Equipments Business|2878000000|373000000|2017-12-31
+B|2018|Electrical and Electronics Components Business|28529000000|1722000000|2018-12-31
+B|2018|Automotive Components Business|20982000000|1671000000|2018-12-31
+B|2018|Equipments Business|3163000000|328000000|2018-12-31
+B|2019|Electrical and Electronics Components Business|30148000000|3293000000|2019-12-31
+B|2019|Automotive Components Business|21283000000|1290000000|2019-12-31
+B|2019|Equipments Business|2586000000|245000000|2019-12-31
+B|2020|Electrical and Electronics Components Business|33884000000|5966000000|2020-12-31
+B|2020|Automotive Components Business|18498000000|243000000|2020-12-31
+B|2020|Equipments Business|2149000000|93000000|2020-12-31
+B|2021|Electrical and Electronics Components Business|41469000000|7829000000|2021-12-31
+B|2021|Automotive Components Business|21524000000|1683000000|2021-12-31
+B|2021|Equipments Business|3877000000|494000000|2021-12-31
+B|2022|Electrical and Electronics Components Business|36611000000|4777000000|2022-12-31
+B|2022|Automotive Components Business|17802000000|-1388000000|2022-12-31
+B|2022|Equipments Business|5229000000|925000000|2022-12-31
+B|2023|Electrical and Electronics Components Business|33083000000|-577000000|2023-12-31
+B|2023|Automotive Components Business|21343000000|-708000000|2023-12-31
+B|2023|Equipments Business|4587000000|527000000|2023-12-31

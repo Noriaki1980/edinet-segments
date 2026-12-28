@@ -1,0 +1,9 @@
+#|6026|GMO TECH株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-12-31 · 4 FYs
+B|2021|Real esateTech Business, Reportable segment [member]|120855000|-431373000|2021-12-31
+B|2021|Support business|4131363000|169040000|2021-12-31
+B|2022|Real esateTech Business|104000000|-282000000|2022-12-31
+B|2022|Support business|5351000000|503000000|2022-12-31
+B|2023|Support business, Reportable segment [member]|6028000000|751000000|2023-12-31
+B|2023|Real esateTech Business|227000000|-190000000|2023-12-31
+B|2024|Support business|6552000000|988000000|2024-12-31
+B|2024|Real esateTech Business|316000000|-93000000|2024-12-31

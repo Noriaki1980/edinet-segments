@@ -1,0 +1,13 @@
+#|6575|ヒューマン・アソシエイツ・ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Recruiting and placement business|885011000|146180000|2017-03-31
+B|2017|Mental health care business|790926000|229778000|2017-03-31
+B|2018|Recruiting and placement business|1121428000|218861000|2018-03-31
+B|2018|Mental health care business|826714000|245337000|2018-03-31
+B|2019|Recruiting and placement business|1014118000|143065000|2019-03-31
+B|2019|Mental health care business|869035000|260297000|2019-03-31
+B|2020|Mental health care business|864289000|192774000|2020-03-31
+B|2020|Recruiting and placement business|1137782000|139025000|2020-03-31
+B|2020|Talent development|641846000|6206000|2020-03-31
+B|2021|Mental health care business|829057000|205522000|2021-03-31
+B|2021|Recruiting and placement business|944962000|38351000|2021-03-31
+B|2021|Talent development|718299000|-1183000|2021-03-31

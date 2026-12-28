@@ -1,0 +1,7 @@
+#|6553|ソウルドアウト株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-12-31 · 2 FYs
+B|2020|Marketing|18789262000|1287023000|2020-12-31
+B|2020|Software|1261299000|208292000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|397069000|-104068000|2020-12-31
+B|2021|Marketing|19937852000|1063880000|2021-12-31
+B|2021|Software|1722090000|218067000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|687211000|-12012000|2021-12-31

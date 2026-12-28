@@ -1,0 +1,17 @@
+#|5191|住友理工株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 8 FYs
+B|2018|Automotive products, Reportable segment [member]|393440000000|9766000000|2018-03-31
+B|2018|General industrial products, Reportable segment [member]|69445000000|3094000000|2018-03-31
+B|2019|Automotive products, Reportable segment [member]|398160000000|7771000000|2019-03-31
+B|2019|General industrial products, Reportable segment [member]|71545000000|1608000000|2019-03-31
+B|2020|Automotive products, Reportable segment [member]|377907000000|9548000000|2020-03-31
+B|2020|General industrial products, Reportable segment [member]|67241000000|1773000000|2020-03-31
+B|2021|Automotive products, Reportable segment [member]|344204000000|4977000000|2021-03-31
+B|2021|General industrial products, Reportable segment [member]|53736000000|2885000000|2021-03-31
+B|2022|Automotive products|386843000000|2014000000|2022-03-31
+B|2022|General industrial products, Reportable segment [member]|59142000000|4453000000|2022-03-31
+B|2023|Automotive products|480281000000|14774000000|2023-03-31
+B|2023|General industrial products|60729000000|3096000000|2023-03-31
+B|2024|Automotive products|559516000000|34383000000|2024-03-31
+B|2024|General industrial products|55933000000|2650000000|2024-03-31
+B|2025|Automotive products|574338000000|38632000000|2025-03-31
+B|2025|General industrial products|58993000000|4764000000|2025-03-31

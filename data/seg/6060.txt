@@ -1,0 +1,69 @@
+#|6060|こころネット株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Funeral service|5771064000|397806000|2017-03-31
+B|2017|Stone wholesale|1426143000|49013000|2017-03-31
+B|2017|Stone retail|1173628000|25819000|2017-03-31
+B|2017|Wedding service|2505528000|61285000|2017-03-31
+B|2017|Flower arrangement|614023000|144844000|2017-03-31
+B|2017|Mutual aid society|1519000|-16019000|2017-03-31
+B|2017|Care service|92386000|-1013000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|83525000|-3480000|2017-03-31
+B|2017|Adjustments|3000000|227355000|2017-03-31
+B|2018|Funeral service|5771498000|418204000|2018-03-31
+B|2018|Stone wholesale|1244149000|12825000|2018-03-31
+B|2018|Stone retail|1246513000|25965000|2018-03-31
+B|2018|Wedding service|1839711000|-70669000|2018-03-31
+B|2018|Flower arrangement|649676000|164580000|2018-03-31
+B|2018|Mutual aid society|747000|-17513000|2018-03-31
+B|2018|Care service|92954000|229000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|85227000|-5703000|2018-03-31
+B|2018|Adjustments|3000000|268114000|2018-03-31
+B|2019|Funeral service|5792516000|265844000|2019-03-31
+B|2019|Stone wholesale|1135076000|19489000|2019-03-31
+B|2019|Stone retail|1158290000|31352000|2019-03-31
+B|2019|Wedding service|1830544000|-89615000|2019-03-31
+B|2019|Flower arrangement|635477000|152636000|2019-03-31
+B|2019|Mutual aid society|1481000|-14836000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|160654000|-187000|2019-03-31
+B|2019|Adjustments|3231000|145442000|2019-03-31
+B|2020|Funeral service|6059150000|443412000|2020-03-31
+B|2020|Stone sale|2094261000|23708000|2020-03-31
+B|2020|Wedding service|1555341000|-171271000|2020-03-31
+B|2020|Flower arrangement|589417000|142642000|2020-03-31
+B|2020|Mutual aid society|8839000|-10953000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|161461000|-216000|2020-03-31
+B|2020|Adjustments|4680000|155210000|2020-03-31
+B|2021|Funeral service|4905167000|400480000|2021-03-31
+B|2021|Stone sale|1955315000|10497000|2021-03-31
+B|2021|Wedding service|370321000|-615849000|2021-03-31
+B|2021|Flower arrangement|527488000|131849000|2021-03-31
+B|2021|Mutual aid society|5869000|-10202000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|216679000|11493000|2021-03-31
+B|2021|Adjustments|5280000|158709000|2021-03-31
+B|2022|Funeral service|5033507000|484299000|2022-03-31
+B|2022|Stone sale|2255985000|67280000|2022-03-31
+B|2022|Wedding service|624024000|-382409000|2022-03-31
+B|2022|Flower arrangement|589310000|139827000|2022-03-31
+B|2022|Mutual aid society|6574000|45467000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|158269000|5973000|2022-03-31
+B|2022|Adjustments|7630000|-62441000|2022-03-31
+B|2023|Funeral service|5573189000|618399000|2023-03-31
+B|2023|Stone sale|2273778000|51082000|2023-03-31
+B|2023|Wedding service|870620000|-195400000|2023-03-31
+B|2023|Flower arrangement|648673000|151735000|2023-03-31
+B|2023|Mutual aid society|11730000|-12772000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|177156000|-4423000|2023-03-31
+B|2023|Adjustments|6900000|15244000|2023-03-31
+B|2024|Funeral service|6136910000|692481000|2024-03-31
+B|2024|Stone sale|2269151000|63211000|2024-03-31
+B|2024|Wedding service|849906000|-122638000|2024-03-31
+B|2024|Flower arrangement|586865000|106539000|2024-03-31
+B|2024|Mutual aid society|9161000|-14593000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|175402000|401000|2024-03-31
+B|2024|Adjustments|8400000|-67025000|2024-03-31
+B|2025|Funeral service|6824072000|649032000|2025-03-31
+B|2025|Stone sale|2061570000|36156000|2025-03-31
+B|2025|Wedding service|470395000|-52305000|2025-03-31
+B|2025|Flower arrangement|589927000|131855000|2025-03-31
+B|2025|Mutual aid society|8502000|-4219000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|155728000|-1194000|2025-03-31
+B|2025|Adjustments|7770000|-12372000|2025-03-31

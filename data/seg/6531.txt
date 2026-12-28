@@ -1,0 +1,9 @@
+#|6531|リファインバース株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-06-30 · 4 FYs
+B|2017|Recycled Plastics Business|815452000|145073000|2017-06-30
+B|2017|Waste Treatment Associated Business|1479245000|278477000|2017-06-30
+B|2018|Recycled Plastics Business|742437000|-50718000|2018-06-30
+B|2018|Waste Treatment Associated Business|1668281000|270119000|2018-06-30
+B|2019|Recycled Plastics Business|758509000|-261700000|2019-06-30
+B|2019|Waste Treatment Associated Business|1767790000|177138000|2019-06-30
+B|2020|Recycled Plastics Business|1031655000|-197765000|2020-06-30
+B|2020|Waste Treatment Associated Business|1663034000|214464000|2020-06-30

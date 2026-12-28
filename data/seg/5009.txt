@@ -1,0 +1,40 @@
+#|5009|富士興産株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Sale Business of Oil Products|44137000000|525000000|2017-03-31
+B|2017|Retail Business of the Home Fuel Oil|1396000000|135000000|2017-03-31
+B|2017|Rental Business of the Construction Machine|1382000000|57000000|2017-03-31
+B|2017|Environment-related business|389000000|68000000|2017-03-31
+B|2018|Sale Business of Oil Products|53188000000|360000000|2018-03-31
+B|2018|Retail Business of the Home Fuel Oil|1527000000|118000000|2018-03-31
+B|2018|Rental Business of the Construction Machine|1634000000|126000000|2018-03-31
+B|2018|Environment-related business|483000000|94000000|2018-03-31
+B|2019|Sale Business of Oil Products|57065000000|-76000000|2019-03-31
+B|2019|Retail Business of the Home Fuel Oil|1605000000|159000000|2019-03-31
+B|2019|Rental Business of the Construction Machine|1764000000|131000000|2019-03-31
+B|2019|Environment-related business|628000000|138000000|2019-03-31
+B|2020|Sale Business of Oil Products|52346000000|-124000000|2020-03-31
+B|2020|Retail Business of the Home Fuel Oil|1680000000|161000000|2020-03-31
+B|2020|Rental Business of the Construction Machine|1930000000|168000000|2020-03-31
+B|2020|Environment-related business|702000000|135000000|2020-03-31
+B|2021|Sale Business of Oil Products|37969000000|256000000|2021-03-31
+B|2021|Retail Business of the Home Fuel Oil|1721000000|150000000|2021-03-31
+B|2021|Rental Business of the Construction Machine|1818000000|116000000|2021-03-31
+B|2021|Environment-related business|883000000|132000000|2021-03-31
+B|2022|Sale Business of Oil Products|55728000000|84000000|2022-03-31
+B|2022|Retail Business of the Home Fuel Oil|1952000000|75000000|2022-03-31
+B|2022|Rental Business of the Construction Machine|1819000000|180000000|2022-03-31
+B|2022|Environment-related business|988000000|177000000|2022-03-31
+B|2023|Sale Business of Oil Products|59121000000|-279000000|2023-03-31
+B|2023|Retail Business of the Home Fuel Oil|2178000000|149000000|2023-03-31
+B|2023|Rental Business of the Construction Machine|2069000000|232000000|2023-03-31
+B|2023|Recycle Business|620000000|70000000|2023-03-31
+B|2023|Environment-related business|1082000000|165000000|2023-03-31
+B|2024|Sale Business of Oil Products|54887000000|-26000000|2024-03-31
+B|2024|Recycle Business|1505000000|285000000|2024-03-31
+B|2024|Environment-related business|1050000000|196000000|2024-03-31
+B|2024|Retail Business of the Home Fuel Oil|2336000000|210000000|2024-03-31
+B|2024|Rental Business of the Construction Machine|2132000000|246000000|2024-03-31
+B|2025|Sale Business of Oil Products|61102000000|-93000000|2025-03-31
+B|2025|Recycle Business|1536000000|284000000|2025-03-31
+B|2025|Environment-related business|1001000000|106000000|2025-03-31
+B|2025|Retail Business of the Home Fuel Oil|2417000000|225000000|2025-03-31
+B|2025|Rental Business of the Construction Machine|2285000000|277000000|2025-03-31

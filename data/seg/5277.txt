@@ -1,0 +1,10 @@
+#|5277|株式会社スパンクリートコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 3 FYs
+B|2022|Spancrete business|1947714000|-250296000|2022-03-31
+B|2022|Real estate business|233405000|111156000|2022-03-31
+B|2022|Precast Concrete business|394558000|-243497000|2022-03-31
+B|2023|Spancrete business|1580768000|-295540000|2023-03-31
+B|2023|Real estate business|233487000|115158000|2023-03-31
+B|2023|Precast Concrete business|454153000|-331231000|2023-03-31
+B|2024|Spancrete business|1353184000|-345190000|2024-03-31
+B|2024|Real estate business|218737000|112188000|2024-03-31
+B|2024|Precast Concrete business|463175000|-90368000|2024-03-31

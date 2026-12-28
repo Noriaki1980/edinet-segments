@@ -1,0 +1,28 @@
+#|6293|日精樹脂工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Japan|19010000000|1027000000|2017-03-31
+B|2017|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) America region|9703000000|896000000|2017-03-31
+B|2017|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Asia region|8016000000|561000000|2017-03-31
+B|2018|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Japan|21052000000|2022000000|2018-03-31
+B|2018|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) America region|9004000000|580000000|2018-03-31
+B|2018|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Asia region|12264000000|843000000|2018-03-31
+B|2019|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Japan|22702000000|2081000000|2019-03-31
+B|2019|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) America region|9522000000|429000000|2019-03-31
+B|2019|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Asia region|11840000000|706000000|2019-03-31
+B|2020|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Japan|21709000000|812000000|2020-03-31
+B|2020|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) America region|7091000000|184000000|2020-03-31
+B|2020|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Asia region|10000000000|422000000|2020-03-31
+B|2021|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Japan|14128000000|-113000000|2021-03-31
+B|2021|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) America region|16423000000|358000000|2021-03-31
+B|2021|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Asia region|11052000000|509000000|2021-03-31
+B|2022|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Japan|16482000000|1829000000|2022-03-31
+B|2022|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) America region|17879000000|485000000|2022-03-31
+B|2022|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Asia region|14369000000|814000000|2022-03-31
+B|2023|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Japan|16290000000|3114000000|2023-03-31
+B|2023|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) America region|24538000000|958000000|2023-03-31
+B|2023|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Asia region|11376000000|489000000|2023-03-31
+B|2024|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Japan|16495000000|1052000000|2024-03-31
+B|2024|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) America region|19632000000|208000000|2024-03-31
+B|2024|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Asia region|10940000000|569000000|2024-03-31
+B|2025|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Japan|15785000000|382000000|2025-03-31
+B|2025|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) America region|18643000000|-188000000|2025-03-31
+B|2025|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Asia region|13064000000|381000000|2025-03-31

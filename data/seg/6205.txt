@@ -1,0 +1,11 @@
+#|6205|ＯＫＫ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Machine tools, Reportable segments[member]|22335000000|-138000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1306000000|59000000|2017-03-31
+B|2018|Machine tools, Reportable segments[member]|25297000000|813000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1324000000|67000000|2018-03-31
+B|2019|Machine tools, Reportable segments[member]|25194000000|967000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1269000000|47000000|2019-03-31
+B|2020|Machine tools, Reportable segments[member]|20064000000|-139000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1282000000|71000000|2020-03-31
+B|2021|Machine tools, Reportable segments[member]|11092000000|-2531000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|990000000|18000000|2021-03-31

@@ -1,0 +1,16 @@
+#|6032|株式会社インターワークス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Media and Solution Division|1891201000|591316000|2017-03-31
+B|2017|Placement and recruiting Division|920922000|228766000|2017-03-31
+B|2017|Recruitment Process Outsourcing Division|1188088000|61194000|2017-03-31
+B|2018|Media and Solution Division|1907206000|494944000|2018-03-31
+B|2018|Placement and recruiting Division|901507000|100697000|2018-03-31
+B|2018|Recruitment Process Outsourcing Division|1160130000|48099000|2018-03-31
+B|2019|Media and Solution Division|1949732000|466134000|2019-03-31
+B|2019|Placement and recruiting Division|1081083000|129189000|2019-03-31
+B|2019|Recruitment Process Outsourcing Division|938791000|-68367000|2019-03-31
+B|2020|Media and Solution Division|1403083000|64663000|2020-03-31
+B|2020|Placement and recruiting Division|928916000|75077000|2020-03-31
+B|2020|Recruitment Process Outsourcing Division|815676000|-15380000|2020-03-31
+B|2021|Media and Solution Division|769351000|-256669000|2021-03-31
+B|2021|Recruitment Process Outsourcing Division|397716000|-103725000|2021-03-31
+B|2021|Placement and recruiting Division|599425000|-362000|2021-03-31

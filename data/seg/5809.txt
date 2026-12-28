@@ -1,0 +1,25 @@
+#|5809|タツタ電線株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Electric wire and cable business, Reportable segments [member]|28466000000|1205000000|2017-03-31
+B|2017|Electric materials business, Reportable segments [member]|18974000000|3559000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1672000000|109000000|2017-03-31
+B|2018|Electric wire and cable business, Reportable segments [member]|32621000000|949000000|2018-03-31
+B|2018|Electric materials business, Reportable segments [member]|20902000000|4808000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1670000000|52000000|2018-03-31
+B|2019|Electric wire and cable business, Reportable segments [member]|37092000000|601000000|2019-03-31
+B|2019|Electric materials business, Reportable segments [member]|19073000000|4058000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1829000000|98000000|2019-03-31
+B|2020|Electric wire and cable business, Reportable segments [member]|36996000000|523000000|2020-03-31
+B|2020|Electric materials business, Reportable segments [member]|19129000000|3762000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2045000000|159000000|2020-03-31
+B|2021|Electric wire and cable business, Reportable segments [member]|33007000000|409000000|2021-03-31
+B|2021|Electric materials business, Reportable segments [member]|19595000000|3813000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1914000000|39000000|2021-03-31
+B|2022|Electric wire and cable business|40400000000|750000000|2022-03-31
+B|2022|Electric materials business|17247000000|2705000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2213000000|139000000|2022-03-31
+B|2023|Electric wire and cable business|43975000000|768000000|2023-03-31
+B|2023|Electric materials business, Reportable segments [member]|15064000000|1463000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2436000000|161000000|2023-03-31
+B|2024|Electric wire and cable business|47096000000|2063000000|2024-03-31
+B|2024|Electric materials business|14548000000|1147000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2473000000|26000000|2024-03-31

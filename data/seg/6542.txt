@@ -1,0 +1,7 @@
+#|6542|株式会社ＦＣホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-06-30 · 3 FYs
+B|2020|Construction consultant, Reportable segments [member]|7397444000|870810000|2020-06-30
+B|2020|Real estate lease business, Reportable segment [member]|15277000|-9491000|2020-06-30
+B|2021|Construction consultant, Reportable segments [member]|8181551000|881516000|2021-06-30
+B|2021|Real estate lease business, Reportable segment [member]|7640000|13833000|2021-06-30
+B|2022|Construction consultant|8539323000|1094644000|2022-06-30
+B|2022|Real estate lease business|7653000|61161000|2022-06-30

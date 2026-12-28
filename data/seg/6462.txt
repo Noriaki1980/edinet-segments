@@ -1,0 +1,15 @@
+#|6462|株式会社リケン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 7 FYs
+B|2017|AutomobileIndustrialMachineryPartsBusiness|63991000000|4484000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11912000000|1542000000|2017-03-31
+B|2018|AutomobileIndustrialMachineryPartsBusiness|74346000000|5409000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13236000000|2178000000|2018-03-31
+B|2019|AutomobileIndustrialMachineryPartsBusiness|77068000000|4472000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13297000000|2371000000|2019-03-31
+B|2020|AutomobileIndustrialMachineryPartsBusiness|71506000000|3831000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13024000000|1416000000|2020-03-31
+B|2021|AutomobileIndustrialMachineryPartsBusiness|57597000000|1726000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12123000000|1049000000|2021-03-31
+B|2022|AutomobileIndustrialMachineryPartsBusiness|65483000000|3570000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12888000000|1856000000|2022-03-31
+B|2023|AutomobileIndustrialMachineryPartsBusiness|72902000000|3023000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13479000000|1618000000|2023-03-31

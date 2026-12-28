@@ -1,0 +1,21 @@
+#|6281|株式会社前田製作所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Construction machine related, Reportable segments [member]|21161553000|1522060000|2017-03-31
+B|2017|Industry and steel structural machine related, Reportable segments [member]|12200530000|1093324000|2017-03-31
+B|2017|Care nursing products related, Reportable segments [member]|1235083000|92673000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|827883000|-73777000|2017-03-31
+B|2018|Construction machine related, Reportable segments [member]|22732009000|1559467000|2018-03-31
+B|2018|Industry and steel structural machine related, Reportable segments [member]|11904259000|1071437000|2018-03-31
+B|2018|Care nursing products related, Reportable segments [member]|1325483000|101007000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|732979000|-68516000|2018-03-31
+B|2019|Construction machine related, Reportable segments [member]|22707589000|1731914000|2019-03-31
+B|2019|Care nursing products related, Reportable segments [member]|1310264000|138864000|2019-03-31
+B|2019|Industry and steel structural machine related, Reportable segments [member]|11634784000|707243000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|852397000|-49512000|2019-03-31
+B|2020|Construction machine related, Reportable segments [member]|22891541000|1734904000|2020-03-31
+B|2020|Care nursing products related, Reportable segments [member]|1377979000|187490000|2020-03-31
+B|2020|Industry and steel structural machine related, Reportable segments [member]|11939577000|826474000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|837259000|-2042000|2020-03-31
+B|2021|Construction machine related, Reportable segments [member]|22402970000|1809140000|2021-03-31
+B|2021|Care nursing products related, Reportable segments [member]|1432250000|194775000|2021-03-31
+B|2021|Industry and steel structural machine related, Reportable segments [member]|8875420000|448279000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|768162000|-61139000|2021-03-31

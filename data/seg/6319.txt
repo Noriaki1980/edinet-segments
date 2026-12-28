@@ -1,0 +1,33 @@
+#|6319|株式会社シンニッタン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Forging, Reportable segments[member]|13813747000|1414042000|2017-03-31
+B|2017|Construction machinery, Reportable segments[member]|2293623000|402758000|2017-03-31
+B|2017|Logistics, Reportable segments[member]|951499000|71792000|2017-03-31
+B|2017|Real estate, Reportable segments [member]|164094000|72211000|2017-03-31
+B|2018|Forging, Reportable segments[member]|18041552000|1498981000|2018-03-31
+B|2018|Construction machinery, Reportable segments[member]|2094286000|279257000|2018-03-31
+B|2018|Logistics, Reportable segments[member]|1439648000|89928000|2018-03-31
+B|2018|Real estate, Reportable segments [member]|176632000|85375000|2018-03-31
+B|2019|Forging, Reportable segments[member]|18916196000|1684702000|2019-03-31
+B|2019|Construction machinery, Reportable segments[member]|1705238000|161891000|2019-03-31
+B|2019|Logistics, Reportable segments[member]|1974333000|180687000|2019-03-31
+B|2019|Real estate, Reportable segments [member]|173404000|81110000|2019-03-31
+B|2020|Forging, Reportable segments[member]|16549993000|926198000|2020-03-31
+B|2020|Construction machinery, Reportable segments[member]|1868126000|138697000|2020-03-31
+B|2020|Logistics, Reportable segments[member]|757770000|19935000|2020-03-31
+B|2020|Real estate, Reportable segments [member]|161947000|69812000|2020-03-31
+B|2021|Forging, Reportable segments[member]|12400409000|-354930000|2021-03-31
+B|2021|Construction machinery, Reportable segments[member]|1610852000|-40785000|2021-03-31
+B|2021|Logistics, Reportable segments[member]|983868000|99739000|2021-03-31
+B|2021|Real estate, Reportable segments [member]|219193000|124015000|2021-03-31
+B|2022|Forging|13987639000|675599000|2022-03-31
+B|2022|Construction machinery|1860491000|109601000|2022-03-31
+B|2022|Logistics|1185911000|24776000|2022-03-31
+B|2022|Real estate|214598000|128390000|2022-03-31
+B|2023|Forging|17968797000|587248000|2023-03-31
+B|2023|Construction machinery|1946087000|83451000|2023-03-31
+B|2023|Logistics|1597945000|65212000|2023-03-31
+B|2023|Real estate|225763000|127461000|2023-03-31
+B|2024|Forging|18438259000|562195000|2024-03-31
+B|2024|Construction machinery|2075622000|141561000|2024-03-31
+B|2024|Logistics|857534000|-37430000|2024-03-31
+B|2024|Real estate|216299000|131028000|2024-03-31
