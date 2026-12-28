@@ -1,0 +1,22 @@
+#|4708|りらいあコミュニケーションズ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2023-03-31 · 7 FYs
+B|2017|Contact center Business, Reportable segments [member]|74815000000|2799000000|2017-03-31
+B|2017|Back office Business, Reportable segments [member]|14722000000|1511000000|2017-03-31
+B|2017|Field Operation Business, Reportable segments [member]|6649000000|61000000|2017-03-31
+B|2018|Contact center Business, Reportable segments [member]|88644000000|3868000000|2018-03-31
+B|2018|Back office Business, Reportable segments [member]|14777000000|1237000000|2018-03-31
+B|2018|Field Operation Business, Reportable segments [member]|6379000000|184000000|2018-03-31
+B|2019|Contact center Business, Reportable segments [member]|94351000000|4172000000|2019-03-31
+B|2019|Back office Business, Reportable segments [member]|15400000000|1307000000|2019-03-31
+B|2019|Field Operation Business, Reportable segments [member]|5998000000|47000000|2019-03-31
+B|2020|Contact center Business, Reportable segments [member]|106709000000|9099000000|2020-03-31
+B|2020|Back office Business, Reportable segments [member]|16941000000|2273000000|2020-03-31
+B|2020|Field Operation Business, Reportable segments [member]|5080000000|235000000|2020-03-31
+B|2021|Contact center Business, Reportable segments [member]|105802000000|6279000000|2021-03-31
+B|2021|Back office Business, Reportable segments [member]|17941000000|2894000000|2021-03-31
+B|2021|Field Operation Business, Reportable segments [member]|3859000000|497000000|2021-03-31
+B|2022|Contact center Business, Reportable segments [member]|101694000000|6450000000|2022-03-31
+B|2022|Back office Business, Reportable segments [member]|16156000000|1848000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33000000|1000000|2022-03-31
+B|2023|Contact center Business|101557000000|4709000000|2023-03-31
+B|2023|Back office Business|19038000000|2013000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24000000|0|2023-03-31

@@ -1,0 +1,57 @@
+#|4834|キャリアバンク株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-05-31 · 9 FYs
+B|2017|Temporary Staffing|3053955000|270360000|2017-05-31
+B|2017|Temporary Staffing/Kantou|627807000|1863000|2017-05-31
+B|2017|Permanent Recruitment Service|94682000|16804000|2017-05-31
+B|2017|Outplacement Service|913239000|79968000|2017-05-31
+B|2017|Payroll Outsourcing|955020000|88589000|2017-05-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|172806000|30402000|2017-05-31
+B|2018|Temporary Staffing|3190185000|272509000|2018-05-31
+B|2018|Temporary Staffing/Kantou|590015000|-40167000|2018-05-31
+B|2018|Permanent Recruitment Service|107308000|10353000|2018-05-31
+B|2018|Outplacement Service|909134000|67400000|2018-05-31
+B|2018|Payroll Outsourcing|953763000|67072000|2018-05-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|187277000|2588000|2018-05-31
+B|2019|Temporary Staffing|2880616000|264334000|2019-05-31
+B|2019|Temporary Staffing/Kantou|509969000|-11324000|2019-05-31
+B|2019|Permanent Recruitment Service|149464000|28447000|2019-05-31
+B|2019|Outplacement Service|948152000|71910000|2019-05-31
+B|2019|Payroll Outsourcing|1062596000|94987000|2019-05-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|199065000|22294000|2019-05-31
+B|2020|Temporary Staffing|2549341000|244751000|2020-05-31
+B|2020|Temporary Staffing/Kantou|457114000|1914000|2020-05-31
+B|2020|Permanent Recruitment Service|123353000|23006000|2020-05-31
+B|2020|Outplacement Service|1040564000|74005000|2020-05-31
+B|2020|Payroll Outsourcing|1293160000|135350000|2020-05-31
+B|2020|Japanese School Language Management|96373000|8622000|2020-05-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|103123000|8240000|2020-05-31
+B|2021|Temporary Staffing|2615859000|236026000|2021-05-31
+B|2021|Temporary Staffing/Kantou|400293000|3957000|2021-05-31
+B|2021|Permanent Recruitment Service|106487000|16976000|2021-05-31
+B|2021|Outplacement Service|1223630000|77097000|2021-05-31
+B|2021|Payroll Outsourcing|1565309000|151903000|2021-05-31
+B|2021|Japanese School Language Management|59326000|-6183000|2021-05-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|155777000|22748000|2021-05-31
+B|2022|Temporary Staffing|3573930000|466199000|2022-05-31
+B|2022|Temporary Staffing/Kantou|501703000|747000|2022-05-31
+B|2022|Permanent Recruitment Service|144954000|23776000|2022-05-31
+B|2022|Outplacement Service|1259306000|18534000|2022-05-31
+B|2022|Payroll Outsourcing|1741545000|185144000|2022-05-31
+B|2022|Japanese School Language Management|41748000|-42377000|2022-05-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|134555000|5268000|2022-05-31
+B|2023|Temporary Staffing|3442650000|479488000|2023-05-31
+B|2023|Temporary Staffing/Kantou|502513000|4370000|2023-05-31
+B|2023|Permanent Recruitment Service|232133000|35650000|2023-05-31
+B|2023|Outplacement Service|1267916000|48920000|2023-05-31
+B|2023|BPO business|2018746000|198793000|2023-05-31
+B|2023|Japanese School Language Management|203429000|24252000|2023-05-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|297433000|18268000|2023-05-31
+B|2024|Temporary Staffing|2634692000|150603000|2024-05-31
+B|2024|Temporary Staffing/Kantou|577633000|6089000|2024-05-31
+B|2024|Permanent Recruitment Service|253483000|43613000|2024-05-31
+B|2024|Outplacement Service|1179121000|182503000|2024-05-31
+B|2024|BPO business|2039689000|194441000|2024-05-31
+B|2024|Japanese School Language Management|257754000|57983000|2024-05-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|184874000|-30192000|2024-05-31
+B|2025|Permanent Recruitment Service and Temporary Staffing|3532052000|252804000|2025-05-31
+B|2025|Employment Support and Consignment Business|1197323000|147398000|2025-05-31
+B|2025|Education Training|396681000|37545000|2025-05-31

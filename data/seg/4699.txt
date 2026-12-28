@@ -1,0 +1,16 @@
+#|4699|ウチダエスコ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-07-20 · 5 FYs
+B|2017|ICT service, Reportable segments [member]|8223833000|735093000|2017-07-20
+B|2017|Office system, Reportable segments[member]|3377660000|32632000|2017-07-20
+B|2017|Solution service, Reportable segments [member]|1435270000|-72976000|2017-07-20
+B|2018|ICT service, Reportable segments [member]|8176715000|615387000|2018-07-20
+B|2018|Office system, Reportable segments[member]|3262831000|68369000|2018-07-20
+B|2018|Solution service, Reportable segments [member]|1077997000|-151386000|2018-07-20
+B|2019|ICT service, Reportable segments [member]|9406211000|802426000|2019-07-20
+B|2019|Office system, Reportable segments[member]|3495071000|81892000|2019-07-20
+B|2019|Solution service, Reportable segments [member]|792970000|-64842000|2019-07-20
+B|2020|ICT service|11915577000|1532252000|2020-07-20
+B|2020|Office system|4233187000|138722000|2020-07-20
+B|2020|Solution service|1100182000|40767000|2020-07-20
+B|2021|ICT service|16508130000|2885736000|2021-07-20
+B|2021|Office system|3656577000|93563000|2021-07-20
+B|2021|Solution service|940765000|-123865000|2021-07-20

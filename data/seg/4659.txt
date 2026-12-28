@@ -1,0 +1,28 @@
+#|4659|株式会社エイジス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Domestic inventory service, Reportable segments[member]|17906985000|2428612000|2017-03-31
+B|2017|Retail support service, Reportable segments[member]|5804469000|405736000|2017-03-31
+B|2017|Overseas inventories service, Reportable segments[member]|2118480000|203778000|2017-03-31
+B|2018|Domestic inventory service, Reportable segments[member]|17532387000|2454606000|2018-03-31
+B|2018|Retail support service, Reportable segments[member]|7009222000|567267000|2018-03-31
+B|2018|Overseas inventories service, Reportable segments[member]|2328391000|211952000|2018-03-31
+B|2019|Domestic inventory service, Reportable segments[member]|17347558000|3057002000|2019-03-31
+B|2019|Retail support service, Reportable segments[member]|7616979000|488128000|2019-03-31
+B|2019|Overseas inventories service, Reportable segments[member]|2705394000|202025000|2019-03-31
+B|2020|Domestic inventory service, Reportable segments[member]|17228950000|3594676000|2020-03-31
+B|2020|Retail support service, Reportable segments[member]|8598859000|530104000|2020-03-31
+B|2020|Overseas inventories service, Reportable segments[member]|2574495000|133403000|2020-03-31
+B|2021|Domestic inventory service, Reportable segments[member]|16709758000|3719512000|2021-03-31
+B|2021|Retail support service, Reportable segments[member]|9487196000|1089403000|2021-03-31
+B|2021|Overseas inventories service, Reportable segments[member]|1769183000|-109490000|2021-03-31
+B|2022|Domestic inventory service, Reportable segments[member]|16317354000|3107813000|2022-03-31
+B|2022|Retail support service, Reportable segments[member]|7778300000|984885000|2022-03-31
+B|2022|Overseas inventories service, Reportable segments[member]|2082270000|-175367000|2022-03-31
+B|2023|Domestic inventory service|15762082000|2330719000|2023-03-31
+B|2023|Retail support service, Reportable segments[member]|7878976000|521498000|2023-03-31
+B|2023|Overseas inventories service|2421492000|-123469000|2023-03-31
+B|2024|Domestic inventory service|15723813000|2180813000|2024-03-31
+B|2024|Retail support service, Reportable segments[member]|11271994000|220038000|2024-03-31
+B|2024|Overseas inventories service, Reportable segments[member]|2999433000|107229000|2024-03-31
+B|2025|Retail Support Business, Reportable segment [member]|25267798000|2765286000|2025-03-31
+B|2025|Marketing Business|5368857000|104912000|2025-03-31
+B|2025|International Business|3323932000|152611000|2025-03-31

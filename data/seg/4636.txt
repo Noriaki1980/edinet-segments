@@ -1,0 +1,11 @@
+#|4636|株式会社Ｔ＆Ｋ　ＴＯＫＡ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Publishing ink, Reportable segments [member]|48019000000|2409000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10000000|10000000|2017-03-31
+B|2018|Publishing ink, Reportable segments [member]|47933000000|1894000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8000000|8000000|2018-03-31
+B|2019|Publishing ink, Reportable segments [member]|49631000000|352000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7000000|8000000|2019-03-31
+B|2020|Publishing ink, Reportable segments [member]|48210000000|531000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6000000|6000000|2020-03-31
+B|2021|Publishing ink, Reportable segments [member]|42200000000|190000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4000000|3000000|2021-03-31

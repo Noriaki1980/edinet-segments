@@ -1,0 +1,10 @@
+#|4695|株式会社マイスターエンジニアリング|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Mechatronics related, Reportable segments[member]|6247926000|427120000|2017-03-31
+B|2017|Facility related, Reportable segments[member]|8761157000|385246000|2017-03-31
+B|2017|Content service, Reportable segments[member]|3097685000|191373000|2017-03-31
+B|2018|Mechatronics related, Reportable segments[member]|6281893000|519360000|2018-03-31
+B|2018|Facility related, Reportable segments[member]|9130616000|420476000|2018-03-31
+B|2018|Content service, Reportable segments[member]|3271952000|185657000|2018-03-31
+B|2019|Mechatronics related, Reportable segments[member]|6738491000|583339000|2019-03-31
+B|2019|Facility related, Reportable segments[member]|9427172000|385343000|2019-03-31
+B|2019|Content service, Reportable segments[member]|3362634000|184978000|2019-03-31

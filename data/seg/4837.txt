@@ -1,0 +1,35 @@
+#|4837|シダックス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2023-03-31 · 7 FYs
+B|2017|Contracted Food Services|28378000000|1661000000|2017-03-31
+B|2017|Medical Food Services|33250000000|1535000000|2017-03-31
+B|2017|Restaurant and Karaoke Businesses|19584000000|-583000000|2017-03-31
+B|2017|Deli and Convenience Services|14433000000|290000000|2017-03-31
+B|2017|Slogix Businesses|3764000000|2746000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7401000000|-215000000|2017-03-31
+B|2018|Contracted Food Services|27534000000|1252000000|2018-03-31
+B|2018|Medical Food Services|32051000000|1282000000|2018-03-31
+B|2018|Restaurant and Karaoke Businesses|17032000000|-1038000000|2018-03-31
+B|2018|Deli and Convenience Services|14129000000|287000000|2018-03-31
+B|2018|Slogix Businesses|3289000000|2660000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6217000000|-221000000|2018-03-31
+B|2019|Contracted Food Services|26689000000|993000000|2019-03-31
+B|2019|Medical Food Services|32155000000|974000000|2019-03-31
+B|2019|Deli and Convenience Services|13238000000|147000000|2019-03-31
+B|2019|Slogix Businesses|4929000000|2331000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5443000000|-592000000|2019-03-31
+B|2020|Contracted Food Services|26177000000|915000000|2020-03-31
+B|2020|Medical Food Services|30866000000|928000000|2020-03-31
+B|2020|Deli and Convenience Services|13487000000|0|2020-03-31
+B|2020|Slogix Businesses|5016000000|2153000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4396000000|-644000000|2020-03-31
+B|2021|Food Services|51660000000|2247000000|2021-03-31
+B|2021|Vehicle Operation Services|21083000000|1556000000|2021-03-31
+B|2021|Social Services|32996000000|1421000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4407000000|-697000000|2021-03-31
+B|2022|Food Services|52425000000|2643000000|2022-03-31
+B|2022|Vehicle Operation Services|21667000000|1776000000|2022-03-31
+B|2022|Social Services|37286000000|1509000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4145000000|-440000000|2022-03-31
+B|2023|Food Services|51969000000|2276000000|2023-03-31
+B|2023|Vehicle Operation Services|23296000000|2105000000|2023-03-31
+B|2023|Social Services|43184000000|2364000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2769000000|283000000|2023-03-31

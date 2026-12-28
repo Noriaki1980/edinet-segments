@@ -1,0 +1,10 @@
+#|4640|アンドール株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Products, Reportable segments[member]|546881000|56428000|2017-03-31
+B|2017|Engineering, Reportable segments [member]|1977297000|107954000|2017-03-31
+B|2017|Real estate, Reportable segments[member]|22630000|11048000|2017-03-31
+B|2018|Products, Reportable segments[member]|583030000|86459000|2018-03-31
+B|2018|Engineering, Reportable segments [member]|1952973000|172947000|2018-03-31
+B|2018|Real estate, Reportable segments[member]|20399000|7596000|2018-03-31
+B|2019|Engineering, Reportable segments [member]|2120008000|218801000|2019-03-31
+B|2019|Products, Reportable segments[member]|639713000|94445000|2019-03-31
+B|2019|Real estate, Reportable segments[member]|23485000|11843000|2019-03-31

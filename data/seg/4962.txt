@@ -1,0 +1,11 @@
+#|4962|互応化学工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Products manufactured by reaction process|6274535000|1304609000|2017-03-31
+B|2017|Products manufactured by mixing process|1151752000|18987000|2017-03-31
+B|2018|Products manufactured by reaction process|6415944000|1271476000|2018-03-31
+B|2018|Products manufactured by mixing process|1187643000|-4740000|2018-03-31
+B|2019|Products manufactured by reaction process|6109904000|930955000|2019-03-31
+B|2019|Products manufactured by mixing process|1040122000|-46874000|2019-03-31
+B|2020|Products manufactured by reaction process|6135268000|1142219000|2020-03-31
+B|2020|Products manufactured by mixing process|976794000|-128436000|2020-03-31
+B|2021|Products manufactured by reaction process|5463178000|1047459000|2021-03-31
+B|2021|Products manufactured by mixing process|897301000|-20092000|2021-03-31
