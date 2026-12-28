@@ -1,0 +1,23 @@
+#|9364|株式会社上組|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Domestic Distribution Business|215115000000|21172000000|2018-03-31
+B|2018|International Distribution Business|29213000000|1496000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17091000000|306000000|2018-03-31
+B|2019|Domestic Distribution Business|218515000000|20800000000|2019-03-31
+B|2019|International Distribution Business|31089000000|1229000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25288000000|1296000000|2019-03-31
+B|2020|Domestic Distribution Business|222166000000|21843000000|2020-03-31
+B|2020|International Distribution Business|32248000000|1356000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24400000000|1476000000|2020-03-31
+B|2021|Domestic Distribution Business|211167000000|20574000000|2021-03-31
+B|2021|International Distribution Business|32673000000|1627000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24449000000|2242000000|2021-03-31
+B|2022|Distribution Business|232171000000|24841000000|2022-03-31
+B|2022|Other Businesses|29510000000|3681000000|2022-03-31
+B|2023|Distribution Business|243161000000|28174000000|2023-03-31
+B|2023|Other Businesses|30978000000|3388000000|2023-03-31
+B|2024|Distribution Business|231313000000|26443000000|2024-03-31
+B|2024|Other Businesses|35472000000|4129000000|2024-03-31
+B|2025|Distribution Business|242944000000|28688000000|2025-03-31
+B|2025|Other Businesses|36238000000|4383000000|2025-03-31
+B|2026|Distribution Business|260849000000|31536000000|2026-03-31
+B|2026|Other Businesses|33908000000|4978000000|2026-03-31

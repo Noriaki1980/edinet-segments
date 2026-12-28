@@ -1,0 +1,37 @@
+#|9305|株式会社ヤマタネ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Logistics related, Reportable segments[member]|20898000000|3035000000|2018-03-31
+B|2018|Grocery related, Reportable segments[member]|26983000000|620000000|2018-03-31
+B|2018|Information related, Reportable segments[member]|2276000000|245000000|2018-03-31
+B|2018|Real estate related, Reportable segments[member]|3449000000|1513000000|2018-03-31
+B|2019|Logistics related, Reportable segments[member]|21106000000|2870000000|2019-03-31
+B|2019|Grocery related, Reportable segments[member]|25771000000|586000000|2019-03-31
+B|2019|Information related, Reportable segments[member]|2109000000|157000000|2019-03-31
+B|2019|Real estate related, Reportable segments[member]|4454000000|2573000000|2019-03-31
+B|2020|Logistics related, Reportable segments[member]|21941000000|2219000000|2020-03-31
+B|2020|Grocery related, Reportable segments[member]|28025000000|657000000|2020-03-31
+B|2020|Information related, Reportable segments[member]|1789000000|109000000|2020-03-31
+B|2020|Real estate related, Reportable segments[member]|3003000000|1157000000|2020-03-31
+B|2021|Logistics related, Reportable segments[member]|22306000000|2444000000|2021-03-31
+B|2021|Grocery related, Reportable segments[member]|21484000000|303000000|2021-03-31
+B|2021|Information related, Reportable segments[member]|1629000000|57000000|2021-03-31
+B|2021|Real estate related, Reportable segments[member]|3270000000|1383000000|2021-03-31
+B|2022|Logistics related|21909000000|2360000000|2022-03-31
+B|2022|Grocery related|19558000000|-143000000|2022-03-31
+B|2022|Information related|1626000000|93000000|2022-03-31
+B|2022|Real estate related|3670000000|1645000000|2022-03-31
+B|2023|Logistics related|24348000000|2494000000|2023-03-31
+B|2023|Grocery related|20966000000|74000000|2023-03-31
+B|2023|Information related|1693000000|102000000|2023-03-31
+B|2023|Real estate related|4081000000|2037000000|2023-03-31
+B|2024|Logistics related|24401000000|2302000000|2024-03-31
+B|2024|Grocery related, Reportable segments[member]|34143000000|783000000|2024-03-31
+B|2024|Information related|1735000000|109000000|2024-03-31
+B|2024|Real estate related, Reportable segments[member]|4232000000|2058000000|2024-03-31
+B|2025|Logistics related|24927000000|1625000000|2025-03-31
+B|2025|Grocery related, Reportable segments[member]|49586000000|2351000000|2025-03-31
+B|2025|Information related|1752000000|46000000|2025-03-31
+B|2025|Real estate related|4655000000|1908000000|2025-03-31
+B|2026|Logistics related|26079000000|2369000000|2026-03-31
+B|2026|Grocery related|56282000000|4027000000|2026-03-31
+B|2026|Information related|1706000000|68000000|2026-03-31
+B|2026|Real estate related, Reportable segments[member]|4604000000|2043000000|2026-03-31

@@ -1,0 +1,18 @@
+#|9341|株式会社GENOVA|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Medical platform business|2896096000|1449944000|2022-03-31
+B|2022|Smart clinic business|1253058000|298092000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|652902000|230938000|2022-03-31
+B|2023|Medical platform business|4082759000|2266550000|2023-03-31
+B|2023|Smart clinic business|1898790000|415582000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|531915000|160491000|2023-03-31
+B|2024|Medical platform business|5422111000|2975325000|2024-03-31
+B|2024|Smart clinic business|2676552000|680304000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|584824000|173473000|2024-03-31
+B|2025|Medical platform business|6266677000|3143107000|2025-03-31
+B|2025|Smart clinic business|3174567000|578740000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|564856000|113320000|2025-03-31
+B|2026|Medical platform business, Reportable segment [member]|5034669000|1784678000|2026-03-31
+B|2026|Smart clinic business|3347582000|553376000|2026-03-31
+B|2026|Dental distribution business, Reportable segment [member]|2391401000|-140514000|2026-03-31
+B|2026|Dx distribution business|311686000|85144000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|480630000|99088000|2026-03-31

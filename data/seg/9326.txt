@@ -1,0 +1,16 @@
+#|9326|関通ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 5 FYs
+B|2023|Logistic Service Business|9837558000|189128000|2023-02-28
+B|2023|IT Automation Business|546477000|197665000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|109685000|5354000|2023-02-28
+B|2024|Logistic Service Business|11197640000|100796000|2024-02-28
+B|2024|IT Automation Business|634373000|314646000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|106194000|-5058000|2024-02-28
+B|2024|Logistic Service Business|11197640000|100796000|2024-02-29
+B|2024|IT Automation Business|634373000|314646000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|106194000|-5058000|2024-02-29
+B|2025|Logistic Service Business|14524022000|-328503000|2025-02-28
+B|2025|IT Automation Business|638677000|333852000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|107376000|-52755000|2025-02-28
+B|2026|Logistic Service Business|17310344000|333834000|2026-02-28
+B|2026|IT Automation Business|884612000|36980000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|150993000|-50889000|2026-02-28

@@ -1,0 +1,37 @@
+#|9353|櫻島埠頭株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Dry bulk cargo, Reportable segment [member]|2323891000|-4782000|2018-03-31
+B|2018|Liquid bulk cargo, Reportable segment [member]|993386000|272475000|2018-03-31
+B|2018|Wearhouse, Reportable segment [member]|945547000|60190000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21377000|8487000|2018-03-31
+B|2019|Dry bulk cargo, Reportable segment [member]|2539427000|56675000|2019-03-31
+B|2019|Liquid bulk cargo, Reportable segment [member]|918544000|202760000|2019-03-31
+B|2019|Wearhouse, Reportable segment [member]|948288000|60814000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19837000|6988000|2019-03-31
+B|2020|Dry bulk cargo, Reportable segment [member]|2636613000|114074000|2020-03-31
+B|2020|Liquid bulk cargo, Reportable segment [member]|989785000|324055000|2020-03-31
+B|2020|Wearhouse, Reportable segment [member]|980484000|82615000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20353000|7886000|2020-03-31
+B|2021|Dry bulk cargo, Reportable segment [member]|2416262000|13031000|2021-03-31
+B|2021|Liquid bulk cargo, Reportable segment [member]|1042428000|309603000|2021-03-31
+B|2021|Wearhouse, Reportable segment [member]|1027904000|80237000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20561000|7785000|2021-03-31
+B|2022|Dry bulk cargo|2617306000|66113000|2022-03-31
+B|2022|Liquid bulk cargo|1107782000|336870000|2022-03-31
+B|2022|Wearhouse|452982000|19070000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20377000|7660000|2022-03-31
+B|2023|Dry bulk cargo|2178729000|16280000|2023-03-31
+B|2023|Liquid bulk cargo|1195605000|389682000|2023-03-31
+B|2023|Wearhouse|470038000|64773000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21150000|8385000|2023-03-31
+B|2024|Dry bulk cargo|2205994000|-42925000|2024-03-31
+B|2024|Liquid bulk cargo|1355857000|456797000|2024-03-31
+B|2024|Wearhouse|530396000|199621000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20118000|7364000|2024-03-31
+B|2025|Dry bulk cargo|2304414000|-55291000|2025-03-31
+B|2025|Liquid bulk cargo|1481121000|475998000|2025-03-31
+B|2025|Wearhouse|532304000|214153000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20365000|6753000|2025-03-31
+B|2026|Dry bulk cargo|2312376000|39416000|2026-03-31
+B|2026|Liquid bulk cargo|1386329000|434509000|2026-03-31
+B|2026|Wearhouse, Reportable segment [member]|541584000|223433000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20402000|5957000|2026-03-31

@@ -1,0 +1,21 @@
+#|9247|TREホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Waste disposal and recycling|25008000000|5113000000|2022-03-31
+B|2022|Resourse Recycling|24055000000|2787000000|2022-03-31
+B|2022|Renewable energy|12416000000|-305000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6754000000|441000000|2022-03-31
+B|2023|Waste disposal and recycling|25473000000|4210000000|2023-03-31
+B|2023|Resourse Recycling|44850000000|3139000000|2023-03-31
+B|2023|Renewable energy|13678000000|688000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6709000000|325000000|2023-03-31
+B|2024|Waste disposal and recycling|26732000000|4068000000|2024-03-31
+B|2024|Resourse Recycling|43419000000|2761000000|2024-03-31
+B|2024|Renewable energy|14340000000|1201000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8367000000|587000000|2024-03-31
+B|2025|Waste disposal and recycling|51933000000|19713000000|2025-03-31
+B|2025|Resourse Recycling|42353000000|3485000000|2025-03-31
+B|2025|Renewable energy|13631000000|114000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10761000000|819000000|2025-03-31
+B|2026|Waste disposal and recycling|52843000000|18691000000|2026-03-31
+B|2026|Resourse Recycling|43166000000|3395000000|2026-03-31
+B|2026|Renewable energy|14656000000|790000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8497000000|1367000000|2026-03-31

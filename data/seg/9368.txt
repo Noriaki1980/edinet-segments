@@ -1,0 +1,39 @@
+#|9368|キムラユニティー株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Logistics Service|32186484000|2127783000|2018-03-31
+B|2018|IT Solution Service|1400475000|152778000|2018-03-31
+B|2018|Temporary Staffing Service|176027000|-801000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|47678000|14938000|2018-03-31
+B|2019|Logistics Service|36021675000|2899262000|2019-03-31
+B|2019|IT Solution Service|1599323000|168504000|2019-03-31
+B|2019|Temporary Staffing Service|170990000|7581000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44819000|11695000|2019-03-31
+B|2020|Logistics Service|37639949000|3095017000|2020-03-31
+B|2020|IT Solution Service|1583990000|135273000|2020-03-31
+B|2020|Temporary Staffing Service|193053000|22412000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|46559000|13625000|2020-03-31
+B|2021|Logistics Service|35884000000|3045000000|2021-03-31
+B|2021|IT Solution Service|1409000000|103000000|2021-03-31
+B|2021|Temporary Staffing Service|208000000|14000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45000000|11000000|2021-03-31
+B|2022|Logistics Service|40952000000|3802000000|2022-03-31
+B|2022|IT Solution Service|1495000000|88000000|2022-03-31
+B|2022|Temporary Staffing Service|560000000|5000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44000000|11000000|2022-03-31
+B|2023|Logistics Service|42247000000|3848000000|2023-03-31
+B|2023|IT Solution Service|1792000000|246000000|2023-03-31
+B|2023|Temporary Staffing Service|866000000|7000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|46000000|13000000|2023-03-31
+B|2024|Logistics Service|43555000000|4687000000|2024-03-31
+B|2024|IT Solution Service|2169000000|226000000|2024-03-31
+B|2024|Temporary Staffing Service|1049000000|29000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|46000000|13000000|2024-03-31
+B|2025|Logistics Service|43138000000|4932000000|2025-03-31
+B|2025|Mobility Service|14460000000|1019000000|2025-03-31
+B|2025|IT Solution Service|2358000000|361000000|2025-03-31
+B|2025|Temporary Staffing Service|1128000000|18000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44000000|11000000|2025-03-31
+B|2026|Logistics Service|45864000000|4991000000|2026-03-31
+B|2026|Mobility Service|14842000000|1213000000|2026-03-31
+B|2026|IT Solution Service|2676000000|366000000|2026-03-31
+B|2026|Temporary Staffing Service|1118000000|99000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44000000|24000000|2026-03-31

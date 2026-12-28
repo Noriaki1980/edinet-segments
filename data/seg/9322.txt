@@ -1,0 +1,28 @@
+#|9322|川西倉庫株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Domestic logistics|18963517000|1225271000|2018-03-31
+B|2018|International logistics|3007013000|7934000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|373080000|228599000|2018-03-31
+B|2019|Domestic logistics|20130962000|1386541000|2019-03-31
+B|2019|International logistics|2936840000|-59134000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|368908000|223933000|2019-03-31
+B|2020|Domestic logistics|20664310000|1297234000|2020-03-31
+B|2020|International logistics|2810648000|-1976000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|447129000|212928000|2020-03-31
+B|2021|Domestic logistics|19294263000|1187770000|2021-03-31
+B|2021|International logistics|2774579000|7177000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|370776000|220738000|2021-03-31
+B|2022|Domestic logistics|18481070000|1304685000|2022-03-31
+B|2022|International logistics|4779059000|300035000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|358688000|225810000|2022-03-31
+B|2023|Domestic logistics|19913186000|1097511000|2023-03-31
+B|2023|International logistics|6814807000|680308000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|379087000|243371000|2023-03-31
+B|2024|Domestic logistics|20386301000|1655582000|2024-03-31
+B|2024|International logistics|4248960000|342126000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|358273000|243586000|2024-03-31
+B|2025|Domestic logistics|20708636000|1740510000|2025-03-31
+B|2025|International logistics|4475340000|178431000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|358763000|243428000|2025-03-31
+B|2026|Domestic logistics|21484139000|1824579000|2026-03-31
+B|2026|International logistics, Reportable segment [member]|4532821000|163333000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|383981000|249802000|2026-03-31

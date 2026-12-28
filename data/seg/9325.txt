@@ -1,0 +1,21 @@
+#|9325|ファイズホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 7 FYs
+B|2020|EC Solution service|10620376000|597124000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18014000|4742000|2020-03-31
+B|2021|EC Solution service|12902049000|649871000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49211000|31452000|2021-03-31
+B|2022|EC Solution service|16502638000|466513000|2022-03-31
+B|2022|International Logistics Service|1132875000|23265000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|410277000|46574000|2022-03-31
+B|2023|EC Solution service|21275938000|1059026000|2023-03-31
+B|2023|International Logistics Service|1175977000|20779000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1212847000|39354000|2023-03-31
+B|2024|EC Solution service|25264701000|1171956000|2024-03-31
+B|2024|International Logistics Service|752130000|2786000|2024-03-31
+B|2024|Information System Service|1513532000|69746000|2024-03-31
+B|2025|EC Solution service|29119148000|1352112000|2025-03-31
+B|2025|International Logistics Service|705814000|-7912000|2025-03-31
+B|2025|Information System Service|1790025000|96716000|2025-03-31
+B|2026|Operation service|26927108000|940754000|2026-03-31
+B|2026|Transport service|10533162000|465242000|2026-03-31
+B|2026|International Logistics Service|800056000|2925000|2026-03-31
+B|2026|Information System Service|2062532000|132723000|2026-03-31

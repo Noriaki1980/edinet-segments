@@ -1,0 +1,28 @@
+#|9385|株式会社ショーエイコーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Package, Reportable segments[member]|8925708000|791425000|2018-03-31
+B|2018|Media network, Reportable segments[member]|3507366000|155073000|2018-03-31
+B|2018|Everyday accessories, Reportable segments[member]|3725751000|200728000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8000000|6933000|2018-03-31
+B|2019|Package, Reportable segments[member]|9230070000|773001000|2019-03-31
+B|2019|Media network, Reportable segments[member]|4205172000|156283000|2019-03-31
+B|2019|Everyday accessories, Reportable segments[member]|4348186000|204524000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24000000|17055000|2019-03-31
+B|2020|Package, Reportable segments[member]|6947571000|543700000|2020-03-31
+B|2020|Media network, Reportable segments[member]|4339324000|206819000|2020-03-31
+B|2020|Everyday accessories, Reportable segments[member]|7804947000|371448000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24000000|17112000|2020-03-31
+B|2021|Sales promotion support, Reportable segment [member]|10650956000|960623000|2021-03-31
+B|2021|Merchandise sales, Reportable segment [member]|9832500000|801050000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24000000|17159000|2021-03-31
+B|2022|Sales promotion support|9398449000|397848000|2022-03-31
+B|2022|Merchandise sales|9846185000|254065000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24000000|17223000|2022-03-31
+B|2023|Sales promotion support|10498357000|357984000|2023-03-31
+B|2023|Merchandise sales|10235277000|-207906000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12000000|3866000|2023-03-31
+B|2024|Sales promotion support|9521378000|383840000|2024-03-31
+B|2024|Merchandise sales|9924639000|393054000|2024-03-31
+B|2025|Sales promotion support|9482873000|354207000|2025-03-31
+B|2025|Merchandise sales|9548131000|393309000|2025-03-31
+B|2026|Sales promotion support|10105511000|874591000|2026-03-31
+B|2026|Merchandise sales|8941490000|456587000|2026-03-31

@@ -1,0 +1,7 @@
+#|9256|株式会社サクシード|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 1 FYs
+B|2026|Tutoring Business In School|1458719000|316960000|2026-03-31
+B|2026|Education and human resource|1406257000|213601000|2026-03-31
+B|2026|Welfare and human resource|556261000|94255000|2026-03-31
+B|2026|Tutoring Business At Home segment|478483000|14997000|2026-03-31
+B|2026|Unico business|300859000|8088000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|88533000|-36882000|2026-03-31

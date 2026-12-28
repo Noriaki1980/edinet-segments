@@ -1,0 +1,10 @@
+#|9235|売れるネット広告社グループ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-07-31 · 3 FYs
+B|2024|Digital marketing support business for D2C (online shopping)|674553000|-311180000|2024-07-31
+B|2024|D2C (online shopping) business|82161000|2764000|2024-07-31
+B|2025|Digital marketing support business for D2C (online shopping)|661959000|-103186000|2025-07-31
+B|2025|D2C (online shopping) business|217471000|-40460000|2025-07-31
+B|2025|GlobalInformationAndCommunicationsBusinessReportableSegmentMember|688118000|76320000|2025-07-31
+B|2026|Digital marketing support business for D2C (online shopping)|704514000|-64039000|2026-07-31
+B|2026|D2C (online shopping) business, Reportable segment [member]|106458000|-99674000|2026-07-31
+B|2026|GlobalInformationAndCommunicationsBusinessReportableSegmentMember|653005000|8873000|2026-07-31
+B|2026|Digital Asset / Web3 Business|197085000|-10585000|2026-07-31

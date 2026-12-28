@@ -1,0 +1,19 @@
+#|9312|ケイヒン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Domestic distribution, Reportable segments[member]|27504000000|2062000000|2018-03-31
+B|2018|Overseas distribution, Reportable segments[member]|17961000000|822000000|2018-03-31
+B|2019|Domestic distribution, Reportable segments[member]|29723000000|2150000000|2019-03-31
+B|2019|Overseas distribution, Reportable segments[member]|19828000000|970000000|2019-03-31
+B|2020|Domestic distribution, Reportable segments[member]|29159000000|2777000000|2020-03-31
+B|2020|Overseas distribution, Reportable segments[member]|18543000000|649000000|2020-03-31
+B|2021|Domestic distribution, Reportable segments[member]|30963000000|3315000000|2021-03-31
+B|2021|Overseas distribution, Reportable segments[member]|17196000000|629000000|2021-03-31
+B|2022|Domestic distribution, Reportable segments[member]|26926000000|2728000000|2022-03-31
+B|2022|Overseas distribution|27182000000|1970000000|2022-03-31
+B|2023|Domestic distribution|25550000000|2673000000|2023-03-31
+B|2023|Overseas distribution|34271000000|2735000000|2023-03-31
+B|2024|Domestic distribution|26380000000|2949000000|2024-03-31
+B|2024|Overseas distribution|20139000000|1291000000|2024-03-31
+B|2025|Domestic distribution, Reportable segments[member]|27641000000|2975000000|2025-03-31
+B|2025|Overseas distribution|22810000000|1638000000|2025-03-31
+B|2026|Domestic distribution|28052000000|3488000000|2026-03-31
+B|2026|Overseas distribution|22257000000|1600000000|2026-03-31

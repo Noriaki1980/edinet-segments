@@ -1,0 +1,20 @@
+#|9278|ブックオフグループホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-05-31 · 5 FYs
+B|2019|reuse store business|72444000000|3666000000|2019-03-31
+B|2019|bookoff online business|7506000000|-289000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|845000000|-52000000|2019-03-31
+B|2023|Domestic bookoff business|91549000000|3774000000|2023-05-31
+B|2023|Premium service business|5449000000|325000000|2023-05-31
+B|2023|Overseas business|4045000000|631000000|2023-05-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|798000000|-123000000|2023-05-31
+B|2024|Premium service business|6750000000|420000000|2024-05-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1201000000|-175000000|2024-05-31
+B|2024|Domestic bookoff business|99036000000|4503000000|2024-05-31
+B|2024|Overseas business|4668000000|724000000|2024-05-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1542000000|-259000000|2025-05-31
+B|2025|Domestic bookoff business|104309000000|5347000000|2025-05-31
+B|2025|Premium service business|7177000000|44000000|2025-05-31
+B|2025|Overseas business|6176000000|694000000|2025-05-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1776000000|-325000000|2026-05-31
+B|2026|Domestic bookoff business|112665000000|6369000000|2026-05-31
+B|2026|Premium service business|8527000000|160000000|2026-05-31
+B|2026|Overseas business|7153000000|691000000|2026-05-31

@@ -1,0 +1,19 @@
+#|9362|兵機海運株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2023-03-31 · 7 FYs
+B|2017|Marine transportation service|7266000000|176000000|2017-03-31
+B|2017|Port carry service and Warehouse service|5203000000|17000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|0|2017-03-31
+B|2018|Marine transportation service|7739000000|243000000|2018-03-31
+B|2018|Port carry service and Warehouse service|5647000000|96000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|0|2018-03-31
+B|2019|Marine transportation service|8444000000|380000000|2019-03-31
+B|2019|Port carry service and Warehouse service|5933000000|65000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|0|2019-03-31
+B|2020|Marine transportation service|8130000000|209000000|2020-03-31
+B|2020|Port carry service and Warehouse service|5851000000|61000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|0|2020-03-31
+B|2021|Marine transportation service|6807000000|130000000|2021-03-31
+B|2021|Port carry service and Warehouse service|6193000000|55000000|2021-03-31
+B|2022|Marine transportation service|8598000000|381000000|2022-03-31
+B|2022|Port carry service and Warehouse service|7488000000|106000000|2022-03-31
+B|2023|Marine transportation service|9859000000|411000000|2023-03-31
+B|2023|Port carry service and Warehouse service|8528000000|136000000|2023-03-31

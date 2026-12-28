@@ -1,0 +1,14 @@
+#|9254|株式会社ラバブルマーケティンググループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-10-31 · 6 FYs
+B|2021|SNS Marketing Business|902686000|258004000|2021-03-31
+B|2021|Marketing Automation Business|51069000|-11026000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9880000|-18752000|2021-03-31
+B|2022|SNS Marketing Business|1313274000|515124000|2022-03-31
+B|2022|Marketing Automation Business|74845000|-6086000|2022-03-31
+B|2022|SNS Marketing Business|1563923000|467530000|2022-10-31
+B|2022|DX Support Business|89778000|-6997000|2022-10-31
+B|2023|SNS Marketing Business|1563923000|467530000|2023-03-31
+B|2023|DX Support Business|89778000|-6997000|2023-03-31
+B|2023|SNS Marketing Business|978315000|246951000|2023-10-31
+B|2023|DX Support Business|47065000|-6211000|2023-10-31
+B|2024|SNS Marketing Business|2058336000|606281000|2024-10-31
+B|2024|DX Support Business|103531000|-7609000|2024-10-31

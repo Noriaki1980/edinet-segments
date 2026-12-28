@@ -1,0 +1,11 @@
+#|9336|大栄環境株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Waste-related Business|63154000000|12975000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1838000000|106000000|2022-03-31
+B|2023|Waste-related Business|65472000000|16715000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2185000000|134000000|2023-03-31
+B|2024|Waste-related Business|71032000000|20109000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2002000000|-238000000|2024-03-31
+B|2025|Waste-related Business|77487000000|21893000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2691000000|-225000000|2025-03-31
+B|2026|Waste-related Business|85248000000|22477000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2606000000|-208000000|2026-03-31

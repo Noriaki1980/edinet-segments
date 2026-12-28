@@ -1,0 +1,43 @@
+#|9365|トレーディア株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Exportation, Reportable segments [member]|3203873000|77454000|2018-03-31
+B|2018|Importationi, Reportable segments [member]|5624586000|-32074000|2018-03-31
+B|2018|International, Reportable segments [member]|4964303000|2657000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|204991000|73488000|2018-03-31
+B|2019|Exportation, Reportable segments [member]|3247798000|75196000|2019-03-31
+B|2019|Importationi, Reportable segments [member]|5638416000|-89083000|2019-03-31
+B|2019|International, Reportable segments [member]|5882020000|54907000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|205981000|63806000|2019-03-31
+B|2020|Exportation, Reportable segments [member]|2890944000|-71261000|2020-03-31
+B|2020|Importationi, Reportable segments [member]|5443732000|-19064000|2020-03-31
+B|2020|International, Reportable segments [member]|5940241000|29546000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|209648000|71926000|2020-03-31
+B|2021|Exportation|2613828000|-85386000|2021-03-31
+B|2021|Importationi|5436981000|9964000|2021-03-31
+B|2021|International|6691425000|77366000|2021-03-31
+B|2021|Warehouse|59520000|50526000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|135785000|8929000|2021-03-31
+B|2022|Exportation|2749467000|25503000|2022-03-31
+B|2022|Importationi|5011203000|-75671000|2022-03-31
+B|2022|International|10444570000|285975000|2022-03-31
+B|2022|Warehouse|59220000|52204000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|125675000|10377000|2022-03-31
+B|2023|Exportation|2643468000|-74377000|2023-03-31
+B|2023|Importationi|5159531000|-85121000|2023-03-31
+B|2023|International|11852908000|539696000|2023-03-31
+B|2023|Warehouse|56760000|52574000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|142512000|10287000|2023-03-31
+B|2024|Exportation|2514794000|-53101000|2024-03-31
+B|2024|Importationi|4969239000|-43540000|2024-03-31
+B|2024|International|7364144000|235950000|2024-03-31
+B|2024|Warehouse|54000000|50479000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|105674000|10042000|2024-03-31
+B|2025|Exportation|2723714000|1626000|2025-03-31
+B|2025|Importationi|5166374000|-16723000|2025-03-31
+B|2025|International|8588006000|200955000|2025-03-31
+B|2025|Warehouse|54000000|51914000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|114054000|15587000|2025-03-31
+B|2026|Exportation|2725079000|56003000|2026-03-31
+B|2026|Importationi|5077643000|-7236000|2026-03-31
+B|2026|International|8448132000|107072000|2026-03-31
+B|2026|Warehouse|54000000|51895000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|142337000|27786000|2026-03-31

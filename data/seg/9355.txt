@@ -1,0 +1,47 @@
+#|9355|株式会社リンコーコーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Common carriers segments|9740263000|62234000|2018-03-31
+B|2018|Real estate sales segments|285399000|192664000|2018-03-31
+B|2018|Machine sales segments|1370574000|-2569000|2018-03-31
+B|2018|Hotel operating segments|2945077000|161083000|2018-03-31
+B|2018|Sales of goods segments|1508962000|27881000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|301213000|14173000|2018-03-31
+B|2019|Common carriers segments|10560588000|290386000|2019-03-31
+B|2019|Hotel operating segments|3083359000|210459000|2019-03-31
+B|2019|Real estate sales segments|296915000|201573000|2019-03-31
+B|2019|Machine sales segments|1635391000|18658000|2019-03-31
+B|2019|Sales of goods segments|1759603000|37817000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|289678000|26484000|2019-03-31
+B|2020|Common carriers segments|10349708000|126438000|2020-03-31
+B|2020|Hotel operating segments|2892970000|128291000|2020-03-31
+B|2020|Real estate sales segments|319412000|196436000|2020-03-31
+B|2020|Machine sales segments|1238581000|-13636000|2020-03-31
+B|2020|Sales of goods segments|1731463000|39245000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|271611000|19858000|2020-03-31
+B|2021|Common carriers segments|9649398000|-197821000|2021-03-31
+B|2021|Hotel operating segments|1309401000|-581765000|2021-03-31
+B|2021|Real estate sales segments|293462000|194085000|2021-03-31
+B|2021|Machine sales segments|1184083000|3154000|2021-03-31
+B|2021|Sales of goods segments|1469836000|23149000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|290354000|31230000|2021-03-31
+B|2022|Common carriers segments|10048372000|121483000|2022-03-31
+B|2022|Real estate sales segments|337679000|186638000|2022-03-31
+B|2022|Machine sales segments|626573000|4909000|2022-03-31
+B|2022|Hotel operating segments|1259848000|-273603000|2022-03-31
+B|2022|Other operating segments|337556000|74655000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|84796000|9001000|2022-03-31
+B|2023|Common carriers segments|10360323000|110889000|2023-03-31
+B|2023|Hotel operating segments|1807801000|-123145000|2023-03-31
+B|2023|Real estate sales segments|251739000|122102000|2023-03-31
+B|2023|related business segments|1022884000|98932000|2023-03-31
+B|2024|Common carriers segments|9585901000|-138490000|2024-03-31
+B|2024|Real estate sales segments|283852000|130048000|2024-03-31
+B|2024|Hotel operating segments|2147220000|55267000|2024-03-31
+B|2024|related business segments|1093613000|123083000|2024-03-31
+B|2025|Common carriers segments|9940816000|145758000|2025-03-31
+B|2025|Hotel operating segments|2330229000|118620000|2025-03-31
+B|2025|Real estate sales segments|275251000|131488000|2025-03-31
+B|2025|related business segments|996659000|87040000|2025-03-31
+B|2026|Common carriers segments|9988449000|101536000|2026-03-31
+B|2026|Real estate sales segments|300006000|161412000|2026-03-31
+B|2026|Hotel operating segments|2452915000|143239000|2026-03-31
+B|2026|related business segments|1114766000|99486000|2026-03-31

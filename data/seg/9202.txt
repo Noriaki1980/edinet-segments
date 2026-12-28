@@ -1,0 +1,46 @@
+#|9202|ＡＮＡホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Air Transportation|1642994000000|156873000000|2018-03-31
+B|2018|Airline Related|51355000000|10635000000|2018-03-31
+B|2018|Travel Services|149009000000|3745000000|2018-03-31
+B|2018|Trade and Retail|115044000000|4506000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13397000000|2767000000|2018-03-31
+B|2019|Air Transportation|1728645000000|160556000000|2019-03-31
+B|2019|Airline Related|51783000000|13178000000|2019-03-31
+B|2019|Travel Services|140805000000|606000000|2019-03-31
+B|2019|Trade and Retail|122454000000|3706000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14625000000|2275000000|2019-03-31
+B|2020|Air Transportation|1658763000000|49550000000|2020-03-31
+B|2020|Airline Related|49804000000|18144000000|2020-03-31
+B|2020|Travel Services|134759000000|1393000000|2020-03-31
+B|2020|Trade and Retail|115269000000|2909000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15621000000|3526000000|2020-03-31
+B|2021|Air Transportation|571709000000|-447894000000|2021-03-31
+B|2021|Airline Related|36162000000|3691000000|2021-03-31
+B|2021|Travel Services|39453000000|-5084000000|2021-03-31
+B|2021|Trade and Retail|68883000000|-4282000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12476000000|-34000000|2021-03-31
+B|2022|Air Transportation|857460000000|-162932000000|2022-03-31
+B|2022|Airline Related|43613000000|-660000000|2022-03-31
+B|2022|Travel Services|32130000000|-2105000000|2022-03-31
+B|2022|Trade and Retail|72380000000|549000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14741000000|1388000000|2022-03-31
+B|2023|Air Transportation|1498327000000|124158000000|2023-03-31
+B|2023|Airline Related|45723000000|2332000000|2023-03-31
+B|2023|Travel Services|57743000000|-277000000|2023-03-31
+B|2023|Trade and Retail|90602000000|3511000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15089000000|599000000|2023-03-31
+B|2024|Air Transportation|1828424000000|207975000000|2024-03-31
+B|2024|Airline Related|48904000000|6769000000|2024-03-31
+B|2024|Travel Services|60163000000|1371000000|2024-03-31
+B|2024|Trade and Retail|101491000000|4574000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16946000000|546000000|2024-03-31
+B|2025|Air Transportation|2019881000000|199116000000|2025-03-31
+B|2025|Airline Related|55475000000|4035000000|2025-03-31
+B|2025|Travel Services|55894000000|193000000|2025-03-31
+B|2025|Trade and Retail|111950000000|4563000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18656000000|1151000000|2025-03-31
+B|2026|Air Transportation|2276718000000|221920000000|2026-03-31
+B|2026|Airline Related|60219000000|1456000000|2026-03-31
+B|2026|Travel Services|50154000000|-146000000|2026-03-31
+B|2026|Trade and Retail|132933000000|7557000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19209000000|2276000000|2026-03-31

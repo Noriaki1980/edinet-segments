@@ -1,0 +1,23 @@
+#|9221|フルハシＥＰＯ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Biomaterial business, Reportable segment [member]|5453565000|671753000|2021-03-31
+B|2021|Resource circulation business, Reportable segment [member]|1442519000|108258000|2021-03-31
+B|2021|Environmental logistics business, Reportable segment [member]|631826000|-35216000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|166329000|-42800000|2021-03-31
+B|2022|Biomaterial business, Reportable segment [member]|5339291000|832034000|2022-03-31
+B|2022|Resource circulation business, Reportable segment [member]|1455033000|140169000|2022-03-31
+B|2022|Environmental logistics business, Reportable segment [member]|728768000|-31196000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|193126000|-33541000|2022-03-31
+B|2023|Biomaterial business, Reportable segment [member]|5508027000|907911000|2023-03-31
+B|2023|Resource circulation business, Reportable segment [member]|1539717000|148653000|2023-03-31
+B|2023|Environmental logistics business, Reportable segment [member]|770777000|14865000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|258134000|42179000|2023-03-31
+B|2024|Biomaterial business, Reportable segment [member]|6214081000|896429000|2024-03-31
+B|2024|Resource circulation business, Reportable segment [member]|1554769000|79960000|2024-03-31
+B|2024|Environmental logistics business, Reportable segment [member]|739165000|6223000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|245610000|56887000|2024-03-31
+B|2025|Biomaterial business|6780792000|1090884000|2025-03-31
+B|2025|Resource circulation business|1588244000|72254000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1014549000|-2458000|2025-03-31
+B|2026|Biomaterial business|7282273000|1057558000|2026-03-31
+B|2026|Resource circulation business|1698175000|89871000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1027534000|35210000|2026-03-31

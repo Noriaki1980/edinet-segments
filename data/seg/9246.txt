@@ -1,0 +1,13 @@
+#|9246|株式会社プロジェクトホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 4 FYs
+B|2022|Digital transformation business|4019277000|1296364000|2022-12-31
+B|2022|DX Technology Business, Reportable segment [member]|210506000|5964000|2022-12-31
+B|2022|DX HR Business|122634000|36898000|2022-12-31
+B|2023|Digital transformation business|4623283000|1601979000|2023-12-31
+B|2023|DX Technology Business, Reportable segment [member]|1204012000|42999000|2023-12-31
+B|2023|DX HR Business|456489000|103995000|2023-12-31
+B|2024|Digital transformation business|3963354000|371749000|2024-12-31
+B|2024|DX Technology Business|1007320000|-86888000|2024-12-31
+B|2024|DX HR Business|309128000|19957000|2024-12-31
+B|2025|Digital transformation business|3987016000|651769000|2025-12-31
+B|2025|DX Technology Business|1284818000|45600000|2025-12-31
+B|2025|DX HR Business|213684000|1053000|2025-12-31

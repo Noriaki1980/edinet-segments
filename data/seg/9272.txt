@@ -1,0 +1,9 @@
+#|9272|ブティックス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-03-31 · 2 FYs
+B|2024|Exhibition|1903183000|635226000|2024-03-31
+B|2024|Company mergers and acquisitions|1736696000|813113000|2024-03-31
+B|2024|Recruitment Support Service|773766000|157755000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|697000|697000|2024-03-31
+B|2025|Exhibition|2408475000|892315000|2025-03-31
+B|2025|Company mergers and acquisitions|1931791000|997236000|2025-03-31
+B|2025|Recruitment Support Service|830467000|147787000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|672000|672000|2025-03-31

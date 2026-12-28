@@ -1,0 +1,13 @@
+#|9220|エフビー介護サービス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Nursing care equipment business, Reportable segment [member]|3761653000|321839000|2021-03-31
+B|2021|Nursing care business, Reportable segment [member]|5590554000|206168000|2021-03-31
+B|2022|Nursing care equipment business, Reportable segment [member]|4036120000|271557000|2022-03-31
+B|2022|Nursing care business, Reportable segment [member]|5149790000|377963000|2022-03-31
+B|2023|Nursing care equipment business|4385661000|347447000|2023-03-31
+B|2023|Nursing care business, Reportable segment [member]|5233740000|196817000|2023-03-31
+B|2024|Nursing care equipment business, Reportable segment [member]|4371653000|333479000|2024-03-31
+B|2024|Nursing care business|5989888000|193924000|2024-03-31
+B|2025|Nursing care equipment business|4586599000|313587000|2025-03-31
+B|2025|Nursing care business|6381124000|346090000|2025-03-31
+B|2026|Nursing care equipment business|4974095000|320839000|2026-03-31
+B|2026|Nursing care business|6559809000|313712000|2026-03-31

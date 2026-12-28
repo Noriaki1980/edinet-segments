@@ -1,0 +1,6 @@
+#|9223|株式会社ASNOVA|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 2 FYs
+B|2025|Scaffold rentals|4199225000|869976000|2025-03-31
+B|2025|Overseas scaffold rentals|67109000|-131634000|2025-03-31
+B|2026|Scaffold rentals|4093597000|757896000|2026-03-31
+B|2026|Overseas scaffold rentals|30858000|-181971000|2026-03-31
+B|2026|Overseas rentals except scafford|790725000|65601000|2026-03-31
