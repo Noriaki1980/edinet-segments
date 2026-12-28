@@ -1,0 +1,29 @@
+#|7905|大建工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 7 FYs
+B|2017|Housing business|87260000000|4500000000|2017-03-31
+B|2017|Eco-business|56408000000|3326000000|2017-03-31
+B|2017|Engineering business|13612000000|427000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11560000000|277000000|2017-03-31
+B|2018|Housing business|86853000000|4598000000|2018-03-31
+B|2018|Eco-business|55354000000|1955000000|2018-03-31
+B|2018|Engineering business|16458000000|528000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11915000000|436000000|2018-03-31
+B|2019|Building materials business|89485000000|3189000000|2019-03-31
+B|2019|Industrial materials business|61843000000|1132000000|2019-03-31
+B|2019|Engineering business|18063000000|1015000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13569000000|395000000|2019-03-31
+B|2020|Building materials business|94938000000|4955000000|2020-03-31
+B|2020|Industrial materials business|76589000000|2503000000|2020-03-31
+B|2020|Engineering business|21713000000|613000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9240000000|312000000|2020-03-31
+B|2021|Building materials business|88697000000|4076000000|2021-03-31
+B|2021|Industrial materials business|80692000000|3732000000|2021-03-31
+B|2021|Engineering business|20542000000|508000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9277000000|461000000|2021-03-31
+B|2022|Building materials business|91907000000|2680000000|2022-03-31
+B|2022|Industrial materials business|100177000000|12958000000|2022-03-31
+B|2022|Engineering business|20264000000|952000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11028000000|770000000|2022-03-31
+B|2023|Building materials business|93000000000|178000000|2023-03-31
+B|2023|Industrial materials business|97681000000|11764000000|2023-03-31
+B|2023|Engineering business|24756000000|912000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13387000000|1012000000|2023-03-31

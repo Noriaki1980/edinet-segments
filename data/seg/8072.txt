@@ -1,0 +1,40 @@
+#|8072|日本出版貿易株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Publication and miscellaneous exporting business|1316775000|19582000|2017-03-31
+B|2017|Foreign Book business|3433404000|61212000|2017-03-31
+B|2017|Media Business|2839426000|33263000|2017-03-31
+B|2017|property rental business|68131000|32017000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|732369000|10416000|2017-03-31
+B|2018|Publication and miscellaneous exporting business|1440577000|35663000|2018-03-31
+B|2018|Foreign Book business|3500664000|73022000|2018-03-31
+B|2018|Media Business|2730764000|33352000|2018-03-31
+B|2018|property rental business|59448000|25102000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|811484000|-6663000|2018-03-31
+B|2019|Publication and miscellaneous exporting business|1495374000|37708000|2019-03-31
+B|2019|Foreign book business|3351267000|51196000|2019-03-31
+B|2019|Media business|2991987000|54229000|2019-03-31
+B|2019|Property rental business|75597000|38363000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|852643000|-18118000|2019-03-31
+B|2020|Publication and miscellaneous exporting business|1409815000|16784000|2020-03-31
+B|2020|Foreign book business|3367987000|51930000|2020-03-31
+B|2020|Media business|3156140000|110835000|2020-03-31
+B|2020|Property rental business|77524000|43378000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|840547000|8248000|2020-03-31
+B|2021|Publication and miscellaneous exporting business|1673627000|70580000|2021-03-31
+B|2021|Media business|3959135000|156056000|2021-03-31
+B|2021|Foreign book business|3045348000|51209000|2021-03-31
+B|2021|Property rental business|75057000|43883000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|740056000|17049000|2021-03-31
+B|2022|Publication and miscellaneous exporting business|2195426000|143819000|2022-03-31
+B|2022|Foreign book business|2440896000|38764000|2022-03-31
+B|2022|Media business|5077788000|219685000|2022-03-31
+B|2022|Property rental business|72667000|41654000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|949382000|54941000|2022-03-31
+B|2023|Publication and miscellaneous exporting business|2215030000|172922000|2023-03-31
+B|2023|Foreign book business|3323844000|83927000|2023-03-31
+B|2023|Media business|4046066000|162213000|2023-03-31
+B|2023|Overseas subsidiaries business|1293881000|97768000|2023-03-31
+B|2023|Property rental business|30267000|4245000|2023-03-31
+B|2024|Publication and miscellaneous exporting business|1817146000|159911000|2024-03-31
+B|2024|Overseas subsidiaries business|1428913000|129963000|2024-03-31
+B|2024|Foreign book business|2979914000|84956000|2024-03-31
+B|2024|Media business|2328263000|153300000|2024-03-31

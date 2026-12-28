@@ -1,0 +1,21 @@
+#|7862|トッパン・フォームズ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+B|2017|DigitalHybrid, Reportable segment [member]|181467000000|11893000000|2017-03-31
+B|2017|IT Innovation, Reportable segment [member]|26649000000|2660000000|2017-03-31
+B|2017|BusinessProducts, Reportable segment [member]|31705000000|414000000|2017-03-31
+B|2017|Global, Reportable segment [member]|17911000000|172000000|2017-03-31
+B|2018|DigitalHybrid, Reportable segment [member]|161849000000|8341000000|2018-03-31
+B|2018|IT Innovation, Reportable segment [member]|26975000000|2880000000|2018-03-31
+B|2018|BusinessProducts, Reportable segment [member]|31922000000|975000000|2018-03-31
+B|2018|Global, Reportable segment [member]|16569000000|820000000|2018-03-31
+B|2019|DataAndDocuments, Reportable segment [member]|153208000000|8970000000|2019-03-31
+B|2019|IT Innovation, Reportable segment [member]|28456000000|3427000000|2019-03-31
+B|2019|BusinessProducts, Reportable segment [member]|29755000000|231000000|2019-03-31
+B|2019|Global, Reportable segment [member]|14390000000|-16000000|2019-03-31
+B|2020|DataAndDocuments, Reportable segment [member]|154140000000|9874000000|2020-03-31
+B|2020|IT Innovation, Reportable segment [member]|29085000000|2782000000|2020-03-31
+B|2020|BusinessProducts, Reportable segment [member]|28558000000|540000000|2020-03-31
+B|2020|Global, Reportable segment [member]|12349000000|616000000|2020-03-31
+B|2021|DataAndDocuments, Reportable segment [member]|152871000000|11229000000|2021-03-31
+B|2021|IT Innovation, Reportable segment [member]|27745000000|2667000000|2021-03-31
+B|2021|BusinessProducts, Reportable segment [member]|26874000000|645000000|2021-03-31
+B|2021|Global, Reportable segment [member]|10738000000|333000000|2021-03-31

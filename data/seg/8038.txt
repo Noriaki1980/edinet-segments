@@ -1,0 +1,25 @@
+#|8038|東都水産株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Marine products wholesale business|108934000000|331000000|2017-03-31
+B|2017|Cold storage warehouse business and the related business|9676000000|798000000|2017-03-31
+B|2017|Rental real estate business|621000000|218000000|2017-03-31
+B|2018|Marine products wholesale business|106570000000|187000000|2018-03-31
+B|2018|Cold storage warehouse business and the related business|9989000000|948000000|2018-03-31
+B|2018|Rental real estate business|635000000|268000000|2018-03-31
+B|2019|Marine products wholesale business|108297000000|549000000|2019-03-31
+B|2019|Cold storage warehouse business and the related business|7479000000|579000000|2019-03-31
+B|2019|Rental real estate business|605000000|224000000|2019-03-31
+B|2020|Marine products wholesale business|110717000000|633000000|2020-03-31
+B|2020|Cold storage warehouse business and the related business|6431000000|483000000|2020-03-31
+B|2020|Rental real estate business|709000000|226000000|2020-03-31
+B|2021|Marine products wholesale business|97014000000|560000000|2021-03-31
+B|2021|Cold storage warehouse business and the related business|5466000000|645000000|2021-03-31
+B|2021|Rental real estate business|665000000|234000000|2021-03-31
+B|2022|Marine products wholesale business|73387000000|739000000|2022-03-31
+B|2022|Cold storage warehouse business and the related business|7072000000|880000000|2022-03-31
+B|2022|Rental real estate business|653000000|210000000|2022-03-31
+B|2023|Marine products wholesale business|87089000000|1531000000|2023-03-31
+B|2023|Cold storage warehouse business and the related business|8608000000|1185000000|2023-03-31
+B|2023|Rental real estate business|663000000|181000000|2023-03-31
+B|2024|Marine products wholesale business|96266000000|1831000000|2024-03-31
+B|2024|Cold storage warehouse business and the related business|7865000000|845000000|2024-03-31
+B|2024|Rental real estate business|670000000|218000000|2024-03-31

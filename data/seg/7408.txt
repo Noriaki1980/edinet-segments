@@ -1,0 +1,46 @@
+#|7408|株式会社ジャムコ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Aircraft interior equipment manufacturing related, Reportable segments [member]|55311603000|4676748000|2017-03-31
+B|2017|AircrftSeatManufacturingRelated, Reportable segment [member]|12556148000|-3547501000|2017-03-31
+B|2017|Aircraft components manufacturing related, Reportable segments [member]|6349189000|96980000|2017-03-31
+B|2017|Aircraft maintenance related, Reportable segments[member]|7617480000|64040000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|72000|-4324000|2017-03-31
+B|2018|Aircraft interior equipment manufacturing related, Reportable segments [member]|50992198000|6793890000|2018-03-31
+B|2018|AircrftSeatManufacturingRelated, Reportable segment [member]|12484309000|-3641005000|2018-03-31
+B|2018|Aircraft components manufacturing related, Reportable segments [member]|6312464000|216470000|2018-03-31
+B|2018|Aircraft maintenance related, Reportable segments[member]|8002851000|139268000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17000|-4513000|2018-03-31
+B|2019|Aircraft interior equipment manufacturing related, Reportable segments [member]|56869081000|6113760000|2019-03-31
+B|2019|AircrftSeatManufacturingRelated, Reportable segment [member]|12175486000|-3143327000|2019-03-31
+B|2019|Aircraft components manufacturing related, Reportable segments [member]|6597312000|110642000|2019-03-31
+B|2019|Aircraft maintenance related, Reportable segments[member]|8426252000|210190000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36000|-908000|2019-03-31
+B|2020|Aircraft interior equipment manufacturing related, Reportable segments [member]|61078579000|3107854000|2020-03-31
+B|2020|AircrftSeatManufacturingRelated, Reportable segment [member]|15994367000|-2499623000|2020-03-31
+B|2020|Aircraft components manufacturing related, Reportable segments [member]|6333087000|6623000|2020-03-31
+B|2020|Aircraft maintenance related, Reportable segments[member]|8129269000|567616000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56000|-4402000|2020-03-31
+B|2021|Aircraft interior equipment manufacturing related, Reportable segments [member]|31108073000|-8073893000|2021-03-31
+B|2021|AircrftSeatManufacturingRelated, Reportable segment [member]|8090920000|-3593268000|2021-03-31
+B|2021|Aircraft components manufacturing related, Reportable segments [member]|4330379000|-394159000|2021-03-31
+B|2021|Aircraft maintenance related, Reportable segments[member]|6528918000|304307000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5000|929000|2021-03-31
+B|2022|Aircraft interior equipment manufacturing related|20884952000|-342883000|2022-03-31
+B|2022|AircrftSeatManufacturingRelated|5982429000|-3109663000|2022-03-31
+B|2022|Aircraft components manufacturing related|4913593000|-204206000|2022-03-31
+B|2022|Aircraft maintenance related|7297036000|180192000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|720000|-35506000|2022-03-31
+B|2023|Aircraft interior equipment manufacturing related|29614594000|3586243000|2023-03-31
+B|2023|AircrftSeatManufacturingRelated|3869393000|-2708451000|2023-03-31
+B|2023|Aircraft components manufacturing related|5075831000|85663000|2023-03-31
+B|2023|Aircraft maintenance related|8663179000|170403000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2427000|-6531000|2023-03-31
+B|2024|Aircraft interior equipment manufacturing related|40986594000|4970015000|2024-03-31
+B|2024|AircrftSeatManufacturingRelated|9208058000|-4015052000|2024-03-31
+B|2024|Aircraft components manufacturing related|5566621000|-159943000|2024-03-31
+B|2024|Aircraft maintenance related|8235269000|211365000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2644000|-6527000|2024-03-31
+B|2025|Aircraft interior equipment manufacturing related|51521513000|5099756000|2025-03-31
+B|2025|AircrftSeatManufacturingRelated, Reportable segment [member]|9745021000|86207000|2025-03-31
+B|2025|Aircraft components manufacturing related|6452489000|111268000|2025-03-31
+B|2025|Aircraft maintenance related|11273814000|595303000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3309000|-7108000|2025-03-31

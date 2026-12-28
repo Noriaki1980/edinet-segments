@@ -1,0 +1,16 @@
+#|7594|株式会社マルカ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-11-30 · 5 FYs
+B|2016|Industrial machine|39202712000|2254463000|2016-11-30
+B|2016|Construction machine|8403213000|321113000|2016-11-30
+B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|102200000|24128000|2016-11-30
+B|2017|Industrial machine|43231375000|2596910000|2017-11-30
+B|2017|Construction machine|9026404000|380240000|2017-11-30
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|106147000|43125000|2017-11-30
+B|2018|Industrial machine|55617938000|3249339000|2018-11-30
+B|2018|Construction machine|8825341000|441648000|2018-11-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|68432000|36114000|2018-11-30
+B|2019|Industrial machine|59076440000|3296485000|2019-11-30
+B|2019|Construction machine|10055425000|418683000|2019-11-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|65953000|35963000|2019-11-30
+B|2020|Industrial machine|44387152000|2296947000|2020-11-30
+B|2020|Construction machine|8765570000|253566000|2020-11-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|64123000|36340000|2020-11-30

@@ -1,0 +1,64 @@
+#|7999|ＭＵＴＯＨホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Asia|6896000000|-429000000|2017-03-31
+B|2017|North America|3609000000|257000000|2017-03-31
+B|2017|Europe|5598000000|155000000|2017-03-31
+B|2017|Information service business|2171000000|164000000|2017-03-31
+B|2017|Design and measurement business|1546000000|149000000|2017-03-31
+B|2017|Real-Estate leasing business|263000000|202000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|406000000|-22000000|2017-03-31
+B|2018|Asia|6268000000|-268000000|2018-03-31
+B|2018|North America|3451000000|87000000|2018-03-31
+B|2018|Europe|6059000000|282000000|2018-03-31
+B|2018|Information service business|2155000000|147000000|2018-03-31
+B|2018|Design and measurement business|1365000000|127000000|2018-03-31
+B|2018|Real-Estate leasing business|348000000|191000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|398000000|-24000000|2018-03-31
+B|2019|Information service business|2127000000|115000000|2019-03-31
+B|2019|Real-Estate leasing business|314000000|216000000|2019-03-31
+B|2019|Asia|6094000000|41000000|2019-03-31
+B|2019|North America|3298000000|77000000|2019-03-31
+B|2019|Europe|5682000000|106000000|2019-03-31
+B|2019|Design and measurement business|1313000000|227000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|371000000|-38000000|2019-03-31
+B|2020|Information service business|2398000000|272000000|2020-03-31
+B|2020|Design and measurement business|1310000000|221000000|2020-03-31
+B|2020|Real-Estate leasing business|317000000|222000000|2020-03-31
+B|2020|Asia|4638000000|-584000000|2020-03-31
+B|2020|North America|2540000000|-114000000|2020-03-31
+B|2020|Europe|4580000000|-141000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|338000000|-16000000|2020-03-31
+B|2021|Information service business|2267000000|150000000|2021-03-31
+B|2021|Design and measurement business|1326000000|228000000|2021-03-31
+B|2021|Real-Estate leasing business|180000000|177000000|2021-03-31
+B|2021|Asia|3895000000|-499000000|2021-03-31
+B|2021|North America|2580000000|28000000|2021-03-31
+B|2021|Europe|3654000000|-187000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|246000000|-29000000|2021-03-31
+B|2022|Information service business|2221000000|256000000|2022-03-31
+B|2022|Real-Estate leasing business|201000000|178000000|2022-03-31
+B|2022|Asia|3894000000|244000000|2022-03-31
+B|2022|North America|3089000000|-9000000|2022-03-31
+B|2022|Europe|4910000000|-10000000|2022-03-31
+B|2022|Design and measurement business|1294000000|243000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|235000000|-21000000|2022-03-31
+B|2023|Information service business|2231000000|271000000|2023-03-31
+B|2023|Design and measurement business|1255000000|170000000|2023-03-31
+B|2023|Real-Estate leasing business|219000000|178000000|2023-03-31
+B|2023|Asia|3892000000|446000000|2023-03-31
+B|2023|North America|3771000000|123000000|2023-03-31
+B|2023|Europe|5218000000|35000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|205000000|-48000000|2023-03-31
+B|2024|Information service business|2349000000|348000000|2024-03-31
+B|2024|Design and measurement business|1399000000|159000000|2024-03-31
+B|2024|Real-Estate leasing business|333000000|127000000|2024-03-31
+B|2024|Asia|3643000000|709000000|2024-03-31
+B|2024|North America|3961000000|13000000|2024-03-31
+B|2024|Europe|5631000000|-12000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|188000000|-18000000|2024-03-31
+B|2025|Information service business|2265000000|340000000|2025-03-31
+B|2025|Design and measurement business|1747000000|169000000|2025-03-31
+B|2025|Real-Estate leasing business|393000000|250000000|2025-03-31
+B|2025|Asia|4525000000|940000000|2025-03-31
+B|2025|North America|3658000000|13000000|2025-03-31
+B|2025|Europe|5361000000|-247000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|177000000|-18000000|2025-03-31

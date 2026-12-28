@@ -1,0 +1,10 @@
+#|7591|株式会社エクセル|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Japan|20808000000|389000000|2017-03-31
+B|2017|Asia|77154000000|1327000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|740000000|22000000|2017-03-31
+B|2018|Japan|21434000000|82000000|2018-03-31
+B|2018|Asia|77017000000|1258000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1973000000|30000000|2018-03-31
+B|2019|Japan|17875000000|-275000000|2019-03-31
+B|2019|Asia|48896000000|619000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|727000000|11000000|2019-03-31

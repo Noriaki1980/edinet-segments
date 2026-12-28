@@ -1,0 +1,37 @@
+#|6901|澤藤電機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Automotive Electrical Equipments|13213000000|1830000000|2017-03-31
+B|2017|Generators|8018000000|-531000000|2017-03-31
+B|2017|Refrigerators|5578000000|430000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|550000000|18000000|2017-03-31
+B|2018|Automotive Electrical Equipments|14967000000|1882000000|2018-03-31
+B|2018|Generators|9024000000|-471000000|2018-03-31
+B|2018|Refrigerators|6373000000|738000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|502000000|-181000000|2018-03-31
+B|2019|Automotive Electrical Equipments|16134000000|1930000000|2019-03-31
+B|2019|Generators|8601000000|-524000000|2019-03-31
+B|2019|Refrigerators|5951000000|557000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|463000000|50000000|2019-03-31
+B|2020|Automotive Electrical Equipments|15276000000|1795000000|2020-03-31
+B|2020|Generators|8371000000|-314000000|2020-03-31
+B|2020|Refrigerators|6135000000|145000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|211000000|-16000000|2020-03-31
+B|2021|Automotive Electrical Equipments|12917000000|1185000000|2021-03-31
+B|2021|Generators|7436000000|-213000000|2021-03-31
+B|2021|Refrigerators|6140000000|452000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|160000000|-26000000|2021-03-31
+B|2022|Automotive Electrical Equipments|14608000000|1168000000|2022-03-31
+B|2022|Generators|8530000000|-122000000|2022-03-31
+B|2022|Refrigerators|5457000000|867000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|165000000|27000000|2022-03-31
+B|2023|Automotive Electrical Equipments|15274000000|1655000000|2023-03-31
+B|2023|Generators|8792000000|-339000000|2023-03-31
+B|2023|Refrigerators|5126000000|691000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|146000000|22000000|2023-03-31
+B|2024|Automotive Electrical Equipments|15667000000|1919000000|2024-03-31
+B|2024|Generators|6151000000|-137000000|2024-03-31
+B|2024|Refrigerators|4762000000|765000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|161000000|12000000|2024-03-31
+B|2025|Automotive Electrical Equipments|14880000000|1436000000|2025-03-31
+B|2025|Generators|3887000000|-100000000|2025-03-31
+B|2025|Refrigerators|4653000000|477000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|180000000|14000000|2025-03-31

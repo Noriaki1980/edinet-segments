@@ -1,0 +1,40 @@
+#|6937|古河電池株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Automobile|37828000000|1571000000|2017-03-31
+B|2017|Industrial|17106000000|1564000000|2017-03-31
+B|2017|Real estate|370000000|192000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14000000|37000000|2017-03-31
+B|2018|Automobile|43191000000|1800000000|2018-03-31
+B|2018|Industrial|16968000000|982000000|2018-03-31
+B|2018|Real estate|364000000|188000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12000000|30000000|2018-03-31
+B|2019|Automobile|45656000000|1721000000|2019-03-31
+B|2019|Industrial|17598000000|902000000|2019-03-31
+B|2019|Real estate|331000000|158000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13000000|16000000|2019-03-31
+B|2020|Automobile|45626000000|1993000000|2020-03-31
+B|2020|Industrial|18531000000|1123000000|2020-03-31
+B|2020|Real estate|317000000|135000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12000000|43000000|2020-03-31
+B|2021|Automobile|42250000000|3094000000|2021-03-31
+B|2021|Industrial|17333000000|1085000000|2021-03-31
+B|2021|Real estate|364000000|186000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9000000|31000000|2021-03-31
+B|2022|Automobile|43812000000|2181000000|2022-03-31
+B|2022|Industrial|18605000000|1127000000|2022-03-31
+B|2022|Real estate|302000000|118000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|65000000|-214000000|2022-03-31
+B|2023|Automobile|48955000000|1921000000|2023-03-31
+B|2023|Industrial|20269000000|271000000|2023-03-31
+B|2023|lithium|70000000|-279000000|2023-03-31
+B|2023|Real estate|223000000|34000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19000000|-48000000|2023-03-31
+B|2024|Automobile|52957000000|3127000000|2024-03-31
+B|2024|Industrial|22107000000|328000000|2024-03-31
+B|2024|lithium|109000000|-269000000|2024-03-31
+B|2024|Real estate|270000000|75000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11000000|-28000000|2024-03-31
+B|2025|Automobile|59197000000|3994000000|2025-03-31
+B|2025|Industrial|25239000000|1760000000|2025-03-31
+B|2025|lithium|106000000|-314000000|2025-03-31
+B|2025|Real estate|263000000|61000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10000000|0|2025-03-31

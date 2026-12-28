@@ -1,0 +1,25 @@
+#|6967|新光電気工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Plastic Package|79929000000|-1500000000|2017-03-31
+B|2017|Metal Package|50422000000|4695000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9539000000|835000000|2017-03-31
+B|2018|Plastic Package|77504000000|-1675000000|2018-03-31
+B|2018|Metal Package|60492000000|7098000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9116000000|723000000|2018-03-31
+B|2019|Plastic Package|75183000000|1454000000|2019-03-31
+B|2019|Metal Package|59233000000|7125000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7861000000|-406000000|2019-03-31
+B|2020|Plastic Package|81568000000|475000000|2020-03-31
+B|2020|Metal Package|59867000000|5089000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6896000000|-489000000|2020-03-31
+B|2021|Plastic Package|113333000000|17002000000|2021-03-31
+B|2021|Metal Package|66402000000|9115000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8324000000|970000000|2021-03-31
+B|2022|Plastic Package|169430000000|50854000000|2022-03-31
+B|2022|Metal Package|92870000000|23523000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9648000000|2449000000|2022-03-31
+B|2023|Plastic Package|176844000000|47331000000|2023-03-31
+B|2023|Metal Package|99284000000|31224000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10229000000|2927000000|2023-03-31
+B|2024|Plastic Package|127752000000|11828000000|2024-03-31
+B|2024|Metal Package|73878000000|16133000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8341000000|1099000000|2024-03-31

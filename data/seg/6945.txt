@@ -1,0 +1,19 @@
+#|6945|富士通フロンテック株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Global product business, Reportable segment [member]|50499000000|2889000000|2017-03-31
+B|2017|Service integration business, Reportable segment [member]|29804000000|2263000000|2017-03-31
+B|2017|Public solution business, Reportable segment [member]|19179000000|1826000000|2017-03-31
+B|2017|Frontline solution business, Reportable segment [member]|11594000000|319000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|89000000|16000000|2017-03-31
+B|2018|Global product business, Reportable segment [member]|37676000000|1127000000|2018-03-31
+B|2018|Service integration business, Reportable segment [member]|28320000000|2739000000|2018-03-31
+B|2018|Public solution business, Reportable segment [member]|19423000000|1103000000|2018-03-31
+B|2018|Frontline solution business, Reportable segment [member]|11200000000|426000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|97000000|15000000|2018-03-31
+B|2019|Global product business, Reportable segment [member]|40643000000|-363000000|2019-03-31
+B|2019|Service integration business, Reportable segment [member]|28743000000|2439000000|2019-03-31
+B|2019|Public solution business, Reportable segment [member]|21406000000|1492000000|2019-03-31
+B|2019|Frontline solution business, Reportable segment [member]|11412000000|535000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|95000000|37000000|2019-03-31
+B|2020|Global product business, Reportable segment [member]|51815000000|120000000|2020-03-31
+B|2020|Solution and service business, Reportable segment [member]|37419000000|2589000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1706000000|20000000|2020-03-31

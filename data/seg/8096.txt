@@ -1,0 +1,13 @@
+#|8096|兼松エレクトロニクス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+B|2017|System, Reportable segments [member]|43609163000|5586719000|2017-03-31
+B|2017|Service and support, Reportable segments [member]|20557678000|2785120000|2017-03-31
+B|2018|System, Reportable segments [member]|43264812000|5660890000|2018-03-31
+B|2018|Service and support, Reportable segments [member]|18986606000|3853267000|2018-03-31
+B|2019|System, Reportable segments [member]|48651940000|6200963000|2019-03-31
+B|2019|Service and support, Reportable segments [member]|18744328000|3887421000|2019-03-31
+B|2020|System, Reportable segments [member]|52103126000|7152126000|2020-03-31
+B|2020|Service and support, Reportable segments [member]|19858585000|3822338000|2020-03-31
+B|2021|System, Reportable segments [member]|46404746000|7103418000|2021-03-31
+B|2021|Service and support, Reportable segments [member]|19137712000|3739506000|2021-03-31
+B|2022|System|50800688000|8530157000|2022-03-31
+B|2022|Service and support|20530677000|4032164000|2022-03-31

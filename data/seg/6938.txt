@@ -1,0 +1,22 @@
+#|6938|双信電機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-12-31 · 9 FYs
+B|2017|Industrial equipment field, Reportable segment [member]|4865196000|-178673000|2017-03-31
+B|2017|Information and communication equipment field, Reportable segment [member]|3738430000|-13137000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|817682000|43702000|2017-03-31
+B|2018|Industrial equipment field, Reportable segment [member]|5520565000|211093000|2018-03-31
+B|2018|Information and communication equipment field, Reportable segment [member]|4070414000|236516000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|784551000|43932000|2018-03-31
+B|2019|Industrial equipment field, Reportable segment [member]|5139283000|85084000|2019-03-31
+B|2019|Information and communication equipment field, Reportable segment [member]|4254367000|82403000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|719047000|24235000|2019-03-31
+B|2020|Power electronics business, Reportable segment [member]|3897769000|-238652000|2020-03-31
+B|2020|Information and communication business, Reportable segment [member]|5018467000|-239524000|2020-03-31
+B|2021|Power electronics business, Reportable segment [member]|3897609000|-225110000|2021-03-31
+B|2021|Information and communication business, Reportable segment [member]|5665132000|214327000|2021-03-31
+B|2021|Power electronics business, Reportable segment [member]|4854122000|212723000|2021-12-31
+B|2021|Information and communication business, Reportable segment [member]|7198794000|1027883000|2021-12-31
+B|2022|Power electronics business, Reportable segment [member]|4854122000|212723000|2022-03-31
+B|2022|Information and communication business, Reportable segment [member]|7198794000|1027883000|2022-03-31
+B|2022|Power electronics business, Reportable segment [member]|4680427000|84039000|2022-12-31
+B|2022|Information and communication business, Reportable segment [member]|4823490000|286558000|2022-12-31
+B|2023|Power electronics business|6683205000|245907000|2023-12-31
+B|2023|Information and communication business|4988799000|55103000|2023-12-31

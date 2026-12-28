@@ -1,0 +1,35 @@
+#|7732|株式会社トプコン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Smart infrastructure business, Reportable segment [member]|25004000000|3939000000|2017-03-31
+B|2017|Positioning company, Reportable segment [member]|56819000000|5596000000|2017-03-31
+B|2017|Eye care business, Reportable segment [member]|42881000000|2598000000|2017-03-31
+B|2017|Other|3682000000|10000000|2017-03-31
+B|2018|Smart infrastructure business, Reportable segment [member]|27270000000|5102000000|2018-03-31
+B|2018|Positioning company, Reportable segment [member]|69548000000|8018000000|2018-03-31
+B|2018|Eye care business, Reportable segment [member]|46249000000|2038000000|2018-03-31
+B|2018|Other|2490000000|88000000|2018-03-31
+B|2019|Smart infrastructure business, Reportable segment [member]|26857000000|6393000000|2019-03-31
+B|2019|Positioning company, Reportable segment [member]|72698000000|8358000000|2019-03-31
+B|2019|Eye care business, Reportable segment [member]|47434000000|2896000000|2019-03-31
+B|2019|Other|1697000000|-65000000|2019-03-31
+B|2020|Smart infrastructure business, Reportable segment [member]|24335000000|5027000000|2020-03-31
+B|2020|Positioning company, Reportable segment [member]|68771000000|4537000000|2020-03-31
+B|2020|Eye care business, Reportable segment [member]|44489000000|136000000|2020-03-31
+B|2020|Other|1318000000|-144000000|2020-03-31
+B|2021|Smart infrastructure business, Reportable segment [member]|25072000000|4972000000|2021-03-31
+B|2021|Positioning company, Reportable segment [member]|66986000000|6064000000|2021-03-31
+B|2021|Eye care business, Reportable segment [member]|44052000000|122000000|2021-03-31
+B|2021|Other|1136000000|-536000000|2021-03-31
+B|2022|Smart infrastructure business|26308000000|5821000000|2022-03-31
+B|2022|Positioning company|91791000000|11548000000|2022-03-31
+B|2022|Eye care business|57138000000|3203000000|2022-03-31
+B|2022|Other|1182000000|-365000000|2022-03-31
+B|2023|Smart infrastructure business, Reportable segment [member]|29254000000|5037000000|2023-03-31
+B|2023|Positioning company|118437000000|15427000000|2023-03-31
+B|2023|Eye care business|66601000000|3968000000|2023-03-31
+B|2023|Other|1332000000|-344000000|2023-03-31
+B|2024|Positioning business|140379000000|9106000000|2024-03-31
+B|2024|Eye care business|74954000000|6715000000|2024-03-31
+B|2024|Other|1163000000|-177000000|2024-03-31
+B|2025|Positioning business|131359000000|5984000000|2025-03-31
+B|2025|Eye care business|84206000000|8527000000|2025-03-31
+B|2025|Other|434000000|-1350000000|2025-03-31

@@ -1,0 +1,31 @@
+#|7647|株式会社音通|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Grocery and household goods retail, Reportable segments [member]|13666232000|147529000|2017-03-31
+B|2017|Karaoke related, Reportable segments [member]|2668809000|138577000|2017-03-31
+B|2017|Sports, Reportable segments [member]|847525000|167486000|2017-03-31
+B|2017|IP, Reportable segments [member]|495038000|12562000|2017-03-31
+B|2018|Grocery and household goods retail, Reportable segments [member]|12964349000|12950000|2018-03-31
+B|2018|Karaoke related, Reportable segments [member]|2306936000|150331000|2018-03-31
+B|2018|Sports, Reportable segments [member]|1086045000|216772000|2018-03-31
+B|2018|IP, Reportable segments [member]|459256000|-4238000|2018-03-31
+B|2019|Grocery and household goods retail, Reportable segments [member]|11687357000|-20964000|2019-03-31
+B|2019|Karaoke related, Reportable segments [member]|2295045000|186368000|2019-03-31
+B|2019|Sports, Reportable segments [member]|1318499000|137268000|2019-03-31
+B|2019|IP, Reportable segments [member]|483591000|-53439000|2019-03-31
+B|2020|Grocery and household goods retail, Reportable segments [member]|10387458000|-75338000|2020-03-31
+B|2020|Karaoke related, Reportable segments [member]|2299958000|206560000|2020-03-31
+B|2020|Sports, Reportable segments [member]|1687279000|59098000|2020-03-31
+B|2020|IP, Reportable segments [member]|508945000|-36601000|2020-03-31
+B|2021|Grocery and household goods retail, Reportable segments [member]|9619538000|304607000|2021-03-31
+B|2021|Karaoke related, Reportable segments [member]|1617718000|151074000|2021-03-31
+B|2021|Sports, Reportable segments [member]|1308333000|-175128000|2021-03-31
+B|2021|IP, Reportable segments [member]|482180000|18896000|2021-03-31
+B|2022|Grocery and household goods retail, Reportable segments [member]|4279249000|-11426000|2022-03-31
+B|2022|Karaoke related, Reportable segments [member]|1772546000|237085000|2022-03-31
+B|2022|Sports, Reportable segments [member]|1601514000|59554000|2022-03-31
+B|2022|IP, Reportable segments [member]|461789000|41688000|2022-03-31
+B|2023|Karaoke related|2034419000|257758000|2023-03-31
+B|2023|Sports|1647896000|110006000|2023-03-31
+B|2023|IP|400304000|52462000|2023-03-31
+B|2024|Karaoke related|2434843000|374679000|2024-03-31
+B|2024|Sports|1630652000|181490000|2024-03-31
+B|2024|IP|352522000|52033000|2024-03-31

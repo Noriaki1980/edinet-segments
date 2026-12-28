@@ -1,0 +1,28 @@
+#|7923|トーイン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Packaging|9869452000|473391000|2017-03-31
+B|2017|Precision Coating|507772000|-7155000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|582524000|73674000|2017-03-31
+B|2018|Packaging|10713847000|782826000|2018-03-31
+B|2018|Precision Coating|796510000|195551000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|650792000|110742000|2018-03-31
+B|2019|Packaging|10976659000|744985000|2019-03-31
+B|2019|Precision Coating|790692000|158339000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|611871000|126759000|2019-03-31
+B|2020|Packaging|10592188000|482248000|2020-03-31
+B|2020|Precision Coating|683070000|124926000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|544235000|105848000|2020-03-31
+B|2021|Packaging|10146188000|489619000|2021-03-31
+B|2021|Precision Coating|696381000|143588000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|402765000|60523000|2021-03-31
+B|2022|Packaging|10302136000|352393000|2022-03-31
+B|2022|Precision Coating|775199000|223617000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|441390000|64802000|2022-03-31
+B|2023|Packaging|11389531000|498334000|2023-03-31
+B|2023|Precision Coating|786261000|177508000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|521943000|62778000|2023-03-31
+B|2024|Packaging|12150267000|879857000|2024-03-31
+B|2024|Precision Coating|824958000|217091000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|532156000|88470000|2024-03-31
+B|2025|Packaging|12956613000|1253753000|2025-03-31
+B|2025|Precision Coating|1140453000|384941000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|485161000|48382000|2025-03-31

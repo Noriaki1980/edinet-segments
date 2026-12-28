@@ -1,0 +1,23 @@
+#|7758|株式会社セコニック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Electronics Manufacturing Service, Reportable segments [member]|1943000000|-94000000|2017-03-31
+B|2017|Optical And Electronic Instrument, Reportable segments [member]|3623000000|580000000|2017-03-31
+B|2017|Parts Technology, Reportable segments [member]|2000000000|54000000|2017-03-31
+B|2017|Software, Reportable segments [member]|106000000|9000000|2017-03-31
+B|2017|Real Estate Rental, Reportable segments [member]|213000000|194000000|2017-03-31
+B|2018|Electronics Manufacturing Service, Reportable segments [member]|2323000000|-52000000|2018-03-31
+B|2018|Optical And Electronic Instrument, Reportable segments [member]|3054000000|504000000|2018-03-31
+B|2018|Parts Technology, Reportable segments [member]|1552000000|-9000000|2018-03-31
+B|2018|Software, Reportable segments [member]|125000000|23000000|2018-03-31
+B|2018|Real Estate Rental, Reportable segments [member]|217000000|208000000|2018-03-31
+B|2019|Self development, Reportable segment [member]|2505000000|212000000|2019-03-31
+B|2019|Manufacture on assignment, Reportable segment [member]|3759000000|-37000000|2019-03-31
+B|2019|Software, Reportable segments [member]|142000000|16000000|2019-03-31
+B|2019|Real Estate Rental, Reportable segments [member]|282000000|245000000|2019-03-31
+B|2020|Self development, Reportable segment [member]|2508000000|-118000000|2020-03-31
+B|2020|Manufacture on assignment, Reportable segment [member]|3548000000|-103000000|2020-03-31
+B|2020|Real Estate Rental, Reportable segments [member]|289000000|231000000|2020-03-31
+B|2020|Software, Reportable segments [member]|30000000|0|2020-03-31
+B|2020|Adjustments|0|-107000000|2020-03-31
+B|2021|Self development, Reportable segment [member]|2680000000|-3000000|2021-03-31
+B|2021|Manufacture on assignment, Reportable segment [member]|2889000000|-8000000|2021-03-31
+B|2021|Real Estate Rental, Reportable segments [member]|293000000|231000000|2021-03-31

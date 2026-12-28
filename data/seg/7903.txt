@@ -1,0 +1,13 @@
+#|7903|名古屋木材株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Sales headquarters|4513646000|-112068000|2017-03-31
+B|2017|Market haedquarters|196353000|-92655000|2017-03-31
+B|2017|Real estate business|284556000|248182000|2017-03-31
+B|2018|Sales headquarters|4349193000|-98096000|2018-03-31
+B|2018|Market haedquarters|514589000|-42703000|2018-03-31
+B|2018|Real estate business|299194000|259523000|2018-03-31
+B|2019|Sales headquarters|4296692000|-113849000|2019-03-31
+B|2019|Market haedquarters|280676000|-215202000|2019-03-31
+B|2019|Real estate business|306080000|268269000|2019-03-31
+B|2020|Sales headquarters|3805913000|-62141000|2020-03-31
+B|2020|Development planning division|910650000|196582000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11738000|10308000|2020-03-31

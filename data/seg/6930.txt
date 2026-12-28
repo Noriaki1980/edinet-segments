@@ -1,0 +1,19 @@
+#|6930|日本アンテナ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Transmission and Reception Equipment Manufacturing Business|10767000000|308000000|2017-03-31
+B|2017|Engineering Business|3284000000|137000000|2017-03-31
+B|2018|Transmission and Reception Equipment Manufacturing Business|11572000000|636000000|2018-03-31
+B|2018|Engineering Business|2783000000|317000000|2018-03-31
+B|2019|Transmission and Reception Equipment Manufacturing Business|13702000000|1561000000|2019-03-31
+B|2019|Engineering Business|2989000000|409000000|2019-03-31
+B|2020|Transmission and Reception Equipment Manufacturing Business|14012000000|1548000000|2020-03-31
+B|2020|Engineering Business|2522000000|181000000|2020-03-31
+B|2021|Transmission and Reception Equipment Sales Business|13363000000|1518000000|2021-03-31
+B|2021|Solution Business|1934000000|75000000|2021-03-31
+B|2022|Transmission and Reception Equipment Sales Business|10648000000|-107000000|2022-03-31
+B|2022|Solution Business|1957000000|200000000|2022-03-31
+B|2023|Transmission and Reception Equipment Sales Business|10195000000|-825000000|2023-03-31
+B|2023|Solution Business|1875000000|263000000|2023-03-31
+B|2024|Transmission and Reception Equipment Sales Business|9741000000|-815000000|2024-03-31
+B|2024|Solution Business|1645000000|160000000|2024-03-31
+B|2025|Transmission and Reception Equipment Sales Business|9061000000|1278000000|2025-03-31
+B|2025|Solution Business|1630000000|238000000|2025-03-31

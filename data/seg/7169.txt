@@ -1,0 +1,19 @@
+#|7169|株式会社NFCホールディングス|IFRS|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 5 FYs
+B|2018|Insurance Service business|19573000000|4555000000|2018-03-31
+B|2018|Dispatching business|4464000000|796000000|2018-03-31
+B|2018|information technology business|2969000000|647000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|496000000|-130000000|2018-03-31
+B|2019|Insurance Service business|19996000000|3968000000|2019-03-31
+B|2019|Dispatching business|4558000000|991000000|2019-03-31
+B|2019|information technology business|3184000000|205000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|256000000|195000000|2019-03-31
+B|2020|Insurance Service business|19336000000|2182000000|2020-03-31
+B|2020|Dispatching business|4782000000|1024000000|2020-03-31
+B|2020|information technology business|3638000000|447000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|403000000|323000000|2020-03-31
+B|2021|Insurance Service business|20448000000|2224000000|2021-03-31
+B|2021|Dispatching business|4037000000|1201000000|2021-03-31
+B|2021|information technology business|3585000000|447000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|374000000|-239000000|2021-03-31
+B|2022|Insurance agency related business|21734000000|3482000000|2022-03-31
+B|2022|Small amount short term insurance business|1062000000|-1867000000|2022-03-31

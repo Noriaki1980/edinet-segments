@@ -1,0 +1,7 @@
+#|7913|図書印刷株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Communication Design, Reportable segment [member]|51883000000|411000000|2017-03-31
+B|2017|Educational Solution, Reportable segment [member]|1958000000|-131000000|2017-03-31
+B|2018|Communication Design, Reportable segment [member]|49588000000|-122000000|2018-03-31
+B|2018|Educational Solution, Reportable segment [member]|4096000000|181000000|2018-03-31
+B|2019|Communication Design, Reportable segment [member]|47229000000|340000000|2019-03-31
+B|2019|Educational Solution, Reportable segment [member]|5206000000|-366000000|2019-03-31

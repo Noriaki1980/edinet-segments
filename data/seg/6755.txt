@@ -1,0 +1,28 @@
+#|6755|株式会社富士通ゼネラル|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Air conditioners|232380000000|24612000000|2017-03-31
+B|2017|Telecommunications and Electronic devices|26247000000|2449000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1426000000|-571000000|2017-03-31
+B|2018|Air conditioners|234955000000|16210000000|2018-03-31
+B|2018|Telecommunications and Electronic devices|25869000000|2618000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1515000000|1378000000|2018-03-31
+B|2019|Air conditioners|224915000000|10820000000|2019-03-31
+B|2019|Telecommunications and Electronic devices|25970000000|2725000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1781000000|1042000000|2019-03-31
+B|2020|Air conditioners|230148000000|10493000000|2020-03-31
+B|2020|Telecommunications and Electronic devices|30105000000|3907000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1863000000|540000000|2020-03-31
+B|2021|Air conditioners|233157000000|14016000000|2021-03-31
+B|2021|Telecommunications and Electronic devices|30293000000|4042000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2001000000|678000000|2021-03-31
+B|2022|Air conditioners|252453000000|5152000000|2022-03-31
+B|2022|Telecommunications and Electronic devices|29214000000|2170000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2460000000|1120000000|2022-03-31
+B|2023|Air conditioners|338439000000|11951000000|2023-03-31
+B|2023|Telecommunications and Electronic devices|29938000000|1807000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2640000000|1340000000|2023-03-31
+B|2024|Air conditioners|280539000000|730000000|2024-03-31
+B|2024|Telecommunications and Electronic devices|33206000000|4433000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2731000000|583000000|2024-03-31
+B|2025|Air conditioners|315795000000|7434000000|2025-03-31
+B|2025|Tech Solutions Business|35485000000|5972000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2805000000|1065000000|2025-03-31

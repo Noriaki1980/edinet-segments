@@ -1,0 +1,6 @@
+#|7339|アイペットホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 2 FYs
+B|2021|non-life insurance|22740000000|22745000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|137000000|263000000|2021-03-31
+B|2022|non-life insurance|28059000000|28063000000|2022-03-31
+B|2022|Petsallright|609000000|609000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5000000|198000000|2022-03-31

@@ -1,0 +1,25 @@
+#|7705|ジーエルサイエンス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Analytical equipment, Reportable segments[member]|12792357000|1078176000|2017-03-31
+B|2017|Semiconductor, Reportable segments[member]|6579184000|723165000|2017-03-31
+B|2017|Automatic Identification, Reportable segments[member]|1211370000|2422000|2017-03-31
+B|2018|Analytical equipment, Reportable segments[member]|13856113000|1254405000|2018-03-31
+B|2018|Semiconductor, Reportable segments[member]|7818632000|1131285000|2018-03-31
+B|2018|Automatic Identification, Reportable segments[member]|1264161000|33801000|2018-03-31
+B|2019|Analytical equipment, Reportable segments[member]|14478819000|1296930000|2019-03-31
+B|2019|Semiconductor, Reportable segments[member]|9057599000|1648150000|2019-03-31
+B|2019|Automatic Identification, Reportable segments[member]|1264330000|40180000|2019-03-31
+B|2020|Analytical equipment, Reportable segments[member]|15161635000|1291686000|2020-03-31
+B|2020|Semiconductor, Reportable segments[member]|9018459000|1419139000|2020-03-31
+B|2020|Automatic Identification, Reportable segments[member]|1350382000|32000|2020-03-31
+B|2021|Analytical equipment, Reportable segments[member]|15246274000|1455047000|2021-03-31
+B|2021|Semiconductor, Reportable segments[member]|12732712000|2446150000|2021-03-31
+B|2021|Automatic Identification, Reportable segments[member]|1238296000|-54015000|2021-03-31
+B|2022|Analytical equipment, Reportable segments[member]|15968410000|1555917000|2022-03-31
+B|2022|Semiconductor, Reportable segments[member]|15758295000|3161223000|2022-03-31
+B|2022|Automatic Identification, Reportable segments[member]|1393099000|80952000|2022-03-31
+B|2023|Analytical equipment|17163172000|1888586000|2023-03-31
+B|2023|Semiconductor|20003297000|4068268000|2023-03-31
+B|2023|Automatic Identification|1513370000|67776000|2023-03-31
+B|2024|Analytical equipment|18281851000|1962743000|2024-03-31
+B|2024|Semiconductor|17029977000|3615698000|2024-03-31
+B|2024|Automatic Identification|1836344000|134522000|2024-03-31

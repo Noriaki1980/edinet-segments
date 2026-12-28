@@ -1,0 +1,9 @@
+#|7703|川澄化学工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Blood Transfusion and Endovascular|11117000000|849000000|2017-03-31
+B|2017|Hemodialysis and Plasmapheresis|13609000000|74000000|2017-03-31
+B|2018|Blood Transfusion and Endovascular|11638000000|689000000|2018-03-31
+B|2018|Hemodialysis and Plasmapheresis|13798000000|-1000000|2018-03-31
+B|2019|Blood Transfusion and Endovascular|11395000000|513000000|2019-03-31
+B|2019|Hemodialysis and Plasmapheresis|12708000000|84000000|2019-03-31
+B|2020|Blood Transfusion and Endovascular|11118000000|433000000|2020-03-31
+B|2020|Hemodialysis and Plasmapheresis|11205000000|215000000|2020-03-31

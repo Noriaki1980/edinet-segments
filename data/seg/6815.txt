@@ -1,0 +1,16 @@
+#|6815|ユニデンホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+B|2017|ElectronicsBusiness, Reportable segments[member]|11969000000|822000000|2017-03-31
+B|2017|RealEstateBusiness, Reportable segments[member]|1122000000|419000000|2017-03-31
+B|2018|ElectronicsBusiness, Reportable segments[member]|12679000000|1412000000|2018-03-31
+B|2018|RealEstateBusiness, Reportable segments[member]|2462000000|581000000|2018-03-31
+B|2019|ElectronicsBusiness, Reportable segments[member]|13029000000|1378000000|2019-03-31
+B|2019|RealEstateBusiness, Reportable segments[member]|8232000000|1269000000|2019-03-31
+B|2020|ElectronicsBusiness, Reportable segments[member]|10648000000|-355000000|2020-03-31
+B|2020|RealEstateBusiness, Reportable segments[member]|9386000000|899000000|2020-03-31
+B|2021|ElectronicsBusiness, Reportable segments[member]|10590000000|847000000|2021-03-31
+B|2021|RealEstateBusiness, Reportable segments[member]|8680000000|595000000|2021-03-31
+B|2022|Japan, Reportable segment [member]|1028000000|317000000|2022-03-31
+B|2022|North America, Central and South America, Reportable segment [member]|6633000000|453000000|2022-03-31
+B|2022|Asia,Other regions, Reportable segment [member]|721000000|158000000|2022-03-31
+B|2022|Oceania, Reportable segment [member]|3964000000|462000000|2022-03-31
+B|2022|Europe,Middle East, Reportable segment [member]|538000000|80000000|2022-03-31

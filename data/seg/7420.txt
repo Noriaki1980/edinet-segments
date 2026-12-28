@@ -1,0 +1,25 @@
+#|7420|佐鳥電機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-05-31 · 9 FYs
+B|2017|Domestic, Reportable segments [member]|71413000000|688000000|2017-05-31
+B|2017|Overseas, Reportable segments [member]|36567000000|0|2017-05-31
+B|2018|Device solution, Reportable segment [member]|91840000000|172000000|2018-05-31
+B|2018|System solution, Reportable segment [member]|23530000000|227000000|2018-05-31
+B|2019|Device solution, Reportable segment [member]|92986000000|264000000|2019-05-31
+B|2019|System solution, Reportable segment [member]|23708000000|392000000|2019-05-31
+B|2020|Device solution, Reportable segment [member]|86338000000|281000000|2020-05-31
+B|2020|System solution, Reportable segment [member]|20791000000|233000000|2020-05-31
+B|2021|Device solution, Reportable segment [member]|85607000000|1090000000|2021-05-31
+B|2021|System solution, Reportable segment [member]|20236000000|-196000000|2021-05-31
+B|2022|Device solution, Reportable segment [member]|103273000000|2760000000|2022-05-31
+B|2022|System solution, Reportable segment [member]|22577000000|-157000000|2022-05-31
+B|2023|The Industrial Infrastructure business, Reportable segment [member]|31011000000|1132000000|2023-05-31
+B|2023|Enterprise business, Reportable segment [member]|51163000000|2099000000|2023-05-31
+B|2023|Mobility business, Reportable segment [member]|16544000000|1306000000|2023-05-31
+B|2023|Global business, Reportable segment [member]|47616000000|485000000|2023-05-31
+B|2024|The Industrial Infrastructure business|29676000000|1594000000|2024-05-31
+B|2024|Enterprise business|43313000000|2065000000|2024-05-31
+B|2024|Mobility business|31207000000|1824000000|2024-05-31
+B|2024|Global business|43915000000|579000000|2024-05-31
+B|2025|The Industrial Infrastructure business|28663000000|1352000000|2025-05-31
+B|2025|Enterprise business|39125000000|1206000000|2025-05-31
+B|2025|Mobility business|39452000000|1504000000|2025-05-31
+B|2025|Global business|49001000000|991000000|2025-05-31

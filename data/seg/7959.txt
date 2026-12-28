@@ -1,0 +1,16 @@
+#|7959|株式会社オリバー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-10-20 · 5 FYs
+B|2016|Furniture and Interior Business|22461084000|2192251000|2016-10-20
+B|2016|Broadcast and Communication Business|2519734000|459457000|2016-10-20
+B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9450000|5091000|2016-10-20
+B|2017|Furniture and Interior Business|21908044000|1568252000|2017-10-20
+B|2017|Broadcast and Communication Business|2525580000|431672000|2017-10-20
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9552000|5496000|2017-10-20
+B|2018|Furniture and Interior Business|23913487000|1660655000|2018-10-20
+B|2018|Broadcast and Communication Business|2609663000|436307000|2018-10-20
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|78488000|49341000|2018-10-20
+B|2019|Furniture and Interior Business|24665075000|1810220000|2019-10-20
+B|2019|Broadcast and Communication Business|2611182000|377743000|2019-10-20
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|78558000|48794000|2019-10-20
+B|2020|Furniture and Interior Business|24173949000|1491017000|2020-10-20
+B|2020|Broadcast and Communication Business|2634735000|407691000|2020-10-20
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|100647000|61050000|2020-10-20

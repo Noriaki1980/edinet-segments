@@ -1,0 +1,28 @@
+#|7205|日野自動車株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Japan|1168480000000|43897000000|2017-03-31
+B|2017|Asia|314763000000|17388000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|200477000000|7971000000|2017-03-31
+B|2018|Japan|1211772000000|48999000000|2018-03-31
+B|2018|Asia|388278000000|21828000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|237931000000|10652000000|2018-03-31
+B|2019|Japan|1301537000000|54789000000|2019-03-31
+B|2019|Asia|417477000000|22887000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|262315000000|8763000000|2019-03-31
+B|2020|Japan|1228953000000|36112000000|2020-03-31
+B|2020|Asia|347703000000|15968000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|238941000000|2959000000|2020-03-31
+B|2021|Japan|1079291000000|9931000000|2021-03-31
+B|2021|Asia|276329000000|4435000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|142821000000|-4765000000|2021-03-31
+B|2022|Japan|902541000000|19778000000|2022-03-31
+B|2022|Asia|384945000000|22900000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|172219000000|-6769000000|2022-03-31
+B|2023|Japan|733124000000|2529000000|2023-03-31
+B|2023|Asia|517771000000|42113000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|256439000000|-17592000000|2023-03-31
+B|2024|Japan|786434000000|-15640000000|2024-03-31
+B|2024|Asia|451537000000|31901000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|278283000000|-26321000000|2024-03-31
+B|2025|Japan|951304000000|28353000000|2025-03-31
+B|2025|Asia|414151000000|24601000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|331773000000|6475000000|2025-03-31

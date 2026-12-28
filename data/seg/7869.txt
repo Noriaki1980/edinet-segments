@@ -1,0 +1,9 @@
+#|7869|日本フォームサービス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-09-30 · 4 FYs
+B|2017|Cabinet rack, machinery and equipment related, Reportable segments[member]|2116347000|30970000|2017-09-30
+B|2017|Nursing business, Reportable segments[member]|632477000|-26098000|2017-09-30
+B|2018|Cabinet rack, machinery and equipment related, Reportable segments[member]|2144704000|-38915000|2018-09-30
+B|2018|Nursing business, Reportable segments[member]|627290000|4439000|2018-09-30
+B|2019|Cabinet rack, machinery and equipment related, Reportable segments[member]|2441924000|121523000|2019-09-30
+B|2019|Nursing business, Reportable segments[member]|687319000|-40007000|2019-09-30
+B|2020|Manufacturing business, Reportable segment [member]|2168855000|144616000|2020-09-30
+B|2020|Care business, Reportable segment [member]|676726000|-40160000|2020-09-30
