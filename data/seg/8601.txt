@@ -1,0 +1,44 @@
+#|8601|株式会社大和証券グループ本社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Retail, Reportable segments [member]|187941000000|51331000000|2018-03-31
+B|2018|Wholesale, Reportable segments [member]|170862000000|45373000000|2018-03-31
+B|2018|Asset management, Reportable segments [member]|72354000000|29119000000|2018-03-31
+B|2018|Investment, Reportable segments [member]|27923000000|24499000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25750000000|367000000|2018-03-31
+B|2019|Retail, Reportable segments [member]|160686000000|24674000000|2019-03-31
+B|2019|Wholesale, Reportable segments [member]|158222000000|25400000000|2019-03-31
+B|2019|Asset management, Reportable segments [member]|67968000000|28359000000|2019-03-31
+B|2019|Investment, Reportable segments [member]|2444000000|-1093000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34866000000|6844000000|2019-03-31
+B|2020|Retail, Reportable segments [member]|144824000000|6405000000|2020-03-31
+B|2020|Wholesale, Reportable segments [member]|170777000000|38034000000|2020-03-31
+B|2020|Asset management, Reportable segments [member]|64733000000|26580000000|2020-03-31
+B|2020|Investment, Reportable segments [member]|4153000000|-877000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26128000000|1444000000|2020-03-31
+B|2021|Retail|150290000000|20070000000|2021-03-31
+B|2021|Wholesale|215368000000|74737000000|2021-03-31
+B|2021|Asset management|65227000000|32775000000|2021-03-31
+B|2021|Investment|7139000000|1123000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12121000000|-16236000000|2021-03-31
+B|2022|Retail|167981000000|41807000000|2022-03-31
+B|2022|Wholesale|195805000000|50951000000|2022-03-31
+B|2022|Asset management|85158000000|45253000000|2022-03-31
+B|2022|Investment|13591000000|7192000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19373000000|-10622000000|2022-03-31
+B|2023|Retail|140526000000|25886000000|2023-03-31
+B|2023|Wholesale|160535000000|2822000000|2023-03-31
+B|2023|Asset management|82746000000|44526000000|2023-03-31
+B|2023|Investment|19392000000|13068000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37729000000|1362000000|2023-03-31
+B|2024|Retail|180994000000|58924000000|2024-03-31
+B|2024|Wholesale|218915000000|44037000000|2024-03-31
+B|2024|Asset management|86215000000|45940000000|2024-03-31
+B|2024|Investment|28316000000|19669000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|48967000000|7495000000|2024-03-31
+B|2025|Wealth Management|240343000000|80664000000|2025-03-31
+B|2025|Asset management|124303000000|77418000000|2025-03-31
+B|2025|Global Markets Investment Banking|232250000000|42738000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16887000000|3406000000|2025-03-31
+B|2026|Wealth Management|278025000000|112033000000|2026-03-31
+B|2026|Asset management|134912000000|65432000000|2026-03-31
+B|2026|Global Markets Investment Banking|255511000000|58995000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15226000000|-2919000000|2026-03-31

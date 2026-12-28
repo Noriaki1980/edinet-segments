@@ -1,0 +1,37 @@
+#|8522|株式会社　名古屋銀行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Banking|44994000000|6072000000|2018-03-31
+B|2018|Leasing|15679000000|668000000|2018-03-31
+B|2018|Credit Card|2411000000|1138000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|9000000|2018-03-31
+B|2019|Banking|47549000000|8648000000|2019-03-31
+B|2019|Leasing|16872000000|697000000|2019-03-31
+B|2019|Credit Card|2203000000|704000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|11000000|2019-03-31
+B|2020|Banking|46404000000|6070000000|2020-03-31
+B|2020|Leasing|18325000000|475000000|2020-03-31
+B|2020|Credit Card|2313000000|729000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|18000000|2020-03-31
+B|2021|Banking|47991000000|9143000000|2021-03-31
+B|2021|Leasing|19082000000|677000000|2021-03-31
+B|2021|Credit Card|2106000000|843000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6000000|20000000|2021-03-31
+B|2022|Banking|54050000000|15188000000|2022-03-31
+B|2022|Leasing|19151000000|2532000000|2022-03-31
+B|2022|Credit Card|2015000000|513000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2550000000|222000000|2022-03-31
+B|2023|Banking|55769000000|10713000000|2023-03-31
+B|2023|Leasing|19147000000|559000000|2023-03-31
+B|2023|Credit Card|2116000000|735000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2730000000|477000000|2023-03-31
+B|2024|Banking|74858000000|13643000000|2024-03-31
+B|2024|Leasing|20635000000|463000000|2024-03-31
+B|2024|Credit Card|2216000000|680000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3565000000|512000000|2024-03-31
+B|2025|Banking|74768000000|19967000000|2025-03-31
+B|2025|Leasing|22337000000|843000000|2025-03-31
+B|2025|Credit Card|2290000000|544000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3400000000|316000000|2025-03-31
+B|2026|Banking|96049000000|27239000000|2026-03-31
+B|2026|Leasing|22935000000|752000000|2026-03-31
+B|2026|Credit Card|2268000000|591000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3253000000|315000000|2026-03-31

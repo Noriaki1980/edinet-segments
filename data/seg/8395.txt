@@ -1,0 +1,37 @@
+#|8395|株式会社佐賀銀行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Banking, Reportable segment [member]|35223000000|11278000000|2018-03-31
+B|2018|Leasing, Reportable segment [member]|3756000000|925000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|642000000|1074000000|2018-03-31
+B|2019|Banking, Reportable segment [member]|38597000000|3250000000|2019-03-31
+B|2019|Leasing, Reportable segment [member]|7477000000|-4000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|590000000|473000000|2019-03-31
+B|2020|Banking, Reportable segment [member]|33096000000|4233000000|2020-03-31
+B|2020|Leasing, Reportable segment [member]|7692000000|99000000|2020-03-31
+B|2020|Credit guarantee, Reportable segment [member]|287000000|424000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|323000000|104000000|2020-03-31
+B|2021|Banking, Reportable segment [member]|32715000000|3765000000|2021-03-31
+B|2021|Leasing, Reportable segment [member]|7793000000|270000000|2021-03-31
+B|2021|Credit guarantee, Reportable segment [member]|281000000|468000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|364000000|92000000|2021-03-31
+B|2022|Banking, Reportable segment [member]|35441000000|6643000000|2022-03-31
+B|2022|Leasing, Reportable segment [member]|7682000000|244000000|2022-03-31
+B|2022|Credit guarantee, Reportable segment [member]|287000000|497000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|450000000|102000000|2022-03-31
+B|2023|Banking|39195000000|7127000000|2023-03-31
+B|2023|Leasing|7605000000|181000000|2023-03-31
+B|2023|Credit guarantee|323000000|404000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|549000000|65000000|2023-03-31
+B|2024|Banking|44686000000|7109000000|2024-03-31
+B|2024|Leasing|7465000000|209000000|2024-03-31
+B|2024|Credit guarantee|416000000|584000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|443000000|108000000|2024-03-31
+B|2024|Adjustments|0|-441000000|2024-03-31
+B|2025|Banking|46768000000|10140000000|2025-03-31
+B|2025|Leasing|7601000000|312000000|2025-03-31
+B|2025|Credit guarantee|403000000|444000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|472000000|104000000|2025-03-31
+B|2025|Adjustments|-14000000|0|2025-03-31
+B|2026|Banking, Reportable segment [member]|63008000000|11461000000|2026-03-31
+B|2026|Leasing|7787000000|319000000|2026-03-31
+B|2026|Credit guarantee, Reportable segment [member]|431000000|345000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|619000000|138000000|2026-03-31

@@ -1,0 +1,34 @@
+#|8562|株式会社福島銀行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Banking, Reportable segments [member]|11765000000|-1577000000|2018-03-31
+B|2018|Leasing, Reportable segments [member]|1579000000|124000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|174000000|-28000000|2018-03-31
+B|2018|Adjustments|98000000|125000000|2018-03-31
+B|2019|Banking, Reportable segments [member]|10923000000|322000000|2019-03-31
+B|2019|Leasing, Reportable segments [member]|1603000000|65000000|2019-03-31
+B|2019|Credit card,credit guarantee, Reportable segment [member]|213000000|6000000|2019-03-31
+B|2019|Adjustments|82000000|125000000|2019-03-31
+B|2020|Banking, Reportable segments [member]|11421000000|11492000000|2020-03-31
+B|2020|Leasing, Reportable segments [member]|1896000000|1971000000|2020-03-31
+B|2020|Credit card,credit guarantee, Reportable segment [member]|185000000|186000000|2020-03-31
+B|2020|Adjustments|-28000000|-176000000|2020-03-31
+B|2021|Banking, Reportable segments [member]|11131000000|11230000000|2021-03-31
+B|2021|Leasing, Reportable segments [member]|2038000000|2120000000|2021-03-31
+B|2021|Credit card,credit guarantee, Reportable segment [member]|152000000|154000000|2021-03-31
+B|2021|Adjustments|-9000000|-191000000|2021-03-31
+B|2022|Banking, Reportable segments [member]|10724000000|10813000000|2022-03-31
+B|2022|Leasing, Reportable segments [member]|2327000000|2407000000|2022-03-31
+B|2022|Credit card,credit guarantee, Reportable segment [member]|142000000|143000000|2022-03-31
+B|2022|Adjustments|-15000000|-185000000|2022-03-31
+B|2023|Banking, Reportable segments [member]|10660000000|10727000000|2023-03-31
+B|2023|Leasing, Reportable segments [member]|2496000000|2572000000|2023-03-31
+B|2023|Credit card,credit guarantee, Reportable segment [member]|136000000|137000000|2023-03-31
+B|2023|Adjustments|-2000000|-145000000|2023-03-31
+B|2024|Banking|10754000000|10817000000|2024-03-31
+B|2024|Leasing|2425000000|2500000000|2024-03-31
+B|2024|Credit card,credit guarantee|123000000|124000000|2024-03-31
+B|2025|Banking|10963000000|11028000000|2025-03-31
+B|2025|Leasing|2332000000|2405000000|2025-03-31
+B|2025|Credit card,credit guarantee|121000000|122000000|2025-03-31
+B|2026|Banking|12799000000|12881000000|2026-03-31
+B|2026|Leasing, Reportable segments [member]|2260000000|2334000000|2026-03-31
+B|2026|Credit card,credit guarantee|116000000|116000000|2026-03-31

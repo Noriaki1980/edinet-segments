@@ -1,0 +1,50 @@
+#|8473|ＳＢＩホールディングス株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Financial Services Business|214509000000||2018-03-31
+B|2018|Asset Management Business|117167000000||2018-03-31
+B|2018|Biotechnology-related Business|3967000000||2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1212000000||2018-03-31
+B|2018|Elimination or Corporate|162000000||2018-03-31
+B|2019|Biotechnology-related Business|3287000000||2019-03-31
+B|2019|Financial Services Business|225824000000||2019-03-31
+B|2019|Asset Management Business|118244000000||2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3518000000||2019-03-31
+B|2019|Elimination or Corporate|538000000||2019-03-31
+B|2020|Financial Services Business|244624000000||2020-03-31
+B|2020|Asset Management Business|115372000000||2020-03-31
+B|2020|Biotechnology-related Business|3703000000||2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4785000000||2020-03-31
+B|2020|Elimination or Corporate|-429000000||2020-03-31
+B|2021|Financial Services Business|309168000000||2021-03-31
+B|2021|Asset Management Business|207852000000||2021-03-31
+B|2021|Biotechnology, Healthcare and Medical Informatics Business|5303000000||2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19283000000||2021-03-31
+B|2021|Elimination or Corporate|-461000000||2021-03-31
+B|2022|Financial Services Business|393822000000||2022-03-31
+B|2022|Asset Management Business|317581000000||2022-03-31
+B|2022|Biotechnology, Healthcare and Medical Informatics Business|9218000000||2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43370000000||2022-03-31
+B|2022|Elimination or Corporate|-373000000||2022-03-31
+B|2023|Financial Services Business|881680000000||2023-03-31
+B|2023|Asset Management Business|27581000000||2023-03-31
+B|2023|Investment Business|36528000000||2023-03-31
+B|2023|Crypto-asset Business|30796000000||2023-03-31
+B|2023|Non-Financial Business|24248000000||2023-03-31
+B|2023|Elimination or Corporate|-2274000000||2023-03-31
+B|2024|Financial Services Business|1025934000000||2024-03-31
+B|2024|Asset Management Business|29109000000||2024-03-31
+B|2024|Investment Business|88007000000||2024-03-31
+B|2024|Crypto-asset Business|57056000000||2024-03-31
+B|2024|Next Gen Business|24020000000||2024-03-31
+B|2024|Elimination or Corporate|-13622000000||2024-03-31
+B|2025|Financial Services Business|1190164000000||2025-03-31
+B|2025|Asset Management Business|33338000000||2025-03-31
+B|2025|Investment Business|111313000000||2025-03-31
+B|2025|Crypto-asset Business|80652000000||2025-03-31
+B|2025|Next Gen Business|27234000000||2025-03-31
+B|2025|Elimination or Corporate|1032000000||2025-03-31
+B|2026|Financial Services Business|1569773000000||2026-03-31
+B|2026|Asset Management Business|40356000000||2026-03-31
+B|2026|PE Investment Business|155757000000||2026-03-31
+B|2026|Crypto-asset Business|89319000000||2026-03-31
+B|2026|Next Gen Business|51519000000||2026-03-31
+B|2026|Elimination or Corporate|-10117000000||2026-03-31

@@ -1,0 +1,45 @@
+#|8439|東京センチュリー株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Leasing and installment, Reportable segments [member]|959812000000|59496000000|2018-03-31
+B|2018|Finance, Reportable segments [member]|27306000000|15770000000|2018-03-31
+B|2018|Other|25081000000|7260000000|2018-03-31
+B|2019|Leasing and installment, Reportable segments [member]|980532000000|58670000000|2019-03-31
+B|2019|Finance, Reportable segments [member]|32668000000|19375000000|2019-03-31
+B|2019|Other|54411000000|12127000000|2019-03-31
+B|2020|Equipment leasing, Reportable segment [member]|503592000000|28184000000|2020-03-31
+B|2020|Mobility and fleet management, Reportable segment [member]|350773000000|21928000000|2020-03-31
+B|2020|Specialty financing, Reportable segment [member]|218542000000|44449000000|2020-03-31
+B|2020|International business, Reportable segment [member]|93353000000|7738000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|337000000|320000000|2020-03-31
+B|2021|Equipment leasing, Reportable segment [member]|525286000000|30434000000|2021-03-31
+B|2021|Mobility and fleet management, Reportable segment [member]|338874000000|11451000000|2021-03-31
+B|2021|Specialty financing, Reportable segment [member]|234131000000|38330000000|2021-03-31
+B|2021|International business, Reportable segment [member]|100384000000|10681000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1507000000|350000000|2021-03-31
+B|2022|Equipment leasing|512256000000|33939000000|2022-03-31
+B|2022|Mobility and fleet management, Reportable segment [member]|341169000000|19227000000|2022-03-31
+B|2022|Specialty financing|306952000000|29498000000|2022-03-31
+B|2022|International business|116749000000|18987000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|849000000|351000000|2022-03-31
+B|2023|Equipment leasing|481467000000|31740000000|2023-03-31
+B|2023|Mobility and fleet management, Reportable segment [member]|353515000000|27977000000|2023-03-31
+B|2023|Specialty financing, Reportable segment [member]|344103000000|57398000000|2023-03-31
+B|2023|International business|144883000000|-948000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|993000000|4669000000|2023-03-31
+B|2024|Equipment leasing, Reportable segment [member]|458612000000|24154000000|2024-03-31
+B|2024|Automobility|337165000000|16655000000|2024-03-31
+B|2024|Specialty financing|312184000000|29977000000|2024-03-31
+B|2024|International business|177392000000|10950000000|2024-03-31
+B|2024|Environmental infrastructure, Reportable segment [member]|59655000000|1892000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1102000000|1082000000|2024-03-31
+B|2025|Equipment leasing|449116000000|22836000000|2025-03-31
+B|2025|Automobility|300738000000|17685000000|2025-03-31
+B|2025|Specialty financing|334528000000|32872000000|2025-03-31
+B|2025|International business|222652000000|16300000000|2025-03-31
+B|2025|Environmental infrastructure|60846000000|81000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|752000000|1716000000|2025-03-31
+B|2026|Equipment leasing|462066000000|22810000000|2026-03-31
+B|2026|Automobility|314948000000|12131000000|2026-03-31
+B|2026|Specialty financing|342981000000|112179000000|2026-03-31
+B|2026|International business|270900000000|23540000000|2026-03-31
+B|2026|Environmental infrastructure|66081000000|-44450000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|691000000|2139000000|2026-03-31

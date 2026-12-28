@@ -1,0 +1,22 @@
+#|8550|株式会社栃木銀行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Banking, Reportable segments [member]|39757000000|3951000000|2020-03-31
+B|2020|Financial instruments business, Reportable segment [member]|1446000000|114000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1257000000|369000000|2020-03-31
+B|2021|Banking, Reportable segments [member]|36128000000|3404000000|2021-03-31
+B|2021|Financial instruments business, Reportable segment [member]|2554000000|792000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1555000000|350000000|2021-03-31
+B|2022|Banking|37008000000|4394000000|2022-03-31
+B|2022|Financial instruments business|3023000000|871000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1614000000|352000000|2022-03-31
+B|2023|Banking|40220000000|4368000000|2023-03-31
+B|2023|Financial instruments business|2239000000|312000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2761000000|410000000|2023-03-31
+B|2024|Banking|39789000000|3472000000|2024-03-31
+B|2024|Financial instruments business|2472000000|477000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3013000000|313000000|2024-03-31
+B|2025|Banking|39598000000|-24061000000|2025-03-31
+B|2025|Financial instruments business|2293000000|301000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3195000000|147000000|2025-03-31
+B|2026|Banking|47728000000|8865000000|2026-03-31
+B|2026|Financial instruments business|2801000000|602000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4021000000|579000000|2026-03-31

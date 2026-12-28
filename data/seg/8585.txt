@@ -1,0 +1,50 @@
+#|8585|株式会社オリエントコーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Installment credit|77512000000|61573000000|2018-03-31
+B|2018|Credit cards and direct cash loans|73495000000|60452000000|2018-03-31
+B|2018|Bank loan guarantee|43488000000|24760000000|2018-03-31
+B|2018|Settlement and guarantee|10872000000|6524000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11031000000|4523000000|2018-03-31
+B|2019|Credit cards and direct cash loans|77506000000|63208000000|2019-03-31
+B|2019|Settlement and guarantee|15876000000|7382000000|2019-03-31
+B|2019|Installment credit|77589000000|57674000000|2019-03-31
+B|2019|Bank loan guarantee|43816000000|21551000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9946000000|4162000000|2019-03-31
+B|2020|Credit cards and direct cash loans|79944000000|65167000000|2020-03-31
+B|2020|Settlement and guarantee|16881000000|7696000000|2020-03-31
+B|2020|Installment credit|80886000000|58766000000|2020-03-31
+B|2020|Bank loan guarantee|42292000000|21561000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9197000000|2506000000|2020-03-31
+B|2021|Credit cards and direct cash loans|71929000000|58566000000|2021-03-31
+B|2021|Settlement and guarantee|19041000000|8375000000|2021-03-31
+B|2021|Installment credit|80273000000|60554000000|2021-03-31
+B|2021|Bank loan guarantee|37782000000|20763000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7967000000|2811000000|2021-03-31
+B|2022|Credit cards and direct cash loans|70932000000|59797000000|2022-03-31
+B|2022|Settlement and guarantee|18309000000|9568000000|2022-03-31
+B|2022|Installment credit|84018000000|63782000000|2022-03-31
+B|2022|Bank loan guarantee|33123000000|19792000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8736000000|3469000000|2022-03-31
+B|2023|Settlement and guarantee|19813000000|10371000000|2023-03-31
+B|2023|overseas|10907000000|1052000000|2023-03-31
+B|2023|Credit cards and direct cash loans|70486000000|59729000000|2023-03-31
+B|2023|Installment credit|69625000000|54014000000|2023-03-31
+B|2023|Bank loan guarantee|32141000000|19059000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8370000000|2569000000|2023-03-31
+B|2024|Settlement and guarantee|22003000000|10234000000|2024-03-31
+B|2024|overseas|14355000000|-6272000000|2024-03-31
+B|2024|Credit cards and direct cash loans|71344000000|59354000000|2024-03-31
+B|2024|Installment credit|68556000000|49349000000|2024-03-31
+B|2024|Bank loan guarantee|33514000000|19858000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7812000000|2465000000|2024-03-31
+B|2025|Settlement and guarantee|25041000000|11621000000|2025-03-31
+B|2025|overseas|14924000000|-4550000000|2025-03-31
+B|2025|Credit cards and direct cash loans|69984000000|58090000000|2025-03-31
+B|2025|Installment credit|78233000000|39831000000|2025-03-31
+B|2025|Bank loan guarantee|35021000000|19327000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8441000000|4053000000|2025-03-31
+B|2026|Settlement and guarantee|26007000000|11669000000|2026-03-31
+B|2026|overseas|12495000000|-2192000000|2026-03-31
+B|2026|Credit cards and direct cash loans|71612000000|60014000000|2026-03-31
+B|2026|Installment credit|77002000000|38773000000|2026-03-31
+B|2026|Bank loan guarantee|37610000000|20888000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8386000000|2989000000|2026-03-31

@@ -1,0 +1,24 @@
+#|8542|株式会社トマト銀行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Banking business, Reportable segment [member]|17943000000|1842000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|425000000|183000000|2019-03-31
+B|2020|Banking business, Reportable segment [member]|17372000000|1761000000|2020-03-31
+B|2020|Llease, Reportable segment [member]|5080000000|226000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|239000000|21000000|2020-03-31
+B|2021|Banking business, Reportable segment [member]|16899000000|2025000000|2021-03-31
+B|2021|Llease, Reportable segment [member]|5465000000|260000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|215000000|23000000|2021-03-31
+B|2022|Banking business, Reportable segment [member]|16817000000|2237000000|2022-03-31
+B|2022|Llease, Reportable segment [member]|5766000000|244000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|233000000|15000000|2022-03-31
+B|2023|Banking business|16868000000|2466000000|2023-03-31
+B|2023|Leasing business|5926000000|318000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|247000000|11000000|2023-03-31
+B|2024|Banking business|17768000000|2100000000|2024-03-31
+B|2024|Leasing business|6043000000|254000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|253000000|21000000|2024-03-31
+B|2025|Banking business|19288000000|2287000000|2025-03-31
+B|2025|Leasing business|6118000000|349000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|254000000|16000000|2025-03-31
+B|2026|Banking business|20349000000|2575000000|2026-03-31
+B|2026|Leasing business|5964000000|311000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|263000000|10000000|2026-03-31

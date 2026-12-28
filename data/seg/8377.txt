@@ -1,0 +1,37 @@
+#|8377|株式会社ほくほくフィナンシャルグループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Hokuriku Bank|90102000000|91139000000|2018-03-31
+B|2018|Hokkaido Bank|77012000000|78222000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20359000000|24872000000|2018-03-31
+B|2018|Adjustments|-6558000000|-13317000000|2018-03-31
+B|2019|Hokuriku Bank|89229000000|90239000000|2019-03-31
+B|2019|Hokkaido Bank|74292000000|75519000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20267000000|24828000000|2019-03-31
+B|2019|Adjustments|-143000000|-6942000000|2019-03-31
+B|2020|Hokuriku Bank|87353000000|88528000000|2020-03-31
+B|2020|Hokkaido Bank|74206000000|74982000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21118000000|25885000000|2020-03-31
+B|2020|Adjustments|-275000000|-6994000000|2020-03-31
+B|2021|Hokuriku Bank|85281000000|86427000000|2021-03-31
+B|2021|Hokkaido Bank|70337000000|71572000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20518000000|25190000000|2021-03-31
+B|2021|Adjustments|-174000000|-7226000000|2021-03-31
+B|2022|Hokuriku Bank|87867000000|88998000000|2022-03-31
+B|2022|Hokkaido Bank|71637000000|72983000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20145000000|24453000000|2022-03-31
+B|2022|Adjustments|-1856000000|-8641000000|2022-03-31
+B|2023|Hokuriku Bank|96171000000|97217000000|2023-03-31
+B|2023|Hokkaido Bank|75641000000|76950000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19605000000|23355000000|2023-03-31
+B|2023|Adjustments|-3534000000|-9639000000|2023-03-31
+B|2024|Hokuriku Bank|99785000000|3677000000|2024-03-31
+B|2024|Hokkaido Bank|72736000000|3359000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23890000000|5000000|2024-03-31
+B|2024|Adjustments|-6307000000|-3368000000|2024-03-31
+B|2025|Hokuriku Bank|109707000000|110909000000|2025-03-31
+B|2025|Hokkaido Bank|77277000000|78313000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22101000000|26120000000|2025-03-31
+B|2025|Adjustments|1093000000|-5162000000|2025-03-31
+B|2026|Hokuriku Bank|153532000000|154962000000|2026-03-31
+B|2026|Hokkaido Bank|99636000000|100403000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24475000000|28292000000|2026-03-31
+B|2026|Adjustments|-175000000|-6190000000|2026-03-31

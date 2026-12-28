@@ -1,0 +1,28 @@
+#|8349|株式会社　東北銀行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Banking services|13915000000|946000000|2018-03-31
+B|2018|Leasing business|1035000000|26000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|615000000|88000000|2018-03-31
+B|2019|Banking services|12058000000|1551000000|2019-03-31
+B|2019|Leasing business|1117000000|53000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|664000000|169000000|2019-03-31
+B|2020|Banking services|11977000000|1824000000|2020-03-31
+B|2020|Leasing business|1039000000|39000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|721000000|150000000|2020-03-31
+B|2021|Banking services|11863000000|1738000000|2021-03-31
+B|2021|Leasing business|1021000000|32000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|663000000|126000000|2021-03-31
+B|2022|Banking services|12051000000|2061000000|2022-03-31
+B|2022|Leasing business|1098000000|-38000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|656000000|101000000|2022-03-31
+B|2023|Banking services|11968000000|2380000000|2023-03-31
+B|2023|Leasing business|917000000|122000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|594000000|73000000|2023-03-31
+B|2024|Banking services|12915000000|2102000000|2024-03-31
+B|2024|Leasing business|1272000000|73000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|538000000|73000000|2024-03-31
+B|2025|Banking services|13603000000|13676000000|2025-03-31
+B|2025|Leasing business|980000000|1031000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|444000000|467000000|2025-03-31
+B|2026|Banking services|16257000000|16342000000|2026-03-31
+B|2026|Leasing business|1212000000|1266000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|462000000|481000000|2026-03-31

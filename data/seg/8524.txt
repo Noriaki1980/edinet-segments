@@ -1,0 +1,36 @@
+#|8524|株式会社北洋銀行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Banking, Reportable segments [member]|113589000000|16082000000|2018-03-31
+B|2018|Leasing, Reportable segments [member]|27721000000|402000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2299000000|-668000000|2018-03-31
+B|2019|Banking|107715000000|19299000000|2019-03-31
+B|2019|Leasing|28275000000|649000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2566000000|451000000|2019-03-31
+B|2019|Adjustments|-195000000|-596000000|2019-03-31
+B|2020|Banking|107085000000|12627000000|2020-03-31
+B|2020|Leasing|27786000000|576000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3163000000|212000000|2020-03-31
+B|2020|Adjustments|0|-689000000|2020-03-31
+B|2021|Banking|102321000000|14119000000|2021-03-31
+B|2021|Leasing|28915000000|720000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4609000000|1572000000|2021-03-31
+B|2021|Adjustments|-226000000|-645000000|2021-03-31
+B|2022|Banking|98458000000|17852000000|2022-03-31
+B|2022|Leasing|21356000000|744000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5051000000|2011000000|2022-03-31
+B|2022|Adjustments|-405000000|-1360000000|2022-03-31
+B|2023|Banking|100265000000|17835000000|2023-03-31
+B|2023|Leasing|22288000000|742000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4188000000|546000000|2023-03-31
+B|2023|Adjustments|-8000000|-1812000000|2023-03-31
+B|2024|Banking|104442000000|17714000000|2024-03-31
+B|2024|Leasing|23672000000|993000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5126000000|941000000|2024-03-31
+B|2024|Adjustments|-126000000|-1043000000|2024-03-31
+B|2025|Banking|121122000000|26627000000|2025-03-31
+B|2025|Leasing|23251000000|855000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6263000000|1547000000|2025-03-31
+B|2025|Adjustments|0|-960000000|2025-03-31
+B|2026|Banking|204906000000|35940000000|2026-03-31
+B|2026|Leasing|24417000000|863000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6645000000|1643000000|2026-03-31
+B|2026|Adjustments|-42000000|-915000000|2026-03-31

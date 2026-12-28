@@ -1,0 +1,20 @@
+#|8362|株式会社福井銀行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Banking, Reportable segments [member]|37079000000|6790000000|2017-03-31
+B|2017|Leasing, Reportable segments [member]|7297000000|417000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|306000000|389000000|2017-03-31
+B|2017|Adjustments|0|82000000|2017-03-31
+B|2018|Banking, Reportable segments [member]|36689000000|5783000000|2018-03-31
+B|2018|Leasing, Reportable segments [member]|6994000000|344000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|298000000|64000000|2018-03-31
+B|2019|Banking, Reportable segments [member]|34219000000|4191000000|2019-03-31
+B|2019|Leasing, Reportable segments [member]|7076000000|220000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|303000000|66000000|2019-03-31
+B|2019|Adjustments|0|13000000|2019-03-31
+B|2020|Banking, Reportable segments [member]|33756000000|3051000000|2020-03-31
+B|2020|Leasing, Reportable segments [member]|6670000000|1305000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|302000000|248000000|2020-03-31
+B|2020|Adjustments|0|-1192000000|2020-03-31
+B|2021|Banking, Reportable segments [member]|34980000000|3855000000|2021-03-31
+B|2021|Leasing, Reportable segments [member]|7088000000|330000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|314000000|41000000|2021-03-31
+B|2021|Adjustments|-1000000|8000000|2021-03-31

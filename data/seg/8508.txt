@@ -1,0 +1,56 @@
+#|8508|Ｊトラスト株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2018|Financial Business in Japan|10554000000|4251000000|2018-12-31
+B|2018|Financial Business in South Korea and Mongolia|39515000000|4880000000|2018-12-31
+B|2018|Financial Business in Southeast Asia|13025000000|-17712000000|2018-12-31
+B|2018|General Entertainment Business|1520000000|-15000000|2018-12-31
+B|2018|Real Estate Business|6440000000|91000000|2018-12-31
+B|2018|Investment Business|1036000000|-20568000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2843000000|39000000|2018-12-31
+B|2019|Financial Business in Japan|10554000000|4251000000|2019-03-31
+B|2019|Financial Business in South Korea and Mongolia|39515000000|4880000000|2019-03-31
+B|2019|Financial Business in Southeast Asia|13025000000|-17712000000|2019-03-31
+B|2019|General Entertainment Business|1520000000|-15000000|2019-03-31
+B|2019|Real Estate Business|6440000000|91000000|2019-03-31
+B|2019|Investment Business|1036000000|-20568000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2843000000|39000000|2019-03-31
+B|2019|Financial Business in Japan|7673000000|3085000000|2019-12-31
+B|2019|Financial Business in South Korea and Mongolia|29563000000|7500000000|2019-12-31
+B|2019|Financial Business in Southeast Asia|9673000000|-4647000000|2019-12-31
+B|2019|General Entertainment Business|4847000000|-159000000|2019-12-31
+B|2019|Real Estate Business|4718000000|829000000|2019-12-31
+B|2019|Investment Business|734000000|-1768000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|895000000|-472000000|2019-12-31
+B|2020|Financial Business in Japan|10038000000|4860000000|2020-12-31
+B|2020|Financial Business in South Korea and Mongolia|5654000000|-330000000|2020-12-31
+B|2020|Financial Business in Southeast Asia|15885000000|-5541000000|2020-12-31
+B|2020|Investment Business|754000000|-1651000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|319000000|-161000000|2020-12-31
+B|2021|Financial Business in Japan|9780000000|4588000000|2021-12-31
+B|2021|Financial Business in South Korea and Mongolia|14798000000|3208000000|2021-12-31
+B|2021|Financial Business in Southeast Asia|16718000000|-6372000000|2021-12-31
+B|2021|Investment Business|410000000|5445000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|616000000|430000000|2021-12-31
+B|2022|Financial Business in Japan|11768000000|3931000000|2022-12-31
+B|2022|Financial Business in South Korea and Mongolia|38443000000|14437000000|2022-12-31
+B|2022|Financial Business in Southeast Asia|29063000000|58000000|2022-12-31
+B|2022|Investment Business|0|-2205000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3143000000|202000000|2022-12-31
+B|2023|Financial Business in Japan|14025000000|4656000000|2023-12-31
+B|2023|Financial Business in South Korea and Mongolia|47484000000|-3334000000|2023-12-31
+B|2023|Financial Business in Southeast Asia|38403000000|-1019000000|2023-12-31
+B|2023|Real Estate Business|13998000000|10810000000|2023-12-31
+B|2023|Investment Business|101000000|-2072000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|265000000|-55000000|2023-12-31
+B|2024|Financial Business in Japan|16593000000|7040000000|2024-12-31
+B|2024|Financial Business in South Korea and Mongolia|46254000000|964000000|2024-12-31
+B|2024|Financial Business in Southeast Asia|47740000000|1509000000|2024-12-31
+B|2024|Real Estate Business|17369000000|361000000|2024-12-31
+B|2024|Investment Business|0|-1595000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|211000000|-211000000|2024-12-31
+B|2025|Financial Business in Japan|18981000000|7880000000|2025-12-31
+B|2025|Financial Business in South Korea|43508000000|2442000000|2025-12-31
+B|2025|Financial Business in Southeast Asia|45804000000|1036000000|2025-12-31
+B|2025|Real Estate Business|15719000000|591000000|2025-12-31
+B|2025|Investment Business|6000000|819000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|238000000|-27000000|2025-12-31
+B|2025|Adjustments|5000000|730000000|2025-12-31

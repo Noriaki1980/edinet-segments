@@ -1,0 +1,28 @@
+#|8421|信金中央金庫|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Business of Shinkin Central Bank|267590000000|273648000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37176000000|38882000000|2018-03-31
+B|2018|Adjustments|-75000000|-7839000000|2018-03-31
+B|2019|Business of Shinkin Central Bank|255735000000|258686000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38027000000|39707000000|2019-03-31
+B|2019|Adjustments|-35000000|-4665000000|2019-03-31
+B|2020|Business of Shinkin Central Bank|263337000000|266519000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38649000000|40379000000|2020-03-31
+B|2020|Adjustments|-31000000|-4944000000|2020-03-31
+B|2021|Business of Shinkin Central Bank|224295000000|227229000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36707000000|38241000000|2021-03-31
+B|2021|Adjustments|-9000000|-4476000000|2021-03-31
+B|2022|Business of Shinkin Central Bank|212931000000|216040000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36674000000|38816000000|2022-03-31
+B|2022|Adjustments|-8000000|-5259000000|2022-03-31
+B|2023|Business of Shinkin Central Bank|337259000000|340357000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36497000000|38771000000|2023-03-31
+B|2023|Adjustments|-32000000|-5404000000|2023-03-31
+B|2024|Business of Shinkin Central Bank|390285000000|393317000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37287000000|39730000000|2024-03-31
+B|2024|Adjustments|-137000000|-5611000000|2024-03-31
+B|2025|Business of Shinkin Central Bank|444161000000|447134000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38482000000|40950000000|2025-03-31
+B|2025|Adjustments|-60000000|-5501000000|2025-03-31
+B|2026|Business of Shinkin Central Bank|621927000000|632548000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40743000000|43256000000|2026-03-31
+B|2026|Adjustments|-46000000|-13181000000|2026-03-31

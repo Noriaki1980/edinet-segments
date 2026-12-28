@@ -1,0 +1,52 @@
+#|8596|株式会社九州リースサービス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Leasing and installment, Reportable segments [member]|16842000000|1229000000|2018-03-31
+B|2018|Finance, Reportable segment [member]|974000000|560000000|2018-03-31
+B|2018|Real estate, Reportable segments [member]|4661000000|1528000000|2018-03-31
+B|2018|Fee business, Reportable segments [member]|473000000|205000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|318000000|40000000|2018-03-31
+B|2019|Leasing and installment, Reportable segments [member]|15636000000|1242000000|2019-03-31
+B|2019|Finance, Reportable segment [member]|1390000000|745000000|2019-03-31
+B|2019|Real estate, Reportable segments [member]|6674000000|1865000000|2019-03-31
+B|2019|Fee business, Reportable segments [member]|426000000|175000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|331000000|-84000000|2019-03-31
+B|2020|Leasing and installment, Reportable segments [member]|19300000000|1545000000|2020-03-31
+B|2020|Finance, Reportable segment [member]|1356000000|750000000|2020-03-31
+B|2020|Real estate, Reportable segments [member]|3385000000|1482000000|2020-03-31
+B|2020|Fee business, Reportable segments [member]|432000000|181000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|713000000|-3000000|2020-03-31
+B|2021|Leasing and installment, Reportable segments [member]|16531000000|1310000000|2021-03-31
+B|2021|Finance, Reportable segment [member]|1431000000|833000000|2021-03-31
+B|2021|Real estate, Reportable segments [member]|8926000000|1712000000|2021-03-31
+B|2021|Fee business, Reportable segments [member]|395000000|151000000|2021-03-31
+B|2021|Environmental solution, Reportable segment [member]|929000000|87000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45000000|-7000000|2021-03-31
+B|2022|Leasing and installment, Reportable segments [member]|17283000000|1132000000|2022-03-31
+B|2022|Finance, Reportable segment [member]|1667000000|927000000|2022-03-31
+B|2022|Real estate, Reportable segments [member]|9171000000|1487000000|2022-03-31
+B|2022|Fee business, Reportable segments [member]|399000000|146000000|2022-03-31
+B|2022|Environmental solution, Reportable segment [member]|1000000000|88000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34000000|-21000000|2022-03-31
+B|2023|Leasing and installment|22433000000|3364000000|2023-03-31
+B|2023|Finance|1621000000|940000000|2023-03-31
+B|2023|Real estate, Reportable segments [member]|11216000000|1487000000|2023-03-31
+B|2023|Fee business|438000000|158000000|2023-03-31
+B|2023|Environmental solution, Reportable segment [member]|1064000000|94000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32000000|-3000000|2023-03-31
+B|2024|Leasing and installment, Reportable segments [member]|20180000000|1483000000|2024-03-31
+B|2024|Finance|1834000000|1050000000|2024-03-31
+B|2024|Real estate|9935000000|2518000000|2024-03-31
+B|2024|Fee business|437000000|191000000|2024-03-31
+B|2024|Environmental solution|1087000000|135000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34000000|-18000000|2024-03-31
+B|2025|Leasing and installment|23857000000|1684000000|2025-03-31
+B|2025|Finance|2147000000|1283000000|2025-03-31
+B|2025|Real estate|11672000000|2948000000|2025-03-31
+B|2025|Fee business|486000000|246000000|2025-03-31
+B|2025|Environmental solution, Reportable segment [member]|1150000000|198000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24000000|-45000000|2025-03-31
+B|2026|Leasing and installment, Reportable segments [member]|21844000000|1935000000|2026-03-31
+B|2026|Finance|2648000000|1576000000|2026-03-31
+B|2026|Real estate, Reportable segments [member]|9579000000|2829000000|2026-03-31
+B|2026|Fee business|488000000|250000000|2026-03-31
+B|2026|Environmental solution|1248000000|261000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28000000|-29000000|2026-03-31
