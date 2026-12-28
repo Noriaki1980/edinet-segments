@@ -1,0 +1,28 @@
+#|8945|サンネクスタグループ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Corporate housing management services|3563534000|635744000|2018-06-30
+B|2018|Condominium and building management services|3783640000|70470000|2018-06-30
+B|2018|Other|534883000|98271000|2018-06-30
+B|2019|Corporate housing management services|3787763000|694993000|2019-06-30
+B|2019|Condominium and building management services|4103501000|122433000|2019-06-30
+B|2019|Other|549922000|135667000|2019-06-30
+B|2020|Corporate housing management services|3918592000|675900000|2020-06-30
+B|2020|Condominium and building management services|4119660000|63630000|2020-06-30
+B|2020|Other|588236000|112307000|2020-06-30
+B|2021|Corporate house management services|4158825000|1419678000|2021-06-30
+B|2021|Condominium management services|3955319000|177011000|2021-06-30
+B|2021|incubation services|404956000|-23432000|2021-06-30
+B|2022|Corporate house management services|4191207000|1404763000|2022-06-30
+B|2022|Condominium management services|4098716000|255588000|2022-06-30
+B|2022|incubation services|406726000|-3274000|2022-06-30
+B|2023|Corporate house management services|4065381000|1278733000|2023-06-30
+B|2023|Condominium management services|3848454000|292356000|2023-06-30
+B|2023|incubation services|433407000|16612000|2023-06-30
+B|2024|Corporate house management services|4279963000|1200425000|2024-06-30
+B|2024|Condominium management services|3808272000|249099000|2024-06-30
+B|2024|incubation services|283129000|-5749000|2024-06-30
+B|2025|Corporate house management services|4371362000|1183752000|2025-06-30
+B|2025|Condominium management services|4132905000|350967000|2025-06-30
+B|2025|incubation services|191637000|-21096000|2025-06-30
+B|2026|Corporate house management services|4632530000|1213784000|2026-06-30
+B|2026|Condominium management services|4062500000|426271000|2026-06-30
+B|2026|incubation services|186439000|-29542000|2026-06-30

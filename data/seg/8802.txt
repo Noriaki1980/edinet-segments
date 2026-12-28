@@ -1,0 +1,66 @@
+#|8802|三菱地所株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Building Business|497909000000|147243000000|2018-03-31
+B|2018|Lifestyle Property Business|103696000000|31184000000|2018-03-31
+B|2018|Residential Business|408032000000|23860000000|2018-03-31
+B|2018|International Business|87311000000|24147000000|2018-03-31
+B|2018|Investment Management|21963000000|4596000000|2018-03-31
+B|2018|Architectural Design and Engineering|13900000000|1724000000|2018-03-31
+B|2018|Hotel Business|32679000000|766000000|2018-03-31
+B|2018|Real Estate Services|25038000000|1518000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3518000000|1048000000|2018-03-31
+B|2019|Building Business|519141000000|147691000000|2019-03-31
+B|2019|Lifestyle Property Business|104209000000|32560000000|2019-03-31
+B|2019|Residential Business|418967000000|30428000000|2019-03-31
+B|2019|International Business|80874000000|26927000000|2019-03-31
+B|2019|Investment Management|47701000000|9231000000|2019-03-31
+B|2019|Hotel and airport business|41763000000|2371000000|2019-03-31
+B|2019|Architectural Design and Engineering|16969000000|2021000000|2019-03-31
+B|2019|Real Estate Services|32428000000|2603000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1228000000|-196000000|2019-03-31
+B|2020|Building Business|556240000000|152886000000|2020-03-31
+B|2020|Lifestyle Property Business|125108000000|35741000000|2020-03-31
+B|2020|Residential Business|387962000000|25946000000|2020-03-31
+B|2020|International Business|131038000000|44544000000|2020-03-31
+B|2020|Investment Management|19106000000|4467000000|2020-03-31
+B|2020|Hotel and airport business|33985000000|-2998000000|2020-03-31
+B|2020|Architectural Design and Engineering|14064000000|1268000000|2020-03-31
+B|2020|Real Estate Services|33849000000|1139000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|840000000|199000000|2020-03-31
+B|2021|Commercial Property Business|665257000000|180775000000|2021-03-31
+B|2021|Residential Business|361335000000|24068000000|2021-03-31
+B|2021|International Business|114399000000|37932000000|2021-03-31
+B|2021|Investment Management|20505000000|5966000000|2021-03-31
+B|2021|Architectural Design and Engineering and Real Estate Services Business|44746000000|959000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1351000000|-1089000000|2021-03-31
+B|2022|Commercial Property Business|755066000000|189909000000|2022-03-31
+B|2022|Residential Business|379415000000|30173000000|2022-03-31
+B|2022|International Business|121397000000|55816000000|2022-03-31
+B|2022|Investment Management|44533000000|26537000000|2022-03-31
+B|2022|Architectural Design and Engineering and Real Estate Services Business|47599000000|2802000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1476000000|-1683000000|2022-03-31
+B|2023|Commercial Property Business|771671000000|188852000000|2023-03-31
+B|2023|Residential Business|344598000000|35037000000|2023-03-31
+B|2023|International Business|176517000000|89400000000|2023-03-31
+B|2023|Investment Management|32703000000|8054000000|2023-03-31
+B|2023|Architectural Design and Engineering and Real Estate Services Business|51161000000|4176000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1174000000|-2121000000|2023-03-31
+B|2024|Commercial Property Business|843360000000|211795000000|2024-03-31
+B|2024|Residential Business|396266000000|38888000000|2024-03-31
+B|2024|International Business|174288000000|51448000000|2024-03-31
+B|2024|Investment Management|28701000000|-1619000000|2024-03-31
+B|2024|Architectural Design and Engineering and Real Estate Services Business|61292000000|9021000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|776000000|-1577000000|2024-03-31
+B|2025|Commercial Property Business|531228000000|124660000000|2025-03-31
+B|2025|Marunouchi Property Business|364459000000|96173000000|2025-03-31
+B|2025|Residential Business|418522000000|48026000000|2025-03-31
+B|2025|International Business|160661000000|45823000000|2025-03-31
+B|2025|Investment Management|37941000000|11950000000|2025-03-31
+B|2025|Architectural Design and Engineering and Real Estate Services Business|66197000000|10700000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|801000000|-2128000000|2025-03-31
+B|2026|Commercial Property Business|608987000000|135677000000|2026-03-31
+B|2026|Marunouchi Property Business|377358000000|97534000000|2026-03-31
+B|2026|Residential Business|450557000000|57287000000|2026-03-31
+B|2026|International Business|199402000000|57111000000|2026-03-31
+B|2026|Investment Management|34503000000|1435000000|2026-03-31
+B|2026|Architectural Design and Engineering and Real Estate Services Business|74541000000|12614000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|798000000|-2323000000|2026-03-31

@@ -1,0 +1,73 @@
+#|8725|ＭＳ＆ＡＤインシュアランスグループホールディングス株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Mitsui Sumitomo Insurance Co., Ltd.|1464183000000|198237000000|2018-03-31
+B|2018|Aioi Nissay Dowa Insurance Co., Ltd.|1178421000000|15620000000|2018-03-31
+B|2018|Mitsui Direct General Insurance Co., Ltd.|37915000000|294000000|2018-03-31
+B|2018|Mitsui Sumitomo Aioi Life Insurance Co., Ltd.|381357000000|5277000000|2018-03-31
+B|2018|Mitsui Sumitomo Primary Life Insurance Co., Ltd.|674157000000|29212000000|2018-03-31
+B|2018|Overseas insurance subsidiary|740749000000|-104672000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24252000000|4230000000|2018-03-31
+B|2018|Adjustments|-1781000000|5857000000|2018-03-31
+B|2019|Mitsui Sumitomo Insurance Co., Ltd.|1478168000000|171102000000|2019-03-31
+B|2019|Aioi Nissay Dowa Insurance Co., Ltd.|1200387000000|37307000000|2019-03-31
+B|2019|Mitsui Direct General Insurance Co., Ltd.|36724000000|223000000|2019-03-31
+B|2019|Mitsui Sumitomo Aioi Life Insurance Co., Ltd.|362572000000|7968000000|2019-03-31
+B|2019|Mitsui Sumitomo Primary Life Insurance Co., Ltd.|921072000000|23305000000|2019-03-31
+B|2019|Overseas insurance subsidiary|775544000000|19385000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12460000000|8641000000|2019-03-31
+B|2019|Adjustments|-2493000000|-75229000000|2019-03-31
+B|2020|Mitsui Sumitomo Insurance Co., Ltd.|1516001000000|94079000000|2020-03-31
+B|2020|Aioi Nissay Dowa Insurance Co., Ltd.|1248416000000|44784000000|2020-03-31
+B|2020|Mitsui Direct General Insurance Co., Ltd.|36432000000|142000000|2020-03-31
+B|2020|Mitsui Sumitomo Aioi Life Insurance Co., Ltd.|376903000000|7500000000|2020-03-31
+B|2020|Mitsui Sumitomo Primary Life Insurance Co., Ltd.|557764000000|20310000000|2020-03-31
+B|2020|Overseas insurance subsidiary|780875000000|36151000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11808000000|5599000000|2020-03-31
+B|2020|Adjustments|-10749000000|-65539000000|2020-03-31
+B|2021|Mitsui Sumitomo Insurance Co., Ltd.|1525182000000|92215000000|2021-03-31
+B|2021|Aioi Nissay Dowa Insurance Co., Ltd.|1249195000000|21610000000|2021-03-31
+B|2021|Mitsui Direct General Insurance Co., Ltd.|36541000000|878000000|2021-03-31
+B|2021|Mitsui Sumitomo Aioi Life Insurance Co., Ltd.|393439000000|11911000000|2021-03-31
+B|2021|Mitsui Sumitomo Primary Life Insurance Co., Ltd.|-599802000000|43117000000|2021-03-31
+B|2021|Overseas insurance subsidiary|694118000000|-3195000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24414000000|5445000000|2021-03-31
+B|2021|Adjustments|-24414000000|-27585000000|2021-03-31
+B|2022|Mitsui Sumitomo Insurance Co., Ltd.|1528633000000|145744000000|2022-03-31
+B|2022|Aioi Nissay Dowa Insurance Co., Ltd.|1251355000000|53973000000|2022-03-31
+B|2022|Mitsui Direct General Insurance Co., Ltd.|35467000000|735000000|2022-03-31
+B|2022|Mitsui Sumitomo Aioi Life Insurance Co., Ltd.|501978000000|21072000000|2022-03-31
+B|2022|Mitsui Sumitomo Primary Life Insurance Co., Ltd.|822792000000|53011000000|2022-03-31
+B|2022|Overseas insurance subsidiary|825551000000|24575000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5195000000|13550000000|2022-03-31
+B|2022|Adjustments|-841884000000|-49865000000|2022-03-31
+B|2023|Mitsui Sumitomo Insurance Co., Ltd.|1566066000000|107899000000|2023-03-31
+B|2023|Aioi Nissay Dowa Insurance Co., Ltd.|1285513000000|43195000000|2023-03-31
+B|2023|Mitsui Direct General Insurance Co., Ltd.|34616000000|894000000|2023-03-31
+B|2023|Mitsui Sumitomo Aioi Life Insurance Co., Ltd.|487124000000|12725000000|2023-03-31
+B|2023|Mitsui Sumitomo Primary Life Insurance Co., Ltd.|1229193000000|19749000000|2023-03-31
+B|2023|Overseas insurance subsidiary|1075183000000|15718000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6125000000|9738000000|2023-03-31
+B|2023|Adjustments|-1295771000000|-48391000000|2023-03-31
+B|2024|Mitsui Sumitomo Insurance Co., Ltd.|1565720000000|167777000000|2024-03-31
+B|2024|Aioi Nissay Dowa Insurance Co., Ltd.|1288319000000|56081000000|2024-03-31
+B|2024|Mitsui Direct General Insurance Co., Ltd.|35327000000|-1544000000|2024-03-31
+B|2024|Mitsui Sumitomo Aioi Life Insurance Co., Ltd.|473796000000|28189000000|2024-03-31
+B|2024|Mitsui Sumitomo Primary Life Insurance Co., Ltd.|1353577000000|19693000000|2024-03-31
+B|2024|Overseas insurance subsidiary|1394062000000|153815000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19151000000|12995000000|2024-03-31
+B|2024|Adjustments|-1132970000000|-67741000000|2024-03-31
+B|2025|Mitsui Sumitomo Insurance Co., Ltd.|1625622000000|459900000000|2025-03-31
+B|2025|Aioi Nissay Dowa Insurance Co., Ltd.|1342531000000|108747000000|2025-03-31
+B|2025|Mitsui Direct General Insurance Co., Ltd.|37541000000|-1774000000|2025-03-31
+B|2025|Mitsui Sumitomo Aioi Life Insurance Co., Ltd.|463248000000|29607000000|2025-03-31
+B|2025|Mitsui Sumitomo Primary Life Insurance Co., Ltd.|1177070000000|25707000000|2025-03-31
+B|2025|Overseas insurance subsidiary|1681224000000|184417000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8441000000|12172000000|2025-03-31
+B|2025|Adjustments|-1052700000000|-127119000000|2025-03-31
+B|2026|Mitsui Sumitomo Insurance Co., Ltd.|1888116000000|182987000000|2026-03-31
+B|2026|Aioi Nissay Dowa Insurance Co., Ltd.|1383727000000|118983000000|2026-03-31
+B|2026|Mitsui Direct General Insurance Co., Ltd.|40265000000|-2248000000|2026-03-31
+B|2026|Mitsui Sumitomo Aioi Life Insurance Co., Ltd.|256278000000|-60293000000|2026-03-31
+B|2026|Mitsui Sumitomo Primary Life Insurance Co., Ltd.|106741000000|127359000000|2026-03-31
+B|2026|Overseas subsidiaries and affiliates|2462744000000|234456000000|2026-03-31
+B|2026|Others|19156000000|15253000000|2026-03-31
+B|2026|Adjustments|278995000000|-105887000000|2026-03-31

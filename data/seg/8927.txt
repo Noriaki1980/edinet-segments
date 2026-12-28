@@ -1,0 +1,46 @@
+#|8927|株式会社明豊エンタープライズ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-07-31 · 9 FYs
+B|2018|Detached real estate, Reportable segments[member]|12046754000|2612776000|2018-07-31
+B|2018|Real estate leasing, Reportable segments[member]|2047681000|222455000|2018-07-31
+B|2018|Real estate intermediary, Reportable segments[member]|21177000|21179000|2018-07-31
+B|2018|Construction business, Reportable segments [member]|326372000|43134000|2018-07-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37110000|33962000|2018-07-31
+B|2019|Detached real estate, Reportable segments[member]|8133100000|343162000|2019-07-31
+B|2019|Real estate leasing, Reportable segments[member]|2234213000|231561000|2019-07-31
+B|2019|Real estate intermediary, Reportable segments[member]|26822000|18291000|2019-07-31
+B|2019|Construction business, Reportable segments [member]|203146000|30677000|2019-07-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40886000|39406000|2019-07-31
+B|2020|Detached real estate, Reportable segments[member]|7487728000|377065000|2020-07-31
+B|2020|Real estate leasing, Reportable segments[member]|2143133000|331175000|2020-07-31
+B|2020|Real estate intermediary, Reportable segments[member]|1503000|1322000|2020-07-31
+B|2020|Construction business, Reportable segments [member]|239689000|18757000|2020-07-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35338000|34183000|2020-07-31
+B|2021|Detached real estate, Reportable segments[member]|7746865000|787396000|2021-07-31
+B|2021|Real estate leasing, Reportable segments[member]|2117123000|337578000|2021-07-31
+B|2021|Real estate intermediary, Reportable segments[member]|57919000|18229000|2021-07-31
+B|2021|Construction business, Reportable segments [member]|225052000|2922000|2021-07-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34133000|32942000|2021-07-31
+B|2022|Detached real estate, Reportable segments[member]|8553257000|1050118000|2022-07-31
+B|2022|Real estate leasing, Reportable segments[member]|2036340000|219691000|2022-07-31
+B|2022|Real estate intermediary, Reportable segments[member]|28555000|25101000|2022-07-31
+B|2022|Construction business, Reportable segments [member]|497517000|21075000|2022-07-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45154000|43255000|2022-07-31
+B|2023|Detached real estate|11647936000|1613665000|2023-07-31
+B|2023|Real estate leasing, Reportable segments[member]|2080805000|179036000|2023-07-31
+B|2023|Real estate intermediary|16927000|16630000|2023-07-31
+B|2023|Construction business, Reportable segments [member]|1456841000|-248804000|2023-07-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45380000|37163000|2023-07-31
+B|2024|Detached real estate|15923125000|2941395000|2024-07-31
+B|2024|Real estate leasing, Reportable segments[member]|1957732000|49519000|2024-07-31
+B|2024|Real estate intermediary|1970000|1958000|2024-07-31
+B|2024|Construction business|2627945000|-440747000|2024-07-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51575000|51199000|2024-07-31
+B|2025|Detached real estate|24374864000|3578403000|2025-07-31
+B|2025|Real estate leasing, Reportable segments[member]|1597350000|1865000|2025-07-31
+B|2025|Real estate intermediary, Reportable segments[member]|54016000|52869000|2025-07-31
+B|2025|Construction business|3667713000|-82313000|2025-07-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|102540000|97868000|2025-07-31
+B|2026|Real estate development business|30583753000|4784470000|2026-07-31
+B|2026|Real estate leasing|1640701000|79463000|2026-07-31
+B|2026|Real estate intermediary|11919000|20062000|2026-07-31
+B|2026|Construction business|4605446000|40724000|2026-07-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52914000|48419000|2026-07-31

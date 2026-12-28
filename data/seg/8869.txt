@@ -1,0 +1,40 @@
+#|8869|明和地所株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Real estate sales business|42112000000|2859000000|2018-03-31
+B|2018|Real estate rental business|1024000000|315000000|2018-03-31
+B|2018|Real estate management business|4664000000|537000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|304000000|91000000|2018-03-31
+B|2019|Real estate sales business|43802000000|2841000000|2019-03-31
+B|2019|Real estate rental business|1034000000|396000000|2019-03-31
+B|2019|Real estate management business|4815000000|536000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|318000000|88000000|2019-03-31
+B|2020|Real estate sales business|34246000000|1597000000|2020-03-31
+B|2020|Real estate rental business|1051000000|366000000|2020-03-31
+B|2020|Real estate management business|4819000000|411000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|413000000|115000000|2020-03-31
+B|2021|Real estate sales business|43666000000|3621000000|2021-03-31
+B|2021|Real estate rental business|1082000000|338000000|2021-03-31
+B|2021|Real estate management business|4910000000|350000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|449000000|92000000|2021-03-31
+B|2022|Real estate sales business|50931000000|4282000000|2022-03-31
+B|2022|Real estate rental business|972000000|450000000|2022-03-31
+B|2022|Real estate management business|5040000000|290000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|264000000|92000000|2022-03-31
+B|2023|Real estate sales business|55618000000|6334000000|2023-03-31
+B|2023|Real estate rental business|1020000000|519000000|2023-03-31
+B|2023|Real estate management business|5338000000|309000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|341000000|150000000|2023-03-31
+B|2024|Residential Development business|49403000000|4262000000|2024-03-31
+B|2024|Real Estate Agency business|15217000000|512000000|2024-03-31
+B|2024|Real estate management business|5729000000|483000000|2024-03-31
+B|2024|Real estate rental business|724000000|293000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|177000000|104000000|2024-03-31
+B|2025|Residential Development business|53388000000|3886000000|2025-03-31
+B|2025|Real Estate Agency business|19669000000|1340000000|2025-03-31
+B|2025|Real estate management business|6030000000|515000000|2025-03-31
+B|2025|Real estate rental business|681000000|230000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|131000000|81000000|2025-03-31
+B|2026|Residential Development business|55196000000|5582000000|2026-03-31
+B|2026|Real Estate Agency business|27464000000|2146000000|2026-03-31
+B|2026|Real estate management business|6656000000|644000000|2026-03-31
+B|2026|Real estate rental business|661000000|230000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|130000000|67000000|2026-03-31

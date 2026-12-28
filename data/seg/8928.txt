@@ -1,0 +1,67 @@
+#|8928|穴吹興産株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Real estate-related business|62145974000|5393514000|2018-06-30
+B|2018|Human resource service business|6327772000|129117000|2018-06-30
+B|2018|Facilities operation business|6032848000|158876000|2018-06-30
+B|2018|Medical servics business|4368033000|-144225000|2018-06-30
+B|2018|Retail distribution business|6442478000|-122252000|2018-06-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4966939000|85657000|2018-06-30
+B|2019|Real estate-related business|69531690000|5447204000|2019-06-30
+B|2019|Human resource service business|6173213000|107518000|2019-06-30
+B|2019|Facilities operation business|5829859000|106139000|2019-06-30
+B|2019|Medical servics business|5984926000|247320000|2019-06-30
+B|2019|Retail distribution business|6473643000|-48588000|2019-06-30
+B|2019|Energy business|3645060000|201505000|2019-06-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2030878000|31838000|2019-06-30
+B|2020|Real estate-related business|65252253000|5373211000|2020-06-30
+B|2020|Human resource service business|6154859000|139005000|2020-06-30
+B|2020|Facilities operation business|4793626000|-356269000|2020-06-30
+B|2020|Medical servics business|5219055000|183205000|2020-06-30
+B|2020|Retail distribution business|8448914000|18255000|2020-06-30
+B|2020|Energy business|4098548000|435712000|2020-06-30
+B|2020|Tourism business|1411668000|-52484000|2020-06-30
+B|2021|Real estate-related business|75747209000|5644158000|2021-06-30
+B|2021|Human resource service business|6052611000|143580000|2021-06-30
+B|2021|Facilities operation business|3782647000|-579626000|2021-06-30
+B|2021|Medical servics business|5636167000|201918000|2021-06-30
+B|2021|Retail distribution business|8620868000|1962000|2021-06-30
+B|2021|Energy business|4429967000|461090000|2021-06-30
+B|2021|Tourism business|480998000|-110542000|2021-06-30
+B|2022|Real estate-related business|79437730000|6473593000|2022-06-30
+B|2022|Human resource service business|7240738000|192352000|2022-06-30
+B|2022|Facilities operation business|4736959000|-67973000|2022-06-30
+B|2022|Medical servics business|5851452000|221120000|2022-06-30
+B|2022|Retail distribution business|7987857000|-63321000|2022-06-30
+B|2022|Energy business|5546369000|342239000|2022-06-30
+B|2022|Tourism business|535322000|-109919000|2022-06-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2900000|-22588000|2022-06-30
+B|2023|Real estate-related business|80209129000|7005523000|2023-06-30
+B|2023|Human resource service business|5703481000|213745000|2023-06-30
+B|2023|Facilities operation business|6544948000|179742000|2023-06-30
+B|2023|Medical servics business|6014286000|207192000|2023-06-30
+B|2023|Retail distribution business|8208377000|-148057000|2023-06-30
+B|2023|Energy business|5976171000|-1069245000|2023-06-30
+B|2023|Tourism business|1177224000|35798000|2023-06-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1770000|33142000|2023-06-30
+B|2024|Real estate-related business|98884735000|5504426000|2024-06-30
+B|2024|Human resource service business|5635089000|228945000|2024-06-30
+B|2024|Facilities operation business|6971309000|14188000|2024-06-30
+B|2024|Medical servics business|6293619000|228017000|2024-06-30
+B|2024|Retail distribution business|8112918000|-179111000|2024-06-30
+B|2024|Energy business|6387444000|-205860000|2024-06-30
+B|2024|Tourism business|2210766000|123604000|2024-06-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3756000|3833000|2024-06-30
+B|2025|Real estate-related business|92363328000|5453715000|2025-06-30
+B|2025|Human resource service business|5932297000|271611000|2025-06-30
+B|2025|Facilities operation business|7725082000|96638000|2025-06-30
+B|2025|Medical servics business|6982812000|192900000|2025-06-30
+B|2025|Retail distribution business|7596044000|-193963000|2025-06-30
+B|2025|Energy business|8165332000|-70872000|2025-06-30
+B|2025|Tourism business|2106567000|39587000|2025-06-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|101634000|-102775000|2025-06-30
+B|2026|Real estate-related business|103511850000|5598393000|2026-06-30
+B|2026|Medical servics business|7644302000|235965000|2026-06-30
+B|2026|Human resource service business|6405398000|414501000|2026-06-30
+B|2026|Facilities operation business|8843293000|325705000|2026-06-30
+B|2026|Energy business|9576240000|815934000|2026-06-30
+B|2026|Tourism business|2259450000|-2077000|2026-06-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|636602000|-232508000|2026-06-30

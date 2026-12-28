@@ -1,0 +1,15 @@
+#|8894|株式会社REVOLUTION|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-10-31 · 6 FYs
+B|2020|Real estate, Reportable segment [member]|749047000|179916000|2020-10-31
+B|2020|Investment, Reportable segments [member]|14406000|-8694000|2020-10-31
+B|2021|Real estate, Reportable segment [member]|747137000|164853000|2021-10-31
+B|2021|Investment, Reportable segments [member]|343493000|311685000|2021-10-31
+B|2022|Real estate|1971116000|239126000|2022-10-31
+B|2022|Investment, Reportable segments [member]|54900000|-2936000|2022-10-31
+B|2023|Real estate|2244229000|-25708000|2023-10-31
+B|2023|Investment|157515000|46822000|2023-10-31
+B|2023|Finance|1549000|-7178000|2023-10-31
+B|2024|Real estate|5556995000|900774000|2024-10-31
+B|2024|Real estate credit business|9295000|412000|2024-10-31
+B|2025|Real estate|3329159000|297868000|2025-10-31
+B|2025|Real estate credit business|1837000|-1541000|2025-10-31
+B|2025|Crowdfunding, Reportable segment [member]|31239462000|-3388793000|2025-10-31

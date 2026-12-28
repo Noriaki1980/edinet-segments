@@ -1,0 +1,35 @@
+#|8871|株式会社ゴールドクレスト|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Detached real estate, Reportable segments [member]|34358000000|11060000000|2018-03-31
+B|2018|Leasing, Reportable segments [member]|2801000000|1488000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5697000000|951000000|2018-03-31
+B|2019|Detached real estate, Reportable segments [member]|24363000000|5990000000|2019-03-31
+B|2019|Leasing, Reportable segments [member]|2795000000|1472000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5999000000|960000000|2019-03-31
+B|2020|Detached real estate, Reportable segments [member]|25928000000|9586000000|2020-03-31
+B|2020|Leasing, Reportable segments [member]|2686000000|1265000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6176000000|831000000|2020-03-31
+B|2021|Detached real estate, Reportable segments [member]|21923000000|6054000000|2021-03-31
+B|2021|Leasing, Reportable segments [member]|2724000000|1266000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4242000000|-401000000|2021-03-31
+B|2022|Detached real estate|27893000000|10933000000|2022-03-31
+B|2022|Leasing|2660000000|1118000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3691000000|-288000000|2022-03-31
+B|2023|Detached real estate|20337000000|9917000000|2023-03-31
+B|2023|Management|2942000000|150000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1758000000|-131000000|2023-03-31
+B|2023|Leasing|2414000000|799000000|2023-03-31
+B|2024|Detached real estate|15928000000|3890000000|2024-03-31
+B|2024|Management|3526000000|258000000|2024-03-31
+B|2024|Hotel Business|2606000000|273000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|394000000|429000000|2024-03-31
+B|2024|Leasing|2390000000|1067000000|2024-03-31
+B|2025|Detached real estate|19039000000|5080000000|2025-03-31
+B|2025|Management|4043000000|229000000|2025-03-31
+B|2025|Hotel Business|3059000000|403000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|523000000|607000000|2025-03-31
+B|2025|Leasing|2628000000|1223000000|2025-03-31
+B|2026|Detached real estate|20576000000|6410000000|2026-03-31
+B|2026|Management|3643000000|208000000|2026-03-31
+B|2026|Hotel Business, Reportable segment [member]|3253000000|498000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|281000000|472000000|2026-03-31
+B|2026|Leasing|2692000000|1328000000|2026-03-31

@@ -1,0 +1,23 @@
+#|8803|平和不動産株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Leasing|19398000000|7566000000|2018-03-31
+B|2018|Real estates Development|11710000000|3022000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1588000000|140000000|2018-03-31
+B|2019|Leasing|20311000000|7158000000|2019-03-31
+B|2019|Real estates Development|17493000000|3398000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1674000000|202000000|2019-03-31
+B|2020|Leasing|22508000000|9080000000|2020-03-31
+B|2020|Real estates Development|22136000000|3128000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1995000000|180000000|2020-03-31
+B|2021|Building Business|21713000000|8573000000|2021-03-31
+B|2021|Asset Management Business|11969000000|3937000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1365000000|84000000|2021-03-31
+B|2022|Building Business|54433000000|12399000000|2022-03-31
+B|2022|Asset Management Business|3384000000|1977000000|2022-03-31
+B|2023|Building Business|40848000000|10572000000|2023-03-31
+B|2023|Asset Management Business|3674000000|2071000000|2023-03-31
+B|2024|Building Business|40544000000|12639000000|2024-03-31
+B|2024|Asset Management Business|3888000000|2197000000|2024-03-31
+B|2025|Building Business|37997000000|13010000000|2025-03-31
+B|2025|Asset Management Business|4078000000|2355000000|2025-03-31
+B|2026|Building Business|46236000000|14657000000|2026-03-31
+B|2026|Asset Management Business|4619000000|2737000000|2026-03-31

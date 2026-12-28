@@ -1,0 +1,39 @@
+#|8804|東京建物株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Commercial properties|103462000000|31999000000|2017-12-31
+B|2017|Residential|101140000000|16739000000|2017-12-31
+B|2017|Asset service|40229000000|3807000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22150000000|-580000000|2017-12-31
+B|2018|Commercial properties|108620000000|33390000000|2018-12-31
+B|2018|Residential|97703000000|14146000000|2018-12-31
+B|2018|Asset service|42885000000|6366000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24092000000|180000000|2018-12-31
+B|2019|Commercial properties|120940000000|37095000000|2019-12-31
+B|2019|Residential|131297000000|15846000000|2019-12-31
+B|2019|Asset service|44192000000|5899000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26606000000|1769000000|2019-12-31
+B|2020|Commercial properties|144554000000|40865000000|2020-12-31
+B|2020|Residential|99164000000|7194000000|2020-12-31
+B|2020|Asset service|46666000000|2686000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15317000000|1011000000|2020-12-31
+B|2020|Senior and Child Care|29276000000|7652000000|2020-12-31
+B|2021|Commercial properties|155671000000|44809000000|2021-12-31
+B|2021|Residential|120585000000|17096000000|2021-12-31
+B|2021|Asset service|42654000000|4331000000|2021-12-31
+B|2021|overseas businesses|11000000|-11878000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21554000000|2762000000|2021-12-31
+B|2022|Commercial properties|145155000000|41204000000|2022-12-31
+B|2022|Residential|131390000000|23304000000|2022-12-31
+B|2022|Asset service|50240000000|7399000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23154000000|4050000000|2022-12-31
+B|2023|Commercial properties|155256000000|40153000000|2023-12-31
+B|2023|Residential|134140000000|27149000000|2023-12-31
+B|2023|Asset service|63800000000|12907000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22748000000|4460000000|2023-12-31
+B|2024|Commercial properties|176573000000|41930000000|2024-12-31
+B|2024|Residential|211481000000|37637000000|2024-12-31
+B|2024|Asset service|54742000000|11537000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20926000000|2190000000|2024-12-31
+B|2025|Commercial properties|220177000000|67363000000|2025-12-31
+B|2025|Residential|165139000000|25569000000|2025-12-31
+B|2025|Asset service|63454000000|11494000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25814000000|-2512000000|2025-12-31

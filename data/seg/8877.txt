@@ -1,0 +1,19 @@
+#|8877|エスリード株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|selling of real estate|42034755000|7195697000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6305469000|1006291000|2018-03-31
+B|2019|selling of real estate|49013093000|7317414000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8182552000|1409845000|2019-03-31
+B|2020|selling of real estate|53107272000|8142675000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8530766000|1514071000|2020-03-31
+B|2021|selling of real estate|57123816000|5941126000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11875600000|2687095000|2021-03-31
+B|2022|selling of real estate|57858544000|7916126000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16739368000|2873661000|2022-03-31
+B|2023|selling of real estate|58742579000|8202353000|2023-03-31
+B|2023|Other|21171208000|3312239000|2023-03-31
+B|2024|selling of real estate|59542158000|10191670000|2024-03-31
+B|2024|Other|20744637000|3548045000|2024-03-31
+B|2025|selling of real estate|65710276000|11451788000|2025-03-31
+B|2025|Other|29055615000|5356137000|2025-03-31
+B|2026|selling of real estate|86594361000|13284505000|2026-03-31
+B|2026|Other|30326431000|5936586000|2026-03-31

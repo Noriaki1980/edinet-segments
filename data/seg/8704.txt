@@ -1,0 +1,28 @@
+#|8704|トレイダーズホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Financial Instruments Trading|1536991000|-599303000|2018-03-31
+B|2018|Renewable Energy|62247000|-478654000|2018-03-31
+B|2018|System Developing and System Consulting|83190000|-267469000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45573000|-75854000|2018-03-31
+B|2019|Renewable Energy|96802000|-359080000|2019-03-31
+B|2019|System Developing and System Consulting|130127000|22739000|2019-03-31
+B|2019|Financial Instruments Trading|4410365000|1788935000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16890000|-109967000|2019-03-31
+B|2020|Renewable Energy|113313000|-301558000|2020-03-31
+B|2020|System Developing and System Consulting|544218000|605816000|2020-03-31
+B|2020|Financial Instruments Trading|6004221000|2345938000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15547000|-25267000|2020-03-31
+B|2021|System Developing and System Consulting|485000000|698000000|2021-03-31
+B|2021|Financial Instruments Trading|6351000000|1882000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20000000|-56000000|2021-03-31
+B|2022|System Developing and System Consulting|427000000|595000000|2022-03-31
+B|2022|Financial Instruments Trading|6645000000|1915000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9000000|3000000|2022-03-31
+B|2023|System Developing and System Consulting|343000000|762000000|2023-03-31
+B|2023|Financial Instruments Trading|8844000000|2976000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6000000|6000000|2023-03-31
+B|2024|System Developing and System Consulting|234000000|552000000|2024-03-31
+B|2024|Financial Instruments Trading|9869000000|3893000000|2024-03-31
+B|2025|System Development and System Consulting Business|127000000|585000000|2025-03-31
+B|2025|Financial Instruments Trading Business|13301000000|6109000000|2025-03-31
+B|2026|System Development and System Consulting Business|119000000|667000000|2026-03-31
+B|2026|Financial Instruments Trading Business|13098000000|5974000000|2026-03-31

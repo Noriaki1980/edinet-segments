@@ -1,0 +1,39 @@
+#|8881|株式会社日神グループホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Real estate, Reportable segments[member]|28718677000|1501204000|2018-03-31
+B|2018|Construction, Reportable segments[member]|39206630000|3649718000|2018-03-31
+B|2018|Real estate management, Reportable segments[member]|12867803000|1517416000|2018-03-31
+B|2018|Golf course, Reportable segments[member]|663940000|-9000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45010000|-101805000|2018-03-31
+B|2019|Real estate|28039173000|1922816000|2019-03-31
+B|2019|Construction|38313986000|3276852000|2019-03-31
+B|2019|Real estate management|12524429000|1197530000|2019-03-31
+B|2019|Golf course|705985000|2514000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24651000|-198753000|2019-03-31
+B|2020|Real estate|23608899000|1064011000|2020-03-31
+B|2020|Construction|44963242000|3023161000|2020-03-31
+B|2020|Real estate management|13314766000|1386748000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|229276000|-70884000|2020-03-31
+B|2021|Real estate|30711032000|2647067000|2021-03-31
+B|2021|Construction|35748693000|1698578000|2021-03-31
+B|2021|Real estate management|14332271000|1542826000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23341000|-38761000|2021-03-31
+B|2022|Real estate|32103031000|2571069000|2022-03-31
+B|2022|Construction|35505613000|1608552000|2022-03-31
+B|2022|Real estate management|13829407000|1486342000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27314000|-20826000|2022-03-31
+B|2023|Real estate|27349493000|2316178000|2023-03-31
+B|2023|Construction|41735053000|704422000|2023-03-31
+B|2023|Real estate management|13246772000|1466243000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16725000|5337000|2023-03-31
+B|2024|Real estate|33436417000|2042143000|2024-03-31
+B|2024|Construction|36781960000|795743000|2024-03-31
+B|2024|Real estate management|10771790000|1084669000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33485000|9285000|2024-03-31
+B|2025|Real estate|28554537000|860152000|2025-03-31
+B|2025|Construction|36844799000|2047516000|2025-03-31
+B|2025|Real estate management|10819163000|951501000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17475000|8234000|2025-03-31
+B|2026|Real estate|31414584000|1515043000|2026-03-31
+B|2026|Construction|39382756000|3841653000|2026-03-31
+B|2026|Real estate management|16998375000|1820476000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20185000|12966000|2026-03-31

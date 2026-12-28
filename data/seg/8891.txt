@@ -1,0 +1,41 @@
+#|8891|AMGホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Condominium, Reportable segments [member]|5875420000|695788000|2018-03-31
+B|2018|Custom built architecture, Reportable segments [member]|2594374000|193539000|2018-03-31
+B|2018|Real estate management business, Reportable segments [member]|449668000|74042000|2018-03-31
+B|2018|Leasing, Reportable segments [member]|45824000|19628000|2018-03-31
+B|2019|Condominium, Reportable segments [member]|7073783000|824300000|2019-03-31
+B|2019|Custom built architecture, Reportable segments [member]|2851256000|235733000|2019-03-31
+B|2019|Real estate management business, Reportable segments [member]|501150000|88183000|2019-03-31
+B|2019|Leasing, Reportable segments [member]|51736000|21415000|2019-03-31
+B|2020|Condominium, Reportable segments [member]|7746036000|815153000|2020-03-31
+B|2020|Custom built architecture, Reportable segments [member]|2076445000|185089000|2020-03-31
+B|2020|Real estate management business, Reportable segments [member]|494979000|97102000|2020-03-31
+B|2020|Leasing, Reportable segments [member]|37209000|13880000|2020-03-31
+B|2021|Condominium, Reportable segments [member]|7063547000|858269000|2021-03-31
+B|2021|Custom built architecture, Reportable segments [member]|3095318000|245507000|2021-03-31
+B|2021|Detached house for sale, Reportable segment [member]|2404404000|163979000|2021-03-31
+B|2021|Real estate management business, Reportable segments [member]|481554000|91347000|2021-03-31
+B|2021|Leasing, Reportable segments [member]|63614000|35339000|2021-03-31
+B|2022|Condominium|6312362000|762910000|2022-03-31
+B|2022|Custom built architecture|4573960000|529236000|2022-03-31
+B|2022|Detached house for sale|4872154000|457228000|2022-03-31
+B|2022|Real estate management business|498435000|93636000|2022-03-31
+B|2022|Leasing, Reportable segments [member]|102802000|69017000|2022-03-31
+B|2023|Condominium|4671893000|393679000|2023-03-31
+B|2023|Custom built architecture|8018478000|535083000|2023-03-31
+B|2023|Detached house for sale|9114342000|846733000|2023-03-31
+B|2023|Real estate management business|917541000|121022000|2023-03-31
+B|2023|Leasing|83455000|57688000|2023-03-31
+B|2024|Condominium|6421866000|491302000|2024-03-31
+B|2024|Custom built architecture|9306716000|459780000|2024-03-31
+B|2024|Detached house for sale|12636436000|1200196000|2024-03-31
+B|2024|Real estate management business|628254000|136267000|2024-03-31
+B|2024|Leasing|96312000|73264000|2024-03-31
+B|2025|Condominium|6744016000|302667000|2025-03-31
+B|2025|Custom built architecture|10200715000|589948000|2025-03-31
+B|2025|Detached house for sale|12703263000|1080571000|2025-03-31
+B|2025|Real estate management business|682523000|133303000|2025-03-31
+B|2025|Leasing|87133000|67358000|2025-03-31
+B|2026|Construction|10222287000|734200000|2026-03-31
+B|2026|Real estate development business, Reportable segment [member]|20271763000|1659949000|2026-03-31
+B|2026|Real estate management business|858799000|207376000|2026-03-31

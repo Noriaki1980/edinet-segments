@@ -1,0 +1,39 @@
+#|8904|株式会社ＡＶＡＮＴＩＡ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Custom detached houses|30510521000|1578388000|2018-08-31
+B|2018|Condominiums|1564816000|46674000|2018-08-31
+B|2018|General contracted construction|6180488000|178011000|2018-08-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|195099000|56257000|2018-08-31
+B|2019|Custom detached houses|31375202000|1134663000|2019-08-31
+B|2019|Condominiums|1246857000|-5984000|2019-08-31
+B|2019|General contracted construction|5658042000|237910000|2019-08-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|182498000|107153000|2019-08-31
+B|2020|Custom detached houses|32534720000|1008505000|2020-08-31
+B|2020|Condominiums|1665098000|49481000|2020-08-31
+B|2020|General contracted construction|5481062000|97587000|2020-08-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|945756000|148882000|2020-08-31
+B|2021|Custom detached houses|36880924000|1181679000|2021-08-31
+B|2021|Condominiums|2605426000|191560000|2021-08-31
+B|2021|General contracted construction|4163965000|87589000|2021-08-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1677613000|165089000|2021-08-31
+B|2022|Custom detached houses|47687000000|1586625000|2022-08-31
+B|2022|Condominiums|3306724000|225227000|2022-08-31
+B|2022|General contracted construction|5187999000|246681000|2022-08-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2571677000|322495000|2022-08-31
+B|2023|Custom detached houses|45425397000|795262000|2023-08-31
+B|2023|Condominiums|2875348000|112294000|2023-08-31
+B|2023|General contracted construction|5761242000|331962000|2023-08-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4099235000|690410000|2023-08-31
+B|2024|Custom detached houses|54445452000|235359000|2024-08-31
+B|2024|Condominiums|2996405000|11383000|2024-08-31
+B|2024|General contracted construction|5587117000|202370000|2024-08-31
+B|2024|Real estate distribution business|6400087000|382983000|2024-08-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1592436000|176724000|2024-08-31
+B|2025|Custom detached houses|45564660000|-153333000|2025-08-31
+B|2025|Condominiums|2314786000|141771000|2025-08-31
+B|2025|General contracted construction|7082340000|226697000|2025-08-31
+B|2025|Real estate distribution business|12537047000|770249000|2025-08-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1771982000|380438000|2025-08-31
+B|2026|Residential development business|48973853000|1161402000|2026-08-31
+B|2026|Contracting business|6632986000|168364000|2026-08-31
+B|2026|Real estate distribution business|9947295000|112701000|2026-08-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2333887000|476637000|2026-08-31

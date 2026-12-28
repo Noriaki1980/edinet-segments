@@ -1,0 +1,25 @@
+#|8917|ファースト住建株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-10-31 · 8 FYs
+B|2018|Detached Housing|40553193000|4592342000|2018-10-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|359217000|100224000|2018-10-31
+B|2018|Adjustments|6089000|-922467000|2018-10-31
+B|2019|Detached Housing|42270364000|4605310000|2019-10-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|837086000|128139000|2019-10-31
+B|2019|Adjustments|4352000|-1060430000|2019-10-31
+B|2020|Detached Housing|43002244000|3471269000|2020-10-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|586400000|130886000|2020-10-31
+B|2020|Adjustments|4900000|-1022279000|2020-10-31
+B|2021|Detached Housing|41597543000|4259815000|2021-10-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1027932000|283868000|2021-10-31
+B|2021|Adjustments|6515000|-1046446000|2021-10-31
+B|2022|Detached Housing|38626133000|3957948000|2022-10-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1332840000|321007000|2022-10-31
+B|2022|Adjustments|6307000|-1123260000|2022-10-31
+B|2023|Detached Housing|42132154000|3323413000|2023-10-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1234702000|352503000|2023-10-31
+B|2023|Adjustments|6563000|-1014719000|2023-10-31
+B|2024|Detached Housing|34659107000|2544156000|2024-10-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1319978000|395487000|2024-10-31
+B|2024|Adjustments|6724000|-1139667000|2024-10-31
+B|2025|Detached Housing|40976018000|3136644000|2025-10-31
+B|2025|Condominium And Other|1898797000|476932000|2025-10-31
+B|2025|Adjustments|8841000|-1261339000|2025-10-31

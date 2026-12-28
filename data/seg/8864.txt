@@ -1,0 +1,30 @@
+#|8864|空港施設株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Rent on estates service|16950039000|2919882000|2018-03-31
+B|2018|Heat supply service|3208872000|1034925000|2018-03-31
+B|2018|Water supply and drainage or other business|2632788000|148955000|2018-03-31
+B|2019|Rent on estates service|18116348000|3105139000|2019-03-31
+B|2019|Heat supply service|3242281000|787387000|2019-03-31
+B|2019|Water supply and drainage or other business|2854899000|237252000|2019-03-31
+B|2020|Rent on estates service|18727273000|3086262000|2020-03-31
+B|2020|Heat supply service|3274631000|849011000|2020-03-31
+B|2020|Water supply and drainage or other business|2853826000|250765000|2020-03-31
+B|2021|Rent on estates service|18940904000|2922033000|2021-03-31
+B|2021|Heat supply service|3379600000|1097954000|2021-03-31
+B|2021|Water supply and drainage or other business|1834617000|-188624000|2021-03-31
+B|2022|Rent on estates service|18845473000|2862742000|2022-03-31
+B|2022|Heat supply service|2957070000|452032000|2022-03-31
+B|2022|Water supply and drainage or other business|1974937000|-33944000|2022-03-31
+B|2023|Rent on estates service|19730747000|2172494000|2023-03-31
+B|2023|Heat supply service|3412048000|225002000|2023-03-31
+B|2023|Water supply and drainage or other business|2373676000|106215000|2023-03-31
+B|2024|Real estate business|19489227000|2321618000|2024-03-31
+B|2024|Heat supply service|3461373000|527021000|2024-03-31
+B|2024|Water supply and drainage or other business|3000296000|334579000|2024-03-31
+B|2025|Airport Real Estate Business|16891979000|3393747000|2025-03-31
+B|2025|Non-Airport Real Estate Business|6372855000|1476250000|2025-03-31
+B|2025|Airport Infrastructure Business|7078346000|865623000|2025-03-31
+B|2025|Other Business|777923000|295908000|2025-03-31
+B|2026|Airport Real Estate Business|17291000000|4006000000|2026-03-31
+B|2026|Non-Airport Real Estate Business, Reportable segment [member]|11312000000|2929000000|2026-03-31
+B|2026|Airport Infrastructure Business|7459000000|1154000000|2026-03-31
+B|2026|Other Business|729000000|257000000|2026-03-31

@@ -1,0 +1,39 @@
+#|8876|株式会社リログループ|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Domestic Business, Reportable segments [member]|185805000000|13317000000|2018-03-31
+B|2018|Global Business, Reportable segments [member]|34373000000|2990000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5258000000|1134000000|2018-03-31
+B|2019|Domestic Business, Reportable segments [member]|210384000000|16368000000|2019-03-31
+B|2019|Global Business, Reportable segments [member]|34495000000|3231000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5983000000|702000000|2019-03-31
+B|2020|Domestic Relocation Business, Reportable segment [member]|224978000000|9186000000|2020-03-31
+B|2020|Fringe Benefit Business, Reportable segment [member]|20846000000|7962000000|2020-03-31
+B|2020|Relocatoin Support Business, Reportable segment [member]|5719000000|1212000000|2020-03-31
+B|2020|Global Business, Reportable segments [member]|46187000000|203000000|2020-03-31
+B|2020|Tourism Business, Reportable segment [member]|14835000000|2550000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|452000000|-138000000|2020-03-31
+B|2021|Relocation Business, Reportable segment [member]|252490000000|8641000000|2021-03-31
+B|2021|Fringe Benefit Business, Reportable segment [member]|21201000000|8798000000|2021-03-31
+B|2021|Global Strategic Business, Reportable segment [member]|48828000000|-2519000000|2021-03-31
+B|2021|Tourism Business, Reportable segment [member]|10616000000|611000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|467000000|-168000000|2021-03-31
+B|2022|Relocation Business, Reportable segment [member]|78635000000|11762000000|2022-03-31
+B|2022|Fringe Benefit Business, Reportable segment [member]|20837000000|9680000000|2022-03-31
+B|2022|Global Strategic Business, Reportable segment [member]|45705000000|-1621000000|2022-03-31
+B|2022|Tourism Business, Reportable segment [member]|10471000000|1020000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|921000000|-192000000|2022-03-31
+B|2023|Relocation Business, Reportable segment [member]|87695000000|14244000000|2023-03-31
+B|2023|Fringe Benefit Business, Reportable segment [member]|22366000000|10024000000|2023-03-31
+B|2023|Tourism Business, Reportable segment [member]|12582000000|2291000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1054000000|-170000000|2023-03-31
+B|2024|Relocation Business, Reportable segment [member]|92459000000|16773000000|2024-03-31
+B|2024|Fringe Benefit Business, Reportable segment [member]|24971000000|11509000000|2024-03-31
+B|2024|Tourism Business, Reportable segment [member]|14081000000|3110000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1066000000|-150000000|2024-03-31
+B|2025|Relocation Business|98603000000|18052000000|2025-03-31
+B|2025|Fringe Benefit Business|27378000000|12267000000|2025-03-31
+B|2025|Tourism Business|15771000000|4197000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1154000000|-166000000|2025-03-31
+B|2026|Outsourcing Business|80769000000|22899000000|2026-03-31
+B|2026|Residential Property|52956000000|8012000000|2026-03-31
+B|2026|Tourism Business|16399000000|4344000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|948000000|-206000000|2026-03-31

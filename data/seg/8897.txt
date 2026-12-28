@@ -1,0 +1,42 @@
+#|8897|MIRARTHホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Real estate sales business|79341000000|6107000000|2018-03-31
+B|2018|Real estate rental business|5472000000|834000000|2018-03-31
+B|2018|Real estate management business|4000000000|116000000|2018-03-31
+B|2018|Other segments|18239000000|5128000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3797000000|484000000|2018-03-31
+B|2019|Real estate sales business|104823000000|7158000000|2019-03-31
+B|2019|Real estate rental business|5829000000|728000000|2019-03-31
+B|2019|Real estate management business|4512000000|140000000|2019-03-31
+B|2019|Other segments|10794000000|1433000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6045000000|1143000000|2019-03-31
+B|2020|Real estate sales business|129649000000|7500000000|2020-03-31
+B|2020|Real estate rental business|5965000000|981000000|2020-03-31
+B|2020|Real estate management business|5046000000|-46000000|2020-03-31
+B|2020|Other segments|20982000000|3325000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6850000000|880000000|2020-03-31
+B|2021|Real estate sales business|117200000000|9542000000|2021-03-31
+B|2021|Real estate rental business|5753000000|580000000|2021-03-31
+B|2021|Real estate management business|5446000000|-150000000|2021-03-31
+B|2021|Other segments|13485000000|944000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6512000000|751000000|2021-03-31
+B|2022|Real estate sales business|109152000000|6948000000|2022-03-31
+B|2022|Real estate rental business|5950000000|701000000|2022-03-31
+B|2022|Real estate management business|5856000000|-91000000|2022-03-31
+B|2022|Energy business|34248000000|4157000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7536000000|1170000000|2022-03-31
+B|2023|Real estate business|139110000000|7906000000|2023-03-31
+B|2023|Energy business|9045000000|-956000000|2023-03-31
+B|2023|Asset management business|1096000000|322000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4219000000|-241000000|2023-03-31
+B|2024|Real estate business|162804000000|13790000000|2024-03-31
+B|2024|Energy business|13849000000|2026000000|2024-03-31
+B|2024|Asset management business|734000000|-34000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7805000000|-325000000|2024-03-31
+B|2025|Real estate business|178512000000|13130000000|2025-03-31
+B|2025|Energy business|9921000000|1110000000|2025-03-31
+B|2025|Asset management business|1162000000|268000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6927000000|-144000000|2025-03-31
+B|2026|Real estate business|192446000000|15552000000|2026-03-31
+B|2026|Energy business|11465000000|1619000000|2026-03-31
+B|2026|Asset management business|1226000000|242000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9231000000|233000000|2026-03-31

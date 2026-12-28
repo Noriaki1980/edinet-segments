@@ -1,0 +1,28 @@
+#|8918|株式会社ランド|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Real Estate Investment Business|1067766000|902928000|2020-02-28
+B|2020|Renewable energy related business|1131000000|989287000|2020-02-28
+B|2020|Renovation business|679577000|10734000|2020-02-28
+B|2020|Real Estate Investment Business|1067766000|902928000|2020-02-29
+B|2020|Renewable energy related business|1131000000|989287000|2020-02-29
+B|2020|Renovation business|679577000|10734000|2020-02-29
+B|2021|Real Estate Investment Business|34000000|-37312000|2021-02-28
+B|2021|Renewable energy related business|561000000|-2474906000|2021-02-28
+B|2021|Renovation business|540521000|18436000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6184000|6184000|2021-02-28
+B|2022|Real Estate Investment Business|670179000|-76578000|2022-02-28
+B|2022|Renewable energy related business|1979615000|1872544000|2022-02-28
+B|2022|Renovation business|376580000|366000|2022-02-28
+B|2023|Real Estate Business|2966615000|905747000|2023-02-28
+B|2023|Renewable energy related business|1135472000|564775000|2023-02-28
+B|2024|Real Estate Business|1914424000|514911000|2024-02-28
+B|2024|Renewable energy related business|175324000|129891000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11818000|-51065000|2024-02-28
+B|2024|Real Estate Business|1914424000|514911000|2024-02-29
+B|2024|Renewable energy related business|175324000|129891000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11818000|-51065000|2024-02-29
+B|2025|Real Estate Business|5061843000|1491633000|2025-02-28
+B|2025|Renewable energy related business|19784000|-135095000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10485000|-83783000|2025-02-28
+B|2026|Real Estate Business|2617240000|601822000|2026-02-28
+B|2026|Renewable energy related business|331509000|108016000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|58418000|35812000|2026-02-28

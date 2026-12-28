@@ -1,0 +1,31 @@
+#|8789|フィンテック　グローバル株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Investment banking, Reportable segments[member]|3074811000|880943000|2018-09-30
+B|2018|Public consulting, Reportable segment [member]|449240000|-60432000|2018-09-30
+B|2018|Entertainment service, Reportable segment [member]|127456000|-966727000|2018-09-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37675000|-6998000|2018-09-30
+B|2019|Investment banking, Reportable segments[member]|3108258000|-478650000|2019-09-30
+B|2019|Public consulting, Reportable segment [member]|658525000|79695000|2019-09-30
+B|2019|Entertainment service, Reportable segment [member]|5383635000|-423544000|2019-09-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24729000|-12130000|2019-09-30
+B|2020|Investment banking, Reportable segments[member]|2332045000|109781000|2020-09-30
+B|2020|Entertainment service, Reportable segment [member]|4269100000|-515889000|2020-09-30
+B|2020|Public consulting, Reportable segment [member]|240205000|-15073000|2020-09-30
+B|2021|Investment banking, Reportable segments[member]|3848098000|1303064000|2021-09-30
+B|2021|Entertainment service, Reportable segment [member]|4030425000|-501820000|2021-09-30
+B|2021|Public consulting, Reportable segment [member]|228844000|-3344000|2021-09-30
+B|2022|Investment banking, Reportable segments[member]|4746515000|1180815000|2022-09-30
+B|2022|Entertainment service, Reportable segment [member]|4221327000|-34568000|2022-09-30
+B|2022|Public consulting, Reportable segment [member]|334130000|-14879000|2022-09-30
+B|2023|Investment banking, Reportable segments[member]|6731997000|2504780000|2023-09-30
+B|2023|Entertainment service, Reportable segment [member]|2219454000|-364116000|2023-09-30
+B|2023|Public consulting, Reportable segment [member]|350873000|-34068000|2023-09-30
+B|2024|Investment banking|11175714000|3930653000|2024-09-30
+B|2024|Public consulting|429072000|-18831000|2024-09-30
+B|2024|Entertainment service|2203154000|-244623000|2024-09-30
+B|2025|Investment banking|11477691000|4740286000|2025-09-30
+B|2025|Public consulting|455482000|-38344000|2025-09-30
+B|2025|Entertainment service, Reportable segment [member]|2499657000|29355000|2025-09-30
+B|2026|Investment banking, Reportable segments[member]|10045161000|5851090000|2026-09-30
+B|2026|Investment Banking - Aircraft|4355773000|384898000|2026-09-30
+B|2026|Public consulting|602994000|-334443000|2026-09-30
+B|2026|Entertainment service|1491498000|58356000|2026-09-30

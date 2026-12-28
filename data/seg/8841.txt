@@ -1,0 +1,28 @@
+#|8841|株式会社テーオーシー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Real estate business, Reportable segments [member]|14694000000|5015000000|2018-03-31
+B|2018|Linen supply and laundry business, Reportable segments [member]|1773000000|110000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2210000000|195000000|2018-03-31
+B|2019|Real estate business, Reportable segments [member]|14400000000|6006000000|2019-03-31
+B|2019|Linen supply and laundry business, Reportable segments [member]|1811000000|101000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2171000000|205000000|2019-03-31
+B|2020|Real estate business, Reportable segments [member]|14641000000|6102000000|2020-03-31
+B|2020|Linen supply and laundry business, Reportable segments [member]|1679000000|10000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2058000000|101000000|2020-03-31
+B|2021|Real estate business, Reportable segments [member]|14065000000|6253000000|2021-03-31
+B|2021|Linen supply and laundry business, Reportable segments [member]|758000000|-377000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1263000000|-273000000|2021-03-31
+B|2022|Real estate business|14122000000|6268000000|2022-03-31
+B|2022|Linen supply and laundry business|880000000|-258000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1334000000|-284000000|2022-03-31
+B|2023|Real estate business, Reportable segments [member]|12698000000|4465000000|2023-03-31
+B|2023|Linen supply and laundry business, Reportable segments [member]|1314000000|-87000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1673000000|-130000000|2023-03-31
+B|2024|Real estate business|10220000000|2302000000|2024-03-31
+B|2024|Linen supply and laundry business|1564000000|-2000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1929000000|-32000000|2024-03-31
+B|2025|Real estate business|9451000000|1373000000|2025-03-31
+B|2025|Linen supply and laundry business|1728000000|16000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1971000000|20000000|2025-03-31
+B|2026|Real estate business|11308000000|2388000000|2026-03-31
+B|2026|Linen supply and laundry business|1813000000|52000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2033000000|13000000|2026-03-31

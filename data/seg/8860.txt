@@ -1,0 +1,48 @@
+#|8860|フジ住宅株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Residential Development|38102949000|3467524000|2018-03-31
+B|2018|Existing Housing|29352427000|439685000|2018-03-31
+B|2018|Real Estate Utilization|20416659000|2583011000|2018-03-31
+B|2018|Leasing and Property Management|15660800000|1512478000|2018-03-31
+B|2018|Custom-Build Housing|347463000|12941000|2018-03-31
+B|2019|Residential Development|40562521000|3698026000|2019-03-31
+B|2019|Existing Housing|33094327000|507734000|2019-03-31
+B|2019|Real Estate Utilization|23847631000|2381374000|2019-03-31
+B|2019|Leasing and Property Management|17849004000|1747560000|2019-03-31
+B|2019|Custom-Build Housing|357110000|28124000|2019-03-31
+B|2020|Residential Development|28926878000|1313092000|2020-03-31
+B|2020|Existing Housing|38176829000|713706000|2020-03-31
+B|2020|Real Estate Utilization|23298114000|2171785000|2020-03-31
+B|2020|Leasing and Property Management|20042503000|2430475000|2020-03-31
+B|2021|Residential Development|40241875000|395624000|2021-03-31
+B|2021|Existing Housing|32789809000|505418000|2021-03-31
+B|2021|Real Estate Utilization|24401664000|2085231000|2021-03-31
+B|2021|Leasing and Property Management|21728753000|2584707000|2021-03-31
+B|2021|Business related to the Construction Equipment Rental Division|2379416000|22945000|2021-03-31
+B|2022|Residential Development|45388745000|1475863000|2022-03-31
+B|2022|Existing Housing|23928595000|1280376000|2022-03-31
+B|2022|Real Estate Utilization|23791213000|2365656000|2022-03-31
+B|2022|Leasing and Property Management|23829141000|2766908000|2022-03-31
+B|2022|Business related to the Construction Equipment Rental Division|1761184000|112115000|2022-03-31
+B|2023|Residential Development|36495220000|1237107000|2023-03-31
+B|2023|Existing Housing|25628821000|1370904000|2023-03-31
+B|2023|Real Estate Utilization|25133586000|2217250000|2023-03-31
+B|2023|Leasing and Property Management|25976348000|3111053000|2023-03-31
+B|2023|Business related to the Construction Equipment Rental Division|1239839000|-14492000|2023-03-31
+B|2024|Residential Development|35461784000|1856624000|2024-03-31
+B|2024|Existing Housing|24881435000|909664000|2024-03-31
+B|2024|Real Estate Utilization|30342743000|2952335000|2024-03-31
+B|2024|Leasing and Property Management|28027102000|3400386000|2024-03-31
+B|2024|Business related to the Construction Equipment Rental Division|1500855000|-19907000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|174836000|129335000|2024-03-31
+B|2025|Residential Development|34718174000|2251211000|2025-03-31
+B|2025|Existing Housing|26661279000|876908000|2025-03-31
+B|2025|Real Estate Utilization|30120636000|2763092000|2025-03-31
+B|2025|Leasing and Property Management|30989009000|3924836000|2025-03-31
+B|2025|Business related to the Construction Equipment Rental Division|1259327000|94245000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|178587000|132648000|2025-03-31
+B|2026|Residential Development|36737515000|1595679000|2026-03-31
+B|2026|Existing Housing|35122785000|1236173000|2026-03-31
+B|2026|Real Estate Utilization|30969127000|3101083000|2026-03-31
+B|2026|Leasing and Property Management|33864143000|4452061000|2026-03-31
+B|2026|Business related to the Construction Equipment Rental Division|1416713000|10410000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|221903000|163269000|2026-03-31

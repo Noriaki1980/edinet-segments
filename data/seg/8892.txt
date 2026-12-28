@@ -1,0 +1,32 @@
+#|8892|株式会社エスコン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Real estate trading business|50519000000|12341000000|2018-12-31
+B|2018|Leasing and property management business|3400000000|2128000000|2018-12-31
+B|2018|Real estate planning agency consulting business|405000000|369000000|2018-12-31
+B|2019|Leasing and property management business|5022000000|3001000000|2019-12-31
+B|2019|Real estate trading business|66710000000|13802000000|2019-12-31
+B|2019|Real estate planning agency consulting business|372000000|286000000|2019-12-31
+B|2020|Leasing and property management business|5527000000|2381000000|2020-12-31
+B|2020|Real estate trading business|71485000000|14257000000|2020-12-31
+B|2020|Real estate planning agency consulting business|295000000|152000000|2020-12-31
+B|2021|Leasing and property management business|8090000000|3372000000|2021-12-31
+B|2021|Real estate planning agency consulting business|592000000|-516000000|2021-12-31
+B|2021|Real estate trading business|70334000000|13039000000|2021-12-31
+B|2022|Leasing and property management business|11824000000|4716000000|2022-12-31
+B|2022|Real estate planning agency consulting business|1074000000|228000000|2022-12-31
+B|2022|Real estate trading business|86531000000|17006000000|2022-12-31
+B|2023|Real estate trading business|86531000000|17006000000|2023-03-31
+B|2023|Leasing and property management business|11824000000|4716000000|2023-03-31
+B|2023|Real estate planning agency consulting business|1074000000|228000000|2023-03-31
+B|2024|Leasing and property management business|18325000000|7841000000|2024-03-31
+B|2024|Real estate trading business|99606000000|20660000000|2024-03-31
+B|2024|Real estate planning agency consulting business|929000000|419000000|2024-03-31
+B|2025|Leasing and property management business|15600000000|7021000000|2025-03-31
+B|2025|Condominium business|66908000000|12045000000|2025-03-31
+B|2025|Real estate development business|28427000000|10212000000|2025-03-31
+B|2025|Asset management business|1645000000|997000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1020000000|319000000|2025-03-31
+B|2026|Leasing and property management business|17262000000|8033000000|2026-03-31
+B|2026|Condominium business|63630000000|11493000000|2026-03-31
+B|2026|Real estate development business|52019000000|14913000000|2026-03-31
+B|2026|Asset management business|2207000000|1291000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1909000000|653000000|2026-03-31

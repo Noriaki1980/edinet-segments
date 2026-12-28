@@ -1,0 +1,37 @@
+#|8934|サンフロンティア不動産株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Real estate reproduction, Reportable segments [member]|40681870000|12493938000|2018-03-31
+B|2018|Real estate service, Reportable segment [member]|2977149000|1993417000|2018-03-31
+B|2018|Property management, Reportable segments [member]|2898565000|326837000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|906079000|566917000|2018-03-31
+B|2019|Real estate reproduction, Reportable segments [member]|45095302000|14962049000|2019-03-31
+B|2019|Real estate service, Reportable segment [member]|2829118000|1898811000|2019-03-31
+B|2019|Operation, Reportable segment [member]|3898155000|412903000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1469354000|784924000|2019-03-31
+B|2020|Real estate reproduction, Reportable segments [member]|59103153000|18855634000|2020-03-31
+B|2020|Real estate service, Reportable segment [member]|3079780000|2253978000|2020-03-31
+B|2020|Operation, Reportable segment [member]|5405537000|-192164000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5629790000|1419621000|2020-03-31
+B|2021|Real estate reproduction, Reportable segments [member]|48077000000|11261000000|2021-03-31
+B|2021|Real estate service, Reportable segment [member]|3239000000|2345000000|2021-03-31
+B|2021|Operation, Reportable segment [member]|3069000000|-1266000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5246000000|1489000000|2021-03-31
+B|2022|Real estate reproduction, Reportable segments [member]|55946000000|16262000000|2022-03-31
+B|2022|Real estate service, Reportable segment [member]|6703000000|3803000000|2022-03-31
+B|2022|Hotel business and tourism business, Reportable segment [member]|6911000000|-1950000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1690000000|101000000|2022-03-31
+B|2023|Real estate reproduction, Reportable segments [member]|50050000000|15343000000|2023-03-31
+B|2023|Real estate service, Reportable segment [member]|8014000000|4890000000|2023-03-31
+B|2023|Hotel business and tourism business, Reportable segment [member]|22938000000|1720000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1774000000|283000000|2023-03-31
+B|2024|Real estate reproduction|51020000000|15602000000|2024-03-31
+B|2024|Real estate service|9548000000|5612000000|2024-03-31
+B|2024|Hotel business and tourism business|16936000000|4369000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2363000000|301000000|2024-03-31
+B|2025|Real estate reproduction|71316000000|20104000000|2025-03-31
+B|2025|Real estate service|11268000000|6112000000|2025-03-31
+B|2025|Hotel business and tourism business|18762000000|4072000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1827000000|435000000|2025-03-31
+B|2026|Real estate reproduction, Reportable segments [member]|76434000000|22148000000|2026-03-31
+B|2026|Real estate service|15123000000|8703000000|2026-03-31
+B|2026|Hotel business and tourism business|18857000000|3817000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5668000000|1177000000|2026-03-31

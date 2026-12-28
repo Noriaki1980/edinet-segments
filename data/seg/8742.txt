@@ -1,0 +1,46 @@
+#|8742|株式会社小林洋行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Investment and financial service business|1118129000|-229506000|2018-03-31
+B|2018|A life and an environmental enterprise|927699000|-50094000|2018-03-31
+B|2018|Sport facility offer business|442584000|14360000|2018-03-31
+B|2018|Real estate business|618398000|236527000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|148653000|22228000|2018-03-31
+B|2019|Investment and financial service business|1246513000|-180373000|2019-03-31
+B|2019|A life and an environmental enterprise|996921000|-67876000|2019-03-31
+B|2019|Sport facility offer business|455994000|25086000|2019-03-31
+B|2019|Real estate business|527304000|227996000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|165128000|17025000|2019-03-31
+B|2020|Investment and financial service business|1502554000|-79770000|2020-03-31
+B|2020|A life and an environmental enterprise|919692000|-32423000|2020-03-31
+B|2020|Sport facility offer business|429506000|4457000|2020-03-31
+B|2020|Real estate business|628627000|226063000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|187277000|18187000|2020-03-31
+B|2021|Investment and financial service business|1360807000|-102575000|2021-03-31
+B|2021|A life and an environmental enterprise|864728000|-15739000|2021-03-31
+B|2021|Sport facility offer business|388831000|16937000|2021-03-31
+B|2021|Real estate business|612069000|245376000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|220998000|18202000|2021-03-31
+B|2022|Investment and financial service business|1484574000|37755000|2022-03-31
+B|2022|A life and an environmental enterprise|840725000|-27754000|2022-03-31
+B|2022|Sport facility offer business|449360000|33167000|2022-03-31
+B|2022|Real estate business|562051000|241030000|2022-03-31
+B|2022|Internet advertising business|261688000|17412000|2022-03-31
+B|2023|Investment and financial service business|1837733000|297006000|2023-03-31
+B|2023|A life and an environmental enterprise|888065000|-41160000|2023-03-31
+B|2023|Sport facility offer business|458821000|25408000|2023-03-31
+B|2023|Real estate business|610103000|239899000|2023-03-31
+B|2023|Internet advertising business|319050000|19971000|2023-03-31
+B|2024|Investment and financial service business|1974142000|285114000|2024-03-31
+B|2024|A life and an environmental enterprise|925799000|56746000|2024-03-31
+B|2024|Sport facility offer business|474213000|43367000|2024-03-31
+B|2024|Real estate business|751058000|250174000|2024-03-31
+B|2024|Internet advertising business|361595000|46227000|2024-03-31
+B|2025|Investment and financial service business|2045321000|229674000|2025-03-31
+B|2025|A life and an environmental enterprise|1012021000|31013000|2025-03-31
+B|2025|Sport facility offer business|493132000|36765000|2025-03-31
+B|2025|Real estate business|781122000|253339000|2025-03-31
+B|2025|Internet advertising business|348694000|26630000|2025-03-31
+B|2026|Investment and financial service business|2207026000|217479000|2026-03-31
+B|2026|A life and an environmental enterprise|1110613000|57983000|2026-03-31
+B|2026|Sport facility offer business|483243000|32530000|2026-03-31
+B|2026|Real estate business|880065000|257504000|2026-03-31
+B|2026|Internet advertising business|366675000|28244000|2026-03-31

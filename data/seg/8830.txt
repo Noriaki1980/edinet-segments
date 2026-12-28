@@ -1,0 +1,46 @@
+#|8830|住友不動産株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Real estate leasing, Reportable segments[member]|350210000000|139368000000|2018-03-31
+B|2018|Real estate selling, Reportable segments [member]|310913000000|46838000000|2018-03-31
+B|2018|Complete work, Reportable segments[member]|206838000000|16108000000|2018-03-31
+B|2018|Real estate distribution, Reportable segments [member]|68857000000|21457000000|2018-03-31
+B|2018|Other|11580000000|1628000000|2018-03-31
+B|2019|Real estate leasing, Reportable segments[member]|378090000000|149932000000|2019-03-31
+B|2019|Real estate selling, Reportable segments [member]|331515000000|47115000000|2019-03-31
+B|2019|Complete work, Reportable segments[member]|219776000000|20407000000|2019-03-31
+B|2019|Real estate distribution, Reportable segments [member]|72521000000|22007000000|2019-03-31
+B|2019|Other|11325000000|1527000000|2019-03-31
+B|2020|Real estate leasing, Reportable segments[member]|392110000000|169416000000|2020-03-31
+B|2020|Real estate selling, Reportable segments [member]|324700000000|47374000000|2020-03-31
+B|2020|Complete work, Reportable segments[member]|216621000000|20583000000|2020-03-31
+B|2020|Real estate distribution, Reportable segments [member]|69119000000|19336000000|2020-03-31
+B|2020|Other|10961000000|774000000|2020-03-31
+B|2021|Real estate leasing, Reportable segments[member]|395287000000|155245000000|2021-03-31
+B|2021|Real estate selling, Reportable segments [member]|263303000000|53931000000|2021-03-31
+B|2021|Complete work, Reportable segments[member]|187563000000|15565000000|2021-03-31
+B|2021|Real estate distribution, Reportable segments [member]|64025000000|11480000000|2021-03-31
+B|2021|Other|7292000000|-48000000|2021-03-31
+B|2022|Real estate leasing, Reportable segments[member]|422672000000|162649000000|2022-03-31
+B|2022|Real estate selling, Reportable segments [member]|233676000000|50485000000|2022-03-31
+B|2022|Complete work, Reportable segments[member]|203307000000|18523000000|2022-03-31
+B|2022|Real estate distribution, Reportable segments [member]|72311000000|18025000000|2022-03-31
+B|2022|Other|7462000000|617000000|2022-03-31
+B|2023|Real estate leasing, Reportable segments[member]|422955000000|165693000000|2023-03-31
+B|2023|Real estate selling, Reportable segments [member]|221952000000|53928000000|2023-03-31
+B|2023|Complete work, Reportable segments[member]|212165000000|21421000000|2023-03-31
+B|2023|Real estate distribution, Reportable segments [member]|73995000000|20030000000|2023-03-31
+B|2023|Other|8835000000|1181000000|2023-03-31
+B|2024|Real estate leasing, Reportable segments[member]|441755000000|176580000000|2024-03-31
+B|2024|Real estate selling, Reportable segments [member]|241071000000|60208000000|2024-03-31
+B|2024|Complete work, Reportable segments[member]|203497000000|20841000000|2024-03-31
+B|2024|Real estate distribution, Reportable segments [member]|71304000000|18739000000|2024-03-31
+B|2024|Other|10062000000|1418000000|2024-03-31
+B|2025|Real estate leasing|470236000000|191295000000|2025-03-31
+B|2025|Real estate selling|246199000000|60389000000|2025-03-31
+B|2025|Complete work|214108000000|22776000000|2025-03-31
+B|2025|Real estate distribution|72876000000|19501000000|2025-03-31
+B|2025|Other|10819000000|2170000000|2025-03-31
+B|2026|Real estate leasing|458075000000|210181000000|2026-03-31
+B|2026|Real estate selling|323174000000|76223000000|2026-03-31
+B|2026|Housing|188702000000|13420000000|2026-03-31
+B|2026|Step|74607000000|23601000000|2026-03-31
+B|2026|Other|13205000000|5452000000|2026-03-31

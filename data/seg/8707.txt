@@ -1,0 +1,28 @@
+#|8707|岩井コスモホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|IwaiCosmo Securities Co.,Ltd.|21053000000|5322000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|227000000|-10000000|2018-03-31
+B|2018|IwaiCosmo Holdings, Inc.|1680000000|1742000000|2018-03-31
+B|2019|IwaiCosmo Securities Co.,Ltd.|21208000000|5715000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|232000000|-7000000|2019-03-31
+B|2019|IwaiCosmo Holdings, Inc.|1760000000|1897000000|2019-03-31
+B|2020|IwaiCosmo Securities Co.,Ltd.|18935000000|4028000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|221000000|3000000|2020-03-31
+B|2020|IwaiCosmo Holdings, Inc.|1760000000|1887000000|2020-03-31
+B|2021|IwaiCosmo Securities Co.,Ltd.|23386000000|7385000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|215000000|-25000000|2021-03-31
+B|2021|IwaiCosmo Holdings, Inc.|1760000000|1849000000|2021-03-31
+B|2022|IwaiCosmo Securities Co.,Ltd.|20719000000|5564000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|241000000|37000000|2022-03-31
+B|2022|IwaiCosmo Holdings, Inc.|2760000000|2877000000|2022-03-31
+B|2023|IwaiCosmo Securities Co.,Ltd.|19701000000|4897000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|246000000|54000000|2023-03-31
+B|2023|IwaiCosmo Holdings, Inc.|1960000000|2094000000|2023-03-31
+B|2024|IwaiCosmo Securities Co.,Ltd.|24048000000|7750000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|249000000|55000000|2024-03-31
+B|2024|IwaiCosmo Holdings, Inc.|1960000000|2077000000|2024-03-31
+B|2025|IwaiCosmo Securities Co.,Ltd.|25752000000|8818000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|256000000|53000000|2025-03-31
+B|2025|IwaiCosmo Holdings, Inc.|2880000000|3079000000|2025-03-31
+B|2026|IwaiCosmo Holdings, Inc.|10000000|4499000000|2026-03-31
+B|2026|IwaiCosmo Securities Co.,Ltd.|32232000000|13222000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16000000|28000000|2026-03-31

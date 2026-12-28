@@ -1,0 +1,28 @@
+#|8938|グローム・ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Real estate leasing business|5399000000|610000000|2018-03-31
+B|2018|Real estate fund business|1412000000|511000000|2018-03-31
+B|2018|Hospital - related business|550000000|513000000|2018-03-31
+B|2018|SPC - related business|5953000000|789000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|458000000|533000000|2018-03-31
+B|2019|Real estate leasing business|7470000000|670000000|2019-03-31
+B|2019|Real estate fund business|796000000|-225000000|2019-03-31
+B|2019|Hospital - related business|905000000|105000000|2019-03-31
+B|2019|SPC - related business|5210000000|961000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|445000000|518000000|2019-03-31
+B|2020|Real estate leasing business|5790000000|724000000|2020-03-31
+B|2020|Real estate fund business|127000000|-568000000|2020-03-31
+B|2020|Hospital - related business|1207000000|-421000000|2020-03-31
+B|2020|SPC - related business|912000000|-133000000|2020-03-31
+B|2020|Cloud-Funding|251000000|260000000|2020-03-31
+B|2021|Hospital - related business|1498000000|587000000|2021-03-31
+B|2021|Real Estate Business|2469000000|-40000000|2021-03-31
+B|2022|Hospital - related business|2079000000|680000000|2022-03-31
+B|2022|Real Estate Business|391000000|125000000|2022-03-31
+B|2023|Hospital - related business|1085000000|416000000|2023-03-31
+B|2023|Real Estate Business|712000000|124000000|2023-03-31
+B|2024|Hospital - related business|1101000000|170000000|2024-03-31
+B|2024|Real Estate Business|136000000|51000000|2024-03-31
+B|2025|Hospital - related business|1904000000|285000000|2025-03-31
+B|2025|Real Estate Business|139000000|56000000|2025-03-31
+B|2026|Hospital - related business|1869000000|319000000|2026-03-31
+B|2026|Real Estate Business|134000000|49000000|2026-03-31
