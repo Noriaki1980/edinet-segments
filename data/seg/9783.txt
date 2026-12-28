@@ -1,0 +1,39 @@
+#|9783|株式会社ベネッセホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Domestic education business company, Reportable segments [member]|194406000000|1671000000|2017-03-31
+B|2017|Overseas business company, Reportable segments [member]|28046000000|3136000000|2017-03-31
+B|2017|Nursing care and childcare business company, Reportable segments [member]|102996000000|8186000000|2017-03-31
+B|2017|Language learning company, Reportable segments [member]|60282000000|-479000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44331000000|1996000000|2017-03-31
+B|2018|Domestic education business company, Reportable segments [member]|205160000000|9958000000|2018-03-31
+B|2018|Overseas business company, Reportable segments [member]|29089000000|2102000000|2018-03-31
+B|2018|Nursing care and childcare business company, Reportable segments [member]|111812000000|8850000000|2018-03-31
+B|2018|Language learning company, Reportable segments [member]|57132000000|-3779000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31301000000|870000000|2018-03-31
+B|2019|Domestic education business, Reportable segments [member]|192064000000|10055000000|2019-03-31
+B|2019|Global Kodomo Challenge business, Reportable segment [member]|56443000000|3258000000|2019-03-31
+B|2019|Nursing Care and Childcare business, Reportable segment [member]|116999000000|11396000000|2019-03-31
+B|2019|Berlitz business, Reportable segment [member]|49275000000|-4748000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24647000000|554000000|2019-03-31
+B|2020|Domestic education business, Reportable segments [member]|200393000000|14042000000|2020-03-31
+B|2020|Global Kodomo Challenge business, Reportable segment [member]|56555000000|2654000000|2020-03-31
+B|2020|Nursing Care and Childcare business, Reportable segment [member]|122868000000|11374000000|2020-03-31
+B|2020|Berlitz business, Reportable segment [member]|45020000000|-3152000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23739000000|864000000|2020-03-31
+B|2021|Domestic education business, Reportable segments [member]|205789000000|12035000000|2021-03-31
+B|2021|Global Kodomo Challenge business, Reportable segment [member]|55175000000|1613000000|2021-03-31
+B|2021|Nursing Care and Childcare business, Reportable segment [member]|123807000000|10393000000|2021-03-31
+B|2021|Berlitz business, Reportable segment [member]|26401000000|-6715000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16358000000|350000000|2021-03-31
+B|2022|Domestic education business, Reportable segments [member]|212128000000|19085000000|2022-03-31
+B|2022|Kids and Family business, Reportable segment [member]|71238000000|1718000000|2022-03-31
+B|2022|Nursing Care and Childcare business, Reportable segment [member]|127397000000|8013000000|2022-03-31
+B|2022|Berlitz business, Reportable segment [member]|20074000000|-2799000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1105000000|-7000000|2022-03-31
+B|2023|Domestic education business|209056000000|19163000000|2023-03-31
+B|2023|Kids and Family business|67858000000|70000000|2023-03-31
+B|2023|Nursing Care and Childcare business|132687000000|6651000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2274000000|-159000000|2023-03-31
+B|2024|Domestic education business|207651000000|15889000000|2024-03-31
+B|2024|Nursing Care and Childcare business|139348000000|9466000000|2024-03-31
+B|2024|University and Working adult business|21789000000|1005000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|42025000000|-51000000|2024-03-31

@@ -1,0 +1,19 @@
+#|8527|株式会社愛知銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Banking|43147000000|7323000000|2017-03-31
+B|2017|Leasing|5898000000|368000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|986000000|140000000|2017-03-31
+B|2018|Banking|42748000000|6117000000|2018-03-31
+B|2018|Leasing|6486000000|220000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|998000000|79000000|2018-03-31
+B|2019|Banking|41938000000|6674000000|2019-03-31
+B|2019|Leasing|6921000000|243000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1033000000|171000000|2019-03-31
+B|2020|Banking|44214000000|3871000000|2020-03-31
+B|2020|Leasing|7621000000|91000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1059000000|178000000|2020-03-31
+B|2021|Banking|44399000000|5576000000|2021-03-31
+B|2021|Leasing|7945000000|336000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|935000000|133000000|2021-03-31
+B|2022|Banking|47341000000|15212000000|2022-03-31
+B|2022|Leasing|7778000000|144000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|992000000|181000000|2022-03-31

@@ -1,0 +1,19 @@
+#|8940|株式会社インテリックス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-05-31 · 9 FYs
+B|2017|Pre-owned condominium renovation and sales|34711820000|1247479000|2017-05-31
+B|2017|Other real estate|6688379000|1000787000|2017-05-31
+B|2018|Pre-owned condominium renovation and sales|34595946000|1259483000|2018-05-31
+B|2018|Other real estate|8911121000|821091000|2018-05-31
+B|2019|Pre-owned condominium renovation and sales|28354918000|877760000|2019-05-31
+B|2019|Other real estate|8626302000|1384039000|2019-05-31
+B|2020|Pre-owned condominium renovation and sales|30767018000|932531000|2020-05-31
+B|2020|Other real estate|7096328000|807897000|2020-05-31
+B|2021|Pre-owned condominium renovation and sales|31466883000|1355560000|2021-05-31
+B|2021|Other real estate|9607388000|1561603000|2021-05-31
+B|2022|Renovation business field|27816642000|1334474000|2022-05-31
+B|2022|Solution business field|8323244000|840929000|2022-05-31
+B|2023|Renovation business field|32500563000|750380000|2023-05-31
+B|2023|Solution business field|8736251000|906600000|2023-05-31
+B|2024|Solution business field|7920334000|1223009000|2024-05-31
+B|2024|Renovation business field|34781914000|550748000|2024-05-31
+B|2025|Solution business field|9676418000|2204885000|2025-05-31
+B|2025|Renovation business field|35117357000|1101818000|2025-05-31

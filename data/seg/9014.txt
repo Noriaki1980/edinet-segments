@@ -1,0 +1,19 @@
+#|9014|新京成電鉄株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Transportation|15995103000|1619818000|2017-03-31
+B|2017|Real Estate|3560700000|1563875000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1780628000|86109000|2017-03-31
+B|2018|Transportation|16103686000|1682008000|2018-03-31
+B|2018|Real Estate|4042901000|1676464000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1679873000|94432000|2018-03-31
+B|2019|Transportation|16172391000|1571339000|2019-03-31
+B|2019|Real Estate|3582507000|1683514000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1691026000|81438000|2019-03-31
+B|2020|Transportation|16025014000|1225062000|2020-03-31
+B|2020|Real Estate|3180538000|1570731000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2096452000|97234000|2020-03-31
+B|2021|Transportation|12211293000|-2148524000|2021-03-31
+B|2021|Real Estate|3171080000|1395521000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2032994000|35730000|2021-03-31
+B|2022|Transportation|13294478000|-967994000|2022-03-31
+B|2022|Real Estate|3205346000|1463304000|2022-03-31
+B|2022|Convenience Store|2371257000|81873000|2022-03-31

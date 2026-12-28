@@ -1,0 +1,13 @@
+#|8709|インヴァスト証券株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Domestic Financial Business|2770000000|-209000000|2017-03-31
+B|2017|foreign financial business|780000000|166000000|2017-03-31
+B|2017|Adjustments|-6000000|0|2017-03-31
+B|2018|Domestic Financial Business|3084000000|365000000|2018-03-31
+B|2018|foreign financial business|1035000000|236000000|2018-03-31
+B|2018|Adjustments|-10000000||2018-03-31
+B|2019|Domestic Financial Business|3042000000|361000000|2019-03-31
+B|2019|foreign financial business|1417000000|343000000|2019-03-31
+B|2019|Adjustments|-19000000|1000000|2019-03-31
+B|2020|Domestic Financial Business|98000000|387000000|2020-03-31
+B|2020|foreign financial business|325000000|-44000000|2020-03-31
+B|2020|Adjustments|-62000000|11000000|2020-03-31

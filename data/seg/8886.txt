@@ -1,0 +1,37 @@
+#|8886|株式会社ウッドフレンズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-05-31 · 9 FYs
+B|2016|Residence Business|24435298000|494791000|2016-05-31
+B|2016|Asset management|1594339000|403890000|2016-05-31
+B|2016|Urban development|645575000|71699000|2016-05-31
+B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1460233000|240729000|2016-05-31
+B|2017|Residence Business|27324677000|1263658000|2017-05-31
+B|2017|Asset management|1675835000|390279000|2017-05-31
+B|2017|Urban development|443696000|-15886000|2017-05-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|171312000|31809000|2017-05-31
+B|2018|Residence Business|28543441000|1141463000|2018-05-31
+B|2018|Asset management|1791149000|392603000|2018-05-31
+B|2018|Urban development|2744696000|186245000|2018-05-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1248709000|125032000|2018-05-31
+B|2019|Residence Business|31720556000|1155457000|2019-05-31
+B|2019|Asset management|2171531000|494280000|2019-05-31
+B|2019|Urban development|930499000|28069000|2019-05-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|689071000|56304000|2019-05-31
+B|2020|Residence Business|33432509000|1010635000|2020-05-31
+B|2020|Leisure business|2184275000|322859000|2020-05-31
+B|2020|Urban development|987108000|-27750000|2020-05-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1015159000|29011000|2020-05-31
+B|2021|Residence Business|34568239000|1474860000|2021-05-31
+B|2021|Leisure business|2049391000|432934000|2021-05-31
+B|2021|Urban development|836787000|44240000|2021-05-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20478000|6593000|2021-05-31
+B|2022|Residence Business|39634611000|1998367000|2022-05-31
+B|2022|Leisure business|2307796000|443078000|2022-05-31
+B|2022|Urban development|342581000|-74232000|2022-05-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16834000|9317000|2022-05-31
+B|2023|Residence Business|40009203000|728214000|2023-05-31
+B|2023|Leisure business|2532528000|515444000|2023-05-31
+B|2023|Urban development|1194060000|114046000|2023-05-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14614000|7421000|2023-05-31
+B|2024|Residence Business|29097318000|-1794253000|2024-05-31
+B|2024|Leisure business|2712091000|619617000|2024-05-31
+B|2024|Urban development|1411561000|86034000|2024-05-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|605000|1376000|2024-05-31

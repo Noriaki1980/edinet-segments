@@ -1,0 +1,37 @@
+#|9776|札幌臨床検査センター株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Clinical Testing Business|5478335000|165954000|2017-03-31
+B|2017|Dispensing Pharmacy Business|10566562000|953032000|2017-03-31
+B|2017|Medical Devices Sales and Maintenance Business|941739000|1152000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|68559000|46887000|2017-03-31
+B|2018|Clinical Testing Business|5641226000|287232000|2018-03-31
+B|2018|Dispensing Pharmacy Business|10942233000|1048590000|2018-03-31
+B|2018|Medical Devices Sales and Maintenance Business|804800000|3011000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|71701000|50047000|2018-03-31
+B|2019|Clinical Testing Business|5805724000|336482000|2019-03-31
+B|2019|Dispensing Pharmacy Business|10364421000|772796000|2019-03-31
+B|2019|Medical Devices Sales and Maintenance Business|798307000|4737000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|97150000|74428000|2019-03-31
+B|2020|Clinical Testing Business|5821997000|368014000|2020-03-31
+B|2020|Dispensing Pharmacy Business|10882973000|941013000|2020-03-31
+B|2020|Medical Devices Sales and Maintenance Business|863745000|-5355000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|90369000|58249000|2020-03-31
+B|2021|Clinical Testing Business|6135864000|624920000|2021-03-31
+B|2021|Dispensing Pharmacy Business|10444828000|862778000|2021-03-31
+B|2021|Medical Devices Sales and Maintenance Business|835819000|-1125000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|86032000|66201000|2021-03-31
+B|2022|Clinical Testing Business|7442596000|1025026000|2022-03-31
+B|2022|Dispensing Pharmacy Business|10580812000|879458000|2022-03-31
+B|2022|Medical Devices Sales and Maintenance Business|983768000|10459000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|102417000|70568000|2022-03-31
+B|2023|Clinical Testing Business|8275287000|563760000|2023-03-31
+B|2023|Dispensing Pharmacy Business|10693752000|821327000|2023-03-31
+B|2023|Medical Devices Sales and Maintenance Business|1046082000|-4575000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|112568000|75198000|2023-03-31
+B|2024|Clinical Testing Business|7561201000|109271000|2024-03-31
+B|2024|Dispensing Pharmacy Business|11058660000|733287000|2024-03-31
+B|2024|Medical Devices Sales and Maintenance Business|936757000|-8577000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|125700000|89816000|2024-03-31
+B|2025|Clinical Testing Business|7752103000|254884000|2025-03-31
+B|2025|Dispensing Pharmacy Business|11339952000|742357000|2025-03-31
+B|2025|Medical Devices Sales and Maintenance Business|873506000|-3914000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|165810000|125281000|2025-03-31

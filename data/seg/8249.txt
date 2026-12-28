@@ -1,0 +1,23 @@
+#|8249|株式会社テクノアソシエ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Telecommunication related, Reportable segments[member]|6772000000|264000000|2017-03-31
+B|2017|Automobile related, Reportable segments[member]|25323000000|2085000000|2017-03-31
+B|2017|Electric and electronics related, Reportable segments[member]|16689000000|686000000|2017-03-31
+B|2017|Housing construction and equipment related, Reportable segments[member]|10359000000|-155000000|2017-03-31
+B|2017|Other marketing business, Reportable segments[member]|15226000000|299000000|2017-03-31
+B|2018|Telecommunication related, Reportable segments[member]|6985000000|268000000|2018-03-31
+B|2018|Automobile related, Reportable segments[member]|26910000000|1844000000|2018-03-31
+B|2018|Electric and electronics related, Reportable segments[member]|16447000000|795000000|2018-03-31
+B|2018|Housing construction and equipment related, Reportable segments[member]|10134000000|-70000000|2018-03-31
+B|2018|Other marketing business, Reportable segments[member]|16648000000|643000000|2018-03-31
+B|2019|Electric and electronics related, Reportable segments [member]|24690000000|924000000|2019-03-31
+B|2019|Automobile related, Reportable segments[member]|29247000000|1493000000|2019-03-31
+B|2019|Broad area sales, Reportable segments [member]|25579000000|244000000|2019-03-31
+B|2020|Electric and electronics related, Reportable segments [member]|23384000000|735000000|2020-03-31
+B|2020|Automobile related, Reportable segments[member]|28621000000|1261000000|2020-03-31
+B|2020|Broad area sales, Reportable segments [member]|26948000000|161000000|2020-03-31
+B|2021|Electric and electronics related, Reportable segments [member]|19659000000|389000000|2021-03-31
+B|2021|Automobile related, Reportable segments[member]|27779000000|1233000000|2021-03-31
+B|2021|Broad area sales, Reportable segments [member]|25640000000|390000000|2021-03-31
+B|2022|Electric and electronics related, Reportable segments [member]|22867000000|967000000|2022-03-31
+B|2022|Automobile related, Reportable segments[member]|32343000000|1243000000|2022-03-31
+B|2022|Broad area sales, Reportable segments [member]|30807000000|1354000000|2022-03-31

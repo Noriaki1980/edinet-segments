@@ -1,0 +1,25 @@
+#|8586|日立キャピタル株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 3 FYs
+B|2018|Account solution, Reportable segment [member]|208583000000||2018-03-31
+B|2018|Vendor solution, Reportable segment [member]|25597000000||2018-03-31
+B|2018|Europe, Reportable segment [member]|104841000000||2018-03-31
+B|2018|The Americas, Reportable segment [member]|21505000000||2018-03-31
+B|2018|China, Reportable segment [member]|16945000000||2018-03-31
+B|2018|ASEAN, Reportable segment [member]|15979000000||2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13890000000||2018-03-31
+B|2018|Adjustments|-3218000000||2018-03-31
+B|2019|Account solution, Reportable segment [member]|228634000000||2019-03-31
+B|2019|Vendor solution, Reportable segment [member]|24870000000||2019-03-31
+B|2019|Europe, Reportable segment [member]|127091000000||2019-03-31
+B|2019|The Americas, Reportable segment [member]|26945000000||2019-03-31
+B|2019|China, Reportable segment [member]|18600000000||2019-03-31
+B|2019|ASEAN, Reportable segment [member]|17534000000||2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11683000000||2019-03-31
+B|2019|Adjustments|-2107000000||2019-03-31
+B|2020|Account solution, Reportable segment [member]|238010000000||2020-03-31
+B|2020|Vendor solution, Reportable segment [member]|25139000000||2020-03-31
+B|2020|Europe, Reportable segment [member]|132590000000||2020-03-31
+B|2020|The Americas, Reportable segment [member]|29447000000||2020-03-31
+B|2020|China, Reportable segment [member]|12189000000||2020-03-31
+B|2020|ASEAN, Reportable segment [member]|17601000000||2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10887000000||2020-03-31
+B|2020|Adjustments|-1846000000||2020-03-31

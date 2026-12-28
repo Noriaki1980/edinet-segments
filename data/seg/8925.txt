@@ -1,0 +1,15 @@
+#|8925|株式会社アルデプロ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-07-31 · 7 FYs
+B|2016|Renewal and utilizing real estate business,Reportable segments[member]|26768810000|4141360000|2016-07-31
+B|2016|Income gain and other business,Reportable segments[member]|706020000|402207000|2016-07-31
+B|2017|Renewal and utilizing real estate business,Reportable segments[member]|7348542000|970386000|2017-07-31
+B|2017|Income gain and other business,Reportable segments[member]|385167000|343407000|2017-07-31
+B|2018|Renewal and utilizing real estate business,Reportable segments[member]|10452362000|944231000|2018-07-31
+B|2018|Income gain and other business,Reportable segments[member]|1039255000|691913000|2018-07-31
+B|2019|Renewal and utilizing real estate business,Reportable segments[member]|14687885000|-779147000|2019-07-31
+B|2019|Income gain and other business,Reportable segments[member]|1265551000|693224000|2019-07-31
+B|2020|Renewal and utilizing real estate business,Reportable segments[member]|21091501000|3486628000|2020-07-31
+B|2020|Income gain and other business,Reportable segments[member]|308236000|285882000|2020-07-31
+B|2021|Renewal and utilizing real estate business,Reportable segments[member]|18121915000|3551375000|2021-07-31
+B|2021|Income gain and other business,Reportable segments[member]|164973000|145130000|2021-07-31
+B|2023|Renewal and utilizing real estate business|19621278000|2838352000|2023-07-31
+B|2023|Income gain and other business,Reportable segments[member]|974827000|889805000|2023-07-31

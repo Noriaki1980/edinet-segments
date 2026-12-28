@@ -1,0 +1,24 @@
+#|9637|オーエス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-01-31 · 7 FYs
+B|2017|Movie theater business, Reportable segments[member]|3136861000|232405000|2017-01-31
+B|2017|Lease and selling of real estate business, Reportable segments[member]|3253810000|1137445000|2017-01-31
+B|2017|Restaurant business, Reportable segments[member]|378333000|16885000|2017-01-31
+B|2017|Other|612548000|98865000|2017-01-31
+B|2018|Movie theater business, Reportable segments[member]|2972110000|188630000|2018-01-31
+B|2018|Lease and selling of real estate business, Reportable segments[member]|4746634000|1059344000|2018-01-31
+B|2018|Restaurant business, Reportable segments[member]|358494000|29110000|2018-01-31
+B|2018|Other|580224000|92096000|2018-01-31
+B|2019|Movie theater business, Reportable segments[member]|3052049000|210784000|2019-01-31
+B|2019|Lease and selling of real estate business, Reportable segments[member]|4522470000|1214221000|2019-01-31
+B|2019|Restaurant business, Reportable segments[member]|364505000|7106000|2019-01-31
+B|2019|Other|550334000|92168000|2019-01-31
+B|2020|Movie theater business, Reportable segments[member]|3519055000|338865000|2020-01-31
+B|2020|Lease and selling of real estate business, Reportable segments[member]|5112885000|1350690000|2020-01-31
+B|2020|Restaurant business, Reportable segments[member]|257959000|-13969000|2020-01-31
+B|2020|Other|44913000|1995000|2020-01-31
+B|2021|Movie theater business, Reportable segments[member]|1754354000|-227937000|2021-01-31
+B|2021|Lease and selling of real estate business, Reportable segments[member]|4254569000|1122773000|2021-01-31
+B|2021|Restaurant business, Reportable segments[member]|119034000|-42977000|2021-01-31
+B|2022|Entertainment and service business|2392279000|-236246000|2022-01-31
+B|2022|Real estate business, Reportable segment [member]|3178840000|924499000|2022-01-31
+B|2023|Entertainment and service business|3095138000|-32691000|2023-01-31
+B|2023|Real estate business, Reportable segment [member]|4365519000|1022839000|2023-01-31

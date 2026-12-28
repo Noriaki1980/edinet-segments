@@ -1,0 +1,25 @@
+#|9631|株式会社東急レクリエーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-12-31 · 6 FYs
+B|2016|Image business, Reportable segments[member]|19136734000|1241281000|2016-12-31
+B|2016|Life design business, Reportable segments [member]|6573019000|-10104000|2016-12-31
+B|2016|Real estate business, Reportable segments[member]|7217162000|1478576000|2016-12-31
+B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|865707000|70762000|2016-12-31
+B|2017|Image business, Reportable segments[member]|18516626000|1312356000|2017-12-31
+B|2017|Life design business, Reportable segments [member]|6212944000|130339000|2017-12-31
+B|2017|Real estate business, Reportable segments[member]|7014696000|1448770000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1179316000|84991000|2017-12-31
+B|2018|Image business, Reportable segments[member]|17279166000|1114758000|2018-12-31
+B|2018|Life design business, Reportable segments [member]|6111862000|131962000|2018-12-31
+B|2018|Real estate business, Reportable segments[member]|6878567000|1493347000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1350755000|98394000|2018-12-31
+B|2019|Image business, Reportable segments[member]|20812908000|1841256000|2019-12-31
+B|2019|Life design business, Reportable segments [member]|3792545000|135016000|2019-12-31
+B|2019|Real estate business, Reportable segments[member]|6660928000|1261504000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1539872000|125351000|2019-12-31
+B|2020|Image business, Reportable segments[member]|11415396000|-925530000|2020-12-31
+B|2020|Life design business, Reportable segments [member]|2035721000|-389113000|2020-12-31
+B|2020|Real estate business, Reportable segments[member]|6694510000|1428303000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1519345000|127210000|2020-12-31
+B|2021|Image business, Reportable segments[member]|11620289000|-577317000|2021-12-31
+B|2021|Life design business, Reportable segments [member]|1991569000|-279525000|2021-12-31
+B|2021|Real estate business, Reportable segments[member]|6990056000|1411317000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1774714000|173942000|2021-12-31

@@ -1,0 +1,33 @@
+#|9058|トランコム株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Logistics management business|46813000000|2705000000|2017-03-31
+B|2017|Distribution information service business|72883000000|2872000000|2017-03-31
+B|2017|Industrial support business|8127000000|134000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5488000000|196000000|2017-03-31
+B|2018|Logistics management business|47160000000|2865000000|2018-03-31
+B|2018|Distribution information service business|77944000000|3108000000|2018-03-31
+B|2018|Industrial support business|7915000000|83000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8707000000|89000000|2018-03-31
+B|2019|Logistics management business|51116000000|3033000000|2019-03-31
+B|2019|Distribution information service business|83673000000|3312000000|2019-03-31
+B|2019|Industrial support business|7648000000|141000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8673000000|388000000|2019-03-31
+B|2020|Logistics management business|55024000000|3642000000|2020-03-31
+B|2020|Distribution information service business|92362000000|3272000000|2020-03-31
+B|2020|Industrial support business|7290000000|231000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8786000000|561000000|2020-03-31
+B|2021|Logistics management business|55312000000|4598000000|2021-03-31
+B|2021|Distribution information service business|80884000000|3172000000|2021-03-31
+B|2021|Industrial support business|5864000000|185000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10224000000|423000000|2021-03-31
+B|2022|Logistics management business|55480000000|4218000000|2022-03-31
+B|2022|Distribution information service business|89395000000|3194000000|2022-03-31
+B|2022|Industrial support business|6244000000|318000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11863000000|407000000|2022-03-31
+B|2023|Logistics management business|54742000000|4116000000|2023-03-31
+B|2023|Distribution information service business|92625000000|2647000000|2023-03-31
+B|2023|Industrial support business|5699000000|274000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14693000000|701000000|2023-03-31
+B|2024|Logistics management business|56628000000|3950000000|2024-03-31
+B|2024|Distribution information service business|92523000000|2252000000|2024-03-31
+B|2024|Industrial support business|5584000000|151000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14674000000|770000000|2024-03-31

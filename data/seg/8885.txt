@@ -1,0 +1,17 @@
+#|8885|株式会社ラ・アトレ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-12-31 · 4 FYs
+B|2016|New-built real estate sales department|1949540000|235182000|2016-12-31
+B|2016|Reproducing real estate sales department|2414220000|248454000|2016-12-31
+B|2016|Real estate management business department|373410000|193755000|2016-12-31
+B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3650000|40133000|2016-12-31
+B|2017|New-built real estate sales department|4780329000|513659000|2017-12-31
+B|2017|Reproducing real estate sales department|2900055000|388937000|2017-12-31
+B|2017|Real estate management business department|579589000|283575000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11355000|23430000|2017-12-31
+B|2018|New-built real estate sales department|3202126000|775580000|2018-12-31
+B|2018|Reproducing real estate sales department|3779696000|450522000|2018-12-31
+B|2018|Real estate management business department|573972000|273008000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|164846000|249501000|2018-12-31
+B|2019|Real estate management business department|496136000|261563000|2019-12-31
+B|2019|New-built real estate sales department|5032352000|1470105000|2019-12-31
+B|2019|Reproducing real estate sales department|6124455000|1215449000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16698000|129988000|2019-12-31

@@ -1,0 +1,37 @@
+#|8909|株式会社シノケングループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-12-31 · 6 FYs
+B|2016|Sales of real esate|59123281000|9337862000|2016-12-31
+B|2016|Property management|8399088000|1173420000|2016-12-31
+B|2016|General contractor|11741669000|1448577000|2016-12-31
+B|2016|Energy|848793000|136431000|2016-12-31
+B|2016|Long-term care|1042828000|129514000|2016-12-31
+B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|138890000|135770000|2016-12-31
+B|2017|Sales of real esate|79578312000|11333604000|2017-12-31
+B|2017|Property management|10229295000|1499045000|2017-12-31
+B|2017|General contractor|13532975000|1452995000|2017-12-31
+B|2017|Energy|1199318000|224302000|2017-12-31
+B|2017|Long-term care|1256258000|94236000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|139974000|182223000|2017-12-31
+B|2018|Sales of real esate|77878182000|9001586000|2018-12-31
+B|2018|Property management|13203851000|2567992000|2018-12-31
+B|2018|General contractor|16854459000|1545592000|2018-12-31
+B|2018|Energy|1871393000|385426000|2018-12-31
+B|2018|Long-term care|1451634000|194283000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|130840000|178927000|2018-12-31
+B|2019|Sales of real esate|56836655000|6456975000|2019-12-31
+B|2019|Property management|16208050000|3456228000|2019-12-31
+B|2019|General contractor|18658008000|1649885000|2019-12-31
+B|2019|Energy|2476808000|598114000|2019-12-31
+B|2019|Long-term care|1529416000|166123000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|77975000|-295408000|2019-12-31
+B|2020|Sales of real esate|51996386000|5246405000|2020-12-31
+B|2020|Property management|18536411000|3261274000|2020-12-31
+B|2020|General contractor|20225062000|1447459000|2020-12-31
+B|2020|Energy|2735271000|648865000|2020-12-31
+B|2020|Long-term care|1657836000|249039000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|62882000|17461000|2020-12-31
+B|2021|Sales of real esate|51368581000|5463976000|2021-12-31
+B|2021|Property management|20696438000|3284636000|2021-12-31
+B|2021|General contractor|19459235000|1688949000|2021-12-31
+B|2021|Energy|3081182000|688590000|2021-12-31
+B|2021|Long-term care|1727990000|244381000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|61022000|52222000|2021-12-31

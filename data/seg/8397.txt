@@ -1,0 +1,21 @@
+#|8397|株式会社沖縄銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Banking, Reportable segments[member]|38107000000|7858000000|2017-03-31
+B|2017|Leasing, Reportable segments[member]|10140000000|310000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3121000000|1074000000|2017-03-31
+B|2017|Adjustments|-155000000|-217000000|2017-03-31
+B|2018|Banking, Reportable segments[member]|38276000000|8852000000|2018-03-31
+B|2018|Leasing, Reportable segments[member]|10569000000|274000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4229000000|1269000000|2018-03-31
+B|2018|Adjustments|-254000000|-229000000|2018-03-31
+B|2019|Banking, Reportable segments[member]|38671000000|9575000000|2019-03-31
+B|2019|Leasing, Reportable segments[member]|11051000000|396000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3841000000|772000000|2019-03-31
+B|2019|Adjustments|-57000000|-155000000|2019-03-31
+B|2020|Banking, Reportable segments[member]|36623000000|6731000000|2020-03-31
+B|2020|Leasing, Reportable segments[member]|11369000000|576000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4430000000|969000000|2020-03-31
+B|2020|Adjustments|-224000000|-160000000|2020-03-31
+B|2021|Banking, Reportable segments[member]|34418000000|6363000000|2021-03-31
+B|2021|Leasing, Reportable segments[member]|11283000000|136000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6496000000|3259000000|2021-03-31
+B|2021|Adjustments|-409000000|-1825000000|2021-03-31

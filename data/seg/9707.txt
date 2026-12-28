@@ -1,0 +1,12 @@
+#|9707|株式会社ユニマット　リタイアメント・コミュニティ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Nursing care serves|43920820000|3339449000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|322211000|70067000|2017-03-31
+B|2018|Nursing care serves|45129484000|4119573000|2018-03-31
+B|2018|Foodservice Division|3699844000|19511000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|325483000|85368000|2018-03-31
+B|2019|Nursing care service, Reportable segments [member]|47650929000|5181537000|2019-03-31
+B|2019|Foodservice Division, Reportable segments [member]|7046866000|68752000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|124623000|55265000|2019-03-31
+B|2020|Nursing care service, Reportable segments [member]|50098760000|5188418000|2020-03-31
+B|2020|Foodservice Division, Reportable segments [member]|6999268000|-79877000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|334499000|-137368000|2020-03-31

@@ -1,0 +1,32 @@
+#|8208|株式会社エンチョー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Home center business|32825000000|214000000|2017-03-31
+B|2017|Specialty store business|4679000000|145000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1063000000|186000000|2017-03-31
+B|2018|Home center business|31818000000|155000000|2018-03-31
+B|2018|Specialty store business|5077000000|206000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|995000000|196000000|2018-03-31
+B|2019|Home center business|31014000000|163000000|2019-03-31
+B|2019|Specialty store business|6064000000|288000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1008000000|203000000|2019-03-31
+B|2020|Home center business|29255000000|-128000000|2020-03-31
+B|2020|Specialty store business|6703000000|99000000|2020-03-31
+B|2020|Software development business|185000000|40000000|2020-03-31
+B|2020|Building maintenance business|219000000|24000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|673000000|133000000|2020-03-31
+B|2021|Home center business|29601000000|791000000|2021-03-31
+B|2021|Specialty store business|7831000000|169000000|2021-03-31
+B|2021|Software development business|163000000|40000000|2021-03-31
+B|2021|Building maintenance business|200000000|39000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|812000000|152000000|2021-03-31
+B|2022|Home center business|27297000000|96000000|2022-03-31
+B|2022|Specialty store business|8804000000|283000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1175000000|237000000|2022-03-31
+B|2023|Home center business|26166000000|-102000000|2023-03-31
+B|2023|Specialty store business|8750000000|84000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1152000000|202000000|2023-03-31
+B|2024|Home center business|25104000000|-54000000|2024-03-31
+B|2024|Specialty store business|8139000000|-108000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1082000000|172000000|2024-03-31
+B|2025|Home center business|24286000000|-172000000|2025-03-31
+B|2025|Specialty store business|7904000000|-53000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1037000000|196000000|2025-03-31

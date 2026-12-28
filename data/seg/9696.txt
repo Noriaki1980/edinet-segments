@@ -1,0 +1,32 @@
+#|9696|株式会社ウィザス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|private preparatpry school business|8068326000|1013885000|2017-03-31
+B|2017|high school and carrier support business|4481249000|667251000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1764188000|93419000|2017-03-31
+B|2018|private preparatpry school business|8264660000|1033709000|2018-03-31
+B|2018|high school and carrier support business|5119281000|870092000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2857463000|233576000|2018-03-31
+B|2019|private preparatpry school business|8289127000|759517000|2019-03-31
+B|2019|high school and carrier support business|5924896000|1452239000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2744805000|220526000|2019-03-31
+B|2020|private preparatpry school business|7445696000|889569000|2020-03-31
+B|2020|high school and carrier support business|6977384000|2036656000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3169259000|-39687000|2020-03-31
+B|2021|private preparatpry school business|6546561000|462034000|2021-03-31
+B|2021|high school and carrier support business|6875865000|2230871000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2855260000|-1789000|2021-03-31
+B|2022|private preparatpry school business|6838857000|896043000|2022-03-31
+B|2022|high school and carrier support business|7730852000|2918058000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3065328000|9392000|2022-03-31
+B|2023|private preparatpry school business|7413253000|517216000|2023-03-31
+B|2023|high school and carrier support business|9068818000|3546597000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3374897000|76308000|2023-03-31
+B|2024|High School and University business|9148685000|3871541000|2024-03-31
+B|2024|private preparatory school business|7419326000|231293000|2024-03-31
+B|2024|Global business|2139550000|-12492000|2024-03-31
+B|2024|Customer Success business|1685645000|255305000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|297218000|-137663000|2024-03-31
+B|2025|High School and University business|9500375000|3546039000|2025-03-31
+B|2025|private preparatory school business|7695857000|492407000|2025-03-31
+B|2025|Global business|2422826000|57964000|2025-03-31
+B|2025|Customer Success business|2173775000|162814000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|199894000|-144262000|2025-03-31

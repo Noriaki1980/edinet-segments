@@ -1,0 +1,21 @@
+#|8293|株式会社ＡＴグループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Car business, Reportable segments [member]|376985000000|14097000000|2017-03-31
+B|2017|Housing, Reportable segments [member]|26605000000|1476000000|2017-03-31
+B|2017|Information system, Reportable segments [member]|4420000000|437000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43000000|36000000|2017-03-31
+B|2018|Car business, Reportable segments [member]|374439000000|8946000000|2018-03-31
+B|2018|Housing, Reportable segments [member]|24797000000|993000000|2018-03-31
+B|2018|Information system, Reportable segments [member]|4890000000|545000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49000000|71000000|2018-03-31
+B|2019|Car business, Reportable segments [member]|398691000000|9732000000|2019-03-31
+B|2019|Housing, Reportable segments [member]|24389000000|746000000|2019-03-31
+B|2019|Information system, Reportable segments [member]|5201000000|541000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56000000|207000000|2019-03-31
+B|2020|Car business, Reportable segments [member]|375216000000|8048000000|2020-03-31
+B|2020|Housing, Reportable segments [member]|23707000000|143000000|2020-03-31
+B|2020|Information system, Reportable segments [member]|5811000000|638000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|61000000|223000000|2020-03-31
+B|2021|Car business, Reportable segments [member]|365897000000|10845000000|2021-03-31
+B|2021|Housing, Reportable segments [member]|21233000000|407000000|2021-03-31
+B|2021|Information system, Reportable segments [member]|8733000000|835000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43000000|217000000|2021-03-31

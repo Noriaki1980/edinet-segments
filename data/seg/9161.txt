@@ -1,0 +1,5 @@
+#|9161|ID&Eホールディングス株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2024-06-30 · 1 FYs
+B|2024|Energy business, Reportable segments [member]|27925000000|2470000000|2024-06-30
+B|2024|Consulting Operations, Reportable segment [member]|85488000000|10647000000|2024-06-30
+B|2024|Urban and spatial development, Reportable segments [member]|44460000000|1968000000|2024-06-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1109000000|673000000|2024-06-30

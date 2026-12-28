@@ -1,0 +1,43 @@
+#|9375|株式会社近鉄エクスプレス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Japan, Reportable segments[member]|107493000000|4440000000|2017-03-31
+B|2017|The Americas, Reportable segments[member]|41318000000|2486000000|2017-03-31
+B|2017|Europe, Middle East and Africa, Reportable segments[member]|30410000000|1357000000|2017-03-31
+B|2017|East Asia and Oceania, Reportable segments[member]|75362000000|4969000000|2017-03-31
+B|2017|Southeast Asia, Reportable segments [member]|43830000000|2985000000|2017-03-31
+B|2017|APLL, Reportable segments [member]|175578000000|-3353000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|335000000|182000000|2017-03-31
+B|2018|Japan, Reportable segments[member]|124321000000|6189000000|2018-03-31
+B|2018|The Americas, Reportable segments[member]|48821000000|3582000000|2018-03-31
+B|2018|Europe, Middle East and Africa, Reportable segments[member]|37589000000|623000000|2018-03-31
+B|2018|East Asia and Oceania, Reportable segments[member]|94049000000|5634000000|2018-03-31
+B|2018|Southeast Asia, Reportable segments [member]|53333000000|3257000000|2018-03-31
+B|2018|APLL, Reportable segments [member]|194722000000|-1986000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|360000000|244000000|2018-03-31
+B|2019|Japan, Reportable segments[member]|141678000000|5777000000|2019-03-31
+B|2019|The Americas, Reportable segments[member]|57294000000|3391000000|2019-03-31
+B|2019|Europe, Middle East and Africa, Reportable segments[member]|40543000000|1402000000|2019-03-31
+B|2019|East Asia and Oceania, Reportable segments[member]|99271000000|5193000000|2019-03-31
+B|2019|Southeast Asia, Reportable segments [member]|56042000000|2661000000|2019-03-31
+B|2019|APLL, Reportable segments [member]|196757000000|2203000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|421000000|145000000|2019-03-31
+B|2020|Japan, Reportable segments[member]|132890000000|4667000000|2020-03-31
+B|2020|The Americas, Reportable segments[member]|54809000000|3755000000|2020-03-31
+B|2020|Europe, Middle East and Africa, Reportable segments[member]|34447000000|321000000|2020-03-31
+B|2020|East Asia and Oceania, Reportable segments[member]|91957000000|5125000000|2020-03-31
+B|2020|Southeast Asia, Reportable segments [member]|53030000000|2302000000|2020-03-31
+B|2020|APLL, Reportable segments [member]|176967000000|3220000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|429000000|303000000|2020-03-31
+B|2021|Japan, Reportable segments[member]|145458000000|8229000000|2021-03-31
+B|2021|The Americas, Reportable segments[member]|55572000000|5136000000|2021-03-31
+B|2021|Europe, Middle East and Africa, Reportable segments[member]|37251000000|1335000000|2021-03-31
+B|2021|East Asia and Oceania, Reportable segments[member]|130842000000|11134000000|2021-03-31
+B|2021|Southeast Asia, Reportable segments [member]|91667000000|8013000000|2021-03-31
+B|2021|APLL, Reportable segments [member]|147951000000|-19000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|365000000|317000000|2021-03-31
+B|2022|Japan|224528000000|11566000000|2022-03-31
+B|2022|The Americas|100226000000|13332000000|2022-03-31
+B|2022|Europe, Middle East and Africa|58533000000|4297000000|2022-03-31
+B|2022|East Asia and Oceania|223742000000|16216000000|2022-03-31
+B|2022|Southeast Asia|176978000000|13277000000|2022-03-31
+B|2022|APLL|196066000000|3393000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|366000000|389000000|2022-03-31

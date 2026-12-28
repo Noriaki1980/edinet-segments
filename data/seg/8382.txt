@@ -1,0 +1,25 @@
+#|8382|株式会社中国銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Banking|122939000000|28968000000|2017-03-31
+B|2017|Leasing|14735000000|1089000000|2017-03-31
+B|2017|Securities|3514000000|392000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2044000000|1633000000|2017-03-31
+B|2018|Banking|114142000000|27931000000|2018-03-31
+B|2018|Leasing|10939000000|823000000|2018-03-31
+B|2018|Securities|4211000000|737000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3413000000|1922000000|2018-03-31
+B|2019|Banking|111475000000|21919000000|2019-03-31
+B|2019|Leasing|11062000000|873000000|2019-03-31
+B|2019|Securities|2640000000|-100000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3575000000|1815000000|2019-03-31
+B|2020|Banking|109066000000|15475000000|2020-03-31
+B|2020|Leasing|11830000000|764000000|2020-03-31
+B|2020|Securities|2660000000|-109000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3759000000|1839000000|2020-03-31
+B|2021|Banking|97956000000|19045000000|2021-03-31
+B|2021|Leasing|12241000000|537000000|2021-03-31
+B|2021|Securities|3048000000|236000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3729000000|1929000000|2021-03-31
+B|2022|Banking, Reportable segment [member]|108309000000|23408000000|2022-03-31
+B|2022|Leasing, Reportable segment [member]|13103000000|248000000|2022-03-31
+B|2022|Securities, Reportable segment [member]|3351000000|541000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3801000000|2194000000|2022-03-31

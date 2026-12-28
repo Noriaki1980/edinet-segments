@@ -1,0 +1,25 @@
+#|9078|株式会社エスライングループ本社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Logistics related business|43624000000|1603000000|2017-03-31
+B|2017|Real estate business|466000000|236000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|386000000|116000000|2017-03-31
+B|2018|Logistics related business|46004000000|1775000000|2018-03-31
+B|2018|Real estate business|459000000|221000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|394000000|94000000|2018-03-31
+B|2019|Logistics related business|48322000000|2042000000|2019-03-31
+B|2019|Real estate business|466000000|231000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|348000000|68000000|2019-03-31
+B|2020|Logistics related business|48178000000|1332000000|2020-03-31
+B|2020|Real estate business|486000000|233000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|334000000|66000000|2020-03-31
+B|2021|Logistics related business|47024000000|1790000000|2021-03-31
+B|2021|Real estate business|449000000|234000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|308000000|76000000|2021-03-31
+B|2022|Logistics related business|47489000000|1641000000|2022-03-31
+B|2022|Real estate business|448000000|241000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|316000000|62000000|2022-03-31
+B|2023|Logistics related business|47295000000|1164000000|2023-03-31
+B|2023|Real estate business|448000000|259000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|321000000|45000000|2023-03-31
+B|2024|Logistics related business|48904000000|1117000000|2024-03-31
+B|2024|Real estate business|448000000|261000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|333000000|47000000|2024-03-31

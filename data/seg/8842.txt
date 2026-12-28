@@ -1,0 +1,22 @@
+#|8842|株式会社東京楽天地|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-01-31 · 7 FYs
+B|2017|Leasing, Reportable segments [member]|6249426000|2360661000|2017-01-31
+B|2017|Entertainment, Reportable segments [member]|3230770000|394202000|2017-01-31
+B|2017|Food and beverage, and Sales business, Reportable segments [member]|1279643000|-70415000|2017-01-31
+B|2018|Leasing, Reportable segments [member]|6270976000|2559629000|2018-01-31
+B|2018|Entertainment, Reportable segments [member]|3107145000|299244000|2018-01-31
+B|2018|Food and beverage, and Sales business, Reportable segments [member]|1152635000|8129000|2018-01-31
+B|2019|Leasing, Reportable segments [member]|5659946000|1824289000|2019-01-31
+B|2019|Entertainment, Reportable segments [member]|2897380000|182022000|2019-01-31
+B|2019|Food and beverage, and Sales business, Reportable segments [member]|1007930000|10944000|2019-01-31
+B|2020|Leasing|6402517000|2126614000|2020-01-31
+B|2020|Entertainment|3692700000|462246000|2020-01-31
+B|2020|Food and beverage, and Sales business|883714000|28730000|2020-01-31
+B|2021|Leasing|5826765000|1234730000|2021-01-31
+B|2021|Entertainment|1936239000|-208352000|2021-01-31
+B|2021|Food and beverage, and Sales business|408435000|-92368000|2021-01-31
+B|2022|Leasing|5774951000|2022564000|2022-01-31
+B|2022|Entertainment|2118132000|-114223000|2022-01-31
+B|2022|Food and beverage, and Sales business|326042000|-73740000|2022-01-31
+B|2023|Leasing|5828165000|2087826000|2023-01-31
+B|2023|Entertainment|2814823000|141623000|2023-01-31
+B|2023|Food and beverage, and Sales business|377005000|-47499000|2023-01-31

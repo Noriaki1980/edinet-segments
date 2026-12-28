@@ -1,0 +1,28 @@
+#|9260|西本Ｗｉｓｍｅｔｔａｃホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-12-31 · 9 FYs
+B|2016|Asian Foods Global Business, Reportable segment [member]|106138000000|6062000000|2016-12-31
+B|2016|Agricultural and Marine Trading Company, Reportable segment [member]|48311000000|1081000000|2016-12-31
+B|2016|Other|3888000000|164000000|2016-12-31
+B|2017|Asian Foods Global Business, Reportable segment [member]|118444000000|5699000000|2017-12-31
+B|2017|Agricultural and Marine Trading Company, Reportable segment [member]|49643000000|431000000|2017-12-31
+B|2017|Other|3990000000|174000000|2017-12-31
+B|2018|Asian Foods Global Business, Reportable segment [member]|125112000000|5409000000|2018-12-31
+B|2018|Agricultural and Marine Trading Company, Reportable segment [member]|52886000000|1040000000|2018-12-31
+B|2018|Other|4221000000|262000000|2018-12-31
+B|2019|Asian Foods Global Business, Reportable segment [member]|128820000000|4108000000|2019-12-31
+B|2019|Agricultural and Marine Trading Company, Reportable segment [member]|49805000000|765000000|2019-12-31
+B|2019|Other|3977000000|173000000|2019-12-31
+B|2020|Asian Foods Global Business, Reportable segment [member]|116870000000|1807000000|2020-12-31
+B|2020|Agricultural and Marine Trading Company, Reportable segment [member]|47931000000|683000000|2020-12-31
+B|2020|Other|3646000000|133000000|2020-12-31
+B|2021|Asian Foods Global Business, Reportable segment [member]|162457000000|8257000000|2021-12-31
+B|2021|Agricultural and Marine Trading Company, Reportable segment [member]|47085000000|-111000000|2021-12-31
+B|2021|Other|3704000000|41000000|2021-12-31
+B|2022|Asian Foods Global Business|216143000000|12355000000|2022-12-31
+B|2022|Agricultural and Marine Trading Company|55199000000|-877000000|2022-12-31
+B|2022|Other|3866000000|-244000000|2022-12-31
+B|2023|Asian Foods Global Business|236636000000|14054000000|2023-12-31
+B|2023|Agricultural and Marine Trading Company|59759000000|-1017000000|2023-12-31
+B|2023|Other|4451000000|-167000000|2023-12-31
+B|2024|Asian Foods Global Business|272667000000|8704000000|2024-12-31
+B|2024|Agricultural Products Trading Business|51974000000|-966000000|2024-12-31
+B|2024|Other|4293000000|-343000000|2024-12-31

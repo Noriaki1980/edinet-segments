@@ -1,0 +1,14 @@
+#|8369|株式会社京都銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Banking, Reportable segments [member]|101609000000|25139000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8797000000|2694000000|2017-03-31
+B|2018|Banking, Reportable segments [member]|99985000000|24338000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10323000000|2613000000|2018-03-31
+B|2018|Adjustments|-77000000|-20000000|2018-03-31
+B|2019|Banking, Reportable segments [member]|123025000000|42454000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10513000000|2743000000|2019-03-31
+B|2020|Banking, Reportable segments [member]|102949000000|26634000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10874000000|2613000000|2020-03-31
+B|2021|Banking, Reportable segments [member]|97194000000|20625000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10962000000|3152000000|2021-03-31
+B|2022|Banking, Reportable segments [member]|116220000000|26084000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11201000000|3105000000|2022-03-31

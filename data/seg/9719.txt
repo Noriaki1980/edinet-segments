@@ -1,0 +1,69 @@
+#|9719|ＳＣＳＫ株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Manufacturing system, Reportable segments [member]|40194000000|4269000000|2017-03-31
+B|2017|Communications system, Reportable segments [member]|26758000000|5308000000|2017-03-31
+B|2017|Distribution system, Reportable segments [member]|45792000000|6603000000|2017-03-31
+B|2017|Financial system, Reportable segments [member]|70543000000|7369000000|2017-03-31
+B|2017|Solution, Reportable segments [member]|23754000000|1440000000|2017-03-31
+B|2017|Business service, Reportable segments [member]|42811000000|3302000000|2017-03-31
+B|2017|Platform solution, Reportable segments [member]|75379000000|7159000000|2017-03-31
+B|2017|Other|4068000000|538000000|2017-03-31
+B|2018|Manufacturing system, Reportable segments [member]|40784000000|4714000000|2018-03-31
+B|2018|Communications system, Reportable segments [member]|27313000000|5548000000|2018-03-31
+B|2018|Distribution system, Reportable segments [member]|47137000000|6641000000|2018-03-31
+B|2018|Financial system, Reportable segments [member]|69630000000|7137000000|2018-03-31
+B|2018|Solution, Reportable segments [member]|25731000000|1658000000|2018-03-31
+B|2018|Business service, Reportable segments [member]|44467000000|3049000000|2018-03-31
+B|2018|Platform solution, Reportable segments [member]|77873000000|8043000000|2018-03-31
+B|2018|Other|3716000000|378000000|2018-03-31
+B|2019|Manufacturing and Telecommunication Systems Business Group, Reportable segment [member]|43369000000|6346000000|2019-03-31
+B|2019|Distribution and Media Systems Business Group, Reportable segment [member]|63054000000|6599000000|2019-03-31
+B|2019|Financial system, Reportable segments [member]|63932000000|7375000000|2019-03-31
+B|2019|Global System Solutions and Innovation Business Group, Reportable segment [member]|15560000000|2558000000|2019-03-31
+B|2019|Business Solutions Group, Reportable segment [member]|68198000000|4650000000|2019-03-31
+B|2019|Platform solution, Reportable segments [member]|59058000000|7208000000|2019-03-31
+B|2019|IT management, Reportable segments [member]|44780000000|5877000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|699000000|-41000000|2019-03-31
+B|2020|Manufacturing and Telecommunication Systems Business Group, Reportable segment [member]|49960000000|6280000000|2020-03-31
+B|2020|Distribution and Media Systems Business Group, Reportable segment [member]|62382000000|7326000000|2020-03-31
+B|2020|Financial system, Reportable segments [member]|63860000000|7223000000|2020-03-31
+B|2020|Global System Solutions and Innovation Business Group, Reportable segment [member]|18249000000|2592000000|2020-03-31
+B|2020|Business Solutions Group, Reportable segment [member]|52578000000|5112000000|2020-03-31
+B|2020|Mobility Systems, Reportable segment [member]|22279000000|1246000000|2020-03-31
+B|2020|Platform solution, Reportable segments [member]|63844000000|8242000000|2020-03-31
+B|2020|IT management, Reportable segments [member]|48457000000|6447000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5389000000|80000000|2020-03-31
+B|2021|Industrial IT, Reportable segment [member]|131772000000|16132000000|2021-03-31
+B|2021|Financial IT, Reportable segment [member]|52768000000|6243000000|2021-03-31
+B|2021|IT solution, Reportable segment [member]|54783000000|5583000000|2021-03-31
+B|2021|IT platform, Reportable segment [member]|82931000000|11298000000|2021-03-31
+B|2021|IT management, Reportable segment [member]|58242000000|7321000000|2021-03-31
+B|2021|Other|16362000000|1285000000|2021-03-31
+B|2021|Adjustments|-7000000|-1987000000|2021-03-31
+B|2022|Industrial IT, Reportable segment [member]|135768000000|16676000000|2022-03-31
+B|2022|Financial IT, Reportable segment [member]|56526000000|6653000000|2022-03-31
+B|2022|IT solution, Reportable segment [member]|56872000000|5559000000|2022-03-31
+B|2022|IT platform, Reportable segment [member]|83969000000|11884000000|2022-03-31
+B|2022|IT management, Reportable segment [member]|58477000000|7412000000|2022-03-31
+B|2022|Other|22713000000|1599000000|2022-03-31
+B|2022|Adjustments|-177000000|-2232000000|2022-03-31
+B|2023|Industrial IT, Reportable segment [member]|149398000000|19522000000|2023-03-31
+B|2023|Financial IT, Reportable segment [member]|59385000000|6794000000|2023-03-31
+B|2023|IT solution, Reportable segment [member]|68724000000|7314000000|2023-03-31
+B|2023|IT platform, Reportable segment [member]|88456000000|12833000000|2023-03-31
+B|2023|IT management, Reportable segment [member]|56709000000|6308000000|2023-03-31
+B|2023|Other|23223000000|1618000000|2023-03-31
+B|2023|Adjustments|14000000|-3029000000|2023-03-31
+B|2024|Industrial IT, Reportable segment [member]|162424000000|21989000000|2024-03-31
+B|2024|Financial IT|64170000000|7517000000|2024-03-31
+B|2024|IT solution|73832000000|5842000000|2024-03-31
+B|2024|IT platform|87742000000|12571000000|2024-03-31
+B|2024|IT management, Reportable segment [member]|65190000000|9942000000|2024-03-31
+B|2024|Other|26652000000|1815000000|2024-03-31
+B|2024|Adjustments|294000000|-2674000000|2024-03-31
+B|2025|Industrial IT|195654000000|28957000000|2025-03-31
+B|2025|Financial IT|65163000000|8948000000|2025-03-31
+B|2025|IT solution, Reportable segment [member]|58905000000|-1931000000|2025-03-31
+B|2025|IT platform, Reportable segment [member]|175752000000|21706000000|2025-03-31
+B|2025|IT management|71779000000|11302000000|2025-03-31
+B|2025|Other|28807000000|1938000000|2025-03-31
+B|2025|Adjustments|2000000|-4801000000|2025-03-31

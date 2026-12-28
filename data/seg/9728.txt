@@ -1,0 +1,29 @@
+#|9728|日本管財株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Building management and operation, Reportable segments[member]|81005919000|8512960000|2017-03-31
+B|2017|Environmental facility management, Reportable segments[member]|9176234000|1062799000|2017-03-31
+B|2017|Real estate fund management, Reportable segments[member]|577176000|174096000|2017-03-31
+B|2017|Other|1731670000|201031000|2017-03-31
+B|2018|Building management and operation, Reportable segments[member]|83975219000|8902444000|2018-03-31
+B|2018|Environmental facility management, Reportable segments[member]|9757950000|1134399000|2018-03-31
+B|2018|Real estate fund management, Reportable segments[member]|463083000|84559000|2018-03-31
+B|2018|Other|2282444000|343365000|2018-03-31
+B|2019|Building management and operation, Reportable segments[member]|67873258000|8296387000|2019-03-31
+B|2019|Residential management and operation, Reportable segment [member]|16257169000|1472109000|2019-03-31
+B|2019|Environmental facility management, Reportable segments[member]|9828288000|1170962000|2019-03-31
+B|2019|Real estate fund management, Reportable segments[member]|1514153000|82454000|2019-03-31
+B|2019|Other|2456579000|403055000|2019-03-31
+B|2020|Building management and operation, Reportable segments[member]|75227345000|9409718000|2020-03-31
+B|2020|Residential management and operation, Reportable segment [member]|16885244000|1491733000|2020-03-31
+B|2020|Environmental facility management, Reportable segments[member]|10641868000|1327876000|2020-03-31
+B|2020|Real estate fund management, Reportable segments[member]|1533663000|96870000|2020-03-31
+B|2020|Other|2012030000|240809000|2020-03-31
+B|2021|Building management and operation, Reportable segments[member]|73768000000|9891000000|2021-03-31
+B|2021|Residential management and operation, Reportable segment [member]|16227000000|1566000000|2021-03-31
+B|2021|Environmental facility management, Reportable segments[member]|11349000000|1476000000|2021-03-31
+B|2021|Real estate fund management, Reportable segments[member]|1651000000|45000000|2021-03-31
+B|2021|Other|1127000000|238000000|2021-03-31
+B|2022|Building management and operation|71977000000|9912000000|2022-03-31
+B|2022|Residential management and operation|16980000000|1693000000|2022-03-31
+B|2022|Environmental facility management|11554000000|1580000000|2022-03-31
+B|2022|Real estate fund management|1530000000|43000000|2022-03-31
+B|2022|Other|1694000000|314000000|2022-03-31

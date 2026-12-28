@@ -1,0 +1,36 @@
+#|8854|株式会社日住サービス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-12-31 · 7 FYs
+B|2016|Sales of real estate, Reportable segments [member]|1612621000|66515000|2016-12-31
+B|2016|Real estate rent income, Reportable segments [member]|541618000|18647000|2016-12-31
+B|2016|Sales of construction, Reportable segments [member]|1527919000|5842000|2016-12-31
+B|2016|Income from managing real estate, Reportable segments [member]|551902000|91845000|2016-12-31
+B|2016|Commision fee, Reportable segments [member]|2993891000|576236000|2016-12-31
+B|2017|Sales of real estate, Reportable segments [member]|3055738000|274676000|2017-12-31
+B|2017|Real estate rent income, Reportable segments [member]|724244000|27733000|2017-12-31
+B|2017|Sales of construction, Reportable segments [member]|1657104000|43404000|2017-12-31
+B|2017|Income from managing real estate, Reportable segments [member]|557670000|96704000|2017-12-31
+B|2017|Commision fee, Reportable segments [member]|2599870000|445526000|2017-12-31
+B|2018|Sales of real estate, Reportable segments [member]|2043122000|67626000|2018-12-31
+B|2018|Real estate rent income, Reportable segments [member]|750305000|40513000|2018-12-31
+B|2018|Sales of construction, Reportable segments [member]|1757312000|30756000|2018-12-31
+B|2018|Income from managing real estate, Reportable segments [member]|547419000|82817000|2018-12-31
+B|2018|Commision fee, Reportable segments [member]|2595404000|394352000|2018-12-31
+B|2019|Sales of real estate, Reportable segments [member]|1363683000|80819000|2019-12-31
+B|2019|Real estate rent income, Reportable segments [member]|736636000|24112000|2019-12-31
+B|2019|Sales of construction, Reportable segments [member]|1671473000|-6627000|2019-12-31
+B|2019|Income from managing real estate, Reportable segments [member]|553412000|53420000|2019-12-31
+B|2019|Commision fee, Reportable segments [member]|2375361000|207450000|2019-12-31
+B|2020|Sales of real estate, Reportable segments [member]|1085678000|4637000|2020-12-31
+B|2020|Real estate rent income, Reportable segments [member]|717236000|11777000|2020-12-31
+B|2020|Sales of construction, Reportable segments [member]|1311210000|-44678000|2020-12-31
+B|2020|Income from managing real estate, Reportable segments [member]|536448000|26470000|2020-12-31
+B|2020|Commision fee, Reportable segments [member]|1940112000|126222000|2020-12-31
+B|2021|Sales of real estate|1542635000|100684000|2021-12-31
+B|2021|Real estate rent income|673033000|18296000|2021-12-31
+B|2021|Sales of construction, Reportable segments [member]|1113051000|-12934000|2021-12-31
+B|2021|Income from managing real estate|529921000|79523000|2021-12-31
+B|2021|Commision fee|1931927000|456560000|2021-12-31
+B|2022|Sales of real estate|1668046000|155504000|2022-12-31
+B|2022|Real estate rent income|627066000|20762000|2022-12-31
+B|2022|Sales of construction, Reportable segments [member]|891150000|-48168000|2022-12-31
+B|2022|Income from managing real estate|527842000|76177000|2022-12-31
+B|2022|Commision fee|1717407000|484441000|2022-12-31

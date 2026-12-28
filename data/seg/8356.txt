@@ -1,0 +1,16 @@
+#|8356|株式会社十六銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Banking, Reportable segments [member]|99519000000|12017000000|2017-03-31
+B|2017|Leasing, Reportable segments [member]|21357000000|784000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4918000000|1760000000|2017-03-31
+B|2018|Banking, Reportable segments [member]|77992000000|12242000000|2018-03-31
+B|2018|Leasing, Reportable segments [member]|22005000000|611000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4745000000|1090000000|2018-03-31
+B|2019|Banking, Reportable segments [member]|76703000000|14610000000|2019-03-31
+B|2019|Leasing, Reportable segments [member]|23168000000|665000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5214000000|1001000000|2019-03-31
+B|2020|Banking, Reportable segments [member]|75842000000|18523000000|2020-03-31
+B|2020|Leasing, Reportable segments [member]|24460000000|986000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6557000000|572000000|2020-03-31
+B|2021|Banking, Reportable segments [member]|77892000000|22506000000|2021-03-31
+B|2021|Leasing, Reportable segments [member]|25483000000|480000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7970000000|2111000000|2021-03-31

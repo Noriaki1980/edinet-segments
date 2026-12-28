@@ -1,0 +1,13 @@
+#|9437|株式会社ＮＴＴドコモ|IFRS|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 3 FYs
+B|2018|Telecommunications business, Reportable segment [member]|3894403000000|854242000000|2018-03-31
+B|2018|Smart life business, Reportable segment [member]|450824000000|60347000000|2018-03-31
+B|2018|Other|439756000000|72371000000|2018-03-31
+B|2018|Reconciling items|-22714000000||2018-03-31
+B|2019|Telecommunications business, Reportable segment [member]|3977104000000|866343000000|2019-03-31
+B|2019|Smart life business, Reportable segment [member]|448804000000|68101000000|2019-03-31
+B|2019|Other|440697000000|79200000000|2019-03-31
+B|2019|Reconciling items|-25756000000||2019-03-31
+B|2020|Telecommunications business, Reportable segment [member]|3687029000000|706545000000|2020-03-31
+B|2020|Smart life business, Reportable segment [member]|543702000000|32491000000|2020-03-31
+B|2020|Other|453970000000|115614000000|2020-03-31
+B|2020|Reconciling items|-33411000000||2020-03-31

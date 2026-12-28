@@ -1,0 +1,22 @@
+#|8256|株式会社プロルート丸光|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-03-20 · 7 FYs
+B|2017|Wholesale, Reportable segments [member]|10710121000|322704000|2017-03-20
+B|2017|Retail, Reportable segments[member]|130865000|-22131000|2017-03-20
+B|2017|Inbound business,Reportable segments[member]|200693000|-45382000|2017-03-20
+B|2018|Wholesale, Reportable segments [member]|9667107000|382700000|2018-03-20
+B|2018|Retail, Reportable segments[member]|122833000|-6294000|2018-03-20
+B|2018|Inbound business,Reportable segments[member]|397458000|-13856000|2018-03-20
+B|2019|Wholesale, Reportable segments [member]|8673831000|103380000|2019-03-20
+B|2019|Retail, Reportable segments[member]|135748000|-13240000|2019-03-20
+B|2019|Inbound business,Reportable segments[member]|410914000|-9308000|2019-03-20
+B|2020|Wholesale, Reportable segments [member]|5666320000|-91470000|2020-03-20
+B|2020|Retail, Reportable segments[member]|104593000|-13911000|2020-03-20
+B|2021|Wholesale, Reportable segments [member]|5689323000|225521000|2021-03-20
+B|2021|Retail, Reportable segments[member]|61455000|25003000|2021-03-20
+B|2021|Entertainment, Reportable segment [member]|60000000|24635000|2021-03-20
+B|2022|Wholesale|4084994000|-289131000|2022-03-20
+B|2022|Entertainment business|60654000|10970000|2022-03-20
+B|2022|Medical business|143606000|-95000|2022-03-20
+B|2023|Wholesale|4029805000|-419658000|2023-03-20
+B|2023|Entertainment, Reportable segment [member]|206000|-45101000|2023-03-20
+B|2023|Medical business, Reportable segment [member]|139366000|-114959000|2023-03-20
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7205000|-39667000|2023-03-20

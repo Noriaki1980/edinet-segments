@@ -1,0 +1,5 @@
+#|8740|株式会社フジトミ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 2 FYs
+B|2018|Investment service business|1118129000|-263416000|2018-03-31
+B|2018|Life, environmental business|665545000|-28024000|2018-03-31
+B|2019|Investment service business|1246513000|-197717000|2019-03-31
+B|2019|Life, environmental business|663839000|-57812000|2019-03-31

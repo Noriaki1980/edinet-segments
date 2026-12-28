@@ -1,0 +1,19 @@
+#|8385|株式会社伊予銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Banking, Reportable segments [member]|100003000000|34679000000|2017-03-31
+B|2017|Leasing, Reportable segments [member]|15111000000|352000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2161000000|471000000|2017-03-31
+B|2018|Banking, Reportable segments [member]|102817000000|34757000000|2018-03-31
+B|2018|Leasing, Reportable segments [member]|15265000000|581000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2901000000|779000000|2018-03-31
+B|2019|Banking, Reportable segments [member]|107879000000|28362000000|2019-03-31
+B|2019|Leasing, Reportable segments [member]|16301000000|192000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2106000000|71000000|2019-03-31
+B|2020|Banking, Reportable segments [member]|107088000000|28530000000|2020-03-31
+B|2020|Leasing, Reportable segments [member]|16905000000|709000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2513000000|124000000|2020-03-31
+B|2021|Banking, Reportable segments [member]|104986000000|25093000000|2021-03-31
+B|2021|Leasing, Reportable segments [member]|16692000000|583000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3138000000|489000000|2021-03-31
+B|2022|Banking, Reportable segments [member]|114702000000|37284000000|2022-03-31
+B|2022|Leasing, Reportable segments [member]|16468000000|521000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2800000000|424000000|2022-03-31

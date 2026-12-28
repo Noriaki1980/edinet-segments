@@ -1,0 +1,4 @@
+#|9277|総合メディカルホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 1 FYs
+B|2019|Medical practice support, Reportable segment [member]|37384000000|995000000|2019-03-31
+B|2019|Pharmacies, Reportable segment [member]|106282000000|5311000000|2019-03-31
+B|2019|Other|964000000|-1000000|2019-03-31

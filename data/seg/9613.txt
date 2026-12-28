@@ -1,0 +1,57 @@
+#|9613|株式会社NTTデータグループ|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Public and social infrastructure, Reportable segments [member]|376324000000|293000000|2017-03-31
+B|2017|Financial, Reportable segments [member]|459680000000|218000000|2017-03-31
+B|2017|Enterprise and solutions, Reportable segments [member]|302030000000|14959000000|2017-03-31
+B|2017|North America , Reportable segments [member]|241458000000|2720000000|2017-03-31
+B|2017|EMEA and LATAM, Reportable segments [member]|327647000000||2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21827000000||2017-03-31
+B|2017|Adjustments|3505000000|133000000|2017-03-31
+B|2018|Public and social infrastructure, Reportable segments [member]|360509000000||2018-03-31
+B|2018|Financial, Reportable segments [member]|496065000000||2018-03-31
+B|2018|Enterprise and solutions, Reportable segments [member]|339303000000||2018-03-31
+B|2018|North America , Reportable segments [member]|466344000000||2018-03-31
+B|2018|EMEA and LATAM, Reportable segments [member]|419600000000||2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34211000000||2018-03-31
+B|2018|Adjustments|1131000000||2018-03-31
+B|2019|Public and social infrastructure, Reportable segment [member]|399581000000|43872000000|2019-03-31
+B|2019|Financial, Reportable segment [member]|491579000000|52930000000|2019-03-31
+B|2019|Enterprise and solutions, Reportable segment [member]|379234000000|48514000000|2019-03-31
+B|2019|North America, Reportable segment [member]|416484000000|3489000000|2019-03-31
+B|2019|EMEA and LATAM, Reportable segment [member]|433858000000|7895000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|42132000000|2436000000|2019-03-31
+B|2019|Adjustments|758000000|-11420000000|2019-03-31
+B|2020|Public and social infrastructure, Reportable segment [member]|413742000000|52802000000|2020-03-31
+B|2020|Financial, Reportable segment [member]|505475000000|50374000000|2020-03-31
+B|2020|Enterprise and solutions, Reportable segment [member]|427982000000|53534000000|2020-03-31
+B|2020|North America, Reportable segment [member]|419312000000|3241000000|2020-03-31
+B|2020|EMEA and LATAM, Reportable segment [member]|449685000000|-14408000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49917000000|2575000000|2020-03-31
+B|2020|Adjustments|696000000|-17181000000|2020-03-31
+B|2021|Public and social infrastructure, Reportable segment [member]|452043000000|67825000000|2021-03-31
+B|2021|Financial, Reportable segment [member]|518063000000|56712000000|2021-03-31
+B|2021|Enterprise and solutions, Reportable segment [member]|427753000000|52310000000|2021-03-31
+B|2021|North America, Reportable segment [member]|422772000000|-16161000000|2021-03-31
+B|2021|EMEA and LATAM, Reportable segment [member]|446703000000|-6081000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50706000000|1137000000|2021-03-31
+B|2021|Adjustments|619000000|-16569000000|2021-03-31
+B|2022|Public and social infrastructure, Reportable segment [member]|486599000000|68092000000|2022-03-31
+B|2022|Financial, Reportable segment [member]|541414000000|62332000000|2022-03-31
+B|2022|Enterprise and solutions, Reportable segment [member]|460641000000|64146000000|2022-03-31
+B|2022|North America, Reportable segment [member]|467896000000|17169000000|2022-03-31
+B|2022|EMEA and LATAM, Reportable segment [member]|542839000000|15608000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51955000000|6733000000|2022-03-31
+B|2022|Adjustments|562000000|-21489000000|2022-03-31
+B|2023|Public and social infrastructure, Reportable segment [member]|523120000000|68648000000|2023-03-31
+B|2023|Financial, Reportable segment [member]|552139000000|68798000000|2023-03-31
+B|2023|Enterprise, Reportable segment [member]|459487000000|51403000000|2023-03-31
+B|2023|Overseas, Reportable segment [member]|1866131000000|81597000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|88856000000|26883000000|2023-03-31
+B|2023|Adjustments|449000000|-38219000000|2023-03-31
+B|2024|Overseas|2636275000000|115779000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12681000000|7284000000|2024-03-31
+B|2024|Japan|1718378000000|186735000000|2024-03-31
+B|2024|Adjustments|53000000|-247000000|2024-03-31
+B|2025|Overseas|2731390000000|100247000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13077000000|7831000000|2025-03-31
+B|2025|Japan, Reportable segment [member]|1893893000000|205212000000|2025-03-31
+B|2025|Adjustments|361000000|10572000000|2025-03-31

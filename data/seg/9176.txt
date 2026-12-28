@@ -1,0 +1,35 @@
+#|9176|佐渡汽船株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-12-31 · 6 FYs
+B|2016|Shipping|7382125000|-198543000|2016-12-31
+B|2016|Common motor trucking|1589743000|21926000|2016-12-31
+B|2016|Shops and Restaurants|1045842000|-14521000|2016-12-31
+B|2016|Tourist trade|735982000|-22522000|2016-12-31
+B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|205345000|9474000|2016-12-31
+B|2017|Shipping|7812125000|93963000|2017-12-31
+B|2017|Common motor trucking|1600800000|18032000|2017-12-31
+B|2017|Shops and Restaurants|1017299000|-19485000|2017-12-31
+B|2017|Tourist trade|731574000|-37622000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|229836000|9332000|2017-12-31
+B|2018|Shipping|8283775000|152072000|2018-12-31
+B|2018|Common motor trucking|1632073000|32841000|2018-12-31
+B|2018|Shops and Restaurants|1061890000|8177000|2018-12-31
+B|2018|Tourist trade|726811000|-2228000|2018-12-31
+B|2018|Real estate leasing|112571000|26960000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|125293000|2493000|2018-12-31
+B|2019|Shipping|7852637000|-345503000|2019-12-31
+B|2019|Common motor trucking|1582830000|3616000|2019-12-31
+B|2019|Shops and Restaurants|1080764000|12943000|2019-12-31
+B|2019|Tourist trade|691831000|-12235000|2019-12-31
+B|2019|Real estate leasing|112624000|6391000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|156325000|614000|2019-12-31
+B|2020|Shipping|5073317000|-2412557000|2020-12-31
+B|2020|Common motor trucking|1435083000|-16240000|2020-12-31
+B|2020|Shops and Restaurants|569071000|-136716000|2020-12-31
+B|2020|Tourist trade|399872000|-125078000|2020-12-31
+B|2020|Real estate leasing|88995000|-15025000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|124468000|4009000|2020-12-31
+B|2021|Shipping|5575299000|-1468336000|2021-12-31
+B|2021|Common motor trucking|1424386000|23874000|2021-12-31
+B|2021|Shops and Restaurants|537006000|-126631000|2021-12-31
+B|2021|Tourist trade|372487000|-80153000|2021-12-31
+B|2021|Real estate leasing|79457000|-18606000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|90359000|-1596000|2021-12-31
