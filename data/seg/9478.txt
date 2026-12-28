@@ -1,0 +1,47 @@
+#|9478|SEホールディングス・アンド・インキュベーションズ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Publishing, Reportable segments[member]|2968000000|451000000|2018-03-31
+B|2018|Corporate service, Reportable segments[member]|681000000|34000000|2018-03-31
+B|2018|Software and network, Reportable segments[member]|919000000|58000000|2018-03-31
+B|2018|Education and human resource, Reportable segments[member]|440000000|57000000|2018-03-31
+B|2018|Investment Management, Reportable segments[member]|119000000|80000000|2018-03-31
+B|2019|Publishing, Reportable segments[member]|3309000000|524000000|2019-03-31
+B|2019|Corporate service, Reportable segments[member]|717000000|24000000|2019-03-31
+B|2019|Software and network, Reportable segments[member]|821000000|13000000|2019-03-31
+B|2019|Education and human resource, Reportable segments[member]|492000000|51000000|2019-03-31
+B|2019|Investment Management, Reportable segments[member]|100000000|62000000|2019-03-31
+B|2020|Publishing, Reportable segments[member]|3722000000|692000000|2020-03-31
+B|2020|Corporate service, Reportable segments[member]|901000000|66000000|2020-03-31
+B|2020|Software and network, Reportable segments[member]|731000000|-105000000|2020-03-31
+B|2020|Education and human resource, Reportable segments[member]|566000000|72000000|2020-03-31
+B|2020|Investment Management, Reportable segments[member]|116000000|11000000|2020-03-31
+B|2021|Publishing, Reportable segments[member]|4082000000|976000000|2021-03-31
+B|2021|Corporate service, Reportable segments[member]|681000000|7000000|2021-03-31
+B|2021|Software and network, Reportable segments[member]|742000000|42000000|2021-03-31
+B|2021|Education and human resource, Reportable segments[member]|679000000|107000000|2021-03-31
+B|2021|Investment Management, Reportable segments[member]|131000000|77000000|2021-03-31
+B|2022|Publishing|4472000000|1326000000|2022-03-31
+B|2022|Corporate service|854000000|87000000|2022-03-31
+B|2022|Software and network|822000000|98000000|2022-03-31
+B|2022|Education and human resource|776000000|196000000|2022-03-31
+B|2022|Investment Management|164000000|123000000|2022-03-31
+B|2022|Adjustments|0|-349000000|2022-03-31
+B|2023|Publishing|4430000000|1191000000|2023-03-31
+B|2023|Corporate service, Reportable segments[member]|954000000|65000000|2023-03-31
+B|2023|Software and network|810000000|114000000|2023-03-31
+B|2023|Education and human resource, Reportable segments[member]|871000000|217000000|2023-03-31
+B|2023|Investment Management, Reportable segments[member]|268000000|185000000|2023-03-31
+B|2024|Publishing|4238000000|893000000|2024-03-31
+B|2024|Corporate service|996000000|82000000|2024-03-31
+B|2024|Software and network|827000000|95000000|2024-03-31
+B|2024|Education and human resource|899000000|215000000|2024-03-31
+B|2024|Investment Management|354000000|253000000|2024-03-31
+B|2025|Publishing|4376000000|740000000|2025-03-31
+B|2025|Corporate service, Reportable segments[member]|840000000|-26000000|2025-03-31
+B|2025|Software and network|762000000|-10000000|2025-03-31
+B|2025|Education and human resource|912000000|194000000|2025-03-31
+B|2025|Investment Management|350000000|251000000|2025-03-31
+B|2026|Publishing|4026000000|524000000|2026-03-31
+B|2026|Corporate service, Reportable segments[member]|670000000|-4000000|2026-03-31
+B|2026|Software and network|787000000|45000000|2026-03-31
+B|2026|Education and human resource|912000000|157000000|2026-03-31
+B|2026|Investment Management, Reportable segments[member]|629000000|522000000|2026-03-31

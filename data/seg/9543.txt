@@ -1,0 +1,28 @@
+#|9543|静岡ガス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Gas|98474000000|9972000000|2017-12-31
+B|2017|LPG and other energy services|14828000000|550000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8725000000|647000000|2017-12-31
+B|2018|Gas|114938000000|6568000000|2018-12-31
+B|2018|LPG and other energy services|17655000000|691000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10605000000|649000000|2018-12-31
+B|2019|Gas|112994000000|9768000000|2019-12-31
+B|2019|LPG and other energy services|17556000000|604000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10993000000|654000000|2019-12-31
+B|2020|Gas|94699000000|8489000000|2020-12-31
+B|2020|LPG and other energy services|16883000000|740000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9737000000|716000000|2020-12-31
+B|2021|Gas, Reportable segment [member]|102306000000|5884000000|2021-12-31
+B|2021|LPG and other energy services, Reportable segment [member]|20762000000|896000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9918000000|1083000000|2021-12-31
+B|2022|Gas, Reportable segment [member]|169453000000|9055000000|2022-12-31
+B|2022|LPG and other energy services|27058000000|1523000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10813000000|956000000|2022-12-31
+B|2023|Gas, Reportable segment [member]|175191000000|19261000000|2023-12-31
+B|2023|LPG and other energy services|26608000000|1296000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12204000000|1004000000|2023-12-31
+B|2024|Gas|158532000000|9748000000|2024-12-31
+B|2024|LPG and other energy services|30634000000|3631000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13070000000|837000000|2024-12-31
+B|2025|Gas|155167000000|14880000000|2025-12-31
+B|2025|LPG and other energy services|29845000000|2459000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16195000000|855000000|2025-12-31

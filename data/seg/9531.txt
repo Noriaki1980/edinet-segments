@@ -1,0 +1,47 @@
+#|9531|東京瓦斯株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|City Gas Sales|1103272000000|116639000000|2018-03-31
+B|2018|Power|217590000000|9615000000|2018-03-31
+B|2018|Global Business|33813000000|7700000000|2018-03-31
+B|2018|Other Energy Business|382948000000|13770000000|2018-03-31
+B|2018|Real Estate|20149000000|7970000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19569000000|4915000000|2018-03-31
+B|2019|Gas Sales|1302131000000|92227000000|2019-03-31
+B|2019|Other Energy Business|308679000000|11188000000|2019-03-31
+B|2019|Power|280178000000|10164000000|2019-03-31
+B|2019|Global Business|38845000000|15309000000|2019-03-31
+B|2019|Real Estate|21880000000|9135000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10591000000|6292000000|2019-03-31
+B|2020|Gas Sales, Reportable segment [member]|1195898000000|102433000000|2020-03-31
+B|2020|Other Energy Business, Reportable segment [member]|302761000000|16995000000|2020-03-31
+B|2020|Power, Reportable segment [member]|358005000000|10141000000|2020-03-31
+B|2020|Global Business, Reportable segment [member]|36838000000|13255000000|2020-03-31
+B|2020|Real Estate, Reportable segment [member]|21575000000|9698000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10156000000|5766000000|2020-03-31
+B|2021|Gas Sales, Reportable segment [member]|1003550000000|88461000000|2021-03-31
+B|2021|Power, Reportable segment [member]|394870000000|8696000000|2021-03-31
+B|2021|Global Business, Reportable segment [member]|42376000000|3895000000|2021-03-31
+B|2021|Other Energy Business, Reportable segment [member]|293417000000|17045000000|2021-03-31
+B|2021|Real Estate, Reportable segment [member]|21892000000|7545000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9040000000|3807000000|2021-03-31
+B|2022|Gas Sales, Reportable segment [member]|1278955000000|102646000000|2022-03-31
+B|2022|Other Energy Business, Reportable segment [member]|278211000000|12818000000|2022-03-31
+B|2022|Power, Reportable segment [member]|465066000000|11117000000|2022-03-31
+B|2022|Global Business, Reportable segment [member]|80257000000|28252000000|2022-03-31
+B|2022|Real Estate, Reportable segment [member]|32194000000|13466000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10513000000|2024000000|2022-03-31
+B|2023|Energy solution|2982254000000|365981000000|2023-03-31
+B|2023|Network|128822000000|-339000000|2023-03-31
+B|2023|Global Business|142164000000|67911000000|2023-03-31
+B|2023|Urban development business|36392000000|15177000000|2023-03-31
+B|2024|Energy solution|2387992000000|200812000000|2024-03-31
+B|2024|Network|97478000000|-3959000000|2024-03-31
+B|2024|Global Business, Reportable segment [member]|114256000000|30846000000|2024-03-31
+B|2024|Urban development business|64790000000|22946000000|2024-03-31
+B|2025|Energy solution|2308479000000|121703000000|2025-03-31
+B|2025|Network|97088000000|-3128000000|2025-03-31
+B|2025|Global Business|180572000000|22868000000|2025-03-31
+B|2025|Urban development business|50667000000|24020000000|2025-03-31
+B|2026|Energy solution|2444496000000|150247000000|2026-03-31
+B|2026|Network, Reportable segment [member]|103127000000|4103000000|2026-03-31
+B|2026|Global Business|241082000000|73837000000|2026-03-31
+B|2026|Urban development business|46042000000|9743000000|2026-03-31

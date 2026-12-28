@@ -1,0 +1,28 @@
+#|9421|株式会社エヌジェイホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+B|2019|Game, Reportable segments [member]|6546472000|525354000|2019-03-31
+B|2019|Mobile, Reportable segments [member]|4142926000|119496000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|374888000|-5017000|2019-03-31
+B|2019|Game, Reportable segments [member]|6546472000|525354000|2019-06-30
+B|2019|Mobile, Reportable segments [member]|4142926000|119496000|2019-06-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|374888000|-5017000|2019-06-30
+B|2020|Game, Reportable segments [member]|10431179000|535571000|2020-06-30
+B|2020|Mobile, Reportable segments [member]|3961278000|132111000|2020-06-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|98547000|-1543000|2020-06-30
+B|2021|Game|9358763000|516956000|2021-06-30
+B|2021|Mobile|2563748000|52669000|2021-06-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|66117000|22013000|2021-06-30
+B|2022|Game|8118812000|-609365000|2022-06-30
+B|2022|Mobile|2465093000|46726000|2022-06-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|68704000|31242000|2022-06-30
+B|2023|Game|7990399000|43887000|2023-06-30
+B|2023|Mobile|2069510000|-14748000|2023-06-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|71517000|37068000|2023-06-30
+B|2024|Game|7570360000|340708000|2024-06-30
+B|2024|Mobile|2056798000|46138000|2024-06-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70965000|35154000|2024-06-30
+B|2025|Game|6528896000|236934000|2025-06-30
+B|2025|Mobile|2511290000|102674000|2025-06-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|67512000|28022000|2025-06-30
+B|2026|Game|6969386000|308893000|2026-06-30
+B|2026|Mobile|2925614000|129935000|2026-06-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54961000|21298000|2026-06-30

@@ -1,0 +1,5 @@
+#|9562|ビジネスコーチ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-09-30 · 2 FYs
+B|2024|AAAAA business|1288210000|214568000|2024-09-30
+B|2024|IT service business|312881000|-43212000|2024-09-30
+B|2025|Human resources development business, Reportable segment [member]|1587272000|129387000|2025-09-30
+B|2025|DXServiceBusinessReportableSegmentMember|416721000|34491000|2025-09-30

@@ -1,0 +1,24 @@
+#|9511|沖縄電力株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electric Power Business|186232000000|7160000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9901000000|2157000000|2018-03-31
+B|2019|Electric Power Business|193565000000|3507000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11915000000|1944000000|2019-03-31
+B|2020|Electric Power Business|191609000000|8236000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12686000000|2375000000|2020-03-31
+B|2021|Electric Power Business|177749000000|10097000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12771000000|3234000000|2021-03-31
+B|2022|Electric Power Business|164670000000|465000000|2022-03-31
+B|2022|Construction Business|3365000000|1514000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8196000000|1353000000|2022-03-31
+B|2023|Electric Power Business|208079000000|-50582000000|2023-03-31
+B|2023|Construction Business|4843000000|1201000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10593000000|1603000000|2023-03-31
+B|2024|Electric Power Business|219859000000|1027000000|2024-03-31
+B|2024|Construction Business|4625000000|1008000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11909000000|2211000000|2024-03-31
+B|2025|Electric Power Business|217756000000|5341000000|2025-03-31
+B|2025|Construction Business|5638000000|919000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13144000000|1823000000|2025-03-31
+B|2026|Electric Power Business|201341000000|5626000000|2026-03-31
+B|2026|Construction Business, Reportable segment [member]|5041000000|1394000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13794000000|3152000000|2026-03-31

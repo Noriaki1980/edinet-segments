@@ -1,0 +1,34 @@
+#|9413|株式会社テレビ東京ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Terrestrial broadcasting business, Reportable segments [member]|105194000000|7528000000|2018-03-31
+B|2018|Peripheral businesses, Reportable segments [member]|22058000000|2178000000|2018-03-31
+B|2018|Satellite broadcasting business, Reportable segments [member]|15122000000|978000000|2018-03-31
+B|2018|Internet and mobile business, Reportable segments [member]|4728000000|388000000|2018-03-31
+B|2019|Terrestrial broadcasting business, Reportable segments [member]|107194000000|6348000000|2019-03-31
+B|2019|Peripheral businesses, Reportable segments [member]|25332000000|2457000000|2019-03-31
+B|2019|Satellite broadcasting business, Reportable segments [member]|14214000000|1166000000|2019-03-31
+B|2019|Communication, Reportable segment [member]|2487000000|320000000|2019-03-31
+B|2020|Terrestrial broadcasting business, Reportable segments [member]|101789000000|4995000000|2020-03-31
+B|2020|Peripheral businesses, Reportable segments [member]|26803000000|2517000000|2020-03-31
+B|2020|Satellite broadcasting business, Reportable segments [member]|13869000000|1289000000|2020-03-31
+B|2020|Communication, Reportable segment [member]|2710000000|304000000|2020-03-31
+B|2021|Terrestrial broadcasting business, Reportable segments [member]|94473000000|4555000000|2021-03-31
+B|2021|Peripheral businesses, Reportable segments [member]|27801000000|3047000000|2021-03-31
+B|2021|Satellite broadcasting business, Reportable segments [member]|13073000000|1361000000|2021-03-31
+B|2021|Communication, Reportable segment [member]|3736000000|312000000|2021-03-31
+B|2022|Terrestrial broadcasting business|108420000000|6720000000|2022-03-31
+B|2022|Peripheral businesses, Reportable segments [member]|21222000000|3178000000|2022-03-31
+B|2022|Satellite broadcasting business|16359000000|2230000000|2022-03-31
+B|2022|Communication|2067000000|393000000|2022-03-31
+B|2023|Terrestrial broadcasting business|110888000000|7551000000|2023-03-31
+B|2023|Peripheral businesses|22392000000|2394000000|2023-03-31
+B|2023|Satellite broadcasting business, Reportable segments [member]|16051000000|2313000000|2023-03-31
+B|2023|Communication|1631000000|472000000|2023-03-31
+B|2024|Terrestrial broadcasting and bs broadcastin|92841000000|3675000000|2024-03-31
+B|2024|Anime and distribution business|42490000000|5962000000|2024-03-31
+B|2024|Shopping and other|13255000000|299000000|2024-03-31
+B|2025|Terrestrial broadcasting and bs broadcastin|96695000000|4069000000|2025-03-31
+B|2025|Anime and distribution business|44970000000|4250000000|2025-03-31
+B|2025|Shopping and other|14171000000|685000000|2025-03-31
+B|2026|Terrestrial broadcasting and bs broadcastin, Reportable segment [member]|100721000000|5550000000|2026-03-31
+B|2026|Anime and distribution business|50546000000|6587000000|2026-03-31
+B|2026|Shopping and other|13647000000|453000000|2026-03-31

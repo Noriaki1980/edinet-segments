@@ -1,0 +1,33 @@
+#|9404|日本テレビホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Media and content business|379846000000|46898000000|2018-03-31
+B|2018|Lifestyle and health business|37862000000|1207000000|2018-03-31
+B|2018|Real estate rental/leasing business|2678000000|3297000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3276000000|287000000|2018-03-31
+B|2019|Media and content business|381391000000|46073000000|2019-03-31
+B|2019|Lifestyle and health business|37763000000|779000000|2019-03-31
+B|2019|Real estate rental/leasing business|2863000000|3042000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2927000000|547000000|2019-03-31
+B|2020|Media and content business|383886000000|40610000000|2020-03-31
+B|2020|Lifestyle and health business|35882000000|-686000000|2020-03-31
+B|2020|Real estate rental/leasing business|2974000000|3446000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3856000000|427000000|2020-03-31
+B|2021|Media and content business, Reportable segment [member]|364127000000|38624000000|2021-03-31
+B|2021|Lifestyle and health business, Reportable segment [member]|20607000000|-7264000000|2021-03-31
+B|2021|Real Estate Related Business, Reportable segment [member]|3274000000|3715000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3325000000|349000000|2021-03-31
+B|2022|Media and content business, Reportable segment [member]|376568000000|58285000000|2022-03-31
+B|2022|Lifestyle and health business, Reportable segment [member]|23187000000|-3066000000|2022-03-31
+B|2022|Real Estate Related Business, Reportable segment [member]|3474000000|3840000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3165000000|510000000|2022-03-31
+B|2023|Media and content business, Reportable segment [member]|384358000000|44152000000|2023-03-31
+B|2023|Lifestyle and health business, Reportable segment [member]|26040000000|-438000000|2023-03-31
+B|2023|Real Estate Related Business, Reportable segment [member]|3580000000|3744000000|2023-03-31
+B|2024|Media and content business, Reportable segment [member]|392736000000|38539000000|2024-03-31
+B|2024|Lifestyle and health business, Reportable segment [member]|26348000000|538000000|2024-03-31
+B|2024|Real Estate Related Business, Reportable segment [member]|4439000000|4301000000|2024-03-31
+B|2025|Media and content business|430934000000|52190000000|2025-03-31
+B|2025|Lifestyle and health business|26408000000|187000000|2025-03-31
+B|2025|Real Estate Related Business|4572000000|4445000000|2025-03-31
+B|2026|Content Media Business|452656000000|67114000000|2026-03-31
+B|2026|Wellness Business, Reportable segment [member]|27202000000|-72000000|2026-03-31
+B|2026|Real Estate Related Business, Reportable segment [member]|4560000000|4136000000|2026-03-31

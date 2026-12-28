@@ -1,0 +1,55 @@
+#|9449|GMOインターネットグループ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Internet infrastructure, Reportable segments [member]|84063000000|8493000000|2017-12-31
+B|2017|Online advertising and media, Reportable segments [member]|39915000000|975000000|2017-12-31
+B|2017|Internet Finance, Reportable segment [member]|27119000000|8175000000|2017-12-31
+B|2017|Mobile entertainment, Reportable segments [member]|863000000|-434000000|2017-12-31
+B|2017|Incubation, Reportable segments[member]|1316000000|668000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|977000000|-306000000|2017-12-31
+B|2018|Internet infrastructure, Reportable segments [member]|100139000000|11442000000|2018-12-31
+B|2018|Online advertising and media, Reportable segments [member]|42382000000|763000000|2018-12-31
+B|2018|Internet Finance, Reportable segment [member]|30745000000|10758000000|2018-12-31
+B|2018|Cryptocurrency, Reportable segment [member]|8216000000|-1362000000|2018-12-31
+B|2018|Incubation, Reportable segments[member]|2313000000|1221000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1380000000|-1106000000|2018-12-31
+B|2019|Internet infrastructure, Reportable segments [member]|113342000000|14060000000|2019-12-31
+B|2019|Online advertising and media, Reportable segments [member]|42599000000|549000000|2019-12-31
+B|2019|Internet Finance, Reportable segment [member]|28556000000|8513000000|2019-12-31
+B|2019|Cryptocurrency, Reportable segment [member]|6079000000|958000000|2019-12-31
+B|2019|Incubation, Reportable segments[member]|3910000000|2530000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1682000000|-1418000000|2019-12-31
+B|2020|Internet infrastructure, Reportable segments [member]|130438000000|16287000000|2020-12-31
+B|2020|Online advertising and media, Reportable segments [member]|40629000000|422000000|2020-12-31
+B|2020|Internet Finance, Reportable segment [member]|30860000000|10617000000|2020-12-31
+B|2020|Cryptocurrency, Reportable segment [member]|6723000000|769000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|907000000|-360000000|2020-12-31
+B|2020|Incubation, Reportable segments[member]|1001000000|102000000|2020-12-31
+B|2021|Internet infrastructure, Reportable segments [member]|137564000000|19232000000|2021-12-31
+B|2021|Online advertising and media, Reportable segments [member]|46477000000|1186000000|2021-12-31
+B|2021|Internet Finance, Reportable segment [member]|33899000000|11715000000|2021-12-31
+B|2021|Cryptocurrency, Reportable segment [member]|20634000000|9093000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1299000000|-621000000|2021-12-31
+B|2021|Incubation, Reportable segments[member]|1570000000|785000000|2021-12-31
+B|2022|Internet infrastructure|148686000000|21986000000|2022-12-31
+B|2022|Online advertising and media|31642000000|2188000000|2022-12-31
+B|2022|Internet Finance, Reportable segment [member]|42552000000|9292000000|2022-12-31
+B|2022|Cryptocurrency business|6212000000|-342000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3209000000|-239000000|2022-12-31
+B|2022|Incubation|13393000000|10095000000|2022-12-31
+B|2023|Internet infrastructure|170011000000|28728000000|2023-12-31
+B|2023|Online advertising and media, Reportable segments [member]|32138000000|1875000000|2023-12-31
+B|2023|Internet Finance, Reportable segment [member]|47252000000|13756000000|2023-12-31
+B|2023|Cryptocurrency business|4554000000|-1271000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3995000000|-397000000|2023-12-31
+B|2023|Incubation|690000000|-140000000|2023-12-31
+B|2024|Internet infrastructure|183340000000|35970000000|2024-12-31
+B|2024|Online advertising and media|32330000000|2779000000|2024-12-31
+B|2024|Internet Finance, Reportable segment [member]|43699000000|4330000000|2024-12-31
+B|2024|Incubation|1756000000|59000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7149000000|210000000|2024-12-31
+B|2024|Cryptocurrency business|9131000000|3404000000|2024-12-31
+B|2025|Internet infrastructure, Reportable segment [member]|174026000000|41700000000|2025-12-31
+B|2025|Internet securities|21360000000|1353000000|2025-12-31
+B|2025|Online advertising and media|32113000000|2795000000|2025-12-31
+B|2025|Internet Finance|39370000000|13229000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10074000000|100000000|2025-12-31
+B|2025|Cryptocurrency business|8315000000|2396000000|2025-12-31

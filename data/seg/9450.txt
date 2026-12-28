@@ -1,0 +1,29 @@
+#|9450|株式会社ファイバーゲート|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Residence wi-fi|2862151000|818012000|2018-06-30
+B|2018|Free wi-fi|1115334000|272438000|2018-06-30
+B|2019|Residence wi-fi|4073063000|1197253000|2019-06-30
+B|2019|Free wi-fi|1373332000|371511000|2019-06-30
+B|2020|Residence wi-fi|5712026000|1484675000|2020-06-30
+B|2020|Free wi-fi|1712413000|507294000|2020-06-30
+B|2021|Home Use|7067217000|1871344000|2021-06-30
+B|2021|Business Use|1353967000|441535000|2021-06-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70337000|6164000|2021-06-30
+B|2022|Home Use|8141000000|2318000000|2022-06-30
+B|2022|Business Use|1244000000|235000000|2022-06-30
+B|2022|real estate business|1238000000|59000000|2022-06-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|-7000000|2022-06-30
+B|2023|Home Use|9600000000|2970000000|2023-06-30
+B|2023|Business Use|1512000000|289000000|2023-06-30
+B|2023|real estate business|1674000000|136000000|2023-06-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8000000|1000000|2023-06-30
+B|2024|Home Use|10386000000|2910000000|2024-06-30
+B|2024|Business Use|1675000000|480000000|2024-06-30
+B|2024|real estate business|523000000|57000000|2024-06-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27000000|7000000|2024-06-30
+B|2025|Home Use|10864000000|2638000000|2025-06-30
+B|2025|Business Use|1684000000|326000000|2025-06-30
+B|2025|real estate business|441000000|67000000|2025-06-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|79000000|0|2025-06-30
+B|2026|telecommunications business|13162000000|3059000000|2026-06-30
+B|2026|real estate business|296000000|18000000|2026-06-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|206000000|-142000000|2026-06-30

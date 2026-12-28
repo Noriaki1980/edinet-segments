@@ -1,0 +1,37 @@
+#|9444|株式会社トーシンホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-05-08 · 9 FYs
+B|2020|Mobile communications associated business|19418642000|236680000|2020-04-30
+B|2020|Real estate enterprise|566866000|208313000|2020-04-30
+B|2020|Resort enterprise|1302457000|23783000|2020-04-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38024000|-3913000|2020-04-30
+B|2021|Mobile communications associated business|18814204000|452009000|2021-04-30
+B|2021|Real estate enterprise|694681000|277697000|2021-04-30
+B|2021|Resort enterprise|1414595000|54043000|2021-04-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|55733000|2252000|2021-04-30
+B|2022|Mobile communications associated business|15704372000|394237000|2022-04-30
+B|2022|Real estate enterprise|710615000|307438000|2022-04-30
+B|2022|Resort enterprise|1568180000|99424000|2022-04-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|47016000|8989000|2022-04-30
+B|2023|Mobile communications associated business|14528248000|395364000|2023-04-30
+B|2023|Real estate enterprise|729764000|318579000|2023-04-30
+B|2023|Resort enterprise|1630838000|108943000|2023-04-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52944000|8417000|2023-04-30
+B|2024|Mobile communications associated business|14880629000|402375000|2024-04-30
+B|2024|Real estate enterprise|869783000|476057000|2024-04-30
+B|2024|Resort enterprise|1610916000|119085000|2024-04-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49814000|10021000|2024-04-30
+B|2025|Mobile communications associated business|15072662000|-91387000|2025-04-30
+B|2025|Real estate enterprise|922240000|498123000|2025-04-30
+B|2025|Resort enterprise|1471333000|223133000|2025-04-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11234000|-25769000|2025-04-30
+B|2025|Mobile communications associated business|15417518000|182895000|2025-05-08
+B|2025|Real estate enterprise|837785000|304198000|2025-05-08
+B|2025|Resort enterprise|1528892000|216024000|2025-05-08
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10952000|-18675000|2025-05-08
+B|2026|Mobile communications associated business|15417518000|182895000|2026-04-30
+B|2026|Real estate enterprise|837785000|304198000|2026-04-30
+B|2026|Resort enterprise|1528892000|216024000|2026-04-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10952000|-18675000|2026-04-30
+B|2026|Mobile communications associated business|281106000|-18191000|2026-05-08
+B|2026|Real estate enterprise|16181000|7238000|2026-05-08
+B|2026|Resort enterprise|41798000|10536000|2026-05-08
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1865000|-388000|2026-05-08

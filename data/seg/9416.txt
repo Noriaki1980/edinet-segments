@@ -1,0 +1,32 @@
+#|9416|株式会社ビジョン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Global WiFi business, Reportable segments [member]|10392099000|1593098000|2017-12-31
+B|2017|Telecommunication service business, Reportable segments [member]|7104359000|1172634000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|58379000|-102799000|2017-12-31
+B|2018|Global WiFi business, Reportable segments [member]|13505955000|2413994000|2018-12-31
+B|2018|Telecommunication service business, Reportable segments [member]|7773658000|1218876000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|224055000|-194220000|2018-12-31
+B|2019|Global WiFi business, Reportable segments [member]|17732581000|3301654000|2019-12-31
+B|2019|Telecommunication service business, Reportable segments [member]|8954898000|1363364000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|630688000|-266732000|2019-12-31
+B|2020|Global WiFi business, Reportable segments [member]|7278352000|-90673000|2020-12-31
+B|2020|Telecommunication service business, Reportable segments [member]|8796632000|1520424000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|579491000|-392634000|2020-12-31
+B|2021|Global WiFi business, Reportable segments [member]|9070846000|1033511000|2021-12-31
+B|2021|Telecommunication service business, Reportable segments [member]|8803751000|1116461000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|226239000|-94146000|2021-12-31
+B|2022|Global WiFi business, Reportable segments [member]|14389950000|3078378000|2022-12-31
+B|2022|Telecommunication service business, Reportable segments [member]|10572729000|765747000|2022-12-31
+B|2022|Glamping Tourism Business, Reportable segment [member]|338295000|-122953000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|186750000|-119844000|2022-12-31
+B|2023|Global WiFi business|18728403000|5032760000|2023-12-31
+B|2023|Telecommunication service business|12086342000|1040957000|2023-12-31
+B|2023|Glamping Tourism Business, Reportable segment [member]|902863000|88801000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|90180000|-176682000|2023-12-31
+B|2024|Global WiFi business, Reportable segments [member]|19875571000|5987093000|2024-12-31
+B|2024|Telecommunication service business|14465900000|1693125000|2024-12-31
+B|2024|Glamping Tourism Business|1155350000|119839000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32171000|-202561000|2024-12-31
+B|2025|Global WiFi business|21011011000|6351613000|2025-12-31
+B|2025|Telecommunication service business|16404648000|1746140000|2025-12-31
+B|2025|Glamping Tourism Business|1586413000|176421000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10283000|-72897000|2025-12-31

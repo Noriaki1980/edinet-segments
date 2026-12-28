@@ -1,0 +1,25 @@
+#|9505|北陸電力株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electricity|547943000000|6133000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|48339000000|8901000000|2018-03-31
+B|2019|Electricity|573524000000|5204000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49406000000|7521000000|2019-03-31
+B|2020|Electricity|570175000000|20866000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|57864000000|8787000000|2020-03-31
+B|2021|Power generation sales|541292000000|-8265000000|2021-03-31
+B|2021|Transmission and distribution|42103000000|12226000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56050000000|10622000000|2021-03-31
+B|2022|Power generation sales|506471000000|-32443000000|2022-03-31
+B|2022|Transmission and distribution|40646000000|8549000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|66638000000|10531000000|2022-03-31
+B|2023|Power generation sales|671565000000|-94244000000|2023-03-31
+B|2023|Transmission and distribution|68657000000|36000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|77378000000|9425000000|2023-03-31
+B|2024|Power generation sales|684438000000|79484000000|2024-03-31
+B|2024|Transmission and distribution|38832000000|22438000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|84966000000|10946000000|2024-03-31
+B|2025|Power generation sales|716443000000|61444000000|2025-03-31
+B|2025|Transmission and distribution|52827000000|21938000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|89004000000|12893000000|2025-03-31
+B|2026|Power generation sales|656298000000|66363000000|2026-03-31
+B|2026|Transmission and distribution|58325000000|19629000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|71928000000|3901000000|2026-03-31

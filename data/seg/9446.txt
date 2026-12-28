@@ -1,0 +1,53 @@
+#|9446|株式会社サカイホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Renewable energy business|1650385000|829458000|2018-09-30
+B|2018|Mobile telecommunications equipment sales business|15286903000|448952000|2018-09-30
+B|2018|Insurance agency business|1189333000|138018000|2018-09-30
+B|2018|Funeral business|653375000|46316000|2018-09-30
+B|2018|Real estate rental and property management business|62084000|18628000|2018-09-30
+B|2019|Renewable energy business|1783480000|874789000|2019-09-30
+B|2019|Mobile telecommunications equipment sales business|13066004000|639666000|2019-09-30
+B|2019|Funeral business|683172000|27780000|2019-09-30
+B|2019|Insurance agency business|1148887000|100101000|2019-09-30
+B|2019|Real estate rental and property management business|66268000|23466000|2019-09-30
+B|2020|Renewable energy business|2243759000|1041270000|2020-09-30
+B|2020|Mobile telecommunications equipment sales business|11082775000|1083729000|2020-09-30
+B|2020|Funeral business|821181000|11904000|2020-09-30
+B|2020|Insurance agency business|1000503000|15162000|2020-09-30
+B|2020|Real estate rental and property management business|57388000|10813000|2020-09-30
+B|2020|Business solution business|109185000|-11692000|2020-09-30
+B|2021|Renewable energy business|2414010000|1132170000|2021-09-30
+B|2021|Mobile telecommunications equipment sales business|10191968000|499741000|2021-09-30
+B|2021|Funeral business|974975000|91693000|2021-09-30
+B|2021|Insurance agency business|1203060000|122156000|2021-09-30
+B|2021|Real estate rental and property management business|59161000|16172000|2021-09-30
+B|2021|Business solution business|285947000|29372000|2021-09-30
+B|2022|Renewable energy business|2506773000|1259569000|2022-09-30
+B|2022|Mobile telecommunications equipment sales business|9298109000|282142000|2022-09-30
+B|2022|Insurance agency business|1068417000|71255000|2022-09-30
+B|2022|Funeral business|987578000|171697000|2022-09-30
+B|2022|Real estate rental and property management business|59378000|18459000|2022-09-30
+B|2022|Business solution business|290726000|22541000|2022-09-30
+B|2023|Renewable energy business|2453985000|1214974000|2023-09-30
+B|2023|Mobile telecommunications equipment sales business|10095189000|355048000|2023-09-30
+B|2023|Insurance agency business|891502000|96791000|2023-09-30
+B|2023|Funeral business|1038134000|191113000|2023-09-30
+B|2023|Real estate rental and property management business|66211000|20703000|2023-09-30
+B|2023|Business solution business|303639000|22421000|2023-09-30
+B|2024|Renewable energy business|2359384000|1132764000|2024-09-30
+B|2024|Mobile telecommunications equipment sales business|10739020000|443663000|2024-09-30
+B|2024|Insurance agency business|668467000|83909000|2024-09-30
+B|2024|Funeral business|1046686000|199815000|2024-09-30
+B|2024|Real estate rental and property management business|62066000|11268000|2024-09-30
+B|2024|Business solution business|609213000|32970000|2024-09-30
+B|2025|Renewable energy business|2387060000|1169074000|2025-09-30
+B|2025|Mobile telecommunications equipment sales business|12110176000|440464000|2025-09-30
+B|2025|Insurance agency business|672581000|59250000|2025-09-30
+B|2025|Funeral business|1030196000|173732000|2025-09-30
+B|2025|Real estate rental and property management business|64167000|11542000|2025-09-30
+B|2025|Business solution business|752841000|91752000|2025-09-30
+B|2026|Renewable energy business|2204873000|988007000|2026-09-30
+B|2026|Mobile telecommunications equipment sales business|13450566000|495563000|2026-09-30
+B|2026|Business solution business|822988000|110943000|2026-09-30
+B|2026|Insurance agency business|794226000|150563000|2026-09-30
+B|2026|Funeral business|948498000|132840000|2026-09-30
+B|2026|Real estate rental and property management business|65946000|13323000|2026-09-30

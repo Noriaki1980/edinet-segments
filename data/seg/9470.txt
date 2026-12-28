@@ -1,0 +1,34 @@
+#|9470|株式会社学研ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Education service, Reportable segments [member]|30353000000|1392000000|2018-09-30
+B|2018|Education contents, Reportable segments [member]|30059000000|549000000|2018-09-30
+B|2018|Education solution, Reportable segments [member]|18928000000|646000000|2018-09-30
+B|2018|Medical welfare service, Reportable segments [member]|24415000000|1036000000|2018-09-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3273000000|42000000|2018-09-30
+B|2019|Education service, Reportable segments [member]|30273000000|899000000|2019-09-30
+B|2019|Education contents, Reportable segments [member]|29561000000|126000000|2019-09-30
+B|2019|Education solution, Reportable segments [member]|19080000000|361000000|2019-09-30
+B|2019|Medical welfare service, Reportable segments [member]|58142000000|2984000000|2019-09-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3500000000|130000000|2019-09-30
+B|2020|Education service, Reportable segments [member]|32969000000|424000000|2020-09-30
+B|2020|Education contents, Reportable segments [member]|26643000000|1440000000|2020-09-30
+B|2020|Education solution, Reportable segments [member]|19098000000|425000000|2020-09-30
+B|2020|Medical welfare service, Reportable segments [member]|60786000000|2562000000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4067000000|225000000|2020-09-30
+B|2021|Education, Reportable segment [member]|78919000000|4138000000|2021-09-30
+B|2021|Medical welfare, Reportable segment [member]|65792000000|3042000000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5576000000|-950000000|2021-09-30
+B|2022|Education, Reportable segment [member]|78165000000|4430000000|2022-09-30
+B|2022|Medical welfare, Reportable segment [member]|72237000000|3148000000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5628000000|805000000|2022-09-30
+B|2023|Education|79485000000|3942000000|2023-09-30
+B|2023|Medical welfare, Reportable segment [member]|78589000000|3820000000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6042000000|401000000|2023-09-30
+B|2024|Education|91880000000|4121000000|2024-09-30
+B|2024|Medical welfare|87513000000|4203000000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6173000000|526000000|2024-09-30
+B|2025|Education|95390000000|4958000000|2025-09-30
+B|2025|Medical welfare, Reportable segment [member]|95088000000|4275000000|2025-09-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8639000000|1200000000|2025-09-30
+B|2026|Education|111088000000|5785000000|2026-09-30
+B|2026|Medical welfare|95913000000|4323000000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3379000000|304000000|2026-09-30

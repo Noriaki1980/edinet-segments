@@ -1,0 +1,24 @@
+#|9475|株式会社昭文社ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Media Business|3259587000|-2010026000|2021-03-31
+B|2021|Solution Business|1622891000|-183223000|2021-03-31
+B|2021|Real Estate Business|1166146000|892847000|2021-03-31
+B|2021|Tourism Business|133891000|-384134000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|131231000|7111000|2021-03-31
+B|2022|Media Business|2957103000|-1631378000|2022-03-31
+B|2022|Solution Business|1478482000|170000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|183889000|-52952000|2022-03-31
+B|2023|Media Business|3911896000|164994000|2023-03-31
+B|2023|Solution Business|1572519000|-118779000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|68756000|-9551000|2023-03-31
+B|2024|Media Business|4597284000|445109000|2024-03-31
+B|2024|Solution Business|1589626000|-151745000|2024-03-31
+B|2024|Property Agent Business|145214000|95383000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|78179000|31781000|2024-03-31
+B|2025|Media Business|4432144000|222524000|2025-03-31
+B|2025|Solution Business|1623860000|-124806000|2025-03-31
+B|2025|Property Agent Business|111164000|74081000|2025-03-31
+B|2025|Real Estate Business|89784000|-49655000|2025-03-31
+B|2026|Media Business|4661882000|270482000|2026-03-31
+B|2026|Solution Business|1822055000|-32098000|2026-03-31
+B|2026|Property Agent Business|99965000|68490000|2026-03-31
+B|2026|Real Estate Business|143888000|64986000|2026-03-31

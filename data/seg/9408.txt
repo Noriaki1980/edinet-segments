@@ -1,0 +1,28 @@
+#|9408|株式会社ＢＳＮメディアホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Broadcasting business|6678198000|226122000|2018-03-31
+B|2018|Information processing service business|12982363000|516305000|2018-03-31
+B|2018|Building service and other business|968457000|57162000|2018-03-31
+B|2019|Broadcasting business|6632200000|425743000|2019-03-31
+B|2019|Information processing service business|13290585000|570209000|2019-03-31
+B|2019|Building service and other business|950009000|20658000|2019-03-31
+B|2020|Broadcasting business|6285506000|493038000|2020-03-31
+B|2020|Information processing service business|15393382000|1029260000|2020-03-31
+B|2020|Building service and other business|886613000|27657000|2020-03-31
+B|2021|Broadcasting business|5596402000|232822000|2021-03-31
+B|2021|Information processing service business|14664162000|836623000|2021-03-31
+B|2021|Building service and other business|1048111000|80602000|2021-03-31
+B|2022|Broadcasting business|5684473000|280103000|2022-03-31
+B|2022|System related business|14271346000|994087000|2022-03-31
+B|2022|Building service and other business|1095239000|67324000|2022-03-31
+B|2023|Broadcasting business|5670929000|242980000|2023-03-31
+B|2023|System related business|16186980000|1360759000|2023-03-31
+B|2023|Building service and other business|1262333000|75504000|2023-03-31
+B|2024|Broadcasting business|5590973000|260378000|2024-03-31
+B|2024|System related business|16052932000|1031913000|2024-03-31
+B|2024|Building service and other business|1397958000|60579000|2024-03-31
+B|2025|Broadcasting business|5785301000|313645000|2025-03-31
+B|2025|System related business|17115907000|1302430000|2025-03-31
+B|2025|Building service and other business|1474166000|92107000|2025-03-31
+B|2026|Broadcasting business|5773573000|368766000|2026-03-31
+B|2026|System related business|18286685000|1285754000|2026-03-31
+B|2026|Building service and other business|1696321000|111195000|2026-03-31

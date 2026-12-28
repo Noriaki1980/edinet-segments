@@ -1,0 +1,35 @@
+#|9537|北陸瓦斯株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|City gas|41413891000|2413769000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4281439000|490588000|2018-03-31
+B|2019|City gas|47200080000|1039423000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4075302000|489640000|2019-03-31
+B|2020|City gas|47468786000|1095581000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4085468000|478685000|2020-03-31
+B|2021|City gas|44103331000|1753932000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4230275000|520658000|2021-03-31
+B|2022|City gas|48703116000|737177000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3653580000|388343000|2022-03-31
+B|2023|City gas|65593214000|-49456000|2023-03-31
+B|2023|LPG segments|1097232000|58664000|2023-03-31
+B|2023|Pluming segments|1768883000|62537000|2023-03-31
+B|2023|engineering segments|258295000|49061000|2023-03-31
+B|2023|Living service segments|847479000|135490000|2023-03-31
+B|2023|Solar power segments|69396000|63476000|2023-03-31
+B|2024|City gas|57521749000|-1328018000|2024-03-31
+B|2024|LPG segments|1017695000|52888000|2024-03-31
+B|2024|engineering segments|259915000|64601000|2024-03-31
+B|2024|Pluming segments|1755938000|132828000|2024-03-31
+B|2024|Living service segments|779388000|117171000|2024-03-31
+B|2024|Solar power segments|70940000|63420000|2024-03-31
+B|2025|City gas|57536929000|1000067000|2025-03-31
+B|2025|LPG segments|1035838000|45562000|2025-03-31
+B|2025|engineering segments|294287000|78874000|2025-03-31
+B|2025|Pluming segments|1866582000|82527000|2025-03-31
+B|2025|Solar power segments|62858000|45546000|2025-03-31
+B|2025|Living service segments|969725000|150835000|2025-03-31
+B|2026|City gas|60637766000|3428624000|2026-03-31
+B|2026|LPG segments|991425000|65344000|2026-03-31
+B|2026|engineering segments|279794000|75506000|2026-03-31
+B|2026|Pluming segments|1463813000|80458000|2026-03-31
+B|2026|Solar power segments|69938000|56232000|2026-03-31
+B|2026|Living service segments|993305000|124928000|2026-03-31

@@ -1,0 +1,33 @@
+#|9539|京葉瓦斯株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Gas, Reportable segments[member]|69248000000|8144000000|2017-12-31
+B|2017|Real Estate, Reportable segments[member]|990000000|783000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13659000000|861000000|2017-12-31
+B|2018|Gas, Reportable segments[member]|71147000000|7382000000|2018-12-31
+B|2018|Real Estate, Reportable segments[member]|996000000|784000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15588000000|771000000|2018-12-31
+B|2019|Gas, Reportable segments[member]|75403000000|8961000000|2019-12-31
+B|2019|Real Estate, Reportable segments[member]|1012000000|760000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18626000000|1236000000|2019-12-31
+B|2020|Gas, Reportable segments[member]|69349000000|9990000000|2020-12-31
+B|2020|Power retail, Reportable segment [member]|8757000000|558000000|2020-12-31
+B|2020|Real Estate, Reportable segments[member]|1010000000|689000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9564000000|772000000|2020-12-31
+B|2021|Gas|68843000000|6187000000|2021-12-31
+B|2021|Power retail|10554000000|-1473000000|2021-12-31
+B|2021|Real Estate|1019000000|668000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9293000000|924000000|2021-12-31
+B|2022|Gas|93570000000|4379000000|2022-12-31
+B|2022|Power retail|15020000000|-1069000000|2022-12-31
+B|2022|Real Estate, Reportable segments[member]|1118000000|718000000|2022-12-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9047000000|789000000|2022-12-31
+B|2023|Gas|93224000000|8946000000|2023-12-31
+B|2023|Power retail|16217000000|-4628000000|2023-12-31
+B|2023|Real Estate, Reportable segments[member]|1163000000|712000000|2023-12-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12247000000|967000000|2023-12-31
+B|2024|Gas|86208000000|5552000000|2024-12-31
+B|2024|Power retail, Reportable segment [member]|15350000000|-2496000000|2024-12-31
+B|2024|Real Estate|1431000000|890000000|2024-12-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12618000000|1071000000|2024-12-31
+B|2025|Energy, Reportable segment [member]|109085000000|5842000000|2025-12-31
+B|2025|Life Service|6673000000|700000000|2025-12-31
+B|2025|Real estate|1906000000|893000000|2025-12-31

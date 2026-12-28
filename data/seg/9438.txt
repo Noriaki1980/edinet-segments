@@ -1,0 +1,26 @@
+#|9438|株式会社エムティーアイ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 7 FYs
+B|2020|Content business, Reportable segment [member]|20185734000|7306630000|2020-09-30
+B|2020|Healthcare business, Reportable segment [member]|3505858000|-1530213000|2020-09-30
+B|2020|Other business, Reportable segment [member]|2390459000|-617091000|2020-09-30
+B|2021|Content business, Reportable segment [member]|18674499000|5940118000|2021-09-30
+B|2021|Healthcare business, Reportable segment [member]|3620894000|-1267409000|2021-09-30
+B|2021|Other business, Reportable segment [member]|3447612000|-105641000|2021-09-30
+B|2022|Content business, Reportable segment [member]|18284602000|6200238000|2022-09-30
+B|2022|Healthcare business, Reportable segment [member]|4014379000|-1108664000|2022-09-30
+B|2022|Other business, Reportable segment [member]|4180327000|-1667327000|2022-09-30
+B|2023|Content business, Reportable segment [member]|17944918000|5224120000|2023-09-30
+B|2023|Healthcare business|4606546000|-224692000|2023-09-30
+B|2023|School DX business, Reportable segment [member]|852114000|-668212000|2023-09-30
+B|2023|Other business|3395411000|-1398874000|2023-09-30
+B|2024|Content business|16781874000|4320404000|2024-09-30
+B|2024|Healthcare business|5473423000|352202000|2024-09-30
+B|2024|School DX business|1213476000|-90754000|2024-09-30
+B|2024|Other business|4200387000|327816000|2024-09-30
+B|2025|Content business, Reportable segment [member]|17077382000|4270581000|2025-09-30
+B|2025|Healthcare business|6666055000|-80148000|2025-09-30
+B|2025|School DX business, Reportable segment [member]|1890352000|550380000|2025-09-30
+B|2025|Other business|4277150000|949073000|2025-09-30
+B|2026|Content business|16197965000|4655504000|2026-09-30
+B|2026|Healthcare business|7777355000|-1043488000|2026-09-30
+B|2026|School DX business, Reportable segment [member]|2432124000|759513000|2026-09-30
+B|2026|Other business|4697765000|977716000|2026-09-30

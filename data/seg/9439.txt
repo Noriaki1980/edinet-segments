@@ -1,0 +1,43 @@
+#|9439|株式会社エム・エイチ・グループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Direct salon, Reportable segments[member]|1187236000|19447000|2018-06-30
+B|2018|franchise, Reportable segments[member]|445487000|178970000|2018-06-30
+B|2018|Hair make, Reportable segments[member]|365990000|26827000|2018-06-30
+B|2018|Beauty business support business, Reportable segments[member]|72336000|26529000|2018-06-30
+B|2019|Direct salon, Reportable segments[member]|1195790000|48649000|2019-06-30
+B|2019|franchise, Reportable segments[member]|318382000|167147000|2019-06-30
+B|2019|Hair make, Reportable segments[member]|369274000|26287000|2019-06-30
+B|2019|Beauty business support business, Reportable segments[member]|82450000|37610000|2019-06-30
+B|2020|Direct salon, Reportable segments[member]|1016367000|-35253000|2020-06-30
+B|2020|franchise, Reportable segments[member]|253211000|131572000|2020-06-30
+B|2020|Hair make, Reportable segments[member]|359666000|23444000|2020-06-30
+B|2020|Beauty business support business, Reportable segments[member]|89233000|44864000|2020-06-30
+B|2021|Direct salon, Reportable segments[member]|914565000|-62793000|2021-06-30
+B|2021|franchise, Reportable segments[member]|249421000|140419000|2021-06-30
+B|2021|Beauty business support business, Reportable segments[member]|105213000|63509000|2021-06-30
+B|2021|Hair make, Reportable segments[member]|367383000|15953000|2021-06-30
+B|2021|Career Design, Reportable segment [member]|177994000|-9624000|2021-06-30
+B|2022|Direct salon|867227000|20096000|2022-06-30
+B|2022|Hair make, Reportable segments[member]|384410000|20662000|2022-06-30
+B|2022|Beauty business support business|116404000|71752000|2022-06-30
+B|2022|Franchise|254581000|122548000|2022-06-30
+B|2022|Career Design|226112000|9214000|2022-06-30
+B|2023|Franchise|196331000|113197000|2023-06-30
+B|2023|Direct salon|940061000|66575000|2023-06-30
+B|2023|Hair make, Reportable segments[member]|370978000|3360000|2023-06-30
+B|2023|Beauty business support business|120086000|70618000|2023-06-30
+B|2023|Career Design|274856000|17802000|2023-06-30
+B|2024|Direct salon|932224000|70496000|2024-06-30
+B|2024|Hair make|359990000|1380000|2024-06-30
+B|2024|franchise, Reportable segments[member]|171365000|82540000|2024-06-30
+B|2024|Beauty business support business|119185000|66744000|2024-06-30
+B|2024|Career Design, Reportable segment [member]|294908000|16765000|2024-06-30
+B|2025|Direct salon|915625000|57301000|2025-06-30
+B|2025|Career Design|277758000|13217000|2025-06-30
+B|2025|Franchise|161403000|70727000|2025-06-30
+B|2025|Hair make|372553000|12548000|2025-06-30
+B|2025|Beauty business support business|116720000|78306000|2025-06-30
+B|2026|Direct salon|946229000|32925000|2026-06-30
+B|2026|Franchise|153691000|62407000|2026-06-30
+B|2026|Hair make|379297000|14953000|2026-06-30
+B|2026|Beauty business support business|117520000|76608000|2026-06-30
+B|2026|Career Design|253763000|14224000|2026-06-30
