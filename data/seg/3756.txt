@@ -1,0 +1,7 @@
+#|3756|株式会社豆蔵ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Information Service Business|20514787000|3047541000|2017-03-31
+B|2017|Industrial Machinery Business|1577229000|215109000|2017-03-31
+B|2018|Information Service Business|21354078000|3272978000|2018-03-31
+B|2018|Industrial Machinery Business|1674899000|185468000|2018-03-31
+B|2019|Information Service Business|22245889000|3392454000|2019-03-31
+B|2019|Industrial Machinery Business|2195384000|271866000|2019-03-31

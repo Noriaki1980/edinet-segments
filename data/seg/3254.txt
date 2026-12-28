@@ -1,0 +1,19 @@
+#|3254|株式会社プレサンスコーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-09-30 · 9 FYs
+B|2018|Real estate sales enterprise|129451818000|19875034000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4607674000|1524200000|2018-03-31
+B|2019|Real estate sales enterprise|155044816000|26589791000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5535252000|1752088000|2019-03-31
+B|2020|Real estate sales enterprise|216684000000|32792000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7327000000|1455000000|2020-03-31
+B|2020|Real estate sales enterprise|235614000000|28730000000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8199000000|2321000000|2020-09-30
+B|2021|Real estate sales enterprise|235614000000|28730000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8199000000|2321000000|2021-03-31
+B|2021|Real estate sales enterprise|96081000000|14001000000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3671000000|819000000|2021-09-30
+B|2022|Real estate sales enterprise|138100000000|19846000000|2022-09-30
+B|2022|Other|7104000000|1816000000|2022-09-30
+B|2023|Real estate sales enterprise|153359000000|24764000000|2023-09-30
+B|2023|Other|7951000000|1958000000|2023-09-30
+B|2024|Real estate sales enterprise|167541000000|26765000000|2024-09-30
+B|2024|Other|13203000000|2529000000|2024-09-30

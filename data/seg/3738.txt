@@ -1,0 +1,27 @@
+#|3738|株式会社ティーガイア|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-03-31 · 8 FYs
+B|2017|mobile telecommunication business|465014000000|11080000000|2017-03-31
+B|2017|solutions marketing|22222000000|1850000000|2017-03-31
+B|2017|settlement services other business|64355000000|1340000000|2017-03-31
+B|2018|mobile telecommunication business|477518000000|11457000000|2018-03-31
+B|2018|solutions marketing|24580000000|1903000000|2018-03-31
+B|2018|settlement services other business|50671000000|1097000000|2018-03-31
+B|2019|mobile telecommunication business|452635000000|8000000|2019-03-31
+B|2019|solutions marketing|26523000000|12000000|2019-03-31
+B|2019|settlement services other business|47770000000|0|2019-03-31
+B|2020|mobile telecommunication business|390952000000|9000000|2020-03-31
+B|2020|solutions marketing|30156000000|29000000|2020-03-31
+B|2020|settlement services other business|53041000000|0|2020-03-31
+B|2021|mobile telecommunication business|355468000000|72000000|2021-03-31
+B|2021|solutions marketing|32345000000|350000000|2021-03-31
+B|2021|settlement services other business|63050000000|13000000|2021-03-31
+B|2022|mobile telecommunication business|407141000000|432000000|2022-03-31
+B|2022|solutions marketing|35294000000|318000000|2022-03-31
+B|2022|settlement services other business|34028000000|111000000|2022-03-31
+B|2023|mobile telecommunication business|381515000000|268000000|2023-03-31
+B|2023|solutions marketing|37651000000|305000000|2023-03-31
+B|2023|Smart Life Quo Card Business|34174000000|0|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|262000000|0|2023-03-31
+B|2024|mobile telecommunication business|377892000000|4300000000|2024-03-31
+B|2024|solutions marketing|41403000000|-95000000|2024-03-31
+B|2024|Smart Life Quo Card Business|29639000000|2716000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18000000|91000000|2024-03-31

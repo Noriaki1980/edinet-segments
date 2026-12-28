@@ -1,0 +1,14 @@
+#|4384|ラクスル株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-07-31 · 4 FYs
+B|2022|Raksul|27325000000|3001000000|2022-07-31
+B|2022|Novasell|2824000000|-131000000|2022-07-31
+B|2022|Hacobell|3478000000|-181000000|2022-07-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|351000000|283000000|2022-07-31
+B|2023|Raksul|37751000000|3701000000|2023-07-31
+B|2023|Novasell|2652000000|-15000000|2023-07-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|614000000|176000000|2023-07-31
+B|2024|Raksul|47097000000|5139000000|2024-07-31
+B|2024|Novasell|2476000000|-61000000|2024-07-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1547000000|-193000000|2024-07-31
+B|2025|Supply platform|57641000000|7390000000|2025-07-31
+B|2025|Marketing platform|3833000000|-260000000|2025-07-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|475000000|-96000000|2025-07-31

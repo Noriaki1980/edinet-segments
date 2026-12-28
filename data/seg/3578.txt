@@ -1,0 +1,17 @@
+#|3578|倉庫精練株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Fabric, Reportable segments[member]|2950461000|-325728000|2017-03-31
+B|2017|Machine manufacturing and sales business, Reportable segment [member]|119831000|19589000|2017-03-31
+B|2017|Interior decoration business, Reportable segments [member]|244275000|4213000|2017-03-31
+B|2018|Fabric, Reportable segments[member]|3244375000|-256793000|2018-03-31
+B|2018|Machine manufacturing and sales business, Reportable segment [member]|213541000|40284000|2018-03-31
+B|2018|Interior decoration business, Reportable segments [member]|253280000|6651000|2018-03-31
+B|2019|Fabric, Reportable segments[member]|2853542000|-372930000|2019-03-31
+B|2019|Machine manufacturing and sales business, Reportable segment [member]|253127000|39276000|2019-03-31
+B|2019|Interior decoration business, Reportable segments [member]|269317000|15198000|2019-03-31
+B|2020|Fabric, Reportable segments[member]|2439860000|-291029000|2020-03-31
+B|2020|Machine manufacturing and sales business, Reportable segment [member]|199053000|28840000|2020-03-31
+B|2020|Interior decoration business, Reportable segments [member]|139356000|10735000|2020-03-31
+B|2021|Fabric, Reportable segments[member]|1854458000|-351322000|2021-03-31
+B|2021|Machine manufacturing and sales business, Reportable segment [member]|113945000|13691000|2021-03-31
+B|2022|Fabric|2238521000|-400352000|2022-03-31
+B|2022|Machine manufacturing and sales business|38970000|2535000|2022-03-31

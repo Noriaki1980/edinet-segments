@@ -1,0 +1,21 @@
+#|4115|本州化学工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-03-31 · 5 FYs
+B|2017|CHEMICALS, Reportable segments [member]|7261000000|578000000|2017-03-31
+B|2017|HIGH PERFORMANCE MATERIALS, Reportable segments [member]|3969000000|350000000|2017-03-31
+B|2017|INDUSTRIAL MATERIAL, Reportable segments [member]|5801000000|1902000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|340000000|-98000000|2017-03-31
+B|2018|CHEMICALS, Reportable segments [member]|8162000000|928000000|2018-03-31
+B|2018|HIGH PERFORMANCE MATERIALS, Reportable segments [member]|4554000000|658000000|2018-03-31
+B|2018|INDUSTRIAL MATERIAL, Reportable segments [member]|6924000000|2234000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|445000000|28000000|2018-03-31
+B|2019|CHEMICALS, Reportable segments [member]|9419000000|961000000|2019-03-31
+B|2019|HIGH PERFORMANCE MATERIALS, Reportable segments [member]|5108000000|785000000|2019-03-31
+B|2019|INDUSTRIAL MATERIAL, Reportable segments [member]|5797000000|1953000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|472000000|41000000|2019-03-31
+B|2020|CHEMICALS, Reportable segments [member]|9714000000|965000000|2020-03-31
+B|2020|HIGH PERFORMANCE MATERIALS, Reportable segments [member]|5812000000|938000000|2020-03-31
+B|2020|INDUSTRIAL MATERIAL, Reportable segments [member]|5329000000|1845000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|427000000|36000000|2020-03-31
+B|2021|CHEMICALS, Reportable segments [member]|9062000000|1489000000|2021-03-31
+B|2021|HIGH PERFORMANCE MATERIALS, Reportable segments [member]|5364000000|1094000000|2021-03-31
+B|2021|INDUSTRIAL MATERIAL, Reportable segments [member]|5696000000|1576000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|354000000|8000000|2021-03-31

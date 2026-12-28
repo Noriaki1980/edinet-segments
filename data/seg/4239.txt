@@ -1,0 +1,7 @@
+#|4239|株式会社ポラテクノ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Optical films, Reportable segments [member]|11163240000|1242466000|2017-03-31
+B|2017|Precision components, Reportable segments [member]|9703813000|1594191000|2017-03-31
+B|2018|Optical films, Reportable segments [member]|10839706000|1250611000|2018-03-31
+B|2018|Precision components, Reportable segments [member]|10362161000|1589212000|2018-03-31
+B|2019|Optical films, Reportable segments [member]|9640017000|548633000|2019-03-31
+B|2019|Precision components, Reportable segments [member]|11263051000|1736624000|2019-03-31

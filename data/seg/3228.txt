@@ -1,0 +1,26 @@
+#|3228|株式会社三栄建築設計|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2022-08-31 · 7 FYs
+B|2016|Real estate sales business, Reportable segments[member]|58886264000|6553653000|2016-08-31
+B|2016|Real estate contracting business, Reportable segments[member]|11506331000|1024293000|2016-08-31
+B|2016|Rent income business, Reportable segments[member]|2234057000|1021924000|2016-08-31
+B|2017|Real estate sales business, Reportable segments[member]|87334374000|9595546000|2017-08-31
+B|2017|Real estate contracting business, Reportable segments[member]|11029589000|1118449000|2017-08-31
+B|2017|Rent income business, Reportable segments[member]|2208217000|1001973000|2017-08-31
+B|2018|Real estate sales business, Reportable segments[member]|80970674000|8380825000|2018-08-31
+B|2018|Real estate contracting business, Reportable segments[member]|17307177000|1370812000|2018-08-31
+B|2018|Rent income business, Reportable segments[member]|2364715000|950454000|2018-08-31
+B|2019|Detached real estate, Reportable segment [member]|79227792000|7412292000|2019-08-31
+B|2019|Real estate sales business, Reportable segments[member]|21361436000|3375860000|2019-08-31
+B|2019|Real estate contracting business, Reportable segments[member]|17726602000|1326651000|2019-08-31
+B|2019|Rent income business, Reportable segments[member]|2702085000|1054178000|2019-08-31
+B|2020|Detached real estate, Reportable segment [member]|85298305000|7817554000|2020-08-31
+B|2020|Real estate sales business, Reportable segments[member]|10657616000|1041012000|2020-08-31
+B|2020|Real estate contracting business, Reportable segments[member]|16367952000|926626000|2020-08-31
+B|2020|Rent income business, Reportable segments[member]|2614505000|759005000|2020-08-31
+B|2021|Detached real estate, Reportable segment [member]|100762716000|12530471000|2021-08-31
+B|2021|Real estate sales business, Reportable segments[member]|10042738000|164339000|2021-08-31
+B|2021|Real estate contracting business, Reportable segments[member]|20650120000|1212264000|2021-08-31
+B|2021|Rent income business, Reportable segments[member]|2581379000|581485000|2021-08-31
+B|2022|Detached real estate|95072733000|12072090000|2022-08-31
+B|2022|Real estate sales business|14785174000|2582834000|2022-08-31
+B|2022|Real estate contracting business|26716286000|663284000|2022-08-31
+B|2022|Rent income business|2432514000|518526000|2022-08-31

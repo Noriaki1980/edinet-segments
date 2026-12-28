@@ -1,0 +1,18 @@
+#|3995|株式会社ＳＫＩＹＡＫＩ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2022-01-31 · 6 FYs
+B|2017|Platform|1709712000|139505000|2017-01-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12016000|990000|2017-01-31
+B|2018|Platform|2472047000|249137000|2018-01-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15492000|-8304000|2018-01-31
+B|2019|Platform|3097168000|204669000|2019-01-31
+B|2019|Live production|895600000|60194000|2019-01-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|91304000|-41205000|2019-01-31
+B|2020|Platform|3688464000|178232000|2020-01-31
+B|2020|Live production|1067244000|-56445000|2020-01-31
+B|2020|Online to Offline|86223000|-28846000|2020-01-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|57096000|-5942000|2020-01-31
+B|2021|Platform|4632723000|315596000|2021-01-31
+B|2021|Online to Offline|252850000|-167639000|2021-01-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37179000|-46146000|2021-01-31
+B|2022|Platform|4800208000|132661000|2022-01-31
+B|2022|Online to Offline|73386000|-12686000|2022-01-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34371000|-24124000|2022-01-31

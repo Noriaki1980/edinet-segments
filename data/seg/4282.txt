@@ -1,0 +1,25 @@
+#|4282|ＥＰＳホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2020-09-30 · 4 FYs
+B|2017|CRO, Reportable segment [member]|27053000000|6653000000|2017-09-30
+B|2017|SMO, Reportable segment [member]|13898000000|1698000000|2017-09-30
+B|2017|CSO, Reportable segment [member]|8251000000|486000000|2017-09-30
+B|2017|Global Research Business, Reportable segments [member]|4800000000|-536000000|2017-09-30
+B|2017|China Business, Reportable segments[member]|6183000000|251000000|2017-09-30
+B|2017|Other|294000000|67000000|2017-09-30
+B|2018|CRO, Reportable segment [member]|27738000000|6651000000|2018-09-30
+B|2018|SMO, Reportable segment [member]|14237000000|1269000000|2018-09-30
+B|2018|CSO, Reportable segment [member]|7718000000|384000000|2018-09-30
+B|2018|Global Research Business, Reportable segments [member]|4930000000|13000000|2018-09-30
+B|2018|China Business, Reportable segments[member]|10923000000|121000000|2018-09-30
+B|2018|Other|220000000|61000000|2018-09-30
+B|2019|CRO, Reportable segment [member]|29789000000|5459000000|2019-09-30
+B|2019|SMO, Reportable segment [member]|14292000000|1679000000|2019-09-30
+B|2019|CSO, Reportable segment [member]|9264000000|489000000|2019-09-30
+B|2019|Global Research Business, Reportable segments [member]|3928000000|-3000000|2019-09-30
+B|2019|China Business, Reportable segments[member]|11504000000|381000000|2019-09-30
+B|2019|Other|229000000|46000000|2019-09-30
+B|2020|CRO, Reportable segment [member]|29128000000|4360000000|2020-09-30
+B|2020|SMO, Reportable segment [member]|13192000000|1541000000|2020-09-30
+B|2020|CSO, Reportable segment [member]|11359000000|849000000|2020-09-30
+B|2020|Global Research Business, Reportable segments [member]|3342000000|41000000|2020-09-30
+B|2020|China Business, Reportable segments[member]|8594000000|-210000000|2020-09-30
+B|2020|Other|1071000000|30000000|2020-09-30

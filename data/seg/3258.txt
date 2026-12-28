@@ -1,0 +1,7 @@
+#|3258|ユニゾホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Real estate, Reportable segments[member]|30178816000|11754959000|2017-03-31
+B|2017|Hotel, Reportable segments[member]|9407731000|2380042000|2017-03-31
+B|2018|Real estate, Reportable segments[member]|42261383000|16565630000|2018-03-31
+B|2018|Hotel, Reportable segments[member]|10200674000|1828377000|2018-03-31
+B|2019|Real estate, Reportable segments[member]|43122000000|16405000000|2019-03-31
+B|2019|Hotel, Reportable segments[member]|12931000000|1981000000|2019-03-31

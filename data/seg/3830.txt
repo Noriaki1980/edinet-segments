@@ -1,0 +1,26 @@
+#|3830|株式会社ギガプライズ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-04-30 · 9 FYs
+B|2017|Home IT business|3733146000|1032304000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20566000|6206000|2017-03-31
+B|2018|Home IT business|5865737000|1724265000|2018-03-31
+B|2018|Real estate business|469738000|-328249000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19236000|3849000|2018-03-31
+B|2019|Home IT business|10263396000|2889346000|2019-03-31
+B|2019|Real estate business|634370000|-461217000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23749000|9880000|2019-03-31
+B|2020|Home IT business|12722764000|2913481000|2020-03-31
+B|2020|Real estate business|916720000|-467889000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9935000|1661000|2020-03-31
+B|2021|Home IT business|15178110000|3598963000|2021-03-31
+B|2021|Real estate business|690990000|-132738000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9619000|1734000|2021-03-31
+B|2022|Home IT business|15620666000|3532019000|2022-03-31
+B|2022|Real estate business|159906000|17687000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9416000|1212000|2022-03-31
+B|2023|Home IT business|17680164000|4266115000|2023-03-31
+B|2023|Real estate business|180959000|12073000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7459000|942000|2023-03-31
+B|2023|Home IT business|17680164000|4266115000|2023-04-30
+B|2023|Real estate business|180959000|12073000|2023-04-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7459000|942000|2023-04-30
+B|2024|Real estate business|410966000|-31080000|2024-04-30
+B|2024|Home IT business|21257670000|5380326000|2024-04-30

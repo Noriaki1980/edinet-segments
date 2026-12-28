@@ -1,0 +1,9 @@
+#|3689|株式会社イグニス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2020-09-30 · 2 FYs
+B|2019|Matching business|2961289000|736511000|2019-09-30
+B|2019|Entertech business|104288000|-1246708000|2019-09-30
+B|2019|Game business|2383955000|242338000|2019-09-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|121495000|-476834000|2019-09-30
+B|2020|Entertech business|341734000|-1710104000|2020-09-30
+B|2020|Game business|889311000|306520000|2020-09-30
+B|2020|Matching business|4375699000|1335020000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|76705000|-163565000|2020-09-30

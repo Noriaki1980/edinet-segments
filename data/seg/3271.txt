@@ -1,0 +1,54 @@
+#|3271|株式会社THEグローバル社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-06-30 · 9 FYs
+B|2017|Condominium development business|19918931000|1761874000|2017-06-30
+B|2017|Housing development business|10540437000|434730000|2017-06-30
+B|2017|Property agent business|486073000|167455000|2017-06-30
+B|2017|Property management service business|407397000|63132000|2017-06-30
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51849000|3339000|2017-06-30
+B|2018|Condominium development business|7224446000|455143000|2018-06-30
+B|2018|Hotel business|18828089000|4323687000|2018-06-30
+B|2018|Housing development business|11786712000|468973000|2018-06-30
+B|2018|Property agent business|343386000|-63311000|2018-06-30
+B|2018|Property management service business|427359000|60071000|2018-06-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|132731000|56875000|2018-06-30
+B|2019|Hotel business|13797121000|1397080000|2019-06-30
+B|2019|Condominium development business|11791071000|1843359000|2019-06-30
+B|2019|Housing development business|9408972000|83649000|2019-06-30
+B|2019|Property agent business|224862000|-80404000|2019-06-30
+B|2019|Property management service business|435551000|56897000|2019-06-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|206643000|83614000|2019-06-30
+B|2020|Hotel business|6539948000|-1960250000|2020-06-30
+B|2020|Housing development business|8707452000|119512000|2020-06-30
+B|2020|Condominium development business|9425855000|816605000|2020-06-30
+B|2020|Property agent business|363344000|246364000|2020-06-30
+B|2020|Property management service business|436161000|40137000|2020-06-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|229323000|-69393000|2020-06-30
+B|2021|Hotel business|5577085000|-2494895000|2021-06-30
+B|2021|Housing development business|3630221000|-102529000|2021-06-30
+B|2021|Property agent business|475706000|185547000|2021-06-30
+B|2021|Condominium development business|7830183000|1152619000|2021-06-30
+B|2021|Property management service business|452315000|44699000|2021-06-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|390025000|52469000|2021-06-30
+B|2022|Property agent business|299476000|20855000|2022-06-30
+B|2022|Condominium development business|3723595000|385208000|2022-06-30
+B|2022|Income-producing real estate business|20639489000|2395064000|2022-06-30
+B|2022|Property management service business|467098000|47045000|2022-06-30
+B|2022|Hotel business|480413000|-1131434000|2022-06-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|151280000|-12812000|2022-06-30
+B|2023|Hotel business|16848356000|-605239000|2023-06-30
+B|2023|Condominium development business|5786268000|676602000|2023-06-30
+B|2023|Income-producing real estate business|18716749000|2982189000|2023-06-30
+B|2023|Property agent business|502498000|346422000|2023-06-30
+B|2023|Property management service business|473321000|46074000|2023-06-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|65834000|-15651000|2023-06-30
+B|2024|Property management service business|496891000|58765000|2024-06-30
+B|2024|Condominium development business|8968098000|806012000|2024-06-30
+B|2024|Income-producing real estate business|15086090000|1711395000|2024-06-30
+B|2024|Property agent business|295761000|502337000|2024-06-30
+B|2024|Hotel business|2179627000|258324000|2024-06-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10605000|5518000|2024-06-30
+B|2025|Condominium development business|8552621000|792272000|2025-06-30
+B|2025|Property agent business|326123000|251803000|2025-06-30
+B|2025|Property management service business|528262000|29798000|2025-06-30
+B|2025|Income-producing real estate business|51736350000|5773550000|2025-06-30
+B|2025|Hotel business|592361000|-118509000|2025-06-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12079000|7105000|2025-06-30

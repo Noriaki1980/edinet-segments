@@ -1,0 +1,28 @@
+#|9993|株式会社ヤマザワ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Supermarket business|96098000000|659000000|2020-02-28
+B|2020|Drugstore business|13599000000|-130000000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11000000|68000000|2020-02-28
+B|2020|Supermarket business|96098000000|659000000|2020-02-29
+B|2020|Drugstore business|13599000000|-130000000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11000000|68000000|2020-02-29
+B|2021|Supermarket business|99244000000|2094000000|2021-02-28
+B|2021|Drugstore business|13687000000|154000000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5000000|171000000|2021-02-28
+B|2022|Supermarket business|97500000000|970000000|2022-02-28
+B|2022|Drugstore business|13166000000|-5000000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6000000|89000000|2022-02-28
+B|2023|Supermarket business|86553000000|511000000|2023-02-28
+B|2023|Drugstore business|12897000000|117000000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6000000|67000000|2023-02-28
+B|2024|Supermarket business|88975000000|750000000|2024-02-28
+B|2024|Drugstore business|12907000000|37000000|2024-02-28
+B|2024|Food manufacturing business|8000000|-172000000|2024-02-28
+B|2024|Supermarket business|88975000000|750000000|2024-02-29
+B|2024|Drugstore business|12907000000|37000000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8000000|-172000000|2024-02-29
+B|2025|Supermarket business|89731000000|-308000000|2025-02-28
+B|2025|Drugstore business|12821000000|-163000000|2025-02-28
+B|2025|Food manufacturing business|6000000|-358000000|2025-02-28
+B|2026|Supermarket business|92333000000|1437000000|2026-02-28
+B|2026|Drugstore business|13070000000|-100000000|2026-02-28
+B|2026|Food manufacturing business|2000000|-205000000|2026-02-28

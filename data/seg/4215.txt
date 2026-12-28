@@ -1,0 +1,39 @@
+#|4215|タキロンシーアイ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Housing environmental materials business|39184000000|31000000|2017-03-31
+B|2017|Flooring materials business|9821000000|2141000000|2017-03-31
+B|2017|High functional materials business|24330000000|2108000000|2017-03-31
+B|2017|Medical business|1781000000|58000000|2017-03-31
+B|2018|Construction materials business|46772000000|3630000000|2018-03-31
+B|2018|Environmental materials business|60478000000|1839000000|2018-03-31
+B|2018|High functional materials business|19519000000|2767000000|2018-03-31
+B|2018|Specialty Films business|20169000000|2387000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|864000000|93000000|2018-03-31
+B|2019|Construction materials business|48502000000|3458000000|2019-03-31
+B|2019|Environmental materials business|62388000000|1878000000|2019-03-31
+B|2019|High functional materials business|18935000000|1767000000|2019-03-31
+B|2019|Specialty Films business|20824000000|1969000000|2019-03-31
+B|2020|Construction materials business|46310000000|3338000000|2020-03-31
+B|2020|Environmental materials business|55639000000|1381000000|2020-03-31
+B|2020|High functional materials business|17267000000|1313000000|2020-03-31
+B|2020|Specialty Films business|19684000000|1155000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|531000000|66000000|2020-03-31
+B|2021|Construction materials business|42147000000|2069000000|2021-03-31
+B|2021|Environmental materials business|54930000000|2329000000|2021-03-31
+B|2021|High functional materials business|17478000000|1803000000|2021-03-31
+B|2021|Specialty Films business|19464000000|1984000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|448000000|47000000|2021-03-31
+B|2022|Construction materials business|44418000000|2716000000|2022-03-31
+B|2022|Environmental materials business|53874000000|1405000000|2022-03-31
+B|2022|High functional materials business|21625000000|3144000000|2022-03-31
+B|2022|Specialty Films business|21352000000|1440000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|664000000|-53000000|2022-03-31
+B|2023|Construction materials business|44795000000|2484000000|2023-03-31
+B|2023|Environmental materials business|54816000000|304000000|2023-03-31
+B|2023|High functional materials business|22729000000|2603000000|2023-03-31
+B|2023|Specialty Films business|22442000000|126000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|940000000|-109000000|2023-03-31
+B|2024|Construction materials business|44402000000|2983000000|2024-03-31
+B|2024|Environmental materials business|54039000000|1884000000|2024-03-31
+B|2024|High functional materials business|20480000000|1731000000|2024-03-31
+B|2024|Specialty Films business|17820000000|-304000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|839000000|-125000000|2024-03-31

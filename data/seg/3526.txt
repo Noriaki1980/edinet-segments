@@ -1,0 +1,28 @@
+#|3526|芦森工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Automotive Safety Systems Division|36006000000|1172000000|2017-03-31
+B|2017|High Quality Products Division|14317000000|1553000000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7000000|5000000|2017-03-31
+B|2018|Automotive Safety Systems Division|39991000000|1165000000|2018-03-31
+B|2018|High Quality Products Division|16716000000|2005000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7000000|5000000|2018-03-31
+B|2019|Automotive Safety Systems Division|42274000000|639000000|2019-03-31
+B|2019|High Quality Products Division|18697000000|2928000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7000000|5000000|2019-03-31
+B|2020|Automotive Safety Systems Division|39271000000|-1356000000|2020-03-31
+B|2020|High Quality Products Division|18998000000|3262000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24000000|3000000|2020-03-31
+B|2021|Automotive Safety Systems Division|33594000000|-1278000000|2021-03-31
+B|2021|High Quality Products Division|17621000000|2845000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32000000|7000000|2021-03-31
+B|2022|Automotive Safety Systems Division|35718000000|-877000000|2022-03-31
+B|2022|High Quality Products Division|17764000000|2556000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32000000|9000000|2022-03-31
+B|2023|Automotive Safety Systems Division|46666000000|583000000|2023-03-31
+B|2023|High Quality Products Division|18926000000|2207000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31000000|10000000|2023-03-31
+B|2024|Automotive Safety Systems Division|50039000000|2317000000|2024-03-31
+B|2024|High Quality Products Division|18320000000|2184000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|29000000|11000000|2024-03-31
+B|2025|Automotive Safety Systems Division|52855000000|3379000000|2025-03-31
+B|2025|High Quality Products Division|19723000000|1892000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25000000|9000000|2025-03-31

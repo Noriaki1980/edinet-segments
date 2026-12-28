@@ -1,0 +1,37 @@
+#|4319|ＴＡＣ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Individual education, Reportable segments [member]|12479131000|172387000|2017-03-31
+B|2017|Corporate training, Reportable segments [member]|4156113000|1110636000|2017-03-31
+B|2017|Publishing, Reportable segments [member]|3335144000|641579000|2017-03-31
+B|2017|Human resource, Reportable segments [member]|656710000|92238000|2017-03-31
+B|2018|Individual education, Reportable segments [member]|12533956000|162470000|2018-03-31
+B|2018|Corporate training, Reportable segments [member]|4318485000|1135488000|2018-03-31
+B|2018|Publishing, Reportable segments [member]|3416397000|596569000|2018-03-31
+B|2018|Human resource, Reportable segments [member]|698276000|104502000|2018-03-31
+B|2019|Individual education, Reportable segments [member]|11790613000|-545228000|2019-03-31
+B|2019|Corporate training, Reportable segments [member]|4256276000|988826000|2019-03-31
+B|2019|Publishing, Reportable segments [member]|3562269000|686409000|2019-03-31
+B|2019|Human resource, Reportable segments [member]|643980000|105469000|2019-03-31
+B|2020|Individual education, Reportable segments [member]|11761954000|-520019000|2020-03-31
+B|2020|Corporate training, Reportable segments [member]|4423046000|1061889000|2020-03-31
+B|2020|Publishing, Reportable segments [member]|3678392000|730540000|2020-03-31
+B|2020|Human resource, Reportable segments [member]|535514000|93835000|2020-03-31
+B|2021|Individual education, Reportable segments [member]|11271930000|-565251000|2021-03-31
+B|2021|Corporate training, Reportable segments [member]|4113770000|1011779000|2021-03-31
+B|2021|Publishing, Reportable segments [member]|4000549000|1139932000|2021-03-31
+B|2021|Human resource, Reportable segments [member]|429858000|35456000|2021-03-31
+B|2022|Individual education, Reportable segments [member]|10796089000|-897554000|2022-03-31
+B|2022|Corporate training, Reportable segments [member]|4372782000|1043960000|2022-03-31
+B|2022|Publishing, Reportable segments [member]|4514026000|1116712000|2022-03-31
+B|2022|Human resource, Reportable segments [member]|463313000|65732000|2022-03-31
+B|2023|Individual education, Reportable segments [member]|9971889000|-1074686000|2023-03-31
+B|2023|Corporate training, Reportable segments [member]|4423453000|966208000|2023-03-31
+B|2023|Publishing, Reportable segments [member]|4426410000|1216665000|2023-03-31
+B|2023|Human resource, Reportable segments [member]|473694000|70031000|2023-03-31
+B|2024|Individual education, Reportable segments [member]|9763238000|-1029170000|2024-03-31
+B|2024|Corporate training, Reportable segments [member]|4445707000|1011882000|2024-03-31
+B|2024|Publishing, Reportable segments [member]|4246722000|847943000|2024-03-31
+B|2024|Human resource, Reportable segments [member]|476357000|63397000|2024-03-31
+B|2025|Individual education|9902343000|-196145000|2025-03-31
+B|2025|Corporate training|4475546000|1135388000|2025-03-31
+B|2025|Publishing, Reportable segments [member]|4381140000|993184000|2025-03-31
+B|2025|Human resource, Reportable segments [member]|483417000|74327000|2025-03-31

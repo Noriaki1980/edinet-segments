@@ -1,0 +1,13 @@
+#|4200|株式会社ＨＣＳホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2023-03-31 · 4 FYs
+B|2020|Information service business|2981439000|583352000|2020-03-31
+B|2020|Enterprise resources planning business|1390624000|344251000|2020-03-31
+B|2020|Digital marketing business|375638000|30390000|2020-03-31
+B|2021|Information service business|2811419000|555915000|2021-03-31
+B|2021|Enterprise resources planning business|1233561000|322092000|2021-03-31
+B|2021|Digital marketing business|713956000|115650000|2021-03-31
+B|2022|Information service business|2774971000|592721000|2022-03-31
+B|2022|Enterprise resources planning business|1224398000|406999000|2022-03-31
+B|2022|Digital marketing business|779919000|115697000|2022-03-31
+B|2023|Information service business|2815659000|546850000|2023-03-31
+B|2023|Enterprise resources planning business|1294813000|416594000|2023-03-31
+B|2023|Digital marketing business|481998000|32510000|2023-03-31

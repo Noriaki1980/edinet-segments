@@ -1,0 +1,9 @@
+#|4399|株式会社くふうカンパニー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2020-09-30 · 2 FYs
+B|2019|Wedding related, Reportable segment [member]|3375260000|602660000|2019-09-30
+B|2019|Real estate related, Reportable segment [member]|914680000|-80077000|2019-09-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|201231000|-13706000|2019-09-30
+B|2019|Adjustments|1960000|-238665000|2019-09-30
+B|2020|Wedding related, Reportable segment [member]|2856528000|350480000|2020-09-30
+B|2020|Real estate related, Reportable segment [member]|719282000|75285000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|624233000|34302000|2020-09-30
+B|2020|Adjustments|348052000|-224451000|2020-09-30

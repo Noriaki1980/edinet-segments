@@ -1,0 +1,5 @@
+#|3165|株式会社フーマイスターエレクトロニクス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2018-09-30 · 2 FYs
+B|2017|Electronics components related business|55196524000|1053279000|2017-09-30
+B|2017|Photovoltaic power generation related business|555368000|169457000|2017-09-30
+B|2018|Electronics components related business|37052159000|841145000|2018-09-30
+B|2018|Photovoltaic power generation related business|893295000|456487000|2018-09-30

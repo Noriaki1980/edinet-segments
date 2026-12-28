@@ -1,0 +1,19 @@
+#|9991|ジェコス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Temporary construction materials, Reportable segments[member]|93177000000|5477000000|2018-03-31
+B|2018|Construction machines, Reportable segments[member]|11648000000|1424000000|2018-03-31
+B|2019|Construction machines, Reportable segments[member]|12500000000|1388000000|2019-03-31
+B|2019|Temporary construction materials, Reportable segments[member]|95878000000|5675000000|2019-03-31
+B|2020|Construction machines, Reportable segments[member]|13461000000|1333000000|2020-03-31
+B|2020|Temporary construction materials, Reportable segments[member]|100866000000|5842000000|2020-03-31
+B|2021|Construction machines, Reportable segments[member]|12163000000|472000000|2021-03-31
+B|2021|Temporary construction materials, Reportable segments[member]|98043000000|6482000000|2021-03-31
+B|2022|Construction machines|12474000000|346000000|2022-03-31
+B|2022|Heavy temporary construction|101523000000|5098000000|2022-03-31
+B|2023|Construction machines|13012000000|206000000|2023-03-31
+B|2023|Heavy temporary construction|107509000000|4844000000|2023-03-31
+B|2024|Construction machines|13567000000|422000000|2024-03-31
+B|2024|Heavy temporary construction|114628000000|6340000000|2024-03-31
+B|2025|Construction machines|13378000000|325000000|2025-03-31
+B|2025|Heavy temporary construction|98172000000|6630000000|2025-03-31
+B|2026|Construction machines|13564000000|391000000|2026-03-31
+B|2026|Heavy temporary construction, Reportable segment [member]|102116000000|8604000000|2026-03-31

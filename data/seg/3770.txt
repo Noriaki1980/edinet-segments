@@ -1,0 +1,28 @@
+#|3770|株式会社ザッパラス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-04-30 · 9 FYs
+B|2017|Mobile services business|3717386000|759107000|2017-04-30
+B|2017|Foreign business|405954000|12052000|2017-04-30
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|723520000|2195000|2017-04-30
+B|2018|Mobile services business|3259052000|-255386000|2018-04-30
+B|2018|Foreign business|463420000|63913000|2018-04-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|686275000|12982000|2018-04-30
+B|2019|Mobile services business|2886960000|78130000|2019-04-30
+B|2019|Foreign business|479136000|67415000|2019-04-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|804082000|-10039000|2019-04-30
+B|2020|Mobile services business|2671755000|454138000|2020-04-30
+B|2020|Foreign business|433970000|43619000|2020-04-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|683301000|-5206000|2020-04-30
+B|2021|Mobile services business|3781303000|688183000|2021-04-30
+B|2021|Foreign business|460677000|83438000|2021-04-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|550170000|51367000|2021-04-30
+B|2022|Mobile services business|3945351000|533262000|2022-04-30
+B|2022|Foreign business|425236000|11240000|2022-04-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|433724000|-17743000|2022-04-30
+B|2023|Mobile services business|3573620000|197133000|2023-04-30
+B|2023|Foreign business|448483000|-62542000|2023-04-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|353889000|-40012000|2023-04-30
+B|2024|Mobile services business|3854821000|692989000|2024-04-30
+B|2024|Foreign business|402764000|-48163000|2024-04-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|116138000|41010000|2024-04-30
+B|2025|Mobile services business|3884137000|581094000|2025-04-30
+B|2025|Foreign business|317820000|43843000|2025-04-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|115183000|43734000|2025-04-30

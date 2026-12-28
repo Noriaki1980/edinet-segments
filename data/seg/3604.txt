@@ -1,0 +1,15 @@
+#|3604|川本産業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-03-31 · 7 FYs
+B|2018|Medical, Reportable segment [member]|8187592000|-68741000|2018-03-31
+B|2018|Consumer, Reportable segments [member]|15069582000|651796000|2018-03-31
+B|2019|Medical supplies manufacturing, Reportable segment [member]|8206084000|-96371000|2019-03-31
+B|2019|Medical and baby care goods wholesale, Reportable segment [member]|15389152000|586508000|2019-03-31
+B|2020|Medical supplies manufacturing, Reportable segment [member]|9047944000|224415000|2020-03-31
+B|2020|Medical and baby care goods wholesale, Reportable segment [member]|16043915000|529017000|2020-03-31
+B|2021|Medical, Reportable segment [member]|9878576000|847434000|2021-03-31
+B|2021|Consumer, Reportable segments [member]|20993647000|999118000|2021-03-31
+B|2022|Medical|8619155000|385591000|2022-03-31
+B|2022|Consumer|21472461000|967037000|2022-03-31
+B|2023|Medical|8520964000|358556000|2023-03-31
+B|2023|Consumer|21882943000|1024936000|2023-03-31
+B|2024|Consumer|21504762000|860442000|2024-03-31
+B|2024|Medical, Reportable segment [member]|8126852000|292857000|2024-03-31

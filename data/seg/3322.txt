@@ -1,0 +1,25 @@
+#|3322|アルファグループ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Mobile segments|15939962000|154625000|2017-03-31
+B|2017|Office supply segments|6486844000|259766000|2017-03-31
+B|2017|Environmental merchandise segments|1312884000|178096000|2017-03-31
+B|2018|Mobile segments|14250063000|-69088000|2018-03-31
+B|2018|Office supply segments|6343492000|225457000|2018-03-31
+B|2018|Environmental merchandise segments|696184000|87415000|2018-03-31
+B|2019|Mobile segments|14949775000|181444000|2019-03-31
+B|2019|Environmental merchandise segments|698883000|-85623000|2019-03-31
+B|2019|Office supply segments|6141378000|245057000|2019-03-31
+B|2020|Mobile segments|12313143000|228064000|2020-03-31
+B|2020|Environmental merchandise segments|1501061000|-1925000|2020-03-31
+B|2020|Office supply segments|6069580000|229706000|2020-03-31
+B|2021|five G marketing segments|9507754000|284954000|2021-03-31
+B|2021|Environmental susutainer segments|1750296000|-275888000|2021-03-31
+B|2021|b to b innovation segments|5342868000|289613000|2021-03-31
+B|2022|five G marketing segments|10333310000|283795000|2022-03-31
+B|2022|Environmental susutainer segments|2100737000|129266000|2022-03-31
+B|2022|b to b innovation segments|777129000|285041000|2022-03-31
+B|2023|five G marketing segments|10365946000|159478000|2023-03-31
+B|2023|Environmental susutainer segments|2484295000|349757000|2023-03-31
+B|2023|b to b innovation segments|711275000|61218000|2023-03-31
+B|2024|five G marketing segments|10756000000|405477000|2024-03-31
+B|2024|Environmental susutainer segments|2386736000|109573000|2024-03-31
+B|2024|b to b innovation segments|770042000|195282000|2024-03-31

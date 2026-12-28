@@ -1,0 +1,26 @@
+#|4336|株式会社クリエアナブキ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Temporary staffing service|3956854000|355637000|2017-03-31
+B|2017|Outsourcing service|2309275000|36359000|2017-03-31
+B|2017|Mid-career recruitment support service|151101000|112742000|2017-03-31
+B|2017|Recruitment support service|317923000|39333000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|55732000|-2695000|2017-03-31
+B|2018|Temporary staffing service|3756264000|338061000|2018-03-31
+B|2018|Outsourcing service|2349137000|93664000|2018-03-31
+B|2018|Mid-career recruitment support service|168145000|54419000|2018-03-31
+B|2018|Recruitment support service|322022000|26582000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43160000|-7791000|2018-03-31
+B|2019|Temporary staffing service|3617993000|372888000|2019-03-31
+B|2019|Outsourcing service|2270951000|43880000|2019-03-31
+B|2019|Mid-career recruitment support service|213389000|102783000|2019-03-31
+B|2019|Recruitment support service|331675000|23506000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40969000|-165000|2019-03-31
+B|2020|Temporary staffing service|3490123000|384994000|2020-03-31
+B|2020|Outsourcing service|2397333000|85997000|2020-03-31
+B|2020|Mid-career recruitment support service|170635000|67483000|2020-03-31
+B|2020|Recruitment support service|311018000|20355000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|41746000|7731000|2020-03-31
+B|2021|Temporary staffing service|3429993000|307058000|2021-03-31
+B|2021|Outsourcing service|2340864000|57143000|2021-03-31
+B|2021|Mid-career recruitment support service|160024000|134510000|2021-03-31
+B|2021|Recruitment support service|321179000|44151000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27054000|8633000|2021-03-31

@@ -1,0 +1,9 @@
+#|3194|株式会社キリン堂ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2020-02-29 · 4 FYs
+B|2017|Retail, Reportable segments [member]|114419000000|2317000000|2017-02-28
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2030000000|-150000000|2017-02-28
+B|2018|Retail, Reportable segments [member]|124564000000|2346000000|2018-02-28
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2102000000|104000000|2018-02-28
+B|2019|Retail, Reportable segments [member]|127578000000|2428000000|2019-02-28
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2014000000|149000000|2019-02-28
+B|2020|Retail, Reportable segments [member]|131901000000|3362000000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1378000000|60000000|2020-02-29

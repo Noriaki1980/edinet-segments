@@ -1,0 +1,32 @@
+#|3528|株式会社ミライノベート|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Business of condominium development and sales|4103413000|313204000|2017-03-31
+B|2017|Sales of land and buildings|2264739000|218025000|2017-03-31
+B|2017|Custom home business|1565891000|29043000|2017-03-31
+B|2017|Asset management business|173455000|-39469000|2017-03-31
+B|2017|Business of construction|5722541000|287330000|2017-03-31
+B|2017|Renewable Energy business|250401000|73557000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|62629000|28308000|2017-03-31
+B|2018|Business of condominium development and sales|4926757000|602956000|2018-03-31
+B|2018|Custom home business|1482837000|12072000|2018-03-31
+B|2018|Asset management business|357538000|66670000|2018-03-31
+B|2018|Business of construction|4596640000|261101000|2018-03-31
+B|2018|Renewable Energy business|533713000|155638000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30100000|20853000|2018-03-31
+B|2019|Custom home business|2098035000|69588000|2019-03-31
+B|2019|Renewable Energy business|569504000|65078000|2019-03-31
+B|2019|Business of condominium development and sales|3829005000|321163000|2019-03-31
+B|2019|Asset management business|-5905159000|-6156118000|2019-03-31
+B|2019|Business of construction|5697773000|327899000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36405000|16944000|2019-03-31
+B|2020|Custom home business|2044884000|71410000|2020-03-31
+B|2020|Renewable Energy business|1099475000|291221000|2020-03-31
+B|2020|Business of condominium development and sales|2602299000|20328000|2020-03-31
+B|2020|Sales of land and buildings|1967276000|368859000|2020-03-31
+B|2020|Asset management business|-1002273000|-1173384000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19751000|8753000|2020-03-31
+B|2021|Real estate business|8758542000|-313491000|2021-03-31
+B|2021|Renewable Energy business|1367032000|466991000|2021-03-31
+B|2021|Investment business|384723000|197623000|2021-03-31
+B|2022|Real estate business|7333814000|1056579000|2022-03-31
+B|2022|Renewable Energy business|757251000|311037000|2022-03-31
+B|2022|Investment business|-847153000|-847735000|2022-03-31

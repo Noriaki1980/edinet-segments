@@ -1,0 +1,9 @@
+#|4033|日東エフシー株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2018-09-30 · 2 FYs
+B|2017|Fertilizer business, Reportable segments[member]|10428666000|935673000|2017-09-30
+B|2017|Trading business, Reportable segments[member]|3921851000|344145000|2017-09-30
+B|2017|Real estate leasing business, Reportable segments[member]|1448527000|834140000|2017-09-30
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|587700000|139366000|2017-09-30
+B|2018|Fertilizer business, Reportable segments[member]|10671394000|1019000000|2018-09-30
+B|2018|Trading business, Reportable segments[member]|3949945000|279613000|2018-09-30
+B|2018|Real estate leasing business, Reportable segments[member]|1221859000|530175000|2018-09-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|590058000|151427000|2018-09-30

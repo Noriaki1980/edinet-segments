@@ -1,0 +1,37 @@
+#|3264|株式会社アスコット|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-09-30 · 9 FYs
+B|2016|Real estate debelopment business|4269182000|566803000|2016-09-30
+B|2016|Real estate solution business|1580316000|143043000|2016-09-30
+B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12728000|-3334000|2016-09-30
+B|2017|Real estate debelopment business|2692227000|201145000|2017-09-30
+B|2017|Real estate solution business|4790844000|592298000|2017-09-30
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36943000|-6765000|2017-09-30
+B|2018|Real estate debelopment business|6901530000|804502000|2018-09-30
+B|2018|Real estate solution business|3525742000|360961000|2018-09-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24923000|-42847000|2018-09-30
+B|2019|Real estate debelopment business|11108000000|1407000000|2019-09-30
+B|2019|Real estate solution business|9826000000|72000000|2019-09-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|84000000|-5000000|2019-09-30
+B|2020|Real estate debelopment business|14146000000|1720000000|2020-09-30
+B|2020|Real estate solution business|1314000000|258000000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|97000000|-29000000|2020-09-30
+B|2021|Real estate debelopment business|20161000000|2018000000|2021-09-30
+B|2021|Real estate solution business|4171000000|959000000|2021-09-30
+B|2021|Hotel business|43000000|-1150000000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|555000000|-191000000|2021-09-30
+B|2022|Real estate debelopment business|36861000000|4750000000|2022-09-30
+B|2022|Real estate solution business|7747000000|914000000|2022-09-30
+B|2022|Hotel business|480000000|-1131000000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|830000000|-587000000|2022-09-30
+B|2023|Real estate debelopment business|9642000000|2058000000|2023-09-30
+B|2023|Strategic Development Business|1476000000|161000000|2023-09-30
+B|2023|Investment Businesses|2311000000|381000000|2023-09-30
+B|2023|Fund Business|248000000|-443000000|2023-09-30
+B|2023|International Business|995000000|13000000|2023-09-30
+B|2023|Kyushu Development Business|4475000000|750000000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|123000000|-368000000|2023-09-30
+B|2024|Real estate debelopment business|19042000000|4036000000|2024-09-30
+B|2024|Strategic International Business|5346000000|559000000|2024-09-30
+B|2024|Investment Businesses|677000000|458000000|2024-09-30
+B|2024|Fund Business|6616000000|1559000000|2024-09-30
+B|2024|Kyushu Development Business|4895000000|834000000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|208000000|-753000000|2024-09-30

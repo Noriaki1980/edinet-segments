@@ -1,0 +1,11 @@
+#|3098|株式会社ココカラファイン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Drugstore and Pharmacy, Reportable segments[member]|374793000000|10235000000|2017-03-31
+B|2017|Nursing Care, Reportable segments[member]|2410000000|-79000000|2017-03-31
+B|2018|Drugstore and Pharmacy, Reportable segments[member]|388479000000|13736000000|2018-03-31
+B|2018|Nursing Care, Reportable segments[member]|2484000000|-36000000|2018-03-31
+B|2019|Drugstore and Pharmacy, Reportable segments[member]|397393000000|12852000000|2019-03-31
+B|2019|Nursing Care, Reportable segments[member]|3166000000|49000000|2019-03-31
+B|2020|Drugstore and Pharmacy, Reportable segments[member]|400621000000|13259000000|2020-03-31
+B|2020|Nursing Care, Reportable segments[member]|3253000000|59000000|2020-03-31
+B|2021|Drugstore and Pharmacy, Reportable segments[member]|362983000000|10274000000|2021-03-31
+B|2021|Nursing Care, Reportable segments[member]|3457000000|55000000|2021-03-31
