@@ -1,7 +1,4 @@
-#|3710|ジョルダン株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-09-30 · 9 FYs
-B|2017|Transfer guide, Reportable segments[member]|4084020000|742320000|2017-09-30
-B|2017|Multimedia, Reportable segments[member]|78843000|-15650000|2017-09-30
-B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|125448000|11914000|2017-09-30
+#|3710|ジョルダン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Transfer guide, Reportable segments[member]|3758299000|546221000|2018-09-30
 B|2018|Multimedia, Reportable segments[member]|109963000|-4372000|2018-09-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|137385000|52763000|2018-09-30
@@ -34,3 +31,8 @@ B|2025|Software|301119000|-26873000|2025-09-30
 B|2025|Multimedia, Reportable segments[member]|2073000|-10409000|2025-09-30
 B|2025|Hardware|176668000|21452000|2025-09-30
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11317000|-659000|2025-09-30
+B|2026|Transfer guide|2587808000|431750000|2026-09-30
+B|2026|Software|379104000|-8299000|2026-09-30
+B|2026|Multimedia|846000|-6703000|2026-09-30
+B|2026|Hardware, Reportable segment [member]|126773000|7201000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11803000|-242000|2026-09-30

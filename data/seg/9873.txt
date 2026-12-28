@@ -1,0 +1,7 @@
+#|9873|日本ＫＦＣホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2018-03-31 · 2 FYs
+B|2017|KFC, Reportable segments[member]|68634000000|1539000000|2017-03-31
+B|2017|Pizza hat, Reportable segments[member]|14722000000|153000000|2017-03-31
+B|2017|Other|4675000000|913000000|2017-03-31
+B|2018|KFC, Reportable segments[member]|66867000000|-499000000|2018-03-31
+B|2018|Pizza hat, Reportable segments[member]|2698000000|0|2018-03-31
+B|2018|Other|3891000000|882000000|2018-03-31

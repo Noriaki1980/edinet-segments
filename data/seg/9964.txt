@@ -1,0 +1,19 @@
+#|9964|株式会社アイ・テック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Sales and processing project of steel materials, Reportable segments [member]|50236688000|2643197000|2017-03-31
+B|2017|Steel frame construction contracting project, Reportable segments [member]|16856492000|2094783000|2017-03-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|327458000|82096000|2017-03-31
+B|2018|Sales and processing project of steel materials, Reportable segments [member]|58536319000|3347855000|2018-03-31
+B|2018|Steel frame construction contracting project, Reportable segments [member]|14050368000|1271546000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|240105000|77696000|2018-03-31
+B|2019|Sales and processing project of steel materials|71133858000|3699672000|2019-03-31
+B|2019|Steel frame construction contracting project|18458789000|1150568000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|313908000|159687000|2019-03-31
+B|2020|Sales and processing project of steel materials|66537469000|2569261000|2020-03-31
+B|2020|Steel frame construction contracting project|16624207000|2057322000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|205317000|44286000|2020-03-31
+B|2021|Sales and processing project of steel materials|55410412000|1354387000|2021-03-31
+B|2021|Steel frame construction contracting project|12121090000|986907000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|253752000|69788000|2021-03-31
+B|2022|Sales and processing project of steel materials|66652760000|6554157000|2022-03-31
+B|2022|Steel frame construction contracting project|16959301000|1033287000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|966685000|284091000|2022-03-31

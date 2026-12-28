@@ -1,7 +1,4 @@
-#|3067|株式会社東京一番フーズ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-09-30 · 9 FYs
-B|2017|Restaurant business, Reportable segment [member]|3457290000|92801000|2017-09-30
-B|2017|Outside sale business, Reportable segment [member]|628390000|-827000|2017-09-30
-B|2017|Other|1500000|1500000|2017-09-30
+#|3067|株式会社東京一番フーズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Restaurant business, Reportable segment [member]|3669342000|100421000|2018-09-30
 B|2018|Outside sale business, Reportable segment [member]|634830000|13981000|2018-09-30
 B|2019|Restaurant business, Reportable segment [member]|3753889000|125952000|2019-09-30
@@ -19,3 +16,6 @@ B|2024|Outside sale business|733632000|2279000|2024-09-30
 B|2025|Restaurant business|6534775000|237007000|2025-09-30
 B|2025|Outside sale business, Reportable segment [member]|683444000|-54790000|2025-09-30
 B|2025|Real Estate Rental Business|32651000|15706000|2025-09-30
+B|2026|Restaurant business, Reportable segment [member]|6367876000|46147000|2026-09-30
+B|2026|Outside sale business|773705000|28139000|2026-09-30
+B|2026|Real Estate Rental Business|58095000|77334000|2026-09-30

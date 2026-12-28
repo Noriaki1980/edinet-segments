@@ -1,6 +1,4 @@
-#|6731|株式会社ピクセラ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-09-30 · 9 FYs
-B|2017|Audio and Visual appliance, Reportable segment [member]|2403129000|518836000|2017-09-30
-B|2017|Photocatalytic-related business [member]|20609000|173000|2017-09-30
+#|6731|株式会社ピクセラ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Audio and Visual appliance, Reportable segment [member]|1565692000|-203287000|2018-09-30
 B|2018|Home, Reportable segment [member]|985525000|-2477000|2018-09-30
 B|2019|Audio and Visual appliance, Reportable segment [member]|2979800000|-480778000|2019-09-30
@@ -17,3 +15,5 @@ B|2024|Audio and Visual appliance|702270000|-35864000|2024-09-30
 B|2024|Home appliance business|460865000|-342047000|2024-09-30
 B|2025|Audio and Visual appliance|504385000|-155875000|2025-09-30
 B|2025|Home appliance business|496743000|-203471000|2025-09-30
+B|2026|Audio and Visual appliance|527629000|-213322000|2026-09-30
+B|2026|Home appliance business|666340000|-820241000|2026-09-30

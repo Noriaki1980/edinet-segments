@@ -1,0 +1,7 @@
+#|9957|株式会社バイテックホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2018-03-31 · 2 FYs
+B|2017|Device, Reportable segments [member]|108695328000|984966000|2017-03-31
+B|2017|Environmental energy, Reportable segments [member]|12832158000|1629461000|2017-03-31
+B|2017|Procurement, Reportable segments [member]|17313627000|165728000|2017-03-31
+B|2018|Device, Reportable segments [member]|132025756000|1377600000|2018-03-31
+B|2018|Environmental energy, Reportable segments [member]|13127571000|1606946000|2018-03-31
+B|2018|Procurement, Reportable segments [member]|40730080000|146158000|2018-03-31
