@@ -1,0 +1,21 @@
+#|9170|成友興業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 5 FYs
+B|2022|Environment business|5955623000|488087000|2022-09-30
+B|2022|Construction business|4466512000|476432000|2022-09-30
+B|2022|Environment engineering|318309000|10233000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|330724000|21207000|2022-09-30
+B|2023|Environment business|7066973000|816881000|2023-09-30
+B|2023|Construction business|4309428000|348563000|2023-09-30
+B|2023|Environment engineering|462565000|26232000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|423117000|49247000|2023-09-30
+B|2024|Environment business|6875037000|990584000|2024-09-30
+B|2024|Construction business|5908138000|429424000|2024-09-30
+B|2024|Environment engineering|523545000|55937000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|411851000|36497000|2024-09-30
+B|2025|Environment business|8373261000|1524997000|2025-09-30
+B|2025|Construction business|5845981000|502678000|2025-09-30
+B|2025|Environment engineering|653712000|31336000|2025-09-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|435766000|20621000|2025-09-30
+B|2026|Environment business|8989759000|1677657000|2026-09-30
+B|2026|Construction business|6898671000|658851000|2026-09-30
+B|2026|Environment engineering|1187605000|67847000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|346837000|12088000|2026-09-30

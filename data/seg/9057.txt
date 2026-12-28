@@ -1,0 +1,19 @@
+#|9057|遠州トラック株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Distribution business|25035000000|1982000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|191000000|116000000|2018-03-31
+B|2019|Distribution business|28265000000|2199000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|148000000|68000000|2019-03-31
+B|2020|Distribution business|33799000000|2988000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|202000000|94000000|2020-03-31
+B|2021|Distribution business|39352000000|3801000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|187000000|79000000|2021-03-31
+B|2022|Distribution business|42605000000|3956000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|145000000|76000000|2022-03-31
+B|2023|Distribution business|44676000000|3984000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|136000000|76000000|2023-03-31
+B|2024|Distribution business|46710000000|3511000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|229000000|94000000|2024-03-31
+B|2025|Distribution business|48484000000|4200000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|146000000|75000000|2025-03-31
+B|2026|Distribution business|49776000000|4111000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|170000000|83000000|2026-03-31

@@ -1,0 +1,37 @@
+#|9060|日本ロジテム株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Tracking business|21075929000|1189775000|2018-03-31
+B|2018|Center business|8578673000|213505000|2018-03-31
+B|2018|Assets business|9733616000|738063000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6221698000|684349000|2018-03-31
+B|2019|Tracking business|21699731000|1362501000|2019-03-31
+B|2019|Center business|10573529000|124596000|2019-03-31
+B|2019|Assets business|11199780000|1003062000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5922491000|664278000|2019-03-31
+B|2020|Tracking business|22818273000|1493080000|2020-03-31
+B|2020|Center business|12173019000|423826000|2020-03-31
+B|2020|Assets business|11811536000|1156433000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5965120000|575380000|2020-03-31
+B|2021|Tracking business|23472584000|1795489000|2021-03-31
+B|2021|Center business|12252326000|-44511000|2021-03-31
+B|2021|Assets business|12547493000|931187000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5690713000|656217000|2021-03-31
+B|2022|Tracking business|24538775000|1930672000|2022-03-31
+B|2022|Center business|13094256000|351572000|2022-03-31
+B|2022|Assets business|13740588000|431447000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6726607000|937097000|2022-03-31
+B|2023|Tracking business|25167145000|1880132000|2023-03-31
+B|2023|Center business|14252678000|12004000|2023-03-31
+B|2023|Assets business|16225096000|939934000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6832079000|1070936000|2023-03-31
+B|2024|Tracking business|24981099000|1861972000|2024-03-31
+B|2024|Center business|14321189000|299749000|2024-03-31
+B|2024|Assets business|16966411000|1049994000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6704059000|1014560000|2024-03-31
+B|2025|Tracking business|25980859000|1957382000|2025-03-31
+B|2025|Center business|15735520000|963810000|2025-03-31
+B|2025|Assets business|17492521000|899179000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6792651000|996260000|2025-03-31
+B|2026|Tracking business|26911408000|1976470000|2026-03-31
+B|2026|Center business|17992405000|872209000|2026-03-31
+B|2026|Assets business|19715687000|1330012000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6697998000|913196000|2026-03-31

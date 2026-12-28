@@ -1,0 +1,33 @@
+#|9171|栗林商船株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Shipping, Reportable segments [member]|43094683000|1411104000|2018-03-31
+B|2018|Hotel, Reportable segments [member]|2267692000|183476000|2018-03-31
+B|2018|Real estate, Reportable segments [member]|607548000|293880000|2018-03-31
+B|2019|Shipping, Reportable segments [member]|44942246000|1389677000|2019-03-31
+B|2019|Hotel, Reportable segments [member]|2046259000|47626000|2019-03-31
+B|2019|Real estate, Reportable segments [member]|599654000|287591000|2019-03-31
+B|2020|Shipping, Reportable segments [member]|43489107000|203199000|2020-03-31
+B|2020|Hotel, Reportable segments [member]|1902997000|-40422000|2020-03-31
+B|2020|Real estate, Reportable segments [member]|599362000|275015000|2020-03-31
+B|2021|Shipping, Reportable segments [member]|40249685000|256453000|2021-03-31
+B|2021|Hotel, Reportable segments [member]|671176000|-547892000|2021-03-31
+B|2021|Real estate, Reportable segments [member]|577624000|250352000|2021-03-31
+B|2022|Shipping|43393735000|361672000|2022-03-31
+B|2022|Hotel|661062000|-560013000|2022-03-31
+B|2022|Real estate|579610000|262500000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|621091000|40037000|2022-03-31
+B|2023|Shipping|46426051000|1683610000|2023-03-31
+B|2023|Hotel|1691278000|-11030000|2023-03-31
+B|2023|Real estate|578096000|307547000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1159445000|78445000|2023-03-31
+B|2024|Shipping|44848890000|1023024000|2024-03-31
+B|2024|Hotel|2253545000|127709000|2024-03-31
+B|2024|Real estate|576222000|297370000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1207242000|80633000|2024-03-31
+B|2025|Shipping|48797376000|2309060000|2025-03-31
+B|2025|Hotel|2548317000|230864000|2025-03-31
+B|2025|Real estate|577182000|282726000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1148726000|-123346000|2025-03-31
+B|2026|Shipping|48411418000|1734045000|2026-03-31
+B|2026|Hotel|2507709000|38875000|2026-03-31
+B|2026|Real estate|568657000|287763000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2337343000|13234000|2026-03-31

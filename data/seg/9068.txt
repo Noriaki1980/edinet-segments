@@ -1,0 +1,28 @@
+#|9068|丸全昭和運輸株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Physical distribution|93392000000|4636000000|2018-03-31
+B|2018|Operations inside factories|14315000000|919000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2977000000|535000000|2018-03-31
+B|2019|Physical distribution|99417000000|5970000000|2019-03-31
+B|2019|Operations inside factories|14796000000|1025000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2752000000|507000000|2019-03-31
+B|2020|Physical distribution|105126000000|7279000000|2020-03-31
+B|2020|Operations inside factories|14649000000|992000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3025000000|606000000|2020-03-31
+B|2021|Physical distribution|104027000000|8314000000|2021-03-31
+B|2021|Operations inside factories|14819000000|1089000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2288000000|447000000|2021-03-31
+B|2022|Physical distribution|119167000000|10086000000|2022-03-31
+B|2022|Operations inside factories|15397000000|1301000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2284000000|432000000|2022-03-31
+B|2023|Physical distribution|122753000000|10863000000|2023-03-31
+B|2023|Operations inside factories|15698000000|1369000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2409000000|459000000|2023-03-31
+B|2024|Physical distribution|121860000000|11363000000|2024-03-31
+B|2024|Operations inside factories|15944000000|1386000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2389000000|453000000|2024-03-31
+B|2025|Physical distribution|125526000000|12656000000|2025-03-31
+B|2025|Operations inside factories|16560000000|1499000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2484000000|492000000|2025-03-31
+B|2026|Physical distribution|129318000000|13427000000|2026-03-31
+B|2026|Operations inside factories|16884000000|1555000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2400000000|479000000|2026-03-31

@@ -1,0 +1,37 @@
+#|9107|川崎汽船株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Containership|598473000000|3366000000|2018-03-31
+B|2018|Bulk Shipping|521156000000|3202000000|2018-03-31
+B|2018|Offshore Energy Exploration and Production Support and Heavy Lifter|7472000000|-965000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34922000000|3341000000|2018-03-31
+B|2019|Dry bulk|273826000000|4441000000|2019-03-31
+B|2019|Energy resource transport|88701000000|2491000000|2019-03-31
+B|2019|Product logistics|441028000000|-49196000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33175000000|1124000000|2019-03-31
+B|2020|Dry bulk|233781000000|4089000000|2020-03-31
+B|2020|Energy resource transport|84676000000|9921000000|2020-03-31
+B|2020|Product logistics|384508000000|-2933000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32318000000|1732000000|2020-03-31
+B|2021|Dry bulk|181983000000|-9136000000|2021-03-31
+B|2021|Energy resource transport|77641000000|1071000000|2021-03-31
+B|2021|Product logistics|339667000000|104545000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26193000000|1084000000|2021-03-31
+B|2022|Dry bulk|276478000000|23744000000|2022-03-31
+B|2022|Energy resource transport|89726000000|4766000000|2022-03-31
+B|2022|Product logistics|380196000000|640814000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10580000000|-106000000|2022-03-31
+B|2023|Dry bulk|312267000000|21613000000|2023-03-31
+B|2023|Energy resource transport|100225000000|9847000000|2023-03-31
+B|2023|Product logistics|519794000000|670036000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10318000000|806000000|2023-03-31
+B|2024|Dry bulk|295057000000|3606000000|2024-03-31
+B|2024|Energy resource transport|106985000000|7954000000|2024-03-31
+B|2024|Product logistics|550154000000|131130000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10102000000|1435000000|2024-03-31
+B|2025|Dry bulk|322357000000|13596000000|2025-03-31
+B|2025|Energy resource transport|101917000000|4992000000|2025-03-31
+B|2025|Product logistics|612857000000|294329000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10812000000|968000000|2025-03-31
+B|2026|Dry bulk|292783000000|10906000000|2026-03-31
+B|2026|Energy resource transport|100666000000|9676000000|2026-03-31
+B|2026|Product logistics|616498000000|90877000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8415000000|2253000000|2026-03-31

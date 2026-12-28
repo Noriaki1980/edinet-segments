@@ -1,0 +1,21 @@
+#|9158|株式会社シーユーシー|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Management Support|17187000000|1401000000|2022-03-31
+B|2022|In-homeNursing/Hospice|17364000000|2728000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|764000000|159000000|2022-03-31
+B|2023|Management Support|16179000000|2955000000|2023-03-31
+B|2023|In-homeNursing/Hospice|18826000000|1542000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|205000000|29000000|2023-03-31
+B|2024|Medical Institution|11487000000|3932000000|2024-03-31
+B|2024|Hospice|10388000000|349000000|2024-03-31
+B|2024|In-homeNursing|10945000000|616000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|205000000|18000000|2024-03-31
+B|2025|Medical Institution|17289000000|3616000000|2025-03-31
+B|2025|Hospice|13759000000|1002000000|2025-03-31
+B|2025|In-homeNursing|12309000000|1205000000|2025-03-31
+B|2025|Medical Care Residence|3567000000|299000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|120000000|55000000|2025-03-31
+B|2026|Medical Institution|16847000000|4555000000|2026-03-31
+B|2026|Hospice|16714000000|980000000|2026-03-31
+B|2026|In-homeNursing|12939000000|1416000000|2026-03-31
+B|2026|Medical Care Residence|7704000000|-262000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|148000000|27000000|2026-03-31

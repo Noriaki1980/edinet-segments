@@ -1,0 +1,43 @@
+#|8995|株式会社誠建設工業|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Built-for-sale house, Detached house for installment sales, Reportable segments [member]|2162234000|319215000|2018-03-31
+B|2018|Contract housing, Detached house for installment sales, Reportable segments [member]|1267164000|226668000|2018-03-31
+B|2018|Detached house for installment sales, Reportable segments [member]|3429399000|545883000|2018-03-31
+B|2018|Real estate intermediary, Reportable segments[member]|78963000|108128000|2018-03-31
+B|2019|Built-for-sale house, Detached house for installment sales, Reportable segments [member]|2169876000|299145000|2019-03-31
+B|2019|Contract housing, Detached house for installment sales, Reportable segments [member]|809038000|141106000|2019-03-31
+B|2019|Detached house for installment sales, Reportable segments [member]|2978914000|440251000|2019-03-31
+B|2019|Real estate intermediary, Reportable segments[member]|68168000|100329000|2019-03-31
+B|2020|Built-for-sale house, Detached house for installment sales, Reportable segments [member]|1954140000|233694000|2020-03-31
+B|2020|Contract housing, Detached house for installment sales, Reportable segments [member]|727262000|103437000|2020-03-31
+B|2020|Detached house for installment sales, Reportable segments [member]|2681403000|337131000|2020-03-31
+B|2020|Real estate intermediary, Reportable segments[member]|68926000|102206000|2020-03-31
+B|2021|Built-for-sale house, Detached house for installment sales, Reportable segments [member]|1717729000|245209000|2021-03-31
+B|2021|Contract housing, Detached house for installment sales, Reportable segments [member]|1046571000|142766000|2021-03-31
+B|2021|Detached house for installment sales, Reportable segments [member]|2764300000|387975000|2021-03-31
+B|2021|Real estate intermediary, Reportable segments[member]|62550000|91718000|2021-03-31
+B|2021|Real estate leasing business, Reportable segment [member]|26035000|23531000|2021-03-31
+B|2022|Built-for-sale house|2292352000|356422000|2022-03-31
+B|2022|Contract housing, Detached house for installment sales, Reportable segments [member]|749678000|101041000|2022-03-31
+B|2022|Detached house for installment sales|3042030000|457463000|2022-03-31
+B|2022|Real estate intermediary, Reportable segments[member]|74287000|111726000|2022-03-31
+B|2022|Real estate leasing business|24779000|23196000|2022-03-31
+B|2023|Built-for-sale house|2214231000|403408000|2023-03-31
+B|2023|Contract housing|1142158000|144157000|2023-03-31
+B|2023|Detached house for installment sales, Reportable segments [member]|3356390000|547566000|2023-03-31
+B|2023|Real estate intermediary, Reportable segments[member]|87225000|120953000|2023-03-31
+B|2023|Real estate leasing business|23861000|22682000|2023-03-31
+B|2024|Built-for-sale house|3008583000|460227000|2024-03-31
+B|2024|Contract housing, Detached house for installment sales, Reportable segments [member]|103153000|20305000|2024-03-31
+B|2024|Detached house for installment sales|3111737000|480532000|2024-03-31
+B|2024|Real estate intermediary|56097000|110358000|2024-03-31
+B|2024|Real estate leasing business|21789000|21507000|2024-03-31
+B|2025|Built-for-sale house|3177565000|428515000|2025-03-31
+B|2025|Contract housing|68016000|5909000|2025-03-31
+B|2025|Detached house for installment sales, Reportable segments [member]|3245581000|434424000|2025-03-31
+B|2025|Real estate intermediary|8417000|102877000|2025-03-31
+B|2025|Real estate leasing business|20675000|18269000|2025-03-31
+B|2026|Built-for-sale house|3053771000|418853000|2026-03-31
+B|2026|Contract housing|39505000|3999000|2026-03-31
+B|2026|Detached house for installment sales|3093277000|422852000|2026-03-31
+B|2026|Real estate intermediary|10883000|101751000|2026-03-31
+B|2026|Real estate leasing business|26088000|20358000|2026-03-31

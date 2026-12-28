@@ -1,0 +1,46 @@
+#|9012|秩父鉄道株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|railway operation|3451011000|161000|2018-03-31
+B|2018|real estate business|358065000|188762000|2018-03-31
+B|2018|tourism|521821000|51001000|2018-03-31
+B|2018|bus transit|405106000|3739000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|655824000|-3810000|2018-03-31
+B|2019|railway operation|3317277000|-189883000|2019-03-31
+B|2019|real estate business|367664000|213027000|2019-03-31
+B|2019|tourism|488822000|41225000|2019-03-31
+B|2019|bus transit|410154000|-14733000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|632233000|3500000|2019-03-31
+B|2020|railway operation|3482104000|30528000|2020-03-31
+B|2020|real estate business|373440000|199285000|2020-03-31
+B|2020|tourism|445655000|-28822000|2020-03-31
+B|2020|bus transit|383589000|-6696000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|764244000|15207000|2020-03-31
+B|2021|railway operation|2663101000|-544194000|2021-03-31
+B|2021|real estate business|309373000|168641000|2021-03-31
+B|2021|tourism|312716000|-69090000|2021-03-31
+B|2021|bus transit|82851000|-159489000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|565236000|-48591000|2021-03-31
+B|2022|railway operation|2932361000|-237209000|2022-03-31
+B|2022|tourism|367242000|-36733000|2022-03-31
+B|2022|bus transit|156508000|-100681000|2022-03-31
+B|2022|real estate business|326895000|173394000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|569164000|-101456000|2022-03-31
+B|2023|railway operation|3033255000|-415432000|2023-03-31
+B|2023|real estate business|334096000|159253000|2023-03-31
+B|2023|tourism|403184000|-30619000|2023-03-31
+B|2023|bus transit|204608000|-64045000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|713135000|-26989000|2023-03-31
+B|2024|railway operation|3207554000|-143960000|2024-03-31
+B|2024|real estate business|355192000|184166000|2024-03-31
+B|2024|tourism|420005000|-1955000|2024-03-31
+B|2024|Wholesale Retail|570354000|22165000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|359959000|-54403000|2024-03-31
+B|2025|railway operation|3417132000|17053000|2025-03-31
+B|2025|real estate business|358946000|225309000|2025-03-31
+B|2025|tourism|487833000|43923000|2025-03-31
+B|2025|Wholesale Retail|590293000|17415000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|422183000|6832000|2025-03-31
+B|2026|railway operation|3633557000|213350000|2026-03-31
+B|2026|real estate business|330107000|189023000|2026-03-31
+B|2026|tourism|593841000|106466000|2026-03-31
+B|2026|Wholesale Retail|628083000|16117000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|452112000|5425000|2026-03-31

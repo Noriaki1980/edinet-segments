@@ -1,0 +1,33 @@
+#|9082|大和自動車交通株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|General passenger vehicle transportation, Reportable segments[member]|12467000000|5000000|2018-03-31
+B|2018|Real estate, Reportable segments[member]|975000000|396000000|2018-03-31
+B|2018|Sales, Reportable segments[member]|3286000000|113000000|2018-03-31
+B|2019|General passenger vehicle transportation, Reportable segments[member]|12601000000|-131000000|2019-03-31
+B|2019|Real estate, Reportable segments[member]|936000000|378000000|2019-03-31
+B|2019|Sales, Reportable segments[member]|3390000000|89000000|2019-03-31
+B|2020|General passenger vehicle transportation, Reportable segments[member]|11945000000|-81000000|2020-03-31
+B|2020|Real estate, Reportable segments[member]|931000000|577000000|2020-03-31
+B|2020|Sales, Reportable segments[member]|3150000000|46000000|2020-03-31
+B|2021|General passenger vehicle transportation, Reportable segments[member]|7458000000|-3061000000|2021-03-31
+B|2021|Real estate, Reportable segments[member]|1432000000|296000000|2021-03-31
+B|2021|Sales, Reportable segments[member]|2642000000|-62000000|2021-03-31
+B|2022|General passenger vehicle transportation|10049000000|-619000000|2022-03-31
+B|2022|Real estate|897000000|215000000|2022-03-31
+B|2022|Sales|2151000000|68000000|2022-03-31
+B|2022|Service and Maintenance|2173000000|-1000000|2022-03-31
+B|2023|General passenger vehicle transportation|12515000000|190000000|2023-03-31
+B|2023|Real estate|927000000|488000000|2023-03-31
+B|2023|Sales|2172000000|56000000|2023-03-31
+B|2023|Service and Maintenance|2180000000|21000000|2023-03-31
+B|2024|General passenger vehicle transportation|13301000000|-208000000|2024-03-31
+B|2024|Real estate|989000000|430000000|2024-03-31
+B|2024|Sales|2074000000|-26000000|2024-03-31
+B|2024|Service and Maintenance|2011000000|-13000000|2024-03-31
+B|2025|General passenger vehicle transportation|13914000000|-38000000|2025-03-31
+B|2025|Real estate|1059000000|582000000|2025-03-31
+B|2025|Sales|2037000000|119000000|2025-03-31
+B|2025|Service and Maintenance|2030000000|29000000|2025-03-31
+B|2026|General passenger vehicle transportation|14837000000|350000000|2026-03-31
+B|2026|Real estate|1050000000|634000000|2026-03-31
+B|2026|Sales|1918000000|197000000|2026-03-31
+B|2026|Service and Maintenance|2099000000|-13000000|2026-03-31

@@ -1,0 +1,50 @@
+#|8996|株式会社ハウスフリーダム|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Revenue real estate brokerage|1115700000|162901000|2017-12-31
+B|2017|Revenue from detached housing|4880944000|301087000|2017-12-31
+B|2017|Revenue from construction|772056000|33172000|2017-12-31
+B|2017|Insuarance agency commission|52727000|12848000|2017-12-31
+B|2017|Rent income of real estate|655117000|189374000|2017-12-31
+B|2017|Net sales of care business|76443000|-31158000|2017-12-31
+B|2018|Revenue real estate brokerage|1707362000|362852000|2018-12-31
+B|2018|Revenue from detached housing|6642850000|268458000|2018-12-31
+B|2018|Revenue from construction|968214000|62991000|2018-12-31
+B|2018|Insuarance agency commission|70163000|20246000|2018-12-31
+B|2018|Rent income of real estate|962058000|153068000|2018-12-31
+B|2018|Net sales of care business|68830000|-15877000|2018-12-31
+B|2019|Revenue real estate brokerage|1688304000|347930000|2019-12-31
+B|2019|Revenue from detached housing|7366016000|434446000|2019-12-31
+B|2019|Revenue from construction|944056000|52747000|2019-12-31
+B|2019|Insuarance agency commission|74009000|21048000|2019-12-31
+B|2019|Rent income of real estate|265585000|81794000|2019-12-31
+B|2019|Net sales of care business|71507000|-234000|2019-12-31
+B|2020|Revenue real estate brokerage|1811322000|457318000|2020-12-31
+B|2020|Revenue from detached housing|8886580000|716754000|2020-12-31
+B|2020|Revenue from construction|1128112000|104206000|2020-12-31
+B|2020|Insuarance agency commission|87030000|26160000|2020-12-31
+B|2020|Rent income of real estate|200919000|93897000|2020-12-31
+B|2020|Net sales of care business|49315000|-5811000|2020-12-31
+B|2021|Revenue real estate brokerage|1665099000|279306000|2021-12-31
+B|2021|Revenue from detached housing|8846840000|493036000|2021-12-31
+B|2021|Revenue from construction|957778000|85195000|2021-12-31
+B|2021|Insuarance agency commission|76156000|17604000|2021-12-31
+B|2021|Rent income of real estate|249761000|73378000|2021-12-31
+B|2022|Revenue real estate brokerage|1848914000|337626000|2022-12-31
+B|2022|Revenue from detached housing|8420145000|250374000|2022-12-31
+B|2022|Revenue from construction|1244909000|117617000|2022-12-31
+B|2022|Insuarance agency commission|68099000|17111000|2022-12-31
+B|2022|Rent income of real estate|1384541000|398584000|2022-12-31
+B|2023|Revenue real estate brokerage|2015558000|286081000|2023-12-31
+B|2023|Revenue from detached housing|6389584000|79722000|2023-12-31
+B|2023|Revenue from construction|1123738000|101406000|2023-12-31
+B|2023|Insuarance agency commission|45927000|11800000|2023-12-31
+B|2023|Rent income of real estate|2213197000|654038000|2023-12-31
+B|2024|Revenue real estate brokerage|2141642000|293385000|2024-12-31
+B|2024|Revenue from detached housing|8041481000|203610000|2024-12-31
+B|2024|Revenue from construction|1278422000|111794000|2024-12-31
+B|2024|Insuarance agency commission|42775000|11527000|2024-12-31
+B|2024|Rent income of real estate|2984133000|727749000|2024-12-31
+B|2025|Revenue real estate brokerage|2285993000|263347000|2025-12-31
+B|2025|Revenue from detached housing|9219626000|378189000|2025-12-31
+B|2025|Revenue from construction|1323642000|102629000|2025-12-31
+B|2025|Insuarance agency commission|46666000|11493000|2025-12-31
+B|2025|Rent income of real estate|4052089000|887181000|2025-12-31

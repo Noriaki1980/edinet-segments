@@ -1,0 +1,39 @@
+#|9022|東海旅客鉄道株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Transportation|1412182000000|623077000000|2018-03-31
+B|2018|Merchandise and other|243228000000|8224000000|2018-03-31
+B|2018|Real estate|46117000000|18534000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|120510000000|13208000000|2018-03-31
+B|2019|Merchandise and other|253312000000|9638000000|2019-03-31
+B|2019|Real estate|49646000000|20279000000|2019-03-31
+B|2019|Transportation|1449198000000|664897000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|125980000000|16103000000|2019-03-31
+B|2020|Merchandise and other|250111000000|7401000000|2020-03-31
+B|2020|Real estate|47487000000|19004000000|2020-03-31
+B|2020|Transportation|1419006000000|617643000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|128042000000|13512000000|2020-03-31
+B|2021|Merchandise and other|161692000000|-12221000000|2021-03-31
+B|2021|Real estate|38865000000|13031000000|2021-03-31
+B|2021|Transportation|523346000000|-183328000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|99613000000|1314000000|2021-03-31
+B|2022|Merchandise and other|94782000000|-3790000000|2022-03-31
+B|2022|Real estate|40992000000|14925000000|2022-03-31
+B|2022|Transportation|708083000000|-8327000000|2022-03-31
+B|2022|hotel and service|27531000000|-7583000000|2022-03-31
+B|2022|Rolling stock production|49866000000|5890000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13884000000|2821000000|2022-03-31
+B|2023|Merchandise and other|131456000000|8316000000|2023-03-31
+B|2023|Real estate|45398000000|17361000000|2023-03-31
+B|2023|Transportation|1123437000000|338502000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|99992000000|10048000000|2023-03-31
+B|2024|Merchandise and other|153144000000|13811000000|2024-03-31
+B|2024|Real estate|49522000000|20260000000|2024-03-31
+B|2024|Transportation|1391569000000|559678000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|116170000000|15471000000|2024-03-31
+B|2025|Merchandise and other|163158000000|15623000000|2025-03-31
+B|2025|Real estate|51821000000|22874000000|2025-03-31
+B|2025|Transportation|1490531000000|649747000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|126336000000|15578000000|2025-03-31
+B|2026|Merchandise and other|174477000000|15822000000|2026-03-31
+B|2026|Real estate|55534000000|25279000000|2026-03-31
+B|2026|Transportation|1641663000000|767472000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|134543000000|24460000000|2026-03-31

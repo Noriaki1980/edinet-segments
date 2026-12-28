@@ -1,0 +1,19 @@
+#|9090|ＡＺ－ＣＯＭ丸和ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Logistics|73488750000|4238351000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|871111000|268190000|2018-03-31
+B|2019|Logistics|84689146000|5608359000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|901343000|206380000|2019-03-31
+B|2020|Logistics|97410072000|6912682000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|938667000|281401000|2020-03-31
+B|2021|Logistics|111154692000|7739800000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|959209000|279808000|2021-03-31
+B|2022|Logistics|132024000000|8358000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|976000000|290000000|2022-03-31
+B|2023|Logistics|175434000000|11177000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2395000000|395000000|2023-03-31
+B|2024|Logistics|195969000000|13849000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2585000000|383000000|2024-03-31
+B|2025|Logistics|205598000000|11330000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2771000000|418000000|2025-03-31
+B|2026|Logistics|227377000000|11650000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3154000000|527000000|2026-03-31

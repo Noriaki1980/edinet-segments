@@ -1,0 +1,28 @@
+#|9065|山九株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Logistics, Reportable segments [member]|274481000000|9600000000|2018-03-31
+B|2018|Plant engineering and maintenance, Reportable segments [member]|233173000000|20348000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24300000000|1456000000|2018-03-31
+B|2019|Logistics, Reportable segments [member]|289181000000|10121000000|2019-03-31
+B|2019|Plant engineering and maintenance, Reportable segments [member]|257893000000|27217000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25441000000|1702000000|2019-03-31
+B|2020|Logistics, Reportable segments [member]|283932000000|10849000000|2020-03-31
+B|2020|Plant engineering and maintenance, Reportable segments [member]|258384000000|27369000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27144000000|1943000000|2020-03-31
+B|2021|Logistics, Reportable segments [member]|269143000000|9567000000|2021-03-31
+B|2021|Plant engineering and maintenance, Reportable segments [member]|239568000000|22718000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25158000000|1583000000|2021-03-31
+B|2022|Logistics, Reportable segments [member]|286945000000|10996000000|2022-03-31
+B|2022|Plant engineering and maintenance, Reportable segments [member]|242851000000|22163000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24034000000|961000000|2022-03-31
+B|2023|Logistics, Reportable segments [member]|302067000000|9877000000|2023-03-31
+B|2023|Plant engineering and maintenance, Reportable segments [member]|252488000000|26075000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24670000000|1639000000|2023-03-31
+B|2024|Logistics, Reportable segments [member]|284258000000|8057000000|2024-03-31
+B|2024|Plant engineering and maintenance, Reportable segments [member]|252611000000|25122000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26677000000|1845000000|2024-03-31
+B|2025|Logistics|295564000000|9681000000|2025-03-31
+B|2025|Plant engineering and maintenance|283289000000|32001000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27937000000|2218000000|2025-03-31
+B|2026|Logistics, Reportable segments [member]|295256000000|9826000000|2026-03-31
+B|2026|Plant engineering and maintenance|307458000000|30960000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28858000000|2472000000|2026-03-31

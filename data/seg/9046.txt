@@ -1,0 +1,38 @@
+#|9046|神戸電鉄株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Transportation|12995000000|1098000000|2018-03-31
+B|2018|Real Estate|1795000000|906000000|2018-03-31
+B|2018|Merchandise|6229000000|45000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1981000000|243000000|2018-03-31
+B|2019|Transportation|12905000000|1092000000|2019-03-31
+B|2019|Real Estate|1986000000|957000000|2019-03-31
+B|2019|Merchandise|5888000000|5000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2201000000|281000000|2019-03-31
+B|2020|Transportation|12763000000|903000000|2020-03-31
+B|2020|Real Estate|1765000000|924000000|2020-03-31
+B|2020|Merchandise|6086000000|21000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2136000000|220000000|2020-03-31
+B|2021|Transportation|10674000000|-679000000|2021-03-31
+B|2021|Real Estate|1682000000|944000000|2021-03-31
+B|2021|Merchandise|6123000000|71000000|2021-03-31
+B|2021|Construction|450000000|256000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1300000000|102000000|2021-03-31
+B|2022|Transportation|11411000000|-46000000|2022-03-31
+B|2022|Real Estate|1774000000|900000000|2022-03-31
+B|2022|Merchandise|5227000000|38000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2104000000|166000000|2022-03-31
+B|2023|Transportation|12539000000|318000000|2023-03-31
+B|2023|Real Estate|1803000000|889000000|2023-03-31
+B|2023|Merchandise|4916000000|-4000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2061000000|167000000|2023-03-31
+B|2024|Transportation|13492000000|866000000|2024-03-31
+B|2024|Real Estate|1807000000|836000000|2024-03-31
+B|2024|Merchandise|5162000000|75000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1851000000|55000000|2024-03-31
+B|2025|Transportation|13022000000|918000000|2025-03-31
+B|2025|Real Estate|1782000000|910000000|2025-03-31
+B|2025|Merchandise|5336000000|103000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1989000000|59000000|2025-03-31
+B|2026|Transportation|14037000000|1578000000|2026-03-31
+B|2026|Real Estate|1856000000|793000000|2026-03-31
+B|2026|Distribution|5279000000|24000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2174000000|31000000|2026-03-31

@@ -1,0 +1,37 @@
+#|9081|神奈川中央交通株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|General passenger vehicle transportation, Reportable segments [member]|59235000000|2687000000|2018-03-31
+B|2018|Real estate, Reportable segments [member]|5907000000|2235000000|2018-03-31
+B|2018|Automobile sales, Reportable segments [member]|26745000000|323000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21875000000|1498000000|2018-03-31
+B|2019|General passenger vehicle transportation, Reportable segments [member]|59016000000|2838000000|2019-03-31
+B|2019|Real estate, Reportable segments [member]|6645000000|2427000000|2019-03-31
+B|2019|Automobile sales, Reportable segments [member]|27431000000|297000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21715000000|1284000000|2019-03-31
+B|2020|General passenger vehicle transportation, Reportable segments [member]|56931000000|1469000000|2020-03-31
+B|2020|Real estate, Reportable segments [member]|6534000000|2619000000|2020-03-31
+B|2020|Automobile sales, Reportable segments [member]|27687000000|289000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21550000000|1214000000|2020-03-31
+B|2021|General passenger vehicle transportation, Reportable segments [member]|40176000000|-9138000000|2021-03-31
+B|2021|Real estate, Reportable segments [member]|6433000000|2713000000|2021-03-31
+B|2021|Automobile sales, Reportable segments [member]|25379000000|501000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18925000000|269000000|2021-03-31
+B|2022|General passenger vehicle transportation|44812000000|-3357000000|2022-03-31
+B|2022|Real estate|7763000000|3058000000|2022-03-31
+B|2022|Automobile sales|26159000000|881000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19042000000|590000000|2022-03-31
+B|2023|Real estate|5898000000|2499000000|2023-03-31
+B|2023|General passenger vehicle transportation|49030000000|633000000|2023-03-31
+B|2023|Automobile sales|28255000000|723000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20681000000|684000000|2023-03-31
+B|2024|Passenger automobile|54767000000|3027000000|2024-03-31
+B|2024|Real estate|6120000000|2570000000|2024-03-31
+B|2024|Automobile sales|35097000000|1176000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21081000000|954000000|2024-03-31
+B|2025|Passenger automobile|57022000000|2799000000|2025-03-31
+B|2025|Real estate|6643000000|2179000000|2025-03-31
+B|2025|Automobile sales|34138000000|1405000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20345000000|1375000000|2025-03-31
+B|2026|Passenger automobile|57714000000|2232000000|2026-03-31
+B|2026|Real estate|6733000000|1588000000|2026-03-31
+B|2026|Automobile sales|40276000000|1687000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22049000000|1602000000|2026-03-31

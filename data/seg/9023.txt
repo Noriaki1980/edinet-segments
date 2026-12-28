@@ -1,0 +1,13 @@
+#|9023|東京地下鉄株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 3 FYs
+B|2024|Transportation|354169000000|63785000000|2024-03-31
+B|2024|Real estate|13482000000|4563000000|2024-03-31
+B|2024|Logistics and advertising|21121000000|7969000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|493000000|-64000000|2024-03-31
+B|2025|Transportation|370539000000|74161000000|2025-03-31
+B|2025|Real estate|14429000000|4200000000|2025-03-31
+B|2025|Logistics and advertising|22308000000|8406000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|554000000|62000000|2025-03-31
+B|2026|Transportation|384108000000|76189000000|2026-03-31
+B|2026|Real estate|14455000000|4399000000|2026-03-31
+B|2026|Consumer and corporate services|23603000000|8527000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|246000000|349000000|2026-03-31

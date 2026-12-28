@@ -1,0 +1,62 @@
+#|9104|株式会社　商船三井|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Dry Bulk Business|272956000000|15414000000|2018-03-31
+B|2018|Energy Transport Business|262245000000|13633000000|2018-03-31
+B|2018|Containerships|749714000000|-10691000000|2018-03-31
+B|2018|Car Carries, Ferries and Coastal RoRo Ships|261171000000|4363000000|2018-03-31
+B|2018|Associated Businesses|90095000000|12657000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16208000000|2601000000|2018-03-31
+B|2019|Dry Bulk Business|291140000000|21924000000|2019-03-31
+B|2019|Energy Transport Business|280972000000|21135000000|2019-03-31
+B|2019|Containerships|276994000000|-14378000000|2019-03-31
+B|2019|Associated Businesses|101125000000|12907000000|2019-03-31
+B|2019|Car Carries, Ferries and Coastal RoRo Ships|268180000000|2114000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15665000000|2580000000|2019-03-31
+B|2020|Dry Bulk Business|277151000000|12044000000|2020-03-31
+B|2020|Energy Transport Business|289375000000|25428000000|2020-03-31
+B|2020|Containerships|226420000000|4114000000|2020-03-31
+B|2020|Associated Businesses|96556000000|12346000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16855000000|3458000000|2020-03-31
+B|2020|Car Carries, Ferries and Coastal RoRo Ships|249043000000|2621000000|2020-03-31
+B|2021|Dry Bulk Business|222053000000|-4275000000|2021-03-31
+B|2021|Energy Transport Business|278865000000|29764000000|2021-03-31
+B|2021|Containerships|219453000000|117113000000|2021-03-31
+B|2021|Associated Businesses|78942000000|9450000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16388000000|2661000000|2021-03-31
+B|2021|Car Carries, Ferries and Coastal RoRo Ships|175722000000|-14468000000|2021-03-31
+B|2022|Dry Bulk Business|360742000000|43275000000|2022-03-31
+B|2022|Energy and Offshore Business|294006000000|19838000000|2022-03-31
+B|2022|Containerships|276229000000|653227000000|2022-03-31
+B|2022|Associated Businesses|83487000000|7473000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15720000000|2714000000|2022-03-31
+B|2022|Car Carries, Ferries and Coastal RoRo Ships|239124000000|9771000000|2022-03-31
+B|2023|Dry Bulk Business|429602000000|57668000000|2023-03-31
+B|2023|Energy Business|388709000000|39597000000|2023-03-31
+B|2023|Containerships|53060000000|620173000000|2023-03-31
+B|2023|Real estate Business|39582000000|8131000000|2023-03-31
+B|2023|Associated Businesses|57113000000|-585000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19623000000|1772000000|2023-03-31
+B|2023|Car Carries, Terminal and Logistics, Ferries and Coastal RoRo Ships|624291000000|85265000000|2023-03-31
+B|2024|Dry Bulk Business|395577000000|37235000000|2024-03-31
+B|2024|Energy Business|437839000000|66909000000|2024-03-31
+B|2024|Containerships|56376000000|51513000000|2024-03-31
+B|2024|Real estate Business|40827000000|8659000000|2024-03-31
+B|2024|Associated Businesses|49182000000|2944000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21818000000|4358000000|2024-03-31
+B|2024|Car Carries, Terminal and Logistics|562417000000|74028000000|2024-03-31
+B|2024|Ferries and Coastal RoRo Ships, Cruise Businesses|63872000000|397000000|2024-03-31
+B|2025|Dry Bulk Business|400015000000|13961000000|2025-03-31
+B|2025|Energy Business|571531000000|103698000000|2025-03-31
+B|2025|Containerships|59310000000|217610000000|2025-03-31
+B|2025|Real estate Business|43404000000|10970000000|2025-03-31
+B|2025|Associated Businesses|53695000000|2573000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19489000000|688000000|2025-03-31
+B|2025|Car Carries, Terminal and Logistics|556655000000|85309000000|2025-03-31
+B|2025|Ferries and Coastal RoRo Ships, Cruise Businesses|71368000000|-2847000000|2025-03-31
+B|2026|Dry Bulk Business|455734000000|10894000000|2026-03-31
+B|2026|Energy Business|525793000000|55573000000|2026-03-31
+B|2026|Containerships|53641000000|26686000000|2026-03-31
+B|2026|Real estate Business|48912000000|6773000000|2026-03-31
+B|2026|Associated Businesses|58252000000|3689000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21489000000|4420000000|2026-03-31
+B|2026|Vehicle Transport, Terminal and Logistics|587887000000|69312000000|2026-03-31
+B|2026|Ferries and Coastal RoRo Ships, Cruise Businesses|73385000000|-9550000000|2026-03-31

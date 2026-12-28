@@ -1,0 +1,37 @@
+#|9010|富士急行株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Transportation, Reportable segments[member]|18978995000|2192224000|2018-03-31
+B|2018|Real estate, Reportable segments[member]|2297968000|647895000|2018-03-31
+B|2018|Leisure service, Reportable segments[member]|25327576000|2389339000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6008326000|129233000|2018-03-31
+B|2019|Transportation, Reportable segments[member]|19966104000|2548024000|2019-03-31
+B|2019|Real estate, Reportable segments[member]|2207508000|652026000|2019-03-31
+B|2019|Leisure service, Reportable segments[member]|26153231000|2790470000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6132504000|259249000|2019-03-31
+B|2020|Transportation, Reportable segments[member]|19516268000|1993090000|2020-03-31
+B|2020|Real estate, Reportable segments[member]|2399151000|693129000|2020-03-31
+B|2020|Leisure service, Reportable segments[member]|25066451000|1678069000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5309079000|160237000|2020-03-31
+B|2021|Transportation, Reportable segments[member]|8254254000|-2981301000|2021-03-31
+B|2021|Real estate, Reportable segments[member]|2539932000|790887000|2021-03-31
+B|2021|Leisure service, Reportable segments[member]|15895340000|-649987000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3761972000|-230765000|2021-03-31
+B|2022|Transportation|10540704000|-1201839000|2022-03-31
+B|2022|Real estate|2735756000|1054852000|2022-03-31
+B|2022|Leisure service|18105289000|1084472000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3701938000|-113637000|2022-03-31
+B|2023|Transportation|13681348000|983828000|2023-03-31
+B|2023|Real estate, Reportable segments[member]|2808702000|923089000|2023-03-31
+B|2023|Leisure service, Reportable segments[member]|21719491000|2172227000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4714967000|258637000|2023-03-31
+B|2024|Transportation|17826698000|3762753000|2024-03-31
+B|2024|Real estate|2613078000|755236000|2024-03-31
+B|2024|Leisure service|24781617000|3137186000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5480134000|664861000|2024-03-31
+B|2025|Transportation|19642097000|4697563000|2025-03-31
+B|2025|Real estate|2032065000|469958000|2025-03-31
+B|2025|Leisure service|24695688000|2584989000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5860651000|599389000|2025-03-31
+B|2026|Transportation|20418499000|5054301000|2026-03-31
+B|2026|Real estate|2162930000|543780000|2026-03-31
+B|2026|Leisure service|25174970000|2479883000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5760881000|716421000|2026-03-31

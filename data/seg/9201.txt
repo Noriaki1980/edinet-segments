@@ -1,0 +1,23 @@
+#|9201|日本航空株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Air transportation|1140333000000|161261000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|242923000000|13401000000|2018-03-31
+B|2019|Air transportation|1234497000000|162316000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|252764000000|13880000000|2019-03-31
+B|2020|Air transportation|1172684000000|85936000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|238545000000|15066000000|2020-03-31
+B|2021|Dividends received|395584000000||2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|85641000000||2021-03-31
+B|2022|Dividends received|609291000000||2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|73422000000||2022-03-31
+B|2023|Dividends received|1191091000000||2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|184497000000||2023-03-31
+B|2024|Dividends received|1446480000000||2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|205410000000||2024-03-31
+B|2025|Full Service Carrier|1396294000000||2025-03-31
+B|2025|LCC|91895000000||2025-03-31
+B|2025|Mileage/Finance and Commerce|131779000000||2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|224125000000||2025-03-31
+B|2026|Full Service Carrier|1535525000000||2026-03-31
+B|2026|LCC|101302000000||2026-03-31
+B|2026|Mileage/Finance and Commerce|148210000000||2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|227477000000||2026-03-31

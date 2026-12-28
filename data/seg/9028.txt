@@ -1,0 +1,33 @@
+#|9028|株式会社ゼロ|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Automobile related businesses|59515000000|4658000000|2018-06-30
+B|2018|Human resource businesses|16489000000|529000000|2018-06-30
+B|2018|General cargo businesses|5371000000|882000000|2018-06-30
+B|2019|Automobile related businesses|65766000000|4894000000|2019-06-30
+B|2019|Human resource businesses|18527000000|313000000|2019-06-30
+B|2019|General cargo businesses|5935000000|150000000|2019-06-30
+B|2020|Automobile related businesses|64675000000|5426000000|2020-06-30
+B|2020|Human resource businesses|18603000000|650000000|2020-06-30
+B|2020|General cargo businesses|6222000000|-188000000|2020-06-30
+B|2021|Automobile related businesses|68039000000|5876000000|2021-06-30
+B|2021|Human resource businesses|17946000000|833000000|2021-06-30
+B|2021|General cargo businesses|6185000000|687000000|2021-06-30
+B|2022|Domestic Automobile related businesses|51482000000|4202000000|2022-06-30
+B|2022|Human resource businesses|19330000000|666000000|2022-06-30
+B|2022|General cargo businesses|6423000000|1060000000|2022-06-30
+B|2022|Foreign related businesses|29809000000|184000000|2022-06-30
+B|2023|Domestic automobile related businesses|58169000000|5062000000|2023-06-30
+B|2023|Human resource businesses|20621000000|750000000|2023-06-30
+B|2023|General cargo businesses, Reportable segment [member]|6429000000|1187000000|2023-06-30
+B|2023|Foreign related businesses|47641000000|492000000|2023-06-30
+B|2024|Domestic automobile related businesses|63775000000|6994000000|2024-06-30
+B|2024|Human resource businesses, Reportable segment [member]|21638000000|810000000|2024-06-30
+B|2024|General cargo businesses|6398000000|790000000|2024-06-30
+B|2024|Foreign related businesses|48938000000|76000000|2024-06-30
+B|2025|Domestic automobile related businesses|69519000000|9047000000|2025-06-30
+B|2025|Human resource businesses, Reportable segment [member]|23059000000|804000000|2025-06-30
+B|2025|General cargo businesses|6503000000|1961000000|2025-06-30
+B|2025|Foreign related businesses|48760000000|892000000|2025-06-30
+B|2026|Domestic automobile related businesses|71209000000|9508000000|2026-06-30
+B|2026|Human resource businesses|23766000000|939000000|2026-06-30
+B|2026|General cargo businesses|6805000000|2208000000|2026-06-30
+B|2026|Foreign related businesses, Reportable segment [member]|48775000000|437000000|2026-06-30

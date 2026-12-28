@@ -1,0 +1,60 @@
+#|9083|神姫バス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Vehicle Transportation|20139000000|651000000|2018-03-31
+B|2018|Vehicle sales and maintenance|6005000000|402000000|2018-03-31
+B|2018|Contract research|3247000000|201000000|2018-03-31
+B|2018|Real estate|3359000000|1440000000|2018-03-31
+B|2018|Leisure services|6257000000|-27000000|2018-03-31
+B|2018|Travel charter|4001000000|-48000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1551000000|-5000000|2018-03-31
+B|2019|Vehicle Transportation|20547000000|397000000|2019-03-31
+B|2019|Real estate|4147000000|1457000000|2019-03-31
+B|2019|Travel charter|4044000000|-216000000|2019-03-31
+B|2019|Vehicle sales and maintenance|6180000000|455000000|2019-03-31
+B|2019|Contract research|3267000000|196000000|2019-03-31
+B|2019|Leisure services|6125000000|57000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1575000000|-23000000|2019-03-31
+B|2020|Vehicle Transportation|20575000000|170000000|2020-03-31
+B|2020|Real estate|4304000000|1475000000|2020-03-31
+B|2020|Travel charter|3885000000|-378000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1235000000|19000000|2020-03-31
+B|2020|Vehicle sales and maintenance|6223000000|508000000|2020-03-31
+B|2020|Contract research|3284000000|223000000|2020-03-31
+B|2020|Leisure services|5568000000|45000000|2020-03-31
+B|2021|Vehicle Transportation|15871000000|-2514000000|2021-03-31
+B|2021|Real estate|3999000000|1480000000|2021-03-31
+B|2021|Travel charter|1352000000|-1445000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1361000000|-56000000|2021-03-31
+B|2021|Vehicle sales and maintenance|6184000000|421000000|2021-03-31
+B|2021|Contract research|2983000000|203000000|2021-03-31
+B|2021|Leisure services|3917000000|-323000000|2021-03-31
+B|2022|Vehicle Transportation|16896000000|-858000000|2022-03-31
+B|2022|Real estate|4320000000|1558000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1494000000|-28000000|2022-03-31
+B|2022|Vehicle sales and maintenance|6448000000|428000000|2022-03-31
+B|2022|Contract research|3151000000|166000000|2022-03-31
+B|2022|Leisure services|3748000000|-254000000|2022-03-31
+B|2022|Travel charter|2755000000|-660000000|2022-03-31
+B|2023|Vehicle Transportation|21202000000|630000000|2023-03-31
+B|2023|Real estate|4547000000|1305000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3782000000|-134000000|2023-03-31
+B|2023|Vehicle sales and maintenance|6827000000|582000000|2023-03-31
+B|2023|Leisure services|4028000000|-44000000|2023-03-31
+B|2023|Travel charter|4432000000|20000000|2023-03-31
+B|2024|Vehicle Transportation|22558000000|998000000|2024-03-31
+B|2024|Real estate|5098000000|1487000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4453000000|-170000000|2024-03-31
+B|2024|Vehicle sales and maintenance|7110000000|708000000|2024-03-31
+B|2024|Leisure services|4487000000|30000000|2024-03-31
+B|2024|Travel charter|5772000000|110000000|2024-03-31
+B|2025|Vehicle Transportation|23924000000|1423000000|2025-03-31
+B|2025|Real estate|5627000000|1430000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4699000000|-102000000|2025-03-31
+B|2025|Vehicle sales and maintenance|7626000000|875000000|2025-03-31
+B|2025|Leisure services|4540000000|-44000000|2025-03-31
+B|2025|Travel charter|6535000000|-68000000|2025-03-31
+B|2026|Vehicle Transportation|25590000000|2124000000|2026-03-31
+B|2026|Real estate|5520000000|1407000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4575000000|-171000000|2026-03-31
+B|2026|Vehicle sales and maintenance|7899000000|950000000|2026-03-31
+B|2026|Leisure services|5022000000|-80000000|2026-03-31
+B|2026|Travel charter|6970000000|23000000|2026-03-31

@@ -1,0 +1,6 @@
+#|9162|株式会社ブリーチ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 2 FYs
+B|2025|Sharing-type integrated marketing business|17090029000|441608000|2025-06-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70438000|-13766000|2025-06-30
+B|2026|Sharing-type integrated marketing business|16687195000|-233813000|2026-06-30
+B|2026|Other|17179669000|-355759000|2026-06-30
+B|2026|Commerce solution business|492473000|-121945000|2026-06-30

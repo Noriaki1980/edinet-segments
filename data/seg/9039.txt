@@ -1,0 +1,45 @@
+#|9039|株式会社サカイ引越センター|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Moving Service|80170000000|9751000000|2018-03-31
+B|2018|Electric construct|3310000000|443000000|2018-03-31
+B|2018|Clean Service|4410000000|237000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|496000000|261000000|2018-03-31
+B|2019|Moving Service|85026000000|10212000000|2019-03-31
+B|2019|Electric construct|3473000000|485000000|2019-03-31
+B|2019|Clean Service|4441000000|315000000|2019-03-31
+B|2019|Recycling Business|2796000000|65000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|459000000|254000000|2019-03-31
+B|2020|Moving Service|89180000000|10326000000|2020-03-31
+B|2020|Electric construct|3681000000|469000000|2020-03-31
+B|2020|Clean Service|4482000000|311000000|2020-03-31
+B|2020|Recycling Business|3025000000|70000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|489000000|286000000|2020-03-31
+B|2021|Moving Service|88844000000|10461000000|2021-03-31
+B|2021|Electric construct|3668000000|427000000|2021-03-31
+B|2021|Clean Service|4220000000|243000000|2021-03-31
+B|2021|Recycling Business|3094000000|243000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|505000000|284000000|2021-03-31
+B|2022|Moving Service|91444000000|10310000000|2022-03-31
+B|2022|Electric construct|3770000000|501000000|2022-03-31
+B|2022|Clean Service|4590000000|430000000|2022-03-31
+B|2022|Reuse Business|3542000000|108000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|537000000|315000000|2022-03-31
+B|2023|Moving Service|94756000000|10414000000|2023-03-31
+B|2023|Electric construct|4298000000|587000000|2023-03-31
+B|2023|Clean Service|5303000000|610000000|2023-03-31
+B|2023|Reuse Business|4593000000|138000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|604000000|466000000|2023-03-31
+B|2024|Moving Service|100123000000|11335000000|2024-03-31
+B|2024|Electric construct|4599000000|662000000|2024-03-31
+B|2024|Clean Service|5263000000|495000000|2024-03-31
+B|2024|Reuse Business|6213000000|21000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|662000000|502000000|2024-03-31
+B|2025|Moving Service|103385000000|11473000000|2025-03-31
+B|2025|Electric construct|4641000000|658000000|2025-03-31
+B|2025|Clean Service|5470000000|466000000|2025-03-31
+B|2025|Reuse Business|6833000000|92000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|692000000|575000000|2025-03-31
+B|2026|Moving Service|105358000000|11441000000|2026-03-31
+B|2026|Electric construct|4980000000|636000000|2026-03-31
+B|2026|Clean Service|5766000000|440000000|2026-03-31
+B|2026|Reuse Business|7803000000|232000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|832000000|589000000|2026-03-31

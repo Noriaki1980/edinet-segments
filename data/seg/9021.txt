@@ -1,0 +1,41 @@
+#|9021|西日本旅客鉄道株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Transportation, Reportable segments [member]|950887000000|130319000000|2018-03-31
+B|2018|Logistics, Reportable segments [member]|239822000000|7294000000|2018-03-31
+B|2018|Real estate, Reportable segments [member]|139680000000|35792000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|170055000000|19962000000|2018-03-31
+B|2019|Transportation|953913000000|136287000000|2019-03-31
+B|2019|Logistics|245525000000|6142000000|2019-03-31
+B|2019|Real estate|148500000000|35694000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|181368000000|21275000000|2019-03-31
+B|2020|Transportation|933416000000|105313000000|2020-03-31
+B|2020|Logistics|226051000000|3855000000|2020-03-31
+B|2020|Real estate|165100000000|34909000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|183632000000|19718000000|2020-03-31
+B|2021|Transportation|476891000000|-252168000000|2021-03-31
+B|2021|Logistics|142228000000|-15082000000|2021-03-31
+B|2021|Real estate|145732000000|29258000000|2021-03-31
+B|2021|Construction|52400000000|6803000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|80919000000|-11818000000|2021-03-31
+B|2022|Transportation|544126000000|-144306000000|2022-03-31
+B|2022|Logistics|124253000000|-8600000000|2022-03-31
+B|2022|Real estate|151188000000|30028000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|211535000000|2977000000|2022-03-31
+B|2023|Transportation|750317000000|24465000000|2023-03-31
+B|2023|Logistics|169477000000|5655000000|2023-03-31
+B|2023|Real estate|170082000000|36700000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|305654000000|17294000000|2023-03-31
+B|2024|Mobility|986434000000|114473000000|2024-03-31
+B|2024|Logistics|197000000000|13076000000|2024-03-31
+B|2024|Real estate|217741000000|40642000000|2024-03-31
+B|2024|Travel and regional solutions|206000000000|7846000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27846000000|4231000000|2024-03-31
+B|2025|Mobility|1046794000000|122508000000|2025-03-31
+B|2025|Logistics|208271000000|13833000000|2025-03-31
+B|2025|Real estate|232686000000|38908000000|2025-03-31
+B|2025|Travel and regional solutions|188778000000|1133000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31413000000|4141000000|2025-03-31
+B|2026|Mobility|1105693000000|130920000000|2026-03-31
+B|2026|Logistics|232641000000|16264000000|2026-03-31
+B|2026|Real estate|285762000000|46332000000|2026-03-31
+B|2026|Travel and regional solutions|189203000000|529000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32539000000|5410000000|2026-03-31

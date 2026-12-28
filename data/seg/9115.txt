@@ -1,0 +1,28 @@
+#|9115|明海グループ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|International shipping, Reportable segments [member]|28770348000|3874258000|2018-03-31
+B|2018|Hotel and Hotel related business, Reportable segments[member]|12466322000|1389661000|2018-03-31
+B|2018|Leasing, Reportable segments [member]|531524000|327282000|2018-03-31
+B|2019|International shipping, Reportable segments [member]|29932337000|3341400000|2019-03-31
+B|2019|Hotel and Hotel related business, Reportable segments[member]|12144277000|1315938000|2019-03-31
+B|2019|Leasing, Reportable segments [member]|527490000|270304000|2019-03-31
+B|2020|International shipping, Reportable segments [member]|31451261000|3872476000|2020-03-31
+B|2020|Hotel and Hotel related business, Reportable segments[member]|11918970000|1266543000|2020-03-31
+B|2020|Leasing, Reportable segments [member]|511052000|305832000|2020-03-31
+B|2021|International shipping, Reportable segments [member]|34506059000|3540611000|2021-03-31
+B|2021|Hotel and Hotel related business, Reportable segments[member]|5141387000|-1753111000|2021-03-31
+B|2021|Leasing, Reportable segments [member]|505639000|294310000|2021-03-31
+B|2022|International shipping|41924072000|6178342000|2022-03-31
+B|2022|Hotel and Hotel related business|3382656000|-2068729000|2022-03-31
+B|2022|Leasing|508438000|292157000|2022-03-31
+B|2023|International shipping|51007028000|8868740000|2023-03-31
+B|2023|Hotel and Hotel related business, Reportable segments[member]|6522916000|-400021000|2023-03-31
+B|2023|Leasing|531634000|296071000|2023-03-31
+B|2024|International shipping|55744205000|10678422000|2024-03-31
+B|2024|Hotel and Hotel related business|8722874000|415619000|2024-03-31
+B|2024|Leasing, Reportable segments [member]|551006000|304687000|2024-03-31
+B|2025|International shipping|57556009000|10629315000|2025-03-31
+B|2025|Hotel and Hotel related business|9418039000|151871000|2025-03-31
+B|2025|Leasing|570156000|233192000|2025-03-31
+B|2026|International shipping|50489442000|3789472000|2026-03-31
+B|2026|Hotel and Hotel related business, Reportable segments[member]|10129811000|-280438000|2026-03-31
+B|2026|Leasing, Reportable segments [member]|652393000|197375000|2026-03-31

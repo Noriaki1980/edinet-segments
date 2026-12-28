@@ -1,0 +1,28 @@
+#|9063|岡山県貨物運送株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Freight relevance|39820726000|1317379000|2018-03-31
+B|2018|Oil products sale|1237387000|7137000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|599236000|160031000|2018-03-31
+B|2019|Freight relevance|41161140000|1737921000|2019-03-31
+B|2019|Oil products sale|1348911000|20321000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|804236000|161905000|2019-03-31
+B|2020|Freight relevance|40539952000|1319454000|2020-03-31
+B|2020|Oil products sale|1038932000|-36111000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|819366000|140447000|2020-03-31
+B|2021|Freight relevance|37995836000|1202404000|2021-03-31
+B|2021|Oil products sale|781889000|1825000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|721452000|96070000|2021-03-31
+B|2022|Freight relevance|37510345000|1049519000|2022-03-31
+B|2022|Oil products sale|1006262000|-4354000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|760916000|137791000|2022-03-31
+B|2023|Freight relevance|36543274000|979343000|2023-03-31
+B|2023|Oil products sale|1063753000|1910000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|867458000|122009000|2023-03-31
+B|2024|Freight relevance|35737951000|494947000|2024-03-31
+B|2024|Oil products sale|1117835000|3241000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|837682000|119319000|2024-03-31
+B|2025|Freight relevance|36317845000|744778000|2025-03-31
+B|2025|Oil products sale|1073293000|8569000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|955439000|130486000|2025-03-31
+B|2026|Freight relevance|36896294000|1089348000|2026-03-31
+B|2026|Oil products sale|1011538000|11651000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|991522000|136435000|2026-03-31

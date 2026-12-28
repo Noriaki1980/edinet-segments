@@ -1,0 +1,53 @@
+#|9017|新潟交通株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Transportation business|9839526000|390393000|2018-03-31
+B|2018|Real estate business|3054664000|1327034000|2018-03-31
+B|2018|Product sale business|2054636000|48505000|2018-03-31
+B|2018|Hotel business|1872710000|30140000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3094382000|381230000|2018-03-31
+B|2019|Transportation business|9637996000|177095000|2019-03-31
+B|2019|Real estate business|3045609000|1296911000|2019-03-31
+B|2019|Product sale business|2228259000|61906000|2019-03-31
+B|2019|Hotel business|1889219000|47538000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3016738000|369435000|2019-03-31
+B|2020|Transportation business|9100956000|-102517000|2020-03-31
+B|2020|Real estate business|2869315000|1143930000|2020-03-31
+B|2020|Product sale business|2153255000|59920000|2020-03-31
+B|2020|Hotel business|1688484000|-11158000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2847428000|299425000|2020-03-31
+B|2021|Transportation business|6463181000|-1443343000|2021-03-31
+B|2021|Real estate business|2710583000|1105235000|2021-03-31
+B|2021|Product sale business|1416936000|-79471000|2021-03-31
+B|2021|Hotel business|789273000|-452618000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2250765000|-12390000|2021-03-31
+B|2022|Transportation business|6640572000|-874896000|2022-03-31
+B|2022|Real estate business|2794387000|1079885000|2022-03-31
+B|2022|Product sale business|1400167000|-27951000|2022-03-31
+B|2022|Travel Business|1020893000|-173920000|2022-03-31
+B|2022|Hotel business|856121000|-344024000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1728770000|273661000|2022-03-31
+B|2023|Transportation business|7496402000|-101360000|2023-03-31
+B|2023|Real estate business|2854144000|1125908000|2023-03-31
+B|2023|Product sale business|1925780000|82203000|2023-03-31
+B|2023|Hotel business|1278077000|-100861000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1913947000|400039000|2023-03-31
+B|2023|Travel Business|2001065000|-31743000|2023-03-31
+B|2024|Transportation business|8037328000|124133000|2024-03-31
+B|2024|Real estate business|2873959000|1076143000|2024-03-31
+B|2024|Product sale business|2317682000|126189000|2024-03-31
+B|2024|Hotel business|1628425000|25973000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1844057000|324644000|2024-03-31
+B|2024|Travel Business|2716344000|3164000|2024-03-31
+B|2025|Transportation business|8560395000|529986000|2025-03-31
+B|2025|Real estate business|2643183000|897778000|2025-03-31
+B|2025|Product sale business|2492722000|129063000|2025-03-31
+B|2025|Travel Business|2619284000|14330000|2025-03-31
+B|2025|Hotel business|1678669000|74804000|2025-03-31
+B|2025|Aviation business|785644000|213685000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1218719000|154497000|2025-03-31
+B|2026|Transportation business|8549341000|514329000|2026-03-31
+B|2026|Real estate business|2711736000|1011270000|2026-03-31
+B|2026|Product sale business|2664708000|156358000|2026-03-31
+B|2026|Travel Business|2568314000|54035000|2026-03-31
+B|2026|Hotel business|1772645000|111646000|2026-03-31
+B|2026|Aviation business|798874000|222286000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1266351000|166013000|2026-03-31

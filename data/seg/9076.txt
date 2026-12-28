@@ -1,0 +1,46 @@
+#|9076|セイノーホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Transportation services|443167000000|20965000000|2018-03-31
+B|2018|Vehicle sales|103342000000|4922000000|2018-03-31
+B|2018|Merchandise sales|31575000000|809000000|2018-03-31
+B|2018|Leasing for real estate services|1598000000|1239000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16445000000|920000000|2018-03-31
+B|2019|Transportation services|462459000000|24475000000|2019-03-31
+B|2019|Vehicle sales|102233000000|4850000000|2019-03-31
+B|2019|Merchandise sales|33518000000|829000000|2019-03-31
+B|2019|Leasing for real estate services|1651000000|1334000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18574000000|901000000|2019-03-31
+B|2020|Transportation services|466473000000|23339000000|2020-03-31
+B|2020|Vehicle sales|104664000000|4353000000|2020-03-31
+B|2020|Merchandise sales|32867000000|870000000|2020-03-31
+B|2020|Leasing for real estate services|1732000000|1382000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21389000000|688000000|2020-03-31
+B|2021|Transportation services|441090000000|18375000000|2021-03-31
+B|2021|Vehicle sales|98333000000|4780000000|2021-03-31
+B|2021|Merchandise sales|31034000000|732000000|2021-03-31
+B|2021|Leasing for real estate services|1864000000|1494000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19722000000|485000000|2021-03-31
+B|2022|Transportation services|453253000000|21107000000|2022-03-31
+B|2022|Vehicle sales|98220000000|4491000000|2022-03-31
+B|2022|Merchandise sales|30753000000|789000000|2022-03-31
+B|2022|Leasing for real estate services|2013000000|1508000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23417000000|1194000000|2022-03-31
+B|2023|Transportation services|474701000000|21869000000|2023-03-31
+B|2023|Vehicle sales|94209000000|4709000000|2023-03-31
+B|2023|Merchandise sales|33517000000|800000000|2023-03-31
+B|2023|Leasing for real estate services|2191000000|1614000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26886000000|1174000000|2023-03-31
+B|2024|Transportation services|470237000000|15273000000|2024-03-31
+B|2024|Vehicle sales|108663000000|5808000000|2024-03-31
+B|2024|Merchandise sales|35747000000|948000000|2024-03-31
+B|2024|Leasing for real estate services|2246000000|1648000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25917000000|1394000000|2024-03-31
+B|2025|Transportation services|554126000000|20743000000|2025-03-31
+B|2025|Vehicle sales|115328000000|7161000000|2025-03-31
+B|2025|Merchandise sales|38780000000|1169000000|2025-03-31
+B|2025|Leasing for real estate services|2354000000|1731000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26786000000|1829000000|2025-03-31
+B|2026|Transportation services|630890000000|27425000000|2026-03-31
+B|2026|Vehicle sales|110346000000|6917000000|2026-03-31
+B|2026|Merchandise sales|40926000000|1314000000|2026-03-31
+B|2026|Leasing for real estate services|2456000000|1810000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28345000000|2270000000|2026-03-31

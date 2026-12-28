@@ -1,0 +1,45 @@
+#|9024|株式会社西武ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Urban Transportation and Regional|153566000000|27254000000|2018-03-31
+B|2018|Hotel and Leisure|196337000000|17299000000|2018-03-31
+B|2018|Real Estate|54768000000|15818000000|2018-03-31
+B|2018|Construction|74123000000|4752000000|2018-03-31
+B|2018|Hawaii Business|16192000000|-2002000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35642000000|1048000000|2018-03-31
+B|2019|Urban Transportation and Regional|155027000000|27087000000|2019-03-31
+B|2019|Hotel and Leisure|211089000000|19741000000|2019-03-31
+B|2019|Real Estate|61641000000|20095000000|2019-03-31
+B|2019|Construction|81913000000|5890000000|2019-03-31
+B|2019|Hawaii Business|18173000000|-1377000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38092000000|1252000000|2019-03-31
+B|2020|Urban Transportation and Regional|152898000000|23367000000|2020-03-31
+B|2020|Hotel and Leisure|199973000000|8054000000|2020-03-31
+B|2020|Real Estate|57222000000|18146000000|2020-03-31
+B|2020|Construction|85687000000|5637000000|2020-03-31
+B|2020|Hawaii Business|21158000000|511000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37649000000|604000000|2020-03-31
+B|2021|Urban Transportation and Regional|115346000000|-9817000000|2021-03-31
+B|2021|Hotel and Leisure|80902000000|-53413000000|2021-03-31
+B|2021|Real Estate|42913000000|15422000000|2021-03-31
+B|2021|Construction|74415000000|4058000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23483000000|-7562000000|2021-03-31
+B|2022|Urban Transportation and Regional|123649000000|-5748000000|2022-03-31
+B|2022|Hotel and Leisure|129509000000|-28050000000|2022-03-31
+B|2022|Real Estate|47184000000|19854000000|2022-03-31
+B|2022|Construction|68045000000|3903000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28467000000|-3256000000|2022-03-31
+B|2023|Urban Transportation and Regional|136008000000|2210000000|2023-03-31
+B|2023|Hotel and Leisure|194082000000|4905000000|2023-03-31
+B|2023|Real Estate|63683000000|12679000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34712000000|590000000|2023-03-31
+B|2024|Urban Transportation and Regional|144541000000|13292000000|2024-03-31
+B|2024|Hotel and Leisure|226071000000|19477000000|2024-03-31
+B|2024|Real Estate|68309000000|12716000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38675000000|1440000000|2024-03-31
+B|2025|Real Estate|468672000000|237617000000|2025-03-31
+B|2025|Hotel and Leisure|239881000000|18640000000|2025-03-31
+B|2025|Urban Transportation and Regional|146461000000|11315000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|46116000000|2064000000|2025-03-31
+B|2026|Real Estate|66622000000|12395000000|2026-03-31
+B|2026|Hotel and Leisure|246660000000|22658000000|2026-03-31
+B|2026|Urban Transportation and Regional|150461000000|9546000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|49541000000|1648000000|2026-03-31

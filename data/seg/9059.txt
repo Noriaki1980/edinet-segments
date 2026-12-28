@@ -1,0 +1,37 @@
+#|9059|カンダホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Trucking business|31019149000|1970595000|2018-03-31
+B|2018|International logistics business|8900187000|231260000|2018-03-31
+B|2018|Real-estate leasing business|868625000|449178000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|138523000|87586000|2018-03-31
+B|2019|Trucking business|31935000000|1654000000|2019-03-31
+B|2019|International logistics business|10634000000|251000000|2019-03-31
+B|2019|Real-estate leasing business|837000000|519000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|174000000|88000000|2019-03-31
+B|2020|Trucking business|33181000000|1922000000|2020-03-31
+B|2020|International logistics business|9511000000|167000000|2020-03-31
+B|2020|Real-estate leasing business|876000000|534000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|167000000|85000000|2020-03-31
+B|2021|Trucking business|33581000000|2263000000|2021-03-31
+B|2021|International logistics business|9433000000|470000000|2021-03-31
+B|2021|Real-estate leasing business|873000000|550000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|146000000|58000000|2021-03-31
+B|2022|Trucking business|34719000000|2484000000|2022-03-31
+B|2022|International logistics business|11572000000|985000000|2022-03-31
+B|2022|Real-estate leasing business|863000000|462000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|490000000|59000000|2022-03-31
+B|2023|Trucking business|36924000000|1853000000|2023-03-31
+B|2023|International logistics business|12912000000|1183000000|2023-03-31
+B|2023|Real-estate leasing business|892000000|568000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|892000000|86000000|2023-03-31
+B|2024|Trucking business|38605000000|2699000000|2024-03-31
+B|2024|International logistics business|10621000000|1113000000|2024-03-31
+B|2024|Real-estate leasing business|886000000|551000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1009000000|140000000|2024-03-31
+B|2025|Trucking business|39018000000|2707000000|2025-03-31
+B|2025|International logistics business|11067000000|1088000000|2025-03-31
+B|2025|Real-estate leasing business|899000000|578000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1024000000|108000000|2025-03-31
+B|2026|Trucking business|39400000000|2900000000|2026-03-31
+B|2026|International logistics business|10985000000|1216000000|2026-03-31
+B|2026|Real-estate leasing business|892000000|539000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1088000000|105000000|2026-03-31

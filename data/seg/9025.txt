@@ -1,0 +1,33 @@
+#|9025|鴻池運輸株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Integrated solutions business|192065000000|14014000000|2018-03-31
+B|2018|Domestic logistics business|49028000000|1723000000|2018-03-31
+B|2018|International logistics business|35667000000|970000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|27000000|2018-03-31
+B|2019|Integrated solutions business|203283000000|13738000000|2019-03-31
+B|2019|Domestic logistics business|49693000000|2375000000|2019-03-31
+B|2019|International logistics business|41181000000|1035000000|2019-03-31
+B|2020|Integrated solutions business|214411000000|12564000000|2020-03-31
+B|2020|Domestic logistics business|48248000000|2534000000|2020-03-31
+B|2020|International logistics business|48175000000|768000000|2020-03-31
+B|2021|Integrated solutions business|191699000000|5354000000|2021-03-31
+B|2021|Domestic logistics business|44471000000|2636000000|2021-03-31
+B|2021|International logistics business|56177000000|1724000000|2021-03-31
+B|2022|Integrated solutions business|181342000000|10224000000|2022-03-31
+B|2022|Domestic logistics business|51754000000|2985000000|2022-03-31
+B|2022|International logistics business|68275000000|3268000000|2022-03-31
+B|2023|Integrated solutions business|188873000000|12991000000|2023-03-31
+B|2023|Domestic logistics business|52688000000|3046000000|2023-03-31
+B|2023|International logistics business|70261000000|3554000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15000000|-128000000|2023-03-31
+B|2024|Integrated solutions business|201965000000|17392000000|2024-03-31
+B|2024|Domestic logistics business|53901000000|3081000000|2024-03-31
+B|2024|International logistics business|59136000000|3010000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27000000|-199000000|2024-03-31
+B|2025|Integrated solutions business|216604000000|20589000000|2025-03-31
+B|2025|Domestic logistics business|56717000000|3807000000|2025-03-31
+B|2025|International logistics business|71600000000|4726000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|65000000|-136000000|2025-03-31
+B|2026|Integrated solutions business|231985000000|23864000000|2026-03-31
+B|2026|Domestic logistics business|56513000000|3448000000|2026-03-31
+B|2026|International logistics business|67028000000|3973000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28000000|-89000000|2026-03-31

@@ -1,0 +1,53 @@
+#|9051|センコン物流株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Transportation, Reportable segments[member]|4837583000|27561000|2018-03-31
+B|2018|Warehousing, Reportable segments[member]|2489049000|560268000|2018-03-31
+B|2018|Passenger car selling, Reportable segments[member]|7235139000|206400000|2018-03-31
+B|2018|Renewable energy business,Reportable segments [member]|254701000|66129000|2018-03-31
+B|2018|Agriculture Division, Reportable segment [member]|739808000|-125029000|2018-03-31
+B|2018|Other|316131000|-96527000|2018-03-31
+B|2019|Transportation, Reportable segments[member]|5197905000|42294000|2019-03-31
+B|2019|Warehousing, Reportable segments[member]|2688500000|555632000|2019-03-31
+B|2019|Passenger car selling, Reportable segments[member]|7936501000|227946000|2019-03-31
+B|2019|Other|281809000|-124259000|2019-03-31
+B|2019|Renewable energy business,Reportable segments [member]|250956000|49511000|2019-03-31
+B|2019|Agriculture Division, Reportable segment [member]|59754000|-146077000|2019-03-31
+B|2020|Transportation, Reportable segments[member]|5326525000|48087000|2020-03-31
+B|2020|Warehousing, Reportable segments[member]|3077041000|694883000|2020-03-31
+B|2020|Passenger car selling, Reportable segments[member]|7170020000|120468000|2020-03-31
+B|2020|Renewable energy business,Reportable segments [member]|250356000|67713000|2020-03-31
+B|2020|Agriculture Division, Reportable segment [member]|72099000|-45970000|2020-03-31
+B|2020|Other|297736000|-11648000|2020-03-31
+B|2021|Transportation, Reportable segments[member]|5077047000|77596000|2021-03-31
+B|2021|Warehousing, Reportable segments[member]|3362283000|828893000|2021-03-31
+B|2021|Passenger car selling, Reportable segments[member]|7022784000|183042000|2021-03-31
+B|2021|Renewable energy business,Reportable segments [member]|225066000|63754000|2021-03-31
+B|2021|Agriculture Division, Reportable segment [member]|101066000|-7149000|2021-03-31
+B|2021|Other|282773000|-38012000|2021-03-31
+B|2022|Transportation, Reportable segments[member]|5192483000|-24004000|2022-03-31
+B|2022|Warehousing|3752814000|966167000|2022-03-31
+B|2022|Passenger car selling|7185682000|228906000|2022-03-31
+B|2022|Renewable energy business|233328000|71190000|2022-03-31
+B|2022|Agriculture Division|126501000|3875000|2022-03-31
+B|2022|Other|236655000|7704000|2022-03-31
+B|2023|Transportation|4945525000|-18299000|2023-03-31
+B|2023|Warehousing|3856373000|938723000|2023-03-31
+B|2023|Passenger car selling, Reportable segments[member]|6894500000|222730000|2023-03-31
+B|2023|Renewable energy business|234462000|83317000|2023-03-31
+B|2023|Agriculture Division|136864000|-5091000|2023-03-31
+B|2023|Other|181467000|4897000|2023-03-31
+B|2024|Transportation, Reportable segments[member]|4601257000|24988000|2024-03-31
+B|2024|Warehousing|3840890000|724423000|2024-03-31
+B|2024|Passenger car selling, Reportable segments[member]|8420733000|290823000|2024-03-31
+B|2024|Renewable energy business|232480000|73178000|2024-03-31
+B|2024|Agriculture Division|127017000|-7795000|2024-03-31
+B|2024|Other|321038000|-33400000|2024-03-31
+B|2025|Transportation, Reportable segments[member]|4841738000|156775000|2025-03-31
+B|2025|Warehousing|4105454000|773450000|2025-03-31
+B|2025|Passenger car selling, Reportable segments[member]|9469270000|423279000|2025-03-31
+B|2025|Renewable energy business|228845000|53771000|2025-03-31
+B|2025|Other|179526000|-58315000|2025-03-31
+B|2026|Transportation|5222405000|270540000|2026-03-31
+B|2026|Warehousing|4124742000|782705000|2026-03-31
+B|2026|Passenger car selling, Reportable segments[member]|10120438000|371388000|2026-03-31
+B|2026|Renewable energy business|215918000|53092000|2026-03-31
+B|2026|Other|235520000|-289867000|2026-03-31

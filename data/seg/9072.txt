@@ -1,0 +1,46 @@
+#|9072|ニッコンホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Transportation segment|88771000000|4782000000|2018-03-31
+B|2018|Warehouse segment|27721000000|5980000000|2018-03-31
+B|2018|Packaging segment|44089000000|3921000000|2018-03-31
+B|2018|Test segment|21620000000|3824000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5616000000|249000000|2018-03-31
+B|2019|Transportation segment|93294000000|5467000000|2019-03-31
+B|2019|Warehouse segment|28710000000|6404000000|2019-03-31
+B|2019|Packaging segment|47148000000|4001000000|2019-03-31
+B|2019|Test segment|22213000000|3902000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6325000000|323000000|2019-03-31
+B|2020|Transportation segment|93647000000|5200000000|2020-03-31
+B|2020|Warehouse segment|31056000000|7751000000|2020-03-31
+B|2020|Packaging segment|46882000000|3705000000|2020-03-31
+B|2020|Test segment|22209000000|4001000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5716000000|351000000|2020-03-31
+B|2021|Transportation segment|84553000000|4686000000|2021-03-31
+B|2021|Warehouse segment|32083000000|7549000000|2021-03-31
+B|2021|Packaging segment|40136000000|2365000000|2021-03-31
+B|2021|Test segment|20463000000|2809000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5300000000|921000000|2021-03-31
+B|2022|Transportation segment|90338000000|4498000000|2022-03-31
+B|2022|Warehouse segment|34600000000|8050000000|2022-03-31
+B|2022|Packaging segment|44363000000|2354000000|2022-03-31
+B|2022|Test segment|21863000000|3739000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6993000000|1035000000|2022-03-31
+B|2023|Transportation segment|96744000000|5062000000|2023-03-31
+B|2023|Warehouse segment|37729000000|8422000000|2023-03-31
+B|2023|Packaging segment|49591000000|3008000000|2023-03-31
+B|2023|Test segment|20942000000|2223000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7063000000|1103000000|2023-03-31
+B|2024|Transportation segment|100398000000|5585000000|2024-03-31
+B|2024|Warehouse segment|38863000000|8328000000|2024-03-31
+B|2024|Packaging segment|53809000000|3320000000|2024-03-31
+B|2024|Test segment|22881000000|3329000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6370000000|943000000|2024-03-31
+B|2025|Transportation segment|117963000000|6314000000|2025-03-31
+B|2025|Warehouse segment|40881000000|8558000000|2025-03-31
+B|2025|Packaging segment|57364000000|4248000000|2025-03-31
+B|2025|Test segment|24152000000|3989000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7527000000|-16000000|2025-03-31
+B|2026|Transportation segment|124339000000|7523000000|2026-03-31
+B|2026|Warehouse segment|42976000000|8826000000|2026-03-31
+B|2026|Packaging segment|57648000000|4429000000|2026-03-31
+B|2026|Test segment|24569000000|4016000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20327000000|-1064000000|2026-03-31
