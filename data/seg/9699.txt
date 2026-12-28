@@ -1,0 +1,19 @@
+#|9699|ニシオホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Rental-related business|133012000000|14442000000|2018-09-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3670000000|269000000|2018-09-30
+B|2019|Rental-related business|149126000000|14867000000|2019-09-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4813000000|750000000|2019-09-30
+B|2020|Rental-related business|146955000000|10968000000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4275000000|398000000|2020-09-30
+B|2021|Rental-related business|154021000000|12926000000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7734000000|663000000|2021-09-30
+B|2022|Rental-related business|164180000000|14221000000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6453000000|593000000|2022-09-30
+B|2023|Rental-related business|178631000000|15361000000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7029000000|569000000|2023-09-30
+B|2024|Rental-related business|191440000000|17205000000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7555000000|458000000|2024-09-30
+B|2025|Rental-related business|207157000000|18882000000|2025-09-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7797000000|300000000|2025-09-30
+B|2026|Rental-related business|213401000000|18878000000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1926000000|12000000|2026-09-30

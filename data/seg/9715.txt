@@ -1,0 +1,28 @@
+#|9715|トランス・コスモス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Stand-alone service, Reportable segments[member]|202851000000|5834000000|2018-03-31
+B|2018|Domestic affiliated companies, Reportable segments [member]|15156000000|256000000|2018-03-31
+B|2018|Overseas affiliated companies, Reportable segments [member]|48637000000|-24000000|2018-03-31
+B|2019|Stand-alone service, Reportable segments[member]|209841000000|4415000000|2019-03-31
+B|2019|Domestic affiliated companies, Reportable segments [member]|17183000000|624000000|2019-03-31
+B|2019|Overseas affiliated companies, Reportable segments [member]|57671000000|313000000|2019-03-31
+B|2020|Stand-alone service, Reportable segments[member]|226844000000|7912000000|2020-03-31
+B|2020|Domestic affiliated companies, Reportable segments [member]|24082000000|1362000000|2020-03-31
+B|2020|Overseas affiliated companies, Reportable segments [member]|60943000000|1413000000|2020-03-31
+B|2021|Stand-alone service, Reportable segments[member]|239436000000|11237000000|2021-03-31
+B|2021|Domestic affiliated companies, Reportable segments [member]|32804000000|3603000000|2021-03-31
+B|2021|Overseas affiliated companies, Reportable segments [member]|64165000000|2914000000|2021-03-31
+B|2022|Stand-alone service|237750000000|17839000000|2022-03-31
+B|2022|Domestic affiliated companies|33975000000|3687000000|2022-03-31
+B|2022|Overseas affiliated companies, Reportable segments [member]|82360000000|4342000000|2022-03-31
+B|2023|Stand-alone service, Reportable segments[member]|243448000000|15929000000|2023-03-31
+B|2023|Domestic affiliated companies|36512000000|3741000000|2023-03-31
+B|2023|Overseas affiliated companies|93869000000|3629000000|2023-03-31
+B|2024|Stand-alone service|235612000000|7003000000|2024-03-31
+B|2024|Domestic affiliated companies|35502000000|1920000000|2024-03-31
+B|2024|Overseas affiliated companies|91085000000|2546000000|2024-03-31
+B|2025|Stand-alone service|242956000000|7116000000|2025-03-31
+B|2025|Domestic affiliated companies|36179000000|2866000000|2025-03-31
+B|2025|Overseas affiliated companies|96712000000|4643000000|2025-03-31
+B|2026|Stand-alone service|254286000000|8687000000|2026-03-31
+B|2026|Domestic affiliated companies|39977000000|3337000000|2026-03-31
+B|2026|Overseas affiliated companies|99601000000|4630000000|2026-03-31

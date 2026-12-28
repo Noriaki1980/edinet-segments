@@ -1,0 +1,41 @@
+#|9698|株式会社クレオ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Solutions Service Business|3018000000|414000000|2018-03-31
+B|2018|Contracted Development Business|1404000000|267000000|2018-03-31
+B|2018|West Japan Business|1378000000|139000000|2018-03-31
+B|2018|Systems operation and Service Business|2049000000|133000000|2018-03-31
+B|2018|Support Service Business|4417000000|198000000|2018-03-31
+B|2019|Solutions Service Business|3452000000|593000000|2019-03-31
+B|2019|West Japan Business|1638000000|170000000|2019-03-31
+B|2019|Systems operation and Service Business|2355000000|160000000|2019-03-31
+B|2019|Support Service Business|4470000000|217000000|2019-03-31
+B|2019|Contracted Development Business|1609000000|332000000|2019-03-31
+B|2020|Solutions Service Business|4367000000|876000000|2020-03-31
+B|2020|West Japan Business|1746000000|263000000|2020-03-31
+B|2020|Systems operation and Service Business|2187000000|198000000|2020-03-31
+B|2020|Support Service Business|4696000000|309000000|2020-03-31
+B|2020|Contracted Development Business|1627000000|255000000|2020-03-31
+B|2021|Solutions Service Business|5617000000|1128000000|2021-03-31
+B|2021|Contracted Development Business|2525000000|426000000|2021-03-31
+B|2021|Systems operation and Service Business|2041000000|216000000|2021-03-31
+B|2021|Support Service Business|4561000000|320000000|2021-03-31
+B|2022|Solutions Service Business|5306000000|780000000|2022-03-31
+B|2022|Contracted Development Business|2518000000|467000000|2022-03-31
+B|2022|Systems operation and Service Business|2479000000|325000000|2022-03-31
+B|2022|Support Service Business|4478000000|351000000|2022-03-31
+B|2023|Solutions Service Business|4506000000|510000000|2023-03-31
+B|2023|Systems operation and Service Business|2590000000|375000000|2023-03-31
+B|2023|Support Service Business|4499000000|391000000|2023-03-31
+B|2023|Contracted Development Business|3093000000|567000000|2023-03-31
+B|2024|Solutions Service Business|4709000000|731000000|2024-03-31
+B|2024|Contracted Development Business|3008000000|603000000|2024-03-31
+B|2024|Support Service Business|4606000000|381000000|2024-03-31
+B|2024|Systems operation and Service Business|2027000000|269000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|0|2024-03-31
+B|2025|Solutions Service Business|5058000000|903000000|2025-03-31
+B|2025|Contracted Development Business|3039000000|556000000|2025-03-31
+B|2025|Systems operation and Service Business|2033000000|310000000|2025-03-31
+B|2025|Support Service Business|4390000000|320000000|2025-03-31
+B|2026|Solutions Service Business|5342000000|1019000000|2026-03-31
+B|2026|Contracted Development Business|2786000000|553000000|2026-03-31
+B|2026|Systems operation and Service Business|2165000000|309000000|2026-03-31
+B|2026|Support Service Business|4275000000|275000000|2026-03-31

@@ -1,0 +1,35 @@
+#|9685|KYCOMホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Information technology business|3878769000|194002000|2018-03-31
+B|2018|Real estate business|93531000|38603000|2018-03-31
+B|2018|Rent a car business|166580000|-30742000|2018-03-31
+B|2018|Human resources business|555269000|-59678000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|139883000|-3307000|2018-03-31
+B|2019|Information technology business|4195331000|309064000|2019-03-31
+B|2019|Real estate business|93815000|47462000|2019-03-31
+B|2019|Rent a car business|218556000|-51093000|2019-03-31
+B|2019|Human resources business|331864000|-32318000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|72444000|-5414000|2019-03-31
+B|2020|Information technology business|4387568000|251653000|2020-03-31
+B|2020|Real estate business|109269000|52737000|2020-03-31
+B|2020|Rent a car business|211886000|-77141000|2020-03-31
+B|2021|Information technology business|4814719000|449346000|2021-03-31
+B|2021|Real estate business|171609000|48926000|2021-03-31
+B|2021|Rent a car business|150246000|-29007000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2329000|981000|2021-03-31
+B|2022|Information technology business|4902404000|425261000|2022-03-31
+B|2022|Real estate business|169149000|52856000|2022-03-31
+B|2022|Rent a car business|105487000|-25687000|2022-03-31
+B|2023|Information technology business|5411347000|444569000|2023-03-31
+B|2023|Real estate business|182785000|80360000|2023-03-31
+B|2023|Rent a car business|106420000|-13589000|2023-03-31
+B|2024|Information technology business|5786780000|449485000|2024-03-31
+B|2024|Real estate business|173028000|73768000|2024-03-31
+B|2024|Rent a car business|131741000|4176000|2024-03-31
+B|2025|Information technology business|6104245000|489598000|2025-03-31
+B|2025|Real estate business|154208000|60574000|2025-03-31
+B|2025|Rent a car business|163525000|14353000|2025-03-31
+B|2025|Wireless solution business|348653000|-2200000|2025-03-31
+B|2026|Information technology business|6524833000|410805000|2026-03-31
+B|2026|Real estate business|175138000|93482000|2026-03-31
+B|2026|Rent a car business|172861000|-16303000|2026-03-31
+B|2026|Wireless solution business|351793000|26415000|2026-03-31

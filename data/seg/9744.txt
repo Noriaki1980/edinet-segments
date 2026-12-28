@@ -1,0 +1,19 @@
+#|9744|株式会社メイテックグループホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Engineering Solutions Business|92054813000|10912881000|2018-03-31
+B|2018|Recruiting Placement Business|1563789000|545159000|2018-03-31
+B|2019|Engineering Solutions Business|96100000000|12075000000|2019-03-31
+B|2019|Recruiting Placement Business for Engineers|1636000000|560000000|2019-03-31
+B|2020|Engineering Solutions Business|99453000000|12492000000|2020-03-31
+B|2020|Recruiting Placement Business for Engineers|1542000000|434000000|2020-03-31
+B|2021|Engineering Solutions Business|95509000000|9960000000|2021-03-31
+B|2021|Recruiting Placement Business for Engineers|1116000000|273000000|2021-03-31
+B|2022|Engineering Solutions Business|105702000000|12343000000|2022-03-31
+B|2022|Recruiting Placement Business for Engineers|1438000000|474000000|2022-03-31
+B|2023|Engineering Solutions Business|117446000000|15915000000|2023-03-31
+B|2023|Recruiting Placement Business for Engineers|1622000000|547000000|2023-03-31
+B|2024|Engineering Solutions Business|125607000000|17139000000|2024-03-31
+B|2024|Recruiting Placement Business for Engineers|1369000000|458000000|2024-03-31
+B|2025|Engineering Solutions Business|131608000000|18316000000|2025-03-31
+B|2025|Recruiting Placement Business for Engineers|1460000000|568000000|2025-03-31
+B|2026|Engineering Solutions Business|136368000000|19693000000|2026-03-31
+B|2026|Recruiting Placement Business for Engineers|1317000000|468000000|2026-03-31

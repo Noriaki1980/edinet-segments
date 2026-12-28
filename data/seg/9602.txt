@@ -1,0 +1,38 @@
+#|9602|東宝株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Cinema business, Reportable segments[member]|172961000000|33989000000|2020-02-28
+B|2020|Theatrical business, Reportable segments[member]|17547000000|4082000000|2020-02-28
+B|2020|Real estate business, Reportable segments[member]|67713000000|18670000000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4543000000|78000000|2020-02-28
+B|2020|Cinema business, Reportable segments[member]|172961000000|33989000000|2020-02-29
+B|2020|Theatrical business, Reportable segments[member]|17547000000|4082000000|2020-02-29
+B|2020|Real estate business, Reportable segments[member]|67713000000|18670000000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4543000000|78000000|2020-02-29
+B|2021|Cinema business, Reportable segments[member]|116197000000|10351000000|2021-02-28
+B|2021|Theatrical business, Reportable segments[member]|7948000000|-1066000000|2021-02-28
+B|2021|Real estate business, Reportable segments[member]|65124000000|17062000000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2678000000|-320000000|2021-02-28
+B|2022|Cinema business|144781000000|24894000000|2022-02-28
+B|2022|Theatrical business, Reportable segments[member]|15157000000|2472000000|2022-02-28
+B|2022|Real estate business|65832000000|16657000000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2596000000|-90000000|2022-02-28
+B|2023|Cinema business|158015000000|29075000000|2023-02-28
+B|2023|Theatrical business|18202000000|2774000000|2023-02-28
+B|2023|Real estate business|66913000000|17572000000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1163000000|130000000|2023-02-28
+B|2024|Cinema business|192794000000|44709000000|2024-02-28
+B|2024|Theatrical business|20153000000|3115000000|2024-02-28
+B|2024|Real estate business|69142000000|17610000000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1256000000|174000000|2024-02-28
+B|2024|Cinema business|192794000000|44709000000|2024-02-29
+B|2024|Theatrical business|20153000000|3115000000|2024-02-29
+B|2024|Real estate business|69142000000|17610000000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1256000000|174000000|2024-02-29
+B|2025|Cinema business|209253000000|50807000000|2025-02-28
+B|2025|Theatrical business|22890000000|4129000000|2025-02-28
+B|2025|Real estate business|79653000000|16826000000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1372000000|162000000|2025-02-28
+B|2026|Film business|182617000000|37302000000|2026-02-28
+B|2026|IP and Anime business|75265000000|17296000000|2026-02-28
+B|2026|Theatrical business|22310000000|3463000000|2026-02-28
+B|2026|Real estate business|79179000000|19030000000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1291000000|66000000|2026-02-28

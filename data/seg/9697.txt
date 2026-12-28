@@ -1,0 +1,37 @@
+#|9697|株式会社カプコン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Degital contents, Reportable segment [member]|74141000000|19103000000|2018-03-31
+B|2018|Arcade operations, Reportable segment [member]|10231000000|879000000|2018-03-31
+B|2018|Amusement equipments, Reportable segment [member]|7803000000|-764000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2338000000|1126000000|2018-03-31
+B|2019|Degital contents, Reportable segment [member]|82982000000|23315000000|2019-03-31
+B|2019|Amusement equipments, Reportable segment [member]|3422000000|-2668000000|2019-03-31
+B|2019|Arcade operations, Reportable segment [member]|11050000000|1096000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2575000000|811000000|2019-03-31
+B|2020|Degital contents, Reportable segment [member]|59942000000|24161000000|2020-03-31
+B|2020|Amusement equipments, Reportable segment [member]|6533000000|2085000000|2020-03-31
+B|2020|Arcade operations, Reportable segment [member]|12096000000|1211000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3018000000|544000000|2020-03-31
+B|2021|Degital contents, Reportable segment [member]|75300000000|37002000000|2021-03-31
+B|2021|Amusement equipments, Reportable segment [member]|7090000000|2407000000|2021-03-31
+B|2021|Arcade operations, Reportable segment [member]|9871000000|149000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3045000000|987000000|2021-03-31
+B|2022|Degital contents|87534000000|45359000000|2022-03-31
+B|2022|Amusement equipments|5749000000|2348000000|2022-03-31
+B|2022|Arcade operations|12404000000|652000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4366000000|1517000000|2022-03-31
+B|2023|Degital contents|98158000000|53504000000|2023-03-31
+B|2023|Amusement equipments|7801000000|3433000000|2023-03-31
+B|2023|Arcade operations|15609000000|1227000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4360000000|1433000000|2023-03-31
+B|2024|Degital contents|119841000000|59831000000|2024-03-31
+B|2024|Amusement equipments|9020000000|4117000000|2024-03-31
+B|2024|Arcade operations|19343000000|1868000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4204000000|883000000|2024-03-31
+B|2025|Degital contents|125128000000|65172000000|2025-03-31
+B|2025|Amusement equipments|15613000000|6701000000|2025-03-31
+B|2025|Arcade operations|22750000000|2432000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6111000000|2484000000|2025-03-31
+B|2026|Degital contents|144277000000|70618000000|2026-03-31
+B|2026|Amusement equipments|17780000000|10033000000|2026-03-31
+B|2026|Arcade operations|25656000000|3201000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7650000000|3645000000|2026-03-31

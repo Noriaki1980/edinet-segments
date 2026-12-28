@@ -1,0 +1,40 @@
+#|9731|株式会社白洋舍|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Cleaning, Reportable segments [member]|23951000000|1029000000|2017-12-31
+B|2017|Rental, Reportable segments [member]|23159000000|1570000000|2017-12-31
+B|2017|Real estate, Reportable segments [member]|639000000|442000000|2017-12-31
+B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2987000000|247000000|2017-12-31
+B|2018|Cleaning, Reportable segments [member]|23827000000|1101000000|2018-12-31
+B|2018|Rental, Reportable segments [member]|23479000000|1260000000|2018-12-31
+B|2018|Real estate, Reportable segments [member]|532000000|373000000|2018-12-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2977000000|227000000|2018-12-31
+B|2019|Cleaning, Reportable segments [member]|22986000000|620000000|2019-12-31
+B|2019|Rental, Reportable segments [member]|23748000000|1079000000|2019-12-31
+B|2019|Real estate, Reportable segments [member]|531000000|363000000|2019-12-31
+B|2019|Goods sales, Reportable segment [member]|852000000|239000000|2019-12-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2154000000|26000000|2019-12-31
+B|2020|Cleaning, Reportable segments [member]|18538000000|-1220000000|2020-12-31
+B|2020|Rental, Reportable segments [member]|17356000000|-1934000000|2020-12-31
+B|2020|Real estate, Reportable segments [member]|515000000|356000000|2020-12-31
+B|2020|Goods sales, Reportable segment [member]|729000000|120000000|2020-12-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2006000000|-40000000|2020-12-31
+B|2021|Cleaning|17136000000|-418000000|2021-12-31
+B|2021|Rental, Reportable segments [member]|15853000000|-1004000000|2021-12-31
+B|2021|Real estate|493000000|416000000|2021-12-31
+B|2021|Goods sales|448000000|91000000|2021-12-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1199000000|-22000000|2021-12-31
+B|2022|Cleaning|17978000000|1167000000|2022-12-31
+B|2022|Rental|20282000000|1024000000|2022-12-31
+B|2022|Real estate|483000000|400000000|2022-12-31
+B|2022|Goods sales|435000000|53000000|2022-12-31
+B|2023|Cleaning|17901000000|1673000000|2023-12-31
+B|2023|Rental|24314000000|1833000000|2023-12-31
+B|2023|Real estate|481000000|356000000|2023-12-31
+B|2023|Goods sales|574000000|79000000|2023-12-31
+B|2024|Cleaning|16581000000|1807000000|2024-12-31
+B|2024|Rental|25885000000|2135000000|2024-12-31
+B|2024|Real estate|487000000|363000000|2024-12-31
+B|2024|Goods sales|625000000|44000000|2024-12-31
+B|2025|Cleaning|16659000000|1802000000|2025-12-31
+B|2025|Rental|27055000000|2402000000|2025-12-31
+B|2025|Real estate|487000000|350000000|2025-12-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|422000000|78000000|2025-12-31

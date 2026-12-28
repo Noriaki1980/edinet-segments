@@ -1,0 +1,20 @@
+#|9658|株式会社ビジネスブレイン太田昭和|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Consulting and System Integration Service|16920031000|747329000|2018-03-31
+B|2018|Managed Service(BPO)|6588524000|411934000|2018-03-31
+B|2019|Consulting and System Integration Service|17734369000|1258467000|2019-03-31
+B|2019|Managed Service(BPO)|7084244000|467664000|2019-03-31
+B|2020|Consulting and System Integration Service|20638607000|1670649000|2020-03-31
+B|2020|Managed Service(BPO)|7712561000|434670000|2020-03-31
+B|2021|Consulting/System Development, Reportable segment|21502519000|1691294000|2021-03-31
+B|2021|BPO Services, Reportable segment|7656077000|501619000|2021-03-31
+B|2022|Consulting/System Development, Reportable segment|24427376000|2168490000|2022-03-31
+B|2022|BPO Services, Reportable segment|7918188000|576088000|2022-03-31
+B|2023|Consulting/System Development, Reportable segment|28983314000|2544497000|2023-03-31
+B|2023|BPO Services, Reportable segment|8079189000|674954000|2023-03-31
+B|2024|Consulting/System Development, Reportable segment|25723377000|1820737000|2024-03-31
+B|2024|BPO Services, Reportable segment|8494514000|739866000|2024-03-31
+B|2025|Consulting/System Development, Reportable segment|27602150000|2211431000|2025-03-31
+B|2025|BPO Services, Reportable segment|11201482000|661101000|2025-03-31
+B|2026|Consulting/System Development, Reportable segment|23105176000|2427591000|2026-03-31
+B|2026|SES Co-Creation Business|8968817000|418060000|2026-03-31
+B|2026|BPO Services, Reportable segment|10025527000|915611000|2026-03-31

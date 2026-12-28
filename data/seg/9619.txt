@@ -1,0 +1,58 @@
+#|9619|株式会社イチネンホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automotive integrated service business|46773000000|3728000000|2018-03-31
+B|2018|Chemical business|11097000000|1280000000|2018-03-31
+B|2018|Parking business|5411000000|704000000|2018-03-31
+B|2018|Tools and Equipments business|12892000000|120000000|2018-03-31
+B|2018|Synthetic resins business|5071000000|112000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|132000000|-44000000|2018-03-31
+B|2019|Chemical business|10965000000|1154000000|2019-03-31
+B|2019|Tools and Equipments business|17285000000|285000000|2019-03-31
+B|2019|Synthetic resins business|5147000000|229000000|2019-03-31
+B|2019|Automotive integrated service business|48545000000|3807000000|2019-03-31
+B|2019|Parking business|5651000000|869000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|177000000|-90000000|2019-03-31
+B|2020|Chemical business|11299000000|1366000000|2020-03-31
+B|2020|Tools and Equipments business|24639000000|317000000|2020-03-31
+B|2020|Synthetic resins business|7004000000|268000000|2020-03-31
+B|2020|Automotive integrated service business|49783000000|4379000000|2020-03-31
+B|2020|Parking business|5725000000|724000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|262000000|-178000000|2020-03-31
+B|2021|Chemical business|10688000000|1180000000|2021-03-31
+B|2021|Tools and Equipments business|33818000000|891000000|2021-03-31
+B|2021|Synthetic resins business|11212000000|617000000|2021-03-31
+B|2021|Automotive integrated service business|51511000000|4763000000|2021-03-31
+B|2021|Parking business|5086000000|233000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|301000000|-185000000|2021-03-31
+B|2022|Chemical business|10992000000|1213000000|2022-03-31
+B|2022|Tools and Equipments business|35126000000|690000000|2022-03-31
+B|2022|Synthetic resins business|14194000000|1126000000|2022-03-31
+B|2022|Automotive integrated service business|53606000000|5240000000|2022-03-31
+B|2022|Parking business|5571000000|473000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1151000000|-139000000|2022-03-31
+B|2023|Chemical business|11264000000|1029000000|2023-03-31
+B|2023|Tools and Equipments business|36202000000|525000000|2023-03-31
+B|2023|Synthetic resins business|12269000000|161000000|2023-03-31
+B|2023|Automotive integrated service business|59039000000|6269000000|2023-03-31
+B|2023|Parking business|6917000000|954000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2128000000|-99000000|2023-03-31
+B|2024|Chemical business|11287000000|998000000|2024-03-31
+B|2024|Synthetic resins business|17323000000|339000000|2024-03-31
+B|2024|Agriculture related business|5672000000|167000000|2024-03-31
+B|2024|Automotive integrated service business|58416000000|5794000000|2024-03-31
+B|2024|Parking business|7497000000|1121000000|2024-03-31
+B|2024|Tools and Equipments business|35980000000|384000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2074000000|216000000|2024-03-31
+B|2025|Chemical business|11197000000|848000000|2025-03-31
+B|2025|Synthetic resins business|19015000000|336000000|2025-03-31
+B|2025|Agriculture related business|17570000000|1168000000|2025-03-31
+B|2025|Automotive integrated service business|61125000000|6547000000|2025-03-31
+B|2025|Parking business|7905000000|1265000000|2025-03-31
+B|2025|Tools and Equipments business|35954000000|-141000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2152000000|236000000|2025-03-31
+B|2026|Chemical business|11384000000|1061000000|2026-03-31
+B|2026|Synthetic resins business|19014000000|-170000000|2026-03-31
+B|2026|Agriculture related business|19634000000|1453000000|2026-03-31
+B|2026|Automotive integrated service business|63885000000|6769000000|2026-03-31
+B|2026|Parking business|8169000000|1436000000|2026-03-31
+B|2026|Tools and Equipments business|37808000000|251000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2357000000|100000000|2026-03-31

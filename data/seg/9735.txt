@@ -1,0 +1,64 @@
+#|9735|セコム株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Security services, Reportable segments [member]|545789000000|115646000000|2018-03-31
+B|2018|Fire protection services, Reportable segments [member]|136558000000|15632000000|2018-03-31
+B|2018|Medical services, Reportable segments [member]|70987000000|5429000000|2018-03-31
+B|2018|Insurance services, Reportable segments [member]|43249000000|1354000000|2018-03-31
+B|2018|Geographic information services, Reportable segments [member]|50905000000|2060000000|2018-03-31
+B|2018|BPO-ICT, Reportable segments [member]|69741000000|7252000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|53391000000|5065000000|2018-03-31
+B|2019|Fire protection services, Reportable segments [member]|140257000000|14131000000|2019-03-31
+B|2019|Geospatial information services, Reportable segments [member]|51591000000|2716000000|2019-03-31
+B|2019|Security services, Reportable segments [member]|558388000000|114183000000|2019-03-31
+B|2019|Medical services, Reportable segments [member]|72276000000|5129000000|2019-03-31
+B|2019|Insurance services, Reportable segments [member]|44811000000|-377000000|2019-03-31
+B|2019|BPO-ICT, Reportable segments [member]|92120000000|8130000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54376000000|4445000000|2019-03-31
+B|2020|Fire protection services, Reportable segments [member]|152396000000|18154000000|2020-03-31
+B|2020|Geospatial information services, Reportable segments [member]|53941000000|3578000000|2020-03-31
+B|2020|Security services, Reportable segments [member]|569317000000|115829000000|2020-03-31
+B|2020|Medical services, Reportable segments [member]|76218000000|5488000000|2020-03-31
+B|2020|Insurance services, Reportable segments [member]|47319000000|1637000000|2020-03-31
+B|2020|BPO-ICT, Reportable segments [member]|101211000000|9876000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|59666000000|5978000000|2020-03-31
+B|2021|Fire protection services, Reportable segments [member]|142660000000|12972000000|2021-03-31
+B|2021|Geospatial information services, Reportable segments [member]|54821000000|4716000000|2021-03-31
+B|2021|Security services, Reportable segments [member]|561531000000|113331000000|2021-03-31
+B|2021|Medical services, Reportable segments [member]|71624000000|4104000000|2021-03-31
+B|2021|Insurance services, Reportable segments [member]|49491000000|793000000|2021-03-31
+B|2021|BPO-ICT, Reportable segments [member]|112025000000|11805000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43742000000|5558000000|2021-03-31
+B|2022|Fire protection services, Reportable segments [member]|148803000000|14788000000|2022-03-31
+B|2022|Geospatial information services, Reportable segments [member]|56371000000|4085000000|2022-03-31
+B|2022|Security services, Reportable segments [member]|558093000000|116139000000|2022-03-31
+B|2022|Medical services, Reportable segments [member]|74575000000|5661000000|2022-03-31
+B|2022|Insurance services, Reportable segments [member]|52691000000|1007000000|2022-03-31
+B|2022|BPO-ICT, Reportable segments [member]|115683000000|13179000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43640000000|5975000000|2022-03-31
+B|2023|Fire protection services, Reportable segments [member]|145662000000|11497000000|2023-03-31
+B|2023|Geospatial information services|62085000000|6781000000|2023-03-31
+B|2023|Security services|583338000000|111501000000|2023-03-31
+B|2023|Medical services, Reportable segments [member]|77623000000|5873000000|2023-03-31
+B|2023|Insurance services|55560000000|1037000000|2023-03-31
+B|2023|BPO-ICT|128082000000|11643000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|48953000000|6666000000|2023-03-31
+B|2024|Fire protection services|160602000000|15372000000|2024-03-31
+B|2024|Geospatial information services|60500000000|5321000000|2024-03-31
+B|2024|Security services|614083000000|112736000000|2024-03-31
+B|2024|Medical services|80124000000|5178000000|2024-03-31
+B|2024|Insurance services|58146000000|2552000000|2024-03-31
+B|2024|BPO-ICT|127228000000|11848000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54053000000|7362000000|2024-03-31
+B|2025|Fire protection services, Reportable segments [member]|177095000000|20109000000|2025-03-31
+B|2025|Geospatial information services|58372000000|3460000000|2025-03-31
+B|2025|Security services|633392000000|114990000000|2025-03-31
+B|2025|Medical services, Reportable segments [member]|86250000000|5397000000|2025-03-31
+B|2025|Insurance services|59356000000|4228000000|2025-03-31
+B|2025|BPO-ICT|128456000000|9165000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|57018000000|8633000000|2025-03-31
+B|2026|Fire protection services|186884000000|24748000000|2026-03-31
+B|2026|Geospatial information services, Reportable segments [member]|60645000000|5395000000|2026-03-31
+B|2026|Security services|660602000000|123826000000|2026-03-31
+B|2026|Medical services|92086000000|6239000000|2026-03-31
+B|2026|Insurance services, Reportable segments [member]|65401000000|5970000000|2026-03-31
+B|2026|BPO-ICT|129901000000|8988000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|61375000000|9290000000|2026-03-31

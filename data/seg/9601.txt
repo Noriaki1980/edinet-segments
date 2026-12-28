@@ -1,0 +1,37 @@
+#|9601|松竹株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Motion pictures|55198000000|2237000000|2020-02-28
+B|2020|Theatre|28621000000|742000000|2020-02-28
+B|2020|Real estate|11589000000|5045000000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2069000000|-148000000|2020-02-28
+B|2020|Motion pictures|54961000000|2179000000|2020-02-29
+B|2020|Theatre|26557000000|681000000|2020-02-29
+B|2020|Real estate|11198000000|4991000000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4761000000|22000000|2020-02-29
+B|2021|Motion pictures|31827000000|-2761000000|2021-02-28
+B|2021|Theatre|7317000000|-4268000000|2021-02-28
+B|2021|Real estate|11931000000|5379000000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1359000000|-886000000|2021-02-28
+B|2022|Motion pictures|40648000000|-1890000000|2022-02-28
+B|2022|Theatre|15728000000|-4068000000|2022-02-28
+B|2022|Real estate|11992000000|5038000000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3465000000|-197000000|2022-02-28
+B|2023|Motion pictures|41284000000|-1371000000|2023-02-28
+B|2023|Theatre|22668000000|-1059000000|2023-02-28
+B|2023|Real estate|12026000000|5107000000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2233000000|-529000000|2023-02-28
+B|2024|Motion pictures business|45810000000|2561000000|2024-02-28
+B|2024|Theatre business|24356000000|-704000000|2024-02-28
+B|2024|Real estate business|12839000000|5506000000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2422000000|-556000000|2024-02-28
+B|2024|Motion pictures|45810000000|2561000000|2024-02-29
+B|2024|Theatre|24356000000|-704000000|2024-02-29
+B|2024|Real estate|12839000000|5506000000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2422000000|-556000000|2024-02-29
+B|2025|Motion pictures business|43739000000|435000000|2025-02-28
+B|2025|Theatre business|23802000000|-1182000000|2025-02-28
+B|2025|Real estate business|13955000000|5810000000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2476000000|-234000000|2025-02-28
+B|2026|Motion pictures business|52949000000|2519000000|2026-02-28
+B|2026|Theatre business|27275000000|1723000000|2026-02-28
+B|2026|Real estate business|14618000000|5152000000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3405000000|162000000|2026-02-28

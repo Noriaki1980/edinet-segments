@@ -1,0 +1,46 @@
+#|9733|株式会社ナガセ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|High school student section|27651671000|5794451000|2018-03-31
+B|2018|Primary and secondary student section|8212861000|1054790000|2018-03-31
+B|2018|Swimming school section|7421969000|882705000|2018-03-31
+B|2018|Business school section|1421250000|492325000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1241614000|266403000|2018-03-31
+B|2019|High school student section|26987663000|3807822000|2019-03-31
+B|2019|Primary and secondary student section|8592603000|817419000|2019-03-31
+B|2019|Swimming school section|7494413000|566078000|2019-03-31
+B|2019|Business school section|1539578000|578787000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1068243000|253370000|2019-03-31
+B|2020|High school student section|26832856000|5477996000|2020-03-31
+B|2020|Primary and secondary student section|8696387000|1368938000|2020-03-31
+B|2020|Swimming school section|7141520000|475995000|2020-03-31
+B|2020|Business school section|1550966000|566686000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|960411000|313964000|2020-03-31
+B|2021|High school student section|28503000000|6974000000|2021-03-31
+B|2021|Primary and secondary student section|9309000000|2040000000|2021-03-31
+B|2021|Swimming school section|5648000000|128000000|2021-03-31
+B|2021|Business school section|1556000000|649000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|835000000|-656000000|2021-03-31
+B|2022|High school student section|29685000000|7100000000|2022-03-31
+B|2022|Primary and secondary student section|10506000000|2493000000|2022-03-31
+B|2022|Swimming school section|6584000000|61000000|2022-03-31
+B|2022|Business school section|1609000000|361000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1019000000|-482000000|2022-03-31
+B|2023|High school student section|28152000000|5679000000|2023-03-31
+B|2023|Primary and secondary student section|11495000000|2786000000|2023-03-31
+B|2023|Swimming school section|9898000000|378000000|2023-03-31
+B|2023|Business school section|1641000000|397000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1166000000|-221000000|2023-03-31
+B|2024|High school student section|26561000000|4140000000|2024-03-31
+B|2024|Primary and secondary student section|13140000000|2532000000|2024-03-31
+B|2024|Swimming school section|9909000000|537000000|2024-03-31
+B|2024|Business school section|2124000000|780000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1251000000|269000000|2024-03-31
+B|2025|High school student section|26954000000|4671000000|2025-03-31
+B|2025|Primary and secondary student section|13076000000|2670000000|2025-03-31
+B|2025|Sports business section|11866000000|494000000|2025-03-31
+B|2025|Business school section|1985000000|493000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1372000000|329000000|2025-03-31
+B|2026|High school student section|29487000000|5747000000|2026-03-31
+B|2026|Primary and secondary student section|13351000000|2694000000|2026-03-31
+B|2026|Sports business section|17798000000|548000000|2026-03-31
+B|2026|Business school section|2000000000|505000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1545000000|363000000|2026-03-31

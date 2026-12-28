@@ -1,0 +1,36 @@
+#|9759|株式会社ＮＳＤ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|System solution services, Reportable segments [member]|57704891000|7845286000|2018-03-31
+B|2018|Real estate services, Reportable segments [member]|375670000|119125000|2018-03-31
+B|2019|System solution services, Reportable segments [member]|61573286000|8547102000|2019-03-31
+B|2019|Real estate services, Reportable segments [member]|371530000|162264000|2019-03-31
+B|2020|Finance, Reportable segment [member]|20560273000|3398201000|2020-03-31
+B|2020|Industry and Social Infrastructure, Reportable segment [member]|29745729000|4750745000|2020-03-31
+B|2020|IT infrastructure, Reportable segment [member]|7650535000|1117662000|2020-03-31
+B|2020|Solution business, Reportable segment [member]|7107443000|494566000|2020-03-31
+B|2021|Finance IT, Reportable segment [member]|20790995000|3597472000|2021-03-31
+B|2021|Industry and Social Infrastructure IT, Reportable segment [member]|30253669000|4694334000|2021-03-31
+B|2021|IT infrastructure, Reportable segment [member]|8052397000|1166679000|2021-03-31
+B|2021|Solution business, Reportable segment [member]|7087284000|572861000|2021-03-31
+B|2022|Finance IT, Reportable segment [member]|22307299000|3991807000|2022-03-31
+B|2022|Industry and Social Infrastructure IT, Reportable segment [member]|32299363000|5569420000|2022-03-31
+B|2022|IT infrastructure, Reportable segment [member]|9347532000|1518191000|2022-03-31
+B|2022|Solution business, Reportable segment [member]|7233870000|604363000|2022-03-31
+B|2023|Finance IT, Reportable segment [member]|24561496000|4522144000|2023-03-31
+B|2023|Industry and Social Infrastructure IT|35337201000|5919184000|2023-03-31
+B|2023|IT infrastructure|10263513000|1750161000|2023-03-31
+B|2023|Solution business|7819980000|702282000|2023-03-31
+B|2024|Finance IT|30889000000|5739000000|2024-03-31
+B|2024|Industry IT|23685000000|2931000000|2024-03-31
+B|2024|Social Infrastructure IT|20306000000|3963000000|2024-03-31
+B|2024|IT infrastructure|11839000000|2055000000|2024-03-31
+B|2024|Solution business|14542000000|870000000|2024-03-31
+B|2025|Finance IT|32487000000|6326000000|2025-03-31
+B|2025|Industry IT|25182000000|3746000000|2025-03-31
+B|2025|Social Infrastructure IT|22398000000|4552000000|2025-03-31
+B|2025|IT infrastructure|12324000000|2167000000|2025-03-31
+B|2025|Solution business|15398000000|772000000|2025-03-31
+B|2026|Finance IT|35073000000|6774000000|2026-03-31
+B|2026|Industry IT|27671000000|4410000000|2026-03-31
+B|2026|Social Infrastructure IT|24147000000|4759000000|2026-03-31
+B|2026|IT infrastructure|13214000000|2309000000|2026-03-31
+B|2026|Solution business|17707000000|1488000000|2026-03-31

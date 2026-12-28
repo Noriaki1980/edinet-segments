@@ -1,0 +1,37 @@
+#|9743|株式会社丹青社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Commercial And Other Facility Market|44202238000|2539158000|2018-01-31
+B|2018|Chain Store Market|19516628000|1145592000|2018-01-31
+B|2018|Cultural Facility Market|10792307000|694662000|2018-01-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|645451000|205870000|2018-01-31
+B|2019|Commercial And Other Facility Market|49870017000|2648344000|2019-01-31
+B|2019|Chain Store Market|21234997000|1484583000|2019-01-31
+B|2019|Cultural Facility Market|10884773000|641232000|2019-01-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|687583000|239029000|2019-01-31
+B|2020|Commercial And Other Facility Market|49880782000|4017829000|2020-01-31
+B|2020|Chain Store Market|21501121000|1234746000|2020-01-31
+B|2020|Cultural Facility Market|9855872000|237852000|2020-01-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|441045000|176082000|2020-01-31
+B|2021|Commercial And Other Facility Market|40016575000|3629298000|2021-01-31
+B|2021|Chain Store Market|19598704000|939188000|2021-01-31
+B|2021|Cultural Facility Market|9250408000|388372000|2021-01-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|360193000|90388000|2021-01-31
+B|2022|Commercial And Other Facility Market|32547897000|982946000|2022-01-31
+B|2022|Chain Store Market|19726675000|582291000|2022-01-31
+B|2022|Cultural Facility Market|10089596000|384459000|2022-01-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|350191000|71735000|2022-01-31
+B|2023|Commercial And Other Facility Market|36144847000|123046000|2023-01-31
+B|2023|Chain Store Market|18269771000|336396000|2023-01-31
+B|2023|Cultural Facility Market|9409680000|70906000|2023-01-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|397153000|83404000|2023-01-31
+B|2024|Commercial And Other Facility Market|46823220000|2341915000|2024-01-31
+B|2024|Chain Store Market|23282070000|1125992000|2024-01-31
+B|2024|Cultural Facility Market|10672922000|293558000|2024-01-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|422732000|114132000|2024-01-31
+B|2025|Commercial And Other Facility Market|54395702000|3295285000|2025-01-31
+B|2025|Chain Store Market|27074673000|1829004000|2025-01-31
+B|2025|Cultural Facility Market|9925291000|-95633000|2025-01-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|462774000|111698000|2025-01-31
+B|2026|Commercial And Other Facility Market|72154000000|6808000000|2026-01-31
+B|2026|Chain Store Market|25619000000|1984000000|2026-01-31
+B|2026|Cultural Facility Market|8929000000|-616000000|2026-01-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|519000000|174000000|2026-01-31

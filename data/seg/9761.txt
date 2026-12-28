@@ -1,0 +1,11 @@
+#|9761|東海リース株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Japan, Reportable segments[member]|13999861000|438775000|2017-03-31
+B|2017|China, Reportable segments [member]|223085000|-58559000|2017-03-31
+B|2018|Japan, Reportable segments[member]|14727894000|490440000|2018-03-31
+B|2018|China, Reportable segments [member]|231008000|-34845000|2018-03-31
+B|2019|Japan, Reportable segments[member]|14518299000|344560000|2019-03-31
+B|2019|China, Reportable segments [member]|154754000|-40282000|2019-03-31
+B|2020|Japan, Reportable segments[member]|14319520000|464811000|2020-03-31
+B|2020|China, Reportable segments [member]|120310000|-83310000|2020-03-31
+B|2021|Japan, Reportable segments[member]|15054281000|596568000|2021-03-31
+B|2021|China, Reportable segments [member]|41741000|6724000|2021-03-31

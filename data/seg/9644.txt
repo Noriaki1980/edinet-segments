@@ -1,0 +1,5 @@
+#|9644|株式会社タナベコンサルティンググループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-03-31 · 2 FYs
+B|2020|Management Consulting Business|5577875000|1466171000|2020-03-31
+B|2020|Sales Promotion Consulting Business|3816555000|169323000|2020-03-31
+B|2021|Management Consulting Business|5642471000|1098434000|2021-03-31
+B|2021|Marketing Consulting Business|3571061000|83899000|2021-03-31

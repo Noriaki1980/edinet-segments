@@ -1,0 +1,28 @@
+#|9661|株式会社歌舞伎座|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Leasing, Reportable segments [member]|1908545000|719999000|2020-02-28
+B|2020|Dining room and food and beverage, Reportable segments [member]|727706000|29636000|2020-02-28
+B|2020|Shop, Reportable segments [member]|1106700000|58884000|2020-02-28
+B|2020|Leasing, Reportable segments [member]|1908545000|719999000|2020-02-29
+B|2020|Dining room and food and beverage, Reportable segments [member]|727706000|29636000|2020-02-29
+B|2020|Shop, Reportable segments [member]|1106700000|58884000|2020-02-29
+B|2021|Leasing, Reportable segments [member]|1750961000|487313000|2021-02-28
+B|2021|Dining room and food and beverage, Reportable segments [member]|87957000|-192438000|2021-02-28
+B|2021|Shop, Reportable segments [member]|267286000|-172034000|2021-02-28
+B|2022|Leasing, Reportable segments [member]|1880122000|656178000|2022-02-28
+B|2022|Dining room and food and beverage|156393000|-149092000|2022-02-28
+B|2022|Shop, Reportable segments [member]|433252000|-112103000|2022-02-28
+B|2023|Leasing|1858783000|643462000|2023-02-28
+B|2023|Dining room and food and beverage|404337000|-101621000|2023-02-28
+B|2023|Shop|438872000|-47553000|2023-02-28
+B|2024|Leasing|1895690000|694678000|2024-02-28
+B|2024|Dining room and food and beverage|576149000|-20028000|2024-02-28
+B|2024|Shop|580976000|56304000|2024-02-28
+B|2024|Leasing, Reportable segments [member]|1895690000|694678000|2024-02-29
+B|2024|Dining room and food and beverage|576149000|-20028000|2024-02-29
+B|2024|Shop|580976000|56304000|2024-02-29
+B|2025|Leasing|1900418000|575752000|2025-02-28
+B|2025|Dining room and food and beverage|584024000|17028000|2025-02-28
+B|2025|Shop|622106000|111350000|2025-02-28
+B|2026|Leasing|2026197000|616898000|2026-02-28
+B|2026|Dining room and food and beverage|791376000|73118000|2026-02-28
+B|2026|Shop|815083000|186021000|2026-02-28

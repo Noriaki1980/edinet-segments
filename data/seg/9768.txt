@@ -1,0 +1,40 @@
+#|9768|いであ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Environmental consultant business, Reportable segments[member]|11098286000|528424000|2017-12-31
+B|2017|Construction consultant business, Reportable segments[member]|5691541000|437382000|2017-12-31
+B|2017|Information system business, Reportable segments[member]|513525000|24589000|2017-12-31
+B|2017|Real estate business, Reportable segments[member]|212228000|161447000|2017-12-31
+B|2018|Environmental consultant business, Reportable segments[member]|11817468000|743127000|2018-12-31
+B|2018|Construction consultant business, Reportable segments[member]|5929592000|477189000|2018-12-31
+B|2018|Information system business, Reportable segments[member]|507192000|17690000|2018-12-31
+B|2018|Real estate business, Reportable segments[member]|214664000|168064000|2018-12-31
+B|2019|Environmental consultant business, Reportable segments[member]|11923432000|1020010000|2019-12-31
+B|2019|Construction consultant business, Reportable segments[member]|6974754000|730033000|2019-12-31
+B|2019|Information system business, Reportable segments[member]|521102000|28096000|2019-12-31
+B|2019|Real estate business, Reportable segments[member]|215374000|154240000|2019-12-31
+B|2020|Environmental consultant business, Reportable segments[member]|12300487000|1167032000|2020-12-31
+B|2020|Construction consultant business, Reportable segments[member]|7080648000|852835000|2020-12-31
+B|2020|Information system business, Reportable segments[member]|450358000|12618000|2020-12-31
+B|2020|Real estate business, Reportable segments[member]|182721000|135672000|2020-12-31
+B|2021|Environmental consultant business|12711662000|1332675000|2021-12-31
+B|2021|Construction consultant business|7296798000|1055564000|2021-12-31
+B|2021|Information system business|442125000|35913000|2021-12-31
+B|2021|Real estate business|173104000|123641000|2021-12-31
+B|2022|Environmental consultant business|13985399000|1667890000|2022-12-31
+B|2022|Construction consultant business|8290474000|1281137000|2022-12-31
+B|2022|Information system business|571594000|65201000|2022-12-31
+B|2022|Real estate business|187717000|140517000|2022-12-31
+B|2023|Environmental consultant business, Reportable segments[member]|14196715000|1580746000|2023-12-31
+B|2023|Construction consultant business|7092382000|974324000|2023-12-31
+B|2023|Information system business|609596000|64628000|2023-12-31
+B|2023|Overseas business|613234000|29361000|2023-12-31
+B|2023|Real estate business|186917000|142329000|2023-12-31
+B|2024|Environmental consultant business|15718462000|1979736000|2024-12-31
+B|2024|Construction consultant business|7324678000|1082141000|2024-12-31
+B|2024|Information system business|599433000|58015000|2024-12-31
+B|2024|Overseas business, Reportable segment [member]|482834000|410000|2024-12-31
+B|2024|Real estate business|185078000|134049000|2024-12-31
+B|2025|Environmental consultant business|15951932000|1908180000|2025-12-31
+B|2025|Construction consultant business|7307293000|1110698000|2025-12-31
+B|2025|Information system business|651096000|64394000|2025-12-31
+B|2025|Overseas business, Reportable segment [member]|548267000|-7591000|2025-12-31
+B|2025|Real estate business|157643000|111155000|2025-12-31

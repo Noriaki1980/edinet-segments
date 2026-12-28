@@ -1,0 +1,37 @@
+#|9672|東京都競馬株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Racing facilities business, Reportable segments[member]|12203455000|4525049000|2017-12-31
+B|2017|Amusement park business, Reportable segments[member]|2539154000|-511261000|2017-12-31
+B|2017|Ministorage business, Reportable segments[member]|4462840000|2725747000|2017-12-31
+B|2017|Commercial Services business, Reportable segments[member]|2096666000|375685000|2017-12-31
+B|2018|Racing facilities business, Reportable segments[member]|13535396000|4819458000|2018-12-31
+B|2018|Amusement park business, Reportable segments[member]|2764052000|-148392000|2018-12-31
+B|2018|Ministorage business, Reportable segments[member]|4423525000|2691800000|2018-12-31
+B|2018|Commercial Services business, Reportable segments[member]|2037626000|480886000|2018-12-31
+B|2019|Racing facilities business, Reportable segments[member]|15582771000|6149230000|2019-12-31
+B|2019|Amusement park business, Reportable segments[member]|2662031000|-384008000|2019-12-31
+B|2019|Commercial Services business, Reportable segments[member]|1841269000|461565000|2019-12-31
+B|2019|Ministorage business, Reportable segments[member]|4750547000|2910089000|2019-12-31
+B|2020|Racing facilities business, Reportable segments[member]|21004986000|9853640000|2020-12-31
+B|2020|Amusement park business, Reportable segments[member]|1318225000|-982761000|2020-12-31
+B|2020|Commercial Services business, Reportable segments[member]|1653097000|443752000|2020-12-31
+B|2020|Ministorage business, Reportable segments[member]|4813066000|3031334000|2020-12-31
+B|2021|Racing facilities business, Reportable segments[member]|23454021000|11047911000|2021-12-31
+B|2021|Amusement park business, Reportable segments[member]|1711612000|-427139000|2021-12-31
+B|2021|Ministorage business, Reportable segments[member]|4883244000|2936331000|2021-12-31
+B|2021|Commercial Services business, Reportable segments[member]|1751775000|433708000|2021-12-31
+B|2022|Racing facilities business|26100201000|11998355000|2022-12-31
+B|2022|Amusement park business|2592835000|118958000|2022-12-31
+B|2022|Ministorage business|5097761000|2936254000|2022-12-31
+B|2022|Commercial Services business, Reportable segments[member]|1659608000|397418000|2022-12-31
+B|2023|Racing facilities business|27439026000|10838654000|2023-12-31
+B|2023|Amusement park business|3150786000|463625000|2023-12-31
+B|2023|Ministorage business|5233804000|3293132000|2023-12-31
+B|2023|Commercial Services business|1721175000|236997000|2023-12-31
+B|2024|Racing facilities business, Reportable segments[member]|28666037000|11137607000|2024-12-31
+B|2024|Amusement park business|3772943000|534276000|2024-12-31
+B|2024|Ministorage business|5819396000|3476826000|2024-12-31
+B|2024|Commercial Services business, Reportable segments[member]|2185575000|217704000|2024-12-31
+B|2025|Racing facilities business|29688249000|12180013000|2025-12-31
+B|2025|Amusement park business|3726870000|475144000|2025-12-31
+B|2025|Ministorage business|6094257000|3998727000|2025-12-31
+B|2025|Commercial Services business, Reportable segments[member]|2249371000|343848000|2025-12-31

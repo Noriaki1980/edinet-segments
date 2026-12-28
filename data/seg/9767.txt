@@ -1,0 +1,19 @@
+#|9767|日建工学株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Sales on lease business of metal form|1449233000|-158066000|2018-03-31
+B|2018|Sales on materials and product|7309583000|-179257000|2018-03-31
+B|2019|Sales on lease business of metal form|1881660000|85781000|2019-03-31
+B|2019|Sales on materials and product|6919492000|23217000|2019-03-31
+B|2020|Sales on lease business of metal form|1853770000|84656000|2020-03-31
+B|2020|Sales on materials and product|6230781000|-13758000|2020-03-31
+B|2021|Sales on lease business of metal form|2756886000|802559000|2021-03-31
+B|2021|Sales on materials and product|7835128000|420496000|2021-03-31
+B|2022|Sales on lease business of metal form|2182677000|453878000|2022-03-31
+B|2022|Sales on product|6134803000|348709000|2022-03-31
+B|2023|Sales on lease business of metal form|1902298000|299825000|2023-03-31
+B|2023|Sales on product|4347395000|49940000|2023-03-31
+B|2024|Sales on lease business of metal form|1960391000|273323000|2024-03-31
+B|2024|Sales on product|4232130000|19679000|2024-03-31
+B|2025|Sales on lease business of metal form|1654275000|223083000|2025-03-31
+B|2025|Sales on product|3861464000|120154000|2025-03-31
+B|2026|Sales on lease business of metal form|1527120000|59331000|2026-03-31
+B|2026|Sales on product|4684322000|294434000|2026-03-31
