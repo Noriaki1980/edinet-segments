@@ -208,6 +208,17 @@ STD_MEMBER_NAMES = {
 }
 
 
+FEED_FMT = 2   # bump to rebuild every feed from the cache (no download) when the output format changes
+
+
+def clean_name(name: str) -> str:
+    """'Automotive, Reportable segment [member]' → 'Automotive'; '自動車事業 [メンバー]' → '自動車事業'"""
+    n = re.sub(r"\s*\[(member|メンバー)\]\s*$", "", name, flags=re.I)
+    n = re.sub(r",?\s*(reportable|operating)\s+segments?$", "", n, flags=re.I)
+    n = re.sub(r"(報告セグメント|セグメント)$", "", n) if len(n) > 6 else n
+    return n.strip(" ,") or name
+
+
 def humanize(member: str) -> str:
     s = re.sub(r"(Business)?(ReportableSegments?|Segments?)?Member$", "", member)
     s = re.sub(r"(?<=[a-z0-9])(?=[A-Z])|(?<=[A-Z])(?=[A-Z][a-z])", " ", s).strip()
@@ -492,7 +503,7 @@ def build_feed(code: str, reps: list[dict], api, lang: str, max_years: int, toda
             for row in years[end].get(kind, []):
                 if row.get("revenue") is None:
                     continue
-                lines.append("|".join([kind, fy, row["name"], fmt(row["revenue"]), fmt(row.get("profit")), end]))
+                lines.append("|".join([kind, fy, clean_name(row["name"]), fmt(row["revenue"]), fmt(row.get("profit")), end]))
     return "\n".join(lines) + "\n"
 
 
@@ -576,7 +587,7 @@ def main(argv=None):
             continue
         docs = [r["docID"] for r in reps[:a.years + 1]]
         st = state.get(code, {})
-        if st.get("docs") == docs and (SEG_DIR / f"{code}.txt").exists():
+        if st.get("docs") == docs and st.get("fmt", 1) >= FEED_FMT and (SEG_DIR / f"{code}.txt").exists():
             skipped += 1
             continue
         if code not in watch and time.time() - t0 > a.parse_budget_min * 60:
@@ -594,7 +605,7 @@ def main(argv=None):
         else:
             status = "ok"
         (SEG_DIR / f"{code}.txt").write_text(feed, encoding="utf-8", newline="\n")
-        state[code] = {"docs": docs, "status": status, "rows": feed.count("\n") - 1, "updated": today.isoformat()}
+        state[code] = {"docs": docs, "status": status, "rows": feed.count("\n") - 1, "updated": today.isoformat(), "fmt": FEED_FMT}
         built += 1
         if built % 25 == 0:
             save_state(state)
