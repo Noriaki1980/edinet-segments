@@ -1,0 +1,28 @@
+#|9962|株式会社ミスミグループ本社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|FA businesses, Reportable segments [member]|105184000000|20171000000|2018-03-31
+B|2018|Mold component, Reportable segments[member]|76523000000|5869000000|2018-03-31
+B|2018|VONA businesses, Reportable segments[member]|131262000000|9010000000|2018-03-31
+B|2019|FA businesses, Reportable segments [member]|109230000000|18835000000|2019-03-31
+B|2019|Mold component, Reportable segments[member]|76443000000|6109000000|2019-03-31
+B|2019|VONA businesses, Reportable segments[member]|146262000000|6929000000|2019-03-31
+B|2020|FA businesses, Reportable segments [member]|99403000000|12578000000|2020-03-31
+B|2020|Mold component, Reportable segments[member]|72413000000|5009000000|2020-03-31
+B|2020|VONA businesses, Reportable segments[member]|141519000000|6052000000|2020-03-31
+B|2021|FA businesses, Reportable segments [member]|102244000000|16115000000|2021-03-31
+B|2021|Mold component, Reportable segments[member]|66871000000|4930000000|2021-03-31
+B|2021|VONA businesses, Reportable segments[member]|141602000000|6152000000|2021-03-31
+B|2022|FA businesses, Reportable segments [member]|119253000000|23381000000|2022-03-31
+B|2022|Mold component, Reportable segments[member]|75108000000|9542000000|2022-03-31
+B|2022|VONA businesses, Reportable segments[member]|171799000000|19287000000|2022-03-31
+B|2023|FA businesses, Reportable segments [member]|121932000000|21384000000|2023-03-31
+B|2023|Mold component, Reportable segments[member]|79125000000|8723000000|2023-03-31
+B|2023|VONA businesses, Reportable segments[member]|172093000000|16506000000|2023-03-31
+B|2024|FA businesses|118219000000|15097000000|2024-03-31
+B|2024|Mold component, Reportable segments[member]|79932000000|9139000000|2024-03-31
+B|2024|VONA businesses|169497000000|14128000000|2024-03-31
+B|2025|FA businesses|135803000000|22510000000|2025-03-31
+B|2025|Mold component, Reportable segments[member]|86451000000|9504000000|2025-03-31
+B|2025|VONA businesses|179732000000|14466000000|2025-03-31
+B|2026|FA businesses|160498000000|20283000000|2026-03-31
+B|2026|Mold component|88368000000|8694000000|2026-03-31
+B|2026|VONA businesses|192516000000|18635000000|2026-03-31

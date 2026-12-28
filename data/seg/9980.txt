@@ -1,0 +1,33 @@
+#|9980|MRKホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Woman's underwear sale and related business|14329886000|654589000|2018-03-31
+B|2018|Others|285784000|35203000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|300800000|218680000|2018-03-31
+B|2019|Woman's underwear sale and related business|15878460000|519996000|2019-03-31
+B|2019|Maternity and baby related business|2661910000|-138482000|2019-03-31
+B|2020|Woman's underwear sale and related business|15825197000|891738000|2020-03-31
+B|2020|Maternity and baby related business|2049098000|-25956000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1044970000|-106950000|2020-03-31
+B|2021|Woman's underwear sale and related business|16133049000|866798000|2021-03-31
+B|2021|Maternity and baby related business|1445970000|-89092000|2021-03-31
+B|2021|Bridal and Banquet related business|132344000|-170088000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|618828000|3620000|2021-03-31
+B|2022|Woman's underwear sale and related business|16578464000|892480000|2022-03-31
+B|2022|Maternity and baby related business|1348776000|-70626000|2022-03-31
+B|2022|Bridal and Banquet related business|218052000|-210731000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|593823000|-23301000|2022-03-31
+B|2023|Woman's underwear sale and related business|17352679000|1065556000|2023-03-31
+B|2023|Maternity and baby related business|1193455000|-110542000|2023-03-31
+B|2023|Bridal and Banquet related business|347978000|-157253000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|647368000|10009000|2023-03-31
+B|2024|Woman's underwear sale and related business|17233140000|763902000|2024-03-31
+B|2024|Maternity and baby related business|1164133000|-77187000|2024-03-31
+B|2024|Bridal and Banquet related business|527272000|-127721000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|659859000|-1881000|2024-03-31
+B|2025|Woman's underwear sale and related business|18479028000|683102000|2025-03-31
+B|2025|Maternity and baby related business|1236956000|-61535000|2025-03-31
+B|2025|Bridal and Banquet related business|825443000|-179986000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|611306000|-37638000|2025-03-31
+B|2026|Woman's underwear sale and related business|18589577000|679379000|2026-03-31
+B|2026|Maternity and baby related business|1075102000|3313000|2026-03-31
+B|2026|Bridal and Banquet related business|978646000|-63065000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|587604000|-40798000|2026-03-31

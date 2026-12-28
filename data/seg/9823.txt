@@ -1,0 +1,19 @@
+#|9823|株式会社マミーマートホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Supermarket|104871000000|2744000000|2018-09-30
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|479000000|23000000|2018-09-30
+B|2019|Supermarket|108443000000|1600000000|2019-09-30
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|501000000|41000000|2019-09-30
+B|2020|Supermarket|123868000000|4770000000|2020-09-30
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|395000000|-22000000|2020-09-30
+B|2021|Supermarket|134948000000|5960000000|2021-09-30
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|376000000|-8000000|2021-09-30
+B|2022|Supermarket|130334000000|4922000000|2022-09-30
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|371000000|39000000|2022-09-30
+B|2023|Supermarket|142232000000|5843000000|2023-09-30
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|414000000|55000000|2023-09-30
+B|2024|Supermarket|158055000000|6391000000|2024-09-30
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|403000000|42000000|2024-09-30
+B|2025|Supermarket|193196000000|6665000000|2025-09-30
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|493000000|79000000|2025-09-30
+B|2026|Supermarket|230680000000|7925000000|2026-09-30
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|509000000|86000000|2026-09-30

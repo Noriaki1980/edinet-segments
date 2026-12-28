@@ -1,0 +1,46 @@
+#|9842|アークランズ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Retail Business|68644000000|3134000000|2020-02-20
+B|2020|Wholesale Business|7385000000|681000000|2020-02-20
+B|2020|Food Service Business|33327000000|4486000000|2020-02-20
+B|2020|Real Estate Business|2883000000|1288000000|2020-02-20
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|443000000|-41000000|2020-02-20
+B|2021|Retail Business|132058000000|9231000000|2021-02-20
+B|2021|Wholesale Business|7467000000|952000000|2021-02-20
+B|2021|Food Service Business|38634000000|4539000000|2021-02-20
+B|2021|Real Estate Business|4691000000|1583000000|2021-02-20
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|708000000|-297000000|2021-02-20
+B|2021|Retail Business|132135000000|9307000000|2021-02-28
+B|2021|Wholesale Business|7467000000|953000000|2021-02-28
+B|2021|Food Service Business|38651000000|4556000000|2021-02-28
+B|2021|Real Estate Business|4692000000|1584000000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|711000000|-294000000|2021-02-28
+B|2022|Retail Business|305877000000|11442000000|2022-02-28
+B|2022|Wholesale Business|6982000000|754000000|2022-02-28
+B|2022|Food Service Business|44224000000|4922000000|2022-02-28
+B|2022|Real Estate Business|13197000000|3834000000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|839000000|11000000|2022-02-28
+B|2023|Retail Business|260392000000|9759000000|2023-02-28
+B|2023|Wholesale Business|5798000000|758000000|2023-02-28
+B|2023|Food Service Business|47180000000|4949000000|2023-02-28
+B|2023|Real Estate Business|12971000000|3413000000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|857000000|28000000|2023-02-28
+B|2024|Retail Business|253862000000|5977000000|2024-02-28
+B|2024|Wholesale Business|4922000000|314000000|2024-02-28
+B|2024|Food Service Business|51813000000|5706000000|2024-02-28
+B|2024|Real Estate Business|13359000000|3932000000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|963000000|74000000|2024-02-28
+B|2024|Retail Business|253862000000|5977000000|2024-02-29
+B|2024|Wholesale Business|4922000000|314000000|2024-02-29
+B|2024|Food Service Business|51813000000|5706000000|2024-02-29
+B|2024|Real Estate Business|13359000000|3932000000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|963000000|74000000|2024-02-29
+B|2025|Retail Business|255270000000|5559000000|2025-02-28
+B|2025|Wholesale Business|4426000000|589000000|2025-02-28
+B|2025|Food Service Business|56145000000|5968000000|2025-02-28
+B|2025|Real Estate Business|14104000000|3695000000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1018000000|38000000|2025-02-28
+B|2026|Retail Business|276722000000|4496000000|2026-02-28
+B|2026|Wholesale Business|3891000000|474000000|2026-02-28
+B|2026|Food Service Business|60793000000|5342000000|2026-02-28
+B|2026|Real Estate Business|14631000000|3609000000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1127000000|108000000|2026-02-28

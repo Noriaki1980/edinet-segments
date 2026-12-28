@@ -1,0 +1,37 @@
+#|9959|アシードホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Vending machine management and beverage retail business|16441833000|255203000|2018-03-31
+B|2018|Beverage manufacturing business|10683256000|529260000|2018-03-31
+B|2018|Beverage service system business|183851000|23207000|2018-03-31
+B|2018|Real estate management business|122041000|189711000|2018-03-31
+B|2019|Beverage manufacturing business|11942597000|706443000|2019-03-31
+B|2019|Vending machine management and beverage retail business|15758979000|251770000|2019-03-31
+B|2019|Real estate management business|124311000|177871000|2019-03-31
+B|2019|Beverage service system business|150575000|10780000|2019-03-31
+B|2020|Beverage manufacturing business|10297775000|753112000|2020-03-31
+B|2020|Vending machine management and beverage retail business|14911753000|127971000|2020-03-31
+B|2020|Beverage service system business|123854000|8677000|2020-03-31
+B|2020|Real estate management business|163540000|179092000|2020-03-31
+B|2021|Vending machine management and beverage retail business|11914949000|-92323000|2021-03-31
+B|2021|Beverage manufacturing business|11795253000|816892000|2021-03-31
+B|2021|Real estate management business|154219000|172108000|2021-03-31
+B|2021|Beverage service system business|66931000|3775000|2021-03-31
+B|2022|Vending machine management and beverage retail business|12391000000|-54000000|2022-03-31
+B|2022|Beverage manufacturing business|6582000000|872000000|2022-03-31
+B|2022|Real estate management business|135000000|205000000|2022-03-31
+B|2022|other business|172000000|3000000|2022-03-31
+B|2023|Vending machine management and beverage retail business|12836000000|112000000|2023-03-31
+B|2023|Beverage manufacturing business|8015000000|853000000|2023-03-31
+B|2023|Real estate management business|137000000|204000000|2023-03-31
+B|2023|other business|238000000|-2000000|2023-03-31
+B|2024|Vending machine management and beverage retail business|14003000000|192000000|2024-03-31
+B|2024|Beverage manufacturing business|8871000000|845000000|2024-03-31
+B|2024|Real estate management business|141000000|208000000|2024-03-31
+B|2024|other business|243000000|14000000|2024-03-31
+B|2025|Vending machine management and beverage retail business|13614000000|240000000|2025-03-31
+B|2025|Beverage manufacturing business|9961000000|809000000|2025-03-31
+B|2025|other business|252000000|35000000|2025-03-31
+B|2025|Real estate management business|140000000|218000000|2025-03-31
+B|2026|Vending machine management and beverage retail business|13892000000|274000000|2026-03-31
+B|2026|Beverage manufacturing business|11086000000|1043000000|2026-03-31
+B|2026|Real estate management business|142000000|220000000|2026-03-31
+B|2026|other business|288000000|52000000|2026-03-31

@@ -1,0 +1,55 @@
+#|9845|株式会社パーカーコーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Machinery, Reportable segments [member]|3913000000|333000000|2018-03-31
+B|2018|Synthetic Materials , Reportable segments[member]|17338000000|1648000000|2018-03-31
+B|2018|Chemical, Reportable segments[member]|6464000000|596000000|2018-03-31
+B|2018|Acoustic Materials , Reportable segments[member]|15242000000|564000000|2018-03-31
+B|2018|Chemical and Engineering , Reportable segments [member]|4005000000|287000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2496000000|173000000|2018-03-31
+B|2019|Synthetic Materials|17168000000|1372000000|2019-03-31
+B|2019|Chemical|6783000000|535000000|2019-03-31
+B|2019|Acoustic Materials|16709000000|975000000|2019-03-31
+B|2019|Chemical and Engineering|4277000000|458000000|2019-03-31
+B|2019|Machinery|4180000000|446000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2596000000|152000000|2019-03-31
+B|2020|Synthetic Materials|17018000000|1203000000|2020-03-31
+B|2020|Chemical|6494000000|324000000|2020-03-31
+B|2020|Acoustic Materials|17253000000|885000000|2020-03-31
+B|2020|Chemical and Engineering|4187000000|468000000|2020-03-31
+B|2020|Machinery|3515000000|333000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2299000000|207000000|2020-03-31
+B|2021|Machinery|2827000000|134000000|2021-03-31
+B|2021|Synthetic Materials|15678000000|1154000000|2021-03-31
+B|2021|Chemical|5259000000|169000000|2021-03-31
+B|2021|Acoustic Materials|13982000000|515000000|2021-03-31
+B|2021|Chemical and Engineering|4546000000|520000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1766000000|132000000|2021-03-31
+B|2022|Machinery|2892000000|253000000|2022-03-31
+B|2022|Synthetic Materials|17736000000|339000000|2022-03-31
+B|2022|Chemical|6344000000|390000000|2022-03-31
+B|2022|Acoustic Materials|13964000000|774000000|2022-03-31
+B|2022|Chemical and Engineering|5905000000|763000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3135000000|161000000|2022-03-31
+B|2023|Machinery|2794000000|97000000|2023-03-31
+B|2023|Synthetic Materials|20571000000|1015000000|2023-03-31
+B|2023|Chemical|6394000000|177000000|2023-03-31
+B|2023|Acoustic Materials|16497000000|1369000000|2023-03-31
+B|2023|Chemical and Engineering|6263000000|627000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4265000000|367000000|2023-03-31
+B|2024|Machinery|2524000000|95000000|2024-03-31
+B|2024|Synthetic Materials|30876000000|1558000000|2024-03-31
+B|2024|Chemical|6750000000|314000000|2024-03-31
+B|2024|Acoustic Materials|17744000000|1618000000|2024-03-31
+B|2024|Chemical and Engineering|6490000000|757000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3346000000|210000000|2024-03-31
+B|2025|Machinery|2726000000|207000000|2025-03-31
+B|2025|Synthetic Materials|32265000000|1392000000|2025-03-31
+B|2025|Chemical|6684000000|485000000|2025-03-31
+B|2025|Acoustic Materials|18305000000|1764000000|2025-03-31
+B|2025|Chemical and Engineering|6668000000|822000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3364000000|238000000|2025-03-31
+B|2026|Machinery|3412000000|421000000|2026-03-31
+B|2026|Synthetic Materials|31807000000|2418000000|2026-03-31
+B|2026|Chemical|7377000000|626000000|2026-03-31
+B|2026|Acoustic Materials|20405000000|1890000000|2026-03-31
+B|2026|Chemical and Engineering|6856000000|892000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3448000000|237000000|2026-03-31

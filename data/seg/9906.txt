@@ -1,0 +1,42 @@
+#|9906|藤井産業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Sales of electric equipment|34187711000|892470000|2018-03-31
+B|2018|Sales of control equipment|13295088000|615659000|2018-03-31
+B|2018|Construction-related business|18282635000|1089078000|2018-03-31
+B|2018|Sales of construction equipment|5655288000|415884000|2018-03-31
+B|2018|Renewable energy|429536000|195534000|2018-03-31
+B|2019|Sales of electric equipment|34427155000|841026000|2019-03-31
+B|2019|Sales of control equipment|14621811000|782538000|2019-03-31
+B|2019|Construction-related business|17967743000|798320000|2019-03-31
+B|2019|Sales of construction equipment|5488415000|398475000|2019-03-31
+B|2019|Renewable energy|433797000|197363000|2019-03-31
+B|2020|Sales of electric equipment, Reportable segment [member]|34442456000|925323000|2020-03-31
+B|2020|Sales of control equipment, Reportable segment [member]|10385629000|434287000|2020-03-31
+B|2020|Construction-related business, Reportable segment [member]|28141276000|1711335000|2020-03-31
+B|2020|Sales of construction equipment, Reportable segment [member]|5592907000|379935000|2020-03-31
+B|2020|Renewable energy, Reportable segment [member]|456942000|156292000|2020-03-31
+B|2021|Sales of electric equipment, Reportable segment [member]|31359954000|668763000|2021-03-31
+B|2021|Sales of control equipment, Reportable segment [member]|10285879000|501327000|2021-03-31
+B|2021|Construction-related business, Reportable segment [member]|28939519000|2176479000|2021-03-31
+B|2021|Sales of construction equipment, Reportable segment [member]|6294830000|455635000|2021-03-31
+B|2021|Renewable energy, Reportable segment [member]|548682000|207143000|2021-03-31
+B|2022|Sales of electric equipment, Reportable segment [member]|31030733000|775786000|2022-03-31
+B|2022|Sales of control equipment, Reportable segment [member]|11547982000|569319000|2022-03-31
+B|2022|Construction-related business, Reportable segment [member]|24938542000|1467567000|2022-03-31
+B|2022|Sales of construction equipment, Reportable segment [member]|6693169000|531658000|2022-03-31
+B|2022|Renewable energy, Reportable segment [member]|718543000|306634000|2022-03-31
+B|2023|Sales of electric equipment, Reportable segment [member]|45061031000|1894777000|2023-03-31
+B|2023|Sales of control equipment, Reportable segment [member]|29113874000|1370619000|2023-03-31
+B|2023|Sales of construction equipment, Reportable segment [member]|6834247000|479327000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1705565000|451446000|2023-03-31
+B|2024|Material innovations company, Reportable segment [member]|49776824000|2368124000|2024-03-31
+B|2024|Infrastructure solutions company, Reportable segment [member]|32192921000|2150679000|2024-03-31
+B|2024|Komatsu tochigi|7334736000|745813000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1755323000|421403000|2024-03-31
+B|2025|Material innovations company|53687302000|3266829000|2025-03-31
+B|2025|Infrastructure solutions company|33679748000|1800095000|2025-03-31
+B|2025|Komatsu tochigi|6998361000|673341000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1734711000|412844000|2025-03-31
+B|2026|Material innovations company|59382000000|3840000000|2026-03-31
+B|2026|Infrastructure solutions company|38461000000|2425000000|2026-03-31
+B|2026|Komatsu tochigi|6490000000|655000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1521000000|346000000|2026-03-31

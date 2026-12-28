@@ -1,0 +1,28 @@
+#|9849|株式会社共同紙販ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|wholesale business-western style paper|15266345000|348925000|2018-03-31
+B|2018|leasing business-real estate|44249000|43155000|2018-03-31
+B|2018|logistics business|88465000|25217000|2018-03-31
+B|2019|wholesale business-western style paper|15339558000|376576000|2019-03-31
+B|2019|leasing business-real estate|44300000|42298000|2019-03-31
+B|2019|logistics business|81439000|30457000|2019-03-31
+B|2020|wholesale business-western style paper|15618998000|398891000|2020-03-31
+B|2020|leasing business-real estate|43873000|42102000|2020-03-31
+B|2020|logistics business|85732000|24076000|2020-03-31
+B|2021|leasing business-real estate|43352000|40818000|2021-03-31
+B|2021|wholesale business-western style paper|13109110000|255186000|2021-03-31
+B|2021|logistics business|72443000|26036000|2021-03-31
+B|2022|wholesale business-western style paper|14008053000|240537000|2022-03-31
+B|2022|leasing business-real estate|7587000|30902000|2022-03-31
+B|2022|logistics business|70121000|34185000|2022-03-31
+B|2023|wholesale business-western style paper|16935600000|402077000|2023-03-31
+B|2023|leasing business-real estate|31927000|45269000|2023-03-31
+B|2023|logistics business|56141000|26651000|2023-03-31
+B|2024|wholesale business-western style paper|16649493000|378907000|2024-03-31
+B|2024|leasing business-real estate|29814000|44695000|2024-03-31
+B|2024|logistics business|45868000|19086000|2024-03-31
+B|2025|wholesale business-western style paper|16795328000|279961000|2025-03-31
+B|2025|leasing business-real estate|30453000|45716000|2025-03-31
+B|2025|logistics business|62543000|33831000|2025-03-31
+B|2026|wholesale business-western style paper|16352264000|253442000|2026-03-31
+B|2026|leasing business-real estate|14551000|34887000|2026-03-31
+B|2026|logistics business|79859000|29429000|2026-03-31

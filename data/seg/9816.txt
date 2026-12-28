@@ -1,0 +1,36 @@
+#|9816|株式会社ストライダーズ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Real Estate Business Segment|5543176000|203641000|2018-03-31
+B|2018|Hotel Business Segment|1373942000|138769000|2018-03-31
+B|2018|Overseas Business Segment|612229000|37991000|2018-03-31
+B|2018|Other|442054000|11630000|2018-03-31
+B|2019|Real Estate Business Segment|6560086000|214218000|2019-03-31
+B|2019|Hotel Business Segment|1436580000|174924000|2019-03-31
+B|2019|Overseas Business Segment|889023000|45842000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|330620000|-12677000|2019-03-31
+B|2020|Real Estate Business Segment|10442042000|290994000|2020-03-31
+B|2020|Hotel Business Segment|1377978000|86917000|2020-03-31
+B|2020|Overseas Business Segment|873006000|28281000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|583065000|58932000|2020-03-31
+B|2021|Real Estate Business Segment, Reportable segment [member]|8706397000|299427000|2021-03-31
+B|2021|Hotel Business Segment, Reportable segment [member]|954635000|37444000|2021-03-31
+B|2021|Overseas Business Segment, Reportable segment [member]|435124000|-40419000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|386192000|19376000|2021-03-31
+B|2022|Real Estate Business Segment, Reportable segment [member]|6117435000|187142000|2022-03-31
+B|2022|Hotel Business Segment, Reportable segment [member]|955779000|47628000|2022-03-31
+B|2022|Overseas Business Segment, Reportable segment [member]|48984000|-84562000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|383607000|46967000|2022-03-31
+B|2023|Real Estate Business Segment, Reportable segment [member]|5906464000|171814000|2023-03-31
+B|2023|Hotel Business Segment, Reportable segment [member]|1102804000|175859000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|361803000|22743000|2023-03-31
+B|2024|Real Estate Business Segment, Reportable segment [member]|6197344000|236213000|2024-03-31
+B|2024|Hotel Business Segment, Reportable segment [member]|1032132000|-11430000|2024-03-31
+B|2024|Investment, Reportable segment [member]|48602000|29366000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|402623000|12856000|2024-03-31
+B|2025|Real Estate Business Segment|6417602000|251315000|2025-03-31
+B|2025|Hotel Business Segment|1137032000|-30473000|2025-03-31
+B|2025|Investment|2000000|-21268000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|232152000|27037000|2025-03-31
+B|2026|Real Estate Business Segment|6839229000|312755000|2026-03-31
+B|2026|Hotel Business Segment|1310756000|98164000|2026-03-31
+B|2026|Investment|61248000|27280000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2400000|2400000|2026-03-31

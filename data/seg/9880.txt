@@ -1,0 +1,24 @@
+#|9880|イノテック株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Design and Development Solution Business|17295646000|1189645000|2018-03-31
+B|2018|Product Solution Business|11440043000|472075000|2018-03-31
+B|2019|Design and Development Solution Business|18396581000|1390792000|2019-03-31
+B|2019|Product Solution Business|11408031000|1096353000|2019-03-31
+B|2020|Design and Development Solution Business|21185572000|1462655000|2020-03-31
+B|2020|Product Solution Business|9976215000|646982000|2020-03-31
+B|2021|Design and Development Solution Business|20905454000|1459202000|2021-03-31
+B|2021|Product Solution Business|11630964000|1037514000|2021-03-31
+B|2022|Test Solution Business|14447757000|1534453000|2022-03-31
+B|2022|Semiconductor Design-related Business|12429583000|606166000|2022-03-31
+B|2022|System and Service Business|10360903000|1114996000|2022-03-31
+B|2023|Test Solution Business|13938015000|957603000|2023-03-31
+B|2023|Semiconductor Design-related Business|13287564000|632079000|2023-03-31
+B|2023|System and Service Business|11404181000|1333308000|2023-03-31
+B|2024|Test Solution Business|15885082000|812299000|2024-03-31
+B|2024|Semiconductor Design-related Business|12884037000|575933000|2024-03-31
+B|2024|System and Service Business|12589264000|1616877000|2024-03-31
+B|2025|Test Solution Business|14977662000|-312462000|2025-03-31
+B|2025|Semiconductor Design-related Business|12992715000|457165000|2025-03-31
+B|2025|System and Service Business|14006734000|1799884000|2025-03-31
+B|2026|Test Solution Business|18456906000|1190850000|2026-03-31
+B|2026|Semiconductor Design-related Business|13729422000|656410000|2026-03-31
+B|2026|System and Service Business|14551403000|1748823000|2026-03-31

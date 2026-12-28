@@ -1,0 +1,37 @@
+#|9867|ソレキア株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Metropolitan area|11400591000|173218000|2018-03-31
+B|2018|Eastern japan|4595504000|305155000|2018-03-31
+B|2018|Western japan|4751967000|239887000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|137723000|-12505000|2018-03-31
+B|2019|Metropolitan area|10952301000|302278000|2019-03-31
+B|2019|Eastern japan|4768599000|420948000|2019-03-31
+B|2019|Western japan|5013614000|259355000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|128065000|2023000|2019-03-31
+B|2020|Metropolitan area|12457317000|550032000|2020-03-31
+B|2020|Eastern japan|6051363000|392584000|2020-03-31
+B|2020|Western japan|5620842000|345329000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|83868000|-4382000|2020-03-31
+B|2021|Metropolitan area|12316337000|632055000|2021-03-31
+B|2021|Eastern japan|5436739000|537192000|2021-03-31
+B|2021|Western japan|4255863000|230724000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|103425000|13621000|2021-03-31
+B|2022|Metropolitan area|12876518000|468684000|2022-03-31
+B|2022|Eastern japan|5202847000|316768000|2022-03-31
+B|2022|Western japan|4509620000|161774000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|112935000|-6735000|2022-03-31
+B|2023|Metropolitan area|13082161000|725768000|2023-03-31
+B|2023|Eastern japan|5824088000|388691000|2023-03-31
+B|2023|Western japan|4792249000|220576000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|73291000|-38518000|2023-03-31
+B|2024|Metropolitan area|14081993000|931025000|2024-03-31
+B|2024|Eastern japan|5744559000|539559000|2024-03-31
+B|2024|Western japan|5256105000|369659000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|95575000|-19871000|2024-03-31
+B|2025|Metropolitan area|15358728000|1028787000|2025-03-31
+B|2025|Eastern japan|6534387000|534751000|2025-03-31
+B|2025|Western japan|6046526000|373350000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|85530000|19222000|2025-03-31
+B|2026|Metropolitan area|14854723000|1227713000|2026-03-31
+B|2026|Eastern japan|8091165000|907273000|2026-03-31
+B|2026|Western japan|7126862000|656492000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|308754000|29085000|2026-03-31

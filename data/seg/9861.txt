@@ -1,0 +1,42 @@
+#|9861|株式会社　吉野家ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Yoshinoya, Reportable segments [member]|110690000000|5935000000|2020-02-28
+B|2020|Hanamaru, Reportable segments [member]|30615000000|1252000000|2020-02-28
+B|2020|Kyotaru, Reportable segments [member]|28375000000|457000000|2020-02-28
+B|2020|Overseas, Reportable segments [member]|21945000000|972000000|2020-02-28
+B|2020|Arcmeal, Reportable segments [member]|19826000000|-309000000|2020-02-28
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4748000000|138000000|2020-02-28
+B|2020|Yoshinoya, Reportable segments [member]|110690000000|5935000000|2020-02-29
+B|2020|Hanamaru, Reportable segments [member]|30615000000|1252000000|2020-02-29
+B|2020|Arcmeal, Reportable segments [member]|19826000000|-309000000|2020-02-29
+B|2020|Kyotaru, Reportable segments [member]|28375000000|457000000|2020-02-29
+B|2020|Overseas, Reportable segments [member]|21945000000|972000000|2020-02-29
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4748000000|138000000|2020-02-29
+B|2021|Yoshinoya, Reportable segments [member]|104650000000|4147000000|2021-02-28
+B|2021|Hanamaru, Reportable segments [member]|20175000000|-3160000000|2021-02-28
+B|2021|Kyotaru, Reportable segments [member]|18795000000|-2213000000|2021-02-28
+B|2021|Overseas, Reportable segments [member]|19534000000|575000000|2021-02-28
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7191000000|-528000000|2021-02-28
+B|2022|Yoshinoya|105978000000|7279000000|2022-02-28
+B|2022|Hanamaru|21267000000|-1316000000|2022-02-28
+B|2022|Overseas|22495000000|1129000000|2022-02-28
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3860000000|-427000000|2022-02-28
+B|2023|Yoshinoya|112775000000|6213000000|2023-02-28
+B|2023|Hanamaru|25137000000|-268000000|2023-02-28
+B|2023|Overseas|25362000000|1363000000|2023-02-28
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4823000000|23000000|2023-02-28
+B|2024|Yoshinoya|125460000000|8029000000|2024-02-28
+B|2024|Hanamaru, Reportable segments [member]|29053000000|1724000000|2024-02-28
+B|2024|Overseas, Reportable segments [member]|27098000000|2288000000|2024-02-28
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5860000000|271000000|2024-02-28
+B|2024|Yoshinoya|125460000000|8029000000|2024-02-29
+B|2024|Hanamaru, Reportable segments [member]|29053000000|1724000000|2024-02-29
+B|2024|Overseas|27098000000|2288000000|2024-02-29
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5860000000|271000000|2024-02-29
+B|2025|Yoshinoya|136796000000|7790000000|2025-02-28
+B|2025|Hanamaru, Reportable segments [member]|30677000000|2005000000|2025-02-28
+B|2025|Overseas, Reportable segments [member]|27875000000|1214000000|2025-02-28
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9632000000|632000000|2025-02-28
+B|2026|Yoshinoya|150190000000|7623000000|2026-02-28
+B|2026|Hanamaru, Reportable segments [member]|32795000000|2427000000|2026-02-28
+B|2026|Overseas|29323000000|1957000000|2026-02-28
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13357000000|694000000|2026-02-28

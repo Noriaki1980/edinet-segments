@@ -1,0 +1,20 @@
+#|9889|ＪＢＣＣホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Information Solutions|53861000000|3299000000|2018-03-31
+B|2018|Distribution|6758000000|-94000000|2018-03-31
+B|2018|Products Development and Manufacturing|2488000000|56000000|2018-03-31
+B|2019|Information Solutions|56463000000|3885000000|2019-03-31
+B|2019|Products Development and Manufacturing|2436000000|60000000|2019-03-31
+B|2020|Information Solutions|63273000000|4716000000|2020-03-31
+B|2020|Products Development and Manufacturing|2344000000|91000000|2020-03-31
+B|2021|Information Solutions|57830000000|3880000000|2021-03-31
+B|2021|Products Development and Manufacturing|2211000000|-39000000|2021-03-31
+B|2022|Information Solutions|53918000000|4245000000|2022-03-31
+B|2022|Products Development and Manufacturing|2015000000|-25000000|2022-03-31
+B|2023|Information Solutions|56140000000|4945000000|2023-03-31
+B|2023|Products Development and Manufacturing|2004000000|77000000|2023-03-31
+B|2024|Information Solutions|63221000000|5815000000|2024-03-31
+B|2024|Products Development and Manufacturing|1973000000|63000000|2024-03-31
+B|2025|Information Solutions|67895000000|7523000000|2025-03-31
+B|2025|Products Development and Manufacturing|1972000000|91000000|2025-03-31
+B|2026|Information Solutions|73879000000|8638000000|2026-03-31
+B|2026|Products Development and Manufacturing|2140000000|149000000|2026-03-31

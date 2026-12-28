@@ -1,0 +1,29 @@
+#|9830|トラスコ中山株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Factory route, Reportable segments [member]|170041000000|10932000000|2019-12-31
+B|2019|E-business route, Reportable segments [member]|34492000000|3155000000|2019-12-31
+B|2019|Home center route, Reportable segments [member]|14703000000|64000000|2019-12-31
+B|2019|Oversea, Reportable segment [member]|1437000000|-234000000|2019-12-31
+B|2020|Factory route, Reportable segments [member]|156765000000|7863000000|2020-12-31
+B|2020|E-business route, Reportable segments [member]|38417000000|3137000000|2020-12-31
+B|2020|Home center route, Reportable segments [member]|16992000000|290000000|2020-12-31
+B|2020|Oversea, Reportable segment [member]|1228000000|-210000000|2020-12-31
+B|2021|Factory route, Reportable segments [member]|164605000000|9239000000|2021-12-31
+B|2021|E-business route, Reportable segments [member]|44668000000|3407000000|2021-12-31
+B|2021|Home center route, Reportable segments [member]|18373000000|455000000|2021-12-31
+B|2021|Oversea, Reportable segment [member]|1694000000|-32000000|2021-12-31
+B|2022|Factory route|170606000000|10846000000|2022-12-31
+B|2022|E-business route|51576000000|3477000000|2022-12-31
+B|2022|Home center route, Reportable segments [member]|22162000000|393000000|2022-12-31
+B|2022|Oversea|2108000000|97000000|2022-12-31
+B|2023|Factory route|182188000000|13580000000|2023-12-31
+B|2023|E-business route|59121000000|4429000000|2023-12-31
+B|2023|Home center route|24260000000|412000000|2023-12-31
+B|2023|Oversea, Reportable segment [member]|2583000000|161000000|2023-12-31
+B|2024|Factory route|196947000000|13707000000|2024-12-31
+B|2024|E-business route|68159000000|5798000000|2024-12-31
+B|2024|Home center route|26825000000|285000000|2024-12-31
+B|2024|Oversea|3091000000|270000000|2024-12-31
+B|2025|Factory route|211223000000|15409000000|2025-12-31
+B|2025|E-business route|76960000000|6830000000|2025-12-31
+B|2025|Home center route|28396000000|292000000|2025-12-31
+B|2025|Oversea|3463000000|310000000|2025-12-31

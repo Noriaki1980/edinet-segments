@@ -1,0 +1,28 @@
+#|9837|モリト株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Japan, Reportable segments [member]|28466578000|1314413000|2017-11-30
+B|2017|Asia, Reportable segments [member]|7205020000|538441000|2017-11-30
+B|2017|Europe and America, Reportable segments [member]|5716863000|164260000|2017-11-30
+B|2018|Japan, Reportable segments [member]|31326136000|1361395000|2018-11-30
+B|2018|Asia, Reportable segments [member]|6484696000|469331000|2018-11-30
+B|2018|Europe and America, Reportable segments [member]|6132799000|305800000|2018-11-30
+B|2019|Japan, Reportable segments [member]|33262134000|1509267000|2019-11-30
+B|2019|Asia, Reportable segments [member]|6963361000|524407000|2019-11-30
+B|2019|Europe and America, Reportable segments [member]|5762501000|13173000|2019-11-30
+B|2020|Japan, Reportable segments [member]|28810688000|868563000|2020-11-30
+B|2020|Asia, Reportable segments [member]|7225029000|255957000|2020-11-30
+B|2020|Europe and America, Reportable segments [member]|4691622000|-63042000|2020-11-30
+B|2021|Japan, Reportable segments [member]|30229154000|1375514000|2021-11-30
+B|2021|Asia, Reportable segments [member]|8054328000|401180000|2021-11-30
+B|2021|Europe and America, Reportable segments [member]|5353364000|56929000|2021-11-30
+B|2022|Japan, Reportable segments [member]|33516439000|1618824000|2022-11-30
+B|2022|Asia, Reportable segments [member]|8340137000|696660000|2022-11-30
+B|2022|Europe and America, Reportable segments [member]|6621828000|104001000|2022-11-30
+B|2023|Japan, Reportable segments [member]|34070527000|2026957000|2023-11-30
+B|2023|Asia|7705472000|749562000|2023-11-30
+B|2023|Europe and America|6753542000|-27126000|2023-11-30
+B|2024|Japan|33012501000|2060479000|2024-11-30
+B|2024|Asia|8372867000|878514000|2024-11-30
+B|2024|Europe and America|7151812000|191612000|2024-11-30
+B|2025|Japan|41310945000|2570127000|2025-11-30
+B|2025|Asia|8280679000|773299000|2025-11-30
+B|2025|Europe and America|7275563000|374948000|2025-11-30

@@ -1,0 +1,57 @@
+#|9956|株式会社バローホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Supermarket business, Reportable segments [member]|345960000000|8518000000|2018-03-31
+B|2018|Drugstore business, Reportable segments [member]|117949000000|2532000000|2018-03-31
+B|2018|DIY and home improvement business, Reportable segments [member]|53555000000|2149000000|2018-03-31
+B|2018|Fitness club business, Reportable segments [member]|11397000000|680000000|2018-03-31
+B|2018|Logistics and facility management business, Reportable segments [member]|9075000000|3725000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6082000000|974000000|2018-03-31
+B|2019|Supermarket business, Reportable segments [member]|353311000000|9433000000|2019-03-31
+B|2019|Drugstore business, Reportable segments [member]|127781000000|3488000000|2019-03-31
+B|2019|Fitness club business, Reportable segments [member]|13157000000|672000000|2019-03-31
+B|2019|DIY and home improvement business, Reportable segments [member]|55173000000|2616000000|2019-03-31
+B|2019|Logistics and facility management business, Reportable segments [member]|10265000000|2910000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6242000000|712000000|2019-03-31
+B|2020|Supermarket business, Reportable segments [member]|372733000000|9050000000|2020-03-31
+B|2020|Drugstore business, Reportable segments [member]|139358000000|4317000000|2020-03-31
+B|2020|DIY and home improvement business, Reportable segments [member]|114301000000|3465000000|2020-03-31
+B|2020|Fitness club business, Reportable segments [member]|13597000000|556000000|2020-03-31
+B|2020|Logistics and facility management business, Reportable segments [member]|10687000000|2793000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27419000000|1410000000|2020-03-31
+B|2021|Supermarket business, Reportable segments [member]|396248000000|16103000000|2021-03-31
+B|2021|Drugstore business, Reportable segments [member]|150575000000|3978000000|2021-03-31
+B|2021|DIY and home improvement business, Reportable segments [member]|130177000000|7327000000|2021-03-31
+B|2021|Fitness club business, Reportable segments [member]|9146000000|-1933000000|2021-03-31
+B|2021|Logistics and facility management business, Reportable segments [member]|11269000000|3210000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32752000000|2703000000|2021-03-31
+B|2022|Supermarket business|405537000000|14908000000|2022-03-31
+B|2022|Drugstore business, Reportable segments [member]|152474000000|2950000000|2022-03-31
+B|2022|DIY and home improvement business|122947000000|5061000000|2022-03-31
+B|2022|Fitness club business|9847000000|-559000000|2022-03-31
+B|2022|Logistics and facility management business|10451000000|3206000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31260000000|2510000000|2022-03-31
+B|2023|Supermarket business|421838000000|13374000000|2023-03-31
+B|2023|Drugstore business|160947000000|4317000000|2023-03-31
+B|2023|DIY and home improvement business|124962000000|4620000000|2023-03-31
+B|2023|Fitness club business|9439000000|-1159000000|2023-03-31
+B|2023|Logistics and facility management business|11373000000|3296000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31414000000|1635000000|2023-03-31
+B|2024|Supermarket business, Reportable segments [member]|454217000000|18614000000|2024-03-31
+B|2024|Drugstore business|170870000000|5444000000|2024-03-31
+B|2024|DIY and home improvement business|123995000000|3844000000|2024-03-31
+B|2024|Fitness club business|10072000000|-842000000|2024-03-31
+B|2024|Logistics and facility management business|16348000000|3664000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32291000000|-546000000|2024-03-31
+B|2025|Supermarket business|483357000000|19469000000|2025-03-31
+B|2025|Drugstore business|177344000000|4017000000|2025-03-31
+B|2025|DIY and home improvement business|127422000000|3564000000|2025-03-31
+B|2025|Fitness club business|10472000000|-462000000|2025-03-31
+B|2025|Pet shop business|30490000000|1058000000|2025-03-31
+B|2025|Logistics and facility management business|21221000000|4195000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4126000000|-795000000|2025-03-31
+B|2026|Supermarket business|540761000000|22123000000|2026-03-31
+B|2026|Drugstore business|184459000000|3784000000|2026-03-31
+B|2026|DIY and home improvement business, Reportable segments [member]|124073000000|4771000000|2026-03-31
+B|2026|Pet shop business|35504000000|509000000|2026-03-31
+B|2026|Fitness club business|11251000000|174000000|2026-03-31
+B|2026|Logistics and facility management business|22475000000|4657000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5589000000|182000000|2026-03-31

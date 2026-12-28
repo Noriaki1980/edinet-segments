@@ -1,0 +1,54 @@
+#|9791|株式会社ビケンテクノ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Building maintenance business|23853995000|2237274000|2018-03-31
+B|2018|Real estate business|3596253000|692998000|2018-03-31
+B|2018|Nursing care business|1129824000|-24694000|2018-03-31
+B|2018|Franchise business|1783689000|26232000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|583859000|61176000|2018-03-31
+B|2019|Building maintenance business|26861699000|3106641000|2019-03-31
+B|2019|Real estate business|5898722000|608241000|2019-03-31
+B|2019|Nursing care business|1151506000|-46645000|2019-03-31
+B|2019|Franchise business|1417589000|45509000|2019-03-31
+B|2019|Hotel business|923411000|196097000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|189226000|12167000|2019-03-31
+B|2020|Building maintenance business|27375461000|3026630000|2020-03-31
+B|2020|Real estate business|5600828000|929997000|2020-03-31
+B|2020|Nursing care business|1178429000|-79996000|2020-03-31
+B|2020|Franchise business|1443454000|47636000|2020-03-31
+B|2020|Hotel business|884411000|130968000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|363980000|-52037000|2020-03-31
+B|2021|Building maintenance business|24925780000|2775184000|2021-03-31
+B|2021|Real estate business|7086170000|719123000|2021-03-31
+B|2021|Nursing care business|1034235000|-20676000|2021-03-31
+B|2021|Franchise business|1041219000|-124384000|2021-03-31
+B|2021|Hotel business|180825000|-306106000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|335208000|-19748000|2021-03-31
+B|2022|Building maintenance business|26511835000|3217341000|2022-03-31
+B|2022|Real estate business|2532841000|526492000|2022-03-31
+B|2022|Nursing care business|928605000|-78722000|2022-03-31
+B|2022|Franchise business|901438000|-85958000|2022-03-31
+B|2022|Hotel business|196815000|-273850000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|322058000|5704000|2022-03-31
+B|2023|Building maintenance business|29005015000|3456633000|2023-03-31
+B|2023|Real estate business|2947708000|672148000|2023-03-31
+B|2023|Nursing care business|910156000|-78275000|2023-03-31
+B|2023|Franchise business|990401000|-38997000|2023-03-31
+B|2023|Hotel business|491405000|-75530000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|345654000|-19502000|2023-03-31
+B|2024|Building maintenance business|29361592000|3205375000|2024-03-31
+B|2024|Real estate business|5634612000|802327000|2024-03-31
+B|2024|Nursing care business|903487000|-65722000|2024-03-31
+B|2024|Franchise business|1103234000|50382000|2024-03-31
+B|2024|Hotel business|1022135000|279080000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|346453000|-33605000|2024-03-31
+B|2025|Building maintenance business|30987359000|3365008000|2025-03-31
+B|2025|Real estate business|668524000|197345000|2025-03-31
+B|2025|Nursing care business|891555000|-106331000|2025-03-31
+B|2025|Franchise business|893800000|8552000|2025-03-31
+B|2025|Hotel business|879705000|265523000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|348357000|6955000|2025-03-31
+B|2026|Building maintenance business|31731877000|3628416000|2026-03-31
+B|2026|Real estate business|1778234000|496794000|2026-03-31
+B|2026|Nursing care business|838121000|-153719000|2026-03-31
+B|2026|Franchise business|876815000|-1343000|2026-03-31
+B|2026|Hotel business|977960000|324747000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|302811000|-485000|2026-03-31

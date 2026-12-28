@@ -1,0 +1,28 @@
+#|9934|因幡電機産業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electrical Equipment and Materials Division|171896000000|0|2018-03-31
+B|2018|Industrial Solutions Division|31834000000|0|2018-03-31
+B|2018|Proprietary Products Division|54376000000|2000000|2018-03-31
+B|2019|Electrical Equipment and Materials Division|189450000000|1000000|2019-03-31
+B|2019|Industrial Solutions Division|32014000000|0|2019-03-31
+B|2019|Proprietary Products Division|57061000000|0|2019-03-31
+B|2020|Electrical Equipment and Materials Division|202442000000|0|2020-03-31
+B|2020|Industrial Solutions Division|30733000000|1000000|2020-03-31
+B|2020|Proprietary Products Division|60542000000|1000000|2020-03-31
+B|2021|Electrical Equipment and Materials Division|195377000000|0|2021-03-31
+B|2021|Industrial Solutions Division|27870000000|1000000|2021-03-31
+B|2021|Proprietary Products Division|54121000000|1000000|2021-03-31
+B|2022|Electrical Equipment and Materials Division|193923000000|0|2022-03-31
+B|2022|Industrial Solutions Division|33876000000|0|2022-03-31
+B|2022|Proprietary Products Division|61271000000|1000000|2022-03-31
+B|2023|Electrical Equipment and Materials Division|210615000000|0|2023-03-31
+B|2023|Industrial Solutions Division|39996000000|0|2023-03-31
+B|2023|Proprietary Products Division|66335000000|15000000|2023-03-31
+B|2024|Electrical Equipment and Materials Division|241068000000|2000000|2024-03-31
+B|2024|Industrial Solutions Division|37955000000|0|2024-03-31
+B|2024|Proprietary Products Division|66346000000|5000000|2024-03-31
+B|2025|Electrical Equipment and Materials Division|271054000000|0|2025-03-31
+B|2025|Industrial Solutions Division|38144000000|0|2025-03-31
+B|2025|Proprietary Products Division|74814000000|2000000|2025-03-31
+B|2026|Electrical Equipment and Materials Division|293289000000|2000000|2026-03-31
+B|2026|Industrial Solutions Division|43365000000|0|2026-03-31
+B|2026|Proprietary Products Division|80368000000|1000000|2026-03-31

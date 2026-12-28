@@ -1,0 +1,37 @@
+#|9896|ＪＫホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|General building materials wholesale business|304336000000|4452000000|2018-03-31
+B|2018|Plywood manufacturing and wood processing business|9787000000|190000000|2018-03-31
+B|2018|General building materials retail business|28853000000|190000000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3159000000|78000000|2018-03-31
+B|2019|General building materials wholesale business|311056000000|4551000000|2019-03-31
+B|2019|Plywood manufacturing and wood processing business|10013000000|-299000000|2019-03-31
+B|2019|General building materials retail business|34741000000|395000000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3123000000|316000000|2019-03-31
+B|2020|General building materials wholesale business|316256000000|5012000000|2020-03-31
+B|2020|Plywood manufacturing and wood processing business|11352000000|-608000000|2020-03-31
+B|2020|General building materials retail business|37666000000|420000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3203000000|202000000|2020-03-31
+B|2021|General building materials wholesale business|291120000000|5002000000|2021-03-31
+B|2021|Plywood manufacturing and wood processing business|11612000000|-565000000|2021-03-31
+B|2021|General building materials retail business|37713000000|470000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2807000000|377000000|2021-03-31
+B|2022|General building materials wholesale business|310451000000|7301000000|2022-03-31
+B|2022|Plywood manufacturing and wood processing business|18081000000|4214000000|2022-03-31
+B|2022|General building materials retail business|44250000000|795000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3336000000|96000000|2022-03-31
+B|2023|General building materials wholesale business|335237000000|7559000000|2023-03-31
+B|2023|Plywood manufacturing and wood processing business|16960000000|760000000|2023-03-31
+B|2023|General building materials retail business|50707000000|1361000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4116000000|-223000000|2023-03-31
+B|2024|General building materials wholesale business|321615000000|6842000000|2024-03-31
+B|2024|Plywood manufacturing and wood processing business|13081000000|-76000000|2024-03-31
+B|2024|General building materials retail business|50112000000|1070000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4101000000|-141000000|2024-03-31
+B|2025|General building materials wholesale business|324492000000|6877000000|2025-03-31
+B|2025|Plywood manufacturing and wood processing business|11867000000|-883000000|2025-03-31
+B|2025|General building materials retail business|52795000000|1107000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4102000000|58000000|2025-03-31
+B|2026|General building materials wholesale business|331072000000|6362000000|2026-03-31
+B|2026|Plywood manufacturing and wood processing business|11342000000|-621000000|2026-03-31
+B|2026|General building materials retail business|51241000000|808000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5163000000|-289000000|2026-03-31

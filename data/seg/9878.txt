@@ -1,0 +1,13 @@
+#|9878|株式会社　セキド|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-03-20 · 3 FYs
+B|2022|Fashion retail sales division|5118044000|88225000|2022-03-20
+B|2022|Cosmetic wholesale division|2391349000|462784000|2022-03-20
+B|2022|Store lease section|44474000|32776000|2022-03-20
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|178046000|14059000|2022-03-20
+B|2023|Fashion retail sales division|3974387000|43716000|2023-03-20
+B|2023|Cosmetic wholesale division|2834755000|362827000|2023-03-20
+B|2023|Store lease section|37738000|32954000|2023-03-20
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|192863000|11648000|2023-03-20
+B|2024|Fashion retail sales division|3907191000|88827000|2024-03-20
+B|2024|Cosmetic wholesale division|4333897000|398051000|2024-03-20
+B|2024|Store lease section|35400000|30047000|2024-03-20
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|203814000|16805000|2024-03-20

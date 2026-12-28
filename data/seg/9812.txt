@@ -1,0 +1,65 @@
+#|9812|株式会社テーオーホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Timber business|10135391000|-210000000|2018-05-31
+B|2018|Distribution business|14379556000|-187657000|2018-05-31
+B|2018|Housing business|1071784000|-22683000|2018-05-31
+B|2018|Construction business|3428361000|171425000|2018-05-31
+B|2018|Real estate leasing business|493399000|93044000|2018-05-31
+B|2018|Automobile-related business|8676689000|-78219000|2018-05-31
+B|2018|Sports club business|170139000|-38890000|2018-05-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1006902000|147471000|2018-05-31
+B|2019|Timber business|9036559000|-158159000|2019-05-31
+B|2019|Distribution business|13986009000|54933000|2019-05-31
+B|2019|Housing business|1185319000|-78101000|2019-05-31
+B|2019|Construction business|1823953000|-7901000|2019-05-31
+B|2019|Real estate leasing business|408736000|114655000|2019-05-31
+B|2019|Automobile-related business|8831381000|-72489000|2019-05-31
+B|2019|Sports club business|174296000|-23030000|2019-05-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1031870000|-172106000|2019-05-31
+B|2020|Timber business|6244604000|-171857000|2020-05-31
+B|2020|Distribution business|13404845000|96900000|2020-05-31
+B|2020|Housing business|996615000|-297488000|2020-05-31
+B|2020|Construction business|3537340000|109141000|2020-05-31
+B|2020|Real estate leasing business|311484000|90311000|2020-05-31
+B|2020|Automobile-related business|9936108000|-105631000|2020-05-31
+B|2020|Sports club business|144325000|-36529000|2020-05-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1058795000|-57547000|2020-05-31
+B|2021|Timber business|4331099000|102227000|2021-05-31
+B|2021|Distribution business|13438399000|264691000|2021-05-31
+B|2021|Housing business|1301482000|-172278000|2021-05-31
+B|2021|Construction business|1440329000|52998000|2021-05-31
+B|2021|Real estate leasing business|307172000|111257000|2021-05-31
+B|2021|Automobile-related business|8868562000|-28665000|2021-05-31
+B|2021|Sports club business|134214000|-56453000|2021-05-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1037745000|-91191000|2021-05-31
+B|2022|Timber business|4687215000|251663000|2022-05-31
+B|2022|Distribution business|11058061000|93360000|2022-05-31
+B|2022|Housing business|469229000|-133186000|2022-05-31
+B|2022|Construction business|2311558000|7107000|2022-05-31
+B|2022|Real estate leasing business|307551000|157171000|2022-05-31
+B|2022|Automobile-related business|8422753000|98669000|2022-05-31
+B|2022|Sports club business|73215000|-42737000|2022-05-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|372429000|33767000|2022-05-31
+B|2023|Timber business|4794286000|136010000|2023-05-31
+B|2023|Distribution business|9707876000|-78762000|2023-05-31
+B|2023|Construction business|1837006000|44554000|2023-05-31
+B|2023|Real estate leasing business|318956000|158078000|2023-05-31
+B|2023|Automobile-related business|9433036000|143365000|2023-05-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|402941000|30538000|2023-05-31
+B|2024|Timber business|3956191000|38973000|2024-05-31
+B|2024|Distribution business|8613636000|185201000|2024-05-31
+B|2024|Construction business|2613823000|20770000|2024-05-31
+B|2024|Real estate leasing business|297132000|132879000|2024-05-31
+B|2024|Automobile-related business|9790117000|153945000|2024-05-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|334335000|15815000|2024-05-31
+B|2025|Timber business|3417373000|-12600000|2025-05-31
+B|2025|Distribution business|7996636000|80377000|2025-05-31
+B|2025|Construction business|2378059000|77207000|2025-05-31
+B|2025|Real estate leasing business|257499000|132309000|2025-05-31
+B|2025|Automobile-related business|9844537000|160748000|2025-05-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|294164000|18080000|2025-05-31
+B|2026|Timber business|3071934000|-32666000|2026-05-31
+B|2026|Distribution business|7887080000|115731000|2026-05-31
+B|2026|Construction business|2952994000|56469000|2026-05-31
+B|2026|Real estate leasing business|234889000|154615000|2026-05-31
+B|2026|Automobile-related business|8973615000|158422000|2026-05-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|423016000|20345000|2026-05-31

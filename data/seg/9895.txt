@@ -1,0 +1,52 @@
+#|9895|株式会社コンセック|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Cutting implement business|3354507000|273764000|2018-03-31
+B|2018|Special construction business|1733403000|83730000|2018-03-31
+B|2018|Construction, life-related article business|3414837000|72026000|2018-03-31
+B|2018|Plant equipment allied enterprise|748103000|22854000|2018-03-31
+B|2018|Nursing care business|344362000|-55384000|2018-03-31
+B|2018|Information technology allied enterprise|290485000|3670000|2018-03-31
+B|2019|Cutting implement business|3338829000|241542000|2019-03-31
+B|2019|Special construction business|1723959000|87905000|2019-03-31
+B|2019|Construction, life-related article business|3489871000|79798000|2019-03-31
+B|2019|Plant equipment allied enterprise|819112000|53729000|2019-03-31
+B|2019|Nursing care business|339920000|-22824000|2019-03-31
+B|2019|Information technology allied enterprise|290756000|6924000|2019-03-31
+B|2020|Cutting implement business|3376741000|284897000|2020-03-31
+B|2020|Special construction business|1952085000|126854000|2020-03-31
+B|2020|Construction, life-related article business|3995381000|191678000|2020-03-31
+B|2020|Plant equipment allied enterprise|775154000|29664000|2020-03-31
+B|2020|Nursing care business|365656000|1550000|2020-03-31
+B|2020|Information technology allied enterprise|292759000|8503000|2020-03-31
+B|2021|Cutting implement business|3509529000|349738000|2021-03-31
+B|2021|Special construction business|1672880000|57643000|2021-03-31
+B|2021|Construction, life-related article business|3306553000|104199000|2021-03-31
+B|2021|Plant equipment allied enterprise|729383000|15995000|2021-03-31
+B|2021|Nursing care business|377213000|-10534000|2021-03-31
+B|2021|Information technology allied enterprise|248882000|-17643000|2021-03-31
+B|2022|Cutting implement business|3409518000|339334000|2022-03-31
+B|2022|Special construction business|2188836000|383723000|2022-03-31
+B|2022|Construction, life-related article business|3257533000|98796000|2022-03-31
+B|2022|Plant equipment allied enterprise|612846000|-52865000|2022-03-31
+B|2022|Nursing care business|382465000|-7771000|2022-03-31
+B|2022|Information technology allied enterprise|229900000|-34551000|2022-03-31
+B|2023|Cutting implement business|3383895000|256848000|2023-03-31
+B|2023|Special construction business|1808511000|144933000|2023-03-31
+B|2023|Construction, life-related article business|3228131000|100442000|2023-03-31
+B|2023|Plant equipment allied enterprise|707417000|-6576000|2023-03-31
+B|2023|Nursing care business|356910000|-28640000|2023-03-31
+B|2023|Information technology allied enterprise|210740000|-34407000|2023-03-31
+B|2024|Cutting implement business|3854407000|297065000|2024-03-31
+B|2024|Special construction business|1650208000|108868000|2024-03-31
+B|2024|Plant equipment allied enterprise|892431000|5835000|2024-03-31
+B|2024|Construction, life-related article business|3527095000|117320000|2024-03-31
+B|2024|Nursing care business|356027000|-20035000|2024-03-31
+B|2024|Information technology allied enterprise|99469000|-18545000|2024-03-31
+B|2025|Cutting implement business|3595731000|207267000|2025-03-31
+B|2025|Special construction business|1635394000|42402000|2025-03-31
+B|2025|Construction, life-related article business|3837887000|137845000|2025-03-31
+B|2025|Plant equipment allied enterprise|1054819000|86830000|2025-03-31
+B|2025|Nursing care business|173473000|-14660000|2025-03-31
+B|2026|Cutting implement business|3641452000|214858000|2026-03-31
+B|2026|Special construction business|1550716000|71988000|2026-03-31
+B|2026|Construction, life-related article business|3745959000|141243000|2026-03-31
+B|2026|Plant equipment allied enterprise|951858000|67485000|2026-03-31

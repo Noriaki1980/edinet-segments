@@ -1,0 +1,28 @@
+#|9955|株式会社ヨンキュウ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Sale business of the fresh fish|26833557000|486148000|2018-03-31
+B|2018|Sale business of the bait charges feed|11723052000|1314576000|2018-03-31
+B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33577000|-17909000|2018-03-31
+B|2019|Sale business of the fresh fish|26664185000|-307010000|2019-03-31
+B|2019|Sale business of the bait charges feed|12987795000|1754183000|2019-03-31
+B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28536000|-7474000|2019-03-31
+B|2020|Sale business of the fresh fish|25470091000|-67615000|2020-03-31
+B|2020|Sale business of the bait charges feed|14960869000|1480842000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30137000|8162000|2020-03-31
+B|2021|Sale business of the fresh fish|23052665000|240121000|2021-03-31
+B|2021|Sale business of the bait charges feed|13315956000|1670390000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22813000|14761000|2021-03-31
+B|2022|Sale business of the fresh fish|22935614000|770883000|2022-03-31
+B|2022|Sale business of the bait charges feed|12220541000|1739597000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|56388000|17735000|2022-03-31
+B|2023|Sale business of the fresh fish|27240389000|1274617000|2023-03-31
+B|2023|Sale business of the bait charges feed|12922947000|1504386000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|71480000|-20074000|2023-03-31
+B|2024|Sale business of the fresh fish|27188743000|523104000|2024-03-31
+B|2024|Sale business of the bait charges feed|17871271000|1410755000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70950000|797000|2024-03-31
+B|2025|Sale business of the fresh fish|28844991000|74606000|2025-03-31
+B|2025|Sale business of the bait charges feed|16040055000|1488597000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2730000|1186000|2025-03-31
+B|2026|Sale business of the fresh fish|31466834000|220014000|2026-03-31
+B|2026|Sale business of the bait charges feed|16205993000|1694232000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3211000|1411000|2026-03-31

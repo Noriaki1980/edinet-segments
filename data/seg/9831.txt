@@ -1,0 +1,32 @@
+#|9831|株式会社ヤマダホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Electrical Business|1450114000000|32685000000|2020-03-31
+B|2020|Housing Business|121577000000|763000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|39845000000|2216000000|2020-03-31
+B|2021|Electrical Business|1503271000000|85670000000|2021-03-31
+B|2021|Housing Business|178158000000|4957000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|71076000000|-1107000000|2021-03-31
+B|2022|Electrical Business|1284941000000|56185000000|2022-03-31
+B|2022|Housing Business|263084000000|7362000000|2022-03-31
+B|2022|Financial Business|2154000000|428000000|2022-03-31
+B|2022|Environmental Business|14615000000|1229000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54584000000|274000000|2022-03-31
+B|2023|Electrical Business|1293678000000|31816000000|2023-03-31
+B|2023|Housing Business|266921000000|8576000000|2023-03-31
+B|2023|Financial Business|1954000000|283000000|2023-03-31
+B|2023|Environmental Business|17368000000|1489000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20663000000|1065000000|2023-03-31
+B|2024|Electrical Business|1280906000000|32619000000|2024-03-31
+B|2024|Housing Business|274683000000|5630000000|2024-03-31
+B|2024|Financial Business|3786000000|968000000|2024-03-31
+B|2024|Environmental Business|18202000000|1449000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14431000000|676000000|2024-03-31
+B|2025|Electrical Business|1298667000000|29694000000|2025-03-31
+B|2025|Housing Business|292460000000|9372000000|2025-03-31
+B|2025|Financial Business|3865000000|1307000000|2025-03-31
+B|2025|Environmental Business|19700000000|1634000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14375000000|673000000|2025-03-31
+B|2026|Electrical Business|1321135000000|2492000000|2026-03-31
+B|2026|Housing Business|330849000000|10254000000|2026-03-31
+B|2026|Financial Business|3926000000|1258000000|2026-03-31
+B|2026|Environmental Business|25794000000|1871000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10101000000|177000000|2026-03-31

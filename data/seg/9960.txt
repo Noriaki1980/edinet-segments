@@ -1,0 +1,28 @@
+#|9960|東テク株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Goods sales, Reportable segments [member]|64166000000|12025000000|2018-03-31
+B|2018|Engineering, Reportable segments [member]|28433000000|7865000000|2018-03-31
+B|2018|Solar photovoltaics, Reportable segments [member]|45000000|8000000|2018-03-31
+B|2019|Solar photovoltaics, Reportable segments [member]|45000000|13000000|2019-03-31
+B|2019|Goods sales, Reportable segments [member]|71914000000|13407000000|2019-03-31
+B|2019|Engineering, Reportable segments [member]|31710000000|8553000000|2019-03-31
+B|2020|Goods sales, Reportable segments [member]|78952000000|14955000000|2020-03-31
+B|2020|Engineering, Reportable segments [member]|37823000000|10856000000|2020-03-31
+B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|365000000|42000000|2020-03-31
+B|2021|Goods sales, Reportable segments [member]|72653000000|14931000000|2021-03-31
+B|2021|Engineering, Reportable segments [member]|36952000000|11308000000|2021-03-31
+B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43000000|17000000|2021-03-31
+B|2022|Goods sales, Reportable segments [member]|71408000000|14822000000|2022-03-31
+B|2022|Engineering|38668000000|12542000000|2022-03-31
+B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43000000|19000000|2022-03-31
+B|2023|Goods sales|78897000000|16704000000|2023-03-31
+B|2023|Engineering|47766000000|14896000000|2023-03-31
+B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32000000|11000000|2023-03-31
+B|2024|Goods sales|83880000000|17810000000|2024-03-31
+B|2024|Engineering|56808000000|16715000000|2024-03-31
+B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43000000|25000000|2024-03-31
+B|2025|Goods sales|90686000000|19721000000|2025-03-31
+B|2025|Engineering|65232000000|22143000000|2025-03-31
+B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38000000|22000000|2025-03-31
+B|2026|Goods sales|93786000000|21691000000|2026-03-31
+B|2026|Engineering|76193000000|26568000000|2026-03-31
+B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33000000|13000000|2026-03-31
