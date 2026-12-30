@@ -1,1 +1,10 @@
-#|6073|株式会社アサンテ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6073|株式会社アサンテ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|13990020000|2131072000|2018-03-31
+B|2019|Total (single segment)|14501203000|2285486000|2019-03-31
+B|2020|Total (single segment)|14432951000|2239227000|2020-03-31
+B|2021|Total (single segment)|13872089000|1602298000|2021-03-31
+B|2022|Total (single segment)|13699987000|1324377000|2022-03-31
+B|2023|Total (single segment)|14141393000|1380252000|2023-03-31
+B|2024|Total (single segment)|13693166000|946741000|2024-03-31
+B|2025|Total (single segment)|14024081000|1226212000|2025-03-31
+B|2026|Total (single segment)|14355750000|835553000|2026-03-31

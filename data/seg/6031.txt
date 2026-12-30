@@ -1,1 +1,10 @@
-#|6031|ＺＥＴＡ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6031|ＺＥＴＡ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2019|Total (single segment)|691664000|-107571000|2019-06-30
+B|2020|Total (single segment)|1029229000|-101093000|2020-06-30
+B|2021|Total (single segment)|1393747000|-44977000|2021-06-30
+B|2022|Total (single segment)|2595997000|363726000|2022-06-30
+B|2023|Total (single segment)|2437677000|380783000|2023-06-30
+B|2023|Total (single segment)|1417349000|176184000|2023-12-31
+B|2024|Total (single segment)|1739748000|498583000|2024-06-30
+B|2024|Total (single segment)|681642000|-116487000|2024-12-31
+B|2025|Total (single segment)|1858712000|396178000|2025-12-31

@@ -1,4 +1,4 @@
-#|5932|三協立山株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+#|5932|三協立山株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
 B|2018|Building materials|196943000000|-2107000000|2018-05-31
 B|2018|Material|46178000000|3814000000|2018-05-31
 B|2018|Commercial facility|38584000000|1081000000|2018-05-31

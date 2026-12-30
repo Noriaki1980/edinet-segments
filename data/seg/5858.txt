@@ -1,1 +1,5 @@
-#|5858|株式会社ＳＴＧ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5858|株式会社STG|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Total (single segment)|4684489000|196313000|2023-03-31
+B|2024|Total (single segment)|5242833000|298206000|2024-03-31
+B|2025|Total (single segment)|6426069000|485124000|2025-03-31
+B|2026|Total (single segment)|6815920000|337267000|2026-03-31

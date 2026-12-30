@@ -1,1 +1,5 @@
-#|5845|全保連株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5845|全保連株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Total, non-consolidated (single segment)|23846000000|1904000000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|24510000000|2224000000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|25658000000|2548000000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|26188000000|3173000000|2026-03-31

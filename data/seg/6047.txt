@@ -1,4 +1,4 @@
-#|6047|株式会社Gunosy|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 2 FYs
+#|6047|株式会社Gunosy|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 2 FYs
 B|2025|Media Business|6051000000|1424000000|2025-05-31
 B|2025|New Business|46000000|-223000000|2025-05-31
 B|2025|Adjustments|0|-624000000|2025-05-31

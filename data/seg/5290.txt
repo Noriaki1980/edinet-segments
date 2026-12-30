@@ -1,4 +1,4 @@
-#|5290|株式会社ベルテクスコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 8 FYs
+#|5290|株式会社ベルテクスコーポレーション|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
 B|2019|Concrete products|22128813000|2628733000|2019-03-31
 B|2019|Concrete pile|2870753000|45194000|2019-03-31
 B|2019|Disaster prevention|2772758000|602721000|2019-03-31

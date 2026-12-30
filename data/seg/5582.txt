@@ -1,1 +1,6 @@
-#|5582|株式会社グリッド||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5582|株式会社グリッド|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 5 FYs
+B|2022|Total, non-consolidated (single segment)|910399000|71115000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|1353869000|208639000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|1652097000|365654000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|2063415000|428297000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|3119079000|459420000|2026-06-30

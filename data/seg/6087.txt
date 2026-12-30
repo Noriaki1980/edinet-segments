@@ -1,4 +1,4 @@
-#|6087|株式会社アビスト|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-09-30 · 7 FYs
+#|6087|株式会社アビスト|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-09-30 · 7 FYs
 B|2016|Design and development outsourcing services|7029961000|1299327000|2016-09-30
 B|2016|Hydrogen water production and sales|328141000|-34928000|2016-09-30
 B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|29371000|17372000|2016-09-30

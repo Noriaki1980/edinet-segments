@@ -1,4 +1,4 @@
-#|5987|株式会社オーネックス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
+#|5987|株式会社オーネックス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Metal heat treatment and processing business|5461879000|269923000|2018-06-30
 B|2018|Transportation business|664733000|45108000|2018-06-30
 B|2019|Metal heat treatment and processing business|5539499000|185093000|2019-06-30

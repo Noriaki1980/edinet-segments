@@ -1,4 +1,4 @@
-#|5232|住友大阪セメント株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5232|住友大阪セメント株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Cement|188160000000|12328000000|2018-03-31
 B|2018|Mineral products|12266000000|2253000000|2018-03-31
 B|2018|Construction materials|19981000000|1484000000|2018-03-31

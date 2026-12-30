@@ -1,1 +1,6 @@
-#|5242|株式会社アイズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5242|株式会社アイズ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 5 FYs
+B|2021|Total, non-consolidated (single segment)|605424000|75829000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|847393000|157756000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|1019220000|39542000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|1036268000|32315000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|965730000|-51578000|2025-12-31

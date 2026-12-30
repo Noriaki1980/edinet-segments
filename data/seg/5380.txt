@@ -1,1 +1,10 @@
-#|5380|新東株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5380|新東株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|5758915000|-61658000|2018-06-30
+B|2019|Total, non-consolidated (single segment)|6021719000|1053000|2019-06-30
+B|2020|Total, non-consolidated (single segment)|5495282000|32044000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|5013103000|19457000|2021-06-30
+B|2022|Total, non-consolidated (single segment)|5419979000|-2037000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|5042758000|18566000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|4521499000|-87384000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|4627097000|105081000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|4261802000|-101561000|2026-06-30

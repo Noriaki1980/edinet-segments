@@ -1,4 +1,4 @@
-#|5698|株式会社エンビプロ・ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
+#|5698|株式会社エンビプロ・ホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Resource Circulation Business|7941925000|997438000|2018-06-30
 B|2018|Global Resource Circulation Business|22532609000|247075000|2018-06-30
 B|2018|Used cars related Business|6516211000|178496000|2018-06-30

@@ -1,1 +1,6 @@
-#|5574|株式会社ＡＢＥＪＡ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5574|株式会社ＡＢＥＪＡ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-08-31 · 5 FYs
+B|2022|Total, non-consolidated (single segment)|1978230000|-163502000|2022-08-31
+B|2023|Total, non-consolidated (single segment)|2775469000|402788000|2023-08-31
+B|2024|Total, non-consolidated (single segment)|2766251000|290341000|2024-08-31
+B|2025|Total, non-consolidated (single segment)|3585409000|445886000|2025-08-31
+B|2026|Total, non-consolidated (single segment)|4577759000|710629000|2026-08-31

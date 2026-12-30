@@ -1,4 +1,4 @@
-#|5302|日本カーボン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|5302|日本カーボン株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Carbon product business|25116000000|2237000000|2017-12-31
 B|2017|Silicon carbide product business|1488000000|-11000000|2017-12-31
 B|2017|Other|1359000000|248000000|2017-12-31

@@ -1,4 +1,4 @@
-#|5969|株式会社ロブテックス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5969|株式会社ロブテックス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Metal products|5943677000|472905000|2018-03-31
 B|2018|Leisure and other|219257000|87361000|2018-03-31
 B|2019|Metal products|5874886000|353977000|2019-03-31

@@ -1,1 +1,5 @@
-#|5592|株式会社くすりの窓口||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5592|株式会社くすりの窓口|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Total (single segment)|7420793000|1050021000|2023-03-31
+B|2024|Total (single segment)|8721460000|1370005000|2024-03-31
+B|2025|Total (single segment)|11199409000|1953959000|2025-03-31
+B|2026|Total (single segment)|12330042000|2681905000|2026-03-31

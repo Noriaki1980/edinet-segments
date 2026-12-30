@@ -1,1 +1,10 @@
-#|6040|日本スキー場開発株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6040|日本スキー場開発株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 9 FYs
+B|2018|Total (single segment)|6420077000|624860000|2018-07-31
+B|2019|Total (single segment)|6628604000|629782000|2019-07-31
+B|2020|Total (single segment)|6063487000|317279000|2020-07-31
+B|2021|Total (single segment)|4546945000|-428508000|2021-07-31
+B|2022|Total (single segment)|5569459000|254066000|2022-07-31
+B|2023|Total (single segment)|6898742000|1036467000|2023-07-31
+B|2024|Total (single segment)|8245338000|1552455000|2024-07-31
+B|2025|Total (single segment)|10461767000|2246086000|2025-07-31
+B|2026|Total (single segment)|11498024000|2373084000|2026-07-31

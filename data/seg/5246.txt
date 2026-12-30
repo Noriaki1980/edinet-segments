@@ -1,1 +1,6 @@
-#|5246|株式会社ＥＬＥＭＥＮＴＳ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5246|株式会社ELEMENTS|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 5 FYs
+B|2021|Total (single segment)|1362051000|-706056000|2021-11-30
+B|2022|Total (single segment)|1651627000|-579991000|2022-11-30
+B|2023|Total (single segment)|1940397000|-297485000|2023-11-30
+B|2024|Total (single segment)|2545724000|57916000|2024-11-30
+B|2025|Total (single segment)|3895112000|-215316000|2025-11-30

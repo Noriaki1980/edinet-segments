@@ -1,1 +1,10 @@
-#|6037|楽待株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6037|楽待株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|1822652000|625248000|2018-07-31
+B|2019|Total, non-consolidated (single segment)|1706610000|865796000|2019-07-31
+B|2020|Total, non-consolidated (single segment)|1671791000|867778000|2020-07-31
+B|2021|Total, non-consolidated (single segment)|1716451000|808976000|2021-07-31
+B|2022|Total, non-consolidated (single segment)|1875838000|1013672000|2022-07-31
+B|2023|Total, non-consolidated (single segment)|2093089000|1125391000|2023-07-31
+B|2024|Total, non-consolidated (single segment)|2364276000|1060857000|2024-07-31
+B|2025|Total, non-consolidated (single segment)|3159456000|1544823000|2025-07-31
+B|2026|Total, non-consolidated (single segment)|3617534000|1899488000|2026-07-31

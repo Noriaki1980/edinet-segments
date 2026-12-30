@@ -1,4 +1,4 @@
-#|5381|マイポックス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5381|マイポックス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Products|7009467000|364832000|2018-03-31
 B|2018|Polishing services|816914000|21971000|2018-03-31
 B|2019|Products|7083437000|-41579000|2019-03-31

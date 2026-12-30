@@ -1,1 +1,5 @@
-#|5599|Ｓ＆Ｊ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5599|Ｓ＆Ｊ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Total, non-consolidated (single segment)|1281425000|331951000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|1610754000|348971000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|1942927000|420504000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|2333605000|556042000|2026-03-31

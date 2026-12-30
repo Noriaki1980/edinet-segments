@@ -1,4 +1,4 @@
-#|5982|株式会社マルゼン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|5982|株式会社マルゼン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Manufacturing and Sales of General Commercial Kitchen Equipment and Appliance|50701426000|5210351000|2020-02-28
 B|2020|Manufacturing and Sales of Bakery Equipment and Appliance|2286787000|29958000|2020-02-28
 B|2020|Building Rental Business|592554000|407076000|2020-02-28

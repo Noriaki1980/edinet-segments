@@ -1,1 +1,10 @@
-#|6099|株式会社エラン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6099|株式会社エラン|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|15466664000|912925000|2017-12-31
+B|2018|Total (single segment)|18585306000|1278724000|2018-12-31
+B|2019|Total (single segment)|21518666000|1492440000|2019-12-31
+B|2020|Total (single segment)|26056360000|2068230000|2020-12-31
+B|2021|Total (single segment)|31635891000|2798670000|2021-12-31
+B|2022|Total (single segment)|36264883000|3391238000|2022-12-31
+B|2023|Total (single segment)|41425501000|3665409000|2023-12-31
+B|2024|Total (single segment)|47513703000|3577737000|2024-12-31
+B|2025|Total (single segment)|55448687000|4272707000|2025-12-31

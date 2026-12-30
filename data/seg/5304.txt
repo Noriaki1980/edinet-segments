@@ -1,1 +1,10 @@
-#|5304|ＳＥＣカーボン株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5304|ＳＥＣカーボン株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|16252000000|1021000000|2018-03-31
+B|2019|Total (single segment)|37935000000|16927000000|2019-03-31
+B|2020|Total (single segment)|35136000000|13823000000|2020-03-31
+B|2021|Total (single segment)|21299000000|3081000000|2021-03-31
+B|2022|Total (single segment)|22919000000|3222000000|2022-03-31
+B|2023|Total (single segment)|30401000000|6490000000|2023-03-31
+B|2024|Total (single segment)|37307000000|10217000000|2024-03-31
+B|2025|Total (single segment)|31179000000|6823000000|2025-03-31
+B|2026|Total (single segment)|25101000000|4008000000|2026-03-31

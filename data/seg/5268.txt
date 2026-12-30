@@ -1,1 +1,10 @@
-#|5268|旭コンクリート工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5268|旭コンクリート工業株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|11019498000|607501000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|10256106000|442540000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|9802723000|568168000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|8417567000|508151000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|6467394000|365934000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|6584391000|345610000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|7071728000|412457000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|7221671000|555478000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|7636534000|609925000|2026-03-31

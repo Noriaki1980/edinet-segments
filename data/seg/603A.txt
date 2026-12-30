@@ -1,1 +1,3 @@
-#|603A|株式会社アイ・グリッド・ソリューションズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|603A|株式会社アイ・グリッド・ソリューションズ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 2 FYs
+B|2025|Total, non-consolidated (single segment)|22939003000|3139852000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|25699624000|3581651000|2026-06-30

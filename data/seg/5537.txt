@@ -1,1 +1,3 @@
-#|5537|株式会社ＡｌｂａＬｉｎｋ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5537|株式会社AlbaLink|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 2 FYs
+B|2024|Total, non-consolidated (single segment)|5440231000|552984000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|8191248000|1311446000|2025-12-31

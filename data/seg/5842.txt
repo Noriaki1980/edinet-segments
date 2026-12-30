@@ -1,4 +1,4 @@
-#|5842|インテグラル株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 1 FYs
+#|5842|インテグラル株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 1 FYs
 B|2025|PE investment business|8989000000|287000000|2025-12-31
 B|2025|Real Estate investment business|265000000|0|2025-12-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|0|2025-12-31

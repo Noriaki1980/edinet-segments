@@ -1,1 +1,10 @@
-#|6046|株式会社リンクバル||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6046|株式会社リンクバル|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total (single segment)|2769949000|735381000|2018-09-30
+B|2019|Total (single segment)|2719629000|1026056000|2019-09-30
+B|2020|Total (single segment)|1427708000|50455000|2020-09-30
+B|2021|Total (single segment)|670057000|-317469000|2021-09-30
+B|2022|Total (single segment)|765083000|-304171000|2022-09-30
+B|2023|Total (single segment)|891212000|-249384000|2023-09-30
+B|2024|Total (single segment)|968171000|-123953000|2024-09-30
+B|2025|Total (single segment)|906312000|-89033000|2025-09-30
+B|2026|Total (single segment)|1003139000|-25560000|2026-09-30

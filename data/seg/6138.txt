@@ -1,1 +1,10 @@
-#|6138|ダイジェット工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6138|ダイジェット工業株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|9889090000|511390000|2018-03-31
+B|2019|Total (single segment)|9998993000|452775000|2019-03-31
+B|2020|Total (single segment)|9046377000|213594000|2020-03-31
+B|2021|Total (single segment)|7092154000|-540350000|2021-03-31
+B|2022|Total (single segment)|8067127000|10054000|2022-03-31
+B|2023|Total (single segment)|8803371000|288352000|2023-03-31
+B|2024|Total (single segment)|8344294000|112099000|2024-03-31
+B|2025|Total (single segment)|8793113000|219183000|2025-03-31
+B|2026|Total (single segment)|9292071000|648286000|2026-03-31

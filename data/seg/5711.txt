@@ -1,4 +1,4 @@
-#|5711|三菱マテリアル株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5711|三菱マテリアル株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Cement|188612000000|21044000000|2018-03-31
 B|2018|Metals|853615000000|36263000000|2018-03-31
 B|2018|Advanced materials and components|149635000000|16808000000|2018-03-31

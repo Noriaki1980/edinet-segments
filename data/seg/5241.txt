@@ -1,1 +1,4 @@
-#|5241|株式会社日本オーエー研究所||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5241|株式会社日本オーエー研究所|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 3 FYs
+B|2023|Total, non-consolidated (single segment)|2731001000|41466000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|2950027000|117737000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|2990619000|154499000|2025-12-31

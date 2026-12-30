@@ -1,1 +1,3 @@
-#|549A|ヒトトヒトホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|549A|ヒトトヒトホールディングス株式会社|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 2 FYs
+B|2025|Total (single segment)|16803000000|705000000|2025-03-31
+B|2026|Total (single segment)|20094000000|1036000000|2026-03-31

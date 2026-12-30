@@ -1,1 +1,5 @@
-#|5867|株式会社エスネットワークス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5867|株式会社エスネットワークス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 4 FYs
+B|2022|Total (single segment)|2649914000|198767000|2022-12-31
+B|2023|Total (single segment)|2711258000|269344000|2023-12-31
+B|2024|Total (single segment)|2950803000|302095000|2024-12-31
+B|2025|Total (single segment)|3418693000|306286000|2025-12-31

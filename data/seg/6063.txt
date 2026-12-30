@@ -1,4 +1,4 @@
-#|6063|日本エマージェンシーアシスタンス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|6063|日本エマージェンシーアシスタンス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Medical assistance department|2100682000|359966000|2017-12-31
 B|2017|Life assitance department|466340000|95250000|2017-12-31
 B|2018|Medical assistance department|2369595000|462081000|2018-12-31

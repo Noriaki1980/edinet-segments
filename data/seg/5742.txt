@@ -1,4 +1,4 @@
-#|5742|エヌアイシ・オートテック株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 7 FYs
+#|5742|エヌアイシ・オートテック株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-03-31 · 7 FYs
 B|2017|Alpha frame department|4865110000|636474000|2017-03-31
 B|2017|Equipment department|2133197000|157219000|2017-03-31
 B|2017|Commercial trading department|1090445000|39153000|2017-03-31

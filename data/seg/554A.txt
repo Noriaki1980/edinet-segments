@@ -1,1 +1,3 @@
-#|554A|株式会社バトンズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|554A|株式会社バトンズ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 2 FYs
+B|2025|Total, non-consolidated (single segment)|1379603000|51917000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|2004484000|363601000|2026-03-31

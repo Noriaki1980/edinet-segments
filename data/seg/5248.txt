@@ -1,4 +1,4 @@
-#|5248|株式会社テクノロジーズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 5 FYs
+#|5248|株式会社テクノロジーズ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-01-31 · 5 FYs
 B|2022|IT solution business|767960000|111432000|2022-01-31
 B|2022|SaaS business|21321000|-50762000|2022-01-31
 B|2023|IT solution business|999813000|257563000|2023-01-31

@@ -1,1 +1,10 @@
-#|6086|シンメンテホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6086|シンメンテホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|15678393000|844204000|2020-02-28
+B|2020|Total (single segment)|15678393000|844204000|2020-02-29
+B|2021|Total (single segment)|14420064000|688968000|2021-02-28
+B|2022|Total (single segment)|16434392000|904593000|2022-02-28
+B|2023|Total (single segment)|19408149000|1053464000|2023-02-28
+B|2024|Total (single segment)|22354475000|1255359000|2024-02-28
+B|2024|Total (single segment)|22354475000|1255359000|2024-02-29
+B|2025|Total (single segment)|25707509000|1534311000|2025-02-28
+B|2026|Total (single segment)|29946500000|1857431000|2026-02-28

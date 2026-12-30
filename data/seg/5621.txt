@@ -1,1 +1,5 @@
-#|5621|株式会社ヒューマンテクノロジーズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5621|株式会社ヒューマンテクノロジーズ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Total (single segment)|4223373000|328570000|2023-03-31
+B|2024|Total (single segment)|5034954000|519983000|2024-03-31
+B|2025|Total (single segment)|6055111000|930975000|2025-03-31
+B|2026|Total (single segment)|7496323000|1370570000|2026-03-31

@@ -1,4 +1,4 @@
-#|5632|三菱製鋼株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|5632|三菱製鋼株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Special steel bars|36685000000|1267000000|2017-03-31
 B|2017|Springs|46727000000|1467000000|2017-03-31
 B|2017|Castings and Forgings|9248000000|347000000|2017-03-31

@@ -1,1 +1,10 @@
-#|5386|株式会社鶴弥||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5386|株式会社鶴弥|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|8062302000|68266000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|8299435000|279595000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|8301139000|438780000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|7290495000|361291000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|7739504000|150280000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|7143051000|-228080000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|6369045000|103362000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|6815170000|185679000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|6505410000|146813000|2026-03-31

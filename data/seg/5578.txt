@@ -1,1 +1,6 @@
-#|5578|ＡＲアドバンストテクノロジ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5578|ＡＲアドバンストテクノロジ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-08-31 · 5 FYs
+B|2022|Total (single segment)|8768789000|396524000|2022-08-31
+B|2023|Total (single segment)|10162068000|528095000|2023-08-31
+B|2024|Total (single segment)|11129817000|421672000|2024-08-31
+B|2025|Total (single segment)|14152706000|829271000|2025-08-31
+B|2026|Total (single segment)|16095148000|1144550000|2026-08-31

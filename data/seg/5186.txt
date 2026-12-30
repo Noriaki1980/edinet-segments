@@ -1,4 +1,4 @@
-#|5186|ニッタ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5186|ニッタ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Belt and rubber products|26451000000|1869000000|2018-03-31
 B|2018|Hose and tube products|32650000000|3050000000|2018-03-31
 B|2018|Other industrial products|10188000000|213000000|2018-03-31

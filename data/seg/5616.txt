@@ -1,1 +1,5 @@
-#|5616|株式会社雨風太陽||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5616|株式会社雨風太陽|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 4 FYs
+B|2022|Total, non-consolidated (single segment)|635988000|-475991000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|956517000|-229514000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|1016159000|-161330000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|1027929000|-7221000|2025-12-31

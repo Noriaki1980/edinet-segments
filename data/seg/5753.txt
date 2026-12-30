@@ -1,1 +1,10 @@
-#|5753|日本伸銅株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5753|日本伸銅株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|19064000000|1333000000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|20660000000|1247000000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|17218000000|1104000000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|15618000000|1654000000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|26137000000|2365000000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|27242000000|1591000000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|23338000000|1200000000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|26122000000|1835000000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|30145000000|2694000000|2026-03-31

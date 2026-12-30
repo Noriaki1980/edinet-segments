@@ -1,4 +1,4 @@
-#|5981|東京製綱株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5981|東京製綱株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Steel cable and wire related|27531000000|1912000000|2018-03-31
 B|2018|Steel code related|11436000000|534000000|2018-03-31
 B|2018|Development products related|14799000000|-401000000|2018-03-31

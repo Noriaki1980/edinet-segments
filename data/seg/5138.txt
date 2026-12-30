@@ -1,1 +1,6 @@
-#|5138|株式会社Ｒｅｂａｓｅ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5138|株式会社Rebase|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Total, non-consolidated (single segment)|890244000|211618000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|1160574000|255344000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|1490080000|335109000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|1926885000|487062000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|2181050000|97173000|2026-03-31

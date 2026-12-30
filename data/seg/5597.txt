@@ -1,1 +1,5 @@
-#|5597|ブルーイノベーション株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5597|ブルーイノベーション株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 4 FYs
+B|2022|Total, non-consolidated (single segment)|908399000|-349526000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|1264574000|-289759000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|1223237000|-398416000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|1051466000|-548051000|2025-12-31

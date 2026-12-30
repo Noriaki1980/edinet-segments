@@ -1,4 +1,4 @@
-#|5918|瀧上工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5918|瀧上工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Steel structure production business|13309000000|706000000|2018-03-31
 B|2018|Real estate lease business|708000000|397000000|2018-03-31
 B|2018|Materials sale business|1658000000|86000000|2018-03-31

@@ -1,4 +1,4 @@
-#|5816|オーナンバ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|5816|オーナンバ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Japan|20751549000|236813000|2017-12-31
 B|2017|Europe and America|7430873000|109214000|2017-12-31
 B|2017|Asia (Japan excluded)|8250178000|163668000|2017-12-31

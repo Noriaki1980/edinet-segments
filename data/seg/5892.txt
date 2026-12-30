@@ -1,1 +1,5 @@
-#|5892|株式会社ｙｕｔｏｒｉ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5892|株式会社yutori|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Total (single segment)|2470266000|-47625000|2023-03-31
+B|2024|Total (single segment)|4320169000|383802000|2024-03-31
+B|2025|Total (single segment)|8306109000|671475000|2025-03-31
+B|2026|Total (single segment)|14234678000|1084077000|2026-03-31

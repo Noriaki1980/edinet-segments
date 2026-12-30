@@ -1,1 +1,10 @@
-#|5941|株式会社　中西製作所||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5941|株式会社中西製作所|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|26932358000|1938186000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|25580485000|1262647000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|29297493000|1273645000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|28641833000|1315316000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|30074981000|1638929000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|30668740000|1072089000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|36602049000|1966377000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|39931993000|2631281000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|41008792000|3049360000|2026-03-31

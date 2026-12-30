@@ -1,4 +1,4 @@
-#|5204|石塚硝子株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-20 · 9 FYs
+#|5204|石塚硝子株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-20 · 9 FYs
 B|2018|Glass bottle|18522000000|150000000|2018-03-20
 B|2018|Glass tableware|14187000000|212000000|2018-03-20
 B|2018|Paper package|7283000000|237000000|2018-03-20

@@ -1,1 +1,5 @@
-#|5591|株式会社ＡＶＩＬＥＮ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5591|株式会社ＡＶＩＬＥＮ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 4 FYs
+B|2022|Total (single segment)|732090000|110377000|2022-12-31
+B|2023|Total (single segment)|929587000|171930000|2023-12-31
+B|2024|Total (single segment)|1241485000|189353000|2024-12-31
+B|2025|Total (single segment)|1672557000|274217000|2025-12-31

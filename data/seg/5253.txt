@@ -1,1 +1,6 @@
-#|5253|カバー株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5253|カバー株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Total, non-consolidated (single segment)|13663728000|1855171000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|20451013000|3417173000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|30166000000|5536000000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|43401000000|8001000000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|49330000000|7056000000|2026-03-31

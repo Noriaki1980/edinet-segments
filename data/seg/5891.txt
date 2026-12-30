@@ -1,1 +1,5 @@
-#|5891|株式会社魁力屋||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5891|株式会社魁力屋|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 4 FYs
+B|2022|Total (single segment)|8815645000|380974000|2022-12-31
+B|2023|Total (single segment)|10583810000|679382000|2023-12-31
+B|2024|Total (single segment)|12272583000|860265000|2024-12-31
+B|2025|Total (single segment)|14721631000|764871000|2025-12-31

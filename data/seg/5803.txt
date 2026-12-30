@@ -1,4 +1,4 @@
-#|5803|株式会社フジクラ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5803|株式会社フジクラ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Power Telecommunication Systems|371790000000|22440000000|2018-03-31
 B|2018|Electronics Business|195982000000|10441000000|2018-03-31
 B|2018|Automotive Products|157055000000|-3174000000|2018-03-31

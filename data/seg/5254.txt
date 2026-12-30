@@ -1,4 +1,4 @@
-#|5254|株式会社Ａｒｅｎｔ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 5 FYs
+#|5254|株式会社Ａｒｅｎｔ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 5 FYs
 B|2022|Product Co-Creation Development|542551000|514720000|2022-06-30
 B|2022|Co-Creation Product Sales|42892000|-220180000|2022-06-30
 B|2022|In-house Product Development and Sales|70000|-119421000|2022-06-30

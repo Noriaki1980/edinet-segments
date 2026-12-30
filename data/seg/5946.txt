@@ -1,1 +1,10 @@
-#|5946|株式会社長府製作所||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5946|株式会社長府製作所|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|42057000000|1769000000|2017-12-31
+B|2018|Total (single segment)|45725000000|2008000000|2018-12-31
+B|2019|Total (single segment)|45228000000|2345000000|2019-12-31
+B|2020|Total (single segment)|43515000000|2296000000|2020-12-31
+B|2021|Total (single segment)|44858000000|2219000000|2021-12-31
+B|2022|Total (single segment)|49792000000|2969000000|2022-12-31
+B|2023|Total (single segment)|48506000000|3343000000|2023-12-31
+B|2024|Total (single segment)|46123000000|1745000000|2024-12-31
+B|2025|Total (single segment)|46501000000|1712000000|2025-12-31

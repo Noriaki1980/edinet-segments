@@ -1,4 +1,4 @@
-#|5958|三洋工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5958|三洋工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|SANYO INDUSTRY|21157000000|363000000|2018-03-31
 B|2018|System subsidiaries|6095000000|275000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|566000000|14000000|2018-03-31

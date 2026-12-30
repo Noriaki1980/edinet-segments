@@ -1,1 +1,5 @@
-#|5590|株式会社ネットスターズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5590|株式会社ネットスターズ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 4 FYs
+B|2022|Total (single segment)|2987067000|-554741000|2022-12-31
+B|2023|Total (single segment)|3720710000|-321685000|2023-12-31
+B|2024|Total (single segment)|3902046000|-84305000|2024-12-31
+B|2025|Total (single segment)|4788117000|293083000|2025-12-31

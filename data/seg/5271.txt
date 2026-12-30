@@ -1,4 +1,4 @@
-#|5271|株式会社トーヨーアサノ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|5271|株式会社トーヨーアサノ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Concrete secondary products|6104882000|159259000|2020-02-28
 B|2020|Concrete segment|1484653000|3162000|2020-02-28
 B|2020|Engineering|5605048000|547286000|2020-02-28

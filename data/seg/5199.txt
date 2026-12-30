@@ -1,4 +1,4 @@
-#|5199|不二ラテックス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5199|不二ラテックス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Medical equipment|2194404000|-95353000|2018-03-31
 B|2018|Precision equipment|5100891000|1130150000|2018-03-31
 B|2018|SP Division|509980000|21940000|2018-03-31

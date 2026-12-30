@@ -1,4 +1,4 @@
-#|5959|岡部株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-12-31 · 8 FYs
+#|5959|岡部株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-12-31 · 8 FYs
 B|2016|Construction-related Products Business|47711004000|3940147000|2016-12-31
 B|2016|Automotive Products Business|8975670000|1021753000|2016-12-31
 B|2016|Hotel Business|5204026000|501863000|2016-12-31

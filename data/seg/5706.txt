@@ -1,4 +1,4 @@
-#|5706|三井金属株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5706|三井金属株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Engineered Materials Sector|160293000000|30611000000|2018-03-31
 B|2018|Metals sector|158165000000|5530000000|2018-03-31
 B|2018|Automotive parts and components|102039000000|5513000000|2018-03-31

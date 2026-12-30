@@ -1,1 +1,3 @@
-#|604A|株式会社ビーエイブル||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|604A|株式会社ビーエイブル|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 2 FYs
+B|2025|Total, non-consolidated (single segment)|8984171000|671305000|2025-07-31
+B|2026|Total, non-consolidated (single segment)|9908530000|1009688000|2026-07-31

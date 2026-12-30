@@ -1,4 +1,4 @@
-#|5533|株式会社エリッツホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 5 FYs
+#|5533|株式会社エリッツホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 5 FYs
 B|2022|Real estate intermediary|2414637000|225926000|2022-09-30
 B|2022|Real estate management|1814886000|245321000|2022-09-30
 B|2022|Resident support|635262000|427947000|2022-09-30

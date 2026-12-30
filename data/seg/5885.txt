@@ -1,1 +1,6 @@
-#|5885|株式会社ジーデップ・アドバンス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5885|株式会社ジーデップ・アドバンス|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 5 FYs
+B|2022|Total, non-consolidated (single segment)|3491177000|405573000|2022-05-31
+B|2023|Total, non-consolidated (single segment)|3778824000|556876000|2023-05-31
+B|2024|Total, non-consolidated (single segment)|4421640000|662852000|2024-05-31
+B|2025|Total, non-consolidated (single segment)|6630931000|839910000|2025-05-31
+B|2026|Total, non-consolidated (single segment)|6949010000|1117410000|2026-05-31

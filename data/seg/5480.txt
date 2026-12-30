@@ -1,1 +1,10 @@
-#|5480|日本冶金工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5480|日本冶金工業株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|119091000000|4168000000|2018-03-31
+B|2019|Total (single segment)|143740000000|9443000000|2019-03-31
+B|2020|Total (single segment)|136373000000|7838000000|2020-03-31
+B|2021|Total (single segment)|112482000000|6145000000|2021-03-31
+B|2022|Total (single segment)|148925000000|13966000000|2022-03-31
+B|2023|Total (single segment)|199324000000|29256000000|2023-03-31
+B|2024|Total (single segment)|180341000000|20010000000|2024-03-31
+B|2025|Total (single segment)|172097000000|16967000000|2025-03-31
+B|2026|Total (single segment)|150866000000|10973000000|2026-03-31

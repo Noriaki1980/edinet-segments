@@ -1,1 +1,10 @@
-#|5542|新報国マテリアル株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5542|新報国マテリアル株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|5488284000|809730000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|6229778000|711398000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|5516838000|602815000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|3986863000|223286000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|4661268000|382027000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|6361341000|637555000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|6483988000|628211000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|6209236000|644592000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|5539581000|466300000|2025-12-31

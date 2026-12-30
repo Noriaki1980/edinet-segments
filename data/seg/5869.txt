@@ -1,1 +1,6 @@
-#|5869|株式会社早稲田学習研究会||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5869|株式会社早稲田学習研究会|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 5 FYs
+B|2023|Total, non-consolidated (single segment)|6110478000|1230233000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|6463042000|1452762000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|6986676000|1492867000|2025-03-31
+B|2025|Total, non-consolidated (single segment)|6986676000|1492867000|2025-05-31
+B|2026|Total, non-consolidated (single segment)|7951022000|1321411000|2026-05-31

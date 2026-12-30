@@ -1,1 +1,10 @@
-#|5923|高田機工株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5923|高田機工株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|17150693000|867322000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|18502629000|942207000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|17645537000|1025301000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|15223703000|858980000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|15669637000|763620000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|15978699000|374838000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|19695035000|1348467000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|18455160000|235330000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|14306842000|-440953000|2026-03-31

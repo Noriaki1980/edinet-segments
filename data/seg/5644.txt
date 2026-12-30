@@ -1,1 +1,10 @@
-#|5644|株式会社メタルアート||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5644|株式会社メタルアート|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|30456660000|1292674000|2018-03-31
+B|2019|Total (single segment)|32077332000|1127431000|2019-03-31
+B|2020|Total (single segment)|32640633000|1250847000|2020-03-31
+B|2021|Total (single segment)|28257706000|1763265000|2021-03-31
+B|2022|Total (single segment)|35010000000|3206000000|2022-03-31
+B|2023|Total (single segment)|44238000000|3804000000|2023-03-31
+B|2024|Total (single segment)|45021000000|2921000000|2024-03-31
+B|2025|Total (single segment)|43954000000|2995000000|2025-03-31
+B|2026|Total (single segment)|45289000000|3905000000|2026-03-31

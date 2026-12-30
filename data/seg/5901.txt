@@ -1,4 +1,4 @@
-#|5901|東洋製罐グループホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5901|東洋製罐グループホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Packaging business|656730000000|23746000000|2018-03-31
 B|2018|Steel-plate related business|59263000000|4039000000|2018-03-31
 B|2018|Functional materials related business|37031000000|2039000000|2018-03-31

@@ -1,4 +1,4 @@
-#|6070|キャリアリンク株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6070|キャリアリンク株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2020|Clerical human resources services|15686586000|637094000|2020-02-28
 B|2020|Manufacturing human resources services|3194796000|28398000|2020-02-28
 B|2020|Sales human resources services|1947790000|25482000|2020-02-28

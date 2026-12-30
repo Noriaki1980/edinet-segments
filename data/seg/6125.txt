@@ -1,4 +1,4 @@
-#|6125|株式会社岡本工作機械製作所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6125|株式会社岡本工作機械製作所|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Machine Tool|23453000000|1646000000|2018-03-31
 B|2018|Semiconductor Equipment|5374000000|1238000000|2018-03-31
 B|2019|Machine Tool|26790000000|2433000000|2019-03-31

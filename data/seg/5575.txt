@@ -1,1 +1,6 @@
-#|5575|株式会社Ｇｌｏｂｅｅ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5575|株式会社Globee|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 5 FYs
+B|2022|Total, non-consolidated (single segment)|709387000|64015000|2022-05-31
+B|2023|Total, non-consolidated (single segment)|947668000|246370000|2023-05-31
+B|2024|Total, non-consolidated (single segment)|1288764000|319983000|2024-05-31
+B|2025|Total, non-consolidated (single segment)|1637523000|411481000|2025-05-31
+B|2026|Total, non-consolidated (single segment)|2045895000|442210000|2026-05-31

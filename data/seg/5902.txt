@@ -1,4 +1,4 @@
-#|5902|ホッカンホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5902|ホッカンホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Container Business|40236000000|998000000|2018-03-31
 B|2018|Filling Business|69841000000|5198000000|2018-03-31
 B|2018|Machinery Production Business|3279000000|246000000|2018-03-31

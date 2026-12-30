@@ -1,1 +1,10 @@
-#|5367|株式会社ニッカトー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5367|株式会社ニッカトー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|9716607000|1031514000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|10682834000|1161795000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|9329618000|666429000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|8654588000|363101000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|9978775000|972169000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|10733137000|1102363000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|10239400000|918319000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|10076578000|637832000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|11340906000|1071164000|2026-03-31

@@ -1,1 +1,10 @@
-#|6035|株式会社アイ・アールジャパンホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6035|株式会社アイ・アールジャパンホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|4133898000|1156705000|2018-03-31
+B|2019|Total (single segment)|4827639000|1434208000|2019-03-31
+B|2020|Total (single segment)|7682321000|3626148000|2020-03-31
+B|2021|Total (single segment)|8284571000|4080597000|2021-03-31
+B|2022|Total (single segment)|8402608000|3489410000|2022-03-31
+B|2023|Total (single segment)|6012478000|1115635000|2023-03-31
+B|2024|Total (single segment)|5664025000|1072009000|2024-03-31
+B|2025|Total (single segment)|5783745000|1005306000|2025-03-31
+B|2026|Total (single segment)|6141932000|1283995000|2026-03-31

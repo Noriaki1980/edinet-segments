@@ -1,1 +1,10 @@
-#|5423|東京製鐵株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5423|東京製鐵株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|164137000000|10475000000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|207109000000|16027000000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|179924000000|17360000000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|141448000000|3995000000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|270883000000|31773000000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|361245000000|38063000000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|367242000000|38066000000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|326775000000|30105000000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|268095000000|7230000000|2026-03-31

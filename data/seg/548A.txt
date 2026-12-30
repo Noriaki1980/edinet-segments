@@ -1,1 +1,3 @@
-#|548A|株式会社システムエグゼ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|548A|株式会社システムエグゼ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 2 FYs
+B|2025|Total (single segment)|11605945000|645042000|2025-03-31
+B|2026|Total (single segment)|12411359000|803558000|2026-03-31

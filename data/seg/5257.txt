@@ -1,1 +1,6 @@
-#|5257|ノバシステム株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5257|ノバシステム株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 5 FYs
+B|2021|Total, non-consolidated (single segment)|4173106000|102943000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|4626211000|330070000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|5422716000|490776000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|6461829000|528186000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|6716189000|324762000|2025-12-31

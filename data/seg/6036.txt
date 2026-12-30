@@ -1,1 +1,10 @@
-#|6036|ＫｅｅＰｅｒ技研株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6036|KeePer技研株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|7314437000|872098000|2018-06-30
+B|2019|Total, non-consolidated (single segment)|8321033000|1286606000|2019-06-30
+B|2020|Total, non-consolidated (single segment)|8699684000|1366986000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|11801236000|3021400000|2021-06-30
+B|2022|Total, non-consolidated (single segment)|14358214000|4326627000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|17042923000|5475068000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|20574582000|6101308000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|23093316000|7098726000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|25959981000|6914597000|2026-06-30

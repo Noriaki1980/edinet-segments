@@ -1,1 +1,10 @@
-#|6076|株式会社アメイズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6076|株式会社アメイズ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|14098000000|3251000000|2017-11-30
+B|2018|Total, non-consolidated (single segment)|14706000000|3533000000|2018-11-30
+B|2019|Total, non-consolidated (single segment)|14837000000|3652000000|2019-11-30
+B|2020|Total, non-consolidated (single segment)|11343000000|1525000000|2020-11-30
+B|2021|Total, non-consolidated (single segment)|11852000000|1186000000|2021-11-30
+B|2022|Total, non-consolidated (single segment)|14507000000|3132000000|2022-11-30
+B|2023|Total, non-consolidated (single segment)|16907000000|3994000000|2023-11-30
+B|2024|Total, non-consolidated (single segment)|18029000000|3760000000|2024-11-30
+B|2025|Total, non-consolidated (single segment)|19560000000|3199000000|2025-11-30

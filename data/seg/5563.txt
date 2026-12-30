@@ -1,4 +1,4 @@
-#|5563|新日本電工株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|5563|新日本電工株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Ferroalloys Division|51150000000|7789000000|2017-12-31
 B|2017|Functional Division|9952000000|1169000000|2017-12-31
 B|2017|Environmental Recycling System Division|1774000000|460000000|2017-12-31

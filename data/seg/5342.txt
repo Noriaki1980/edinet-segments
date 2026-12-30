@@ -1,1 +1,10 @@
-#|5342|ジャニス工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5342|ジャニス工業株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|5498966000|71768000|2018-03-31
+B|2019|Total (single segment)|5179953000|-230828000|2019-03-31
+B|2020|Total (single segment)|5166712000|-236089000|2020-03-31
+B|2021|Total (single segment)|4542754000|10829000|2021-03-31
+B|2022|Total (single segment)|4861295000|37049000|2022-03-31
+B|2023|Total (single segment)|4675934000|-182364000|2023-03-31
+B|2024|Total (single segment)|4369385000|-348417000|2024-03-31
+B|2025|Total (single segment)|4845980000|-110985000|2025-03-31
+B|2026|Total (single segment)|4982780000|-152455000|2026-03-31

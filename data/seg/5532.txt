@@ -1,1 +1,6 @@
-#|5532|株式会社リアルゲイト||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5532|株式会社リアルゲイト|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 5 FYs
+B|2022|Total, non-consolidated (single segment)|5843209000|429306000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|6972224000|548902000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|7948486000|766773000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|9791998000|1043179000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|10877756000|1536547000|2026-09-30

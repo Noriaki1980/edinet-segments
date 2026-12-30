@@ -1,4 +1,4 @@
-#|5612|日本鋳鉄管株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5612|日本鋳鉄管株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Ductile cast iron related|11008000000|-293000000|2018-03-31
 B|2018|Plastic conduit and gas related|1975000000|369000000|2018-03-31
 B|2019|Ductile cast iron related|10954000000|-1300000000|2019-03-31

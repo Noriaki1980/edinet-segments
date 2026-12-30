@@ -1,4 +1,4 @@
-#|6078|株式会社バリューＨＲ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|6078|株式会社バリューＨＲ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Value Cafeteria Service|2304715000|782831000|2017-12-31
 B|2017|HR Managements Service|689992000|137780000|2017-12-31
 B|2018|Value Cafeteria Service|2799540000|968172000|2018-12-31

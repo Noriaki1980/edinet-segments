@@ -1,4 +1,4 @@
-#|6038|株式会社イード|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
+#|6038|株式会社イード|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Content marketing platform business|3890996000|212213000|2018-06-30
 B|2018|Content marketing solution business|824519000|44670000|2018-06-30
 B|2019|Content marketing platform business|4397557000|303597000|2019-06-30

@@ -1,4 +1,4 @@
-#|5801|古河電気工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5801|古河電気工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Infrastructure|284113000000|12752000000|2018-03-31
 B|2018|Automotive products and materials|502521000000|18210000000|2018-03-31
 B|2018|Functional products|144198000000|13992000000|2018-03-31

@@ -1,1 +1,10 @@
-#|6074|株式会社ジェイエスエス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6074|株式会社ジェイエスエス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|8722307000|551606000|2018-03-31
+B|2019|Total (single segment)|8729348000|472288000|2019-03-31
+B|2020|Total (single segment)|8480379000|374061000|2020-03-31
+B|2021|Total (single segment)|6494492000|81462000|2021-03-31
+B|2022|Total (single segment)|7550057000|289508000|2022-03-31
+B|2023|Total (single segment)|8073122000|425463000|2023-03-31
+B|2024|Total (single segment)|8131614000|389998000|2024-03-31
+B|2025|Total (single segment)|8381933000|252190000|2025-03-31
+B|2026|Total (single segment)|8541251000|433843000|2026-03-31

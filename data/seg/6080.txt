@@ -1,1 +1,10 @@
-#|6080|Ｍ＆Ａキャピタルパートナーズ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6080|Ｍ＆Ａキャピタルパートナーズ株式会社|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total (single segment)|8018443000|3165512000|2018-09-30
+B|2019|Total (single segment)|12592278000|5855940000|2019-09-30
+B|2020|Total (single segment)|11871202000|5051544000|2020-09-30
+B|2021|Total (single segment)|15161059000|6572011000|2021-09-30
+B|2022|Total (single segment)|20706403000|9713008000|2022-09-30
+B|2023|Total (single segment)|20851370000|7449684000|2023-09-30
+B|2024|Total (single segment)|19166533000|6375107000|2024-09-30
+B|2025|Total (single segment)|22448727000|7126678000|2025-09-30
+B|2026|Total (single segment)|28292933000|10804511000|2026-09-30

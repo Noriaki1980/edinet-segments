@@ -1,1 +1,5 @@
-#|5888|ＤＡＩＷＡ　ＣＹＣＬＥ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5888|ＤＡＩＷＡ　ＣＹＣＬＥ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-01-31 · 4 FYs
+B|2023|Total, non-consolidated (single segment)|13090618000|561597000|2023-01-31
+B|2024|Total, non-consolidated (single segment)|15339643000|797006000|2024-01-31
+B|2025|Total, non-consolidated (single segment)|18349324000|1375811000|2025-01-31
+B|2026|Total, non-consolidated (single segment)|21106860000|1416426000|2026-01-31

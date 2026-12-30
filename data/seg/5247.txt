@@ -1,1 +1,6 @@
-#|5247|株式会社ＢＴＭ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5247|株式会社ＢＴＭ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Total (single segment)|3041657000|69057000|2022-03-31
+B|2023|Total (single segment)|3548534000|131342000|2023-03-31
+B|2024|Total (single segment)|4154597000|152729000|2024-03-31
+B|2025|Total (single segment)|5099797000|91864000|2025-03-31
+B|2026|Total (single segment)|6035354000|108407000|2026-03-31

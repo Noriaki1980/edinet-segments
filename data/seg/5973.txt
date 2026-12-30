@@ -1,4 +1,4 @@
-#|5973|株式会社トーアミ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 4 FYs
+#|5973|株式会社トーアミ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 4 FYs
 B|2023|Materials for civil engineering and construction|13992109000|330918000|2023-03-31
 B|2023|Civil engineering and construction work|1422409000|-6241000|2023-03-31
 B|2024|Materials for civil engineering and construction|15313600000|681344000|2024-03-31

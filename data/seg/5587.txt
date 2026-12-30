@@ -1,4 +1,4 @@
-#|5587|株式会社インバウンドプラットフォーム|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 2 FYs
+#|5587|株式会社インバウンドプラットフォーム|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 2 FYs
 B|2025|Mobile network business|1643545000|97642000|2025-09-30
 B|2025|Life media tech business|1236154000|192947000|2025-09-30
 B|2025|Camping car business|122725000|6130000|2025-09-30

@@ -1,1 +1,10 @@
-#|5237|株式会社ノザワ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5237|株式会社ノザワ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|22213232000|2691962000|2018-03-31
+B|2019|Total (single segment)|24372854000|2326691000|2019-03-31
+B|2020|Total (single segment)|22486954000|1201702000|2020-03-31
+B|2021|Total (single segment)|22394324000|1846760000|2021-03-31
+B|2022|Total (single segment)|20546522000|1848509000|2022-03-31
+B|2023|Total (single segment)|20975618000|1007171000|2023-03-31
+B|2024|Total (single segment)|23074880000|1780419000|2024-03-31
+B|2025|Total (single segment)|21954062000|1680092000|2025-03-31
+B|2026|Total (single segment)|22312878000|1993781000|2026-03-31

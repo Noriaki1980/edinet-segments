@@ -1,4 +1,4 @@
-#|5458|高砂鐵工株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5458|高砂鐵工株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|steel product business|10354000000|424000000|2018-03-31
 B|2018|real estate business|184000000|74000000|2018-03-31
 B|2019|steel product business|10798000000|439000000|2019-03-31

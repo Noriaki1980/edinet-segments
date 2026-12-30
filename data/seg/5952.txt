@@ -1,4 +1,4 @@
-#|5952|アマテイ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5952|アマテイ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|For construction and packing|4070806000|291268000|2018-03-31
 B|2018|For electric and transportation|1072803000|24553000|2018-03-31
 B|2019|For construction and packing|4208429000|191082000|2019-03-31

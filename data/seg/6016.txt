@@ -1,1 +1,10 @@
-#|6016|株式会社ジャパンエンジンコーポレーション||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6016|株式会社ジャパンエンジンコーポレーション|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|12635415000|175599000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|11509834000|222159000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|10151972000|211851000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|11687795000|429136000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|13164135000|576160000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|15248603000|442080000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|20969501000|2188942000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|28862663000|5090934000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|29707108000|5458304000|2026-03-31

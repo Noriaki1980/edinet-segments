@@ -1,4 +1,4 @@
-#|6089|株式会社ウィルグループ|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6089|株式会社ウィルグループ|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Sales Outsourcing Business|21654000000|1749000000|2018-03-31
 B|2018|Call Center Outsourcing Business|13178000000|704000000|2018-03-31
 B|2018|Factory Outsourcing Business|16994000000|891000000|2018-03-31

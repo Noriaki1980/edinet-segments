@@ -1,4 +1,4 @@
-#|5262|日本ヒューム株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5262|日本ヒューム株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Concrete products|19811130000|235239000|2018-03-31
 B|2018|Work|16056680000|923352000|2018-03-31
 B|2018|Real estate development|991458000|373300000|2018-03-31

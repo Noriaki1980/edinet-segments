@@ -1,4 +1,4 @@
-#|5331|ノリタケ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5331|ノリタケ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Industrial Products|59404000000|1739000000|2018-03-31
 B|2018|Ceramics and Materials|31740000000|2651000000|2018-03-31
 B|2018|Engineering|18018000000|1522000000|2018-03-31

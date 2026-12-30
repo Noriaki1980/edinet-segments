@@ -1,4 +1,4 @@
-#|5334|日本特殊陶業株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5334|日本特殊陶業株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Automotive components|348198000000|68098000000|2018-03-31
 B|2018|Semiconductor, Technical ceramics|17901000000|-2571000000|2018-03-31
 B|2018|Ceramics, Technical ceramics|39834000000|1589000000|2018-03-31

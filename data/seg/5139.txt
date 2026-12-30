@@ -1,1 +1,6 @@
-#|5139|オープンワーク株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5139|オープンワーク株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 5 FYs
+B|2021|Total, non-consolidated (single segment)|1535917000|324217000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|2037087000|611488000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|2922428000|856336000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|3542027000|1026173000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|4653739000|1199337000|2025-12-31

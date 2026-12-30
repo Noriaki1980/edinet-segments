@@ -1,1 +1,5 @@
-#|5870|株式会社ナルネットコミュニケーションズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5870|株式会社ナルネットコミュニケーションズ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Total, non-consolidated (single segment)|7027722000|514773000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|7672480000|526793000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|8542662000|442129000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|9925390000|811763000|2026-03-31

@@ -1,4 +1,4 @@
-#|5953|昭和鉄工株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5953|昭和鉄工株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Machine equipment|7852000000|318000000|2018-03-31
 B|2018|Stuff to principle forms processing|1812000000|-41000000|2018-03-31
 B|2018|Service engineering|2799000000|171000000|2018-03-31

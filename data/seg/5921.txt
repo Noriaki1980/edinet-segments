@@ -1,1 +1,10 @@
-#|5921|川岸工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5921|川岸工業株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|25746000000|2880359000|2018-09-30
+B|2019|Total, non-consolidated (single segment)|95874000|1390611000|2019-09-30
+B|2020|Total, non-consolidated (single segment)|55024000|1425528000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|76102000|1852244000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|129060000|1242034000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|135861000|1415241000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|153501000|1669114000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|89765000|1873084000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|111392000|1578795000|2026-09-30

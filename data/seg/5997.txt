@@ -1,1 +1,10 @@
-#|5997|協立エアテック株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5997|協立エアテック株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|8827332000|678136000|2017-12-31
+B|2018|Total (single segment)|10268146000|872036000|2018-12-31
+B|2019|Total (single segment)|11245058000|951862000|2019-12-31
+B|2020|Total (single segment)|9924459000|609668000|2020-12-31
+B|2021|Total (single segment)|9892719000|640243000|2021-12-31
+B|2022|Total (single segment)|10596366000|503010000|2022-12-31
+B|2023|Total (single segment)|11896916000|692272000|2023-12-31
+B|2024|Total (single segment)|11732058000|684711000|2024-12-31
+B|2025|Total (single segment)|11923263000|597947000|2025-12-31

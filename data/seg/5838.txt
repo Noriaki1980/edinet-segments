@@ -1,1 +1,6 @@
-#|5838|楽天銀行株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5838|楽天銀行株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Total (single segment)|343557000000||2022-03-31
+B|2023|Total (single segment)|190367000000||2023-03-31
+B|2024|Total (single segment)|7823000000||2024-03-31
+B|2025|Total (single segment)|704000000||2025-03-31
+B|2026|Total (single segment)|-4862000000||2026-03-31

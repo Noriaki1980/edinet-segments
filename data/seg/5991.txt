@@ -1,4 +1,4 @@
-#|5991|日本発条株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5991|日本発条株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Suspension springs|124267000000|9627000000|2018-03-31
 B|2018|Seating|295710000000|9457000000|2018-03-31
 B|2018|Precision springs and components|147874000000|10855000000|2018-03-31

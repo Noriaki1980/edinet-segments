@@ -1,4 +1,4 @@
-#|5194|相模ゴム工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5194|相模ゴム工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Health care business|4445541000|1754044000|2018-03-31
 B|2018|Plastic products business|1245079000|132451000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|218730000|-36568000|2018-03-31

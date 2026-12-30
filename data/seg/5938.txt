@@ -1,4 +1,4 @@
-#|5938|株式会社LIXIL|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5938|株式会社LIXIL|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Water Technology business|808639000000|73814000000|2018-03-31
 B|2018|Housing Technology business|525965000000|27525000000|2018-03-31
 B|2018|Building Technology business|271353000000|4553000000|2018-03-31

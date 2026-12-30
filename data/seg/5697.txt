@@ -1,1 +1,10 @@
-#|5697|株式会社サンユウ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5697|株式会社サンユウ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|17220651000|493094000|2018-03-31
+B|2019|Total (single segment)|19596355000|694968000|2019-03-31
+B|2020|Total (single segment)|20437684000|345391000|2020-03-31
+B|2021|Total (single segment)|17142502000|147462000|2021-03-31
+B|2022|Total (single segment)|21070268000|1072646000|2022-03-31
+B|2023|Total (single segment)|23935603000|966237000|2023-03-31
+B|2024|Total (single segment)|24012108000|595665000|2024-03-31
+B|2025|Total (single segment)|24444766000|668622000|2025-03-31
+B|2026|Total (single segment)|25572238000|886860000|2026-03-31

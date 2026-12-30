@@ -1,4 +1,4 @@
-#|5269|日本コンクリート工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5269|日本コンクリート工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Foundation|24460971000|1044232000|2018-03-31
 B|2018|Concrete secondary product|17715937000|2332870000|2018-03-31
 B|2018|Lease and solar light business|273968000|142327000|2018-03-31

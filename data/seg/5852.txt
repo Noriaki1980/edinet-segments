@@ -1,4 +1,4 @@
-#|5852|株式会社アーレスティ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5852|株式会社アーレスティ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Die Casting Business Japan|66818000000|1458000000|2018-03-31
 B|2018|Die Casting Business North America|39937000000|291000000|2018-03-31
 B|2018|Die Casting Business Asia|30442000000|2378000000|2018-03-31

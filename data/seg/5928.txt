@@ -1,1 +1,10 @@
-#|5928|アルメタックス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5928|アルメタックス株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|11779987000|285694000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|11065400000|-139094000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|10422727000|-24076000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|9028066000|-72669000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|9541712000|281317000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|9658002000|216424000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|9419062000|-32219000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|8296000000|-214596000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|7886491000|9557000|2026-03-31

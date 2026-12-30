@@ -1,4 +1,4 @@
-#|6088|株式会社シグマクシス・ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 4 FYs
+#|6088|株式会社シグマクシス・ホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 4 FYs
 B|2022|consulting service segment|15370604000|4380165000|2022-03-31
 B|2022|investment segment|283768000|45359000|2022-03-31
 B|2023|consulting service segment|17187167000|5032397000|2023-03-31

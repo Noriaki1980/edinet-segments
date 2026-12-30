@@ -1,4 +1,4 @@
-#|5871|SOLIZE Holdings株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 4 FYs
+#|5871|SOLIZE Holdings株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 4 FYs
 B|2022|Design Business|14373000000|781000000|2022-12-31
 B|2022|Manufacturing Business|3454000000|-101000000|2022-12-31
 B|2023|Design Business|16154000000|998000000|2023-12-31

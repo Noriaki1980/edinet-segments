@@ -1,1 +1,10 @@
-#|5214|日本電気硝子株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5214|日本電気硝子株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|282447000000|32201000000|2017-12-31
+B|2018|Total (single segment)|300326000000|24865000000|2018-12-31
+B|2019|Total (single segment)|257189000000|15937000000|2019-12-31
+B|2020|Total (single segment)|242886000000|17660000000|2020-12-31
+B|2021|Total (single segment)|292033000000|32779000000|2021-12-31
+B|2022|Total (single segment)|324634000000|26184000000|2022-12-31
+B|2023|Total (single segment)|279974000000|-10420000000|2023-12-31
+B|2024|Total (single segment)|299237000000|6120000000|2024-12-31
+B|2025|Total (single segment)|311402000000|34131000000|2025-12-31

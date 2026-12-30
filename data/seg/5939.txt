@@ -1,1 +1,10 @@
-#|5939|株式会社大谷工業||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5939|株式会社大谷工業|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|22186000|319375000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|21746000|240661000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|22363000|309009000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|20828000|298666000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|20224000|172512000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|20451000|250488000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|23030000|420285000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|24747000|473257000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|24258000|405416000|2026-03-31

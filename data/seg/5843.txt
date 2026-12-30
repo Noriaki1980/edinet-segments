@@ -1,1 +1,6 @@
-#|5843|ニッポンインシュア株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5843|ニッポンインシュア株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 5 FYs
+B|2022|Total, non-consolidated (single segment)|2604788000|396333000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|2876511000|291668000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|3220994000|418239000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|3737526000|759106000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|4192314000|1141474000|2026-09-30

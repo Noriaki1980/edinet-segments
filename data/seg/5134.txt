@@ -1,1 +1,5 @@
-#|5134|株式会社ＰＯＰＥＲ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5134|株式会社ＰＯＰＥＲ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-10-31 · 4 FYs
+B|2022|Total, non-consolidated (single segment)|665331000|-20483000|2022-10-31
+B|2023|Total, non-consolidated (single segment)|829201000|37230000|2023-10-31
+B|2024|Total, non-consolidated (single segment)|1071086000|73241000|2024-10-31
+B|2025|Total, non-consolidated (single segment)|1389448000|174426000|2025-10-31

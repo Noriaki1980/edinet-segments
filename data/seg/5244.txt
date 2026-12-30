@@ -1,1 +1,6 @@
-#|5244|株式会社ｊｉｇ．ｊｐ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5244|株式会社jig.jp|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Total (single segment)|8984223000|-261407000|2022-03-31
+B|2023|Total (single segment)|10503735000|990019000|2023-03-31
+B|2024|Total (single segment)|12247048000|1804355000|2024-03-31
+B|2025|Total (single segment)|13796280000|2012299000|2025-03-31
+B|2026|Total (single segment)|14631505000|1976845000|2026-03-31

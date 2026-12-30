@@ -1,4 +1,4 @@
-#|5602|株式会社栗本鐵工所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5602|株式会社栗本鐵工所|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Pipe system business|55272000000|1295000000|2018-03-31
 B|2018|Machinery system business|27381000000|1790000000|2018-03-31
 B|2018|Industrial materials business|24468000000|427000000|2018-03-31

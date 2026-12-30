@@ -1,4 +1,4 @@
-#|6033|株式会社エクストリーム|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6033|株式会社エクストリーム|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Solution business|3209492000|722600000|2018-03-31
 B|2018|Content property business|52138000|24774000|2018-03-31
 B|2019|Solution business|3131340000|683918000|2019-03-31

@@ -1,4 +1,4 @@
-#|5393|ニチアス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|5393|ニチアス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Energy and industrial plants|56386000000|4730000000|2018-03-31
 B|2018|Industrial products|43760000000|6554000000|2018-03-31
 B|2018|Advanced products|24564000000|4635000000|2018-03-31
