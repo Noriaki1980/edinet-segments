@@ -1,1 +1,10 @@
-#|7673|ダイコー通産株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7673|ダイコー通産株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|15281363000|650537000|2018-05-31
+B|2019|Total, non-consolidated (single segment)|15044048000|750356000|2019-05-31
+B|2020|Total, non-consolidated (single segment)|15544316000|763353000|2020-05-31
+B|2021|Total, non-consolidated (single segment)|18092310000|1140896000|2021-05-31
+B|2022|Total, non-consolidated (single segment)|17581435000|1056150000|2022-05-31
+B|2023|Total, non-consolidated (single segment)|17148237000|913638000|2023-05-31
+B|2024|Total, non-consolidated (single segment)|17222103000|885724000|2024-05-31
+B|2025|Total, non-consolidated (single segment)|21728642000|1171404000|2025-05-31
+B|2026|Total, non-consolidated (single segment)|21983891000|1265435000|2026-05-31

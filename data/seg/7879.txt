@@ -1,4 +1,4 @@
-#|7879|株式会社ノダ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-11-30 · 9 FYs
+#|7879|株式会社ノダ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-11-30 · 9 FYs
 B|2017|Housing construction materials|40802569000|2839448000|2017-11-30
 B|2017|Plywood|26095204000|3079614000|2017-11-30
 B|2018|Housing construction materials|40382545000|2397763000|2018-11-30

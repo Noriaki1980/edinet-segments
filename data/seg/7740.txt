@@ -1,4 +1,4 @@
-#|7740|株式会社タムロン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|7740|株式会社タムロン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Photographic Products|45292000000|5818000000|2017-12-31
 B|2017|Optical Components|3375000000|-24000000|2017-12-31
 B|2017|Commercial/Industrial use optics|11827000000|827000000|2017-12-31

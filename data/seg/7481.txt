@@ -1,1 +1,10 @@
-#|7481|尾家産業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7481|尾家産業株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|95698921000|821937000|2018-03-31
+B|2019|Total (single segment)|100124777000|744496000|2019-03-31
+B|2020|Total (single segment)|95975996000|284857000|2020-03-31
+B|2021|Total (single segment)|66137121000|-1836033000|2021-03-31
+B|2022|Total (single segment)|70457905000|-781449000|2022-03-31
+B|2023|Total (single segment)|94833926000|1692190000|2023-03-31
+B|2024|Total (single segment)|111375074000|3243016000|2024-03-31
+B|2025|Total (single segment)|119256000000|3565000000|2025-03-31
+B|2026|Total (single segment)|129321000000|3815000000|2026-03-31

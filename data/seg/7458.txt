@@ -1,4 +1,4 @@
-#|7458|株式会社第一興商|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7458|株式会社第一興商|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Commercial karaoke|64430000000|14333000000|2018-03-31
 B|2018|Karaoke cabin and restaurant|61009000000|7956000000|2018-03-31
 B|2018|Music software|7799000000|-33000000|2018-03-31

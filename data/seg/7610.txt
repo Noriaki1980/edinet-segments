@@ -1,1 +1,10 @@
-#|7610|株式会社テイツー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7610|株式会社テイツー|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|21449787000|260440000|2020-02-28
+B|2020|Total (single segment)|21449787000|260440000|2020-02-29
+B|2021|Total (single segment)|24953844000|929898000|2021-02-28
+B|2022|Total (single segment)|26848335000|1303514000|2022-02-28
+B|2023|Total (single segment)|31255362000|1557115000|2023-02-28
+B|2024|Total (single segment)|35197704000|1333874000|2024-02-28
+B|2024|Total (single segment)|35197704000|1333874000|2024-02-29
+B|2025|Total (single segment)|36477578000|911908000|2025-02-28
+B|2026|Total (single segment)|42233216000|1377796000|2026-02-28

@@ -1,1 +1,10 @@
-#|7734|理研計器株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7734|理研計器株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|28089154000|4415985000|2018-03-31
+B|2019|Total (single segment)|30650525000|5103727000|2019-03-31
+B|2020|Total (single segment)|32189479000|6197717000|2020-03-31
+B|2021|Total (single segment)|32209297000|6598198000|2021-03-31
+B|2022|Total (single segment)|37363952000|8402966000|2022-03-31
+B|2023|Total (single segment)|45004807000|11551307000|2023-03-31
+B|2024|Total (single segment)|45581356000|11476090000|2024-03-31
+B|2025|Total (single segment)|49038948000|10642289000|2025-03-31
+B|2026|Total (single segment)|55212234000|12425027000|2026-03-31

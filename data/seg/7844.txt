@@ -1,4 +1,4 @@
-#|7844|株式会社マーベラス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7844|株式会社マーベラス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|On-line Enterprise|10034000000|1390000000|2018-03-31
 B|2018|Consumer Enterprise|8891000000|2969000000|2018-03-31
 B|2018|Audiovisual Enterprise|6365000000|2052000000|2018-03-31

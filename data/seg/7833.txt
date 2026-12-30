@@ -1,4 +1,4 @@
-#|7833|株式会社アイフィスジャパン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|7833|株式会社アイフィスジャパン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Financial Information Business Group|1253103000|492604000|2017-12-31
 B|2017|Document Solution Business Group|1185462000|90222000|2017-12-31
 B|2017|Fund Disclosure Business Group|1755883000|453007000|2017-12-31

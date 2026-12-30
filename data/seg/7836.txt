@@ -1,4 +1,4 @@
-#|7836|アビックス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7836|アビックス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Degital signage relation|868633000|41400000|2018-03-31
 B|2018|Value creating|29314000|-22211000|2018-03-31
 B|2019|Degital signage relation|961541000|40884000|2019-03-31

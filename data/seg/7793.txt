@@ -1,1 +1,8 @@
-#|7793|株式会社イメージ・マジック||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7793|株式会社イメージ・マジック|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
+B|2021|Total, non-consolidated (single segment)|4330335000|220880000|2021-04-30
+B|2022|Total, non-consolidated (single segment)|4896562000|305289000|2022-04-30
+B|2022|Total, non-consolidated (single segment)|5291714000|69484000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|5291714000|69484000|2023-04-30
+B|2023|Total, non-consolidated (single segment)|4376930000|344145000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|7767457000|439815000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|9402044000|556040000|2025-12-31

@@ -1,4 +1,4 @@
-#|7795|株式会社ＫＹＯＲＩＴＳＵ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 4 FYs
+#|7795|株式会社ＫＹＯＲＩＴＳＵ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 4 FYs
 B|2023|Printing business|33844311000|1122020000|2023-03-31
 B|2023|BPO business|5429986000|255801000|2023-03-31
 B|2023|Digital business|450524000|62000000|2023-03-31

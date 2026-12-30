@@ -1,1 +1,10 @@
-#|7679|株式会社薬王堂ホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7679|株式会社薬王堂ホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|102017000000|3914000000|2020-02-28
+B|2020|Total (single segment)|102017000000|3914000000|2020-02-29
+B|2021|Total (single segment)|110535000000|4976000000|2021-02-28
+B|2022|Total (single segment)|120310000000|4043000000|2022-02-28
+B|2023|Total (single segment)|128791000000|4660000000|2023-02-28
+B|2024|Total (single segment)|142241000000|5209000000|2024-02-28
+B|2024|Total (single segment)|142241000000|5209000000|2024-02-29
+B|2025|Total (single segment)|151957000000|5481000000|2025-02-28
+B|2026|Total (single segment)|163808000000|5285000000|2026-02-28

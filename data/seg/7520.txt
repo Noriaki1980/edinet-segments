@@ -1,1 +1,10 @@
-#|7520|株式会社エコス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7520|株式会社エコス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|124005000000|4288000000|2020-02-28
+B|2020|Total (single segment)|124005000000|4288000000|2020-02-29
+B|2021|Total (single segment)|133326000000|5738000000|2021-02-28
+B|2022|Total (single segment)|134775000000|5901000000|2022-02-28
+B|2023|Total (single segment)|119057000000|4375000000|2023-02-28
+B|2024|Total (single segment)|126377000000|5714000000|2024-02-28
+B|2024|Total (single segment)|126377000000|5714000000|2024-02-29
+B|2025|Total (single segment)|133521000000|6020000000|2025-02-28
+B|2026|Total (single segment)|134198000000|5729000000|2026-02-28

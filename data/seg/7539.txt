@@ -1,4 +1,4 @@
-#|7539|株式会社アイナボホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|7539|株式会社アイナボホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Large-scale properties|6601737000|373218000|2018-09-30
 B|2018|Detached house|56597502000|2180159000|2018-09-30
 B|2019|Large-scale properties|8741248000|566978000|2019-09-30

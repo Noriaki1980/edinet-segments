@@ -1,4 +1,4 @@
-#|7813|株式会社プラッツ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-06-30 · 2 FYs
+#|7813|株式会社プラッツ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-06-30 · 2 FYs
 B|2019|Medical care bed|5939659000|268816000|2019-06-30
 B|2019|Fitness business|1013000|-32492000|2019-06-30
 B|2020|Medical care bed|6090910000|591462000|2020-06-30

@@ -1,4 +1,4 @@
-#|7521|株式会社ムサシ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7521|株式会社ムサシ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Information systems,Printing systems and Industrial X-ray systems equipment|21541000000|-281000000|2018-03-31
 B|2018|Cash handling equipment,Election systems equipment|7018000000|1110000000|2018-03-31
 B|2018|Paper and processed paper products|8531000000|-7000000|2018-03-31

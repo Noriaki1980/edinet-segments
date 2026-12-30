@@ -1,1 +1,10 @@
-#|7624|株式会社ＮａＩＴＯ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7624|株式会社ＮａＩＴＯ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|46467000000|836000000|2020-02-28
+B|2020|Total (single segment)|46467000000|836000000|2020-02-29
+B|2021|Total (single segment)|39145000000|190000000|2021-02-28
+B|2022|Total (single segment)|44070000000|489000000|2022-02-28
+B|2023|Total (single segment)|44457000000|886000000|2023-02-28
+B|2024|Total (single segment)|44064000000|505000000|2024-02-28
+B|2024|Total (single segment)|44064000000|505000000|2024-02-29
+B|2025|Total (single segment)|43555000000|464000000|2025-02-28
+B|2026|Total (single segment)|43518000000|403000000|2026-02-28

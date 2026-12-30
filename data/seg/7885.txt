@@ -1,4 +1,4 @@
-#|7885|タカノ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7885|タカノ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Living and Life relating Equipment|10211180000|480146000|2018-03-31
 B|2018|Inspection System|6847923000|276668000|2018-03-31
 B|2018|Industrial Equipment|2393920000|286497000|2018-03-31

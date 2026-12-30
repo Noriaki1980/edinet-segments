@@ -1,1 +1,10 @@
-#|7636|株式会社ハンズマン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7636|株式会社ハンズマン|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|31050000000|2111000000|2018-06-30
+B|2019|Total, non-consolidated (single segment)|31209000000|2073000000|2019-06-30
+B|2020|Total, non-consolidated (single segment)|31163000000|2180000000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|34068000000|2569000000|2021-06-30
+B|2022|Total, non-consolidated (single segment)|30860000000|2010000000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|30865000000|1547000000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|34121000000|869000000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|34896000000|1236000000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|35251000000|1274000000|2026-06-30

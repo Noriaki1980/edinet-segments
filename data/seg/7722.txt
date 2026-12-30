@@ -1,4 +1,4 @@
-#|7722|国際計測器株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7722|国際計測器株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|International measurement Co|8147324000|1491703000|2018-03-31
 B|2018|Toshin industry Co.|653227000|-30546000|2018-03-31
 B|2018|America|1085330000|-21634000|2018-03-31

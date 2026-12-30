@@ -1,1 +1,10 @@
-#|7630|株式会社壱番屋||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7630|株式会社壱番屋|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|51495720000|5204568000|2020-02-28
+B|2020|Total (single segment)|51495720000|5204568000|2020-02-29
+B|2021|Total (single segment)|44246721000|2559034000|2021-02-28
+B|2022|Total (single segment)|45022168000|2855594000|2022-02-28
+B|2023|Total (single segment)|48286993000|3613663000|2023-02-28
+B|2024|Total (single segment)|55137331000|4715071000|2024-02-28
+B|2024|Total (single segment)|55137331000|4715071000|2024-02-29
+B|2025|Total (single segment)|61006655000|4925666000|2025-02-28
+B|2026|Total (single segment)|65518000000|4715000000|2026-02-28

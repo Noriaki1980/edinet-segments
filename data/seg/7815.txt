@@ -1,4 +1,4 @@
-#|7815|東京ボード工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+#|7815|東京ボード工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-03-31 · 4 FYs
 B|2017|Wood environmental solution business|5538970000|686731000|2017-03-31
 B|2017|Facility business|411618000|200316000|2017-03-31
 B|2018|Wood environmental solution business|5495958000|-855264000|2018-03-31

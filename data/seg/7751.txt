@@ -1,1 +1,10 @@
-#|7751|キヤノン株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7751|キヤノン株式会社|US GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|4080015000000||2017-12-31
+B|2018|Total (single segment)|3951937000000||2018-12-31
+B|2019|Total (single segment)|3593299000000||2019-12-31
+B|2020|Total (single segment)|3160243000000||2020-12-31
+B|2021|Total (single segment)|3513357000000||2021-12-31
+B|2022|Total (single segment)|4031414000000||2022-12-31
+B|2023|Total (single segment)|4180972000000||2023-12-31
+B|2024|Total (single segment)|4509821000000||2024-12-31
+B|2025|Total (single segment)|4624727000000||2025-12-31

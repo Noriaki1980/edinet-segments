@@ -1,1 +1,10 @@
-#|7819|粧美堂株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7819|粧美堂株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total (single segment)|17687892000|226483000|2018-09-30
+B|2019|Total (single segment)|16785078000|262700000|2019-09-30
+B|2020|Total (single segment)|13939993000|111287000|2020-09-30
+B|2021|Total (single segment)|14214647000|355191000|2021-09-30
+B|2022|Total (single segment)|17280493000|635015000|2022-09-30
+B|2023|Total (single segment)|20443768000|869322000|2023-09-30
+B|2024|Total (single segment)|20919562000|1010056000|2024-09-30
+B|2025|Total (single segment)|22122189000|1469486000|2025-09-30
+B|2026|Total (single segment)|23548004000|1926436000|2026-09-30

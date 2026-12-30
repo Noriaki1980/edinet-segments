@@ -1,1 +1,10 @@
-#|7545|株式会社西松屋チェーン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7545|株式会社西松屋チェーン|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-20 · 9 FYs
+B|2018|Total (single segment)|137309000000|6857000000|2018-02-20
+B|2019|Total (single segment)|138167000000|3602000000|2019-02-20
+B|2020|Total (single segment)|142954000000|1908000000|2020-02-20
+B|2021|Total (single segment)|159418000000|12094000000|2021-02-20
+B|2022|Total (single segment)|163016000000|12259000000|2022-02-20
+B|2023|Total (single segment)|169524000000|10933000000|2023-02-20
+B|2024|Total (single segment)|177188000000|11926000000|2024-02-20
+B|2025|Total (single segment)|185974000000|12180000000|2025-02-20
+B|2026|Total (single segment)|193365000000|9941000000|2026-02-20

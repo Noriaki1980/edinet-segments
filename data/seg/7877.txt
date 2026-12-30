@@ -1,4 +1,4 @@
-#|7877|永大化工株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7877|永大化工株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Automobile parts related|6254834000|182682000|2018-03-31
 B|2018|Industrial materials related|1846828000|88232000|2018-03-31
 B|2019|Automobile parts related|6358941000|257364000|2019-03-31

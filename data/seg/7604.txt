@@ -1,4 +1,4 @@
-#|7604|株式会社梅の花グループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-04-30 · 9 FYs
+#|7604|株式会社梅の花グループ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-04-30 · 9 FYs
 B|2018|restaurant business|19005837000|926027000|2018-09-30
 B|2018|take out business|12001090000|454928000|2018-09-30
 B|2018|External sales business|1640783000|-119315000|2018-09-30

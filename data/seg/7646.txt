@@ -1,1 +1,10 @@
-#|7646|株式会社ＰＬＡＮＴ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7646|株式会社ＰＬＡＮＴ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-20 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|88804000000|1185000000|2018-09-20
+B|2019|Total, non-consolidated (single segment)|92146000000|7000000|2019-09-20
+B|2020|Total, non-consolidated (single segment)|96110000000|1376000000|2020-09-20
+B|2021|Total, non-consolidated (single segment)|96241000000|1543000000|2021-09-20
+B|2022|Total, non-consolidated (single segment)|95331000000|1448000000|2022-09-20
+B|2023|Total, non-consolidated (single segment)|97548000000|1569000000|2023-09-20
+B|2024|Total, non-consolidated (single segment)|98585000000|2128000000|2024-09-20
+B|2025|Total, non-consolidated (single segment)|97764000000|2006000000|2025-09-20
+B|2026|Total, non-consolidated (single segment)|96018000000|1668000000|2026-09-20

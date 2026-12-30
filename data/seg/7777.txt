@@ -1,1 +1,10 @@
-#|7777|株式会社スリー・ディー・マトリックス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7777|株式会社スリー・ディー・マトリックス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-04-30 · 9 FYs
+B|2018|Total (single segment)|228615000|-1874620000|2018-04-30
+B|2019|Total (single segment)|328847000|-2267201000|2019-04-30
+B|2020|Total (single segment)|672418000|-2536360000|2020-04-30
+B|2021|Total (single segment)|1024375000|-2648637000|2021-04-30
+B|2022|Total (single segment)|1506230000|-2736647000|2022-04-30
+B|2023|Total (single segment)|2314083000|-3158345000|2023-04-30
+B|2024|Total (single segment)|4588818000|-2117039000|2024-04-30
+B|2025|Total (single segment)|6934144000|-1156167000|2025-04-30
+B|2026|Total (single segment)|10886312000|1335734000|2026-04-30

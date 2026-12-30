@@ -1,4 +1,4 @@
-#|7681|株式会社レオクラン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|7681|株式会社レオクラン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Remote image diagnosis service business|552207000|67347000|2018-09-30
 B|2018|Food service|393620000|23363000|2018-09-30
 B|2019|Remote image diagnosis service business|575916000|77749000|2019-09-30

@@ -1,1 +1,10 @@
-#|7814|株式会社日本創発グループ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7814|株式会社日本創発グループ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|36393000000|1410000000|2017-12-31
+B|2018|Total (single segment)|51145000000|1612000000|2018-12-31
+B|2019|Total (single segment)|55803000000|2724000000|2019-12-31
+B|2020|Total (single segment)|51248000000|-467000000|2020-12-31
+B|2021|Total (single segment)|54620000000|1745000000|2021-12-31
+B|2022|Total (single segment)|64416000000|3248000000|2022-12-31
+B|2023|Total (single segment)|74846000000|3463000000|2023-12-31
+B|2024|Total (single segment)|80100000000|4351000000|2024-12-31
+B|2025|Total (single segment)|86987000000|3010000000|2025-12-31

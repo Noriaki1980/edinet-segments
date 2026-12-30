@@ -1,1 +1,10 @@
-#|7749|メディキット株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7749|メディキット株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|17445214000|3635104000|2018-03-31
+B|2019|Total (single segment)|18501799000|3869055000|2019-03-31
+B|2020|Total (single segment)|19893197000|4329401000|2020-03-31
+B|2021|Total (single segment)|19312663000|3778765000|2021-03-31
+B|2022|Total (single segment)|20130697000|4422776000|2022-03-31
+B|2023|Total (single segment)|21607233000|4118187000|2023-03-31
+B|2024|Total (single segment)|21850545000|4677830000|2024-03-31
+B|2025|Total (single segment)|22553238000|4486793000|2025-03-31
+B|2026|Total (single segment)|23781456000|4272403000|2026-03-31

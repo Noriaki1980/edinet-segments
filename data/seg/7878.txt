@@ -1,1 +1,10 @@
-#|7878|株式会社光・彩||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7878|株式会社　光・彩|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|2148176000|62580000|2018-01-31
+B|2019|Total, non-consolidated (single segment)|2356850000|88965000|2019-01-31
+B|2020|Total, non-consolidated (single segment)|2733043000|103296000|2020-01-31
+B|2021|Total, non-consolidated (single segment)|2116580000|1006000|2021-01-31
+B|2022|Total, non-consolidated (single segment)|2989984000|13193000|2022-01-31
+B|2023|Total, non-consolidated (single segment)|3358012000|3828000|2023-01-31
+B|2024|Total, non-consolidated (single segment)|3525791000|107601000|2024-01-31
+B|2025|Total, non-consolidated (single segment)|3930970000|149403000|2025-01-31
+B|2026|Total, non-consolidated (single segment)|4241718000|179987000|2026-01-31

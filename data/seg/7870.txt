@@ -1,1 +1,10 @@
-#|7870|福島印刷株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7870|福島印刷株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-08-20 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|7159805000|318334000|2018-08-20
+B|2019|Total, non-consolidated (single segment)|7779679000|390251000|2019-08-20
+B|2020|Total, non-consolidated (single segment)|7730657000|208554000|2020-08-20
+B|2021|Total, non-consolidated (single segment)|8551610000|586392000|2021-08-20
+B|2022|Total, non-consolidated (single segment)|7673315000|329856000|2022-08-20
+B|2023|Total, non-consolidated (single segment)|7162872000|103118000|2023-08-20
+B|2024|Total, non-consolidated (single segment)|6698545000|17650000|2024-08-20
+B|2025|Total, non-consolidated (single segment)|7331485000|247425000|2025-08-20
+B|2026|Total, non-consolidated (single segment)|6732820000|374595000|2026-08-20

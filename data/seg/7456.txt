@@ -1,4 +1,4 @@
-#|7456|松田産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7456|松田産業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Precious metals business segment|120492000000|3407000000|2018-03-31
 B|2018|Food business segment|69691000000|1470000000|2018-03-31
 B|2019|Precious metals business segment|132771000000|3444000000|2019-03-31

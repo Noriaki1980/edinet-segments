@@ -1,1 +1,10 @@
-#|7800|株式会社アミファ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7800|株式会社アミファ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|4736780000|184308000|2018-09-30
+B|2019|Total, non-consolidated (single segment)|4966549000|329706000|2019-09-30
+B|2020|Total, non-consolidated (single segment)|4785114000|262987000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|4677444000|216216000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|5919488000|295497000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|8131382000|181596000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|8602129000|-298058000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|8842205000|270322000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|9541801000|664683000|2026-09-30

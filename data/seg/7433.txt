@@ -1,4 +1,4 @@
-#|7433|伯東株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7433|伯東株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Electronic parts|106223000000|1404000000|2018-03-31
 B|2018|Electric and Electrical equipment|21085000000|1246000000|2018-03-31
 B|2018|Industrial chemical|10247000000|904000000|2018-03-31

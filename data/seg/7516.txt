@@ -1,1 +1,10 @@
-#|7516|コーナン商事株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7516|コーナン商事株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|360013000000|20060000000|2020-02-28
+B|2020|Total (single segment)|360013000000|20060000000|2020-02-29
+B|2021|Total (single segment)|427124000000|30919000000|2021-02-28
+B|2022|Total (single segment)|425704000000|25788000000|2022-02-28
+B|2023|Total (single segment)|423136000000|22019000000|2023-02-28
+B|2024|Total (single segment)|456345000000|24097000000|2024-02-28
+B|2024|Total (single segment)|456345000000|24097000000|2024-02-29
+B|2025|Total (single segment)|484293000000|25001000000|2025-02-28
+B|2026|Total (single segment)|502059000000|22397000000|2026-02-28

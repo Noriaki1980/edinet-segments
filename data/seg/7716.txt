@@ -1,4 +1,4 @@
-#|7716|株式会社ナカニシ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|7716|株式会社ナカニシ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Dental instruments|29706426000|12203331000|2017-12-31
 B|2017|Industrial instruments|3384538000|1286433000|2017-12-31
 B|2017|Other|1250777000|165244000|2017-12-31

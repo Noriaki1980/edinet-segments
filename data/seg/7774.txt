@@ -1,1 +1,10 @@
-#|7774|株式会社ジャパン・ティッシュエンジニアリング||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7774|株式会社ジャパン・ティッシュエンジニアリング|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|2271507000|211508000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|2357918000|-349745000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|2309851000|-235178000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|2257609000|-466861000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|2103443000|-498182000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|2032448000|-728119000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|2514190000|144506000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|2455474000|-238315000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|2182745000|-549445000|2026-03-31

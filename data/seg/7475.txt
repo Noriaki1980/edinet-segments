@@ -1,1 +1,10 @@
-#|7475|アルビス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7475|アルビス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|81207137000|2817866000|2018-03-31
+B|2019|Total (single segment)|81165497000|2622488000|2019-03-31
+B|2020|Total (single segment)|86265410000|1089465000|2020-03-31
+B|2021|Total (single segment)|93144140000|1797649000|2021-03-31
+B|2022|Total (single segment)|90970115000|2451995000|2022-03-31
+B|2023|Total (single segment)|93492677000|1938994000|2023-03-31
+B|2024|Total (single segment)|96724000000|2142000000|2024-03-31
+B|2025|Total (single segment)|97165000000|2063000000|2025-03-31
+B|2026|Total (single segment)|99850000000|2155000000|2026-03-31

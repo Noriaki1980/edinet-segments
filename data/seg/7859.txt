@@ -1,4 +1,4 @@
-#|7859|株式会社アルメディオ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7859|株式会社アルメディオ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Archive businessr|1453633000|83048000|2018-03-31
 B|2018|Heat insulator|1524907000|223451000|2018-03-31
 B|2018|Dustrial Solution|172463000|84861000|2018-03-31

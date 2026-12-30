@@ -1,1 +1,8 @@
-#|7675|セントラルフォレストグループ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7675|セントラルフォレストグループ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Total (single segment)|297469000000|1501000000|2019-12-31
+B|2020|Total (single segment)|284793000000|848000000|2020-12-31
+B|2021|Total (single segment)|298237000000|1153000000|2021-12-31
+B|2022|Total (single segment)|312649000000|1622000000|2022-12-31
+B|2023|Total (single segment)|328838000000|2528000000|2023-12-31
+B|2024|Total (single segment)|348074000000|2817000000|2024-12-31
+B|2025|Total (single segment)|366060000000|3043000000|2025-12-31

@@ -1,4 +1,4 @@
-#|7806|株式会社ＭＴＧ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|7806|株式会社ＭＴＧ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Global business|21927000000|4289000000|2018-09-30
 B|2018|Retail marketing business|12132000000|3838000000|2018-09-30
 B|2018|Direct marketing business|10361000000|4644000000|2018-09-30

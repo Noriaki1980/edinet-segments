@@ -1,1 +1,10 @@
-#|7434|株式会社オータケ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7434|株式会社オータケ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Total (single segment)|25506890000|416706000|2018-05-31
+B|2019|Total (single segment)|26459441000|481996000|2019-05-31
+B|2020|Total (single segment)|25313442000|223288000|2020-05-31
+B|2021|Total (single segment)|23915343000|141732000|2021-05-31
+B|2022|Total (single segment)|26615102000|600594000|2022-05-31
+B|2023|Total (single segment)|29284435000|884433000|2023-05-31
+B|2024|Total (single segment)|31253427000|916929000|2024-05-31
+B|2025|Total (single segment)|32993580000|977992000|2025-05-31
+B|2026|Total (single segment)|35653685000|1121628000|2026-05-31

@@ -1,1 +1,10 @@
-#|7689|株式会社コパ・コーポレーション||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7689|株式会社コパ・コーポレーション|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|5605808000|862455000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|6750241000|934425000|2021-02-28
+B|2021|Total, non-consolidated (single segment)|6750241000|934425000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|3865594000|135237000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|2572852000|-116665000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|2205457000|-371249000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|2205457000|-371249000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|2052289000|-281839000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|1779529000|-271138000|2026-02-28

@@ -1,1 +1,10 @@
-#|7501|株式会社ティムコ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7501|株式会社ティムコ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|2880920000|-19443000|2017-11-30
+B|2018|Total, non-consolidated (single segment)|2996113000|43406000|2018-11-30
+B|2019|Total, non-consolidated (single segment)|2924481000|-4942000|2019-11-30
+B|2020|Total, non-consolidated (single segment)|2666659000|-134499000|2020-11-30
+B|2021|Total, non-consolidated (single segment)|2951839000|-26918000|2021-11-30
+B|2022|Total, non-consolidated (single segment)|3290029000|113365000|2022-11-30
+B|2023|Total, non-consolidated (single segment)|3403076000|116444000|2023-11-30
+B|2024|Total, non-consolidated (single segment)|3212048000|-30065000|2024-11-30
+B|2025|Total, non-consolidated (single segment)|3219133000|-98279000|2025-11-30

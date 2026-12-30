@@ -1,4 +1,4 @@
-#|7841|株式会社遠藤製作所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|7841|株式会社遠藤製作所|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Golf Business|3169909000|103867000|2017-12-31
 B|2017|Stainless Steel Business|859208000|151401000|2017-12-31
 B|2017|Forged Parts Business|4503539000|688650000|2017-12-31

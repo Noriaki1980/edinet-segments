@@ -1,1 +1,10 @@
-#|7723|愛知時計電機株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7723|愛知時計電機株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|47275000000|3708000000|2018-03-31
+B|2019|Total (single segment)|46722000000|3414000000|2019-03-31
+B|2020|Total (single segment)|48118000000|2985000000|2020-03-31
+B|2021|Total (single segment)|46225000000|3002000000|2021-03-31
+B|2022|Total (single segment)|46483000000|3287000000|2022-03-31
+B|2023|Total (single segment)|50160000000|3980000000|2023-03-31
+B|2024|Total (single segment)|51225000000|3617000000|2024-03-31
+B|2025|Total (single segment)|54286000000|3940000000|2025-03-31
+B|2026|Total (single segment)|59116000000|4710000000|2026-03-31

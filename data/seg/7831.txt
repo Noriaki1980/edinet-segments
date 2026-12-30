@@ -1,4 +1,4 @@
-#|7831|株式会社ウイルコホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
+#|7831|株式会社ウイルコホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-10-31 · 9 FYs
 B|2017|Information and printing business|9801000000|267000000|2017-10-31
 B|2017|Media business|2338000000|-80000000|2017-10-31
 B|2017|Education business|3308000000|192000000|2017-10-31

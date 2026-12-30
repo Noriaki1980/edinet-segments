@@ -1,1 +1,10 @@
-#|7524|マルシェ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7524|マルシェ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|8540787000|87401000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|8587117000|72011000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|8362067000|-112445000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|3868041000|-916128000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|2628310000|-1233431000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|4614959000|-388072000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|4675317000|91964000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|4581766000|44643000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|4767664000|-29793000|2026-03-31

@@ -1,1 +1,10 @@
-#|7506|株式会社　ハウス　オブ　ローゼ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7506|株式会社ハウス　オブ　ローゼ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|13978006000|555621000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|13935447000|716884000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|12683003000|200609000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|10681077000|115399000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|11283938000|262625000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|11905318000|153658000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|11989216000|367247000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|11594399000|122020000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|11541666000|69669000|2026-03-31

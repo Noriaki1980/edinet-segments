@@ -1,4 +1,4 @@
-#|7790|株式会社バルコス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 3 FYs
+#|7790|株式会社バルコス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 3 FYs
 B|2023|Lifestyle proposal business|3559679000|356235000|2023-12-31
 B|2023|Media creative business|272083000|-31622000|2023-12-31
 B|2023|Development Business|26053000|2953000|2023-12-31

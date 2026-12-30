@@ -1,4 +1,4 @@
-#|7487|小津産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+#|7487|小津産業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
 B|2018|Nonwoven fabric|14886260000|780474000|2018-05-31
 B|2018|Household paper|25439773000|22470000|2018-05-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|105195000|-15721000|2018-05-31

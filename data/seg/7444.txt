@@ -1,1 +1,10 @@
-#|7444|ハリマ共和物産株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7444|ハリマ共和物産株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|46967746000|1801656000|2018-03-31
+B|2019|Total (single segment)|48230243000|1609018000|2019-03-31
+B|2020|Total (single segment)|51829643000|1591584000|2020-03-31
+B|2021|Total (single segment)|54477584000|1558446000|2021-03-31
+B|2022|Total (single segment)|57781122000|1656117000|2022-03-31
+B|2023|Total (single segment)|60156181000|1777327000|2023-03-31
+B|2024|Total (single segment)|61583283000|1823761000|2024-03-31
+B|2025|Total (single segment)|61824355000|1911793000|2025-03-31
+B|2026|Total (single segment)|59843192000|1693606000|2026-03-31

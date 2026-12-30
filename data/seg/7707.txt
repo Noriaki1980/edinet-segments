@@ -1,4 +1,4 @@
-#|7707|プレシジョン・システム・サイエンス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2018-06-30 · 3 FYs
+#|7707|プレシジョン・システム・サイエンス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2018-06-30 · 3 FYs
 B|2016|Instruments|2380800000|52844000|2016-06-30
 B|2016|Reagent kits and Consumable|1206502000|-3565000|2016-06-30
 B|2016|Maintenance|431461000|36117000|2016-06-30

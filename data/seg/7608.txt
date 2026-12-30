@@ -1,4 +1,4 @@
-#|7608|株式会社エスケイジャパン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|7608|株式会社エスケイジャパン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Amusement business|4478510000|551828000|2020-02-28
 B|2020|Fancy goods production and distribution business|2127126000|58138000|2020-02-28
 B|2020|Amusement business|4478510000|551828000|2020-02-29

@@ -1,1 +1,10 @@
-#|7443|横浜魚類株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7443|横浜魚類株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|38230075000|29023000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|36437180000|11400000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|33929139000|18749000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|31843723000|11315000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|19928054000|-48038000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|21002041000|25874000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|19925787000|122142000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|20204963000|157055000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|20978848000|211572000|2026-03-31

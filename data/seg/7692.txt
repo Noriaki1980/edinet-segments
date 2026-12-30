@@ -1,1 +1,9 @@
-#|7692|株式会社アースインフィニティ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7692|株式会社アースインフィニティ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 8 FYs
+B|2019|Total, non-consolidated (single segment)|3465186000|228104000|2019-07-31
+B|2020|Total, non-consolidated (single segment)|3663955000|544932000|2020-07-31
+B|2021|Total, non-consolidated (single segment)|3754088000|180419000|2021-07-31
+B|2022|Total, non-consolidated (single segment)|4583181000|-420437000|2022-07-31
+B|2023|Total, non-consolidated (single segment)|5242047000|593070000|2023-07-31
+B|2024|Total, non-consolidated (single segment)|5000237000|277349000|2024-07-31
+B|2025|Total, non-consolidated (single segment)|6725025000|696975000|2025-07-31
+B|2026|Total, non-consolidated (single segment)|7733826000|821388000|2026-07-31

@@ -1,1 +1,10 @@
-#|7512|イオン北海道株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7512|イオン北海道株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|185921000000|8106000000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|185921000000|8106000000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|319900000000|9365000000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|321604000000|6661000000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|317274000000|8347000000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|333160000000|10366000000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|333160000000|10366000000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|354018000000|7892000000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|380063000000|8332000000|2026-02-28

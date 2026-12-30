@@ -1,1 +1,10 @@
-#|7818|株式会社トランザクション||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7818|株式会社トランザクション|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Total (single segment)|15442408000|1700260000|2018-08-31
+B|2019|Total (single segment)|16451047000|2046348000|2019-08-31
+B|2020|Total (single segment)|18472523000|2802183000|2020-08-31
+B|2021|Total (single segment)|17139147000|2820784000|2021-08-31
+B|2022|Total (single segment)|18273354000|3231899000|2022-08-31
+B|2023|Total (single segment)|22958375000|4658584000|2023-08-31
+B|2024|Total (single segment)|25047146000|5233177000|2024-08-31
+B|2025|Total (single segment)|27453452000|5706383000|2025-08-31
+B|2026|Total (single segment)|31518841000|6399291000|2026-08-31

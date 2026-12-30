@@ -1,1 +1,10 @@
-#|7847|株式会社グラファイトデザイン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7847|株式会社グラファイトデザイン|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|2542914000|61037000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|2542914000|61037000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|2604225000|198437000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|3332897000|704124000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|3551282000|770919000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|2652847000|152466000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|2652847000|152466000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|3074054000|534450000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|2711902000|156533000|2026-02-28

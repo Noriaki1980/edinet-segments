@@ -1,1 +1,10 @@
-#|7515|株式会社マルヨシセンター||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7515|株式会社マルヨシセンター|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|37945641000|224399000|2020-02-28
+B|2020|Total (single segment)|37945641000|224399000|2020-02-29
+B|2021|Total (single segment)|39704295000|981326000|2021-02-28
+B|2022|Total (single segment)|37913746000|721807000|2022-02-28
+B|2023|Total (single segment)|37238378000|272022000|2023-02-28
+B|2024|Total (single segment)|38341480000|411758000|2024-02-28
+B|2024|Total (single segment)|38341480000|411758000|2024-02-29
+B|2025|Total (single segment)|39766797000|132821000|2025-02-28
+B|2026|Total (single segment)|40754887000|339660000|2026-02-28

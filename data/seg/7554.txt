@@ -1,1 +1,10 @@
-#|7554|株式会社幸楽苑||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7554|株式会社幸楽苑|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|38576924000|-72115000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|41268538000|1636863000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|38237705000|660521000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|26565903000|-1729873000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|25023831000|-2045475000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|25461852000|-1687434000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|26800975000|33140000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|18843888000|443829000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|29404657000|1515473000|2026-03-31

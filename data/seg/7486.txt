@@ -1,4 +1,4 @@
-#|7486|サンリン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7486|サンリン株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Energy business|24823000000|538000000|2018-03-31
 B|2018|Ice making business|270000000|22000000|2018-03-31
 B|2018|Fruits and vegetables business|1669000000|11000000|2018-03-31

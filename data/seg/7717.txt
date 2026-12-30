@@ -1,4 +1,4 @@
-#|7717|株式会社ブイ・テクノロジー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 6 FYs
+#|7717|株式会社ブイ・テクノロジー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
 B|2021|FPD equipment business|52941000000|6752000000|2021-03-31
 B|2021|Semiconductor equipment business|2241000000|2000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3000000|-151000000|2021-03-31

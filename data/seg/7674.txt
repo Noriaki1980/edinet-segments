@@ -1,1 +1,10 @@
-#|7674|株式会社ＮＡＴＴＹ　ＳＷＡＮＫＹホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7674|株式会社ＮＡＴＴＹ　ＳＷＡＮＫＹホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-01-31 · 9 FYs
+B|2019|Total (single segment)|3983045000|316525000|2019-06-30
+B|2020|Total (single segment)|4255732000|9562000|2020-06-30
+B|2021|Total (single segment)|4320705000|-122400000|2021-01-31
+B|2021|Total (single segment)|4320705000|-122400000|2021-06-30
+B|2022|Total (single segment)|3608624000|244958000|2022-01-31
+B|2023|Total (single segment)|5846632000|-130165000|2023-01-31
+B|2024|Total (single segment)|7061067000|437506000|2024-01-31
+B|2025|Total (single segment)|7196461000|2462000|2025-01-31
+B|2026|Total (single segment)|7683476000|-503148000|2026-01-31

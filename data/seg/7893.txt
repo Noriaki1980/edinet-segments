@@ -1,1 +1,10 @@
-#|7893|株式会社プロネクサス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7893|株式会社プロネクサス|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|22454801000|2536962000|2018-03-31
+B|2019|Total (single segment)|23157864000|2499419000|2019-03-31
+B|2020|Total (single segment)|24446337000|2600158000|2020-03-31
+B|2021|Total (single segment)|24996575000|2130143000|2021-03-31
+B|2022|Total (single segment)|26141848000|2482870000|2022-03-31
+B|2023|Total (single segment)|26804039000|2212138000|2023-03-31
+B|2024|Total (single segment)|30117256000|2435097000|2024-03-31
+B|2025|Total (single segment)|30995936000|208859000|2025-03-31
+B|2026|Total (single segment)|32821396000|2905860000|2026-03-31

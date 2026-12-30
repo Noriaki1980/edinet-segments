@@ -1,1 +1,8 @@
-#|7698|株式会社アイスコ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7698|株式会社アイスコ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Total, non-consolidated (single segment)|36728211000|145184000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|40551298000|800061000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|42264943000|353412000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|44886754000|117224000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|50498561000|452322000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|54717434000|627979000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|57716328000|782208000|2026-03-31

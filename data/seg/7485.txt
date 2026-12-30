@@ -1,4 +1,4 @@
-#|7485|岡谷鋼機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|7485|岡谷鋼機株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Iron and steel|345298000000|3766000000|2020-02-28
 B|2020|Information and electronics|177753000000|3479000000|2020-02-28
 B|2020|Industrial machinery and materials|291672000000|8721000000|2020-02-28

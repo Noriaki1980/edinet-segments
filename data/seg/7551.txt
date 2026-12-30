@@ -1,4 +1,4 @@
-#|7551|株式会社ウェッズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7551|株式会社ウェッズ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Automotive parts wholesale business|24286194000|1608532000|2018-03-31
 B|2018|Logistics business|1154885000|52421000|2018-03-31
 B|2018|Automotive parts retail business|1799018000|35064000|2018-03-31

@@ -1,4 +1,4 @@
-#|7871|フクビ化学工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7871|フクビ化学工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Construction materials|28926000000|2564000000|2018-03-31
 B|2018|Industrial materials|11251000000|727000000|2018-03-31
 B|2019|Construction materials|29556000000|2705000000|2019-03-31

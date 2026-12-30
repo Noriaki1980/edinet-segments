@@ -1,1 +1,10 @@
-#|7514|株式会社　ヒマラヤ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7514|株式会社ヒマラヤ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Total (single segment)|67960000000|1203000000|2018-08-31
+B|2019|Total (single segment)|66560000000|867000000|2019-08-31
+B|2020|Total (single segment)|57721000000|-487000000|2020-08-31
+B|2021|Total (single segment)|62133000000|2024000000|2021-08-31
+B|2022|Total (single segment)|58914000000|2041000000|2022-08-31
+B|2023|Total (single segment)|60156000000|968000000|2023-08-31
+B|2024|Total (single segment)|58512000000|307000000|2024-08-31
+B|2025|Total (single segment)|60447000000|285000000|2025-08-31
+B|2026|Total (single segment)|61099000000|290000000|2026-08-31

@@ -1,4 +1,4 @@
-#|7614|株式会社オーエムツーネットワーク|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 9 FYs
+#|7614|株式会社オーエムツーネットワーク|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-01-31 · 9 FYs
 B|2018|Retail meat products|23112834000|1280508000|2018-01-31
 B|2018|Food service industry|7962606000|407035000|2018-01-31
 B|2019|Retail meat products|22153559000|1242144000|2019-01-31

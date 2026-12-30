@@ -1,1 +1,10 @@
-#|7727|株式会社オーバル||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7727|株式会社オーバル|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|10948157000|253331000|2018-03-31
+B|2019|Total (single segment)|11715815000|419068000|2019-03-31
+B|2020|Total (single segment)|11886623000|484288000|2020-03-31
+B|2021|Total (single segment)|10341798000|-110108000|2021-03-31
+B|2022|Total (single segment)|11144674000|276940000|2022-03-31
+B|2023|Total (single segment)|13312886000|1105246000|2023-03-31
+B|2024|Total (single segment)|14347897000|1475951000|2024-03-31
+B|2025|Total (single segment)|15048652000|1422550000|2025-03-31
+B|2026|Total (single segment)|15589127000|1703434000|2026-03-31

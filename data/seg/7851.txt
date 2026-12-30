@@ -1,1 +1,10 @@
-#|7851|カワセコンピュータサプライ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7851|カワセコンピュータサプライ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|3010401000|-12911000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|2799358000|-70191000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|2763752000|-141899000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|2631128000|35450000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|2501873000|45117000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|2502214000|-38599000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|2593335000|-27071000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|2831271000|79111000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|2797086000|48842000|2026-03-31

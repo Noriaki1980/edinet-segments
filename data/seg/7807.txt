@@ -1,4 +1,4 @@
-#|7807|株式会社幸和製作所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|7807|株式会社幸和製作所|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Welfare equipment production sale|4869602000|208000000|2020-02-28
 B|2020|Care service|622439000|-102197000|2020-02-28
 B|2020|Electronic commerce|500115000|-9572000|2020-02-28

@@ -1,1 +1,10 @@
-#|7839|株式会社ＳＨＯＥＩ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7839|株式会社SHOEI|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total (single segment)|17148757000|3734037000|2018-09-30
+B|2019|Total (single segment)|18616239000|4203949000|2019-09-30
+B|2020|Total (single segment)|19479662000|4740159000|2020-09-30
+B|2021|Total (single segment)|23752536000|6024765000|2021-09-30
+B|2022|Total (single segment)|28953513000|8382260000|2022-09-30
+B|2023|Total (single segment)|33616724000|9825750000|2023-09-30
+B|2024|Total (single segment)|35790722000|10330163000|2024-09-30
+B|2025|Total (single segment)|32363623000|8899156000|2025-09-30
+B|2026|Total (single segment)|34814875000|9942223000|2026-09-30

@@ -1,4 +1,4 @@
-#|7719|株式会社東京衡機|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|7719|株式会社東京衡機|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Testing machine business|3437245000|609162000|2020-02-28
 B|2020|Commercial Business|2788728000|49003000|2020-02-28
 B|2020|Engineering Business|473676000|119662000|2020-02-28

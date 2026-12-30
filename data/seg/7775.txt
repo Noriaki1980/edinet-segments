@@ -1,1 +1,10 @@
-#|7775|大研医器株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7775|大研医器株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|8585276000|1505763000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|8406607000|1249588000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|8523354000|1194405000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|7861969000|921216000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|8540443000|1150878000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|9137102000|1054459000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|9750166000|1442640000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|9951701000|1512073000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|10290984000|1277620000|2026-03-31

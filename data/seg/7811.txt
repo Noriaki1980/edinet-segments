@@ -1,1 +1,10 @@
-#|7811|中本パックス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7811|中本パックス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|34100257000|1533634000|2020-02-28
+B|2020|Total (single segment)|34100257000|1533634000|2020-02-29
+B|2021|Total (single segment)|36033596000|1715981000|2021-02-28
+B|2022|Total (single segment)|40485133000|2332458000|2022-02-28
+B|2023|Total (single segment)|43128879000|1892573000|2023-02-28
+B|2024|Total (single segment)|44362283000|1815132000|2024-02-28
+B|2024|Total (single segment)|44362283000|1815132000|2024-02-29
+B|2025|Total (single segment)|49132185000|2871050000|2025-02-28
+B|2026|Total (single segment)|49635946000|2961417000|2026-02-28

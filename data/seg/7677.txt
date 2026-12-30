@@ -1,4 +1,4 @@
-#|7677|株式会社ヤシマキザイ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7677|株式会社ヤシマキザイ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Railway operation|29424973000|509376000|2018-03-31
 B|2018|General operation|4074877000|-101182000|2018-03-31
 B|2019|Railway operation|33160957000|806116000|2019-03-31

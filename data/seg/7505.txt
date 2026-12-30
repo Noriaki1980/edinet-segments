@@ -1,1 +1,10 @@
-#|7505|扶桑電通株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7505|扶桑電通株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total (single segment)|35036301000|-178585000|2018-09-30
+B|2019|Total (single segment)|38880971000|776660000|2019-09-30
+B|2020|Total (single segment)|40358807000|943910000|2020-09-30
+B|2021|Total (single segment)|43386754000|1521923000|2021-09-30
+B|2022|Total (single segment)|36472440000|388484000|2022-09-30
+B|2023|Total (single segment)|41137123000|1260757000|2023-09-30
+B|2024|Total (single segment)|46778454000|1865543000|2024-09-30
+B|2025|Total (single segment)|54684025000|3428517000|2025-09-30
+B|2026|Total (single segment)|63201579000|4012676000|2026-09-30

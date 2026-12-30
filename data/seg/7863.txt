@@ -1,1 +1,10 @@
-#|7863|株式会社平賀||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7863|株式会社平賀|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|7486724000|24559000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|7796016000|233544000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|8252978000|259998000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|6765261000|57438000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|8507988000|554163000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|9010656000|458913000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|9954938000|494367000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|9792084000|365288000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|9967190000|215983000|2026-03-31
