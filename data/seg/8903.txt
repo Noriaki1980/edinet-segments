@@ -1,1 +1,8 @@
-#|8903|株式会社サンウッド||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8903|株式会社サンウッド|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2023-03-31 · 7 FYs
+B|2017|Total, non-consolidated (single segment)|6759066000|131350000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|11391923000|557006000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|11394937000|421003000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|11883893000|849453000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|14419068000|855233000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|13215054000|549464000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|19376078000|1959868000|2023-03-31

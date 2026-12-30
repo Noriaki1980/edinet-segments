@@ -1,4 +1,4 @@
-#|9067|株式会社丸運|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|9067|株式会社丸運|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Freight transport|23339000000|651000000|2017-03-31
 B|2017|Lubricant transport and chemical transport|4957000000|168000000|2017-03-31
 B|2017|Retail Logistics|654000000|-4000000|2017-03-31

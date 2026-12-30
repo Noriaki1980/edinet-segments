@@ -1,4 +1,4 @@
-#|9014|新京成電鉄株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+#|9014|新京成電鉄株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-03-31 · 6 FYs
 B|2017|Transportation|15995103000|1619818000|2017-03-31
 B|2017|Real Estate|3560700000|1563875000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1780628000|86109000|2017-03-31

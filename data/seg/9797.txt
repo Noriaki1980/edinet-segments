@@ -1,1 +1,5 @@
-#|9797|大日本コンサルタント株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9797|大日本コンサルタント株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2020-06-30 · 4 FYs
+B|2017|Total (single segment)|14692355000|679227000|2017-06-30
+B|2018|Total (single segment)|14223908000|870188000|2018-06-30
+B|2019|Total (single segment)|15727356000|1235355000|2019-06-30
+B|2020|Total (single segment)|16503531000|1624305000|2020-06-30

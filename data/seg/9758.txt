@@ -1,4 +1,4 @@
-#|9758|ジャパンシステム株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-12-31 · 3 FYs
+#|9758|ジャパンシステム株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-12-31 · 3 FYs
 B|2018|System Integration Business|8623018000|264432000|2018-12-31
 B|2018|Image Processing Solution Business|839401000|105324000|2018-12-31
 B|2019|System Integration Business|9012629000|673391000|2019-12-31

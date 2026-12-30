@@ -1,1 +1,6 @@
-#|9829|株式会社ながの東急百貨店||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9829|株式会社ながの東急百貨店|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2021-01-31 · 5 FYs
+B|2017|Total (single segment)|19715052000|-71757000|2017-01-31
+B|2018|Total (single segment)|18694410000|274479000|2018-01-31
+B|2019|Total (single segment)|18238522000|247582000|2019-01-31
+B|2020|Total (single segment)|17536944000|90357000|2020-01-31
+B|2021|Total (single segment)|14215591000|-289020000|2021-01-31

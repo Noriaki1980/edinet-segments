@@ -1,4 +1,4 @@
-#|9613|株式会社NTTデータグループ|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|9613|株式会社NTTデータグループ|IFRS|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Public and social infrastructure|376324000000|293000000|2017-03-31
 B|2017|Financial|459680000000|218000000|2017-03-31
 B|2017|Enterprise and solutions|302030000000|14959000000|2017-03-31

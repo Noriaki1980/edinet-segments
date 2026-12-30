@@ -1,4 +1,4 @@
-#|9637|オーエス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-01-31 · 7 FYs
+#|9637|オーエス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-01-31 · 7 FYs
 B|2017|Movie theater business|3136861000|232405000|2017-01-31
 B|2017|Lease and selling of real estate business|3253810000|1137445000|2017-01-31
 B|2017|Restaurant business|378333000|16885000|2017-01-31

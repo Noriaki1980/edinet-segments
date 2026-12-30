@@ -1,1 +1,10 @@
-#|9275|株式会社ナルミヤ・インターナショナル||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9275|株式会社ナルミヤ・インターナショナル|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-02-28 · 9 FYs
+B|2019|Total (single segment)|29700888000|1625018000|2019-02-28
+B|2020|Total (single segment)|32962986000|1664879000|2020-02-28
+B|2020|Total (single segment)|32962986000|1664879000|2020-02-29
+B|2021|Total (single segment)|29511752000|1037212000|2021-02-28
+B|2022|Total (single segment)|30985787000|1401840000|2022-02-28
+B|2023|Total (single segment)|34997783000|1705086000|2023-02-28
+B|2024|Total (single segment)|37484381000|2105625000|2024-02-28
+B|2024|Total (single segment)|37484381000|2105625000|2024-02-29
+B|2025|Total (single segment)|39152906000|1860912000|2025-02-28

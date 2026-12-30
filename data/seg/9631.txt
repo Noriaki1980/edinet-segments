@@ -1,4 +1,4 @@
-#|9631|株式会社東急レクリエーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-12-31 · 6 FYs
+#|9631|株式会社東急レクリエーション|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-12-31 · 6 FYs
 B|2016|Image business|19136734000|1241281000|2016-12-31
 B|2016|Life design business|6573019000|-10104000|2016-12-31
 B|2016|Real estate business|7217162000|1478576000|2016-12-31

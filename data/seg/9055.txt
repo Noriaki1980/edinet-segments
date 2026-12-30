@@ -1,4 +1,4 @@
-#|9055|株式会社アルプス物流|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|9055|株式会社アルプス物流|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Electronic components distribution|46916000000|3733000000|2017-03-31
 B|2017|Material Sales|27069000000|763000000|2017-03-31
 B|2017|Consumption distribution|25263000000|585000000|2017-03-31

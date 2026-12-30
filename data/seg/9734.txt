@@ -1,1 +1,8 @@
-#|9734|株式会社精養軒||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9734|株式会社精養軒|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2023-01-31 · 7 FYs
+B|2017|Total, non-consolidated (single segment)|2994860000|-25480000|2017-01-31
+B|2018|Total, non-consolidated (single segment)|3250818000|-7152000|2018-01-31
+B|2019|Total, non-consolidated (single segment)|3426599000|137015000|2019-01-31
+B|2020|Total, non-consolidated (single segment)|3388126000|67577000|2020-01-31
+B|2021|Total, non-consolidated (single segment)|760229000|-1153732000|2021-01-31
+B|2022|Total, non-consolidated (single segment)|913495000|-906987000|2022-01-31
+B|2023|Total, non-consolidated (single segment)|1887583000|-372136000|2023-01-31

@@ -1,4 +1,4 @@
-#|9086|株式会社日立物流|IFRS|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 5 FYs
+#|9086|株式会社日立物流|IFRS|JPY|updated 2026-12-30 · latest FYE 2022-03-31 · 5 FYs
 B|2018|Domestic logistics|417835000000|21740000000|2018-03-31
 B|2018|Global logistics|260285000000|6280000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22271000000|1783000000|2018-03-31

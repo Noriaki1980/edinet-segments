@@ -1,4 +1,4 @@
-#|9719|ＳＣＳＫ株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|9719|ＳＣＳＫ株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Manufacturing system|40194000000|4269000000|2017-03-31
 B|2017|Communications system|26758000000|5308000000|2017-03-31
 B|2017|Distribution system|45792000000|6603000000|2017-03-31

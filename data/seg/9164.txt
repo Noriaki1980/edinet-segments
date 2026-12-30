@@ -1,1 +1,4 @@
-#|9164|株式会社トライト||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9164|株式会社トライト|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-12-31 · 3 FYs
+B|2022|Total (single segment)|44195000000|5959000000|2022-12-31
+B|2023|Total (single segment)|52767000000|7514000000|2023-12-31
+B|2024|Total (single segment)|57116000000|5186000000|2024-12-31

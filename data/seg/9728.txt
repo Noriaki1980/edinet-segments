@@ -1,4 +1,4 @@
-#|9728|日本管財株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+#|9728|日本管財株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-03-31 · 6 FYs
 B|2017|Building management and operation|81005919000|8512960000|2017-03-31
 B|2017|Environmental facility management|9176234000|1062799000|2017-03-31
 B|2017|Real estate fund management|577176000|174096000|2017-03-31

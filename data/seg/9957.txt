@@ -1,4 +1,4 @@
-#|9957|株式会社バイテックホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2018-03-31 · 2 FYs
+#|9957|株式会社バイテックホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2018-03-31 · 2 FYs
 B|2017|Device|108695328000|984966000|2017-03-31
 B|2017|Environmental energy|12832158000|1629461000|2017-03-31
 B|2017|Procurement|17313627000|165728000|2017-03-31

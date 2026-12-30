@@ -1,4 +1,4 @@
-#|9375|株式会社近鉄エクスプレス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+#|9375|株式会社近鉄エクスプレス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-03-31 · 6 FYs
 B|2017|Japan|107493000000|4440000000|2017-03-31
 B|2017|The Americas|41318000000|2486000000|2017-03-31
 B|2017|Europe, Middle East and Africa|30410000000|1357000000|2017-03-31

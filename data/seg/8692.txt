@@ -1,4 +1,4 @@
-#|8692|株式会社だいこう証券ビジネス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+#|8692|株式会社だいこう証券ビジネス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-03-31 · 4 FYs
 B|2017|Back-office services|13513000000|-85000000|2017-03-31
 B|2017|IT services|8069000000|151000000|2017-03-31
 B|2017|Clearing services|2130000000|400000000|2017-03-31

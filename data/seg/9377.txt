@@ -1,4 +1,4 @@
-#|9377|株式会社エージーピー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|9377|株式会社エージーピー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Power|5205540000|953101000|2017-03-31
 B|2017|Maintenance|5280320000|889211000|2017-03-31
 B|2017|Incidental business|1805856000|36348000|2017-03-31

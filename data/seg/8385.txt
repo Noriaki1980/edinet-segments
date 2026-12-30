@@ -1,4 +1,4 @@
-#|8385|株式会社伊予銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+#|8385|株式会社伊予銀行|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-03-31 · 6 FYs
 B|2017|Banking|100003000000|34679000000|2017-03-31
 B|2017|Leasing|15111000000|352000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2161000000|471000000|2017-03-31

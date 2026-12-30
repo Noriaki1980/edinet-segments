@@ -1,1 +1,9 @@
-#|9919|株式会社関西フードマーケット||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9919|株式会社関西フードマーケット|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Total (single segment)|118668803000|1806169000|2017-03-31
+B|2018|Total (single segment)|120689593000|2052030000|2018-03-31
+B|2019|Total (single segment)|121662997000|1988025000|2019-03-31
+B|2020|Total (single segment)|124203976000|2254472000|2020-03-31
+B|2021|Total (single segment)|128970201000|2731596000|2021-03-31
+B|2022|Total (single segment)|284265000000|5802000000|2022-03-31
+B|2023|Total (single segment)|374018000000|5919000000|2023-03-31
+B|2024|Total (single segment)|385021000000|9163000000|2024-03-31

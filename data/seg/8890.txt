@@ -1,4 +1,4 @@
-#|8890|株式会社レーサム|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|8890|株式会社レーサム|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Wealth Management|28670000000|6121000000|2017-03-31
 B|2017|Property Management|2110000000|679000000|2017-03-31
 B|2017|Servicing|2176000000|620000000|2017-03-31

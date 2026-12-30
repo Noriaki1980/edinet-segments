@@ -1,4 +1,4 @@
-#|9787|イオンディライト株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-02-28 · 9 FYs
+#|9787|イオンディライト株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-02-28 · 9 FYs
 B|2019|Facilities management|56364000000|5558000000|2019-02-28
 B|2019|Security services|44492000000|2881000000|2019-02-28
 B|2019|Cleaning services|58185000000|6694000000|2019-02-28

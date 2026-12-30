@@ -1,1 +1,5 @@
-#|9522|リニューアブル・ジャパン株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9522|リニューアブル・ジャパン株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2023-12-31 · 4 FYs
+B|2020|Total (single segment)|22276045000|1673354000|2020-12-31
+B|2021|Total (single segment)|15950856000|2229894000|2021-12-31
+B|2022|Total (single segment)|17718960000|1289455000|2022-12-31
+B|2023|Total (single segment)|33604000000|3591000000|2023-12-31

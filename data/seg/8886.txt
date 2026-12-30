@@ -1,4 +1,4 @@
-#|8886|株式会社ウッドフレンズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-05-31 · 9 FYs
+#|8886|株式会社ウッドフレンズ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-05-31 · 9 FYs
 B|2016|Residence Business|24435298000|494791000|2016-05-31
 B|2016|Asset management|1594339000|403890000|2016-05-31
 B|2016|Urban development|645575000|71699000|2016-05-31

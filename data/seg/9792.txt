@@ -1,4 +1,4 @@
-#|9792|株式会社ニチイ学館|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+#|9792|株式会社ニチイ学館|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-03-31 · 4 FYs
 B|2017|Medical Support Section|108322352000|8012845000|2017-03-31
 B|2017|Long-term Care Section|144346884000|11183563000|2017-03-31
 B|2017|Child Care Section|5940155000|-781549000|2017-03-31

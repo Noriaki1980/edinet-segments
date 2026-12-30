@@ -1,4 +1,4 @@
-#|8350|株式会社　みちのく銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|8350|株式会社　みちのく銀行|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Banking|38571000000|4964000000|2017-03-31
 B|2017|Leasing|8403000000|437000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|953000000|513000000|2017-03-31

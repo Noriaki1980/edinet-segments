@@ -1,4 +1,4 @@
-#|9078|株式会社エスライングループ本社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|9078|株式会社エスライングループ本社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Logistics related business|43624000000|1603000000|2017-03-31
 B|2017|Real estate business|466000000|236000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|386000000|116000000|2017-03-31

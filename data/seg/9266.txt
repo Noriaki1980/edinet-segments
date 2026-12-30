@@ -1,1 +1,6 @@
-#|9266|株式会社　一家ダイニングプロジェクト||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9266|株式会社一家ダイニングプロジェクト|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Total, non-consolidated (single segment)|5418750000|157421000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|6149693000|244602000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|7078172000|289766000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|7991195000|167522000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|3426383000|-1115529000|2021-03-31

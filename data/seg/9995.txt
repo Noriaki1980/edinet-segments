@@ -1,1 +1,8 @@
-#|9995|株式会社グローセル||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9995|株式会社グローセル|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2023-03-31 · 7 FYs
+B|2017|Total (single segment)|77581000000|1168000000|2017-03-31
+B|2018|Total (single segment)|81616000000|1990000000|2018-03-31
+B|2019|Total (single segment)|78332000000|820000000|2019-03-31
+B|2020|Total (single segment)|68664000000|-61000000|2020-03-31
+B|2021|Total (single segment)|59861000000|-493000000|2021-03-31
+B|2022|Total (single segment)|67259000000|953000000|2022-03-31
+B|2023|Total (single segment)|68295000000|1260000000|2023-03-31

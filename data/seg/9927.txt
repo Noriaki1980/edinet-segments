@@ -1,4 +1,4 @@
-#|9927|株式会社ワットマン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 4 FYs
+#|9927|株式会社ワットマン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 4 FYs
 B|2022|Reuse|4204059000|237342000|2022-03-31
 B|2022|E-commerce dealing with new products|1205190000|32256000|2022-03-31
 B|2023|Reuse|4611715000|341303000|2023-03-31

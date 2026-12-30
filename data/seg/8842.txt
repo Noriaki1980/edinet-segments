@@ -1,4 +1,4 @@
-#|8842|株式会社東京楽天地|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-01-31 · 7 FYs
+#|8842|株式会社東京楽天地|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-01-31 · 7 FYs
 B|2017|Leasing|6249426000|2360661000|2017-01-31
 B|2017|Entertainment|3230770000|394202000|2017-01-31
 B|2017|Food and beverage, and Sales business|1279643000|-70415000|2017-01-31

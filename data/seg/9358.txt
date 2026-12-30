@@ -1,4 +1,4 @@
-#|9358|株式会社宇徳|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|9358|株式会社宇徳|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Port operation service|23419972000|2146912000|2017-03-31
 B|2017|Plant engineering and Logistics services|27123943000|806313000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|497344000|104357000|2017-03-31

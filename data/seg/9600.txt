@@ -1,1 +1,10 @@
-#|9600|株式会社アイネット||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9600|株式会社アイネット|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Total (single segment)|24617292000|1992538000|2017-03-31
+B|2018|Total (single segment)|25615844000|2081304000|2018-03-31
+B|2019|Total (single segment)|27591755000|2345957000|2019-03-31
+B|2020|Total (single segment)|31097421000|2501617000|2020-03-31
+B|2021|Total (single segment)|30016039000|2155500000|2021-03-31
+B|2022|Total (single segment)|31169800000|2367568000|2022-03-31
+B|2023|Total (single segment)|34988835000|2129241000|2023-03-31
+B|2024|Total (single segment)|37763384000|2887285000|2024-03-31
+B|2025|Total (single segment)|38987494000|2640677000|2025-03-31

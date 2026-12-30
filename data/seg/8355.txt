@@ -1,4 +1,4 @@
-#|8355|株式会社静岡銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+#|8355|株式会社静岡銀行|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-03-31 · 6 FYs
 B|2017|Banking|207784000000|52001000000|2017-03-31
 B|2017|Leasing|26866000000|1630000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15153000000|-4791000000|2017-03-31

@@ -1,4 +1,4 @@
-#|9826|株式会社ＪＥＵＧＩＡ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 3 FYs
+#|9826|株式会社ＪＥＵＧＩＡ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2019-03-31 · 3 FYs
 B|2017|Music division|4862481000|251069000|2017-03-31
 B|2017|Culture school division|2781708000|135837000|2017-03-31
 B|2018|Music division|4749855000|243270000|2018-03-31

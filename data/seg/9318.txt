@@ -1,1 +1,7 @@
-#|9318|アジア開発キャピタル株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9318|アジア開発キャピタル株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Total (single segment)|2686143000|-84286000|2017-03-31
+B|2018|Total (single segment)|682366000|-484708000|2018-03-31
+B|2019|Total (single segment)|1630429000|-843873000|2019-03-31
+B|2020|Total (single segment)|1055381000|-522392000|2020-03-31
+B|2021|Total (single segment)|945509000|-275783000|2021-03-31
+B|2022|Total (single segment)|318589000|126629000|2022-03-31

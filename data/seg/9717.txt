@@ -1,4 +1,4 @@
-#|9717|株式会社ジャステック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2017-11-30 · 2 FYs
+#|9717|株式会社ジャステック|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2017-11-30 · 2 FYs
 B|2016|Software development|16164014000|2018327000|2016-11-30
 B|2016|System sales|62244000|-23651000|2016-11-30
 B|2017|Software development|16799406000|2114737000|2017-11-30

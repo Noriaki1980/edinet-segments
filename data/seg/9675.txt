@@ -1,4 +1,4 @@
-#|9675|常磐興産株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|9675|常磐興産株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Leisure business|12671000000|1599000000|2017-03-31
 B|2017|Fuels and trading business|20237000000|106000000|2017-03-31
 B|2017|Products manufactured business|1507000000|102000000|2017-03-31

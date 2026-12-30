@@ -1,1 +1,8 @@
-#|8893|株式会社新日本建物||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8893|株式会社新日本建物|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2023-03-31 · 7 FYs
+B|2017|Total, non-consolidated (single segment)|11301773000|835791000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|14994841000|1171038000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|13122702000|1591832000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|16907918000|1975524000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|15794276000|1689885000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|19468361000|1734055000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|21105371000|2002427000|2023-03-31

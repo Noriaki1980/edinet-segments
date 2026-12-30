@@ -1,1 +1,6 @@
-#|9641|サコス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9641|サコス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2021-09-30 · 5 FYs
+B|2017|Total (single segment)|15557536000|1422925000|2017-09-30
+B|2018|Total (single segment)|17683212000|1546386000|2018-09-30
+B|2019|Total (single segment)|18819322000|1550897000|2019-09-30
+B|2020|Total (single segment)|18177731000|1498431000|2020-09-30
+B|2021|Total (single segment)|17857629000|1535888000|2021-09-30

@@ -1,4 +1,4 @@
-#|9070|トナミホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|9070|トナミホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Logistics related|115592000000|4475000000|2017-03-31
 B|2017|Information processing|2853000000|311000000|2017-03-31
 B|2017|Sales|5734000000|294000000|2017-03-31

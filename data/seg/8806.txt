@@ -1,4 +1,4 @@
-#|8806|ダイビル株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|8806|ダイビル株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Land and building leasing|30389000000|11534000000|2017-03-31
 B|2017|Building management|8571000000|540000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|490000000|190000000|2017-03-31

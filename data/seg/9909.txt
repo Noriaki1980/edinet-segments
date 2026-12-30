@@ -1,1 +1,6 @@
-#|9909|愛光電気株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9909|愛光電気株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2021-03-20 · 5 FYs
+B|2017|Total, non-consolidated (single segment)|10429505000|266596000|2017-03-20
+B|2018|Total, non-consolidated (single segment)|10936065000|265771000|2018-03-20
+B|2019|Total, non-consolidated (single segment)|11141106000|297834000|2019-03-20
+B|2020|Total, non-consolidated (single segment)|12118064000|320393000|2020-03-20
+B|2021|Total, non-consolidated (single segment)|10263378000|223747000|2021-03-20

@@ -1,4 +1,4 @@
-#|9681|株式会社東京ドーム|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-01-31 · 4 FYs
+#|9681|株式会社東京ドーム|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-01-31 · 4 FYs
 B|2017|Tokyo dome city, Reporting segments|65718000000|16207000000|2017-01-31
 B|2017|Logistics, Reporting segments|7135000000|-65000000|2017-01-31
 B|2017|Real estate, Reporting segments|1571000000|579000000|2017-01-31

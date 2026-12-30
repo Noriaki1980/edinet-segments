@@ -1,4 +1,4 @@
-#|8397|株式会社沖縄銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|8397|株式会社沖縄銀行|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Banking|38107000000|7858000000|2017-03-31
 B|2017|Leasing|10140000000|310000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3121000000|1074000000|2017-03-31

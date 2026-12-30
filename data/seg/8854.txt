@@ -1,4 +1,4 @@
-#|8854|株式会社日住サービス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-12-31 · 7 FYs
+#|8854|株式会社日住サービス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-12-31 · 7 FYs
 B|2016|Sales of real estate|1612621000|66515000|2016-12-31
 B|2016|Real estate rent income|541618000|18647000|2016-12-31
 B|2016|Sales of construction|1527919000|5842000|2016-12-31

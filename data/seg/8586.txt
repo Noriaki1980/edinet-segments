@@ -1,4 +1,4 @@
-#|8586|日立キャピタル株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 3 FYs
+#|8586|日立キャピタル株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2020-03-31 · 3 FYs
 B|2018|Account solution|208583000000||2018-03-31
 B|2018|Vendor solution|25597000000||2018-03-31
 B|2018|Europe|104841000000||2018-03-31

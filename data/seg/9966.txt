@@ -1,1 +1,6 @@
-#|9966|藤久株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9966|藤 久 株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2021-06-30 · 5 FYs
+B|2017|Total, non-consolidated (single segment)|21387237000|-4157000|2017-06-30
+B|2018|Total, non-consolidated (single segment)|20170613000|-772319000|2018-06-30
+B|2019|Total, non-consolidated (single segment)|18939207000|-1532151000|2019-06-30
+B|2020|Total, non-consolidated (single segment)|22349393000|883166000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|20694736000|900667000|2021-06-30

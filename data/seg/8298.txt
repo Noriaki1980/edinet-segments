@@ -1,1 +1,6 @@
-#|8298|株式会社ファミリー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8298|株式会社ファミリー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Total, non-consolidated (single segment)|14083445000|696560000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|13862869000|748894000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|14375072000|798050000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|13361135000|573483000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|12851935000|769389000|2021-03-31

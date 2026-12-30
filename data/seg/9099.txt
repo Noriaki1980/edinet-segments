@@ -1,4 +1,4 @@
-#|9099|株式会社Ｃ＆Ｆロジホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|9099|株式会社Ｃ＆Ｆロジホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Distribution Center|31465000000|3879000000|2017-03-31
 B|2017|Transfer Center|70749000000|4037000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1591000000|295000000|2017-03-31

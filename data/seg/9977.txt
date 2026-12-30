@@ -1,1 +1,9 @@
-#|9977|株式会社アオキスーパー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9977|株式会社アオキスーパー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2023-02-28 · 8 FYs
+B|2017|Total, non-consolidated (single segment)|101277000000|2525000000|2017-02-28
+B|2018|Total, non-consolidated (single segment)|101344000000|1845000000|2018-02-28
+B|2019|Total, non-consolidated (single segment)|101080000000|1661000000|2019-02-28
+B|2020|Total, non-consolidated (single segment)|98397000000|1466000000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|98397000000|1466000000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|101060000000|3193000000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|95430000000|991000000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|86414000000|508000000|2023-02-28

@@ -1,4 +1,4 @@
-#|9783|株式会社ベネッセホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|9783|株式会社ベネッセホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Domestic education business company|194406000000|1671000000|2017-03-31
 B|2017|Overseas business company|28046000000|3136000000|2017-03-31
 B|2017|Nursing care and childcare business company|102996000000|8186000000|2017-03-31

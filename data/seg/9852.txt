@@ -1,4 +1,4 @@
-#|9852|CBグループマネジメント株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|9852|CBグループマネジメント株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|commodity goods wholesale business|149519000000|1783000000|2017-03-31
 B|2017|real estate lease business|553000000|115000000|2017-03-31
 B|2018|commodity goods wholesale business|148434000000|1825000000|2018-03-31

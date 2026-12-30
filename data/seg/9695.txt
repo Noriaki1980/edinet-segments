@@ -1,1 +1,6 @@
-#|9695|株式会社鴨川グランドホテル||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9695|株式会社鴨川グランドホテル|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Total, non-consolidated (single segment)|4099567000|175881000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|4053667000|137147000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|2938420000|-424603000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|3732868000|-48775000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|2388827000|-578007000|2021-03-31

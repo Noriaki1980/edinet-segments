@@ -1,4 +1,4 @@
-#|9967|堺商事株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 7 FYs
+#|9967|堺商事株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-03-31 · 7 FYs
 B|2017|Domestic Corporations|31071553000|411637000|2017-03-31
 B|2017|Overseas Corporations|3282104000|163911000|2017-03-31
 B|2018|Domestic Corporations|32547592000|283633000|2018-03-31

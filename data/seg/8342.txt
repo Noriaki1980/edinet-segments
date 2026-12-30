@@ -1,4 +1,4 @@
-#|8342|株式会社青森銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|8342|株式会社青森銀行|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Banking|38194000000|6784000000|2017-03-31
 B|2017|Leasing|4627000000|418000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5162000000|582000000|2017-03-31
