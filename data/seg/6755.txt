@@ -1,4 +1,4 @@
-#|6755|株式会社富士通ゼネラル|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|6755|株式会社富士通ゼネラル|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Air conditioners|232380000000|24612000000|2017-03-31
 B|2017|Telecommunications and Electronic devices|26247000000|2449000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1426000000|-571000000|2017-03-31

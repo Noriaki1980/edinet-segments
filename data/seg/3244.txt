@@ -1,4 +1,4 @@
-#|3244|サムティ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-11-30 · 8 FYs
+#|3244|サムティ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-11-30 · 8 FYs
 B|2016|Real estate|43773000000|8071000000|2016-11-30
 B|2016|Real estate leasing business|7016000000|2281000000|2016-11-30
 B|2016|Other|1619000000|393000000|2016-11-30

@@ -1,1 +1,4 @@
-#|5585|エコナビスタ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5585|エコナビスタ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2024-10-31 · 3 FYs
+B|2022|Total, non-consolidated (single segment)|893680000|302993000|2022-10-31
+B|2023|Total, non-consolidated (single segment)|1086242000|385186000|2023-10-31
+B|2024|Total, non-consolidated (single segment)|1351522000|469152000|2024-10-31

@@ -1,1 +1,9 @@
-#|4435|株式会社カオナビ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4435|株式会社カオナビ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-03-31 · 8 FYs
+B|2018|Total (single segment)|952417000|-244215000|2018-03-31
+B|2019|Total (single segment)|1690162000|-73396000|2019-03-31
+B|2020|Total (single segment)|2624792000|-277649000|2020-03-31
+B|2021|Total (single segment)|3402279000|-11040000|2021-03-31
+B|2022|Total (single segment)|4496344000|174089000|2022-03-31
+B|2023|Total (single segment)|5990097000|322301000|2023-03-31
+B|2024|Total (single segment)|7625000000|679000000|2024-03-31
+B|2025|Total (single segment)|9517000000|536000000|2025-03-31

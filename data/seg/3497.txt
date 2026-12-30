@@ -1,1 +1,9 @@
-#|3497|株式会社ＬｅＴｅｃｈ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3497|株式会社ＬｅＴｅｃｈ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2024-07-31 · 8 FYs
+B|2017|Total, non-consolidated (single segment)|14846027000|1392151000|2017-07-31
+B|2018|Total, non-consolidated (single segment)|19263467000|1885648000|2018-07-31
+B|2019|Total, non-consolidated (single segment)|23727964000|2318597000|2019-07-31
+B|2020|Total, non-consolidated (single segment)|26703707000|1780463000|2020-07-31
+B|2021|Total, non-consolidated (single segment)|19057626000|1223056000|2021-07-31
+B|2022|Total, non-consolidated (single segment)|18202986000|-3232430000|2022-07-31
+B|2023|Total, non-consolidated (single segment)|15989458000|1392495000|2023-07-31
+B|2024|Total, non-consolidated (single segment)|14795227000|1530710000|2024-07-31

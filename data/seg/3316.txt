@@ -1,1 +1,8 @@
-#|3316|東京日産コンピュータシステム株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3316|東京日産コンピュータシステム株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2023-03-31 · 7 FYs
+B|2017|Total, non-consolidated (single segment)|9629667000|384215000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|9313001000|513852000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|7928959000|546262000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|8790414000|565307000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|7471815000|376935000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|7152662000|435942000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|8099918000|605954000|2023-03-31

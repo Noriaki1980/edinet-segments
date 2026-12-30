@@ -1,1 +1,10 @@
-#|7817|パラマウントベッドホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7817|パラマウントベッドホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Total (single segment)|73198000000|11015000000|2017-03-31
+B|2018|Total (single segment)|77220000000|10661000000|2018-03-31
+B|2019|Total (single segment)|80088000000|10580000000|2019-03-31
+B|2020|Total (single segment)|82379000000|9906000000|2020-03-31
+B|2021|Total (single segment)|87171000000|11582000000|2021-03-31
+B|2022|Total (single segment)|90352000000|12340000000|2022-03-31
+B|2023|Total (single segment)|99009000000|13452000000|2023-03-31
+B|2024|Total (single segment)|106016000000|13818000000|2024-03-31
+B|2025|Total (single segment)|108583000000|12977000000|2025-03-31

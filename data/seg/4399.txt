@@ -1,4 +1,4 @@
-#|4399|株式会社くふうカンパニー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-09-30 · 2 FYs
+#|4399|株式会社くふうカンパニー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-09-30 · 2 FYs
 B|2019|Wedding related|3375260000|602660000|2019-09-30
 B|2019|Real estate related|914680000|-80077000|2019-09-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|201231000|-13706000|2019-09-30

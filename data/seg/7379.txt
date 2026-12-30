@@ -1,1 +1,6 @@
-#|7379|株式会社サーキュレーション||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7379|株式会社サーキュレーション|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2024-07-31 · 5 FYs
+B|2020|Total, non-consolidated (single segment)|3995590000|-135781000|2020-07-31
+B|2021|Total, non-consolidated (single segment)|5506898000|484671000|2021-07-31
+B|2022|Total, non-consolidated (single segment)|7104278000|530069000|2022-07-31
+B|2023|Total, non-consolidated (single segment)|8146148000|569307000|2023-07-31
+B|2024|Total, non-consolidated (single segment)|7661206000|266798000|2024-07-31

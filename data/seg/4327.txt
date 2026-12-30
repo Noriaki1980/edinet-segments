@@ -1,1 +1,8 @@
-#|4327|日本エス・エイチ・エル株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4327|日本エス・エイチ・エル株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2022-09-30 · 7 FYs
+B|2016|Total, non-consolidated (single segment)|2420452000|1018230000|2016-09-30
+B|2017|Total, non-consolidated (single segment)|2575079000|1105883000|2017-09-30
+B|2018|Total, non-consolidated (single segment)|2704490000|1161090000|2018-09-30
+B|2019|Total, non-consolidated (single segment)|2914215000|1229541000|2019-09-30
+B|2020|Total, non-consolidated (single segment)|2964756000|1391632000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|3300661000|1475629000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|3463933000|1555957000|2022-09-30

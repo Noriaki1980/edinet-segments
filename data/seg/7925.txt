@@ -1,4 +1,4 @@
-#|7925|前澤化成工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|7925|前澤化成工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Pipes and engineering plastic business|19803000000|1098000000|2017-03-31
 B|2017|Water processing business|495000000|-170000000|2017-03-31
 B|2017|Plastics molding business|1664000000|-23000000|2017-03-31

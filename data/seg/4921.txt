@@ -1,4 +1,4 @@
-#|4921|株式会社ファンケル|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|4921|株式会社ファンケル|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Cosmetics related|56926000000|5253000000|2017-03-31
 B|2017|Supplement related|32085000000|-865000000|2017-03-31
 B|2017|Other|7294000000|-599000000|2017-03-31

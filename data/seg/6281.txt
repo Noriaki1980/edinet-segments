@@ -1,4 +1,4 @@
-#|6281|株式会社前田製作所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|6281|株式会社前田製作所|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Construction machine related|21161553000|1522060000|2017-03-31
 B|2017|Industry and steel structural machine related|12200530000|1093324000|2017-03-31
 B|2017|Care nursing products related|1235083000|92673000|2017-03-31

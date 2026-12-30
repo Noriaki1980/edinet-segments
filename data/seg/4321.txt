@@ -1,4 +1,4 @@
-#|4321|ケネディクス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-12-31 · 4 FYs
+#|4321|ケネディクス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2019-12-31 · 4 FYs
 B|2016|Asset management|7793000000|5302000000|2016-12-31
 B|2016|Property management business|2333000000|640000000|2016-12-31
 B|2016|Leasing operations business|3618000000|-42000000|2016-12-31

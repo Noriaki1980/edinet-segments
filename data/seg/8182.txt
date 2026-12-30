@@ -1,4 +1,4 @@
-#|8182|株式会社いなげや|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|8182|株式会社いなげや|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Supermarket operations|207406000000|1091000000|2017-03-31
 B|2017|Drugstore operations|40461000000|1095000000|2017-03-31
 B|2017|Retail support operations|1264000000|230000000|2017-03-31

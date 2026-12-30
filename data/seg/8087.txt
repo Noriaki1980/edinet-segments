@@ -1,4 +1,4 @@
-#|8087|フルサト工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|8087|フルサト工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Equipment and Tools|45804319000|1176460000|2017-03-31
 B|2017|Machine and Facility|19333192000|559780000|2017-03-31
 B|2017|Construction and Piping Products|28972001000|1333093000|2017-03-31

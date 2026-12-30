@@ -1,1 +1,8 @@
-#|5781|東邦金属株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5781|東邦金属株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2023-03-31 · 7 FYs
+B|2017|Total, non-consolidated (single segment)|3338351000|49516000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|3669186000|45742000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|4157388000|144380000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|3750829000|-183831000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|4173153000|127966000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|6400456000|685629000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|4871036000|252948000|2023-03-31

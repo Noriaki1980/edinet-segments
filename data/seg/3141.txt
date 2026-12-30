@@ -1,1 +1,10 @@
-#|3141|ウエルシアホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3141|ウエルシアホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-02-28 · 9 FYs
+B|2019|Total (single segment)|779148000000|29045000000|2019-02-28
+B|2020|Total (single segment)|868280000000|37801000000|2020-02-28
+B|2020|Total (single segment)|868280000000|37801000000|2020-02-29
+B|2021|Total (single segment)|949652000000|42974000000|2021-02-28
+B|2022|Total (single segment)|1025947000000|43018000000|2022-02-28
+B|2023|Total (single segment)|1144278000000|45635000000|2023-02-28
+B|2024|Total (single segment)|1217339000000|43231000000|2024-02-28
+B|2024|Total (single segment)|1217339000000|43231000000|2024-02-29
+B|2025|Total (single segment)|1285005000000|36409000000|2025-02-28

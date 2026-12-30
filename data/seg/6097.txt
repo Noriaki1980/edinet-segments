@@ -1,4 +1,4 @@
-#|6097|日本ビューホテル株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-04-30 · 3 FYs
+#|6097|日本ビューホテル株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2019-04-30 · 3 FYs
 B|2017|hotel|17095000000|1361000000|2017-04-30
 B|2017|managemennt and franchise|1706000000|22000000|2017-04-30
 B|2017|Amusement park|1378000000|-32000000|2017-04-30

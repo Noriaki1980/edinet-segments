@@ -1,4 +1,4 @@
-#|7961|兼松サステック株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+#|7961|兼松サステック株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-03-31 · 6 FYs
 B|2017|geotech|5685000000|347000000|2017-03-31
 B|2017|manufacturing of wood product|4036000000|229000000|2017-03-31
 B|2017|security equipment|2420000000|368000000|2017-03-31

@@ -1,4 +1,4 @@
-#|7338|インヴァスト株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 3 FYs
+#|7338|インヴァスト株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-03-31 · 3 FYs
 B|2021|Domestic Financial Business|51000000|69000000|2021-03-31
 B|2021|Foreign financial business|162000000|110000000|2021-03-31
 B|2021|Adjustments|-34000000|0|2021-03-31

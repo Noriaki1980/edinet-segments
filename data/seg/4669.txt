@@ -1,1 +1,6 @@
-#|4669|株式会社ニッパンレンタル||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4669|株式会社ニッパンレンタル|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2020-12-31 · 5 FYs
+B|2016|Total (single segment)|6668494000|296053000|2016-12-31
+B|2017|Total (single segment)|6994452000|349794000|2017-12-31
+B|2018|Total (single segment)|7558167000|372835000|2018-12-31
+B|2019|Total (single segment)|8071160000|431358000|2019-12-31
+B|2020|Total (single segment)|8157569000|335360000|2020-12-31

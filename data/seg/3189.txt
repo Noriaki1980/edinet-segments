@@ -1,4 +1,4 @@
-#|3189|株式会社ANAPホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-08-31 · 7 FYs
+#|3189|株式会社ANAPホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-08-31 · 7 FYs
 B|2018|Internet Sales|3686608000|452076000|2018-08-31
 B|2018|Retail Store Sales|2675930000|215930000|2018-08-31
 B|2018|Wholesale Sales|216415000|-13528000|2018-08-31

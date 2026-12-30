@@ -1,1 +1,9 @@
-#|7268|株式会社タツミ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7268|株式会社タツミ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Total (single segment)|7541498000|408440000|2017-03-31
+B|2018|Total (single segment)|7744791000|174541000|2018-03-31
+B|2019|Total (single segment)|7725286000|18163000|2019-03-31
+B|2020|Total (single segment)|6347667000|-280458000|2020-03-31
+B|2021|Total (single segment)|5779074000|-229986000|2021-03-31
+B|2022|Total (single segment)|6130526000|-295826000|2022-03-31
+B|2023|Total (single segment)|6411178000|-227938000|2023-03-31
+B|2024|Total (single segment)|7415178000|136767000|2024-03-31

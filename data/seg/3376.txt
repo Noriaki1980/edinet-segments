@@ -1,1 +1,6 @@
-#|3376|株式会社オンリー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3376|株式会社オンリー|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2021-08-31 · 5 FYs
+B|2017|Total (single segment)|6874990000|567807000|2017-08-31
+B|2018|Total (single segment)|7130780000|688712000|2018-08-31
+B|2019|Total (single segment)|7242540000|642560000|2019-08-31
+B|2020|Total (single segment)|5348221000|30200000|2020-08-31
+B|2021|Total (single segment)|4679584000|-275972000|2021-08-31

@@ -1,1 +1,10 @@
-#|7445|株式会社ライトオン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7445|株式会社ライトオン|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-08-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|76798000000|1202000000|2018-08-20
+B|2018|Total, non-consolidated (single segment)|76798000000|1202000000|2018-08-31
+B|2019|Total, non-consolidated (single segment)|73960000000|-2175000000|2019-08-31
+B|2020|Total, non-consolidated (single segment)|52969000000|-3775000000|2020-08-31
+B|2021|Total, non-consolidated (single segment)|49605000000|49000000|2021-08-31
+B|2022|Total, non-consolidated (single segment)|48229000000|239000000|2022-08-31
+B|2023|Total, non-consolidated (single segment)|46926000000|-922000000|2023-08-31
+B|2024|Total, non-consolidated (single segment)|38808000000|-5000000000|2024-08-31
+B|2025|Total, non-consolidated (single segment)|28130000000|-454000000|2025-08-31

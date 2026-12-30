@@ -1,1 +1,5 @@
-#|7045|株式会社ツクイスタッフ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7045|株式会社ツクイスタッフ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2021-03-31 · 4 FYs
+B|2018|Total, non-consolidated (single segment)|7734339000|493462000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|8130692000|446158000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|8257215000|365815000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|7658133000|59548000|2021-03-31

@@ -1,4 +1,4 @@
-#|6303|株式会社ササクラ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+#|6303|株式会社ササクラ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-03-31 · 6 FYs
 B|2017|Machinery industry for marine use|2476000000|195000000|2017-03-31
 B|2017|Machinery industry for land use|2720000000|-27000000|2017-03-31
 B|2017|Water treatment and desalination industry|2682000000|-503000000|2017-03-31

@@ -1,4 +1,4 @@
-#|5008|東亜石油株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 7 FYs
+#|5008|東亜石油株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-03-31 · 7 FYs
 B|2016|Oil business|23026000000|2853000000|2016-12-31
 B|2016|Electricity business|7530000000|584000000|2016-12-31
 B|2017|Oil business|21905000000|2547000000|2017-12-31

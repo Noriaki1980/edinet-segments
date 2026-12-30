@@ -1,1 +1,4 @@
-#|6591|西芝電機株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6591|西芝電機株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Total (single segment)|21338982000|1195984000|2017-03-31
+B|2018|Total (single segment)|19079572000|484397000|2018-03-31
+B|2019|Total (single segment)|19402310000|-566292000|2019-03-31

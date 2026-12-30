@@ -1,4 +1,4 @@
-#|6901|澤藤電機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|6901|澤藤電機株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Automotive Electrical Equipments|13213000000|1830000000|2017-03-31
 B|2017|Generators|8018000000|-531000000|2017-03-31
 B|2017|Refrigerators|5578000000|430000000|2017-03-31

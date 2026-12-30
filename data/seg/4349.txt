@@ -1,1 +1,9 @@
-#|4349|株式会社テスク||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4349|株式会社テスク|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Total (single segment)|1176687000|65255000|2017-03-31
+B|2018|Total (single segment)|1417543000|80764000|2018-03-31
+B|2019|Total (single segment)|1490371000|110653000|2019-03-31
+B|2020|Total (single segment)|1758516000|225396000|2020-03-31
+B|2021|Total (single segment)|1979815000|173566000|2021-03-31
+B|2022|Total (single segment)|2155964000|236154000|2022-03-31
+B|2023|Total (single segment)|2384020000|286035000|2023-03-31
+B|2024|Total (single segment)|2670336000|314638000|2024-03-31

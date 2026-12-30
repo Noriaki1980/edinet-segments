@@ -1,4 +1,4 @@
-#|4834|キャリアバンク株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-05-31 · 9 FYs
+#|4834|キャリアバンク株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-05-31 · 9 FYs
 B|2017|Temporary Staffing|3053955000|270360000|2017-05-31
 B|2017|Temporary Staffing/Kantou|627807000|1863000|2017-05-31
 B|2017|Permanent Recruitment Service|94682000|16804000|2017-05-31

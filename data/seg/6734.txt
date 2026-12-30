@@ -1,1 +1,10 @@
-#|6734|株式会社ニューテック||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6734|株式会社ニューテック|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-02-28 · 9 FYs
+B|2019|Total (single segment)|2827839000|209478000|2019-02-28
+B|2020|Total (single segment)|3128137000|359004000|2020-02-28
+B|2020|Total (single segment)|3128137000|359004000|2020-02-29
+B|2021|Total (single segment)|3134333000|400774000|2021-02-28
+B|2022|Total (single segment)|2956659000|287932000|2022-02-28
+B|2023|Total (single segment)|3657392000|448279000|2023-02-28
+B|2024|Total (single segment)|3711062000|362762000|2024-02-28
+B|2024|Total (single segment)|3711062000|362762000|2024-02-29
+B|2025|Total (single segment)|4695130000|362850000|2025-02-28

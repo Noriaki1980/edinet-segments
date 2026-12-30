@@ -1,1 +1,4 @@
-#|5596|アウトルックコンサルティング株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5596|アウトルックコンサルティング株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-03-31 · 3 FYs
+B|2023|Total, non-consolidated (single segment)|1440025000|470588000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|1667850000|565489000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|1654860000|500845000|2025-03-31

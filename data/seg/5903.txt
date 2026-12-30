@@ -1,1 +1,10 @@
-#|5903|シンポ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5903|シンポ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-06-30 · 9 FYs
+B|2017|Total (single segment)|4908401000|608571000|2017-06-30
+B|2018|Total (single segment)|5632029000|736226000|2018-06-30
+B|2019|Total (single segment)|5914155000|748167000|2019-06-30
+B|2020|Total (single segment)|5830240000|709291000|2020-06-30
+B|2021|Total (single segment)|5497996000|669076000|2021-06-30
+B|2022|Total (single segment)|6207361000|886463000|2022-06-30
+B|2023|Total (single segment)|6390311000|956613000|2023-06-30
+B|2024|Total (single segment)|7211164000|1014837000|2024-06-30
+B|2025|Total (single segment)|7368800000|976345000|2025-06-30

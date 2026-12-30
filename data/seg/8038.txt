@@ -1,4 +1,4 @@
-#|8038|東都水産株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|8038|東都水産株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Marine products wholesale business|108934000000|331000000|2017-03-31
 B|2017|Cold storage warehouse business and the related business|9676000000|798000000|2017-03-31
 B|2017|Rental real estate business|621000000|218000000|2017-03-31

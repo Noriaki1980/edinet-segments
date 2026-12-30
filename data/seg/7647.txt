@@ -1,4 +1,4 @@
-#|7647|株式会社音通|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|7647|株式会社音通|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Grocery and household goods retail|13666232000|147529000|2017-03-31
 B|2017|Karaoke related|2668809000|138577000|2017-03-31
 B|2017|Sports|847525000|167486000|2017-03-31

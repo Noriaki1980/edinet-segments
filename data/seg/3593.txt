@@ -1,1 +1,10 @@
-#|3593|株式会社ホギメディカル||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3593|株式会社ホギメディカル|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Total (single segment)|36859000000|7443000000|2017-03-31
+B|2018|Total (single segment)|36918000000|5273000000|2018-03-31
+B|2019|Total (single segment)|36658000000|4382000000|2019-03-31
+B|2020|Total (single segment)|37232000000|5307000000|2020-03-31
+B|2021|Total (single segment)|36504000000|5632000000|2021-03-31
+B|2022|Total (single segment)|36778000000|6135000000|2022-03-31
+B|2023|Total (single segment)|38981000000|6634000000|2023-03-31
+B|2024|Total (single segment)|39100000000|4169000000|2024-03-31
+B|2025|Total (single segment)|39138000000|3810000000|2025-03-31

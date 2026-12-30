@@ -1,1 +1,10 @@
-#|4556|株式会社カイノス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4556|株式会社カイノス|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|4703301000|474815000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|4386699000|456369000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|4670779000|581236000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|4609421000|608810000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|4257859000|632301000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|4614725000|747713000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|4923246000|821091000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|5056464000|865212000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|5305569000|823598000|2025-03-31

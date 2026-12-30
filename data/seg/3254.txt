@@ -1,4 +1,4 @@
-#|3254|株式会社プレサンスコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-09-30 · 9 FYs
+#|3254|株式会社プレサンスコーポレーション|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-09-30 · 9 FYs
 B|2018|Real estate sales enterprise|129451818000|19875034000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4607674000|1524200000|2018-03-31
 B|2019|Real estate sales enterprise|155044816000|26589791000|2019-03-31

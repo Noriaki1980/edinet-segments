@@ -1,1 +1,7 @@
-#|7086|株式会社きずなホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7086|株式会社きずなホールディングス|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-05-31 · 6 FYs
+B|2019|Total (single segment)|7193505000|813188000|2019-05-31
+B|2020|Total (single segment)|7676394000|488675000|2020-05-31
+B|2021|Total (single segment)|8030769000|733359000|2021-05-31
+B|2022|Total (single segment)|9270630000|1072260000|2022-05-31
+B|2023|Total (single segment)|10535122000|1181611000|2023-05-31
+B|2024|Total (single segment)|12126102000|1269425000|2024-05-31

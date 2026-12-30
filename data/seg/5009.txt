@@ -1,4 +1,4 @@
-#|5009|富士興産株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|5009|富士興産株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Sale Business of Oil Products|44137000000|525000000|2017-03-31
 B|2017|Retail Business of the Home Fuel Oil|1396000000|135000000|2017-03-31
 B|2017|Rental Business of the Construction Machine|1382000000|57000000|2017-03-31

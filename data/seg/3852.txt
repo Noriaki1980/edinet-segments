@@ -1,1 +1,8 @@
-#|3852|サイバーコム株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3852|サイバーコム株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2022-12-31 · 7 FYs
+B|2016|Total, non-consolidated (single segment)|9744879000|535051000|2016-12-31
+B|2017|Total, non-consolidated (single segment)|8131679000|444239000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|12072108000|608827000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|13967684000|746346000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|13672231000|827914000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|15528424000|953782000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|16628138000|1054726000|2022-12-31

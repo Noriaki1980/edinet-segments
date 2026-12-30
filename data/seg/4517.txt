@@ -1,1 +1,6 @@
-#|4517|ビオフェルミン製薬株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4517|ビオフェルミン製薬株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Total, non-consolidated (single segment)|10618939000|2698546000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|10877459000|3192663000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|11542869000|3186607000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|11924796000|3068120000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|10811181000|2058209000|2021-03-31

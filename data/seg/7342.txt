@@ -1,1 +1,6 @@
-#|7342|ウェルスナビ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7342|ウェルスナビ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2023-12-31 · 5 FYs
+B|2019|Total, non-consolidated (single segment)|1552903000|-2061722000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|2516709000|-978794000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|4647506000|-432702000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|6573470000|209814000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|8167922000|523672000|2023-12-31

@@ -1,4 +1,4 @@
-#|8044|大都魚類株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 3 FYs
+#|8044|大都魚類株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2019-03-31 · 3 FYs
 B|2017|Seafood wholesale|105461000000|219000000|2017-03-31
 B|2017|Real estate leasing|348000000|155000000|2017-03-31
 B|2017|Seafood processing|6864000000|50000000|2017-03-31

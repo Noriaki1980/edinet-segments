@@ -1,1 +1,9 @@
-#|3677|株式会社システム情報||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3677|株式会社システム情報|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2023-09-30 · 8 FYs
+B|2016|Total (single segment)|6556887000|588752000|2016-09-30
+B|2017|Total (single segment)|8147204000|772275000|2017-09-30
+B|2018|Total (single segment)|10115042000|989941000|2018-09-30
+B|2019|Total (single segment)|12311641000|1363099000|2019-09-30
+B|2020|Total (single segment)|12771273000|1489101000|2020-09-30
+B|2021|Total (single segment)|13004600000|1618316000|2021-09-30
+B|2022|Total (single segment)|14655072000|1815396000|2022-09-30
+B|2023|Total (single segment)|15327359000|1692248000|2023-09-30

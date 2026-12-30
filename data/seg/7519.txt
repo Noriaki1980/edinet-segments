@@ -1,4 +1,4 @@
-#|7519|五洋インテックス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+#|7519|五洋インテックス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-03-31 · 4 FYs
 B|2017|Interior decoration related|1502031000|-2599000|2017-03-31
 B|2017|IT related|623390000|8284000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38800000|-6461000|2017-03-31

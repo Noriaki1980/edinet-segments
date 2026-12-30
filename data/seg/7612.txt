@@ -1,4 +1,4 @@
-#|7612|株式会社Ｎｕｔｓ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 2 FYs
+#|7612|株式会社Ｎｕｔｓ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2019-03-31 · 2 FYs
 B|2018|Contents|35575000|-168100000|2018-03-31
 B|2018|Amusement|111431000|-3975000|2018-03-31
 B|2019|Contents|22962000|-5310000|2019-03-31

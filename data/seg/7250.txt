@@ -1,4 +1,4 @@
-#|7250|太平洋工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|7250|太平洋工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Pressing and plastic products business|70876000000|2542000000|2017-03-31
 B|2017|Valve products business|32620000000|6120000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|173000000|19000000|2017-03-31

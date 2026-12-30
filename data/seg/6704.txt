@@ -1,4 +1,4 @@
-#|6704|岩崎通信機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|6704|岩崎通信機株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Telecommunication|16612000000|1428000000|2017-03-31
 B|2017|Printing Systems|2906000000|130000000|2017-03-31
 B|2017|Test and Measurement Equipment|2835000000|132000000|2017-03-31

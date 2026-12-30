@@ -1,4 +1,4 @@
-#|4699|ウチダエスコ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-07-20 · 5 FYs
+#|4699|ウチダエスコ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-07-20 · 5 FYs
 B|2017|ICT service|8223833000|735093000|2017-07-20
 B|2017|Office system|3377660000|32632000|2017-07-20
 B|2017|Solution service|1435270000|-72976000|2017-07-20

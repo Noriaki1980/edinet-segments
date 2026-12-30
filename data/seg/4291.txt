@@ -1,1 +1,3 @@
-#|4291|株式会社ＪＩＥＣ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4291|株式会社ＪＩＥＣ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2018-03-31 · 2 FYs
+B|2017|Total, non-consolidated (single segment)|14507396000|1332051000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|14919778000|1345553000|2018-03-31

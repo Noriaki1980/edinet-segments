@@ -1,4 +1,4 @@
-#|7862|トッパン・フォームズ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|7862|トッパン・フォームズ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|DigitalHybrid|181467000000|11893000000|2017-03-31
 B|2017|IT Innovation|26649000000|2660000000|2017-03-31
 B|2017|BusinessProducts|31705000000|414000000|2017-03-31

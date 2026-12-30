@@ -1,1 +1,9 @@
-#|6131|浜井産業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6131|浜井産業株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Total (single segment)|3604725000|-410865000|2017-03-31
+B|2018|Total (single segment)|5185180000|218074000|2018-03-31
+B|2019|Total (single segment)|5667938000|210804000|2019-03-31
+B|2020|Total (single segment)|5595819000|416402000|2020-03-31
+B|2021|Total (single segment)|5771025000|427738000|2021-03-31
+B|2022|Total (single segment)|6475127000|527309000|2022-03-31
+B|2023|Total (single segment)|6916480000|604217000|2023-03-31
+B|2024|Total (single segment)|8755394000|859053000|2024-03-31

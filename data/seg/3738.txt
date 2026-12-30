@@ -1,4 +1,4 @@
-#|3738|株式会社ティーガイア|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|3738|株式会社ティーガイア|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|mobile telecommunication business|465014000000|11080000000|2017-03-31
 B|2017|solutions marketing|22222000000|1850000000|2017-03-31
 B|2017|settlement services other business|64355000000|1340000000|2017-03-31

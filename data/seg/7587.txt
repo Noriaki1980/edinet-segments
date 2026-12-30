@@ -1,1 +1,6 @@
-#|7587|株式会社パルテック（定款上の商号　株式会社ＰＡＬＴＥＫ）||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7587|株式会社パルテック（定款上の商号　株式会社ＰＡＬＴＥＫ）|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2020-12-31 · 5 FYs
+B|2016|Total (single segment)|33544514000|515749000|2016-12-31
+B|2017|Total (single segment)|33075997000|1037380000|2017-12-31
+B|2018|Total (single segment)|30569587000|558583000|2018-12-31
+B|2019|Total (single segment)|30401996000|384208000|2019-12-31
+B|2020|Total (single segment)|29556464000|172709000|2020-12-31

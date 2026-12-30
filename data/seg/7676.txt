@@ -1,1 +1,7 @@
-#|7676|株式会社グッドスピード||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7676|株式会社グッドスピード|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2023-09-30 · 6 FYs
+B|2018|Total (single segment)|22751642000|200510000|2018-09-30
+B|2019|Total (single segment)|32393959000|405234000|2019-09-30
+B|2020|Total (single segment)|33704550000|124189000|2020-09-30
+B|2021|Total (single segment)|44778216000|608359000|2021-09-30
+B|2022|Total (single segment)|56144757000|1001230000|2022-09-30
+B|2023|Total (single segment)|64466026000|-1192803000|2023-09-30

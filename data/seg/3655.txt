@@ -1,4 +1,4 @@
-#|3655|株式会社ブレインパッド|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-06-30 · 9 FYs
+#|3655|株式会社ブレインパッド|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-06-30 · 9 FYs
 B|2016|Analysis business segment|865447000|319212000|2016-06-30
 B|2016|Solution business segment|898712000|179733000|2016-06-30
 B|2016|Marketing platform business segment|1135276000|373718000|2016-06-30

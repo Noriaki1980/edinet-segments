@@ -1,1 +1,5 @@
-#|6112|株式会社　小島鐵工所||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6112|株式会社小島鐵工所|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2019-11-30 · 4 FYs
+B|2016|Total, non-consolidated (single segment)|1540725000|-65795000|2016-11-30
+B|2017|Total, non-consolidated (single segment)|1714252000|-122247000|2017-11-30
+B|2018|Total, non-consolidated (single segment)|2235856000|90135000|2018-11-30
+B|2019|Total, non-consolidated (single segment)|2248006000|23399000|2019-11-30

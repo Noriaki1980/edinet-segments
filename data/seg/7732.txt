@@ -1,4 +1,4 @@
-#|7732|株式会社トプコン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|7732|株式会社トプコン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Smart infrastructure business|25004000000|3939000000|2017-03-31
 B|2017|Positioning company|56819000000|5596000000|2017-03-31
 B|2017|Eye care business|42881000000|2598000000|2017-03-31

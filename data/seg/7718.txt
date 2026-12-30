@@ -1,4 +1,4 @@
-#|7718|スター精密株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-12-31 · 9 FYs
+#|7718|スター精密株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-12-31 · 9 FYs
 B|2017|Special Products|12305845000|1626962000|2017-12-31
 B|2017|Machine Tools|44342214000|7027442000|2017-12-31
 B|2017|Precision Products|4124643000|255034000|2017-12-31

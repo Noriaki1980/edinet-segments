@@ -1,4 +1,4 @@
-#|5476|日本高周波鋼業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|5476|日本高周波鋼業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Special steels|25636000000|-95000000|2017-03-31
 B|2017|Casting|8573000000|662000000|2017-03-31
 B|2017|Dies and tools|2127000000|103000000|2017-03-31

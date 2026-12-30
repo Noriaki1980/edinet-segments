@@ -1,1 +1,5 @@
-#|5759|日本電解株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5759|日本電解株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-03-31 · 4 FYs
+B|2021|Total (single segment)|14584575000|527042000|2021-03-31
+B|2022|Total (single segment)|20558286000|1004634000|2022-03-31
+B|2023|Total (single segment)|17047433000|-1611800000|2023-03-31
+B|2024|Total (single segment)|16650302000|-1034233000|2024-03-31

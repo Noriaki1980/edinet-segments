@@ -1,4 +1,4 @@
-#|7116|ダイワ通信株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 4 FYs
+#|7116|ダイワ通信株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 4 FYs
 B|2022|Security|2698104000|627526000|2022-03-31
 B|2022|mobile business|2078074000|213309000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14574000|16508000|2022-03-31

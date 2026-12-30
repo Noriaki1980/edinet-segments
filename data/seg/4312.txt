@@ -1,4 +1,4 @@
-#|4312|サイバネットシステム株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-12-31 · 7 FYs
+#|4312|サイバネットシステム株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-12-31 · 7 FYs
 B|2016|CAE Solution service business|13165744000|2252985000|2016-12-31
 B|2016|IT Solution service business|2865859000|361146000|2016-12-31
 B|2017|CAE Solution service business|14901213000|2732314000|2017-12-31

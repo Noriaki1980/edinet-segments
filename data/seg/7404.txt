@@ -1,4 +1,4 @@
-#|7404|昭和飛行機工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 3 FYs
+#|7404|昭和飛行機工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2019-03-31 · 3 FYs
 B|2017|Transportation equipment related|8636251000|196478000|2017-03-31
 B|2017|Leasing|6780474000|2046268000|2017-03-31
 B|2017|Hotel, sports, and leisure|4391816000|-267110000|2017-03-31

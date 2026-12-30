@@ -1,1 +1,4 @@
-#|7465|マックスバリュ北海道株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7465|マックスバリュ北海道株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2019-02-28 · 3 FYs
+B|2017|Total, non-consolidated (single segment)|121460000000|1287000000|2017-02-28
+B|2018|Total, non-consolidated (single segment)|124166000000|1223000000|2018-02-28
+B|2019|Total, non-consolidated (single segment)|127499000000|1336000000|2019-02-28

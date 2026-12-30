@@ -1,4 +1,4 @@
-#|4764|Ｎｅｘｕｓ　Ｂａｎｋ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-12-31 · 7 FYs
+#|4764|Ｎｅｘｕｓ　Ｂａｎｋ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-12-31 · 7 FYs
 B|2017|IT service|136722000|9031000|2017-01-31
 B|2017|Building lease|11411000|8699000|2017-01-31
 B|2018|IT service|73418000|-49586000|2018-01-31

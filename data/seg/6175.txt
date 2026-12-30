@@ -1,4 +1,4 @@
-#|6175|株式会社ネットマーケティング|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2018-06-30 · 3 FYs
+#|6175|株式会社ネットマーケティング|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2018-06-30 · 3 FYs
 B|2016|Advertising business|7356831000|438166000|2016-06-30
 B|2016|Media business|1466796000|160608000|2016-06-30
 B|2017|Advertising business|7457529000|522131000|2017-06-30

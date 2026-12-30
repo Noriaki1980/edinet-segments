@@ -1,1 +1,4 @@
-#|6889|オーデリック株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6889|オーデリック株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Total (single segment)|37951557000|4837367000|2017-03-31
+B|2018|Total (single segment)|37358851000|4861886000|2018-03-31
+B|2019|Total (single segment)|36831207000|4861766000|2019-03-31

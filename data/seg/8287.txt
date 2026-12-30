@@ -1,1 +1,7 @@
-#|8287|マックスバリュ西日本株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8287|マックスバリュ西日本株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2021-02-28 · 6 FYs
+B|2017|Total (single segment)|272087000000|6431000000|2017-02-28
+B|2018|Total (single segment)|270169000000|4702000000|2018-02-28
+B|2019|Total (single segment)|268634000000|2690000000|2019-02-28
+B|2020|Total (single segment)|534037000000|2742000000|2020-02-28
+B|2020|Total (single segment)|534037000000|2742000000|2020-02-29
+B|2021|Total (single segment)|554206000000|8575000000|2021-02-28

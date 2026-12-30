@@ -1,1 +1,9 @@
-#|5070|株式会社ドラフト||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5070|株式会社ドラフト|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-12-31 · 8 FYs
+B|2019|Total (single segment)|4696689000|380953000|2019-03-31
+B|2019|Total (single segment)|6041542000|478130000|2019-12-31
+B|2020|Total (single segment)|6041542000|478130000|2020-03-31
+B|2020|Total (single segment)|4313962000|384388000|2020-12-31
+B|2021|Total (single segment)|8032744000|955601000|2021-12-31
+B|2022|Total (single segment)|8287762000|108385000|2022-12-31
+B|2023|Total (single segment)|10702431000|870608000|2023-12-31
+B|2024|Total (single segment)|12276867000|1022803000|2024-12-31

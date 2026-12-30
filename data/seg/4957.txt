@@ -1,1 +1,10 @@
-#|4957|ヤスハラケミカル株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4957|ヤスハラケミカル株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|12247277000|1192220000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|12928690000|993055000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|14080228000|826145000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|12209172000|139940000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|11343249000|353208000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|12570780000|745146000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|11883000000|207000000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|13192000000|681000000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|14661000000|1820000000|2025-03-31

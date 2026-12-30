@@ -1,4 +1,4 @@
-#|6670|株式会社ＭＣＪ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|6670|株式会社ＭＣＪ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Personal computer related business|105290277000|7391588000|2017-03-31
 B|2017|Entertainment business|3437643000|293632000|2017-03-31
 B|2018|Personal computer related business|121081189000|8689983000|2018-03-31

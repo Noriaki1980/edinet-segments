@@ -1,1 +1,4 @@
-#|3545|株式会社デファクトスタンダード||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3545|株式会社デファクトスタンダード|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2019-09-30 · 3 FYs
+B|2017|Total, non-consolidated (single segment)|10514280000|439034000|2017-09-30
+B|2018|Total, non-consolidated (single segment)|11568709000|423990000|2018-09-30
+B|2019|Total, non-consolidated (single segment)|11460388000|33877000|2019-09-30

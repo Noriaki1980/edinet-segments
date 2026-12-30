@@ -1,4 +1,4 @@
-#|4298|株式会社プロトコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|4298|株式会社プロトコーポレーション|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Automobile related information|51025558000|3939136000|2017-03-31
 B|2017|Lifestyle related information|4236350000|478664000|2017-03-31
 B|2017|Real estate|187384000|147238000|2017-03-31

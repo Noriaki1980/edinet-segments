@@ -1,4 +1,4 @@
-#|3919|パイプドＨＤ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-02-28 · 7 FYs
+#|3919|パイプドＨＤ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-02-28 · 7 FYs
 B|2017|databaseplatform|3380121000|913388000|2017-02-28
 B|2017|advertising|224190000|48229000|2017-02-28
 B|2017|solution|1167256000|-66969000|2017-02-28

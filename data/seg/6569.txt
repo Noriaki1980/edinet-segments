@@ -1,4 +1,4 @@
-#|6569|日総工産株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 6 FYs
+#|6569|日総工産株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-03-31 · 6 FYs
 B|2018|General Human Resources Service Business|56934900000|1905878000|2018-03-31
 B|2018|Other|2273563000|-101143000|2018-03-31
 B|2019|General Human Resources Service Business|66676103000|3120755000|2019-03-31

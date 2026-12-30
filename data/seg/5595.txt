@@ -1,1 +1,4 @@
-#|5595|株式会社ＱＰＳ研究所||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5595|株式会社ＱＰＳ研究所|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-05-31 · 3 FYs
+B|2023|Total, non-consolidated (single segment)|372072000|-314719000|2023-05-31
+B|2024|Total, non-consolidated (single segment)|1653963000|341256000|2024-05-31
+B|2025|Total, non-consolidated (single segment)|2681000000|85000000|2025-05-31

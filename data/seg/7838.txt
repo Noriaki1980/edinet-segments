@@ -1,1 +1,7 @@
-#|7838|共立印刷株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7838|共立印刷株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Total (single segment)|48568926000|2357247000|2017-03-31
+B|2018|Total (single segment)|48428265000|2237528000|2018-03-31
+B|2019|Total (single segment)|46121950000|1214900000|2019-03-31
+B|2020|Total (single segment)|44491772000|1031523000|2020-03-31
+B|2021|Total (single segment)|36739929000|730072000|2021-03-31
+B|2022|Total (single segment)|37795726000|1652074000|2022-03-31

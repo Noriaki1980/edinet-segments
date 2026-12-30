@@ -1,4 +1,4 @@
-#|6293|日精樹脂工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|6293|日精樹脂工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Japan|19010000000|1027000000|2017-03-31
 B|2017|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) America region|9703000000|896000000|2017-03-31
 B|2017|Information about impairment loss of non-current assets or goodwill, etc. for each reportable segment (N/A) Asia region|8016000000|561000000|2017-03-31

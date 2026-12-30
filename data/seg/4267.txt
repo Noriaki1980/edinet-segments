@@ -1,1 +1,6 @@
-#|4267|株式会社ライトワークス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4267|株式会社ライトワークス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-01-31 · 5 FYs
+B|2021|Total (single segment)|1757789000|30450000|2021-01-31
+B|2022|Total (single segment)|2219053000|165711000|2022-01-31
+B|2023|Total (single segment)|2640880000|203663000|2023-01-31
+B|2024|Total (single segment)|3199581000|243287000|2024-01-31
+B|2025|Total (single segment)|3534661000|315479000|2025-01-31

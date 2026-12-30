@@ -1,1 +1,5 @@
-#|3975|ＡＯＩ　ＴＹＯ　Ｈｏｌｄｉｎｇｓ　株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3975|AOI TYO Holdings株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2020-12-31 · 4 FYs
+B|2017|Total (single segment)|70473898000|4619689000|2017-12-31
+B|2018|Total (single segment)|64792263000|3433080000|2018-12-31
+B|2019|Total (single segment)|65229849000|2118445000|2019-12-31
+B|2020|Total (single segment)|51087544000|-727206000|2020-12-31

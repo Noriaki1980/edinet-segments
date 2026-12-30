@@ -1,1 +1,9 @@
-#|3666|株式会社テクノスジャパン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3666|株式会社テクノスジャパン|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Total (single segment)|5956209000|728745000|2017-03-31
+B|2018|Total (single segment)|5423720000|742709000|2018-03-31
+B|2019|Total (single segment)|6975144000|782597000|2019-03-31
+B|2020|Total (single segment)|7677818000|282450000|2020-03-31
+B|2021|Total (single segment)|8197365000|924037000|2021-03-31
+B|2022|Total (single segment)|9046822000|1144354000|2022-03-31
+B|2023|Total (single segment)|11025529000|1297748000|2023-03-31
+B|2024|Total (single segment)|12639296000|1488654000|2024-03-31

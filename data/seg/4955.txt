@@ -1,1 +1,9 @@
-#|4955|アグロ　カネショウ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4955|アグロ カネショウ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2023-12-31 · 8 FYs
+B|2016|Total (single segment)|14314869000|2063455000|2016-12-31
+B|2017|Total (single segment)|14587849000|2096591000|2017-12-31
+B|2018|Total (single segment)|15411185000|2157380000|2018-12-31
+B|2019|Total (single segment)|14569300000|1230893000|2019-12-31
+B|2020|Total (single segment)|15203384000|1038495000|2020-12-31
+B|2021|Total (single segment)|15105229000|1233738000|2021-12-31
+B|2022|Total (single segment)|16640716000|1650961000|2022-12-31
+B|2023|Total (single segment)|15655104000|1378580000|2023-12-31

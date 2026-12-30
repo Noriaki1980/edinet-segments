@@ -1,4 +1,4 @@
-#|6312|フロイント産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-02-28 · 9 FYs
+#|6312|フロイント産業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-02-28 · 9 FYs
 B|2019|Machinery Business Segment|12368175000|737344000|2019-02-28
 B|2019|Chemicals and Foods Business Segment|6040062000|1024775000|2019-02-28
 B|2020|Machinery Business Segment|11118858000|311116000|2020-02-28

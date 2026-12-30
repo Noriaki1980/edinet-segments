@@ -1,1 +1,9 @@
-#|4726|ＳＢテクノロジー株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4726|SBテクノロジー株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Total (single segment)|50225467000|2241034000|2017-03-31
+B|2018|Total (single segment)|49140709000|2176345000|2018-03-31
+B|2019|Total (single segment)|50430000000|2513000000|2019-03-31
+B|2020|Total (single segment)|58324000000|3035000000|2020-03-31
+B|2021|Total (single segment)|70451000000|3855000000|2021-03-31
+B|2022|Total (single segment)|66183000000|5152000000|2022-03-31
+B|2023|Total (single segment)|67227000000|5557000000|2023-03-31
+B|2024|Total (single segment)|65704000000|5699000000|2024-03-31

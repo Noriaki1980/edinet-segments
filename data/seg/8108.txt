@@ -1,4 +1,4 @@
-#|8108|ヤマエ久野株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|8108|ヤマエ久野株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Grocery related|278198018000|1932565000|2017-03-31
 B|2017|Powder sugar and feed and livestock related|65305688000|1453460000|2017-03-31
 B|2017|Housing and real estate related|23690768000|1300324000|2017-03-31

@@ -1,1 +1,4 @@
-#|3822|株式会社Ｍｉｎｏｒｉソリューションズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3822|株式会社Minoriソリューションズ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Total, non-consolidated (single segment)|15541269000|1338718000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|16428907000|1515194000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|16957020000|1711711000|2019-03-31

@@ -1,1 +1,6 @@
-#|6916|株式会社アイ・オー・データ機器||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6916|株式会社アイ・オー・データ機器|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2021-06-30 · 5 FYs
+B|2017|Total (single segment)|48461000000|2508000000|2017-06-30
+B|2018|Total (single segment)|55441000000|2971000000|2018-06-30
+B|2019|Total (single segment)|59223000000|2230000000|2019-06-30
+B|2020|Total (single segment)|56204000000|2127000000|2020-06-30
+B|2021|Total (single segment)|56633000000|1338000000|2021-06-30

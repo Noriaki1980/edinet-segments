@@ -1,1 +1,9 @@
-#|7816|株式会社スノーピーク||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7816|株式会社スノーピーク|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2023-12-31 · 8 FYs
+B|2016|Total (single segment)|9222393000|853311000|2016-12-31
+B|2017|Total (single segment)|9910033000|-141507000|2017-12-31
+B|2018|Total (single segment)|12070909000|920360000|2018-12-31
+B|2019|Total (single segment)|14260803000|924098000|2019-12-31
+B|2020|Total (single segment)|16764586000|1493240000|2020-12-31
+B|2021|Total (single segment)|25713536000|3819451000|2021-12-31
+B|2022|Total (single segment)|30773843000|3674934000|2022-12-31
+B|2023|Total (single segment)|25728000000|943000000|2023-12-31

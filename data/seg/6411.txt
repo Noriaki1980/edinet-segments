@@ -1,1 +1,10 @@
-#|6411|中野冷機株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6411|中野冷機株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-12-31 · 9 FYs
+B|2016|Total (single segment)|29585335000|2869917000|2016-12-31
+B|2017|Total (single segment)|27836887000|2717741000|2017-12-31
+B|2018|Total (single segment)|28347283000|2230336000|2018-12-31
+B|2019|Total (single segment)|30485654000|2200615000|2019-12-31
+B|2020|Total (single segment)|28244043000|1192590000|2020-12-31
+B|2021|Total (single segment)|32606981000|1939482000|2021-12-31
+B|2022|Total (single segment)|27534315000|909400000|2022-12-31
+B|2023|Total (single segment)|32990460000|2434762000|2023-12-31
+B|2024|Total (single segment)|33861170000|2717242000|2024-12-31

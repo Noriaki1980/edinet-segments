@@ -1,4 +1,4 @@
-#|6531|リファインバース株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-06-30 · 4 FYs
+#|6531|リファインバース株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-06-30 · 4 FYs
 B|2017|Recycled Plastics Business|815452000|145073000|2017-06-30
 B|2017|Waste Treatment Associated Business|1479245000|278477000|2017-06-30
 B|2018|Recycled Plastics Business|742437000|-50718000|2018-06-30

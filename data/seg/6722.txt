@@ -1,1 +1,5 @@
-#|6722|株式会社エイアンドティー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6722|株式会社エイアンドティー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2019-12-31 · 4 FYs
+B|2016|Total, non-consolidated (single segment)|10234219000|1015493000|2016-12-31
+B|2017|Total, non-consolidated (single segment)|10371974000|773411000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|10430875000|774497000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|11049649000|958778000|2019-12-31

@@ -1,1 +1,6 @@
-#|6639|株式会社コンテック||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6639|株式会社コンテック|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Total (single segment)|23366987000|1042487000|2017-03-31
+B|2018|Total (single segment)|25468891000|1266546000|2018-03-31
+B|2019|Total (single segment)|27887620000|1821475000|2019-03-31
+B|2020|Total (single segment)|25735479000|1564453000|2020-03-31
+B|2021|Total (single segment)|27439884000|1656451000|2021-03-31

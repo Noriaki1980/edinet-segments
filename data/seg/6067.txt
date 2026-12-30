@@ -1,4 +1,4 @@
-#|6067|インパクトホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-12-31 · 7 FYs
+#|6067|インパクトホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-12-31 · 7 FYs
 B|2016|Sales and Promotion|4510906000|662359000|2016-12-31
 B|2016|Research and Consulting|924078000|372248000|2016-12-31
 B|2016|ASP business|54350000|45228000|2016-12-31

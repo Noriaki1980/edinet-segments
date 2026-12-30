@@ -1,4 +1,4 @@
-#|3604|川本産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 7 FYs
+#|3604|川本産業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 7 FYs
 B|2018|Medical|8187592000|-68741000|2018-03-31
 B|2018|Consumer|15069582000|651796000|2018-03-31
 B|2019|Medical supplies manufacturing|8206084000|-96371000|2019-03-31

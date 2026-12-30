@@ -1,1 +1,10 @@
-#|4690|日本パレットプール株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4690|日本パレットプール株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|6335453000|80804000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|6244892000|-7823000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|6650600000|257463000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|7016540000|516700000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|6962449000|586910000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|7094599000|459805000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|7394204000|984113000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|7582613000|778816000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|6935205000|368864000|2025-03-31

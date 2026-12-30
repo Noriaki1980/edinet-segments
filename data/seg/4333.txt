@@ -1,1 +1,10 @@
-#|4333|株式会社東邦システムサイエンス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4333|株式会社東邦システムサイエンス|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|12223188000|1175876000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|11988459000|896041000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|12802805000|1030885000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|11686067000|915044000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|12189086000|1076567000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|14211055000|1327819000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|15446315000|1514968000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|16280472000|1574786000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|17342598000|1658698000|2025-03-31

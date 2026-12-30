@@ -1,4 +1,4 @@
-#|7070|ＳＩホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 3 FYs
+#|7070|ＳＩホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-03-31 · 3 FYs
 B|2020|carecenter|7106604000|417171000|2020-03-31
 B|2020|meal services|945316000|110736000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50670000|-63014000|2020-03-31

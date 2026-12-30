@@ -1,1 +1,10 @@
-#|7605|株式会社　フジ・コーポレーション||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7605|株式会社フジ・コーポレーション|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2024-10-31 · 9 FYs
+B|2016|Total, non-consolidated (single segment)|29036064000|2200664000|2016-10-31
+B|2017|Total, non-consolidated (single segment)|30744480000|2225602000|2017-10-31
+B|2018|Total, non-consolidated (single segment)|32812076000|2801166000|2018-10-31
+B|2019|Total, non-consolidated (single segment)|35164660000|3580166000|2019-10-31
+B|2020|Total, non-consolidated (single segment)|34240507000|3226215000|2020-10-31
+B|2021|Total, non-consolidated (single segment)|38847155000|3799760000|2021-10-31
+B|2022|Total, non-consolidated (single segment)|43080410000|5055197000|2022-10-31
+B|2023|Total, non-consolidated (single segment)|45091591000|5529280000|2023-10-31
+B|2024|Total, non-consolidated (single segment)|46142013000|5479071000|2024-10-31

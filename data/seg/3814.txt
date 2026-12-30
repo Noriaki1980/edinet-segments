@@ -1,1 +1,10 @@
-#|3814|株式会社アルファクス・フード・システム||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3814|株式会社アルファクス・フード・システム|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2024-09-30 · 9 FYs
+B|2016|Total, non-consolidated (single segment)|2255622000|191761000|2016-09-30
+B|2017|Total, non-consolidated (single segment)|2087116000|136122000|2017-09-30
+B|2018|Total, non-consolidated (single segment)|2038911000|148127000|2018-09-30
+B|2019|Total, non-consolidated (single segment)|2252734000|416662000|2019-09-30
+B|2020|Total, non-consolidated (single segment)|1291206000|-508257000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|1573005000|-178389000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|1336715000|-515207000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|1780779000|56736000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|1659676000|72981000|2024-09-30

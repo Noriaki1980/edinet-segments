@@ -1,4 +1,4 @@
-#|7623|株式会社サンオータス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-04-30 · 9 FYs
+#|7623|株式会社サンオータス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-04-30 · 9 FYs
 B|2017|Energy project|9554826000|-13805000|2017-04-30
 B|2017|Automobile|19537107000|-73605000|2017-04-30
 B|2017|Life support project|186147000|-46111000|2017-04-30

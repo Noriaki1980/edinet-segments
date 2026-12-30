@@ -1,4 +1,4 @@
-#|7873|株式会社アーク|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+#|7873|株式会社アーク|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-03-31 · 4 FYs
 B|2017|Europe and North America Region|28264000000|852000000|2017-03-31
 B|2017|Japan and Asia Region|15135000000|1587000000|2017-03-31
 B|2018|Europe and North America Region|28959000000|442000000|2018-03-31

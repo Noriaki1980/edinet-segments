@@ -1,1 +1,9 @@
-#|7559|ジーエフシー株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7559|ジーエフシー株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Total (single segment)|24944999000|897601000|2017-03-31
+B|2018|Total (single segment)|25191688000|827887000|2018-03-31
+B|2019|Total (single segment)|25337317000|651185000|2019-03-31
+B|2020|Total (single segment)|26253855000|367600000|2020-03-31
+B|2021|Total (single segment)|15411803000|-637677000|2021-03-31
+B|2022|Total (single segment)|16704461000|-157880000|2022-03-31
+B|2023|Total (single segment)|21297590000|657007000|2023-03-31
+B|2024|Total (single segment)|21919508000|850009000|2024-03-31

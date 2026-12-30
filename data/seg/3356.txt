@@ -1,1 +1,7 @@
-#|3356|株式会社テリロジー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3356|株式会社テリロジー|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Total (single segment)|2434767000|-105939000|2017-03-31
+B|2018|Total (single segment)|3221969000|166099000|2018-03-31
+B|2019|Total (single segment)|3660143000|244191000|2019-03-31
+B|2020|Total (single segment)|4051350000|263789000|2020-03-31
+B|2021|Total (single segment)|4701898000|540104000|2021-03-31
+B|2022|Total (single segment)|5223953000|441492000|2022-03-31

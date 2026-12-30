@@ -1,1 +1,8 @@
-#|3782|株式会社ディー・ディー・エス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3782|株式会社　ディー・ディー・エス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2022-12-31 · 7 FYs
+B|2016|Total (single segment)|1196823000|59590000|2016-12-31
+B|2017|Total (single segment)|790427000|-233850000|2017-12-31
+B|2018|Total (single segment)|1215140000|61555000|2018-12-31
+B|2019|Total (single segment)|1164019000|-164877000|2019-12-31
+B|2020|Total (single segment)|1156423000|-153789000|2020-12-31
+B|2021|Total (single segment)|1177711000|-273022000|2021-12-31
+B|2022|Total (single segment)|942780000|-204406000|2022-12-31

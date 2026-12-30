@@ -1,1 +1,6 @@
-#|6414|川重冷熱工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6414|川重冷熱工業株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Total, non-consolidated (single segment)|17840821000|767429000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|16938491000|630109000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|17864194000|616444000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|17564326000|341791000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|18159275000|539946000|2021-03-31

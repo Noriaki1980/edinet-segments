@@ -1,4 +1,4 @@
-#|3264|株式会社アスコット|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-09-30 · 9 FYs
+#|3264|株式会社アスコット|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-09-30 · 9 FYs
 B|2016|Real estate debelopment business|4269182000|566803000|2016-09-30
 B|2016|Real estate solution business|1580316000|143043000|2016-09-30
 B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12728000|-3334000|2016-09-30

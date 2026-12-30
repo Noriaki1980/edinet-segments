@@ -1,1 +1,10 @@
-#|8155|三益半導体工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8155|三益半導体工業株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2024-05-31 · 9 FYs
+B|2016|Total, non-consolidated (single segment)|56297000000|3479000000|2016-05-31
+B|2017|Total, non-consolidated (single segment)|60288000000|3691000000|2017-05-31
+B|2018|Total, non-consolidated (single segment)|74183000000|4499000000|2018-05-31
+B|2019|Total, non-consolidated (single segment)|95163000000|5645000000|2019-05-31
+B|2020|Total, non-consolidated (single segment)|92075000000|5930000000|2020-05-31
+B|2021|Total, non-consolidated (single segment)|85051000000|6085000000|2021-05-31
+B|2022|Total, non-consolidated (single segment)|74432000000|7557000000|2022-05-31
+B|2023|Total, non-consolidated (single segment)|90936000000|11177000000|2023-05-31
+B|2024|Total, non-consolidated (single segment)|89109000000|10312000000|2024-05-31

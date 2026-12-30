@@ -1,1 +1,5 @@
-#|7386|ジャパンワランティサポート株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7386|ジャパンワランティサポート株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2024-09-30 · 4 FYs
+B|2021|Total, non-consolidated (single segment)|1251472000|485417000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|1446310000|555978000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|1664148000|618592000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|1984996000|815977000|2024-09-30

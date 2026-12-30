@@ -1,4 +1,4 @@
-#|6028|テクノプロ・ホールディングス株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-06-30 · 7 FYs
+#|6028|テクノプロ・ホールディングス株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2025-06-30 · 7 FYs
 B|2019|RandD outsourcing business|113783000000|10672000000|2019-06-30
 B|2019|construction management outsourcing business|17720000000|1938000000|2019-06-30
 B|2019|other businesses in japan|2705000000|416000000|2019-06-30

@@ -1,4 +1,4 @@
-#|6300|アピックヤマダ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 3 FYs
+#|6300|アピックヤマダ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2019-03-31 · 3 FYs
 B|2017|Assembly equipments|9496439000|1144696000|2017-03-31
 B|2017|Electronic components|1162281000|-185269000|2017-03-31
 B|2017|Other|439711000|42179000|2017-03-31

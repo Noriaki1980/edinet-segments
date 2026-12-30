@@ -1,4 +1,4 @@
-#|8072|日本出版貿易株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|8072|日本出版貿易株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Publication and miscellaneous exporting business|1316775000|19582000|2017-03-31
 B|2017|Foreign Book business|3433404000|61212000|2017-03-31
 B|2017|Media Business|2839426000|33263000|2017-03-31

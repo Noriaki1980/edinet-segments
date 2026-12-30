@@ -1,4 +1,4 @@
-#|7518|ネットワンシステムズ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|7518|ネットワンシステムズ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Enterprise|47788000000|1719000000|2017-03-31
 B|2017|ServiceProvider|37231000000|2259000000|2017-03-31
 B|2017|Area and Public|46715000000|1864000000|2017-03-31

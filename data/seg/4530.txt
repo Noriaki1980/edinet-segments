@@ -1,1 +1,10 @@
-#|4530|久光製薬株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4530|久光製薬株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-02-28 · 9 FYs
+B|2019|Total (single segment)|143408000000|22278000000|2019-02-28
+B|2020|Total (single segment)|140992000000|22727000000|2020-02-28
+B|2020|Total (single segment)|140992000000|22727000000|2020-02-29
+B|2021|Total (single segment)|114510000000|10671000000|2021-02-28
+B|2022|Total (single segment)|120193000000|9337000000|2022-02-28
+B|2023|Total (single segment)|128330000000|11599000000|2023-02-28
+B|2024|Total (single segment)|141706000000|13167000000|2024-02-28
+B|2024|Total (single segment)|141706000000|13167000000|2024-02-29
+B|2025|Total (single segment)|156006000000|18895000000|2025-02-28

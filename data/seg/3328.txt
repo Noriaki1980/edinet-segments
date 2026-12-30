@@ -1,4 +1,4 @@
-#|3328|BEENOS株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-09-30 · 9 FYs
+#|3328|BEENOS株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-09-30 · 9 FYs
 B|2016|Cross border, E-commerce business|3839467000|260390000|2016-09-30
 B|2016|Value cycle, E-commerce business|9627522000|322750000|2016-09-30
 B|2016|Retail license, E-commerce business|4556414000|159763000|2016-09-30

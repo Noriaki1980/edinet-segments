@@ -1,1 +1,4 @@
-#|5690|リバーホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5690|リバーホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2021-06-30 · 3 FYs
+B|2019|Total (single segment)|36681516000|1386143000|2019-06-30
+B|2020|Total (single segment)|28375740000|980227000|2020-06-30
+B|2021|Total (single segment)|36203595000|3881310000|2021-06-30

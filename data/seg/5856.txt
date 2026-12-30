@@ -1,4 +1,4 @@
-#|5856|株式会社エルアイイーエイチ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|5856|株式会社エルアイイーエイチ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Die-casting business|951042000|16637000|2017-03-31
 B|2017|Food distribution business|9498028000|413765000|2017-03-31
 B|2017|Alcoholic beverages producing business|2637258000|164132000|2017-03-31

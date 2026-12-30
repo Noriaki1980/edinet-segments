@@ -1,1 +1,9 @@
-#|4748|株式会社　構造計画研究所||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4748|株式会社構造計画研究所|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2023-06-30 · 8 FYs
+B|2016|Total, non-consolidated (single segment)|10947203000|1007689000|2016-06-30
+B|2017|Total, non-consolidated (single segment)|11852597000|990679000|2017-06-30
+B|2018|Total, non-consolidated (single segment)|11500270000|1100793000|2018-06-30
+B|2019|Total, non-consolidated (single segment)|11966216000|1241267000|2019-06-30
+B|2020|Total, non-consolidated (single segment)|13432312000|1855237000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|13631122000|1718297000|2021-06-30
+B|2022|Total, non-consolidated (single segment)|14748695000|1976971000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|16580736000|2189882000|2023-06-30

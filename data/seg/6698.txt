@@ -1,1 +1,9 @@
-#|6698|ヴィスコ・テクノロジーズ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6698|ヴィスコ・テクノロジーズ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Total (single segment)|2878908000|351605000|2017-03-31
+B|2018|Total (single segment)|3307275000|464835000|2018-03-31
+B|2019|Total (single segment)|3565717000|543417000|2019-03-31
+B|2020|Total (single segment)|3470136000|463662000|2020-03-31
+B|2021|Total (single segment)|3760670000|652217000|2021-03-31
+B|2022|Total (single segment)|3979542000|674297000|2022-03-31
+B|2023|Total (single segment)|3524915000|229845000|2023-03-31
+B|2024|Total (single segment)|3203968000|-91033000|2024-03-31

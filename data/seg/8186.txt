@@ -1,1 +1,7 @@
-#|8186|株式会社大塚家具||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8186|株式会社 大塚家具|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2021-04-30 · 6 FYs
+B|2016|Total, non-consolidated (single segment)|46307846000|-4597561000|2016-12-31
+B|2017|Total, non-consolidated (single segment)|41079837000|-5136598000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|37388271000|-5168695000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|37388271000|-5168695000|2019-04-30
+B|2020|Total, non-consolidated (single segment)|34855577000|-7611277000|2020-04-30
+B|2021|Total, non-consolidated (single segment)|27799036000|-2073252000|2021-04-30

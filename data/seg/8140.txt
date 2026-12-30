@@ -1,4 +1,4 @@
-#|8140|株式会社リョーサン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 7 FYs
+#|8140|株式会社リョーサン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-03-31 · 7 FYs
 B|2017|Semiconductors|125310000000|2488000000|2017-03-31
 B|2017|Electronics Components|69172000000|1945000000|2017-03-31
 B|2017|Electronics Equipment|23520000000|694000000|2017-03-31

@@ -1,4 +1,4 @@
-#|6461|日本ピストンリング株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 7 FYs
+#|6461|日本ピストンリング株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-03-31 · 7 FYs
 B|2017|Automobile related products|45362000000|3921000000|2017-03-31
 B|2017|Vessel and other products|1895000000|-397000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4863000000|142000000|2017-03-31

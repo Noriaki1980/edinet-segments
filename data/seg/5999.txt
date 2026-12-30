@@ -1,4 +1,4 @@
-#|5999|イハラサイエンス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+#|5999|イハラサイエンス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-03-31 · 6 FYs
 B|2017|clean piping system division|7485000000|2421000000|2017-03-31
 B|2017|general piping system division|5778000000|1715000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|269000000|92000000|2017-03-31

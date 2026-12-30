@@ -1,4 +1,4 @@
-#|6192|ハイアス・アンド・カンパニー株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-09-30 · 9 FYs
+#|6192|ハイアス・アンド・カンパニー株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-09-30 · 9 FYs
 B|2017|Consulting Business|3972903000|303433000|2017-04-30
 B|2017|Adjustments|-1135000|-1135000|2017-04-30
 B|2018|Consulting Business|4595745000|414672000|2018-04-30

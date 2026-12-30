@@ -1,4 +1,4 @@
-#|4640|アンドール株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 3 FYs
+#|4640|アンドール株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2019-03-31 · 3 FYs
 B|2017|Products|546881000|56428000|2017-03-31
 B|2017|Engineering|1977297000|107954000|2017-03-31
 B|2017|Real estate|22630000|11048000|2017-03-31

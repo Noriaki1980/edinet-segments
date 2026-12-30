@@ -1,1 +1,4 @@
-#|7321|株式会社関西みらいフィナンシャルグループ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7321|株式会社関西みらいフィナンシャルグループ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2020-03-31 · 3 FYs
+B|2018|Total (single segment)|100811000000||2018-03-31
+B|2019|Total (single segment)|391563000000||2019-03-31
+B|2020|Total (single segment)|361958000000||2020-03-31

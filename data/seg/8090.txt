@@ -1,4 +1,4 @@
-#|8090|昭光通商株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-12-31 · 5 FYs
+#|8090|昭光通商株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-12-31 · 5 FYs
 B|2016|Chemicals division|35798000000|472000000|2016-12-31
 B|2016|Plastics division|32230000000|58000000|2016-12-31
 B|2016|Metal Ceramics division|34997000000|824000000|2016-12-31

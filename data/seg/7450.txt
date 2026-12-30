@@ -1,1 +1,10 @@
-#|7450|株式会社サンデー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7450|株式会社サンデー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-02-28 · 9 FYs
+B|2019|Total, non-consolidated (single segment)|48876354000|174070000|2019-02-28
+B|2020|Total, non-consolidated (single segment)|49301821000|378448000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|49301821000|378448000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|52100413000|1822600000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|49736174000|1105301000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|49094184000|883689000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|47377029000|379493000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|47377029000|379493000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|46587476000|-303436000|2025-02-28

@@ -1,4 +1,4 @@
-#|3515|株式会社フジコー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|3515|株式会社フジコー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Ecology and energy materials|1801811000|116898000|2017-03-31
 B|2017|Industrial materials|3313060000|526156000|2017-03-31
 B|2017|Interior and exterior materials and car interior materials|3308555000|281714000|2017-03-31

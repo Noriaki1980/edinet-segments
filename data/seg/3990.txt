@@ -1,1 +1,10 @@
-#|3990|ＵＵＵＭ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3990|ＵＵＵＭ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-09-30 · 9 FYs
+B|2017|Total (single segment)|6983347000|358416000|2017-05-31
+B|2018|Total (single segment)|11735545000|716679000|2018-05-31
+B|2019|Total (single segment)|19726432000|1247103000|2019-05-31
+B|2020|Total (single segment)|22459941000|993786000|2020-05-31
+B|2021|Total (single segment)|24488391000|815951000|2021-05-31
+B|2022|Total (single segment)|23584921000|971395000|2022-05-31
+B|2023|Total (single segment)|23087389000|-195857000|2023-05-31
+B|2023|Total (single segment)|23087389000|-195857000|2023-09-30
+B|2024|Total (single segment)|27589281000|324951000|2024-09-30

@@ -1,4 +1,4 @@
-#|6985|株式会社ユーシン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2018-12-31 · 3 FYs
+#|6985|株式会社ユーシン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2018-12-31 · 3 FYs
 B|2016|Automotive Division|131422000000|3170000000|2016-12-31
 B|2016|Industrial Equipment Division|20070000000|2423000000|2016-12-31
 B|2016|Home Security Units Division|2400000000|133000000|2016-12-31

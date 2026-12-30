@@ -1,1 +1,9 @@
-#|7533|株式会社グリーンクロス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7533|株式会社グリーンクロス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-04-30 · 8 FYs
+B|2017|Total (single segment)|13398041000|1165817000|2017-04-30
+B|2018|Total (single segment)|14653454000|1173127000|2018-04-30
+B|2019|Total (single segment)|15450909000|1230661000|2019-04-30
+B|2020|Total (single segment)|16993512000|1355189000|2020-04-30
+B|2021|Total (single segment)|18397257000|1386583000|2021-04-30
+B|2022|Total (single segment)|20496737000|1456001000|2022-04-30
+B|2023|Total (single segment)|22514056000|1496295000|2023-04-30
+B|2024|Total (single segment)|24348034000|1648012000|2024-04-30

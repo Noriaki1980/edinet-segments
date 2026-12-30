@@ -1,1 +1,7 @@
-#|4485|株式会社ＪＴＯＷＥＲ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4485|株式会社JTOWER|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-03-31 · 6 FYs
+B|2019|Total (single segment)|1377990000|-169705000|2019-03-31
+B|2020|Total (single segment)|2558500000|69622000|2020-03-31
+B|2021|Total (single segment)|3501932000|418671000|2021-03-31
+B|2022|Total (single segment)|4216037000|560453000|2022-03-31
+B|2023|Total (single segment)|5228928000|117065000|2023-03-31
+B|2024|Total (single segment)|11519173000|868062000|2024-03-31

@@ -1,4 +1,4 @@
-#|4695|株式会社マイスターエンジニアリング|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 3 FYs
+#|4695|株式会社マイスターエンジニアリング|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2019-03-31 · 3 FYs
 B|2017|Mechatronics related|6247926000|427120000|2017-03-31
 B|2017|Facility related|8761157000|385246000|2017-03-31
 B|2017|Content service|3097685000|191373000|2017-03-31

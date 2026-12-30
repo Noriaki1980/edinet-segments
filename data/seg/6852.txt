@@ -1,4 +1,4 @@
-#|6852|株式会社テクノ・セブン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+#|6852|株式会社テクノ・セブン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-03-31 · 4 FYs
 B|2017|System/Software|1949430000|254985000|2017-03-31
 B|2017|Business and office equipment|843048000|53843000|2017-03-31
 B|2017|Leasing|128467000|40852000|2017-03-31

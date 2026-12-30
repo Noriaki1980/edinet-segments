@@ -1,4 +1,4 @@
-#|7274|株式会社ショーワ|IFRS|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 3 FYs
+#|7274|株式会社ショーワ|IFRS|JPY|updated 2026-12-30 · latest FYE 2020-03-31 · 3 FYs
 B|2018|Motorcycle and Hydraulic Components segment|82678000000|12139000000|2018-03-31
 B|2018|Automotive Components segment|92209000000|5969000000|2018-03-31
 B|2018|Steering Systems Components segment|102041000000|15110000000|2018-03-31

@@ -1,1 +1,9 @@
-#|6188|富士ソフトサービスビューロ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6188|富士ソフトサービスビューロ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2022-12-31 · 8 FYs
+B|2017|Total, non-consolidated (single segment)|8546478000|270287000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|10038657000|436433000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|11544935000|641311000|2019-03-31
+B|2019|Total, non-consolidated (single segment)|10552553000|565292000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|10552553000|565292000|2020-03-31
+B|2020|Total, non-consolidated (single segment)|6846803000|477612000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|9345963000|573130000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|11790990000|668601000|2022-12-31

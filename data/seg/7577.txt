@@ -1,1 +1,5 @@
-#|7577|株式会社ＨＡＰｉＮＳ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7577|株式会社HAPiNS|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Total, non-consolidated (single segment)|10215379000|-552882000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|8778000000|151099000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|9706244000|133344000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|8324337000|12480000|2020-03-31

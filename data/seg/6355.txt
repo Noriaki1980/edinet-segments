@@ -1,4 +1,4 @@
-#|6355|住友精密工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+#|6355|住友精密工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-03-31 · 6 FYs
 B|2017|Aerospace and other|31120000000|810000000|2017-03-31
 B|2017|Heat energy and environment|10345000000|-255000000|2017-03-31
 B|2017|Information and Communication Technology|6630000000|175000000|2017-03-31

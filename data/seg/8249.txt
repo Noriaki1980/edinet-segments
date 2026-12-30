@@ -1,4 +1,4 @@
-#|8249|株式会社テクノアソシエ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+#|8249|株式会社テクノアソシエ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-03-31 · 6 FYs
 B|2017|Telecommunication related|6772000000|264000000|2017-03-31
 B|2017|Automobile related|25323000000|2085000000|2017-03-31
 B|2017|Electric and electronics related|16689000000|686000000|2017-03-31

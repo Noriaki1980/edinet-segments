@@ -1,1 +1,4 @@
-#|3385|株式会社薬王堂||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3385|株式会社 薬王堂|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2019-02-28 · 3 FYs
+B|2017|Total (single segment)|74912000000|3184000000|2017-02-28
+B|2018|Total (single segment)|83100000000|3527000000|2018-02-28
+B|2019|Total (single segment)|91810000000|3886000000|2019-02-28

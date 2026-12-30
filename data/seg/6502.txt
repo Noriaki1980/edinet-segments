@@ -1,1 +1,8 @@
-#|6502|株式会社　東芝||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6502|株式会社　東芝|US GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2023-03-31 · 7 FYs
+B|2017|Total (single segment)|4043736000000|82015000000|2017-03-31
+B|2018|Total (single segment)|3947596000000|64070000000|2018-03-31
+B|2019|Total (single segment)|3693539000000|35447000000|2019-03-31
+B|2020|Total (single segment)|3389871000000|130460000000|2020-03-31
+B|2021|Total (single segment)|3054375000000|104402000000|2021-03-31
+B|2022|Total (single segment)|3336967000000|158945000000|2022-03-31
+B|2023|Total (single segment)|3361657000000|110549000000|2023-03-31

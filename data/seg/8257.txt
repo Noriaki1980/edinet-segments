@@ -1,1 +1,5 @@
-#|8257|株式会社　山陽百貨店||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8257|株式会社山陽百貨店|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2020-02-29 · 4 FYs
+B|2017|Total (single segment)|19248202000|30535000|2017-02-28
+B|2018|Total (single segment)|19161395000|41049000|2018-02-28
+B|2019|Total (single segment)|20277943000|294162000|2019-02-28
+B|2020|Total (single segment)|20323104000|313750000|2020-02-29

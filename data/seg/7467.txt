@@ -1,4 +1,4 @@
-#|7467|萩原電気ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|7467|萩原電気ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Electron Device Business Unit|83878000000|3539000000|2017-03-31
 B|2017|IT Solution Business Unit|17877000000|1052000000|2017-03-31
 B|2018|Electron Device Business Unit|91971000000|4061000000|2018-03-31

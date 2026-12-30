@@ -1,1 +1,6 @@
-#|3956|国際チャート株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3956|国際チャート株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Total, non-consolidated (single segment)|4155092000|70280000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|4099902000|61585000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|4328264000|97934000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|4582790000|115418000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|3786566000|147008000|2021-03-31

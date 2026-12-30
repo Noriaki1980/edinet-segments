@@ -1,1 +1,8 @@
-#|4173|株式会社ＷＡＣＵＬ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4173|株式会社ＷＡＣＵＬ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-02-28 · 7 FYs
+B|2020|Total, non-consolidated (single segment)|485984000|-140979000|2020-02-28
+B|2021|Total, non-consolidated (single segment)|712016000|71697000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|1086661000|185874000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|1349675000|184125000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|1817530000|197625000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|1817530000|197625000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|1848692000|107084000|2025-02-28

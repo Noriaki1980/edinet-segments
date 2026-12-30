@@ -1,1 +1,4 @@
-#|8171|マックスバリュ中部株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8171|マックスバリュ中部株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2019-02-28 · 3 FYs
+B|2017|Total (single segment)|172881000000|4084000000|2017-02-28
+B|2018|Total (single segment)|173848000000|3433000000|2018-02-28
+B|2019|Total (single segment)|174067000000|3137000000|2019-02-28

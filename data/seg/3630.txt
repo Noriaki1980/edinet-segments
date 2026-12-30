@@ -1,4 +1,4 @@
-#|3630|株式会社電算システム|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-12-31 · 5 FYs
+#|3630|株式会社電算システム|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-12-31 · 5 FYs
 B|2016|information technology service|15320051000|516322000|2016-12-31
 B|2016|collection agency services|15049535000|643419000|2016-12-31
 B|2017|information technology service|17212638000|758588000|2017-12-31

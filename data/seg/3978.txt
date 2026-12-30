@@ -1,4 +1,4 @@
-#|3978|株式会社マクロミル|IFRS|JPY|updated 2026-12-28 · latest FYE 2024-06-30 · 7 FYs
+#|3978|株式会社マクロミル|IFRS|JPY|updated 2026-12-30 · latest FYE 2024-06-30 · 7 FYs
 B|2018|Japan and Korea Business|30928000000|7030000000|2018-06-30
 B|2018|Overseas Business (ex-Korea)|9095000000|576000000|2018-06-30
 B|2019|Japan and Korea Business|35000000000|7091000000|2019-06-30

@@ -1,1 +1,10 @@
-#|8209|株式会社フレンドリー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8209|株式会社フレンドリー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|7890758000|-153380000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|7250427000|-109451000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|6875848000|-209080000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|6749672000|-541650000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|1894105000|-643484000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|1746344000|-301677000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|2044111000|-157647000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|2067521000|-3048000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|2103166000|-39559000|2025-03-31

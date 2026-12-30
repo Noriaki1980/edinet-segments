@@ -1,4 +1,4 @@
-#|3098|株式会社ココカラファイン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|3098|株式会社ココカラファイン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Drugstore and Pharmacy|374793000000|10235000000|2017-03-31
 B|2017|Nursing Care|2410000000|-79000000|2017-03-31
 B|2018|Drugstore and Pharmacy|388479000000|13736000000|2018-03-31

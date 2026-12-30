@@ -1,4 +1,4 @@
-#|6747|ＫＩホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2018-09-30 · 2 FYs
+#|6747|ＫＩホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2018-09-30 · 2 FYs
 B|2017|Transportation equipment related|20865000000|3609000000|2017-09-30
 B|2017|Electrical equipment related|22346000000|817000000|2017-09-30
 B|2017|Housing and environment related|1608000000|-103000000|2017-09-30

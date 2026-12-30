@@ -1,4 +1,4 @@
-#|7758|株式会社セコニック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|7758|株式会社セコニック|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Electronics Manufacturing Service|1943000000|-94000000|2017-03-31
 B|2017|Optical And Electronic Instrument|3623000000|580000000|2017-03-31
 B|2017|Parts Technology|2000000000|54000000|2017-03-31

@@ -1,1 +1,5 @@
-#|5577|株式会社アイデミー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5577|株式会社アイデミー|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-05-31 · 4 FYs
+B|2022|Total (single segment)|1156059000|-12069000|2022-05-31
+B|2023|Total (single segment)|1666618000|238207000|2023-05-31
+B|2024|Total (single segment)|2119697000|294494000|2024-05-31
+B|2025|Total (single segment)|2056395000|43658000|2025-05-31

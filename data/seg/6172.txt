@@ -1,4 +1,4 @@
-#|6172|株式会社メタップス|IFRS|JPY|updated 2026-12-28 · latest FYE 2022-12-31 · 5 FYs
+#|6172|株式会社メタップス|IFRS|JPY|updated 2026-12-30 · latest FYE 2022-12-31 · 5 FYs
 B|2018|Marketing segment|4250000000|95000000|2018-12-31
 B|2018|Finance segment|5739000000|222000000|2018-12-31
 B|2018|Other segment|250000000|-832000000|2018-12-31

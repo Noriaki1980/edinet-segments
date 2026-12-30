@@ -1,1 +1,10 @@
-#|4551|鳥居薬品株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4551|鳥居薬品株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2024-12-31 · 9 FYs
+B|2016|Total, non-consolidated (single segment)|60206000000|3819000000|2016-12-31
+B|2017|Total, non-consolidated (single segment)|64135000000|6281000000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|62551000000|4951000000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|42998000000|1430000000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|41700000000|4738000000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|46987000000|4656000000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|48896000000|5540000000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|54638000000|5035000000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|60426000000|6798000000|2024-12-31

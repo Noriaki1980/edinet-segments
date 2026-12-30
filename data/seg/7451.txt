@@ -1,4 +1,4 @@
-#|7451|三菱食品株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|7451|三菱食品株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Processed foods business|747030000000|4457000000|2017-03-31
 B|2017|Frozen and chilled foods business|960148000000|10224000000|2017-03-31
 B|2017|Alcoholic beverages business|412625000000|500000000|2017-03-31

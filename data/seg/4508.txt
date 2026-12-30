@@ -1,1 +1,4 @@
-#|4508|田辺三菱製薬株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4508|田辺三菱製薬株式会社|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Total (single segment)|416712000000||2017-03-31
+B|2018|Total (single segment)|433855000000||2018-03-31
+B|2019|Total (single segment)|424767000000|50303000000|2019-03-31

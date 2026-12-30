@@ -1,4 +1,4 @@
-#|5456|朝日工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 3 FYs
+#|5456|朝日工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2019-03-31 · 3 FYs
 B|2017|Metal construction materials|17452000000|1318000000|2017-03-31
 B|2017|Macadam, manufactured sands, and material recycle|2092000000|127000000|2017-03-31
 B|2017|Agricultural materials|12723000000|740000000|2017-03-31

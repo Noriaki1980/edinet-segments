@@ -1,1 +1,5 @@
-#|4489|株式会社ペイロール||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4489|株式会社ペイロール|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2023-03-31 · 4 FYs
+B|2020|Total (single segment)|7252039000|1151706000|2020-03-31
+B|2021|Total (single segment)|7484960000|1224929000|2021-03-31
+B|2022|Total (single segment)|8207982000|1416988000|2022-03-31
+B|2023|Total (single segment)|8917335000|1500606000|2023-03-31

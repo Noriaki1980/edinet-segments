@@ -1,4 +1,4 @@
-#|6299|株式会社神鋼環境ソリューション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|6299|株式会社神鋼環境ソリューション|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Water Treatment Associated Business|32740000000|61000000|2017-03-31
 B|2017|Waste Treatment Associated Business|37175000000|2421000000|2017-03-31
 B|2017|Chemical and Food Machine Associated Business|8781000000|814000000|2017-03-31

@@ -1,1 +1,6 @@
-#|4930|株式会社グラフィコ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4930|株式会社グラフィコ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2023-06-30 · 5 FYs
+B|2019|Total, non-consolidated (single segment)|3377742000|213086000|2019-06-30
+B|2020|Total, non-consolidated (single segment)|3499270000|234938000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|4096628000|317524000|2021-06-30
+B|2022|Total, non-consolidated (single segment)|4111511000|225909000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|5079165000|274797000|2023-06-30

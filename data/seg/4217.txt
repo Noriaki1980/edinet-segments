@@ -1,4 +1,4 @@
-#|4217|日立化成株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 3 FYs
+#|4217|日立化成株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2020-03-31 · 3 FYs
 B|2018|Functional materials|297051000000|46836000000|2018-03-31
 B|2018|Advanced components and systems|372183000000|-612000000|2018-03-31
 B|2019|Functional materials|292845000000|36858000000|2019-03-31

@@ -1,1 +1,10 @@
-#|6416|桂川電機株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6416|桂川電機株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Total (single segment)|10694073000|-993718000|2017-03-31
+B|2018|Total (single segment)|9338483000|-620080000|2018-03-31
+B|2019|Total (single segment)|8186002000|-615041000|2019-03-31
+B|2020|Total (single segment)|7169459000|-863998000|2020-03-31
+B|2021|Total (single segment)|5575936000|-1029548000|2021-03-31
+B|2022|Total (single segment)|5389627000|-562740000|2022-03-31
+B|2023|Total (single segment)|5474413000|-751660000|2023-03-31
+B|2024|Total (single segment)|6258428000|13459000|2024-03-31
+B|2025|Total (single segment)|6168126000|-369300000|2025-03-31

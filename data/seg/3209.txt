@@ -1,1 +1,4 @@
-#|3209|カネヨウ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3209|カネヨウ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Total, non-consolidated (single segment)|8890194000|160934000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|11019289000|217932000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|13575536000|93821000|2019-03-31

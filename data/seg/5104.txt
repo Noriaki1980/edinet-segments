@@ -1,1 +1,7 @@
-#|5104|日東化工株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5104|日東化工株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Total, non-consolidated (single segment)|7949886000|315878000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|7825751000|300525000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|7681113000|241230000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|7609168000|215202000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|5837527000|38067000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|3459267000|60691000|2022-03-31

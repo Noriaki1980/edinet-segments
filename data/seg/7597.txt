@@ -1,1 +1,6 @@
-#|7597|東京貴宝株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7597|東京貴宝株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Total, non-consolidated (single segment)|5163557000|57228000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|5025582000|79623000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|4626800000|21066000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|4344426000|-55520000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|3259774000|-58894000|2021-03-31

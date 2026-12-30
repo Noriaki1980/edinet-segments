@@ -1,1 +1,5 @@
-#|4268|エッジテクノロジー株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4268|エッジテクノロジー株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2024-04-30 · 4 FYs
+B|2021|Total, non-consolidated (single segment)|1466755000|37060000|2021-04-30
+B|2022|Total, non-consolidated (single segment)|2162417000|210365000|2022-04-30
+B|2023|Total, non-consolidated (single segment)|2663347000|244753000|2023-04-30
+B|2024|Total, non-consolidated (single segment)|2862618000|101074000|2024-04-30

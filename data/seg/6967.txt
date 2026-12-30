@@ -1,4 +1,4 @@
-#|6967|新光電気工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|6967|新光電気工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Plastic Package|79929000000|-1500000000|2017-03-31
 B|2017|Metal Package|50422000000|4695000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9539000000|835000000|2017-03-31

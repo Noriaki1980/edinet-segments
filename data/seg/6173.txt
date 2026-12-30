@@ -1,4 +1,4 @@
-#|6173|株式会社アクアライン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-02-28 · 9 FYs
+#|6173|株式会社アクアライン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-02-28 · 9 FYs
 B|2019|Water supply product emergency repair service business|5096701000|185551000|2019-02-28
 B|2019|Mineral water business|648971000|31961000|2019-02-28
 B|2019|Healthcare business|51821000|-36323000|2019-02-28

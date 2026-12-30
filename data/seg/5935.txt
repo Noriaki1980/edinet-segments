@@ -1,1 +1,9 @@
-#|5935|元旦ビューティ工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5935|元旦ビューティ工業株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Total, non-consolidated (single segment)|12321088000|334862000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|11000452000|123461000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|11530985000|340276000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|13661698000|469266000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|12293907000|335209000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|11224094000|304382000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|13662637000|855555000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|14252416000|566730000|2024-03-31

@@ -1,1 +1,9 @@
-#|6295|富士変速機株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6295|富士変速機株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2023-12-31 · 8 FYs
+B|2016|Total, non-consolidated (single segment)|6193316000|256904000|2016-12-31
+B|2017|Total, non-consolidated (single segment)|6621945000|345973000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|6114466000|329969000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|7530756000|527583000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|6238690000|343007000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|7188002000|512628000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|7482096000|502951000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|7144197000|517413000|2023-12-31

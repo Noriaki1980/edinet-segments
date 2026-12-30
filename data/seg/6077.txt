@@ -1,1 +1,6 @@
-#|6077|株式会社Ｎ・フィールド||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6077|株式会社Ｎ・フィールド|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2020-12-31 · 5 FYs
+B|2016|Total, non-consolidated (single segment)|6089989000|486863000|2016-12-31
+B|2017|Total, non-consolidated (single segment)|8024732000|563956000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|9392475000|523550000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|10482261000|478095000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|11735103000|769589000|2020-12-31

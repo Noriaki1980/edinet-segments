@@ -1,1 +1,10 @@
-#|3294|株式会社イーグランド||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3294|株式会社イーグランド|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|18487702000|1233045000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|20544891000|1412187000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|18180503000|904180000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|20464074000|1451320000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|20269065000|1472660000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|23352446000|2568140000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|25785745000|2644399000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|27321952000|2013275000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|30502712000|1487557000|2025-03-31

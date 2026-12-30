@@ -1,4 +1,4 @@
-#|8208|株式会社エンチョー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|8208|株式会社エンチョー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Home center business|32825000000|214000000|2017-03-31
 B|2017|Specialty store business|4679000000|145000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1063000000|186000000|2017-03-31

@@ -1,4 +1,4 @@
-#|7905|大建工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 7 FYs
+#|7905|大建工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-03-31 · 7 FYs
 B|2017|Housing business|87260000000|4500000000|2017-03-31
 B|2017|Eco-business|56408000000|3326000000|2017-03-31
 B|2017|Engineering business|13612000000|427000000|2017-03-31

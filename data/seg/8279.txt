@@ -1,1 +1,10 @@
-#|8279|株式会社ヤオコー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8279|株式会社ヤオコー|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Total (single segment)|327406000000|14520000000|2017-03-31
+B|2018|Total (single segment)|398228000000|16969000000|2018-03-31
+B|2019|Total (single segment)|417709000000|17900000000|2019-03-31
+B|2020|Total (single segment)|442220000000|19882000000|2020-03-31
+B|2021|Total (single segment)|487189000000|22458000000|2021-03-31
+B|2022|Total (single segment)|514029000000|24081000000|2022-03-31
+B|2023|Total (single segment)|541824000000|26235000000|2023-03-31
+B|2024|Total (single segment)|595348000000|29328000000|2024-03-31
+B|2025|Total (single segment)|708290000000|33402000000|2025-03-31

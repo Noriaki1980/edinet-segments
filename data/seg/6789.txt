@@ -1,1 +1,9 @@
-#|6789|ローランド　ディー．ジー．株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6789|ローランド ディー.ジー.株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2023-12-31 · 8 FYs
+B|2016|Total (single segment)|44112327000|4358812000|2016-12-31
+B|2017|Total (single segment)|43573215000|3853284000|2017-12-31
+B|2018|Total (single segment)|42774908000|4250014000|2018-12-31
+B|2019|Total (single segment)|40795450000|2794021000|2019-12-31
+B|2020|Total (single segment)|34780252000|500183000|2020-12-31
+B|2021|Total (single segment)|45095845000|6056336000|2021-12-31
+B|2022|Total (single segment)|50459277000|6083998000|2022-12-31
+B|2023|Total (single segment)|54018422000|5217146000|2023-12-31

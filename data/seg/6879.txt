@@ -1,4 +1,4 @@
-#|6879|株式会社ＩＭＡＧＩＣＡ　ＧＲＯＵＰ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|6879|株式会社ＩＭＡＧＩＣＡ　ＧＲＯＵＰ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Imaging contents|21411118000|908642000|2017-03-31
 B|2017|Imaging production|25611178000|995485000|2017-03-31
 B|2017|Media localization|21465631000|-1161309000|2017-03-31

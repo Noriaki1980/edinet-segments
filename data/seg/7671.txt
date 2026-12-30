@@ -1,1 +1,7 @@
-#|7671|株式会社ＡｍｉｄＡホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7671|株式会社ＡｍｉｄＡホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2023-06-30 · 6 FYs
+B|2018|Total (single segment)|2746209000|317486000|2018-06-30
+B|2019|Total (single segment)|2718421000|232262000|2019-06-30
+B|2020|Total (single segment)|2894436000|283479000|2020-06-30
+B|2021|Total (single segment)|3191112000|446340000|2021-06-30
+B|2022|Total (single segment)|3055422000|438206000|2022-06-30
+B|2023|Total (single segment)|3011482000|443843000|2023-06-30
