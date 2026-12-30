@@ -1,4 +1,4 @@
-#|7971|東リ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7971|東リ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Product business|32167000000|2869000000|2018-03-31
 B|2018|Interior wholesaling and installation business|59123000000|968000000|2018-03-31
 B|2019|Product business|31431000000|1430000000|2019-03-31

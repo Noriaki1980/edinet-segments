@@ -1,4 +1,4 @@
-#|7986|日本アイ・エス・ケイ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|7986|日本アイ・エス・ケイ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Steel products related business|1522101000|210097000|2017-12-31
 B|2017|Dental related business|1441080000|92905000|2017-12-31
 B|2017|Book room and locker related business|1745682000|169595000|2017-12-31

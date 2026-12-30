@@ -1,4 +1,4 @@
-#|7983|株式会社ミロク|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
+#|7983|株式会社ミロク|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-10-31 · 9 FYs
 B|2017|Firearms business|7879852000|711593000|2017-10-31
 B|2017|Machine tool business|2587776000|639501000|2017-10-31
 B|2017|Automotive related business|2078988000|9939000|2017-10-31

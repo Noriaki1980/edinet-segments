@@ -1,1 +1,10 @@
-#|7919|野崎印刷紙業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7919|野崎印刷紙業株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|15285541000|152067000|2018-03-31
+B|2019|Total (single segment)|15179001000|138924000|2019-03-31
+B|2020|Total (single segment)|14804947000|36854000|2020-03-31
+B|2021|Total (single segment)|13105549000|87250000|2021-03-31
+B|2022|Total (single segment)|13083565000|133118000|2022-03-31
+B|2023|Total (single segment)|13437135000|332984000|2023-03-31
+B|2024|Total (single segment)|14157330000|621015000|2024-03-31
+B|2025|Total (single segment)|14570564000|690032000|2025-03-31
+B|2026|Total (single segment)|14016480000|516069000|2026-03-31

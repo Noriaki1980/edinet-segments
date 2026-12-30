@@ -1,1 +1,8 @@
-#|7944|ローランド株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7944|ローランド株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Total (single segment)|63247000000|5269000000|2019-12-31
+B|2020|Total (single segment)|64044000000|7115000000|2020-12-31
+B|2021|Total (single segment)|80032000000|11093000000|2021-12-31
+B|2022|Total (single segment)|95840000000|10751000000|2022-12-31
+B|2023|Total (single segment)|102445000000|11871000000|2023-12-31
+B|2024|Total (single segment)|99433000000|9951000000|2024-12-31
+B|2025|Total (single segment)|100952000000|9412000000|2025-12-31

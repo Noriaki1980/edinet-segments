@@ -1,1 +1,10 @@
-#|7974|任天堂株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7974|任天堂株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|1055682000000|177557000000|2018-03-31
+B|2019|Total (single segment)|1200560000000|249701000000|2019-03-31
+B|2020|Total (single segment)|1308519000000|352370000000|2020-03-31
+B|2021|Total (single segment)|1758910000000|640634000000|2021-03-31
+B|2022|Total (single segment)|1695344000000|592760000000|2022-03-31
+B|2023|Total (single segment)|1601677000000|504375000000|2023-03-31
+B|2024|Total (single segment)|1671865000000|528941000000|2024-03-31
+B|2025|Total (single segment)|1164922000000|282553000000|2025-03-31
+B|2026|Total (single segment)|2313051000000|360117000000|2026-03-31

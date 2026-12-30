@@ -1,1 +1,10 @@
-#|7947|株式会社エフピコ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7947|株式会社エフピコ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|173580000000|12884000000|2018-03-31
+B|2019|Total (single segment)|181171000000|13949000000|2019-03-31
+B|2020|Total (single segment)|186349000000|15507000000|2020-03-31
+B|2021|Total (single segment)|196950000000|18763000000|2021-03-31
+B|2022|Total (single segment)|195700000000|15884000000|2022-03-31
+B|2023|Total (single segment)|211285000000|16703000000|2023-03-31
+B|2024|Total (single segment)|222100000000|16429000000|2024-03-31
+B|2025|Total (single segment)|235628000000|18471000000|2025-03-31
+B|2026|Total (single segment)|240490000000|21614000000|2026-03-31

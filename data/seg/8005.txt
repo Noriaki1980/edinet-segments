@@ -1,4 +1,4 @@
-#|8005|株式会社スクロール|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8005|株式会社スクロール|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Mail-order Business|33462000000|1527000000|2018-03-31
 B|2018|E-commerce Business|13572000000|81000000|2018-03-31
 B|2018|Health and Beauty Business|4961000000|-792000000|2018-03-31

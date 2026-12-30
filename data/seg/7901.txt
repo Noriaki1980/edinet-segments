@@ -1,1 +1,10 @@
-#|7901|株式会社マツモト||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7901|株式会社マツモト|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-04-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|2757186000|-157748000|2018-04-30
+B|2019|Total, non-consolidated (single segment)|2835197000|-71171000|2019-04-30
+B|2020|Total, non-consolidated (single segment)|2818992000|-28488000|2020-04-30
+B|2021|Total, non-consolidated (single segment)|2270312000|-365276000|2021-04-30
+B|2022|Total, non-consolidated (single segment)|2349954000|-207907000|2022-04-30
+B|2023|Total, non-consolidated (single segment)|2242743000|12135000|2023-04-30
+B|2024|Total, non-consolidated (single segment)|2214439000|-146302000|2024-04-30
+B|2025|Total, non-consolidated (single segment)|2169091000|-265193000|2025-04-30
+B|2026|Total, non-consolidated (single segment)|2126156000|-159327000|2026-04-30

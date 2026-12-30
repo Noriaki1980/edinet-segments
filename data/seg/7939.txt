@@ -1,1 +1,10 @@
-#|7939|株式会社研創||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7939|株式会社研創|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|5747832000|377080000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|5897893000|310306000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|6013290000|248926000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|5117472000|199727000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|5401608000|298359000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|6020260000|313930000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|5888372000|259405000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|5868794000|264054000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|6411686000|257656000|2026-03-31

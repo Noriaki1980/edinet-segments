@@ -1,4 +1,4 @@
-#|7987|ナカバヤシ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7987|ナカバヤシ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Printing and assembling books related|29265000000|497000000|2018-03-31
 B|2018|Stationary related|12403000000|809000000|2018-03-31
 B|2018|Environmental and office equipment related|7055000000|554000000|2018-03-31

@@ -1,4 +1,4 @@
-#|7914|共同印刷株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7914|共同印刷株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Information and communication Branch|39596000000|-199000000|2018-03-31
 B|2018|Information and security Branch|30078000000|624000000|2018-03-31
 B|2018|Living and Industrial Materials Branch|23316000000|798000000|2018-03-31
