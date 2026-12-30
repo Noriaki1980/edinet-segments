@@ -1,1 +1,4 @@
-#|340A|株式会社ジグザグ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|340A|株式会社ジグザグ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 3 FYs
+B|2024|Total (single segment)|1106229000|221195000|2024-05-31
+B|2025|Total (single segment)|1412184000|322779000|2025-05-31
+B|2026|Total (single segment)|1500339000|289277000|2026-05-31

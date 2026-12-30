@@ -1,1 +1,10 @@
-#|3477|フォーライフ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3477|フォーライフ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|8659451000|381570000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|7977255000|243903000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|9630485000|331321000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|10765263000|612908000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|12359365000|748856000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|14114418000|388321000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|13987887000|261466000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|14771438000|591307000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|17476174000|880648000|2026-03-31

@@ -1,4 +1,4 @@
-#|3361|株式会社トーエル|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-04-30 · 9 FYs
+#|3361|株式会社トーエル|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-04-30 · 9 FYs
 B|2018|the energy business|17344962000|2447043000|2018-04-30
 B|2018|The water business|5886472000|1050891000|2018-04-30
 B|2019|The energy business|17440749000|2371124000|2019-04-30

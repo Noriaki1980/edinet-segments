@@ -1,4 +1,4 @@
-#|3445|株式会社ＲＳ　Ｔｅｃｈｎｏｌｏｇｉｅｓ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|3445|株式会社ＲＳ　Ｔｅｃｈｎｏｌｏｇｉｅｓ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Wafer business|9513337000|3461358000|2017-12-31
 B|2017|Semiconductor equipments buy and sell|1380298000|129976000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|94660000|67462000|2017-12-31

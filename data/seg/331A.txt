@@ -1,1 +1,4 @@
-#|331A|株式会社メディックス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|331A|株式会社メディックス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 3 FYs
+B|2024|Total (single segment)|4179864000|801626000|2024-03-31
+B|2025|Total (single segment)|4161843000|802568000|2025-03-31
+B|2026|Total (single segment)|4256886000|659413000|2026-03-31

@@ -1,1 +1,10 @@
-#|3386|コスモ・バイオ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3386|コスモ・バイオ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|7068000000|193000000|2017-12-31
+B|2018|Total (single segment)|7261000000|328000000|2018-12-31
+B|2019|Total (single segment)|7590000000|405000000|2019-12-31
+B|2020|Total (single segment)|8092000000|752000000|2020-12-31
+B|2021|Total (single segment)|9231000000|1048000000|2021-12-31
+B|2022|Total (single segment)|9553000000|816000000|2022-12-31
+B|2023|Total (single segment)|9340000000|519000000|2023-12-31
+B|2024|Total (single segment)|10037000000|318000000|2024-12-31
+B|2025|Total (single segment)|10766000000|343000000|2025-12-31

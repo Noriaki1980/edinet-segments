@@ -1,1 +1,4 @@
-#|338A|株式会社ＺｅｎｍｕＴｅｃｈ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|338A|株式会社ＺｅｎｍｕＴｅｃｈ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 3 FYs
+B|2023|Total, non-consolidated (single segment)|440791000|46983000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|648942000|76528000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|851943000|144138000|2025-12-31

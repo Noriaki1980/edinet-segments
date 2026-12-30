@@ -1,1 +1,10 @@
-#|3415|株式会社ＴＯＫＹＯ　ＢＡＳＥ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3415|株式会社ＴＯＫＹＯ　ＢＡＳＥ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-01-31 · 9 FYs
+B|2020|Total (single segment)|15247308000|1295014000|2020-02-28
+B|2020|Total (single segment)|15247308000|1295014000|2020-02-29
+B|2021|Total (single segment)|14673932000|207403000|2021-01-31
+B|2021|Total (single segment)|14673932000|207403000|2021-02-28
+B|2022|Total (single segment)|17618447000|946724000|2022-01-31
+B|2023|Total (single segment)|19181858000|215032000|2023-01-31
+B|2024|Total (single segment)|19986284000|881231000|2024-01-31
+B|2025|Total (single segment)|20207670000|1472944000|2025-01-31
+B|2026|Total (single segment)|23734349000|1956221000|2026-01-31

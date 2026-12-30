@@ -1,4 +1,4 @@
-#|3496|株式会社アズーム|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 7 FYs
+#|3496|株式会社アズーム|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 7 FYs
 B|2020|Idle real estate utilization business|3742382000|253566000|2020-09-30
 B|2020|Visualization business|71689000|-29077000|2020-09-30
 B|2021|Idle real estate utilization business|4842070000|502044000|2021-09-30

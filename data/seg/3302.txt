@@ -1,4 +1,4 @@
-#|3302|帝国繊維株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|3302|帝国繊維株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Disaster Prevention and Preparedness|19870120000|4266393000|2017-12-31
 B|2017|Textile|5225869000|584296000|2017-12-31
 B|2017|Real Estate|492996000|365827000|2017-12-31

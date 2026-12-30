@@ -1,1 +1,10 @@
-#|3639|株式会社ボルテージ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3639|株式会社ボルテージ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total (single segment)|7391523000|-1042397000|2018-06-30
+B|2019|Total (single segment)|7119560000|-198988000|2019-06-30
+B|2020|Total (single segment)|6587274000|-86286000|2020-06-30
+B|2021|Total (single segment)|6902723000|159001000|2021-06-30
+B|2022|Total (single segment)|5392456000|-362809000|2022-06-30
+B|2023|Total (single segment)|4257612000|-84840000|2023-06-30
+B|2024|Total (single segment)|3456700000|-94355000|2024-06-30
+B|2025|Total (single segment)|2818440000|14583000|2025-06-30
+B|2026|Total (single segment)|2366733000|-173703000|2026-06-30

@@ -1,4 +1,4 @@
-#|3154|メディアスホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
+#|3154|メディアスホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Medical equipment sales|164168279000|4936624000|2018-06-30
 B|2018|NursingWelfare|3967595000|436790000|2018-06-30
 B|2019|Medical equipment sales|192898830000|5986928000|2019-06-30

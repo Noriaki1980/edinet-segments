@@ -1,1 +1,4 @@
-#|369A|株式会社エータイ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|369A|株式会社エータイ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-08-31 · 3 FYs
+B|2024|Total, non-consolidated (single segment)|2376316000|506141000|2024-08-31
+B|2025|Total, non-consolidated (single segment)|2929212000|713250000|2025-08-31
+B|2026|Total, non-consolidated (single segment)|3440171000|867258000|2026-08-31

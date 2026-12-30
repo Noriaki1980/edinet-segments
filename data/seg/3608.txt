@@ -1,4 +1,4 @@
-#|3608|株式会社ＴＳＩホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|3608|株式会社ＴＳＩホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Apparel related business|164755000000|-97000000|2020-02-28
 B|2020|Other business|5214000000|31000000|2020-02-28
 B|2020|Adjustments|97000000|136000000|2020-02-28

@@ -1,1 +1,10 @@
-#|3377|株式会社バイク王＆カンパニー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3377|株式会社バイク王＆カンパニー|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Total (single segment)|18252599000|-263134000|2017-11-30
+B|2018|Total (single segment)|19921561000|65930000|2018-11-30
+B|2019|Total (single segment)|20119597000|210731000|2019-11-30
+B|2020|Total (single segment)|22349284000|707606000|2020-11-30
+B|2021|Total (single segment)|26570000000|1558930000|2021-11-30
+B|2022|Total (single segment)|33480946000|1653702000|2022-11-30
+B|2023|Total (single segment)|33068034000|-166081000|2023-11-30
+B|2024|Total (single segment)|33965971000|286470000|2024-11-30
+B|2025|Total (single segment)|38574085000|585745000|2025-11-30

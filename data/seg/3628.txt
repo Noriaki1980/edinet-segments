@@ -1,1 +1,10 @@
-#|3628|株式会社データホライゾン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3628|株式会社データホライゾン|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2019|Total (single segment)|2256994000|36571000|2019-06-30
+B|2020|Total (single segment)|2782477000|262965000|2020-06-30
+B|2021|Total (single segment)|3330035000|348752000|2021-06-30
+B|2022|Total (single segment)|2990284000|-315909000|2022-06-30
+B|2023|Total (single segment)|4410484000|-498498000|2023-06-30
+B|2024|Total (single segment)|5007033000|-789849000|2024-03-31
+B|2024|Total (single segment)|5007033000|-789849000|2024-06-30
+B|2025|Total (single segment)|3853230000|-516261000|2025-03-31
+B|2026|Total (single segment)|5141099000|22943000|2026-03-31

@@ -1,4 +1,4 @@
-#|3173|株式会社Ｃｏｍｉｎｉｘ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3173|株式会社Ｃｏｍｉｎｉｘ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Cutting tool|14993243000|446338000|2018-03-31
 B|2018|Wear-resisting tool|2823569000|292473000|2018-03-31
 B|2018|Overseas|4630778000|62675000|2018-03-31

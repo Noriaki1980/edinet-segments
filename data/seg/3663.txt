@@ -1,4 +1,4 @@
-#|3663|株式会社セルシス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-12-31 · 9 FYs
+#|3663|株式会社セルシス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-12-31 · 9 FYs
 B|2016|Creator support business|2130372000|195914000|2016-12-31
 B|2016|UI/UX business|1705480000|280666000|2016-12-31
 B|2017|Creator support business|2345913000|300075000|2017-12-31

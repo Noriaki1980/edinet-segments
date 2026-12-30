@@ -1,4 +1,4 @@
-#|3537|昭栄薬品株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3537|昭栄薬品株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Chemical products|18148335000|394271000|2018-03-31
 B|2018|Commodity products|806051000|114344000|2018-03-31
 B|2018|Engineering and construction materials|1244496000|-7751000|2018-03-31

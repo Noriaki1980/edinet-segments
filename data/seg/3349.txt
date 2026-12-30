@@ -1,1 +1,10 @@
-#|3349|株式会社コスモス薬品||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3349|株式会社コスモス薬品|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Total (single segment)|557999000000|22749000000|2018-05-31
+B|2019|Total (single segment)|611137000000|24775000000|2019-05-31
+B|2020|Total (single segment)|684403000000|29094000000|2020-05-31
+B|2021|Total (single segment)|726424000000|33147000000|2021-05-31
+B|2022|Total (single segment)|755414000000|29796000000|2022-05-31
+B|2023|Total (single segment)|827697000000|30128000000|2023-05-31
+B|2024|Total (single segment)|964989000000|31501000000|2024-05-31
+B|2025|Total (single segment)|1011390000000|40404000000|2025-05-31
+B|2026|Total (single segment)|1099583000000|42353000000|2026-05-31

@@ -1,1 +1,10 @@
-#|3197|株式会社すかいらーくホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3197|株式会社すかいらーくホールディングス|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|359445000000|28103000000|2017-12-31
+B|2018|Total (single segment)|366360000000|22857000000|2018-12-31
+B|2019|Total (single segment)|375394000000|20562000000|2019-12-31
+B|2020|Total (single segment)|288434000000|-23031000000|2020-12-31
+B|2021|Total (single segment)|264570000000|18213000000|2021-12-31
+B|2022|Total (single segment)|303705000000|-5575000000|2022-12-31
+B|2023|Total (single segment)|354831000000|11688000000|2023-12-31
+B|2024|Total (single segment)|401130000000|24184000000|2024-12-31
+B|2025|Total (single segment)|457794000000|29957000000|2025-12-31

@@ -1,1 +1,10 @@
-#|3482|ロードスターキャピタル株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3482|ロードスターキャピタル株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|8794000000|1364000000|2017-12-31
+B|2018|Total (single segment)|9670000000|2392000000|2018-12-31
+B|2019|Total (single segment)|15116000000|3653000000|2019-12-31
+B|2020|Total (single segment)|16979000000|4484000000|2020-12-31
+B|2021|Total (single segment)|17920000000|5618000000|2021-12-31
+B|2022|Total (single segment)|23637000000|7545000000|2022-12-31
+B|2023|Total (single segment)|28726000000|8249000000|2023-12-31
+B|2024|Total (single segment)|34421000000|11447000000|2024-12-31
+B|2025|Total (single segment)|44633000000|13415000000|2025-12-31

@@ -1,4 +1,4 @@
-#|3191|株式会社ジョイフル本田|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-06-20 · 4 FYs
+#|3191|株式会社ジョイフル本田|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2019-06-20 · 4 FYs
 B|2016|Home center|156999000000|7255000000|2016-06-20
 B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1737000000|448000000|2016-06-20
 B|2017|Home center|153150000000|6906000000|2017-06-20

@@ -1,4 +1,4 @@
-#|3261|株式会社グランディーズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 7 FYs
+#|3261|株式会社グランディーズ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
 B|2019|Real estate sales business|2477296000|420900000|2019-12-31
 B|2019|Real estate rental management business|112423000|32482000|2019-12-31
 B|2020|Real estate sales business|1662651000|197660000|2020-12-31

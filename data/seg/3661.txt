@@ -1,4 +1,4 @@
-#|3661|株式会社エムアップホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3661|株式会社エムアップホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Mobile phone business|2784805000|772918000|2018-03-31
 B|2018|Personal computer business|149408000|-14918000|2018-03-31
 B|2018|E-commerce|227866000|24659000|2018-03-31

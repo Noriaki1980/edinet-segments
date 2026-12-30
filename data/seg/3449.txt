@@ -1,4 +1,4 @@
-#|3449|株式会社テクノフレックス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 8 FYs
+#|3449|株式会社テクノフレックス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 8 FYs
 B|2018|Care service business|1620529000|173333000|2018-12-31
 B|2018|Pipes and fittings business|12171317000|2532311000|2018-12-31
 B|2018|Pipes and fittings related business|3527750000|178602000|2018-12-31

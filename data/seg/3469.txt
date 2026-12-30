@@ -1,4 +1,4 @@
-#|3469|株式会社デュアルタップ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
+#|3469|株式会社デュアルタップ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Real estate sales|8267386000|421584000|2018-06-30
 B|2018|Real estate rental management and intermediary|1358030000|140415000|2018-06-30
 B|2018|Overseas real estate|152793000|-3958000|2018-06-30

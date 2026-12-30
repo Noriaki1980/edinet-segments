@@ -1,1 +1,10 @@
-#|3723|日本ファルコム株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3723|日本ファルコム株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|2357991000|1290632000|2018-09-30
+B|2019|Total, non-consolidated (single segment)|2454128000|1470333000|2019-09-30
+B|2020|Total, non-consolidated (single segment)|2496586000|1349985000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|2477954000|1409686000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|2533808000|1460610000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|2473584000|1328823000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|2524519000|1240137000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|2612982000|1340777000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|4474420000|2867026000|2026-09-30

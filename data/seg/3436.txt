@@ -1,1 +1,10 @@
-#|3436|株式会社ＳＵＭＣＯ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3436|株式会社ＳＵＭＣＯ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|260627000000|42085000000|2017-12-31
+B|2018|Total (single segment)|325059000000|85165000000|2018-12-31
+B|2019|Total (single segment)|299460000000|50636000000|2019-12-31
+B|2020|Total (single segment)|291333000000|37897000000|2020-12-31
+B|2021|Total (single segment)|335674000000|51543000000|2021-12-31
+B|2022|Total (single segment)|441083000000|109683000000|2022-12-31
+B|2023|Total (single segment)|425941000000|73080000000|2023-12-31
+B|2024|Total (single segment)|396619000000|36924000000|2024-12-31
+B|2025|Total (single segment)|409670000000|1342000000|2025-12-31

@@ -1,1 +1,10 @@
-#|3442|株式会社ＭＩＥコーポレーション||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3442|株式会社ＭＩＥコーポレーション|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|5365594000|266561000|2018-03-31
+B|2019|Total (single segment)|5720470000|270753000|2019-03-31
+B|2020|Total (single segment)|5576483000|241590000|2020-03-31
+B|2021|Total (single segment)|4838444000|180695000|2021-03-31
+B|2022|Total (single segment)|5697097000|282428000|2022-03-31
+B|2023|Total (single segment)|6579127000|498140000|2023-03-31
+B|2024|Total (single segment)|6811723000|565366000|2024-03-31
+B|2025|Total (single segment)|7098251000|586842000|2025-03-31
+B|2026|Total (single segment)|7139977000|647376000|2026-03-31

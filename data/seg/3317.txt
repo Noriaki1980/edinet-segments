@@ -1,1 +1,10 @@
-#|3317|株式会社フライングガーデン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3317|株式会社フライングガーデン|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|7555224000|445116000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|7321877000|295310000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|7031646000|105670000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|5993287000|149944000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|6490932000|229783000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|7236082000|449025000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|7785235000|550528000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|8265549000|558738000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|9200071000|599492000|2026-03-31

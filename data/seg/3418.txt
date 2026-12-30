@@ -1,4 +1,4 @@
-#|3418|株式会社バルニバービ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-07-31 · 6 FYs
+#|3418|株式会社バルニバービ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-07-31 · 6 FYs
 B|2021|Restaurant project|7608800000|-1284136000|2021-07-31
 B|2021|Estate build up project|437214000|71315000|2021-07-31
 B|2022|Restaurant project|8569052000|-732838000|2022-07-31

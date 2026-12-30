@@ -1,4 +1,4 @@
-#|3176|三洋貿易株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|3176|三洋貿易株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Rubber and chemicals|28606110000|1726007000|2018-09-30
 B|2018|Machine materials|25932084000|2913504000|2018-09-30
 B|2018|Overseas corporation|19610974000|879754000|2018-09-30

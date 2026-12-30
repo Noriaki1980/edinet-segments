@@ -1,4 +1,4 @@
-#|3465|ケイアイスター不動産株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3465|ケイアイスター不動産株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Houses for Sale|48978370000|5460272000|2018-03-31
 B|2018|Order house business|3823934000|753713000|2018-03-31
 B|2018|Pre-owned Housing business|1522284000|63139000|2018-03-31

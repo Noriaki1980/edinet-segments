@@ -1,4 +1,4 @@
-#|3698|株式会社ＣＲＩ・ミドルウェア|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 8 FYs
+#|3698|株式会社ＣＲＩ・ミドルウェア|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 8 FYs
 B|2019|Game business|1156401000|346272000|2019-09-30
 B|2019|Enterprise|627624000|22315000|2019-09-30
 B|2020|Game business|1708217000|432322000|2020-09-30

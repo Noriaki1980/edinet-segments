@@ -1,4 +1,4 @@
-#|3583|オーベクス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3583|オーベクス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Technological products|3637020000|497604000|2018-03-31
 B|2018|Medical products|1365394000|60886000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3180000|13759000|2018-03-31

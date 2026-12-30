@@ -1,1 +1,10 @@
-#|3444|株式会社菊池製作所||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3444|株式会社菊池製作所|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-04-30 · 9 FYs
+B|2018|Total (single segment)|5704849000|-95029000|2018-04-30
+B|2019|Total (single segment)|6037293000|114419000|2019-04-30
+B|2020|Total (single segment)|5365546000|-232583000|2020-04-30
+B|2021|Total (single segment)|4465649000|-816093000|2021-04-30
+B|2022|Total (single segment)|5045021000|-596665000|2022-04-30
+B|2023|Total (single segment)|5096315000|-631260000|2023-04-30
+B|2024|Total (single segment)|5209839000|-649008000|2024-04-30
+B|2025|Total (single segment)|5456458000|-520753000|2025-04-30
+B|2026|Total (single segment)|6093715000|-248125000|2026-04-30

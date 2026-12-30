@@ -1,1 +1,10 @@
-#|3461|株式会社パルマ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3461|株式会社パルマ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|2616573000|325804000|2018-09-30
+B|2019|Total, non-consolidated (single segment)|4391823000|505181000|2019-09-30
+B|2020|Total, non-consolidated (single segment)|4547082000|322018000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|3637295000|134336000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|2778169000|7085000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|2354185000|168076000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|2810817000|123693000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|2312413000|147583000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|2727946000|193289000|2026-09-30

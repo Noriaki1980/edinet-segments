@@ -1,1 +1,4 @@
-#|334A|株式会社ビジュアル・プロセッシング・ジャパン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|334A|株式会社ビジュアル・プロセッシング・ジャパン|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 3 FYs
+B|2023|Total, non-consolidated (single segment)|1056114000|139307000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|1208065000|183154000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|1374194000|260404000|2025-12-31

@@ -1,1 +1,4 @@
-#|368A|株式会社北里コーポレーション||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|368A|株式会社北里コーポレーション|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 3 FYs
+B|2024|Total (single segment)|10080000000|5912000000|2024-03-31
+B|2025|Total (single segment)|10302000000|5782000000|2025-03-31
+B|2026|Total (single segment)|10947000000|5858000000|2026-03-31

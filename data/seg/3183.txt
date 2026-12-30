@@ -1,1 +1,10 @@
-#|3183|ウイン・パートナーズ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3183|ウイン・パートナーズ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|62832480000|3144298000|2018-03-31
+B|2019|Total (single segment)|69775788000|3261307000|2019-03-31
+B|2020|Total (single segment)|64537869000|2649364000|2020-03-31
+B|2021|Total (single segment)|62123939000|2255287000|2021-03-31
+B|2022|Total (single segment)|66391940000|2762432000|2022-03-31
+B|2023|Total (single segment)|70854470000|2470073000|2023-03-31
+B|2024|Total (single segment)|77064194000|2626963000|2024-03-31
+B|2025|Total (single segment)|81410300000|2808404000|2025-03-31
+B|2026|Total (single segment)|90391603000|3020761000|2026-03-31

@@ -1,1 +1,10 @@
-#|3222|ユナイテッド・スーパーマーケット・ホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3222|ユナイテッド・スーパーマーケット・ホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|676336000000|9357000000|2020-02-28
+B|2020|Total (single segment)|676336000000|9357000000|2020-02-29
+B|2021|Total (single segment)|718904000000|19124000000|2021-02-28
+B|2022|Total (single segment)|701159000000|12155000000|2022-02-28
+B|2023|Total (single segment)|691981000000|6384000000|2023-02-28
+B|2024|Total (single segment)|690498000000|6907000000|2024-02-28
+B|2024|Total (single segment)|690498000000|6907000000|2024-02-29
+B|2025|Total (single segment)|793986000000|5978000000|2025-02-28
+B|2026|Total (single segment)|944425000000|5050000000|2026-02-28

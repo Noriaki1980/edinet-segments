@@ -1,1 +1,10 @@
-#|3387|株式会社クリエイト・レストランツ・ホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3387|株式会社クリエイト・レストランツ・ホールディングス|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|139328000000|3378000000|2020-02-28
+B|2020|Total (single segment)|139328000000|3483000000|2020-02-29
+B|2021|Total (single segment)|74425000000|-14181000000|2021-02-28
+B|2022|Total (single segment)|78324000000|7633000000|2022-02-28
+B|2023|Total (single segment)|118240000000|5083000000|2023-02-28
+B|2024|Total (single segment)|145759000000|7075000000|2024-02-28
+B|2024|Total (single segment)|145759000000|7075000000|2024-02-29
+B|2025|Total (single segment)|156354000000|8504000000|2025-02-28
+B|2026|Total (single segment)|165449000000|7944000000|2026-02-28

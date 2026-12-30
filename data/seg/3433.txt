@@ -1,4 +1,4 @@
-#|3433|トーカロ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3433|トーカロ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Thermal spray processing(Non-consolidated)|26183422000|6009373000|2018-03-31
 B|2018|Domestic subsidiaries|2312115000|502424000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5613786000|1101067000|2018-03-31

@@ -1,1 +1,4 @@
-#|352A|株式会社ＬＯＩＶＥ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|352A|株式会社LOIVE|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 3 FYs
+B|2024|Total, non-consolidated (single segment)|6217816000|727708000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|8492006000|1004920000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|11421005000|722812000|2026-03-31

@@ -1,4 +1,4 @@
-#|3641|株式会社パピレス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 3 FYs
+#|3641|株式会社パピレス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 3 FYs
 B|2024|E-book Business Segment|17178000000|623000000|2024-03-31
 B|2024|Adjustments|-2000000||2024-03-31
 B|2025|E-book Business Segment|15772000000|-141000000|2025-03-31

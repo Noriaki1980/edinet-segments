@@ -1,4 +1,4 @@
-#|3692|株式会社ＦＦＲＩセキュリティ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 5 FYs
+#|3692|株式会社ＦＦＲＩセキュリティ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 5 FYs
 B|2022|Cyber Security|1487790000|195432000|2022-03-31
 B|2022|Software Development and Test|291553000|18468000|2022-03-31
 B|2023|Cyber Security|1531305000|261484000|2023-03-31

@@ -1,1 +1,10 @@
-#|3221|株式会社ヨシックスホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3221|株式会社ヨシックスホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|15683214000|1646061000|2018-03-31
+B|2019|Total (single segment)|17934390000|2083327000|2019-03-31
+B|2020|Total (single segment)|18709080000|2036108000|2020-03-31
+B|2021|Total (single segment)|9697002000|-2195075000|2021-03-31
+B|2022|Total (single segment)|8581494000|-2675102000|2022-03-31
+B|2023|Total (single segment)|17089433000|706136000|2023-03-31
+B|2024|Total (single segment)|21117309000|2322390000|2024-03-31
+B|2025|Total (single segment)|22905077000|2328817000|2025-03-31
+B|2026|Total (single segment)|25914296000|2995369000|2026-03-31

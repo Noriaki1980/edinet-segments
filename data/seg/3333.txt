@@ -1,1 +1,10 @@
-#|3333|株式会社あさひ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3333|株式会社あさひ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-20 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|53620515000|3425177000|2018-02-20
+B|2019|Total, non-consolidated (single segment)|57460540000|3915840000|2019-02-20
+B|2020|Total, non-consolidated (single segment)|59852686000|4006142000|2020-02-20
+B|2021|Total, non-consolidated (single segment)|69456001000|6863883000|2021-02-20
+B|2022|Total, non-consolidated (single segment)|71398999000|5221419000|2022-02-20
+B|2023|Total, non-consolidated (single segment)|74712107000|5127637000|2023-02-20
+B|2024|Total, non-consolidated (single segment)|78076416000|4912078000|2024-02-20
+B|2025|Total, non-consolidated (single segment)|81593454000|5485972000|2025-02-20
+B|2026|Total, non-consolidated (single segment)|81374883000|3937894000|2026-02-20

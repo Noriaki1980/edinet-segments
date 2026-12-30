@@ -1,1 +1,10 @@
-#|3396|株式会社フェリシモ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3396|株式会社フェリシモ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|28607000000|304000000|2020-02-28
+B|2020|Total (single segment)|28607000000|304000000|2020-02-29
+B|2021|Total (single segment)|33260000000|1504000000|2021-02-28
+B|2022|Total (single segment)|33729000000|1310000000|2022-02-28
+B|2023|Total (single segment)|32160000000|440000000|2023-02-28
+B|2024|Total (single segment)|29607000000|-931000000|2024-02-28
+B|2024|Total (single segment)|29607000000|-931000000|2024-02-29
+B|2025|Total (single segment)|29449000000|70000000|2025-02-28
+B|2026|Total (single segment)|29179000000|215000000|2026-02-28

@@ -1,4 +1,4 @@
-#|3224|株式会社ゼネラル・オイスター|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3224|株式会社ゼネラル・オイスター|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Store business|3582979000|310054000|2018-03-31
 B|2018|Wholesale business|252838000|105169000|2018-03-31
 B|2018|Purification and logistics business|7865000|-176013000|2018-03-31

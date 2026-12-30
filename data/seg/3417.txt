@@ -1,1 +1,10 @@
-#|3417|大木ヘルスケアホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3417|大木ヘルスケアホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|239531000000|2344000000|2018-03-31
+B|2019|Total (single segment)|258481000000|2035000000|2019-03-31
+B|2020|Total (single segment)|277260000000|2240000000|2020-03-31
+B|2021|Total (single segment)|286173000000|3010000000|2021-03-31
+B|2022|Total (single segment)|278162000000|631000000|2022-03-31
+B|2023|Total (single segment)|304445000000|2059000000|2023-03-31
+B|2024|Total (single segment)|334661000000|2042000000|2024-03-31
+B|2025|Total (single segment)|349452000000|2768000000|2025-03-31
+B|2026|Total (single segment)|360358000000|719000000|2026-03-31

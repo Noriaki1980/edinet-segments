@@ -1,1 +1,4 @@
-#|353A|エレベーターコミュニケーションズ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|353A|エレベーターコミュニケーションズ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 3 FYs
+B|2024|Total, non-consolidated (single segment)|3291243000|140186000|2024-05-31
+B|2025|Total, non-consolidated (single segment)|4048476000|264702000|2025-05-31
+B|2026|Total, non-consolidated (single segment)|4551442000|281159000|2026-05-31

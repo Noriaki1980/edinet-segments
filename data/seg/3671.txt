@@ -1,1 +1,10 @@
-#|3671|ソフトマックス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3671|ソフトマックス株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|3292930000|161700000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|3321432000|252469000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|4332749000|405864000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|4023201000|445721000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|4489245000|589529000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|5050266000|547571000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|5260731000|581244000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|5428986000|662531000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|6928650000|740630000|2025-12-31

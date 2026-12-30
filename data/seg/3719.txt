@@ -1,1 +1,10 @@
-#|3719|ＡＩストーム株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3719|AIストーム株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|593783000|-70263000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|674117000|10275000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|654119000|14902000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|476939000|-84079000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|495573000|-91541000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|642513000|23910000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|671197000|1774000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|1422760000|131970000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|2653555000|275164000|2025-12-31

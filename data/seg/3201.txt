@@ -1,4 +1,4 @@
-#|3201|日本毛織株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-11-30 · 9 FYs
+#|3201|日本毛織株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-11-30 · 9 FYs
 B|2017|Textile and Clothing Materials|35957000000|2017000000|2017-11-30
 B|2017|Industrial Machinery and Materials|20545000000|1657000000|2017-11-30
 B|2017|Human and Future Development|34470000000|5485000000|2017-11-30

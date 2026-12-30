@@ -1,1 +1,10 @@
-#|3673|株式会社ブロードリーフ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3673|株式会社ブロードリーフ|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|18194991000||2017-12-31
+B|2018|Total (single segment)|21285103000||2018-12-31
+B|2019|Total (single segment)|22585813000|4525097000|2019-12-31
+B|2020|Total (single segment)|21161858000|4135221000|2020-12-31
+B|2021|Total (single segment)|20651549000|3395118000|2021-12-31
+B|2022|Total (single segment)|13832547000|-2896904000|2022-12-31
+B|2023|Total (single segment)|15384879000|-1901902000|2023-12-31
+B|2024|Total (single segment)|18045315000|674088000|2024-12-31
+B|2025|Total (single segment)|20815301000|2062671000|2025-12-31

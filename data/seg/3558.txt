@@ -1,1 +1,10 @@
-#|3558|ジェイドグループ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3558|ジェイドグループ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|8576462000|-83494000|2020-02-28
+B|2020|Total (single segment)|8576462000|-83494000|2020-02-29
+B|2021|Total (single segment)|10275245000|1438397000|2021-02-28
+B|2022|Total (single segment)|9875834000|883688000|2022-02-28
+B|2023|Total (single segment)|10464483000|991248000|2023-02-28
+B|2024|Total (single segment)|13356170000|1685233000|2024-02-28
+B|2024|Total (single segment)|13356170000|1685233000|2024-02-29
+B|2025|Total (single segment)|19231316000|1535039000|2025-02-28
+B|2026|Total (single segment)|19441498000|2403672000|2026-02-28

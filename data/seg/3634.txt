@@ -1,1 +1,10 @@
-#|3634|株式会社ソケッツ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3634|株式会社ソケッツ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|1604065000|68561000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|1443218000|73074000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|1227895000|21212000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|994295000|-15780000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|873194000|-101897000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|994611000|-30122000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|1018798000|-79289000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|1039861000|-76663000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|1060132000|52441000|2026-03-31

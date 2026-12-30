@@ -1,1 +1,10 @@
-#|3622|ネットイヤーグループ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3622|ネットイヤーグループ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|6189938000|-51409000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|5513655000|21581000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|5465836000|-77592000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|5611322000|172450000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|3416141000|205057000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|3919472000|281184000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|3630562000|144902000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|3377900000|82627000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|3672504000|331816000|2026-03-31

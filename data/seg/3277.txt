@@ -1,4 +1,4 @@
-#|3277|株式会社サンセイランディック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-12-31 · 7 FYs
+#|3277|株式会社サンセイランディック|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-12-31 · 7 FYs
 B|2016|Real estate sales business|10959115000|2251270000|2016-12-31
 B|2016|Construction business|1341020000|-56169000|2016-12-31
 B|2017|Real estate sales business|11968830000|2742295000|2017-12-31

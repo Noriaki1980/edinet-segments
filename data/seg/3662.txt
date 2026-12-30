@@ -1,4 +1,4 @@
-#|3662|株式会社エイチームホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-07-31 · 9 FYs
+#|3662|株式会社エイチームホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-07-31 · 9 FYs
 B|2018|Entertainment|16168421000|3587876000|2018-07-31
 B|2018|Lifestyle support|18955868000|3076528000|2018-07-31
 B|2018|ECommerce|2550164000|-211899000|2018-07-31

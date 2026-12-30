@@ -1,4 +1,4 @@
-#|3359|株式会社ｃｏｔｔａ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 2 FYs
+#|3359|株式会社ｃｏｔｔａ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 2 FYs
 B|2025|Beauty products sales business|3401307000|70940000|2025-09-30
 B|2025|Sales business of confectionery materials and miscellaneous goods|8931605000|679577000|2025-09-30
 B|2025|Business providing human resources solutions|1163745000|42988000|2025-09-30

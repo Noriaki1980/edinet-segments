@@ -1,1 +1,10 @@
-#|3223|株式会社エスエルディー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3223|株式会社エスエルディー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|4929358000|8727000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|4929358000|8727000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|2315017000|-744810000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|2432475000|-685859000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|3090422000|-259613000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|3585627000|133568000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|3585627000|133568000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|3661043000|144437000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|3656915000|126070000|2026-02-28

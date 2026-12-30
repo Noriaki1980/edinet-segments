@@ -1,1 +1,10 @@
-#|3550|株式会社スタジオアタオ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3550|株式会社スタジオアタオ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|4142804000|788043000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|4142804000|788043000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|4005491000|94198000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|3616170000|12751000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|3709366000|-256813000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|3241449000|123693000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|3241449000|123693000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|3696135000|182594000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|4126272000|239296000|2026-02-28

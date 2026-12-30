@@ -1,4 +1,4 @@
-#|3180|株式会社ビューティガレージ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-04-30 · 9 FYs
+#|3180|株式会社ビューティガレージ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-04-30 · 9 FYs
 B|2018|Goods sales|8968629000|780177000|2018-04-30
 B|2018|Store design|2471169000|136566000|2018-04-30
 B|2018|Other related solution|240670000|2856000|2018-04-30

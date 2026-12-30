@@ -1,1 +1,10 @@
-#|3686|株式会社ディー・エル・イー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3686|株式会社ディー・エル・イー|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2019|Total (single segment)|3795793000|-100157000|2019-03-31
+B|2019|Total (single segment)|3795793000|-100157000|2019-06-30
+B|2020|Total (single segment)|597548000|-441029000|2020-03-31
+B|2021|Total (single segment)|1117363000|-514992000|2021-03-31
+B|2022|Total (single segment)|1640294000|-288220000|2022-03-31
+B|2023|Total (single segment)|2020801000|-344623000|2023-03-31
+B|2024|Total (single segment)|1705511000|-589396000|2024-03-31
+B|2025|Total (single segment)|1978904000|-489248000|2025-03-31
+B|2026|Total (single segment)|1463177000|-595127000|2026-03-31

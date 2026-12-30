@@ -1,4 +1,4 @@
-#|3289|東急不動産ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3289|東急不動産ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Urban Development|266875000000|50745000000|2018-03-31
 B|2018|Residential|123490000000|7595000000|2018-03-31
 B|2018|Property Management|150416000000|8212000000|2018-03-31

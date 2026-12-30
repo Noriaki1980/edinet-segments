@@ -1,4 +1,4 @@
-#|3156|株式会社レスター|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3156|株式会社レスター|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Semiconductors and Electronic Parts|282352000000|3954000000|2018-03-31
 B|2018|Electronic Equipment|16386000000|401000000|2018-03-31
 B|2018|System Equipment|2710000000|201000000|2018-03-31

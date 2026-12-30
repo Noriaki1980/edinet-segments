@@ -1,1 +1,10 @@
-#|3181|株式会社買取王国||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3181|株式会社買取王国|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|4893236000|108850000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|4893236000|108850000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|4893308000|125896000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|4950509000|195143000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|5865811000|387280000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|6739406000|495517000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|6739406000|495517000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|7822875000|422066000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|9330889000|507081000|2026-02-28

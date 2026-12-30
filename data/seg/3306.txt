@@ -1,4 +1,4 @@
-#|3306|日本製麻株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|3306|日本製麻株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Industrial materials|736126000|20027000|2017-03-31
 B|2017|Automobile Floor Mats|1969459000|236431000|2017-03-31
 B|2017|Volcano Foods|1281057000|206000|2017-03-31

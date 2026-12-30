@@ -1,4 +1,4 @@
-#|3252|地主株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|3252|地主株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2019|investment real estate|38676993000|7258864000|2019-03-31
 B|2019|sublease,lease and commission of real estate fund|555744000|303686000|2019-03-31
 B|2019|real estate agent|195498000|195456000|2019-03-31

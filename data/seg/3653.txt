@@ -1,4 +1,4 @@
-#|3653|株式会社モルフォ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2018-10-31 · 3 FYs
+#|3653|株式会社モルフォ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2018-10-31 · 3 FYs
 B|2016|Camera device Segment|1827619000|1237801000|2016-10-31
 B|2016|Network services Segment|315756000|130780000|2016-10-31
 B|2017|Camera device Segment|1946259000|1306528000|2017-10-31

@@ -1,4 +1,4 @@
-#|3382|株式会社セブン＆アイ・ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|3382|株式会社セブン＆アイ・ホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Domestic CVS operations|969257000000|256601000000|2020-02-28
 B|2020|Overseas CVS operations|2737775000000|102001000000|2020-02-28
 B|2020|superstore operations|1841346000000|21307000000|2020-02-28

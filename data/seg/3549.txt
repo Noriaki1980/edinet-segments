@@ -1,1 +1,10 @@
-#|3549|株式会社クスリのアオキホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3549|株式会社クスリのアオキホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-05-20 · 9 FYs
+B|2018|Total (single segment)|221286000000|11862000000|2018-05-20
+B|2019|Total (single segment)|250885000000|14147000000|2019-05-20
+B|2020|Total (single segment)|300173000000|16359000000|2020-05-20
+B|2021|Total (single segment)|305880000000|16619000000|2021-05-20
+B|2022|Total (single segment)|328335000000|14070000000|2022-05-20
+B|2023|Total (single segment)|378874000000|15296000000|2023-05-20
+B|2024|Total (single segment)|436875000000|18569000000|2024-05-20
+B|2025|Total (single segment)|501470000000|26601000000|2025-05-20
+B|2026|Total (single segment)|566865000000|27096000000|2026-05-20

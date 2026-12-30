@@ -1,4 +1,4 @@
-#|3580|小松マテーレ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3580|小松マテーレ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Fiber|37937000000|2028000000|2018-03-31
 B|2018|Logistics and product sales business|741000000|106000000|2018-03-31
 B|2019|Fiber|38363000000|2071000000|2019-03-31

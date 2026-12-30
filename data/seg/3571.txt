@@ -1,4 +1,4 @@
-#|3571|株式会社ソトー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3571|株式会社ソトー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Dyeing and finishing|7316266000|-84498000|2018-03-31
 B|2018|Textile|2853242000|-205658000|2018-03-31
 B|2018|Real estate|535084000|417162000|2018-03-31

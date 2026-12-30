@@ -1,1 +1,10 @@
-#|3193|株式会社エターナルホスピタリティグループ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3193|株式会社エターナルホスピタリティグループ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 9 FYs
+B|2018|Total (single segment)|33978027000|1681983000|2018-07-31
+B|2019|Total (single segment)|35847691000|1190503000|2019-07-31
+B|2020|Total (single segment)|27539624000|983283000|2020-07-31
+B|2021|Total (single segment)|15590862000|-4662673000|2021-07-31
+B|2022|Total (single segment)|20288290000|-2433354000|2022-07-31
+B|2023|Total (single segment)|33449087000|1417484000|2023-07-31
+B|2024|Total (single segment)|41914070000|3248880000|2024-07-31
+B|2025|Total (single segment)|46356977000|3121482000|2025-07-31
+B|2026|Total (single segment)|51254445000|2797226000|2026-07-31

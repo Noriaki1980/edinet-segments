@@ -1,1 +1,10 @@
-#|3553|共和レザー株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3553|共和レザー株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|49003000000|3247000000|2018-03-31
+B|2019|Total (single segment)|45682000000|1949000000|2019-03-31
+B|2020|Total (single segment)|42926000000|2052000000|2020-03-31
+B|2021|Total (single segment)|41182000000|1571000000|2021-03-31
+B|2022|Total (single segment)|47074000000|1819000000|2022-03-31
+B|2023|Total (single segment)|45792000000|237000000|2023-03-31
+B|2024|Total (single segment)|52037000000|2567000000|2024-03-31
+B|2025|Total (single segment)|56397000000|2140000000|2025-03-31
+B|2026|Total (single segment)|55816000000|920000000|2026-03-31

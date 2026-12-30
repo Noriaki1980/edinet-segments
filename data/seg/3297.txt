@@ -1,1 +1,10 @@
-#|3297|株式会社東武住販||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3297|株式会社東武住販|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|6640182000|583298000|2018-05-31
+B|2019|Total, non-consolidated (single segment)|7128251000|588382000|2019-05-31
+B|2020|Total, non-consolidated (single segment)|6850200000|412654000|2020-05-31
+B|2021|Total, non-consolidated (single segment)|7754089000|575498000|2021-05-31
+B|2022|Total, non-consolidated (single segment)|7483283000|566274000|2022-05-31
+B|2023|Total, non-consolidated (single segment)|7673114000|549500000|2023-05-31
+B|2024|Total, non-consolidated (single segment)|7263972000|311889000|2024-05-31
+B|2025|Total, non-consolidated (single segment)|8185690000|511315000|2025-05-31
+B|2026|Total, non-consolidated (single segment)|7745109000|587923000|2026-05-31

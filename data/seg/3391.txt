@@ -1,1 +1,10 @@
-#|3391|株式会社ツルハホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3391|株式会社ツルハホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2019|Total (single segment)|782447000000|41826000000|2019-05-15
+B|2020|Total (single segment)|841036000000|45013000000|2020-05-15
+B|2021|Total (single segment)|919303000000|48377000000|2021-05-15
+B|2022|Total (single segment)|915700000000|40568000000|2022-05-15
+B|2023|Total (single segment)|970079000000|45572000000|2023-05-15
+B|2024|Total (single segment)|1027462000000|47151000000|2024-02-28
+B|2024|Total (single segment)|1027462000000|49205000000|2024-05-15
+B|2025|Total (single segment)|845603000000|37894000000|2025-02-28
+B|2026|Total (single segment)|1450585000000|63037000000|2026-02-28

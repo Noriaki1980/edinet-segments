@@ -1,4 +1,4 @@
-#|3397|株式会社　トリドールホールディングス|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3397|株式会社　トリドールホールディングス|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Marugame seimen segment|90379000000|13992000000|2018-03-31
 B|2018|TORIDOLL segment|2040000000|76000000|2018-03-31
 B|2018|TONICHI segment|3220000000|-209000000|2018-03-31

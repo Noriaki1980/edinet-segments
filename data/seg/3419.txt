@@ -1,1 +1,10 @@
-#|3419|アートグリーン株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3419|アートグリーン株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-10-31 · 9 FYs
+B|2017|Total (single segment)|1734627000|62580000|2017-10-31
+B|2018|Total (single segment)|1835565000|25246000|2018-10-31
+B|2019|Total (single segment)|2023374000|43224000|2019-10-31
+B|2020|Total (single segment)|1853127000|19927000|2020-10-31
+B|2021|Total (single segment)|2073210000|21837000|2021-10-31
+B|2022|Total (single segment)|2295786000|58500000|2022-10-31
+B|2023|Total (single segment)|2484559000|15954000|2023-10-31
+B|2024|Total (single segment)|2516799000|38891000|2024-10-31
+B|2025|Total (single segment)|2513960000|14968000|2025-10-31

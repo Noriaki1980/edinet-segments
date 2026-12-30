@@ -1,4 +1,4 @@
-#|3524|日東製網株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-04-30 · 9 FYs
+#|3524|日東製網株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-04-30 · 9 FYs
 B|2018|Fishery related|15596328000|825903000|2018-04-30
 B|2018|On-land related|3408254000|173110000|2018-04-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6463000|-1405000|2018-04-30

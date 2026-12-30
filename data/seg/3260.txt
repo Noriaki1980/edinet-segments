@@ -1,4 +1,4 @@
-#|3260|株式会社エスポア|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|3260|株式会社エスポア|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Development Sales|45171000|-7426000|2020-02-28
 B|2020|Rental and ,manegement|1347505000|314998000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4375000|-879000|2020-02-28

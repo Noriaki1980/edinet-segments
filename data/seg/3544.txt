@@ -1,4 +1,4 @@
-#|3544|サツドラホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-15 · 8 FYs
+#|3544|サツドラホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-15 · 8 FYs
 B|2019|Retail business|84175000000|384000000|2019-05-15
 B|2019|IT solution business|321000000|-23000000|2019-05-15
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|152000000|11000000|2019-05-15

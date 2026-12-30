@@ -1,1 +1,10 @@
-#|3190|株式会社ホットマン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3190|株式会社ホットマン|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|21087833000|607089000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|21041640000|659208000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|21216917000|576067000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|21348977000|592440000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|20891452000|428333000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|21801939000|378814000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|20997839000|287565000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|21908697000|661608000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|22501115000|648549000|2026-03-31

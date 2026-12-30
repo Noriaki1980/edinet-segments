@@ -1,4 +1,4 @@
-#|3480|株式会社ジェイ・エス・ビー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-10-31 · 8 FYs
+#|3480|株式会社ジェイ・エス・ビー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-10-31 · 8 FYs
 B|2016|Real estate rental management business|32026536000|3804719000|2016-10-31
 B|2016|Senior housing business|1670884000|-236488000|2016-10-31
 B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|366276000|-86675000|2016-10-31

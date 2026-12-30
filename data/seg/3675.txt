@@ -1,4 +1,4 @@
-#|3675|株式会社クロス・マーケティンググループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
+#|3675|株式会社クロス・マーケティンググループ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
 B|2019|Research business|14553733000|2248862000|2019-12-31
 B|2019|IT solution business|3284211000|273873000|2019-12-31
 B|2019|Other|741711000|105828000|2019-12-31

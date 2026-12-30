@@ -1,1 +1,10 @@
-#|3388|明治電機工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3388|明治電機工業株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|67849915000|2815640000|2018-03-31
+B|2019|Total (single segment)|82978430000|4411054000|2019-03-31
+B|2020|Total (single segment)|80408263000|3915653000|2020-03-31
+B|2021|Total (single segment)|63910429000|1893474000|2021-03-31
+B|2022|Total (single segment)|67749042000|2008734000|2022-03-31
+B|2023|Total (single segment)|70947149000|2724444000|2023-03-31
+B|2024|Total (single segment)|74580678000|2914258000|2024-03-31
+B|2025|Total (single segment)|78672806000|3294963000|2025-03-31
+B|2026|Total (single segment)|76360006000|3670109000|2026-03-31

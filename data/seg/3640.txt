@@ -1,4 +1,4 @@
-#|3640|株式会社電算|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 8 FYs
+#|3640|株式会社電算|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
 B|2019|public field|9879118000|-368330000|2019-03-31
 B|2019|industrial field|4209187000|3227000|2019-03-31
 B|2020|public field|10280264000|299912000|2020-03-31

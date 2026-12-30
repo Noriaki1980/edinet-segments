@@ -1,1 +1,3 @@
-#|365A|伊澤タオル株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|365A|伊澤タオル株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 2 FYs
+B|2025|Total, non-consolidated (single segment)|9825360000|638137000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|10283187000|581366000|2026-02-28

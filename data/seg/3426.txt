@@ -1,1 +1,10 @@
-#|3426|アトムリビンテック株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3426|アトムリビンテック株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|10483546000|630094000|2018-06-30
+B|2019|Total, non-consolidated (single segment)|10589833000|664663000|2019-06-30
+B|2020|Total, non-consolidated (single segment)|10394001000|680890000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|9627427000|630742000|2021-06-30
+B|2022|Total, non-consolidated (single segment)|9990863000|577302000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|10415647000|374278000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|10162479000|333501000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|10297016000|515476000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|10506652000|491832000|2026-06-30

@@ -1,4 +1,4 @@
-#|3402|東レ株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3402|東レ株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Fibers and Textiles|913610000000|72418000000|2018-03-31
 B|2018|Performance Chemicals|803310000000|71363000000|2018-03-31
 B|2018|Carbon Fiber Composite Materials|177949000000|20764000000|2018-03-31

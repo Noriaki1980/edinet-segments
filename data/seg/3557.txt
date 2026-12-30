@@ -1,1 +1,10 @@
-#|3557|ユナイテッド＆コレクティブ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3557|ユナイテッド＆コレクティブ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|8004683000|148946000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|8004683000|148946000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|3351977000|-1428094000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|2723817000|-1854108000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|5349931000|-1092214000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|6168634000|52917000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|6168634000|52917000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|6492053000|115594000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|6460676000|-15853000|2026-02-28

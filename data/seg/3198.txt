@@ -1,1 +1,10 @@
-#|3198|ＳＦＰホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3198|ＳＦＰホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|40216764000|2549441000|2020-02-28
+B|2020|Total (single segment)|40216764000|2549441000|2020-02-29
+B|2021|Total (single segment)|17428854000|-5339087000|2021-02-28
+B|2022|Total (single segment)|10404800000|-7919584000|2022-02-28
+B|2023|Total (single segment)|22913271000|-754748000|2023-02-28
+B|2024|Total (single segment)|29079640000|2026984000|2024-02-28
+B|2024|Total (single segment)|29079640000|2026984000|2024-02-29
+B|2025|Total (single segment)|30389199000|2186874000|2025-02-28
+B|2026|Total (single segment)|31119339000|1706941000|2026-02-28

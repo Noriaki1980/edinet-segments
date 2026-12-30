@@ -1,4 +1,4 @@
-#|3435|サンコーテクノ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3435|サンコーテクノ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Fastening|12865298000|1674704000|2018-03-31
 B|2018|Functional materials|3460934000|412363000|2018-03-31
 B|2019|Functional materials|3028803000|265998000|2019-03-31

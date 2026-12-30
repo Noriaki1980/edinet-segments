@@ -1,1 +1,10 @@
-#|3186|株式会社ネクステージ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3186|株式会社ネクステージ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Total (single segment)|118971998000|3474687000|2017-11-30
+B|2018|Total (single segment)|163174000000|4384000000|2018-11-30
+B|2019|Total (single segment)|219263000000|6085000000|2019-11-30
+B|2020|Total (single segment)|241146000000|6825000000|2020-11-30
+B|2021|Total (single segment)|291263000000|13637000000|2021-11-30
+B|2022|Total (single segment)|418117000000|19448000000|2022-11-30
+B|2023|Total (single segment)|463464000000|16084000000|2023-11-30
+B|2024|Total (single segment)|552778000000|12943000000|2024-11-30
+B|2025|Total (single segment)|652072000000|19597000000|2025-11-30

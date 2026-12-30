@@ -1,4 +1,4 @@
-#|3195|株式会社ジェネレーションパス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
+#|3195|株式会社ジェネレーションパス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-10-31 · 9 FYs
 B|2017|EC Marketing business|6424170000|98956000|2017-10-31
 B|2017|Product planning-related business|1154003000|125346000|2017-10-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54738000|15743000|2017-10-31

@@ -1,4 +1,4 @@
-#|3475|株式会社グッドコムアセット|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
+#|3475|株式会社グッドコムアセット|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-10-31 · 9 FYs
 B|2017|Domestic sales for individuals|5316173000|551748000|2017-10-31
 B|2017|Domestic sales for companies|3955565000|183091000|2017-10-31
 B|2017|Overseas customer sales|562663000|246094000|2017-10-31

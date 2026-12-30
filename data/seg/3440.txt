@@ -1,4 +1,4 @@
-#|3440|日創グループ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 9 FYs
+#|3440|日創グループ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-08-31 · 9 FYs
 B|2018|Metal Products|6151554000|1058849000|2018-08-31
 B|2018|Rubber Products|1217679000|178669000|2018-08-31
 B|2018|Construction|1153786000|178231000|2018-08-31

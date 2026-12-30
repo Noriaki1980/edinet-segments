@@ -1,1 +1,10 @@
-#|3597|株式会社自重堂||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3597|株式会社自重堂|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total (single segment)|17359152000|2904693000|2018-06-30
+B|2019|Total (single segment)|19359599000|2548908000|2019-06-30
+B|2020|Total (single segment)|18467308000|1847324000|2020-06-30
+B|2021|Total (single segment)|17882029000|2158629000|2021-06-30
+B|2022|Total (single segment)|16983490000|2214859000|2022-06-30
+B|2023|Total (single segment)|17742268000|3088572000|2023-06-30
+B|2024|Total (single segment)|16863582000|2610441000|2024-06-30
+B|2025|Total (single segment)|14936315000|1446602000|2025-06-30
+B|2026|Total (single segment)|13275260000|1560742000|2026-06-30

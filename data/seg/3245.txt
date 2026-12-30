@@ -1,4 +1,4 @@
-#|3245|株式会社ディア・ライフ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|3245|株式会社ディア・ライフ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Real Estate Segment|19587917000|3235636000|2018-09-30
 B|2018|Sales Promotion Segment|326116000|60462000|2018-09-30
 B|2018|Outsourcing Service Segment|849612000|76267000|2018-09-30

@@ -1,1 +1,10 @@
-#|3667|株式会社ｅｎｉｓｈ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3667|株式会社enish|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|4382139000|-914795000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|5449018000|-716340000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|3959923000|-1456385000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|4073001000|-596227000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|3892929000|-257445000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|4118782000|-335038000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|3508746000|-1206024000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|3317109000|-815689000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|2170101000|-856653000|2025-12-31

@@ -1,1 +1,10 @@
-#|3178|チムニー株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3178|チムニー株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|46761806000|3074281000|2018-03-31
+B|2019|Total (single segment)|45685494000|2457028000|2019-03-31
+B|2020|Total (single segment)|41107273000|283352000|2020-03-31
+B|2021|Total (single segment)|13229571000|-6100147000|2021-03-31
+B|2022|Total (single segment)|10108369000|-4582799000|2022-03-31
+B|2023|Total (single segment)|20155749000|-1667064000|2023-03-31
+B|2024|Total (single segment)|25725360000|1300892000|2024-03-31
+B|2025|Total (single segment)|26219315000|923724000|2025-03-31
+B|2026|Total (single segment)|26365188000|491053000|2026-03-31

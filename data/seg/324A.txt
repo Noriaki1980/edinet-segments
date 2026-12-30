@@ -1,1 +1,4 @@
-#|324A|株式会社ブッキングリゾート||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|324A|株式会社ブッキングリゾート|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-04-30 · 3 FYs
+B|2024|Total, non-consolidated (single segment)|1059102000|383256000|2024-04-30
+B|2025|Total, non-consolidated (single segment)|1456008000|515077000|2025-04-30
+B|2026|Total, non-consolidated (single segment)|1719387000|509183000|2026-04-30

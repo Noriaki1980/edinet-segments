@@ -1,1 +1,10 @@
-#|3548|株式会社バロックジャパンリミテッド||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3548|株式会社バロックジャパンリミテッド|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|65880000000|4604000000|2020-02-28
+B|2020|Total (single segment)|65880000000|4604000000|2020-02-29
+B|2021|Total (single segment)|50590000000|1312000000|2021-02-28
+B|2022|Total (single segment)|59139000000|2752000000|2022-02-28
+B|2023|Total (single segment)|58842000000|2150000000|2023-02-28
+B|2024|Total (single segment)|60290000000|1954000000|2024-02-28
+B|2024|Total (single segment)|60290000000|1954000000|2024-02-29
+B|2025|Total (single segment)|58180000000|812000000|2025-02-28
+B|2026|Total (single segment)|51499000000|321000000|2026-02-28

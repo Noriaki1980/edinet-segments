@@ -1,1 +1,10 @@
-#|3695|ＧＭＯプロダクトプラットフォーム株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3695|GMOプロダクトプラットフォーム株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|3185953000|325041000|2017-12-31
+B|2018|Total (single segment)|3186385000|248610000|2018-12-31
+B|2019|Total (single segment)|3290976000|213244000|2019-12-31
+B|2020|Total (single segment)|3394929000|263718000|2020-12-31
+B|2021|Total (single segment)|4086401000|352642000|2021-12-31
+B|2022|Total (single segment)|5200640000|419722000|2022-12-31
+B|2023|Total (single segment)|5117203000|440561000|2023-12-31
+B|2024|Total (single segment)|5025786000|235122000|2024-12-31
+B|2025|Total (single segment)|6818184000|340678000|2025-12-31

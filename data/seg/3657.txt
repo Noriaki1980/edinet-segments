@@ -1,4 +1,4 @@
-#|3657|ポールトゥウィンホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-01-31 · 6 FYs
+#|3657|ポールトゥウィンホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-01-31 · 6 FYs
 B|2017|Testing/Verification and Evaluation Business|16039724000|2499760000|2017-01-31
 B|2017|Internet Suppport Business|3261359000|-27616000|2017-01-31
 B|2017|Medical staffing services|288093000|-59659000|2017-01-31

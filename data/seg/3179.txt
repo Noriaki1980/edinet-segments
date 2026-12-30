@@ -1,1 +1,10 @@
-#|3179|シュッピン株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3179|シュッピン株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|30921474000|1536914000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|34608865000|1444069000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|34658950000|1754784000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|33960608000|1613140000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|43453497000|3140701000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|45618523000|2463087000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|48841841000|3343503000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|52658393000|3396866000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|51924832000|2537851000|2026-03-31

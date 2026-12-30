@@ -1,1 +1,4 @@
-#|319A|株式会社技術承継機構||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|319A|株式会社技術承継機構|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 3 FYs
+B|2023|Total (single segment)|9327000000|879000000|2023-12-31
+B|2024|Total (single segment)|11051000000|1517000000|2024-12-31
+B|2025|Total (single segment)|14961000000|1432000000|2025-12-31

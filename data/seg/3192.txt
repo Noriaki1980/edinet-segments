@@ -1,1 +1,10 @@
-#|3192|株式会社白鳩||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3192|株式会社白鳩|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|5251053000|-46286000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|5694008000|-172338000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|6231324000|-38796000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|6354148000|57329000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|6372684000|-6533000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|6372684000|-6533000|2024-02-29
+B|2024|Total, non-consolidated (single segment)|6274053000|35647000|2024-11-30
+B|2025|Total, non-consolidated (single segment)|6274053000|35647000|2025-02-28
+B|2025|Total, non-consolidated (single segment)|4208482000|-131210000|2025-11-30
