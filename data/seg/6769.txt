@@ -1,4 +1,4 @@
-#|6769|ザインエレクトロニクス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 7 FYs
+#|6769|ザインエレクトロニクス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
 B|2019|LSI business|3416103000|269289000|2019-12-31
 B|2019|AIOT business|1466332000|-74846000|2019-12-31
 B|2020|LSI business|1616284000|-672080000|2020-12-31

@@ -1,4 +1,4 @@
-#|6966|株式会社三井ハイテック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 9 FYs
+#|6966|株式会社三井ハイテック|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-01-31 · 9 FYs
 B|2018|Tooling|4401000000|731000000|2018-01-31
 B|2018|Electronic Parts|42611000000|1382000000|2018-01-31
 B|2018|Electrical Parts|30430000000|2161000000|2018-01-31

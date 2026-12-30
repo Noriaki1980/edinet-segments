@@ -1,4 +1,4 @@
-#|7083|ＡＨＣグループ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-11-30 · 8 FYs
+#|7083|ＡＨＣグループ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-11-30 · 8 FYs
 B|2018|Welfare business|1272541000|146834000|2018-11-30
 B|2018|Nursing care business|1344961000|49590000|2018-11-30
 B|2018|Restaurant|846753000|57635000|2018-11-30

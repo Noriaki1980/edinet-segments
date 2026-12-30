@@ -1,1 +1,10 @@
-#|6982|株式会社リード||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6982|株式会社リード|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|5178301000|-189638000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|5841874000|-64858000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|6444800000|124327000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|4748062000|-261010000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|3964176000|-268066000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|5021364000|140863000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|5058979000|10440000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|4186015000|-90693000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|5141745000|-111737000|2026-03-31

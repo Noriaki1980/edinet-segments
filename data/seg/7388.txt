@@ -1,1 +1,6 @@
-#|7388|株式会社ＦＰパートナー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7388|株式会社ＦＰパートナー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 5 FYs
+B|2021|Total, non-consolidated (single segment)|20919827000|1735159000|2021-11-30
+B|2022|Total, non-consolidated (single segment)|25605752000|3824778000|2022-11-30
+B|2023|Total, non-consolidated (single segment)|30559562000|5554400000|2023-11-30
+B|2024|Total, non-consolidated (single segment)|35617526000|5330005000|2024-11-30
+B|2025|Total, non-consolidated (single segment)|32104060000|2984185000|2025-11-30

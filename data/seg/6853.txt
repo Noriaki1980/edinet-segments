@@ -1,4 +1,4 @@
-#|6853|株式会社共和電業|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|6853|株式会社共和電業|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Measurement hardware|14210205000|5231305000|2017-12-31
 B|2017|Consulting|1140560000|393649000|2017-12-31
 B|2018|Measurement hardware|14768098000|5518413000|2018-12-31

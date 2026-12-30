@@ -1,4 +1,4 @@
-#|6721|ウインテスト株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-12-31 · 7 FYs
+#|6721|ウインテスト株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-12-31 · 7 FYs
 B|2018|Semiconductor testing system business|295922000|-205725000|2018-07-31
 B|2018|New energy business|130115000|-81779000|2018-07-31
 B|2019|Semiconductor testing system business|303542000|-308601000|2019-07-31

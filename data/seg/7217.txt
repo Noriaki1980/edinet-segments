@@ -1,1 +1,10 @@
-#|7217|株式会社テイン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7217|株式会社テイン|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|3949470000|282806000|2018-03-31
+B|2019|Total (single segment)|4155392000|363741000|2019-03-31
+B|2020|Total (single segment)|4229060000|566334000|2020-03-31
+B|2021|Total (single segment)|4719969000|951058000|2021-03-31
+B|2022|Total (single segment)|4971355000|770239000|2022-03-31
+B|2023|Total (single segment)|5243219000|607161000|2023-03-31
+B|2024|Total (single segment)|4865893000|521547000|2024-03-31
+B|2025|Total (single segment)|5316141000|317411000|2025-03-31
+B|2026|Total (single segment)|5594277000|334197000|2026-03-31

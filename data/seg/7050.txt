@@ -1,1 +1,10 @@
-#|7050|株式会社フロンティアインターナショナル||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7050|株式会社フロンティアインターナショナル|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-04-30 · 9 FYs
+B|2018|Total (single segment)|12193467000|1046513000|2018-04-30
+B|2019|Total (single segment)|12780780000|1126404000|2019-04-30
+B|2020|Total (single segment)|13118825000|1285165000|2020-04-30
+B|2021|Total (single segment)|15721861000|751072000|2021-04-30
+B|2022|Total (single segment)|25136556000|3131462000|2022-04-30
+B|2023|Total (single segment)|17047839000|1875255000|2023-04-30
+B|2024|Total (single segment)|16944764000|1210228000|2024-04-30
+B|2025|Total (single segment)|20335121000|1277678000|2025-04-30
+B|2026|Total (single segment)|29948603000|2100465000|2026-04-30

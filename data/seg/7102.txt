@@ -1,4 +1,4 @@
-#|7102|日本車輌製造株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7102|日本車輌製造株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Railway Rolling Stock|41454000000|1412000000|2018-03-31
 B|2018|Transportation Equipment and Steel Structure|22474000000|1990000000|2018-03-31
 B|2018|Construction Equipment|24573000000|5270000000|2018-03-31

@@ -1,4 +1,4 @@
-#|6810|マクセル株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6810|マクセル株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Energy|44970000000|5559000000|2018-03-31
 B|2018|Industrial Materials|49940000000|2889000000|2018-03-31
 B|2018|Electric appliance, consumer|53288000000|400000000|2018-03-31

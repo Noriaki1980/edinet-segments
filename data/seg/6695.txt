@@ -1,1 +1,5 @@
-#|6695|株式会社キャストリコ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6695|株式会社キャストリコ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 4 FYs
+B|2024|Total, non-consolidated (single segment)|3495393000|311903000|2024-10-31
+B|2025|Total, non-consolidated (single segment)|3609243000|122654000|2025-03-31
+B|2025|Total, non-consolidated (single segment)|3609243000|122654000|2025-10-31
+B|2026|Total, non-consolidated (single segment)|1426695000|102160000|2026-03-31

@@ -1,1 +1,10 @@
-#|6648|株式会社かわでん||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6648|株式会社かわでん|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|18832706000|1399048000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|19430593000|1236494000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|21009844000|881378000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|18623735000|1495139000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|18306256000|908812000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|19664455000|509122000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|21334428000|1134754000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|24218746000|2589559000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|26491090000|4117189000|2026-03-31

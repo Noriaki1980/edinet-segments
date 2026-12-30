@@ -1,4 +1,4 @@
-#|7378|株式会社アシロ|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 6 FYs
+#|7378|株式会社アシロ|IFRS|JPY|updated 2026-12-30 · latest FYE 2025-10-31 · 6 FYs
 B|2020|Legal media-related business|1463427000|583110000|2020-10-31
 B|2020|Legal HR business|15278000|-13095000|2020-10-31
 B|2021|Legal media-related business|1496626000|628438000|2021-10-31

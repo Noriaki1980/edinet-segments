@@ -1,4 +1,4 @@
-#|7150|株式会社島根銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7150|株式会社島根銀行|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Banking|8038000000|1723000000|2018-03-31
 B|2018|Leasing|2498000000|39000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|0|2018-03-31

@@ -1,4 +1,4 @@
-#|7049|株式会社識学|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 7 FYs
+#|7049|株式会社識学|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 7 FYs
 B|2021|Organization consulting business|2221529000|228832000|2021-02-28
 B|2021|Sportsentertainment business|192153000|-90558000|2021-02-28
 B|2021|Contracted Development Business|92318000|-5701000|2021-02-28

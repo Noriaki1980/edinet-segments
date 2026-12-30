@@ -1,1 +1,9 @@
-#|7091|株式会社リビングプラットフォーム||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7091|株式会社リビングプラットフォーム|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Total (single segment)|6627713000|327810000|2019-03-31
+B|2020|Total (single segment)|7730586000|328940000|2020-03-31
+B|2021|Total (single segment)|9132535000|220371000|2021-03-31
+B|2022|Total (single segment)|11625387000|491237000|2022-03-31
+B|2023|Total (single segment)|13694420000|-234394000|2023-03-31
+B|2024|Total (single segment)|16662970000|-81488000|2024-03-31
+B|2025|Total (single segment)|19204574000|341271000|2025-03-31
+B|2026|Total (single segment)|22057544000|467864000|2026-03-31

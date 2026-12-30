@@ -1,1 +1,10 @@
-#|7058|共栄セキュリティーサービス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7058|共栄セキュリティーサービス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 9 FYs
+B|2019|Total (single segment)|5682303000|403649000|2019-03-31
+B|2020|Total (single segment)|6415809000|445700000|2020-03-31
+B|2021|Total (single segment)|6184320000|329002000|2021-03-31
+B|2022|Total (single segment)|7997527000|971120000|2022-03-31
+B|2023|Total (single segment)|8017840000|489288000|2023-03-31
+B|2024|Total (single segment)|9354746000|309201000|2024-03-31
+B|2025|Total (single segment)|10113415000|484862000|2025-03-31
+B|2025|Total (single segment)|10151313000|508177000|2025-07-31
+B|2026|Total (single segment)|15346144000|1163840000|2026-07-31

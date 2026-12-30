@@ -1,1 +1,10 @@
-#|7059|株式会社コプロ・ホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7059|株式会社コプロ・ホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|8962680000|894845000|2018-03-31
+B|2019|Total (single segment)|10819368000|1344867000|2019-03-31
+B|2020|Total (single segment)|13122871000|1592904000|2020-03-31
+B|2021|Total (single segment)|14836579000|1437722000|2021-03-31
+B|2022|Total (single segment)|15589085000|1621460000|2022-03-31
+B|2023|Total (single segment)|18791365000|1321738000|2023-03-31
+B|2024|Total (single segment)|24098199000|2141767000|2024-03-31
+B|2025|Total (single segment)|30015113000|2763955000|2025-03-31
+B|2026|Total (single segment)|36661596000|3632517000|2026-03-31

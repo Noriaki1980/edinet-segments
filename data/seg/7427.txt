@@ -1,1 +1,10 @@
-#|7427|エコートレーディング株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7427|エコートレーディング株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|81387094000|93302000|2020-02-28
+B|2020|Total (single segment)|81387094000|93302000|2020-02-29
+B|2021|Total (single segment)|85654524000|316083000|2021-02-28
+B|2022|Total (single segment)|91930433000|466710000|2022-02-28
+B|2023|Total (single segment)|96955316000|858118000|2023-02-28
+B|2024|Total (single segment)|107406772000|1719992000|2024-02-28
+B|2024|Total (single segment)|107406772000|1719992000|2024-02-29
+B|2025|Total (single segment)|106388553000|1359735000|2025-02-28
+B|2026|Total (single segment)|105811956000|1110026000|2026-02-28

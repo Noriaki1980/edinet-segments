@@ -1,4 +1,4 @@
-#|7271|株式会社　安　永|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7271|株式会社　安　永|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Engine parts|20903000000|442000000|2018-03-31
 B|2018|Machine equipment|10353000000|1001000000|2018-03-31
 B|2018|Environmental equipment|3459000000|331000000|2018-03-31

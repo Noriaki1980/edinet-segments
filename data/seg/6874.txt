@@ -1,4 +1,4 @@
-#|6874|協立電機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
+#|6874|協立電機株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Intelligent FA systems|12157288000|790003000|2018-06-30
 B|2018|IT-based Test, Measurement and Control Products|20828024000|1281331000|2018-06-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|41929000|93923000|2018-06-30

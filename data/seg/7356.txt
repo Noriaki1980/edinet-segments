@@ -1,1 +1,9 @@
-#|7356|Ｒｅｔｔｙ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7356|Retty株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 8 FYs
+B|2019|Total, non-consolidated (single segment)|2268123000|100274000|2019-09-30
+B|2020|Total, non-consolidated (single segment)|2215551000|-283474000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|1938488000|-283104000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|1715420000|-751664000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|1556259000|-524910000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|1562139000|-91036000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|1630179000|19464000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|1505799000|14678000|2026-09-30

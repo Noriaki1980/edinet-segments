@@ -1,1 +1,10 @@
-#|6694|株式会社ズーム||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6694|株式会社ズーム|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|6300671000|327547000|2017-12-31
+B|2018|Total (single segment)|7705549000|260361000|2018-12-31
+B|2019|Total (single segment)|8608373000|291105000|2019-12-31
+B|2020|Total (single segment)|10419513000|755250000|2020-12-31
+B|2021|Total (single segment)|13417856000|1258257000|2021-12-31
+B|2022|Total (single segment)|13235630000|664159000|2022-12-31
+B|2023|Total (single segment)|17901459000|573610000|2023-12-31
+B|2024|Total (single segment)|18072018000|531518000|2024-12-31
+B|2025|Total (single segment)|17437011000|-56959000|2025-12-31

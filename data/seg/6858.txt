@@ -1,4 +1,4 @@
-#|6858|株式会社小野測器|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|6858|株式会社小野測器|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Measurement hardware|4908484000|711772000|2017-12-31
 B|2017|Custom-made test equipment and service|7155439000|-530837000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13113000|44217000|2017-12-31

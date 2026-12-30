@@ -1,1 +1,10 @@
-#|7072|株式会社インティメート・マージャー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7072|株式会社インティメート・マージャー|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total (single segment)|1646751000|81765000|2018-09-30
+B|2019|Total (single segment)|2188313000|146023000|2019-09-30
+B|2020|Total (single segment)|2042303000|57527000|2020-09-30
+B|2021|Total (single segment)|2017169000|51922000|2021-09-30
+B|2022|Total (single segment)|2800637000|94435000|2022-09-30
+B|2023|Total (single segment)|2982406000|138868000|2023-09-30
+B|2024|Total (single segment)|2995252000|86177000|2024-09-30
+B|2025|Total (single segment)|3363631000|227702000|2025-09-30
+B|2026|Total (single segment)|3649367000|328383000|2026-09-30

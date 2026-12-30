@@ -1,1 +1,10 @@
-#|7036|株式会社イーエムネットジャパン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7036|株式会社イーエムネットジャパン|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|6080909000|166015000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|6894392000|255538000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|7855189000|327156000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|9305952000|290797000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|10672305000|503710000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|1466689000|230294000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|1369551000|111616000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|1329624000|93123000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|1594782000|155752000|2025-12-31

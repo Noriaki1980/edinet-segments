@@ -1,4 +1,4 @@
-#|7192|日本モーゲージサービス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7192|日本モーゲージサービス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|House financing business|1813204000|404103000|2018-03-31
 B|2018|House warranty liability insurance business|3607365000|419687000|2018-03-31
 B|2018|House Academeia business|873202000|-584000|2018-03-31

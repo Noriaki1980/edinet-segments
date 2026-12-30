@@ -1,4 +1,4 @@
-#|6656|インスペック株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-04-30 · 4 FYs
+#|6656|インスペック株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-04-30 · 4 FYs
 B|2017|semiconductor package substrate|1507263000|174048000|2017-04-30
 B|2017|Precision substrate inspection|606383000|34153000|2017-04-30
 B|2017|Digital pathology related equipment|45766000|-84408000|2017-04-30

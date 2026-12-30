@@ -1,1 +1,10 @@
-#|6824|新コスモス電機株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6824|新コスモス電機株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|27198893000|2466928000|2018-03-31
+B|2019|Total (single segment)|28501458000|2707798000|2019-03-31
+B|2020|Total (single segment)|27773693000|2147744000|2020-03-31
+B|2021|Total (single segment)|29576806000|3446134000|2021-03-31
+B|2022|Total (single segment)|34335851000|5432882000|2022-03-31
+B|2023|Total (single segment)|37206881000|5693426000|2023-03-31
+B|2024|Total (single segment)|38546304000|4086120000|2024-03-31
+B|2025|Total (single segment)|42153556000|5155290000|2025-03-31
+B|2026|Total (single segment)|50091543000|7351046000|2026-03-31

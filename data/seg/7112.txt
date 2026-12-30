@@ -1,1 +1,6 @@
-#|7112|株式会社キューブ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7112|株式会社キューブ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 5 FYs
+B|2021|Total, non-consolidated (single segment)|3900744000|687663000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|5559828000|907662000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|4857663000|289208000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|4863766000|166052000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|4863553000|59324000|2025-12-31

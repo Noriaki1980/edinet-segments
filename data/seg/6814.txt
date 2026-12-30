@@ -1,4 +1,4 @@
-#|6814|古野電気株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|6814|古野電気株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Marine business|67250000000|1958000000|2020-02-28
 B|2020|Industrial business|11589000000|-284000000|2020-02-28
 B|2020|Wireless LAN and handyterminal|3821000000|662000000|2020-02-28

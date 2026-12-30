@@ -1,4 +1,4 @@
-#|6856|株式会社堀場製作所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|6856|株式会社堀場製作所|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Automotive Test Systems|73360000000|7680000000|2017-12-31
 B|2017|Process and Environmental Instruments and Systems|17433000000|1094000000|2017-12-31
 B|2017|Medical-Diagnostic Instruments and Systems|25187000000|1918000000|2017-12-31

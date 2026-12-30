@@ -1,1 +1,9 @@
-#|7097|株式会社さくらさくプラス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7097|株式会社さくらさくプラス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 8 FYs
+B|2019|Total (single segment)|5154037000|45464000|2019-07-31
+B|2020|Total (single segment)|7629668000|241154000|2020-07-31
+B|2021|Total (single segment)|10004688000|464890000|2021-07-31
+B|2022|Total (single segment)|11992000000|21000000|2022-07-31
+B|2023|Total (single segment)|13844000000|314000000|2023-07-31
+B|2024|Total (single segment)|17212000000|775000000|2024-07-31
+B|2025|Total (single segment)|18388000000|1139000000|2025-07-31
+B|2026|Total (single segment)|17593000000|975000000|2026-07-31

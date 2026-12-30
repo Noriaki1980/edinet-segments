@@ -1,4 +1,4 @@
-#|7270|株式会社ＳＵＢＡＲＵ|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7270|株式会社ＳＵＢＡＲＵ|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Automobiles|3234866000000|361454000000|2018-03-31
 B|2018|Aerospace|142163000000|12259000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28192000000|5066000000|2018-03-31

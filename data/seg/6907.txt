@@ -1,1 +1,10 @@
-#|6907|ジオマテック株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6907|ジオマテック株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|7046280000|96577000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|6286890000|-501368000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|5449419000|-1206055000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|6306481000|-89603000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|6259383000|-119756000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|5812063000|66242000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|4605542000|-655699000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|5280866000|323760000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|6008753000|341223000|2026-03-31

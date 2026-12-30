@@ -1,1 +1,10 @@
-#|6929|日本セラミック株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6929|日本セラミック株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|19765000000|3301000000|2017-12-31
+B|2018|Total (single segment)|19509000000|3715000000|2018-12-31
+B|2019|Total (single segment)|18575000000|3169000000|2019-12-31
+B|2020|Total (single segment)|17116000000|2846000000|2020-12-31
+B|2021|Total (single segment)|21358000000|3380000000|2021-12-31
+B|2022|Total (single segment)|23258000000|4178000000|2022-12-31
+B|2023|Total (single segment)|24449000000|4574000000|2023-12-31
+B|2024|Total (single segment)|25037000000|4961000000|2024-12-31
+B|2025|Total (single segment)|27325000000|6228000000|2025-12-31

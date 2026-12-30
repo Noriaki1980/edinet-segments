@@ -1,4 +1,4 @@
-#|7372|株式会社デコルテ・ホールディングス|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 7 FYs
+#|7372|株式会社デコルテ・ホールディングス|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 7 FYs
 B|2020|Studio|3584828000|432697000|2020-09-30
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|85602000|-15965000|2020-09-30
 B|2021|Studio|4501907000|889263000|2021-09-30

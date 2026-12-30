@@ -1,1 +1,10 @@
-#|6740|株式会社ジャパンディスプレイ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6740|株式会社ジャパンディスプレイ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|717522000000|-61749000000|2018-03-31
+B|2019|Total (single segment)|636661000000|-30989000000|2019-03-31
+B|2020|Total (single segment)|504022000000|-38536000000|2020-03-31
+B|2021|Total (single segment)|341694000000|-26226000000|2021-03-31
+B|2022|Total (single segment)|295946000000|-8576000000|2022-03-31
+B|2023|Total (single segment)|270746000000|-44386000000|2023-03-31
+B|2024|Total (single segment)|239153000000|-34145000000|2024-03-31
+B|2025|Total (single segment)|188012000000|-37068000000|2025-03-31
+B|2026|Total (single segment)|132328000000|-18692000000|2026-03-31

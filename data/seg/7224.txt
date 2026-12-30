@@ -1,4 +1,4 @@
-#|7224|新明和工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7224|新明和工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Aircraft|40699000000|1368000000|2018-03-31
 B|2018|Special purpose trucks|90317000000|6313000000|2018-03-31
 B|2018|Industrial machinery and environmental systems|30099000000|2468000000|2018-03-31

@@ -1,4 +1,4 @@
-#|7244|市光工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-12-31 · 9 FYs
+#|7244|市光工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-12-31 · 9 FYs
 B|2016|Autoparts|104666000000|4794000000|2016-12-31
 B|2016|Automobile supplies|7178000000|-33000000|2016-12-31
 B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1350000000|22000000|2016-12-31

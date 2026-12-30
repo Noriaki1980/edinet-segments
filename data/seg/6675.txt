@@ -1,1 +1,10 @@
-#|6675|サクサ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6675|サクサ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|37684000000|516000000|2018-03-31
+B|2019|Total (single segment)|39705000000|1879000000|2019-03-31
+B|2020|Total (single segment)|39300000000|2271000000|2020-03-31
+B|2021|Total (single segment)|36561000000|2288000000|2021-03-31
+B|2022|Total (single segment)|30793000000|107000000|2022-03-31
+B|2023|Total (single segment)|37320000000|2416000000|2023-03-31
+B|2024|Total (single segment)|40948000000|3345000000|2024-03-31
+B|2025|Total (single segment)|43971000000|3243000000|2025-03-31
+B|2026|Total (single segment)|43900000000|2089000000|2026-03-31

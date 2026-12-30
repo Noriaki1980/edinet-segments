@@ -1,1 +1,10 @@
-#|7066|株式会社ピアズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7066|株式会社ピアズ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total (single segment)|1994606000|406745000|2018-09-30
+B|2019|Total (single segment)|2772378000|507878000|2019-09-30
+B|2020|Total (single segment)|3484669000|331559000|2020-09-30
+B|2021|Total (single segment)|3130354000|101241000|2021-09-30
+B|2022|Total (single segment)|3793918000|55101000|2022-09-30
+B|2023|Total (single segment)|5627622000|426393000|2023-09-30
+B|2024|Total (single segment)|6208984000|480469000|2024-09-30
+B|2025|Total (single segment)|6103869000|559086000|2025-09-30
+B|2026|Total (single segment)|7416979000|492370000|2026-09-30

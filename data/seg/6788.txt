@@ -1,4 +1,4 @@
-#|6788|株式会社日本トリム|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6788|株式会社日本トリム|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Water health care|13046069000|1629749000|2018-03-31
 B|2018|Medical related|981915000|-23335000|2018-03-31
 B|2019|Water health care|13922371000|2153614000|2019-03-31

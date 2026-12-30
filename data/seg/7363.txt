@@ -1,1 +1,8 @@
-#|7363|株式会社ベビーカレンダー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7363|株式会社ベビーカレンダー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Total, non-consolidated (single segment)|600045000|32547000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|893915000|95692000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|1042830000|129150000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|1084998000|38212000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|1203242000|-31363000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|1528358000|50091000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|1927497000|214218000|2025-12-31

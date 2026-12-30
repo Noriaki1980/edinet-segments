@@ -1,1 +1,10 @@
-#|6875|株式会社メガチップス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6875|株式会社メガチップス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|89029101000|2709055000|2018-03-31
+B|2019|Total (single segment)|95145485000|573640000|2019-03-31
+B|2020|Total (single segment)|65764572000|972461000|2020-03-31
+B|2021|Total (single segment)|83814786000|5025140000|2021-03-31
+B|2022|Total (single segment)|75256424000|7030261000|2022-03-31
+B|2023|Total (single segment)|70722656000|6029846000|2023-03-31
+B|2024|Total (single segment)|57942966000|5483260000|2024-03-31
+B|2025|Total (single segment)|42326428000|2190012000|2025-03-31
+B|2026|Total (single segment)|36169313000|-174817000|2026-03-31

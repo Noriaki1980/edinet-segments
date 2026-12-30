@@ -1,4 +1,4 @@
-#|7127|株式会社一家ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 5 FYs
+#|7127|株式会社一家ホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 5 FYs
 B|2022|Food and beverage|3065172000|-553841000|2022-03-31
 B|2022|Bridal|1359346000|-183599000|2022-03-31
 B|2023|Food and beverage|6387210000|52504000|2023-03-31

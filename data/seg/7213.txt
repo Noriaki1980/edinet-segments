@@ -1,4 +1,4 @@
-#|7213|レシップホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7213|レシップホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Transport Equipment Operations|10785435000|-267057000|2018-03-31
 B|2018|Industrial Equipment Operations|4919944000|75652000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43754000|6946000|2018-03-31

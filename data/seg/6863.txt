@@ -1,4 +1,4 @@
-#|6863|株式会社ニレコ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6863|株式会社ニレコ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Process operations|2663789000|539909000|2018-03-31
 B|2018|Web operations|3354528000|786018000|2018-03-31
 B|2018|Inspection equipment operations|1714971000|156522000|2018-03-31

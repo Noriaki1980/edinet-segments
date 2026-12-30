@@ -1,4 +1,4 @@
-#|7128|ユニソルホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 5 FYs
+#|7128|ユニソルホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 5 FYs
 B|2021|Machine and Tool|42698000000|191000000|2021-12-31
 B|2021|Construction Material|28880000000|1269000000|2021-12-31
 B|2021|Construction Machine|425000000|-32000000|2021-12-31

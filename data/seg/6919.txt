@@ -1,1 +1,10 @@
-#|6919|ケル株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6919|ケル株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|10379901000|1019368000|2018-03-31
+B|2019|Total (single segment)|10185580000|791367000|2019-03-31
+B|2020|Total (single segment)|10591909000|1026531000|2020-03-31
+B|2021|Total (single segment)|10163376000|988416000|2021-03-31
+B|2022|Total (single segment)|12793940000|2114719000|2022-03-31
+B|2023|Total (single segment)|14500120000|2400252000|2023-03-31
+B|2024|Total (single segment)|12231077000|1095056000|2024-03-31
+B|2025|Total (single segment)|11871771000|596527000|2025-03-31
+B|2026|Total (single segment)|12857567000|284833000|2026-03-31

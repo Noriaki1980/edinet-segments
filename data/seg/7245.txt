@@ -1,4 +1,4 @@
-#|7245|大同メタル工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7245|大同メタル工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Automotive engine bearings|65265003000|9281986000|2018-03-31
 B|2018|Automotive nonmotor bearings|14266590000|2962945000|2018-03-31
 B|2018|Industrial bearings|9324881000|1037346000|2018-03-31

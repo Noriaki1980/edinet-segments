@@ -1,4 +1,4 @@
-#|7068|フィードフォースグループ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 7 FYs
+#|7068|フィードフォースグループ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 7 FYs
 B|2020|Professional service business|1050028000|373214000|2020-05-31
 B|2020|SaaS business|476256000|42523000|2020-05-31
 B|2021|Professional service business|1980963000|791509000|2021-05-31

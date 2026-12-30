@@ -1,4 +1,4 @@
-#|6778|株式会社アルチザネットワークス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-07-31 · 9 FYs
+#|6778|株式会社アルチザネットワークス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-07-31 · 9 FYs
 B|2017|Mobile Network Solution|1722053000|143969000|2017-07-31
 B|2017|IP Network Solution|269114000|-299820000|2017-07-31
 B|2018|Mobile Network Solution|2023421000|-342035000|2018-07-31

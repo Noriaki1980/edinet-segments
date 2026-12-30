@@ -1,1 +1,10 @@
-#|6861|株式会社キーエンス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6861|株式会社キーエンス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-20 · 9 FYs
+B|2018|Total (single segment)|526847000000|292890000000|2018-03-20
+B|2019|Total (single segment)|587095000000|317868000000|2019-03-20
+B|2020|Total (single segment)|551843000000|277631000000|2020-03-20
+B|2021|Total (single segment)|538134000000|276758000000|2021-03-20
+B|2022|Total (single segment)|755174000000|418045000000|2022-03-20
+B|2023|Total (single segment)|922422000000|498914000000|2023-03-20
+B|2024|Total (single segment)|967288000000|495014000000|2024-03-20
+B|2025|Total (single segment)|1059145000000|549775000000|2025-03-20
+B|2026|Total (single segment)|1169289000000|595759000000|2026-03-20

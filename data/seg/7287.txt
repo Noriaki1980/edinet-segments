@@ -1,4 +1,4 @@
-#|7287|日本精機株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7287|日本精機株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Automobile and general measurement|206422000000|11300000000|2018-03-31
 B|2018|Component|17564000000|-491000000|2018-03-31
 B|2018|Automobile selling|22826000000|1140000000|2018-03-31

@@ -1,1 +1,10 @@
-#|6912|菊水ホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6912|菊水ホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|7950739000|481552000|2018-03-31
+B|2019|Total (single segment)|8917040000|696407000|2019-03-31
+B|2020|Total (single segment)|9072408000|654590000|2020-03-31
+B|2021|Total (single segment)|8163175000|418074000|2021-03-31
+B|2022|Total (single segment)|10076306000|1033653000|2022-03-31
+B|2023|Total (single segment)|12066920000|1531382000|2023-03-31
+B|2024|Total (single segment)|12488780000|1853616000|2024-03-31
+B|2025|Total (single segment)|13429290000|1997363000|2025-03-31
+B|2026|Total (single segment)|14687918000|2135041000|2026-03-31

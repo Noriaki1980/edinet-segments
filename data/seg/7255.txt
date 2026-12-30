@@ -1,4 +1,4 @@
-#|7255|株式会社桜井製作所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7255|株式会社桜井製作所|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Motor parts production business|3480947000|219880000|2018-03-31
 B|2018|Machine tool production business|1334154000|-165214000|2018-03-31
 B|2019|Motor parts production business|4306936000|189147000|2019-03-31

@@ -1,4 +1,4 @@
-#|7354|株式会社ダイレクトマーケティングミックス|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 7 FYs
+#|7354|株式会社ダイレクトマーケティングミックス|IFRS|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
 B|2019|Marketing business|16182376000|2699670000|2019-12-31
 B|2019|On-site business|1030880000|56557000|2019-12-31
 B|2020|Marketing business|20962695000|4287500000|2020-12-31

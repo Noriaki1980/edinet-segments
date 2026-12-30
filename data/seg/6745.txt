@@ -1,4 +1,4 @@
-#|6745|ホーチキ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+#|6745|ホーチキ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-03-31 · 6 FYs
 B|2017|Disaster prevention|59994000000|9465000000|2017-03-31
 B|2017|Information technology and other|13093000000|266000000|2017-03-31
 B|2018|Disaster prevention|62663000000|8947000000|2018-03-31

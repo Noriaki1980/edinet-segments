@@ -1,1 +1,10 @@
-#|7164|全国保証株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7164|全国保証株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|39599000000|31179000000|2018-03-31
+B|2019|Total (single segment)|43204000000|34229000000|2019-03-31
+B|2020|Total (single segment)|45203000000|35379000000|2020-03-31
+B|2021|Total (single segment)|47834000000|38233000000|2021-03-31
+B|2022|Total (single segment)|48842000000|39470000000|2022-03-31
+B|2023|Total (single segment)|50272000000|39884000000|2023-03-31
+B|2024|Total (single segment)|51638000000|39102000000|2024-03-31
+B|2025|Total (single segment)|56972000000|41974000000|2025-03-31
+B|2026|Total (single segment)|58739000000|41382000000|2026-03-31

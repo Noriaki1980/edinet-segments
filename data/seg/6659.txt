@@ -1,1 +1,10 @@
-#|6659|株式会社メディアリンクス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6659|株式会社メディアリンクス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|3932408000|-390959000|2018-03-31
+B|2019|Total (single segment)|3226507000|73805000|2019-03-31
+B|2020|Total (single segment)|2437465000|-535975000|2020-03-31
+B|2021|Total (single segment)|2484301000|-238444000|2021-03-31
+B|2022|Total (single segment)|2495922000|-661222000|2022-03-31
+B|2023|Total (single segment)|2522541000|-169416000|2023-03-31
+B|2024|Total (single segment)|3111478000|-165240000|2024-03-31
+B|2025|Total (single segment)|2789756000|-522882000|2025-03-31
+B|2026|Total (single segment)|2337146000|-876527000|2026-03-31

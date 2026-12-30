@@ -1,4 +1,4 @@
-#|7062|株式会社フレアス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 6 FYs
+#|7062|株式会社フレアス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
 B|2021|MassageDirect|2988992000|483665000|2021-03-31
 B|2021|MassageFranchise|394620000|118145000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|288584000|11901000|2021-03-31

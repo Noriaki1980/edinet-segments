@@ -1,1 +1,10 @@
-#|7061|日本ホスピスホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7061|日本ホスピスホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|1895428000|49728000|2017-12-31
+B|2018|Total (single segment)|3015192000|242793000|2018-12-31
+B|2019|Total (single segment)|4193652000|501178000|2019-12-31
+B|2020|Total (single segment)|4916896000|358512000|2020-12-31
+B|2021|Total (single segment)|6019237000|598180000|2021-12-31
+B|2022|Total (single segment)|7894317000|959321000|2022-12-31
+B|2023|Total (single segment)|9871866000|1283695000|2023-12-31
+B|2024|Total (single segment)|12115287000|1286885000|2024-12-31
+B|2025|Total (single segment)|14168928000|849003000|2025-12-31

@@ -1,1 +1,8 @@
-#|7360|株式会社オンデック||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7360|株式会社オンデック|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 7 FYs
+B|2019|Total (single segment)|647580000|121458000|2019-11-30
+B|2020|Total (single segment)|811815000|149468000|2020-11-30
+B|2021|Total (single segment)|778759000|43207000|2021-11-30
+B|2022|Total (single segment)|1339199000|213304000|2022-11-30
+B|2023|Total (single segment)|826656000|-200574000|2023-11-30
+B|2024|Total (single segment)|1665082000|367009000|2024-11-30
+B|2025|Total (single segment)|864425000|-221613000|2025-11-30

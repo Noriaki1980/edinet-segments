@@ -1,1 +1,10 @@
-#|7183|あんしん保証株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7183|あんしん保証株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|2741968000|89814000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|3182718000|274946000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|3542472000|383494000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|3946730000|672600000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|4130357000|457554000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|4497713000|571042000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|4842004000|439279000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|5376184000|58215000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|6162390000|258997000|2026-03-31

@@ -1,1 +1,6 @@
-#|7120|株式会社ＳＨＩＮＫＯ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7120|株式会社ＳＨＩＮＫＯ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Total, non-consolidated (single segment)|13886281000|605681000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|15948715000|752829000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|16145670000|627159000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|16904476000|687690000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|19383783000|913401000|2026-03-31

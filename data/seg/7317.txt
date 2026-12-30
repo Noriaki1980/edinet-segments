@@ -1,4 +1,4 @@
-#|7317|株式会社松屋アールアンドディ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 8 FYs
+#|7317|株式会社松屋アールアンドディ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
 B|2019|Automatic sewing machine|1175288000|8747000|2019-03-31
 B|2019|Sewing products|6342065000|422522000|2019-03-31
 B|2020|Automatic sewing machine|868551000|-115302000|2020-03-31

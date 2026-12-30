@@ -1,4 +1,4 @@
-#|6823|リオン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6823|リオン株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Medical equipment|11537259000|915941000|2018-03-31
 B|2018|Environmental equipment|8813083000|1656519000|2018-03-31
 B|2019|Medical equipment|11641097000|811273000|2019-03-31

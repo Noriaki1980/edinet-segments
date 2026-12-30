@@ -1,4 +1,4 @@
-#|6838|株式会社多摩川ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
+#|6838|株式会社多摩川ホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-10-31 · 9 FYs
 B|2019|Electric and communication equipment|2854416000|221696000|2019-03-31
 B|2019|Renewable energy system selling|366457000|-83624000|2019-03-31
 B|2019|Rewable Energy power Plant|615819000|177213000|2019-03-31

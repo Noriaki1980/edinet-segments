@@ -1,4 +1,4 @@
-#|7325|株式会社アイリックコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
+#|7325|株式会社アイリックコーポレーション|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Insurance business|2004323000|361692000|2018-06-30
 B|2018|Solution business|901525000|297124000|2018-06-30
 B|2018|System business|187653000|18894000|2018-06-30

@@ -1,4 +1,4 @@
-#|7351|株式会社グッドパッチ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 8 FYs
+#|7351|株式会社グッドパッチ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-08-31 · 8 FYs
 B|2019|Design partner business|1323753000|133604000|2019-08-31
 B|2019|Design platform business|359515000|-58198000|2019-08-31
 B|2020|Design partner business|1575104000|189973000|2020-08-31

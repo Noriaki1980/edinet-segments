@@ -1,1 +1,8 @@
-#|7373|株式会社アイドマ・ホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7373|株式会社アイドマ・ホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-08-31 · 7 FYs
+B|2020|Total (single segment)|1829843000|210046000|2020-08-31
+B|2021|Total (single segment)|3716142000|829962000|2021-08-31
+B|2022|Total (single segment)|6193961000|1639947000|2022-08-31
+B|2023|Total (single segment)|9058029000|2208979000|2023-08-31
+B|2024|Total (single segment)|10618472000|2468161000|2024-08-31
+B|2025|Total (single segment)|13269538000|3102587000|2025-08-31
+B|2026|Total (single segment)|14295771000|2463755000|2026-08-31

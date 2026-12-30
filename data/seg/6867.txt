@@ -1,1 +1,10 @@
-#|6867|リーダー電子株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6867|リーダー電子株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|3021854000|81905000|2018-03-31
+B|2019|Total (single segment)|3428376000|323996000|2019-03-31
+B|2020|Total (single segment)|4028222000|436188000|2020-03-31
+B|2021|Total (single segment)|3310148000|3353000|2021-03-31
+B|2022|Total (single segment)|3787497000|70080000|2022-03-31
+B|2023|Total (single segment)|4063141000|-314873000|2023-03-31
+B|2024|Total (single segment)|4544279000|216395000|2024-03-31
+B|2025|Total (single segment)|4117038000|-179449000|2025-03-31
+B|2026|Total (single segment)|4247561000|26903000|2026-03-31

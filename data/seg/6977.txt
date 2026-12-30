@@ -1,1 +1,10 @@
-#|6977|株式会社日本抵抗器製作所||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6977|株式会社日本抵抗器製作所|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|5863591000|242648000|2017-12-31
+B|2018|Total (single segment)|6752767000|343411000|2018-12-31
+B|2019|Total (single segment)|6179289000|150264000|2019-12-31
+B|2020|Total (single segment)|5543360000|41957000|2020-12-31
+B|2021|Total (single segment)|6185426000|111305000|2021-12-31
+B|2022|Total (single segment)|7204816000|311618000|2022-12-31
+B|2023|Total (single segment)|7176197000|100326000|2023-12-31
+B|2024|Total (single segment)|6454650000|-133400000|2024-12-31
+B|2025|Total (single segment)|5905941000|-109824000|2025-12-31

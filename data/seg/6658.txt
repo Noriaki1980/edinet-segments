@@ -1,4 +1,4 @@
-#|6658|シライ電子工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6658|シライ電子工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Printed wiring board|27540000000|358000000|2018-03-31
 B|2018|Inspection machine and solution|893000000|84000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|88000000|-4000000|2018-03-31

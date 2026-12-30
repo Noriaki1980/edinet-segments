@@ -1,4 +1,4 @@
-#|7090|株式会社リグア|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 8 FYs
+#|7090|株式会社リグア|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
 B|2019|Osteopathic Solution Segments|1235101000|39643000|2019-03-31
 B|2019|Financial Services Segments|574527000|25808000|2019-03-31
 B|2020|Osteopathic Solution Segments|1602277000|201914000|2020-03-31

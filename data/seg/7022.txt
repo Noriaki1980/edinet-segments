@@ -1,4 +1,4 @@
-#|7022|サノヤスホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7022|サノヤスホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Shipbuilding and Engineering Group|29271000000|-3463000000|2018-03-31
 B|2018|Industrial Machinery Group|14238000000|1098000000|2018-03-31
 B|2018|Leisure Business Group|3945000000|-82000000|2018-03-31

@@ -1,1 +1,10 @@
-#|7185|ヒロセ通商株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7185|ヒロセ通商株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|7671961000|2610461000|2018-03-31
+B|2019|Total (single segment)|8378670000|3014358000|2019-03-31
+B|2020|Total (single segment)|8412230000|3024996000|2020-03-31
+B|2021|Total (single segment)|8732963000|2912069000|2021-03-31
+B|2022|Total (single segment)|8722863000|2706718000|2022-03-31
+B|2023|Total (single segment)|10318279000|3586414000|2023-03-31
+B|2024|Total (single segment)|10713360000|4256336000|2024-03-31
+B|2025|Total (single segment)|10203549000|3064917000|2025-03-31
+B|2026|Total (single segment)|10490573000|3039988000|2026-03-31

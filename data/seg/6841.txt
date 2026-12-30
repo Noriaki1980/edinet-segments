@@ -1,4 +1,4 @@
-#|6841|横河電機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6841|横河電機株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Industrial automation and control|363290000000|30389000000|2018-03-31
 B|2018|Test and measurement|22260000000|2533000000|2018-03-31
 B|2018|Aircraft equipments and Others|21039000000|-225000000|2018-03-31

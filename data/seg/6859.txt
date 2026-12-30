@@ -1,4 +1,4 @@
-#|6859|エスペック株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6859|エスペック株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Environmental Test Business Equipment Business|36580000000|4092000000|2018-03-31
 B|2018|Electronic Device Business Service Business|6115000000|524000000|2018-03-31
 B|2018|Other Business|1373000000|-15000000|2018-03-31

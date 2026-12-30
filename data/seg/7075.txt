@@ -1,4 +1,4 @@
-#|7075|株式会社ＱＬＳホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 5 FYs
+#|7075|株式会社ＱＬＳホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 5 FYs
 B|2022|Nursing business|3897362000|751641000|2022-03-31
 B|2022|Care business|844091000|-19906000|2022-03-31
 B|2022|Temporary staffing business|675327000|-18197000|2022-03-31

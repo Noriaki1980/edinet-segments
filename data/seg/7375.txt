@@ -1,4 +1,4 @@
-#|7375|株式会社リファインバースグループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 5 FYs
+#|7375|株式会社リファインバースグループ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 5 FYs
 B|2022|Recycled Plastics Business|1526676000|158247000|2022-06-30
 B|2022|Waste Treatment Associated Business|2206226000|480864000|2022-06-30
 B|2023|Material business|1521701000|165819000|2023-06-30

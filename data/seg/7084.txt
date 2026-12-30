@@ -1,1 +1,9 @@
-#|7084|株式会社Ｓｍｉｌｅ　Ｈｏｌｄｉｎｇｓ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7084|株式会社Ｓｍｉｌｅ　Ｈｏｌｄｉｎｇｓ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Total (single segment)|5326776000|-132707000|2019-03-31
+B|2020|Total (single segment)|7275973000|-323257000|2020-03-31
+B|2021|Total (single segment)|9113368000|-382178000|2021-03-31
+B|2022|Total (single segment)|10659121000|-214797000|2022-03-31
+B|2023|Total (single segment)|11860760000|-31681000|2023-03-31
+B|2024|Total (single segment)|12867361000|232795000|2024-03-31
+B|2025|Total (single segment)|13656500000|410583000|2025-03-31
+B|2026|Total (single segment)|14517193000|370124000|2026-03-31

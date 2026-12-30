@@ -1,1 +1,8 @@
-#|7096|株式会社ステムセル研究所||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7096|株式会社ステムセル研究所|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Total (single segment)|1676456000|382327000|2020-03-31
+B|2021|Total (single segment)|1409515000|86879000|2021-03-31
+B|2022|Total (single segment)|1781943000|226952000|2022-03-31
+B|2023|Total (single segment)|2091293000|297560000|2023-03-31
+B|2024|Total (single segment)|2481193000|413759000|2024-03-31
+B|2025|Total (single segment)|2679175000|418509000|2025-03-31
+B|2026|Total (single segment)|2811344000|202657000|2026-03-31

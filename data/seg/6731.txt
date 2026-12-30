@@ -1,4 +1,4 @@
-#|6731|株式会社ピクセラ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|6731|株式会社ピクセラ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Audio and Visual appliance|1565692000|-203287000|2018-09-30
 B|2018|Home|985525000|-2477000|2018-09-30
 B|2019|Audio and Visual appliance|2979800000|-480778000|2019-09-30

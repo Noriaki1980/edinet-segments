@@ -1,1 +1,9 @@
-#|7073|株式会社ジェイック||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7073|株式会社ジェイック|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-01-31 · 8 FYs
+B|2019|Total (single segment)|2702050000|231871000|2019-01-31
+B|2020|Total (single segment)|3030857000|341210000|2020-01-31
+B|2021|Total (single segment)|2241304000|-281423000|2021-01-31
+B|2022|Total (single segment)|2593430000|91125000|2022-01-31
+B|2023|Total (single segment)|3206698000|214961000|2023-01-31
+B|2024|Total (single segment)|3675891000|52492000|2024-01-31
+B|2025|Total (single segment)|4190221000|238197000|2025-01-31
+B|2026|Total (single segment)|4475801000|203413000|2026-01-31

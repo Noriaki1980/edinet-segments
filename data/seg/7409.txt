@@ -1,1 +1,6 @@
-#|7409|ＡｅｒｏＥｄｇｅ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7409|ＡｅｒｏＥｄｇｅ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 5 FYs
+B|2022|Total (single segment)|1964694000|-124236000|2022-06-30
+B|2023|Total (single segment)|2920991000|479468000|2023-06-30
+B|2024|Total (single segment)|3350387000|705462000|2024-06-30
+B|2025|Total (single segment)|3602276000|655174000|2025-06-30
+B|2026|Total (single segment)|5084657000|1145382000|2026-06-30

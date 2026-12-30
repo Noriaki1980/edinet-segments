@@ -1,4 +1,4 @@
-#|6674|株式会社 ジーエス・ユアサ コーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6674|株式会社 ジーエス・ユアサ コーポレーション|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Domestic Operations|89240000000|6143000000|2018-03-31
 B|2018|Overseas Operations|187625000000|9407000000|2018-03-31
 B|2018|Automotive Batteries|276866000000|15551000000|2018-03-31

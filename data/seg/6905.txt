@@ -1,4 +1,4 @@
-#|6905|コーセル株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-20 · 9 FYs
+#|6905|コーセル株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-20 · 9 FYs
 B|2018|Segment to manufacture and sell in Japan|19920116000|4078891000|2018-05-20
 B|2018|Segment to sell in North America|2477370000|222491000|2018-05-20
 B|2018|Segment to sell in Europe|1062374000|9387000|2018-05-20

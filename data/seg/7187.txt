@@ -1,4 +1,4 @@
-#|7187|ジェイリース株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7187|ジェイリース株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Rent obligation guarantee business|4887303000|401434000|2018-03-31
 B|2018|Real estate intermediary|135624000|6087000|2018-03-31
 B|2019|Rent obligation guarantee business|5947536000|262463000|2019-03-31

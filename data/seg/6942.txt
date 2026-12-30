@@ -1,4 +1,4 @@
-#|6942|株式会社ソフィアホールディングス|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6942|株式会社ソフィアホールディングス|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Internet Related Business|1278969000|160808000|2018-03-31
 B|2018|Telecommunications Business|2275533000|321802000|2018-03-31
 B|2018|Health Care Information Service Business|226055000|-37542000|2018-03-31

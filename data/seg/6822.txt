@@ -1,4 +1,4 @@
-#|6822|大井電気株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6822|大井電気株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Information and communication apparatus production sale business|12729472000|-337120000|2018-03-31
 B|2018|Network construction maintenance business|11101061000|375671000|2018-03-31
 B|2019|Information and communication apparatus production sale business|11242811000|-1810169000|2019-03-31

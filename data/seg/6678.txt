@@ -1,1 +1,10 @@
-#|6678|株式会社テクノメディカ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6678|株式会社テクノメディカ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|8654247000|1491641000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|9332420000|1517792000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|9810534000|1257753000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|9040115000|1607791000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|9699077000|1861868000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|9367586000|1649453000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|10283851000|1840235000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|9905864000|1300389000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|11236606000|1668321000|2026-03-31

@@ -1,1 +1,3 @@
-#|710A|株式会社ＧＲＯＷＴＨ　ＶＥＲＳＥ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|710A|株式会社GROWTH VERSE|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 2 FYs
+B|2025|Total (single segment)|1873795000|-263156000|2025-09-30
+B|2026|Total (single segment)|3748914000|988009000|2026-09-30

@@ -1,4 +1,4 @@
-#|7362|株式会社Ｔ．Ｓ．Ｉ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 7 FYs
+#|7362|株式会社Ｔ．Ｓ．Ｉ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
 B|2019|Nursing care business|1962572000|143371000|2019-12-31
 B|2019|Real estate business|422903000|19897000|2019-12-31
 B|2020|Nursing care business|2436170000|125977000|2020-12-31

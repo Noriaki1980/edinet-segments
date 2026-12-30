@@ -1,4 +1,4 @@
-#|7037|株式会社テノ．ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|7037|株式会社テノ．ホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Public child care service|4379960000|239622000|2017-12-31
 B|2017|Entrusted child care service|2081185000|117096000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|217792000|29252000|2017-12-31

@@ -1,4 +1,4 @@
-#|7021|株式会社ニッチツ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7021|株式会社ニッチツ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Machinery Business|5755028000|309142000|2018-03-31
 B|2018|Mineral Resources|2160707000|-78697000|2018-03-31
 B|2018|Real Estate Business|139995000|63726000|2018-03-31

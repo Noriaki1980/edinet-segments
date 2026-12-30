@@ -1,4 +1,4 @@
-#|7038|フロンティア・マネジメント株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 4 FYs
+#|7038|フロンティア・マネジメント株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 4 FYs
 B|2022|Consulting / Advisory segment|7912655000|1099403000|2022-12-31
 B|2022|Investment segment|3000000|-191272000|2022-12-31
 B|2023|Consulting / Advisory segment|10003683000|1645950000|2023-12-31

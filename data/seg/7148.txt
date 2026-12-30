@@ -1,4 +1,4 @@
-#|7148|株式会社ＦＰＧ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|7148|株式会社ＦＰＧ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2017|FPG|19874436000|13866227000|2017-09-30
 B|2017|FPG Securities|202563000|-29852000|2017-09-30
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|994805000|34624000|2017-09-30

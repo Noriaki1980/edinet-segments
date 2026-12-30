@@ -1,4 +1,4 @@
-#|6804|ホシデン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6804|ホシデン株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Electro-mechanical Components|264453000000|11706000000|2018-03-31
 B|2018|Acoustic Components|18206000000|1732000000|2018-03-31
 B|2018|Display Components|10222000000|494000000|2018-03-31

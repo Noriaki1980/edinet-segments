@@ -1,4 +1,4 @@
-#|6807|日本航空電子工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6807|日本航空電子工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Connector|231591000000|23275000000|2018-03-31
 B|2018|User interface solutions|8592000000|809000000|2018-03-31
 B|2018|Aerospace|12908000000|728000000|2018-03-31

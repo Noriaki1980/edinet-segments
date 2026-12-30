@@ -1,1 +1,10 @@
-#|7044|株式会社ピアラ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7044|株式会社ピアラ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|7291412000|31080000|2017-12-31
+B|2018|Total (single segment)|10585472000|324863000|2018-12-31
+B|2019|Total (single segment)|13566089000|408032000|2019-12-31
+B|2020|Total (single segment)|14585626000|503636000|2020-12-31
+B|2021|Total (single segment)|12656671000|-136052000|2021-12-31
+B|2022|Total (single segment)|11775448000|-110771000|2022-12-31
+B|2023|Total (single segment)|9064841000|-383730000|2023-12-31
+B|2024|Total (single segment)|13488568000|-149432000|2024-12-31
+B|2025|Total (single segment)|15731198000|40536000|2025-12-31

@@ -1,1 +1,9 @@
-#|7093|アディッシュ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7093|アディッシュ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 8 FYs
+B|2018|Total (single segment)|2160050000|47383000|2018-12-31
+B|2019|Total (single segment)|2501927000|130742000|2019-12-31
+B|2020|Total (single segment)|2723203000|7483000|2020-12-31
+B|2021|Total (single segment)|2992674000|51839000|2021-12-31
+B|2022|Total (single segment)|3420367000|98080000|2022-12-31
+B|2023|Total (single segment)|3520743000|-171889000|2023-12-31
+B|2024|Total (single segment)|3592309000|-132362000|2024-12-31
+B|2025|Total (single segment)|3696018000|2453000|2025-12-31

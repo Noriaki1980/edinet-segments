@@ -1,4 +1,4 @@
-#|7269|スズキ株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7269|スズキ株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Automobile business|3435802000000|355027000000|2018-03-31
 B|2018|Motorcycle business|246362000000|4606000000|2018-03-31
 B|2018|Marine business, etc.|75053000000|14548000000|2018-03-31

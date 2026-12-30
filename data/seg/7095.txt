@@ -1,4 +1,4 @@
-#|7095|株式会社Ｍａｃｂｅｅ　Ｐｌａｎｅｔ|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-04-30 · 6 FYs
+#|7095|株式会社Ｍａｃｂｅｅ　Ｐｌａｎｅｔ|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-04-30 · 6 FYs
 B|2021|Analytics Consulting business|9479251000|1072758000|2021-04-30
 B|2021|Marketing Technology business|299815000|124724000|2021-04-30
 B|2022|Analytics Consulting business|13499584000|1385717000|2022-04-30

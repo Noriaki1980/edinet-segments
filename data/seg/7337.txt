@@ -1,4 +1,4 @@
-#|7337|株式会社ひろぎんホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 6 FYs
+#|7337|株式会社ひろぎんホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
 B|2021|Banking|106014000000|31080000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9463000000|13118000000|2021-03-31
 B|2022|Banking|110442000000|22882000000|2022-03-31

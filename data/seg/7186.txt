@@ -1,1 +1,10 @@
-#|7186|株式会社横浜フィナンシャルグループ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7186|株式会社横浜フィナンシャルグループ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|1004508000000||2018-03-31
+B|2019|Total (single segment)|397254000000||2019-03-31
+B|2020|Total (single segment)|517397000000||2020-03-31
+B|2021|Total (single segment)|1413238000000||2021-03-31
+B|2022|Total (single segment)|1258515000000||2022-03-31
+B|2023|Total (single segment)|615316000000||2023-03-31
+B|2024|Total (single segment)|554388000000||2024-03-31
+B|2025|Total (single segment)|466168000000||2025-03-31
+B|2026|Total (single segment)|700702000000||2026-03-31

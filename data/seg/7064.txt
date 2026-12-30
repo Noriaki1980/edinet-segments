@@ -1,1 +1,9 @@
-#|7064|株式会社ハウテレビジョン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7064|株式会社ハウテレビジョン|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-01-31 · 8 FYs
+B|2019|Total (single segment)|658529000|72349000|2019-01-31
+B|2020|Total (single segment)|834502000|91138000|2020-01-31
+B|2021|Total (single segment)|868432000|-215005000|2021-01-31
+B|2022|Total (single segment)|1144334000|46700000|2022-01-31
+B|2023|Total (single segment)|1543162000|396384000|2023-01-31
+B|2024|Total (single segment)|1842042000|406936000|2024-01-31
+B|2025|Total (single segment)|2166937000|402369000|2025-01-31
+B|2026|Total (single segment)|2558118000|251403000|2026-01-31

@@ -1,4 +1,4 @@
-#|6925|ウシオ電機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6925|ウシオ電機株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Light sources business|72412000000|10402000000|2018-03-31
 B|2018|Equipment business|97656000000|-509000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3428000000|129000000|2018-03-31

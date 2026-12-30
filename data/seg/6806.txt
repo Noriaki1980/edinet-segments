@@ -1,4 +1,4 @@
-#|6806|ヒロセ電機株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6806|ヒロセ電機株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Multi-Pin connector|107153000000|26407000000|2018-03-31
 B|2018|Coaxial connector|12731000000|2081000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5395000000|161000000|2018-03-31

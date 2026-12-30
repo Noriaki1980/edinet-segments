@@ -1,1 +1,10 @@
-#|7172|株式会社ジャパンインベストメントアドバイザー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7172|株式会社ジャパンインベストメントアドバイザー|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|8568766000|4707091000|2017-12-31
+B|2018|Total (single segment)|15226912000|8936034000|2018-12-31
+B|2019|Total (single segment)|16647367000|8188416000|2019-12-31
+B|2020|Total (single segment)|17707000000|7009000000|2020-12-31
+B|2021|Total (single segment)|14105000000|3773000000|2021-12-31
+B|2022|Total (single segment)|18045000000|1298000000|2022-12-31
+B|2023|Total (single segment)|21818000000|5492000000|2023-12-31
+B|2024|Total (single segment)|31129000000|12110000000|2024-12-31
+B|2025|Total (single segment)|38738000000|18884000000|2025-12-31

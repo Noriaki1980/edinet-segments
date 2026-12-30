@@ -1,1 +1,10 @@
-#|7422|東邦レマック株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7422|東邦レマック株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-20 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|11446358000|-35548000|2017-12-20
+B|2018|Total, non-consolidated (single segment)|10871124000|-252555000|2018-12-20
+B|2019|Total, non-consolidated (single segment)|9251191000|-205480000|2019-12-20
+B|2020|Total, non-consolidated (single segment)|6728159000|-262788000|2020-12-20
+B|2021|Total, non-consolidated (single segment)|6338928000|-233603000|2021-12-20
+B|2022|Total, non-consolidated (single segment)|6376232000|-251893000|2022-12-20
+B|2023|Total, non-consolidated (single segment)|5096055000|-208419000|2023-12-20
+B|2024|Total, non-consolidated (single segment)|4757089000|6430000|2024-12-20
+B|2025|Total, non-consolidated (single segment)|4547599000|-120634000|2025-12-20

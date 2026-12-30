@@ -1,1 +1,10 @@
-#|6750|エレコム株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6750|エレコム株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|93546143000|10193187000|2018-03-31
+B|2019|Total (single segment)|99362513000|12680744000|2019-03-31
+B|2020|Total (single segment)|100861000000|14121000000|2020-03-31
+B|2021|Total (single segment)|108053000000|15942000000|2021-03-31
+B|2022|Total (single segment)|107358000000|13945000000|2022-03-31
+B|2023|Total (single segment)|103727000000|11305000000|2023-03-31
+B|2024|Total (single segment)|110169000000|12380000000|2024-03-31
+B|2025|Total (single segment)|118007000000|13531000000|2025-03-31
+B|2026|Total (single segment)|132132000000|15524000000|2026-03-31

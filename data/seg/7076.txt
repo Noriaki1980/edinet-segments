@@ -1,1 +1,10 @@
-#|7076|名南Ｍ＆Ａ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7076|名南Ｍ＆Ａ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total (single segment)|469260000|33333000|2018-09-30
+B|2019|Total (single segment)|800964000|236187000|2019-09-30
+B|2020|Total (single segment)|1250362000|370348000|2020-09-30
+B|2021|Total (single segment)|1365693000|255941000|2021-09-30
+B|2022|Total (single segment)|1382854000|352112000|2022-09-30
+B|2023|Total (single segment)|1453440000|186221000|2023-09-30
+B|2024|Total (single segment)|1924183000|563512000|2024-09-30
+B|2025|Total (single segment)|1487676000|-22564000|2025-09-30
+B|2026|Total (single segment)|1641969000|132353000|2026-09-30

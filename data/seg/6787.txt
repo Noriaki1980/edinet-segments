@@ -1,1 +1,10 @@
-#|6787|株式会社メイコー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6787|株式会社メイコー|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|108542000000|7457000000|2018-03-31
+B|2019|Total (single segment)|118910000000|8926000000|2019-03-31
+B|2020|Total (single segment)|115479000000|5189000000|2020-03-31
+B|2021|Total (single segment)|119257000000|6657000000|2021-03-31
+B|2022|Total (single segment)|151275000000|13255000000|2022-03-31
+B|2023|Total (single segment)|167276000000|9575000000|2023-03-31
+B|2024|Total (single segment)|179458000000|11660000000|2024-03-31
+B|2025|Total (single segment)|206806000000|19083000000|2025-03-31
+B|2026|Total (single segment)|240574000000|24572000000|2026-03-31

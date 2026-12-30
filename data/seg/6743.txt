@@ -1,4 +1,4 @@
-#|6743|大同信号株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6743|大同信号株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Railway signal related|19113636000|2197589000|2018-03-31
 B|2018|Industrial equipment related|1755298000|102722000|2018-03-31
 B|2018|Real estate related|408122000|182608000|2018-03-31

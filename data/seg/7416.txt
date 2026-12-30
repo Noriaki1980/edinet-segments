@@ -1,1 +1,10 @@
-#|7416|株式会社はるやまホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7416|株式会社はるやまホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|57071749000|2413213000|2018-03-31
+B|2019|Total (single segment)|55554647000|1829722000|2019-03-31
+B|2020|Total (single segment)|50582573000|376490000|2020-03-31
+B|2021|Total (single segment)|38220683000|-3687447000|2021-03-31
+B|2022|Total (single segment)|36685290000|-2787616000|2022-03-31
+B|2023|Total (single segment)|36892858000|739748000|2023-03-31
+B|2024|Total (single segment)|35915837000|927107000|2024-03-31
+B|2025|Total (single segment)|36135998000|625676000|2025-03-31
+B|2026|Total (single segment)|35212653000|-657970000|2026-03-31

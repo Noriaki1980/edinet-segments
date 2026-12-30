@@ -1,1 +1,8 @@
-#|7345|株式会社アイ・パートナーズフィナンシャル||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7345|株式会社アイ・パートナーズフィナンシャル|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Total (single segment)|2467009000|6127000|2020-03-31
+B|2021|Total (single segment)|4034438000|245496000|2021-03-31
+B|2022|Total (single segment)|3806967000|116867000|2022-03-31
+B|2023|Total (single segment)|3000131000|-121005000|2023-03-31
+B|2024|Total (single segment)|3733084000|13734000|2024-03-31
+B|2025|Total (single segment)|3797196000|-1982000|2025-03-31
+B|2026|Total (single segment)|4584869000|110239000|2026-03-31

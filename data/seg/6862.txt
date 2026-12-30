@@ -1,4 +1,4 @@
-#|6862|ミナトホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6862|ミナトホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Device related|11826217000|391515000|2018-03-31
 B|2018|Touch panel related|725204000|118010000|2018-03-31
 B|2018|System development related|575921000|36968000|2018-03-31

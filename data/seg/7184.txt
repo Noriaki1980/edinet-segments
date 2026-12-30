@@ -1,4 +1,4 @@
-#|7184|株式会社富山第一銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7184|株式会社富山第一銀行|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Banking services|28145000000|7439000000|2018-03-31
 B|2018|Leasing business|3951000000|153000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|609000000|257000000|2018-03-31

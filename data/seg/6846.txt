@@ -1,4 +1,4 @@
-#|6846|株式会社中央製作所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+#|6846|株式会社中央製作所|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-03-31 · 6 FYs
 B|2017|Power supply equipment|1354697000|401717000|2017-03-31
 B|2017|Surface treatment processor|1575319000|158488000|2017-03-31
 B|2017|Electric welder|973111000|178838000|2017-03-31

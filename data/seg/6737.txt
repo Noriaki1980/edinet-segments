@@ -1,1 +1,10 @@
-#|6737|ＥＩＺＯ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6737|EIZO株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|84057000000|8554000000|2018-03-31
+B|2019|Total (single segment)|72944000000|5370000000|2019-03-31
+B|2020|Total (single segment)|76480000000|6441000000|2020-03-31
+B|2021|Total (single segment)|76565000000|7935000000|2021-03-31
+B|2022|Total (single segment)|86789000000|11299000000|2022-03-31
+B|2023|Total (single segment)|80849000000|5002000000|2023-03-31
+B|2024|Total (single segment)|80471000000|3908000000|2024-03-31
+B|2025|Total (single segment)|80493000000|3706000000|2025-03-31
+B|2026|Total (single segment)|81308000000|2365000000|2026-03-31

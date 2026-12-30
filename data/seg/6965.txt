@@ -1,4 +1,4 @@
-#|6965|浜松ホトニクス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|6965|浜松ホトニクス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Electron tube|56184000000|19697000000|2018-09-30
 B|2018|Opto-semiconductor|66569000000|21320000000|2018-09-30
 B|2018|Imaging and measurement instruments|17145000000|3584000000|2018-09-30

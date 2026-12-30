@@ -1,4 +1,4 @@
-#|7060|ギークス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7060|ギークス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|IT job matching business|921007000|499725000|2018-03-31
 B|2018|IT human resource development business|161648000|34871000|2018-03-31
 B|2018|Game business|1266860000|170593000|2018-03-31

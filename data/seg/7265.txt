@@ -1,1 +1,10 @@
-#|7265|エイケン工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7265|エイケン工業株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-10-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|5676723000|486073000|2017-10-31
+B|2018|Total, non-consolidated (single segment)|5957236000|502041000|2018-10-31
+B|2019|Total, non-consolidated (single segment)|5947841000|461917000|2019-10-31
+B|2020|Total, non-consolidated (single segment)|5387686000|248585000|2020-10-31
+B|2021|Total, non-consolidated (single segment)|6802846000|567591000|2021-10-31
+B|2022|Total, non-consolidated (single segment)|6954799000|339327000|2022-10-31
+B|2023|Total, non-consolidated (single segment)|6796633000|116405000|2023-10-31
+B|2024|Total, non-consolidated (single segment)|7284910000|279762000|2024-10-31
+B|2025|Total, non-consolidated (single segment)|8100115000|411189000|2025-10-31

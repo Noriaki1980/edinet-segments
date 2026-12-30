@@ -1,4 +1,4 @@
-#|7359|株式会社東京通信グループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 7 FYs
+#|7359|株式会社東京通信グループ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
 B|2019|Application business|1351510000|335495000|2019-12-31
 B|2019|Advertising agency|283632000|198718000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4945000|-32972000|2019-12-31

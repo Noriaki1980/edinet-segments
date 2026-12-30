@@ -1,1 +1,10 @@
-#|6864|株式会社エヌエフホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6864|株式会社エヌエフホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|10098244000|1102807000|2018-03-31
+B|2019|Total (single segment)|12011876000|1424174000|2019-03-31
+B|2020|Total (single segment)|13231498000|1532099000|2020-03-31
+B|2021|Total (single segment)|10651004000|704857000|2021-03-31
+B|2022|Total (single segment)|10148534000|952042000|2022-03-31
+B|2023|Total (single segment)|9642053000|467682000|2023-03-31
+B|2024|Total (single segment)|9399509000|418904000|2024-03-31
+B|2025|Total (single segment)|9083365000|547578000|2025-03-31
+B|2026|Total (single segment)|9138062000|945669000|2026-03-31

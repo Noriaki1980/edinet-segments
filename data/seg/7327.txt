@@ -1,4 +1,4 @@
-#|7327|株式会社第四北越フィナンシャルグループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 8 FYs
+#|7327|株式会社第四北越フィナンシャルグループ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
 B|2019|Banking business|95117000000|19849000000|2019-03-31
 B|2019|Leasing business|19676000000|1034000000|2019-03-31
 B|2019|Securities business|4200000000|1497000000|2019-03-31
