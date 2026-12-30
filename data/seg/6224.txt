@@ -1,4 +1,4 @@
-#|6224|株式会社ＪＲＣ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 5 FYs
+#|6224|株式会社ＪＲＣ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 5 FYs
 B|2023|Conveyor business|8457397000|1264341000|2023-02-28
 B|2023|Robot SI business|503767000|-12013000|2023-02-28
 B|2024|Conveyor business|7233097000|1669947000|2024-02-28

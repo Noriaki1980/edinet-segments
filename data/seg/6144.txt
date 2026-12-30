@@ -1,4 +1,4 @@
-#|6144|西部電機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6144|西部電機株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Distribution equipment business|7816399000|669514000|2018-03-31
 B|2018|Industrial machine business|5625701000|372866000|2018-03-31
 B|2018|Precision machine business|8871751000|866360000|2018-03-31

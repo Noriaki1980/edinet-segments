@@ -1,4 +1,4 @@
-#|6454|マックス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6454|マックス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Office equipment|22566000000|4266000000|2018-03-31
 B|2018|Industrial equipment|42313000000|1829000000|2018-03-31
 B|2018|HCR equipment|3257000000|43000000|2018-03-31

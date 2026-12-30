@@ -1,1 +1,10 @@
-#|6402|兼松エンジニアリング株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6402|兼松エンジニアリング株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|10360876000|852648000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|10611973000|863925000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|11700392000|1013896000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|11606947000|1081670000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|11871124000|1026158000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|11335810000|709332000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|12403939000|808716000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|13300759000|954440000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|14097938000|1341516000|2026-03-31

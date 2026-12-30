@@ -1,1 +1,10 @@
-#|6246|株式会社テクノスマート||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6246|株式会社テクノスマート|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|14285406000|1262615000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|17492151000|2347573000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|16785163000|3103143000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|8069755000|836066000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|16939242000|1642777000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|19677406000|2232785000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|19242406000|2588248000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|21578662000|3512488000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|20737290000|2971160000|2026-03-31

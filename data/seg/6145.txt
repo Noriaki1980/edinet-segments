@@ -1,4 +1,4 @@
-#|6145|ＮＩＴＴＯＫＵ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6145|ＮＩＴＴＯＫＵ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Winding system and mechatronics|29389101000|4688217000|2018-03-31
 B|2018|Contactless IC tag and card|1302861000|311743000|2018-03-31
 B|2019|Winding system and mechatronics|30861504000|4723784000|2019-03-31

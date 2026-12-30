@@ -1,1 +1,10 @@
-#|6156|株式会社エーワン精密||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6156|株式会社エーワン精密|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|2039958000|598195000|2018-06-30
+B|2019|Total, non-consolidated (single segment)|2084201000|636806000|2019-06-30
+B|2020|Total, non-consolidated (single segment)|1760226000|451422000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|1669853000|378807000|2021-06-30
+B|2022|Total, non-consolidated (single segment)|1868061000|433071000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|1755258000|275539000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|1601549000|164557000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|1590845000|84655000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|1682072000|235817000|2026-06-30

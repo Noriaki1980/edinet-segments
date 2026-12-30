@@ -1,1 +1,10 @@
-#|6620|宮越ホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6620|宮越ホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|1344000000|900000000|2018-03-31
+B|2019|Total (single segment)|1465000000|1027000000|2019-03-31
+B|2020|Total (single segment)|1489000000|973000000|2020-03-31
+B|2021|Total (single segment)|1619000000|1043000000|2021-03-31
+B|2022|Total (single segment)|1407000000|499000000|2022-03-31
+B|2023|Total (single segment)|1319000000|466000000|2023-03-31
+B|2024|Total (single segment)|1137000000|421000000|2024-03-31
+B|2025|Total (single segment)|1030000000|284000000|2025-03-31
+B|2026|Total (single segment)|391000000|-333000000|2026-03-31

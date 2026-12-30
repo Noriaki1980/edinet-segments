@@ -1,4 +1,4 @@
-#|6199|株式会社セラク|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 9 FYs
+#|6199|株式会社セラク|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-08-31 · 9 FYs
 B|2018|Information technology infrastructure|5067450000|543565000|2018-08-31
 B|2018|Web marketing communication|1848136000|216110000|2018-08-31
 B|2018|Smart solution|1762937000|229856000|2018-08-31

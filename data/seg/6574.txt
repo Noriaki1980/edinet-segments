@@ -1,4 +1,4 @@
-#|6574|株式会社コンヴァノ|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6574|株式会社コンヴァノ|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Nail business|1998287000|143629000|2018-03-31
 B|2018|Media business|10893000|410000|2018-03-31
 B|2019|Nail business|2228300000|145238000|2019-03-31

@@ -1,1 +1,8 @@
-#|6613|株式会社ＱＤレーザ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6613|株式会社QDレーザ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Total, non-consolidated (single segment)|756633000|-1207239000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|895620000|-654825000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|1101346000|-931547000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|1159479000|-556770000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|1247485000|-604014000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|1308870000|-445689000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|1372801000|-326213000|2026-03-31

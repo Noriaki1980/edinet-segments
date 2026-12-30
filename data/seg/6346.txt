@@ -1,1 +1,10 @@
-#|6346|キクカワエンタープライズ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6346|キクカワエンタープライズ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|4005263000|387301000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|7440303000|1840000000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|4920900000|640408000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|4453045000|712194000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|4175313000|328788000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|4132500000|437587000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|5486899000|772580000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|5533700000|1024214000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|3859017000|377771000|2026-03-31

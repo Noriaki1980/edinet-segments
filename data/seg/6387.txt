@@ -1,1 +1,10 @@
-#|6387|サムコ　株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6387|サムコ 株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|5466483000|638254000|2018-07-31
+B|2019|Total, non-consolidated (single segment)|4936132000|327749000|2019-07-31
+B|2020|Total, non-consolidated (single segment)|5869982000|902233000|2020-07-31
+B|2021|Total, non-consolidated (single segment)|5746666000|989423000|2021-07-31
+B|2022|Total, non-consolidated (single segment)|6401870000|1371206000|2022-07-31
+B|2023|Total, non-consolidated (single segment)|7830591000|1858994000|2023-07-31
+B|2024|Total, non-consolidated (single segment)|8203159000|2017161000|2024-07-31
+B|2025|Total, non-consolidated (single segment)|9342282000|2342740000|2025-07-31
+B|2026|Total, non-consolidated (single segment)|10800467000|3004541000|2026-07-31

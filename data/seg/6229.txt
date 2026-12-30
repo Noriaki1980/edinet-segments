@@ -1,1 +1,8 @@
-#|6229|株式会社オーケーエム||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6229|株式会社オーケーエム|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Total (single segment)|8852118000|892863000|2020-03-31
+B|2021|Total (single segment)|8759358000|1009302000|2021-03-31
+B|2022|Total (single segment)|8456374000|662532000|2022-03-31
+B|2023|Total (single segment)|9164286000|823244000|2023-03-31
+B|2024|Total (single segment)|9484631000|667842000|2024-03-31
+B|2025|Total (single segment)|10438263000|783574000|2025-03-31
+B|2026|Total (single segment)|11114278000|1295129000|2026-03-31

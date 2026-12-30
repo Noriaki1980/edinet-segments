@@ -1,4 +1,4 @@
-#|6309|巴工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
+#|6309|巴工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-10-31 · 9 FYs
 B|2017|Machinery manufacturing and sales|10241914000|528306000|2017-10-31
 B|2017|Chemical industry products sales|30851273000|1670063000|2017-10-31
 B|2018|Machinery manufacturing and sales|11172075000|593599000|2018-10-31

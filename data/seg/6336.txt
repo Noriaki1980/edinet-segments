@@ -1,4 +1,4 @@
-#|6336|株式会社石井表記|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 9 FYs
+#|6336|株式会社石井表記|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-01-31 · 9 FYs
 B|2018|Electronic device parts manufacturing equipment|5388463000|888941000|2018-01-31
 B|2018|Displays and electronic parts|7452902000|382296000|2018-01-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11534000|241000|2018-01-31

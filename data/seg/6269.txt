@@ -1,1 +1,10 @@
-#|6269|三井海洋開発株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6269|三井海洋開発株式会社|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|191182000000|11448000000|2017-12-31
+B|2018|Total (single segment)|221909000000|14928000000|2018-12-31
+B|2019|Total (single segment)|332644000000|-4841000000|2019-12-31
+B|2020|Total (single segment)|309925000000|-21614000000|2020-12-31
+B|2021|Total (single segment)|3899748000|-317552000|2021-12-31
+B|2022|Total (single segment)|2739762000|75330000|2022-12-31
+B|2023|Total (single segment)|3574924000|192938000|2023-12-31
+B|2024|Total (single segment)|4186461000|322901000|2024-12-31
+B|2025|Total (single segment)|4581232000|437607000|2025-12-31

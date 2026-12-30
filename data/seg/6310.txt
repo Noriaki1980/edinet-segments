@@ -1,1 +1,10 @@
-#|6310|井関農機株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6310|井関農機株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|158382000000|3953000000|2017-12-31
+B|2018|Total (single segment)|155955000000|3179000000|2018-12-31
+B|2019|Total (single segment)|149899000000|2745000000|2019-12-31
+B|2020|Total (single segment)|149304000000|2084000000|2020-12-31
+B|2021|Total (single segment)|158192000000|4147000000|2021-12-31
+B|2022|Total (single segment)|166629000000|3534000000|2022-12-31
+B|2023|Total (single segment)|169916000000|2253000000|2023-12-31
+B|2024|Total (single segment)|168425000000|1920000000|2024-12-31
+B|2025|Total (single segment)|185770000000|4225000000|2025-12-31

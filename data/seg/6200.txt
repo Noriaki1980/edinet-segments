@@ -1,1 +1,10 @@
-#|6200|株式会社インソース||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6200|株式会社インソース|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total (single segment)|4536440000|937851000|2018-09-30
+B|2019|Total (single segment)|5608361000|1303527000|2019-09-30
+B|2020|Total (single segment)|5119777000|784359000|2020-09-30
+B|2021|Total (single segment)|7501115000|2404264000|2021-09-30
+B|2022|Total (single segment)|9418481000|3367383000|2022-09-30
+B|2023|Total (single segment)|10783695000|3941374000|2023-09-30
+B|2024|Total (single segment)|12474662000|4937091000|2024-09-30
+B|2025|Total (single segment)|14510945000|5978600000|2025-09-30
+B|2026|Total (single segment)|15556680000|6161812000|2026-09-30

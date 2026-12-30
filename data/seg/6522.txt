@@ -1,4 +1,4 @@
-#|6522|株式会社アスタリスク|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 7 FYs
+#|6522|株式会社アスタリスク|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-08-31 · 7 FYs
 B|2020|AsReader business|1073227000|178307000|2020-08-31
 B|2020|System integration business|324927000|78025000|2020-08-31
 B|2021|AsReader business|1467230000|366919000|2021-08-31

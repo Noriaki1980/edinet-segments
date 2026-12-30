@@ -1,4 +1,4 @@
-#|6247|株式会社日阪製作所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6247|株式会社日阪製作所|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Heat exchanger division|10233307000|989235000|2018-03-31
 B|2018|Process engineering division|10708440000|458235000|2018-03-31
 B|2018|Valve division|3536715000|140807000|2018-03-31

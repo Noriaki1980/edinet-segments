@@ -1,4 +1,4 @@
-#|6302|住友重機械工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|6302|住友重機械工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2019|Machinery components|133426000000|11069000000|2019-03-31
 B|2019|Precision machinery|185688000000|17682000000|2019-03-31
 B|2019|Construction machinery|290472000000|21957000000|2019-03-31

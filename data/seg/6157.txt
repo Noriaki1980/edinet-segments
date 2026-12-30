@@ -1,1 +1,10 @@
-#|6157|日進工具株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6157|日進工具株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|9767421000|2695923000|2018-03-31
+B|2019|Total (single segment)|10476459000|2879760000|2019-03-31
+B|2020|Total (single segment)|9531038000|2219218000|2020-03-31
+B|2021|Total (single segment)|8100276000|1512823000|2021-03-31
+B|2022|Total (single segment)|9524936000|2111555000|2022-03-31
+B|2023|Total (single segment)|9656612000|2108615000|2023-03-31
+B|2024|Total (single segment)|9040349000|1867366000|2024-03-31
+B|2025|Total (single segment)|9431090000|1767266000|2025-03-31
+B|2026|Total (single segment)|9494091000|1959640000|2026-03-31

@@ -1,1 +1,10 @@
-#|6150|タケダ機械株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6150|タケダ機械株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Total (single segment)|5374704000|651078000|2018-05-31
+B|2019|Total (single segment)|6141621000|843124000|2019-05-31
+B|2020|Total (single segment)|5056410000|532863000|2020-05-31
+B|2021|Total (single segment)|3500164000|102891000|2021-05-31
+B|2022|Total (single segment)|4444438000|373459000|2022-05-31
+B|2023|Total (single segment)|4689021000|383779000|2023-05-31
+B|2024|Total (single segment)|5464515000|636367000|2024-05-31
+B|2025|Total (single segment)|4890771000|431528000|2025-05-31
+B|2026|Total (single segment)|5079148000|432635000|2026-05-31

@@ -1,4 +1,4 @@
-#|6493|株式会社ＮＩＴＴＡＮ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6493|株式会社ＮＩＴＴＡＮ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Miniature engine valves|36016920000|2690458000|2018-03-31
 B|2018|Vessel parts|3294208000|102665000|2018-03-31
 B|2018|Variable valve actuation, cogwheel and PBW|4051751000|-393759000|2018-03-31

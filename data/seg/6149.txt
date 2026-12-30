@@ -1,4 +1,4 @@
-#|6149|株式会社小田原エンジニアリング|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|6149|株式会社小田原エンジニアリング|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Coil winding machine|8335316000|1475987000|2017-12-31
 B|2017|Blower and housing equipment|4487810000|135164000|2017-12-31
 B|2018|Coil winding machine|8432701000|1416132000|2018-12-31

@@ -1,4 +1,4 @@
-#|6436|アマノ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6436|アマノ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Time information system business|91268000000|13044000000|2018-03-31
 B|2018|Environment related system business|33136000000|5189000000|2018-03-31
 B|2019|Time information system business|96665000000|13590000000|2019-03-31

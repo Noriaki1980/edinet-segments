@@ -1,4 +1,4 @@
-#|6551|株式会社ツナググループ・ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|6551|株式会社ツナググループ・ホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Personnel service business|6304449000|1862000|2018-09-30
 B|2018|Media service business|1625440000|207920000|2018-09-30
 B|2018|Retail service business|738831000|-8305000|2018-09-30

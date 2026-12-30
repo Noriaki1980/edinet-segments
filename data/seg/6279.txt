@@ -1,1 +1,10 @@
-#|6279|株式会社瑞光||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6279|株式会社瑞光|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-20 · 9 FYs
+B|2018|Total (single segment)|22093145000|673197000|2018-02-20
+B|2019|Total (single segment)|26424762000|2077961000|2019-02-20
+B|2020|Total (single segment)|27608592000|2429636000|2020-02-20
+B|2021|Total (single segment)|23087478000|1892290000|2021-02-20
+B|2022|Total (single segment)|23580821000|2145907000|2022-02-20
+B|2023|Total (single segment)|26505170000|1803325000|2023-02-20
+B|2024|Total (single segment)|21737710000|1027672000|2024-02-20
+B|2025|Total (single segment)|19950779000|-307043000|2025-02-20
+B|2026|Total (single segment)|21170251000|162723000|2026-02-20

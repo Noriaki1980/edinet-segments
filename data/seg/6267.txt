@@ -1,4 +1,4 @@
-#|6267|ゼネラルパッカー株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-07-31 · 9 FYs
+#|6267|ゼネラルパッカー株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-07-31 · 9 FYs
 B|2018|Package machine|6163977000|354949000|2018-07-31
 B|2018|Production machine|934117000|16559000|2018-07-31
 B|2019|Package machine|6929106000|683663000|2019-07-31

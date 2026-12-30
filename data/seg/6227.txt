@@ -1,4 +1,4 @@
-#|6227|AIメカテック株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 7 FYs
+#|6227|AIメカテック株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 7 FYs
 B|2020|IJP solutions business|558951000|-139720000|2020-06-30
 B|2020|Semiconductor-related business|1657650000|353422000|2020-06-30
 B|2020|LCD business|12304722000|1088617000|2020-06-30

@@ -1,4 +1,4 @@
-#|6345|株式会社アイチコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6345|株式会社アイチコーポレーション|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Specially-equipped vehicle|49628766000|11160669000|2018-03-31
 B|2018|Used car|528534000|143610000|2018-03-31
 B|2018|Parts and repair|11014209000|2966005000|2018-03-31

@@ -1,4 +1,4 @@
-#|6625|JALCOホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6625|JALCOホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Money lending business|138129000|111878000|2018-03-31
 B|2018|Real estate rental business|393741000|110439000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20973000|20973000|2018-03-31

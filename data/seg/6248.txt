@@ -1,1 +1,10 @@
-#|6248|株式会社横田製作所||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6248|株式会社横田製作所|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|1746427000|282178000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|1759698000|263291000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|1733848000|247517000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|1829186000|269799000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|1727083000|234672000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|1777301000|252217000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|2049864000|364983000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|2276777000|455932000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|2308504000|470400000|2026-03-31

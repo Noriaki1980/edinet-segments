@@ -1,1 +1,5 @@
-#|6228|株式会社ジェイ・イー・ティ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6228|株式会社ジェイ・イー・ティ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 4 FYs
+B|2022|Total (single segment)|23114584000|2078740000|2022-12-31
+B|2023|Total (single segment)|24984922000|2613525000|2023-12-31
+B|2024|Total (single segment)|17880000000|789000000|2024-12-31
+B|2025|Total (single segment)|14662000000|-1493000000|2025-12-31

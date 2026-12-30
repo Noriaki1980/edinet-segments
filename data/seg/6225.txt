@@ -1,1 +1,6 @@
-#|6225|株式会社エコム||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6225|株式会社エコム|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 5 FYs
+B|2022|Total, non-consolidated (single segment)|1501304000|97806000|2022-07-31
+B|2023|Total, non-consolidated (single segment)|2381854000|243641000|2023-07-31
+B|2024|Total, non-consolidated (single segment)|2465700000|311431000|2024-07-31
+B|2025|Total, non-consolidated (single segment)|2639951000|374049000|2025-07-31
+B|2026|Total, non-consolidated (single segment)|2664030000|524568000|2026-07-31

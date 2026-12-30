@@ -1,1 +1,6 @@
-#|6526|株式会社ソシオネクスト||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6526|株式会社ソシオネクスト|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Total (single segment)|117009000000|8463000000|2022-03-31
+B|2023|Total (single segment)|192767000000|21711000000|2023-03-31
+B|2024|Total (single segment)|221246000000|35510000000|2024-03-31
+B|2025|Total (single segment)|188535000000|25000000000|2025-03-31
+B|2026|Total (single segment)|200834000000|12354000000|2026-03-31

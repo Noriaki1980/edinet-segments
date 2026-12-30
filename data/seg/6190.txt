@@ -1,1 +1,10 @@
-#|6190|株式会社フェニックスバイオ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6190|株式会社フェニックスバイオ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|902366000|-268618000|2018-03-31
+B|2019|Total (single segment)|1228363000|-311934000|2019-03-31
+B|2020|Total (single segment)|1310861000|-146637000|2020-03-31
+B|2021|Total (single segment)|1013543000|-276889000|2021-03-31
+B|2022|Total (single segment)|1324817000|-167619000|2022-03-31
+B|2023|Total (single segment)|2124051000|508448000|2023-03-31
+B|2024|Total (single segment)|1715321000|11063000|2024-03-31
+B|2025|Total (single segment)|1541388000|-142079000|2025-03-31
+B|2026|Total (single segment)|1565532000|82769000|2026-03-31

@@ -1,1 +1,8 @@
-#|6614|株式会社シキノハイテック||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6614|株式会社シキノハイテック|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Total, non-consolidated (single segment)|4531640000|235700000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|4425524000|203259000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|5359056000|396601000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|6476419000|657292000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|7091921000|604553000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|6516011000|56300000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|6485529000|-169825000|2026-03-31

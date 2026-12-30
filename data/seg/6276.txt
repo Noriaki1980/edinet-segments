@@ -1,1 +1,10 @@
-#|6276|シリウスビジョン株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6276|シリウスビジョン株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2019|Total (single segment)|4930804000|233150000|2019-03-31
+B|2019|Total (single segment)|4704182000|21902000|2019-12-31
+B|2020|Total (single segment)|4704182000|21902000|2020-03-31
+B|2020|Total (single segment)|2691606000|-201186000|2020-12-31
+B|2021|Total (single segment)|4138363000|3510000|2021-12-31
+B|2022|Total (single segment)|1729098000|-519827000|2022-12-31
+B|2023|Total (single segment)|2287386000|56649000|2023-12-31
+B|2024|Total (single segment)|2314764000|-112426000|2024-12-31
+B|2025|Total (single segment)|2064763000|-140550000|2025-12-31

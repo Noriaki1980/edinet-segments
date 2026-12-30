@@ -1,1 +1,10 @@
-#|6459|大和冷機工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6459|大和冷機工業株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|37936239000|5398377000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|39881874000|5956061000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|40149997000|5966719000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|39817841000|5039605000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|43979385000|6266102000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|43942856000|6985420000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|45969244000|8137635000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|47938578000|8076560000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|46919738000|7477522000|2025-12-31

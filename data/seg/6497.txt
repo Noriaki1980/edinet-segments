@@ -1,4 +1,4 @@
-#|6497|株式会社ハマイ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|6497|株式会社ハマイ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|ValveBusiness|7776117000|193813000|2017-12-31
 B|2017|RealEstateRentBusiness|539233000|342907000|2017-12-31
 B|2018|ValveBusiness|7876253000|117878000|2018-12-31

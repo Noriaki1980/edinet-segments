@@ -1,1 +1,10 @@
-#|6167|冨士ダイス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6167|冨士ダイス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|17990000000|1465000000|2018-03-31
+B|2019|Total (single segment)|18356000000|1272000000|2019-03-31
+B|2020|Total (single segment)|17426000000|875000000|2020-03-31
+B|2021|Total (single segment)|14247000000|96000000|2021-03-31
+B|2022|Total (single segment)|16874000000|1113000000|2022-03-31
+B|2023|Total (single segment)|17179000000|1150000000|2023-03-31
+B|2024|Total (single segment)|16678000000|809000000|2024-03-31
+B|2025|Total (single segment)|16595000000|488000000|2025-03-31
+B|2026|Total (single segment)|17446000000|822000000|2026-03-31

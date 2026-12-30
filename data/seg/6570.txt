@@ -1,4 +1,4 @@
-#|6570|株式会社共和コーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 7 FYs
+#|6570|株式会社共和コーポレーション|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 7 FYs
 B|2017|Amusement facility operation|8839549000|808737000|2017-03-31
 B|2017|Amusement machine sales|3000797000|78037000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|137778000|3756000|2017-03-31

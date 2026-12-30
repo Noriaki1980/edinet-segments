@@ -1,4 +1,4 @@
-#|6622|株式会社ダイヘン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6622|株式会社ダイヘン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Power products|66160000000|4218000000|2018-03-31
 B|2018|Welding and mechatronics|44400000000|3361000000|2018-03-31
 B|2018|Advanced components|38685000000|6417000000|2018-03-31

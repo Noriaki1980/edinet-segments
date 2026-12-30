@@ -1,4 +1,4 @@
-#|6578|株式会社コレックホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|6578|株式会社コレックホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Sales outsourcing business|3729376000|124058000|2020-02-28
 B|2020|Iepla|471091000|-14517000|2020-02-28
 B|2020|Altema|552442000|-31524000|2020-02-28

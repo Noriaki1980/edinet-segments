@@ -1,4 +1,4 @@
-#|6419|株式会社マースグループホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6419|株式会社マースグループホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Amusement-related business|14318815000|2979667000|2018-03-31
 B|2018|Automatic identification system-related business|7406745000|960610000|2018-03-31
 B|2018|Hotel-related business|1702129000|-429643000|2018-03-31

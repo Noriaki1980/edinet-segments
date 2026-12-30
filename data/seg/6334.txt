@@ -1,4 +1,4 @@
-#|6334|明治機械株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6334|明治機械株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2017|Industrial machinery related works|4809181000|251535000|2017-03-31
 B|2017|Solar power|1731123000|92017000|2017-03-31
 B|2017|Real estate related related works|42800000|32868000|2017-03-31

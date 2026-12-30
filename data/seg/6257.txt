@@ -1,1 +1,10 @@
-#|6257|株式会社藤商事||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6257|株式会社藤商事|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|52314000000|4502000000|2018-03-31
+B|2019|Total (single segment)|27971000000|1337000000|2019-03-31
+B|2020|Total (single segment)|25172000000|-2054000000|2020-03-31
+B|2021|Total (single segment)|26927000000|383000000|2021-03-31
+B|2022|Total (single segment)|29606000000|-698000000|2022-03-31
+B|2023|Total (single segment)|34869000000|3876000000|2023-03-31
+B|2024|Total (single segment)|36983000000|4880000000|2024-03-31
+B|2025|Total (single segment)|34597000000|3192000000|2025-03-31
+B|2026|Total (single segment)|23542000000|-3902000000|2026-03-31

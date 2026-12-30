@@ -1,1 +1,10 @@
-#|6198|株式会社キャリア||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6198|株式会社キャリア|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total (single segment)|10094160000|458717000|2018-09-30
+B|2019|Total (single segment)|11594565000|250807000|2019-09-30
+B|2020|Total (single segment)|12247806000|1981000|2020-09-30
+B|2021|Total (single segment)|14184491000|481689000|2021-09-30
+B|2022|Total (single segment)|16338109000|356181000|2022-09-30
+B|2023|Total (single segment)|17792201000|608708000|2023-09-30
+B|2024|Total (single segment)|16709494000|428855000|2024-09-30
+B|2025|Total (single segment)|14935902000|-9116000|2025-09-30
+B|2026|Total (single segment)|13518660000|-142553000|2026-09-30

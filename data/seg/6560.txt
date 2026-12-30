@@ -1,4 +1,4 @@
-#|6560|株式会社エル・ティー・エス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|6560|株式会社エル・ティー・エス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Professional service business|2260258000|173081000|2017-12-31
 B|2017|Platform business|147783000|11162000|2017-12-31
 B|2018|Professional service business|2855092000|259523000|2018-12-31

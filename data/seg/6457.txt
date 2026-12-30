@@ -1,4 +1,4 @@
-#|6457|グローリー株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6457|グローリー株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Financial market|53970000000|4043000000|2018-03-31
 B|2018|Retail and transportation market|43216000000|3476000000|2018-03-31
 B|2018|Amusement market|20570000000|1331000000|2018-03-31

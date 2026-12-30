@@ -1,1 +1,10 @@
-#|6540|株式会社船場||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6540|株式会社船場|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|29539687000|1422648000|2017-12-31
+B|2018|Total (single segment)|28473004000|1269801000|2018-12-31
+B|2019|Total (single segment)|28363316000|1271884000|2019-12-31
+B|2020|Total (single segment)|21707313000|380755000|2020-12-31
+B|2021|Total (single segment)|19270578000|463496000|2021-12-31
+B|2022|Total (single segment)|22810459000|776153000|2022-12-31
+B|2023|Total (single segment)|24886632000|1287756000|2023-12-31
+B|2024|Total (single segment)|28956961000|1918287000|2024-12-31
+B|2025|Total (single segment)|32831820000|2305369000|2025-12-31

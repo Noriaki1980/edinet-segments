@@ -1,1 +1,10 @@
-#|6391|株式会社加地テック||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6391|株式会社加地テック|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|4364806000|218936000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|5407014000|224493000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|6378578000|323719000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|5743183000|382990000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|4578208000|435115000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|5975649000|237170000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|7261065000|767116000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|7003943000|620076000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|7799533000|925437000|2026-03-31

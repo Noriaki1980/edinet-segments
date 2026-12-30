@@ -1,4 +1,4 @@
-#|6408|小倉クラッチ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6408|小倉クラッチ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Transportation Products|28042000000|878000000|2018-03-31
 B|2018|Industrial Products|11206000000|285000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1232000000|113000000|2018-03-31

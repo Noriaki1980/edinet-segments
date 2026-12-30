@@ -1,1 +1,10 @@
-#|6379|レイズネクスト株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6379|レイズネクスト株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|3785000|6375688000|2018-03-31
+B|2019|Total (single segment)|41391000|7683501000|2019-03-31
+B|2020|Total (single segment)|5833000|10040059000|2020-03-31
+B|2021|Total (single segment)|145914680000|10386227000|2021-03-31
+B|2022|Total (single segment)|129832000000|10982000000|2022-03-31
+B|2023|Total (single segment)|140061000000|10918000000|2023-03-31
+B|2024|Total (single segment)|140366000000|9968000000|2024-03-31
+B|2025|Total (single segment)|157371000000|10858000000|2025-03-31
+B|2026|Total (single segment)|174531000000|14713000000|2026-03-31

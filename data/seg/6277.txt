@@ -1,4 +1,4 @@
-#|6277|ホソカワミクロン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|6277|ホソカワミクロン株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Powder related|42961000000|5993000000|2018-09-30
 B|2018|Plastic film related|13890000000|1727000000|2018-09-30
 B|2019|Powder related|41060000000|5267000000|2019-09-30

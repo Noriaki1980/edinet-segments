@@ -1,4 +1,4 @@
-#|6504|富士電機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6504|富士電機株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Power Electronics Systems - Energy Solutions|217861000000|14662000000|2018-03-31
 B|2018|Power Electronics Systems - Industrial Solutions|306754000000|18273000000|2018-03-31
 B|2018|Power and New Energy|96757000000|5521000000|2018-03-31

@@ -1,4 +1,4 @@
-#|6255|株式会社エヌ・ピー・シー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-08-31 · 9 FYs
+#|6255|株式会社エヌ・ピー・シー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-08-31 · 9 FYs
 B|2016|Equipment Related Business|3980987000|701373000|2016-08-31
 B|2016|Contract Module Assembly Business|15663000|-156620000|2016-08-31
 B|2017|Equipment Related Business|4521256000|1125383000|2017-08-31

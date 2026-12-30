@@ -1,4 +1,4 @@
-#|6440|JUKI株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|6440|JUKI株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Sewing machinery and systems|69055000000|5881000000|2017-12-31
 B|2017|Industrial products and systems|34280000000|2820000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|324000000|47000000|2017-12-31

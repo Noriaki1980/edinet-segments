@@ -1,1 +1,9 @@
-#|6231|木村工機株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6231|木村工機株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Total, non-consolidated (single segment)|11082990000|1496061000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|12121347000|1915253000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|10525608000|1399265000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|10200156000|1088505000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|11703242000|1572798000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|13852563000|2679415000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|16042155000|3675846000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|17922379000|4589040000|2026-03-31

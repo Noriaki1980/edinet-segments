@@ -1,4 +1,4 @@
-#|6535|株式会社アイモバイル|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-07-31 · 9 FYs
+#|6535|株式会社アイモバイル|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-07-31 · 9 FYs
 B|2018|Internet advertising business|15573803000|1394589000|2018-07-31
 B|2018|Consumer|2407642000|680835000|2018-07-31
 B|2019|Consumer|8010470000|2313669000|2019-07-31

@@ -1,1 +1,10 @@
-#|6565|ＡＢホテル株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6565|ＡＢホテル株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|4420450000|1192720000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|5514751000|1409769000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|6295918000|1333456000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|4739254000|44336000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|6345315000|959135000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|8796150000|2976684000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|9947923000|3612425000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|10679046000|3962837000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|12293904000|4892539000|2026-03-31

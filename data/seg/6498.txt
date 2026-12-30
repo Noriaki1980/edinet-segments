@@ -1,4 +1,4 @@
-#|6498|株式会社キッツ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|6498|株式会社キッツ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2019|Valve manufacturing business|109969000000|14938000000|2019-03-31
 B|2019|Brass bar manufacturing business|23643000000|287000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3025000000|90000000|2019-03-31

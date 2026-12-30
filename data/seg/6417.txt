@@ -1,4 +1,4 @@
-#|6417|株式会社ＳＡＮＫＹＯ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6417|株式会社ＳＡＮＫＹＯ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Pachinko machines business|67271000000|14570000000|2018-03-31
 B|2018|Pachislot machines business|11172000000|130000000|2018-03-31
 B|2018|Ball bearing supply systems business|7246000000|453000000|2018-03-31

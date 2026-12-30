@@ -1,1 +1,10 @@
-#|6495|株式会社宮入バルブ製作所||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6495|株式会社宮入バルブ製作所|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|4888490000|57767000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|4860257000|-45359000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|4722099000|35796000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|4652555000|84884000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|5386058000|72536000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|6331411000|264999000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|6157848000|210878000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|6785681000|81985000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|7044209000|111053000|2026-03-31

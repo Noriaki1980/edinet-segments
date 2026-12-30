@@ -1,1 +1,10 @@
-#|6158|株式会社和井田製作所||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6158|株式会社和井田製作所|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|5803480000|835600000|2018-03-31
+B|2019|Total (single segment)|8761462000|1973597000|2019-03-31
+B|2020|Total (single segment)|7858059000|1730050000|2020-03-31
+B|2021|Total (single segment)|4206558000|286002000|2021-03-31
+B|2022|Total (single segment)|6485168000|981067000|2022-03-31
+B|2023|Total (single segment)|7581394000|1155878000|2023-03-31
+B|2024|Total (single segment)|7538988000|969327000|2024-03-31
+B|2025|Total (single segment)|7554307000|709372000|2025-03-31
+B|2026|Total (single segment)|6659190000|254821000|2026-03-31

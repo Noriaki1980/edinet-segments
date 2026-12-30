@@ -1,1 +1,10 @@
-#|6548|株式会社旅工房||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6548|株式会社旅工房|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2019|Total (single segment)|29304457000|323102000|2019-03-31
+B|2020|Total (single segment)|33355387000|138709000|2020-03-31
+B|2021|Total (single segment)|1654950000|-2044855000|2021-03-31
+B|2022|Total (single segment)|1037201000|-1456999000|2022-03-31
+B|2023|Total (single segment)|1262157000|-888340000|2023-03-31
+B|2023|Total (single segment)|1262157000|-888340000|2023-06-30
+B|2024|Total (single segment)|3342348000|-351990000|2024-06-30
+B|2025|Total (single segment)|3722853000|-111626000|2025-06-30
+B|2026|Total (single segment)|4766885000|-168909000|2026-06-30

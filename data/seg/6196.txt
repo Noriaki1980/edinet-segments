@@ -1,1 +1,10 @@
-#|6196|株式会社ストライクグループ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6196|株式会社ストライクグループ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2019|Total (single segment)|5077679000|1886983000|2019-08-31
+B|2020|Total (single segment)|6916705000|2981421000|2020-08-31
+B|2020|Total (single segment)|6916705000|2981421000|2020-09-30
+B|2021|Total (single segment)|9034500000|3451255000|2021-09-30
+B|2022|Total (single segment)|10727244000|4224398000|2022-09-30
+B|2023|Total (single segment)|13826298000|5202266000|2023-09-30
+B|2024|Total (single segment)|18138469000|6772460000|2024-09-30
+B|2025|Total (single segment)|20314153000|6332319000|2025-09-30
+B|2026|Total (single segment)|27077100000|10401357000|2026-09-30

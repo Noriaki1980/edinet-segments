@@ -1,1 +1,10 @@
-#|6330|東洋エンジニアリング株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6330|東洋エンジニアリング株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|335697000000|-32951000000|2018-03-31
+B|2019|Total (single segment)|294993000000|-5613000000|2019-03-31
+B|2020|Total (single segment)|219094000000|1890000000|2020-03-31
+B|2021|Total (single segment)|184000000000|1615000000|2021-03-31
+B|2022|Total (single segment)|202986000000|2963000000|2022-03-31
+B|2023|Total (single segment)|192908000000|4764000000|2023-03-31
+B|2024|Total (single segment)|260825000000|6712000000|2024-03-31
+B|2025|Total (single segment)|278091000000|2591000000|2025-03-31
+B|2026|Total (single segment)|182941000000|-19003000000|2026-03-31

@@ -1,4 +1,4 @@
-#|6572|オープングループ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|6572|オープングループ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Robotic Outsourcing Business|3628172000|317671000|2020-02-28
 B|2020|Robotic Transformation Business|6178440000|686705000|2020-02-28
 B|2020|RaaS Business|22425000|-291665000|2020-02-28

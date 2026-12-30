@@ -1,1 +1,5 @@
-#|6223|株式会社　西部技研||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6223|株式会社西部技研|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 4 FYs
+B|2022|Total (single segment)|24890000000|4604000000|2022-12-31
+B|2023|Total (single segment)|28725000000|4298000000|2023-12-31
+B|2024|Total (single segment)|32069000000|4030000000|2024-12-31
+B|2025|Total (single segment)|34322000000|4530000000|2025-12-31

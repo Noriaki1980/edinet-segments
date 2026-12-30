@@ -1,1 +1,10 @@
-#|6547|株式会社グリーンズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6547|株式会社グリーンズ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total (single segment)|27143129000|1908733000|2018-06-30
+B|2019|Total (single segment)|30896635000|2431734000|2019-06-30
+B|2020|Total (single segment)|22909695000|-3456758000|2020-06-30
+B|2021|Total (single segment)|15711294000|-8573474000|2021-06-30
+B|2022|Total (single segment)|25437288000|-2157868000|2022-06-30
+B|2023|Total (single segment)|36439211000|3697111000|2023-06-30
+B|2024|Total (single segment)|40969000000|5019000000|2024-06-30
+B|2025|Total (single segment)|49645000000|6306000000|2025-06-30
+B|2026|Total (single segment)|53998000000|6964000000|2026-06-30

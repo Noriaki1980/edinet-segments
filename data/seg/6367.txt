@@ -1,4 +1,4 @@
-#|6367|ダイキン工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6367|ダイキン工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Air-conditioning and refrigeration equipment|2052884000000|223463000000|2018-03-31
 B|2018|Chemicals|183147000000|25510000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|54529000000|4756000000|2018-03-31

@@ -1,1 +1,10 @@
-#|6325|株式会社タカキタ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6325|株式会社タカキタ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|7367981000|832870000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|7147914000|632668000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|6432271000|378870000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|6503884000|399862000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|7026073000|529766000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|7730772000|609054000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|8482953000|972895000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|7007958000|344722000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|6548675000|326383000|2026-03-31

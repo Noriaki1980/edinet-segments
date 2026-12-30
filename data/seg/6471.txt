@@ -1,4 +1,4 @@
-#|6471|日本精工株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6471|日本精工株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Industrial machinery business|266249000000|28333000000|2018-03-31
 B|2018|Automotive business|723564000000|65963000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30524000000|5672000000|2018-03-31

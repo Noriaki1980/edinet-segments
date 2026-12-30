@@ -1,4 +1,4 @@
-#|6240|ヤマシンフィルタ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 7 FYs
+#|6240|ヤマシンフィルタ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 7 FYs
 B|2020|Constraction segment|11296755000|654548000|2020-03-31
 B|2020|Air|1377460000|122953000|2020-03-31
 B|2021|Constraction segment|10970075000|1289812000|2021-03-31

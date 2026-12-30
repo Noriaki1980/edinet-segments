@@ -1,1 +1,10 @@
-#|6420|ガリレイ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6420|ガリレイ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|86223671000|8654466000|2018-03-31
+B|2019|Total (single segment)|86529685000|9405198000|2019-03-31
+B|2020|Total (single segment)|86801000000|9087000000|2020-03-31
+B|2021|Total (single segment)|82451000000|8054000000|2021-03-31
+B|2022|Total (single segment)|96073000000|9806000000|2022-03-31
+B|2023|Total (single segment)|104996000000|11485000000|2023-03-31
+B|2024|Total (single segment)|115815000000|15298000000|2024-03-31
+B|2025|Total (single segment)|130639000000|16572000000|2025-03-31
+B|2026|Total (single segment)|138616000000|17078000000|2026-03-31

@@ -1,4 +1,4 @@
-#|6464|株式会社ツバキ・ナカシマ|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 8 FYs
+#|6464|株式会社ツバキ・ナカシマ|IFRS|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 8 FYs
 B|2018|Precision Components Business|68864000000|8899000000|2018-12-31
 B|2018|Linear Business|5595000000|713000000|2018-12-31
 B|2018|Other|373000000|330000000|2018-12-31

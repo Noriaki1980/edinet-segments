@@ -1,1 +1,10 @@
-#|6424|株式会社高見沢サイバネティックス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6424|株式会社高見沢サイバネティックス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|10484549000|153042000|2018-03-31
+B|2019|Total (single segment)|11889763000|-619720000|2019-03-31
+B|2020|Total (single segment)|16481125000|1240627000|2020-03-31
+B|2021|Total (single segment)|12749359000|943299000|2021-03-31
+B|2022|Total (single segment)|9913795000|246415000|2022-03-31
+B|2023|Total (single segment)|10713939000|650527000|2023-03-31
+B|2024|Total (single segment)|13050497000|983668000|2024-03-31
+B|2025|Total (single segment)|15391532000|1374309000|2025-03-31
+B|2026|Total (single segment)|12897950000|618252000|2026-03-31

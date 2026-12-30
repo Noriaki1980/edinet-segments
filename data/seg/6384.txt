@@ -1,4 +1,4 @@
-#|6384|株式会社昭和真空|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6384|株式会社昭和真空|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Vacuum technology application|9713313000|2341246000|2018-03-31
 B|2018|Service|2111619000|523041000|2018-03-31
 B|2019|Vacuum technology application|7847288000|1545222000|2019-03-31

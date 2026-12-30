@@ -1,4 +1,4 @@
-#|6538|株式会社ディスラプターズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 4 FYs
+#|6538|株式会社ディスラプターズ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 4 FYs
 B|2023|Marketing business|2909000000|708000000|2023-03-31
 B|2023|DX business|433000000|-177000000|2023-03-31
 B|2024|Marketing business|2852000000|376000000|2024-03-31

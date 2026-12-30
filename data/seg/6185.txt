@@ -1,1 +1,10 @@
-#|6185|ＳＭＮ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6185|ＳＭＮ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|9021014000|543021000|2018-03-31
+B|2019|Total (single segment)|10216981000|725622000|2019-03-31
+B|2020|Total (single segment)|11607509000|747875000|2020-03-31
+B|2021|Total (single segment)|12115823000|303882000|2021-03-31
+B|2022|Total (single segment)|13363258000|127275000|2022-03-31
+B|2023|Total (single segment)|11788842000|17257000|2023-03-31
+B|2024|Total (single segment)|9336856000|102212000|2024-03-31
+B|2025|Total (single segment)|11640954000|239156000|2025-03-31
+B|2026|Total (single segment)|12348427000|561005000|2026-03-31

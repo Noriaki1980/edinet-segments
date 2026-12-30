@@ -1,1 +1,7 @@
-#|6226|守谷輸送機工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6226|守谷輸送機工業株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Total, non-consolidated (single segment)|13517891000|1686213000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|13885681000|1818281000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|15416893000|777451000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|17527616000|2593776000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|19435433000|4092941000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|23589633000|6071257000|2026-03-31

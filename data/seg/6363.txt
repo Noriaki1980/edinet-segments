@@ -1,1 +1,10 @@
-#|6363|株式会社酉島製作所||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6363|株式会社酉島製作所|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|45381000000|1257000000|2018-03-31
+B|2019|Total (single segment)|48154000000|1731000000|2019-03-31
+B|2020|Total (single segment)|47126000000|1220000000|2020-03-31
+B|2021|Total (single segment)|50787000000|3591000000|2021-03-31
+B|2022|Total (single segment)|52240000000|4445000000|2022-03-31
+B|2023|Total (single segment)|64659000000|5927000000|2023-03-31
+B|2024|Total (single segment)|81103000000|6822000000|2024-03-31
+B|2025|Total (single segment)|86501000000|5449000000|2025-03-31
+B|2026|Total (single segment)|92927000000|5005000000|2026-03-31

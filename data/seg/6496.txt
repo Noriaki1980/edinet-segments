@@ -1,1 +1,10 @@
-#|6496|株式会社中北製作所||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6496|株式会社中北製作所|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Total (single segment)|21788419000|1683885000|2018-05-31
+B|2019|Total (single segment)|19084237000|1148522000|2019-05-31
+B|2020|Total (single segment)|18639400000|1012504000|2020-05-31
+B|2021|Total (single segment)|17558484000|788115000|2021-05-31
+B|2022|Total (single segment)|17157849000|537677000|2022-05-31
+B|2023|Total (single segment)|15777228000|816819000|2023-05-31
+B|2024|Total (single segment)|18608982000|1203058000|2024-05-31
+B|2025|Total (single segment)|23768125000|1159040000|2025-05-31
+B|2026|Total (single segment)|29254158000|1561125000|2026-05-31

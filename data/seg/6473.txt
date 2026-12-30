@@ -1,4 +1,4 @@
-#|6473|株式会社ジェイテクト|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6473|株式会社ジェイテクト|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Machine equipment parts|1279572000000|68284000000|2018-03-31
 B|2018|Machine tools|161597000000|12849000000|2018-03-31
 B|2019|Machine equipment parts|1345822000000|49078000000|2019-03-31

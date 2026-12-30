@@ -1,1 +1,10 @@
-#|6532|株式会社ベイカレント||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6532|株式会社ベイカレント|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|32917000000|7149000000|2020-02-28
+B|2020|Total (single segment)|32917000000|7149000000|2020-02-29
+B|2021|Total (single segment)|42828000000|12646000000|2021-02-28
+B|2022|Total (single segment)|57465000000|20649000000|2022-02-28
+B|2023|Total (single segment)|76090000000|29057000000|2023-02-28
+B|2024|Total (single segment)|93909000000|34219000000|2024-02-28
+B|2024|Total (single segment)|93909000000|33551000000|2024-02-29
+B|2025|Total (single segment)|116056000000|42615000000|2025-02-28
+B|2026|Total (single segment)|148332000000|50931000000|2026-02-28

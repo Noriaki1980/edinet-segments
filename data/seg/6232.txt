@@ -1,1 +1,10 @@
-#|6232|株式会社ＡＣＳＬ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6232|株式会社ＡＣＳＬ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2019|Total (single segment)|807348000|-330396000|2019-03-31
+B|2020|Total (single segment)|1278723000|15945000|2020-03-31
+B|2020|Total (single segment)|620705000|-1139272000|2020-12-31
+B|2021|Total (single segment)|620705000|-1139272000|2021-03-31
+B|2021|Total (single segment)|501013000|-1188997000|2021-12-31
+B|2022|Total (single segment)|1635192000|-2203696000|2022-12-31
+B|2023|Total (single segment)|896362000|-2071195000|2023-12-31
+B|2024|Total (single segment)|2655602000|-2293221000|2024-12-31
+B|2025|Total (single segment)|2598734000|-1840400000|2025-12-31

@@ -1,4 +1,4 @@
-#|6634|株式会社ネクスグループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-11-30 · 9 FYs
+#|6634|株式会社ネクスグループ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-11-30 · 9 FYs
 B|2017|ICT IoT Device business|893294000|-438154000|2017-11-30
 B|2017|FinTech system develpoment business|3070723000|-36276000|2017-11-30
 B|2017|Internet travel business|2183047000|-1154000|2017-11-30

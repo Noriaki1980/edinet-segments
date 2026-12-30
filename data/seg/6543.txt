@@ -1,4 +1,4 @@
-#|6543|株式会社 日宣|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|6543|株式会社 日宣|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Advertising Business|4946830000|280989000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|134946000|5842000|2020-02-28
 B|2020|Advertising Business|4946830000|280989000|2020-02-29

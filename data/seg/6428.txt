@@ -1,4 +1,4 @@
-#|6428|株式会社オーイズミ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6428|株式会社オーイズミ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Equipment|8534210000|-54444000|2018-03-31
 B|2018|Real estate|680694000|348336000|2018-03-31
 B|2018|Electric power|1023512000|254165000|2018-03-31

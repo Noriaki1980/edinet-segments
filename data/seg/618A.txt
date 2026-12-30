@@ -1,1 +1,3 @@
-#|618A|株式会社ＫＯＭＰＥＩＴＯ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|618A|株式会社KOMPEITO|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-08-31 · 2 FYs
+B|2025|Total (single segment)|5737362000|-225354000|2025-08-31
+B|2026|Total (single segment)|9865283000|895274000|2026-08-31

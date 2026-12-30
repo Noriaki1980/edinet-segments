@@ -1,1 +1,10 @@
-#|6146|株式会社ディスコ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6146|株式会社ディスコ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|167364000000|50995000000|2018-03-31
+B|2019|Total (single segment)|147500000000|38645000000|2019-03-31
+B|2020|Total (single segment)|141083000000|36451000000|2020-03-31
+B|2021|Total (single segment)|182857000000|53106000000|2021-03-31
+B|2022|Total (single segment)|253781000000|91513000000|2022-03-31
+B|2023|Total (single segment)|284135000000|110413000000|2023-03-31
+B|2024|Total (single segment)|307554000000|121490000000|2024-03-31
+B|2025|Total (single segment)|393313000000|166834000000|2025-03-31
+B|2026|Total (single segment)|436889000000|184989000000|2026-03-31

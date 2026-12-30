@@ -1,1 +1,10 @@
-#|6480|日本トムソン株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6480|日本トムソン株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|55228000000|2649000000|2018-03-31
+B|2019|Total (single segment)|57570000000|4883000000|2019-03-31
+B|2020|Total (single segment)|47457000000|1341000000|2020-03-31
+B|2021|Total (single segment)|44342000000|-559000000|2021-03-31
+B|2022|Total (single segment)|62284000000|5898000000|2022-03-31
+B|2023|Total (single segment)|68260000000|9459000000|2023-03-31
+B|2024|Total (single segment)|55048000000|3164000000|2024-03-31
+B|2025|Total (single segment)|54384000000|1592000000|2025-03-31
+B|2026|Total (single segment)|63031000000|4102000000|2026-03-31

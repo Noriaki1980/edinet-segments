@@ -1,4 +1,4 @@
-#|6194|株式会社アトラエ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-09-30 · 4 FYs
+#|6194|株式会社アトラエ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-09-30 · 4 FYs
 B|2021|People tech|4464611000|1063601000|2021-09-30
 B|2021|Sports tech|26471000|-55920000|2021-09-30
 B|2021|Adjustments|-26871000|3223000|2021-09-30

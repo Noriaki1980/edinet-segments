@@ -1,4 +1,4 @@
-#|6333|株式会社ＴＥＩＫＯＫＵ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|6333|株式会社ＴＥＩＫＯＫＵ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Pump unit|16598604000|1517973000|2017-03-31
 B|2017|Electronic parts unit|2180121000|135058000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|498954000|59431000|2017-03-31

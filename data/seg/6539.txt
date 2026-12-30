@@ -1,1 +1,10 @@
-#|6539|株式会社ＭＳ－Ｊａｐａｎ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6539|株式会社ＭＳ－Ｊａｐａｎ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|3117601000|1170826000|2018-03-31
+B|2019|Total (single segment)|3828705000|1690248000|2019-03-31
+B|2020|Total (single segment)|4098556000|1704825000|2020-03-31
+B|2021|Total (single segment)|3369685000|1239951000|2021-03-31
+B|2022|Total (single segment)|3758864000|1576145000|2022-03-31
+B|2023|Total (single segment)|4293413000|1789639000|2023-03-31
+B|2024|Total (single segment)|4574698000|1623619000|2024-03-31
+B|2025|Total (single segment)|7474012000|1604915000|2025-03-31
+B|2026|Total (single segment)|7647329000|1673750000|2026-03-31

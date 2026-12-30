@@ -1,4 +1,4 @@
-#|6361|株式会社荏原製作所|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|6361|株式会社荏原製作所|IFRS|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Fluid machinery and systems|225795000000|1262000000|2017-12-31
 B|2017|Environmental plants|47616000000|3148000000|2017-12-31
 B|2017|Precision machinery|107368000000|13667000000|2017-12-31

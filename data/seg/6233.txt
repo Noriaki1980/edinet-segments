@@ -1,4 +1,4 @@
-#|6233|KLASS株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 6 FYs
+#|6233|KLASS株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 6 FYs
 B|2021|Professional segment|6942063000|259637000|2021-09-30
 B|2021|Consumer segment|786751000|-16915000|2021-09-30
 B|2021|Industry segment|923570000|49580000|2021-09-30

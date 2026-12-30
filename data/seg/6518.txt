@@ -1,1 +1,10 @@
-#|6518|三相電機株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6518|三相電機株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|15554461000|882545000|2018-03-31
+B|2019|Total (single segment)|15804098000|859485000|2019-03-31
+B|2020|Total (single segment)|13719370000|245446000|2020-03-31
+B|2021|Total (single segment)|12926811000|385052000|2021-03-31
+B|2022|Total (single segment)|17098746000|806480000|2022-03-31
+B|2023|Total (single segment)|18618630000|901292000|2023-03-31
+B|2024|Total (single segment)|17666653000|677945000|2024-03-31
+B|2025|Total (single segment)|16029586000|69703000|2025-03-31
+B|2026|Total (single segment)|18292733000|794653000|2026-03-31

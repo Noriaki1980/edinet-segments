@@ -1,4 +1,4 @@
-#|6484|株式会社ＫＶＫ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6484|株式会社ＫＶＫ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|japan|24238239000|2789353000|2018-03-31
 B|2018|people's republic of china|311842000|-53127000|2018-03-31
 B|2019|japan|23948303000|2135151000|2019-03-31

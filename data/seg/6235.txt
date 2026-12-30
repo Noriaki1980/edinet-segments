@@ -1,1 +1,10 @@
-#|6235|株式会社オプトラン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6235|株式会社オプトラン|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|33385544000|7327467000|2017-12-31
+B|2018|Total (single segment)|44763006000|10690441000|2018-12-31
+B|2019|Total (single segment)|42822203000|10879135000|2019-12-31
+B|2020|Total (single segment)|37491308000|8628345000|2020-12-31
+B|2021|Total (single segment)|30891957000|7025272000|2021-12-31
+B|2022|Total (single segment)|34304362000|7448956000|2022-12-31
+B|2023|Total (single segment)|36807389000|9751552000|2023-12-31
+B|2024|Total (single segment)|32405837000|6570315000|2024-12-31
+B|2025|Total (single segment)|33861286000|3334561000|2025-12-31

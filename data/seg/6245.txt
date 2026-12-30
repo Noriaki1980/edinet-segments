@@ -1,4 +1,4 @@
-#|6245|株式会社ヒラノテクシード|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6245|株式会社ヒラノテクシード|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Coating and laminating machinery|8903452000|1585783000|2018-03-31
 B|2018|Industrial machinery|9702242000|1702031000|2018-03-31
 B|2018|Other|2132511000|480460000|2018-03-31

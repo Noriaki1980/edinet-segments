@@ -1,4 +1,4 @@
-#|6430|ダイコク電機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6430|ダイコク電機株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Information system|24826964000|2435278000|2018-03-31
 B|2018|Control system|9266197000|433645000|2018-03-31
 B|2019|Information system|24474683000|2725361000|2019-03-31

@@ -1,1 +1,10 @@
-#|6544|ジャパンエレベーターサービスホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6544|ジャパンエレベーターサービスホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|15326377000|1351958000|2018-03-31
+B|2019|Total (single segment)|17900056000|2034293000|2019-03-31
+B|2020|Total (single segment)|21339756000|2717749000|2020-03-31
+B|2021|Total (single segment)|24521058000|3612223000|2021-03-31
+B|2022|Total (single segment)|29751566000|4113091000|2022-03-31
+B|2023|Total (single segment)|34907002000|5010646000|2023-03-31
+B|2024|Total (single segment)|42216512000|6821132000|2024-03-31
+B|2025|Total (single segment)|49375000000|8624000000|2025-03-31
+B|2026|Total (single segment)|57601000000|11010000000|2026-03-31

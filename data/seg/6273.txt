@@ -1,4 +1,4 @@
-#|6273|ＳＭＣ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|6273|ＳＭＣ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Automatic control equipment|485723000000|145633000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1902000000|158000000|2017-03-31
 B|2018|Automatic control equipment|589044000000|197902000000|2018-03-31

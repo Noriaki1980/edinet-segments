@@ -1,1 +1,10 @@
-#|6365|株式会社電業社機械製作所||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6365|株式会社電業社機械製作所|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|17336998000|1507554000|2018-03-31
+B|2019|Total (single segment)|18327793000|1714491000|2019-03-31
+B|2020|Total (single segment)|19674276000|1725953000|2020-03-31
+B|2021|Total (single segment)|21750000000|2547000000|2021-03-31
+B|2022|Total (single segment)|22820000000|2425000000|2022-03-31
+B|2023|Total (single segment)|23874000000|2545000000|2023-03-31
+B|2024|Total (single segment)|24096000000|2283000000|2024-03-31
+B|2025|Total (single segment)|28077000000|3235000000|2025-03-31
+B|2026|Total (single segment)|28189000000|3495000000|2026-03-31

@@ -1,4 +1,4 @@
-#|6176|株式会社ブランジスタ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 5 FYs
+#|6176|株式会社ブランジスタ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 5 FYs
 B|2022|Media|2137445000|205502000|2022-09-30
 B|2022|Solution|1021355000|148677000|2022-09-30
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|201636000|81036000|2022-09-30

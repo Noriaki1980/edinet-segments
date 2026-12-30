@@ -1,4 +1,4 @@
-#|6632|株式会社ＪＶＣケンウッド|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|6632|株式会社ＪＶＣケンウッド|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Automotive Sector|171435000000|7601000000|2018-03-31
 B|2018|Public Service Sector|65035000000|-1519000000|2018-03-31
 B|2018|Media Service Sector|58972000000|374000000|2018-03-31

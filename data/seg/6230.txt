@@ -1,1 +1,8 @@
-#|6230|ＳＡＮＥＩ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6230|ＳＡＮＥＩ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Total (single segment)|21346079000|1088375000|2020-03-31
+B|2021|Total (single segment)|22182155000|1612021000|2021-03-31
+B|2022|Total (single segment)|22999555000|1477176000|2022-03-31
+B|2023|Total (single segment)|26564651000|906626000|2023-03-31
+B|2024|Total (single segment)|27532749000|1975448000|2024-03-31
+B|2025|Total (single segment)|28465447000|1883799000|2025-03-31
+B|2026|Total (single segment)|29042404000|1830913000|2026-03-31

@@ -1,4 +1,4 @@
-#|6316|株式会社丸山製作所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|6316|株式会社丸山製作所|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Agricultural and foresty machinery|26693000000|917000000|2018-09-30
 B|2018|Industrial machinery|6313000000|1302000000|2018-09-30
 B|2018|Other machinery|2252000000|147000000|2018-09-30

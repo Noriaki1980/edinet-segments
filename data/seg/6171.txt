@@ -1,4 +1,4 @@
-#|6171|株式会社土木管理総合試験所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 8 FYs
+#|6171|株式会社土木管理総合試験所|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 8 FYs
 B|2018|Integrated testing service|4984921000|992317000|2018-12-31
 B|2018|Ground reinforcement service|506503000|42024000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|171598000|6821000|2018-12-31

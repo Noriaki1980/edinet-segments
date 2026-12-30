@@ -1,1 +1,9 @@
-#|6599|エブレン株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6599|エブレン株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Total (single segment)|3309196000|364407000|2019-03-31
+B|2020|Total (single segment)|3183476000|283504000|2020-03-31
+B|2021|Total (single segment)|3202326000|298552000|2021-03-31
+B|2022|Total (single segment)|3922491000|537654000|2022-03-31
+B|2023|Total (single segment)|4258319000|656223000|2023-03-31
+B|2024|Total (single segment)|3987626000|486005000|2024-03-31
+B|2025|Total (single segment)|4025988000|464597000|2025-03-31
+B|2026|Total (single segment)|3993635000|530487000|2026-03-31

@@ -1,1 +1,10 @@
-#|6356|日本ギア工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6356|日本ギア工業株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|7390170000|291351000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|7393876000|461119000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|7579029000|568237000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|7715126000|412327000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|7568813000|118865000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|7520229000|964639000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|9622022000|2128108000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|9555548000|2105777000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|9883658000|2457080000|2026-03-31

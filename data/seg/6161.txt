@@ -1,1 +1,10 @@
-#|6161|株式会社エスティック||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|6161|株式会社エスティック|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-20 · 9 FYs
+B|2018|Total (single segment)|4981138000|1253845000|2018-03-20
+B|2019|Total (single segment)|6612716000|1734820000|2019-03-20
+B|2020|Total (single segment)|6773705000|1772176000|2020-03-20
+B|2021|Total (single segment)|5294631000|1055709000|2021-03-20
+B|2022|Total (single segment)|5754200000|1120450000|2022-03-20
+B|2023|Total (single segment)|6718893000|1484750000|2023-03-20
+B|2024|Total (single segment)|7127832000|1490306000|2024-03-20
+B|2025|Total (single segment)|7881304000|1637411000|2025-03-20
+B|2026|Total (single segment)|8033668000|1574728000|2026-03-20

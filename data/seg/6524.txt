@@ -1,4 +1,4 @@
-#|6524|湖北工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 6 FYs
+#|6524|湖北工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 6 FYs
 B|2020|Lead terminals business|5536544000|219815000|2020-12-31
 B|2020|Optical communication parts and devices business|5640367000|2358066000|2020-12-31
 B|2021|Optical communication parts and devices business|7018024000|3556405000|2021-12-31
