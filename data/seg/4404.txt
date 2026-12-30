@@ -1,4 +1,4 @@
-#|4404|ミヨシ油脂株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|4404|ミヨシ油脂株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Foods business|32090000000|543000000|2017-12-31
 B|2017|Oil chemicals business|14034000000|524000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|164000000|60000000|2017-12-31

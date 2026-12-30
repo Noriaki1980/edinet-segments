@@ -1,4 +1,4 @@
-#|4401|株式会社ＡＤＥＫＡ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4401|株式会社ＡＤＥＫＡ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Chemicals|158596000000|19716000000|2018-03-31
 B|2018|Food products|69872000000|1387000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11143000000|717000000|2018-03-31

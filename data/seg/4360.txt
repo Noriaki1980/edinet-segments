@@ -1,4 +1,4 @@
-#|4360|株式会社マナック・ケミカル・パートナーズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 5 FYs
+#|4360|株式会社マナック・ケミカル・パートナーズ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 5 FYs
 B|2022|Fine chemical business|4535000000|794000000|2022-03-31
 B|2022|Flame retardants business|4993000000|831000000|2022-03-31
 B|2022|Health support business|1174000000|126000000|2022-03-31

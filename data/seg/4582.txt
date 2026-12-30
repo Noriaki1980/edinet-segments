@@ -1,1 +1,10 @@
-#|4582|シンバイオ製薬株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4582|シンバイオ製薬株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|3444206000|-3947061000|2017-12-31
+B|2018|Total (single segment)|3835530000|-2656072000|2018-12-31
+B|2019|Total (single segment)|2837753000|-4301615000|2019-12-31
+B|2020|Total (single segment)|2987051000|-4506220000|2020-12-31
+B|2021|Total (single segment)|8256924000|1016001000|2021-12-31
+B|2022|Total (single segment)|10008338000|1963625000|2022-12-31
+B|2023|Total (single segment)|5589708000|-811668000|2023-12-31
+B|2024|Total (single segment)|2452912000|-3876971000|2024-12-31
+B|2025|Total (single segment)|1307648000|-4440687000|2025-12-31

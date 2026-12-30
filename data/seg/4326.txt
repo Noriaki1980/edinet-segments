@@ -1,4 +1,4 @@
-#|4326|株式会社インテージホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
+#|4326|株式会社インテージホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
 B|2019|Marketing Support(Consumer Goods and Services)|33815047000|2211915000|2019-03-31
 B|2019|Marketing Support(Healthcare)|13086763000|1604437000|2019-03-31
 B|2019|Business Intelligence|7084387000|452266000|2019-03-31

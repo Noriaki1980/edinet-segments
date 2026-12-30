@@ -1,4 +1,4 @@
-#|4433|株式会社ヒト・コミュニケーションズ・ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 8 FYs
+#|4433|株式会社ヒト・コミュニケーションズ・ホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-08-31 · 8 FYs
 B|2019|Outsourcing|19933000000|1703000000|2019-08-31
 B|2019|Temporary employee placement|9032000000|533000000|2019-08-31
 B|2019|E-Commerce and TV-Commerce support business|26857000000|479000000|2019-08-31

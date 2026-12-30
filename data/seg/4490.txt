@@ -1,1 +1,10 @@
-#|4490|株式会社ビザスク||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4490|株式会社ビザスク|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|983978000|71512000|2020-02-28
+B|2020|Total (single segment)|983978000|71512000|2020-02-29
+B|2021|Total (single segment)|1604316000|208448000|2021-02-28
+B|2022|Total (single segment)|3702461000|-112430000|2022-02-28
+B|2023|Total (single segment)|8380515000|4406000|2023-02-28
+B|2024|Total (single segment)|8967692000|-59145000|2024-02-28
+B|2024|Total (single segment)|8967692000|-59145000|2024-02-29
+B|2025|Total (single segment)|9780950000|1227328000|2025-02-28
+B|2026|Total (single segment)|9974670000|1341141000|2026-02-28

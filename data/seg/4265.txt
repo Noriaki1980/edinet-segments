@@ -1,4 +1,4 @@
-#|4265|Institution for a Global Society株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 3 FYs
+#|4265|Institution for a Global Society株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 3 FYs
 B|2024|Human Resources|342399000|130209000|2024-03-31
 B|2024|Education|294430000|100368000|2024-03-31
 B|2024|Platform/Web3 segment|280125000|-38912000|2024-03-31

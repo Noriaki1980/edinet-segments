@@ -1,4 +1,4 @@
-#|4320|株式会社ＣＥホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|4320|株式会社ＣＥホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Medical system business|8977502000|559803000|2018-09-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|69070000|-34598000|2018-09-30
 B|2019|Medical system business|11578525000|1011778000|2019-09-30

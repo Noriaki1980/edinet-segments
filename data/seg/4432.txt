@@ -1,1 +1,9 @@
-#|4432|ウイングアーク１ｓｔ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4432|ウイングアーク１ｓｔ株式会社|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 8 FYs
+B|2020|Total (single segment)|18677080000|5684781000|2020-02-28
+B|2021|Total (single segment)|18285444000|3207018000|2021-02-28
+B|2022|Total (single segment)|19833201000|5986058000|2022-02-28
+B|2023|Total (single segment)|22349081000|5945803000|2023-02-28
+B|2024|Total (single segment)|25752957000|7309182000|2024-02-28
+B|2024|Total (single segment)|25752957000|7309182000|2024-02-29
+B|2025|Total (single segment)|28708071000|8216816000|2025-02-28
+B|2026|Total (single segment)|30945574000|8989946000|2026-02-28

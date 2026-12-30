@@ -1,1 +1,7 @@
-#|4374|株式会社ＲＯＢＯＴ　ＰＡＹＭＥＮＴ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4374|株式会社ＲＯＢＯＴ　ＰＡＹＭＥＮＴ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 6 FYs
+B|2020|Total, non-consolidated (single segment)|1078123000|86242000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|1394951000|201042000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|1731416000|-58633000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|2213709000|229062000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|2762014000|479696000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|3256436000|774392000|2025-12-31

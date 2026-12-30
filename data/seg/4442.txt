@@ -1,4 +1,4 @@
-#|4442|バルテス・ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4442|バルテス・ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Software testing services|2132689000|62381000|2018-03-31
 B|2018|Web/mobile application development services|277916000|36500000|2018-03-31
 B|2018|Offshore services|46741000|2360000|2018-03-31

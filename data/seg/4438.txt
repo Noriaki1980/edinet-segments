@@ -1,1 +1,10 @@
-#|4438|株式会社Ｗｅｌｂｙ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4438|株式会社Welby|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|474753000|-73360000|2017-12-31
+B|2018|Total (single segment)|808005000|156082000|2018-12-31
+B|2019|Total (single segment)|798516000|16567000|2019-12-31
+B|2020|Total (single segment)|864644000|-237542000|2020-12-31
+B|2021|Total (single segment)|1139189000|-113124000|2021-12-31
+B|2022|Total (single segment)|1050994000|60907000|2022-12-31
+B|2023|Total (single segment)|575496000|-437309000|2023-12-31
+B|2024|Total (single segment)|528043000|-654446000|2024-12-31
+B|2025|Total (single segment)|635724000|-452827000|2025-12-31

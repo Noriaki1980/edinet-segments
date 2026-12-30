@@ -1,4 +1,4 @@
-#|4480|株式会社メドレー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 7 FYs
+#|4480|株式会社メドレー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
 B|2019|Medical platform business|536814000|-515748000|2019-12-31
 B|2019|Recruitment platform business|4111533000|1768472000|2019-12-31
 B|2019|New development services|116964000|-88715000|2019-12-31

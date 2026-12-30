@@ -1,1 +1,7 @@
-#|4264|株式会社セキュア||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4264|株式会社セキュア|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 6 FYs
+B|2020|Total (single segment)|2790181000|35591000|2020-12-31
+B|2021|Total (single segment)|3378576000|155416000|2021-12-31
+B|2022|Total (single segment)|3384508000|-169596000|2022-12-31
+B|2023|Total (single segment)|5191074000|187985000|2023-12-31
+B|2024|Total (single segment)|6247242000|305889000|2024-12-31
+B|2025|Total (single segment)|6840816000|326122000|2025-12-31

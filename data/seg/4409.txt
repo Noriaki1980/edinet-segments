@@ -1,4 +1,4 @@
-#|4409|東邦化学工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4409|東邦化学工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Surfactants|23020000000|1409000000|2018-03-31
 B|2018|Resins|2961000000|45000000|2018-03-31
 B|2018|Industrial Chemicals|6095000000|174000000|2018-03-31

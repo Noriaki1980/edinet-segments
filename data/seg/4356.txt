@@ -1,1 +1,10 @@
-#|4356|応用技術株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4356|応用技術株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|2845500000|164394000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|3366042000|330290000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|4316517000|649674000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|4800324000|686436000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|6447052000|908172000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|7075676000|956109000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|7419439000|978221000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|7837811000|937663000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|7454059000|1199878000|2025-12-31

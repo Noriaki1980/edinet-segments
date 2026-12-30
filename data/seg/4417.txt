@@ -1,1 +1,7 @@
-#|4417|グローバルセキュリティエキスパート株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4417|グローバルセキュリティエキスパート株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Total (single segment)|2948871000|242836000|2021-03-31
+B|2022|Total (single segment)|4391317000|439950000|2022-03-31
+B|2023|Total (single segment)|5558022000|736492000|2023-03-31
+B|2024|Total (single segment)|7002941000|1113024000|2024-03-31
+B|2025|Total (single segment)|8801647000|1615034000|2025-03-31
+B|2026|Total (single segment)|11022080000|2238051000|2026-03-31

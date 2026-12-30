@@ -1,4 +1,4 @@
-#|4440|株式会社ヴィッツ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 9 FYs
+#|4440|株式会社ヴィッツ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-08-31 · 9 FYs
 B|2018|Embedded Systems|1489763000|263211000|2018-08-31
 B|2018|Systems Engineering|670542000|194644000|2018-08-31
 B|2018|Functional Safety development|180201000|65576000|2018-08-31

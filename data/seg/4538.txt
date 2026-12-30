@@ -1,1 +1,10 @@
-#|4538|扶桑薬品工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4538|扶桑薬品工業株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|45900000000|798000000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|46074000000|1261000000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|46902000000|1010000000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|49251000000|2351000000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|49632000000|1924000000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|51015000000|2206000000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|55407000000|1964000000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|60563000000|4131000000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|62307000000|2639000000|2026-03-31

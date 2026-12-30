@@ -1,1 +1,9 @@
-#|4484|ランサーズ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4484|ランサーズ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Total (single segment)|2522476000|-202441000|2019-03-31
+B|2020|Total (single segment)|3474652000|-307284000|2020-03-31
+B|2021|Total (single segment)|3868982000|36722000|2021-03-31
+B|2022|Total (single segment)|4073447000|-367013000|2022-03-31
+B|2023|Total (single segment)|4808345000|-249830000|2023-03-31
+B|2024|Total (single segment)|4573141000|75464000|2024-03-31
+B|2025|Total (single segment)|4589136000|109169000|2025-03-31
+B|2026|Total (single segment)|5437245000|201278000|2026-03-31

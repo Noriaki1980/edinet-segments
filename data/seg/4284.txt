@@ -1,4 +1,4 @@
-#|4284|株式会社ソルクシーズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|4284|株式会社ソルクシーズ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Software development business|13693668000|494761000|2017-12-31
 B|2017|Digital signage business|307788000|3846000|2017-12-31
 B|2018|Software development business|12746849000|74844000|2018-12-31

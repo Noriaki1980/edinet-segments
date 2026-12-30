@@ -1,1 +1,7 @@
-#|4416|株式会社Ｔｒｕｅ　Ｄａｔａ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4416|株式会社Ｔｒｕｅ Ｄａｔａ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Total, non-consolidated (single segment)|1166060000|-64433000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|1313834000|22493000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|1440271000|76034000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|1593040000|63942000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|1554285000|48468000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|1870468000|101600000|2026-03-31

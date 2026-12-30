@@ -1,4 +1,4 @@
-#|4443|Sansan株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+#|4443|Sansan株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
 B|2018|Sansan business|7044797000|1437577000|2018-05-31
 B|2018|Eight business|279301000|-2964347000|2018-05-31
 B|2019|Sansan business|9639479000|2909507000|2019-05-31

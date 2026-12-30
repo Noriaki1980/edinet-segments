@@ -1,1 +1,8 @@
-#|4498|サイバートラスト株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4498|サイバートラスト株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Total (single segment)|4421401000|537186000|2020-03-31
+B|2021|Total (single segment)|4895067000|574179000|2021-03-31
+B|2022|Total (single segment)|5731270000|868787000|2022-03-31
+B|2023|Total (single segment)|6167663000|1053740000|2023-03-31
+B|2024|Total (single segment)|6466541000|1112189000|2024-03-31
+B|2025|Total (single segment)|7442037000|1421397000|2025-03-31
+B|2026|Total (single segment)|8360306000|1649376000|2026-03-31

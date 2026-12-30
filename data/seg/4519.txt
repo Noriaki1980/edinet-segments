@@ -1,1 +1,10 @@
-#|4519|中外製薬株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4519|中外製薬株式会社|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|534199000000||2017-12-31
+B|2018|Total (single segment)|579787000000||2018-12-31
+B|2019|Total (single segment)|588896000000|210597000000|2019-12-31
+B|2020|Total (single segment)|633314000000|301230000000|2020-12-31
+B|2021|Total (single segment)|802836000000|421897000000|2021-12-31
+B|2022|Total (single segment)|1039247000000|533309000000|2022-12-31
+B|2023|Total (single segment)|974493000000|439174000000|2023-12-31
+B|2024|Total (single segment)|997901000000|542002000000|2024-12-31
+B|2025|Total (single segment)|1077803000000|598833000000|2025-12-31

@@ -1,1 +1,10 @@
-#|4446|Ｌｉｎｋ－Ｕグループ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4446|Link-Uグループ株式会社|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 9 FYs
+B|2018|Total (single segment)|610247000|207115000|2018-07-31
+B|2019|Total (single segment)|1085759000|398721000|2019-07-31
+B|2020|Total (single segment)|1338420000|433727000|2020-07-31
+B|2021|Total (single segment)|1634847000|225563000|2021-07-31
+B|2022|Total (single segment)|2275923000|117717000|2022-07-31
+B|2023|Total (single segment)|3129985000|434040000|2023-07-31
+B|2024|Total (single segment)|3662056000|353677000|2024-07-31
+B|2025|Total (single segment)|4835406000|326968000|2025-07-31
+B|2026|Total (single segment)|4800392000|-382566000|2026-07-31

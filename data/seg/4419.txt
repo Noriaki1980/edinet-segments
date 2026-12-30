@@ -1,4 +1,4 @@
-#|4419|株式会社Ｆｉｎａｔｅｘｔホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 6 FYs
+#|4419|株式会社Ｆｉｎａｔｅｘｔホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
 B|2021|Financial infrastructure business|946776000|-673489000|2021-03-31
 B|2021|FinTech solutions business|1237897000|-24622000|2021-03-31
 B|2021|Big data analytics business|566701000|91361000|2021-03-31

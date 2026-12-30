@@ -1,1 +1,7 @@
-#|4371|株式会社コアコンセプト・テクノロジー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4371|株式会社コアコンセプト・テクノロジー|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 6 FYs
+B|2020|Total (single segment)|5534604000|180772000|2020-12-31
+B|2021|Total (single segment)|7801298000|546174000|2021-12-31
+B|2022|Total (single segment)|12113202000|1120972000|2022-12-31
+B|2023|Total (single segment)|15921300000|1744420000|2023-12-31
+B|2024|Total (single segment)|19166906000|2007379000|2024-12-31
+B|2025|Total (single segment)|20878460000|2201675000|2025-12-31

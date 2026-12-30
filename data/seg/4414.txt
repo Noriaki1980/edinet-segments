@@ -1,1 +1,7 @@
-#|4414|株式会社フレクト||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4414|株式会社フレクト|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Total, non-consolidated (single segment)|2559616000|-183695000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|3642443000|256172000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|5305839000|258055000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|6928611000|757378000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|7949168000|1085310000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|8251666000|1244194000|2026-03-31

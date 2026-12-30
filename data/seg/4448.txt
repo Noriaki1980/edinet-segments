@@ -1,4 +1,4 @@
-#|4448|株式会社kubell|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-12-31 · 4 FYs
+#|4448|株式会社kubell|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-12-31 · 4 FYs
 B|2021|Chatwork business|3153280000|-734479000|2021-12-31
 B|2021|Security business|219005000|46394000|2021-12-31
 B|2022|Chatwork segment|4368844000|-775766000|2022-12-31

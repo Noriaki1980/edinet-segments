@@ -1,1 +1,10 @@
-#|4380|株式会社Ｍマート||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4380|株式会社Mマート|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|606531000|124693000|2018-01-31
+B|2019|Total, non-consolidated (single segment)|655648000|146756000|2019-01-31
+B|2020|Total, non-consolidated (single segment)|684841000|147129000|2020-01-31
+B|2021|Total, non-consolidated (single segment)|777610000|178108000|2021-01-31
+B|2022|Total, non-consolidated (single segment)|902941000|270099000|2022-01-31
+B|2023|Total, non-consolidated (single segment)|986055000|349938000|2023-01-31
+B|2024|Total, non-consolidated (single segment)|1171668000|483907000|2024-01-31
+B|2025|Total, non-consolidated (single segment)|1294546000|521644000|2025-01-31
+B|2026|Total, non-consolidated (single segment)|1363651000|632501000|2026-01-31

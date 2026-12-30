@@ -1,1 +1,10 @@
-#|4286|株式会社ＣＬホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4286|株式会社ＣＬホールディングス|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|13321115000|846384000|2017-12-31
+B|2018|Total (single segment)|14270317000|1054171000|2018-12-31
+B|2019|Total (single segment)|16522911000|1132434000|2019-12-31
+B|2020|Total (single segment)|17129125000|1243849000|2020-12-31
+B|2021|Total (single segment)|20227295000|1522242000|2021-12-31
+B|2022|Total (single segment)|32055886000|776840000|2022-12-31
+B|2023|Total (single segment)|36344279000|1079723000|2023-12-31
+B|2024|Total (single segment)|38282882000|305334000|2024-12-31
+B|2025|Total (single segment)|39002067000|1404364000|2025-12-31

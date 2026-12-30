@@ -1,4 +1,4 @@
-#|4390|株式会社アイ・ピー・エス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4390|株式会社アイ・ピー・エス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Overseas telecommunications business|1596064000|460342000|2018-03-31
 B|2018|Local telecommunications business|2741829000|255668000|2018-03-31
 B|2018|Filipino resident related business|404446000|26342000|2018-03-31

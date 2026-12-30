@@ -1,1 +1,10 @@
-#|4447|株式会社ピー・ビーシステムズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4447|株式会社ピー・ビーシステムズ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|1485725000|24315000|2018-09-30
+B|2019|Total, non-consolidated (single segment)|1778068000|154219000|2019-09-30
+B|2020|Total, non-consolidated (single segment)|2281941000|222691000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|2165368000|230780000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|2503247000|270275000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|2900955000|301505000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|3107969000|362196000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|2634554000|124807000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|2719196000|218940000|2026-09-30

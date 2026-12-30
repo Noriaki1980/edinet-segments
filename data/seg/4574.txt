@@ -1,4 +1,4 @@
-#|4574|大幸薬品株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|4574|大幸薬品株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2019|Pharmaceuticals Business|5542565000|1901539000|2019-03-31
 B|2019|Infection Control Business|4862208000|1315694000|2019-03-31
 B|2019|Other Business Lines|13873000|-34556000|2019-03-31

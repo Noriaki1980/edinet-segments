@@ -1,4 +1,4 @@
-#|4308|株式会社Ｊストリーム|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+#|4308|株式会社Ｊストリーム|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-03-31 · 4 FYs
 B|2017|Distribution business|3069194000|998497000|2017-03-31
 B|2017|Production and systems Development Business|2318770000|85599000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|133765000|-47300000|2017-03-31

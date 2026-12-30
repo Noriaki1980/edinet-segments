@@ -1,1 +1,10 @@
-#|4577|ダイト株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4577|ダイト株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Total (single segment)|39875983000|4161156000|2018-05-31
+B|2019|Total (single segment)|41134770000|4547317000|2019-05-31
+B|2020|Total (single segment)|44991400000|5357313000|2020-05-31
+B|2021|Total (single segment)|48714993000|5908827000|2021-05-31
+B|2022|Total (single segment)|43464000000|6553000000|2022-05-31
+B|2023|Total (single segment)|45101000000|5207000000|2023-05-31
+B|2024|Total (single segment)|46895000000|3894000000|2024-05-31
+B|2025|Total (single segment)|50643000000|2619000000|2025-05-31
+B|2026|Total (single segment)|50650000000|3637000000|2026-05-31

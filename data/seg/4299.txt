@@ -1,1 +1,10 @@
-#|4299|株式会社ハイマックス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4299|株式会社ハイマックス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|13493000000|981000000|2018-03-31
+B|2019|Total (single segment)|14834000000|986000000|2019-03-31
+B|2020|Total (single segment)|15342000000|1012000000|2020-03-31
+B|2021|Total (single segment)|15431000000|1367000000|2021-03-31
+B|2022|Total (single segment)|16681000000|1716000000|2022-03-31
+B|2023|Total (single segment)|17331000000|1833000000|2023-03-31
+B|2024|Total (single segment)|17357000000|1719000000|2024-03-31
+B|2025|Total (single segment)|18066000000|1807000000|2025-03-31
+B|2026|Total (single segment)|18216000000|1562000000|2026-03-31

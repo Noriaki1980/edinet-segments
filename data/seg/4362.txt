@@ -1,4 +1,4 @@
-#|4362|日本精化株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4362|日本精化株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Industrial products|19930871000|1956358000|2018-03-31
 B|2018|Household utensils|6606056000|522370000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1061861000|270945000|2018-03-31

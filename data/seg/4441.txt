@@ -1,1 +1,9 @@
-#|4441|トビラシステムズ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4441|トビラシステムズ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-10-31 · 8 FYs
+B|2018|Total, non-consolidated (single segment)|842458000|228941000|2018-10-31
+B|2019|Total, non-consolidated (single segment)|981682000|406229000|2019-10-31
+B|2020|Total, non-consolidated (single segment)|1234315000|498654000|2020-10-31
+B|2021|Total, non-consolidated (single segment)|1424656000|579911000|2021-10-31
+B|2022|Total, non-consolidated (single segment)|1681715000|540839000|2022-10-31
+B|2023|Total, non-consolidated (single segment)|2061211000|682863000|2023-10-31
+B|2024|Total, non-consolidated (single segment)|2405885000|831784000|2024-10-31
+B|2025|Total, non-consolidated (single segment)|2805366000|898744000|2025-10-31

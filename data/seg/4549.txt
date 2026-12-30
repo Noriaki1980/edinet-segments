@@ -1,1 +1,10 @@
-#|4549|栄研化学株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4549|栄研化学株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|34991000000|3478000000|2018-03-31
+B|2019|Total (single segment)|35761000000|4611000000|2019-03-31
+B|2020|Total (single segment)|36585000000|4622000000|2020-03-31
+B|2021|Total (single segment)|38667000000|6612000000|2021-03-31
+B|2022|Total (single segment)|42996000000|8387000000|2022-03-31
+B|2023|Total (single segment)|43271000000|7457000000|2023-03-31
+B|2024|Total (single segment)|40052000000|3377000000|2024-03-31
+B|2025|Total (single segment)|40539000000|2999000000|2025-03-31
+B|2026|Total (single segment)|41899000000|2919000000|2026-03-31

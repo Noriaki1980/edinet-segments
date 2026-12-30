@@ -1,4 +1,4 @@
-#|4543|テルモ株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4543|テルモ株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Cardiac and Vascular Company|324001000000|83643000000|2018-03-31
 B|2018|General Hospital Company|158848000000|26760000000|2018-03-31
 B|2018|Blood Management Company|104697000000|15072000000|2018-03-31

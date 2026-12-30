@@ -1,1 +1,10 @@
-#|4422|ＶＡＬＵＥＮＥＸ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4422|ＶＡＬＵＥＮＥＸ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 9 FYs
+B|2018|Total (single segment)|507744000|77007000|2018-07-31
+B|2019|Total (single segment)|557885000|-76347000|2019-07-31
+B|2020|Total (single segment)|587392000|-94554000|2020-07-31
+B|2021|Total (single segment)|473544000|-181685000|2021-07-31
+B|2022|Total (single segment)|653401000|40921000|2022-07-31
+B|2023|Total (single segment)|704480000|38823000|2023-07-31
+B|2024|Total (single segment)|786381000|4915000|2024-07-31
+B|2025|Total (single segment)|690858000|-73387000|2025-07-31
+B|2026|Total (single segment)|891126000|122823000|2026-07-31

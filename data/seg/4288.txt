@@ -1,1 +1,10 @@
-#|4288|株式会社アズジェント||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4288|株式会社アズジェント|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|3513042000|-72063000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|3024052000|-174332000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|3126010000|44668000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|2795125000|-52898000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|3167889000|23423000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|2833708000|-116030000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|2369742000|-290381000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|2971173000|-205473000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|3434064000|146916000|2026-03-31

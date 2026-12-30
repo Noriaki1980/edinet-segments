@@ -1,1 +1,10 @@
-#|4334|株式会社ユークス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4334|株式会社ユークス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Total (single segment)|3351473000|57110000|2018-01-31
+B|2019|Total (single segment)|3878166000|272305000|2019-01-31
+B|2020|Total (single segment)|3928546000|-527398000|2020-01-31
+B|2021|Total (single segment)|2650178000|-174975000|2021-01-31
+B|2022|Total (single segment)|3632485000|695758000|2022-01-31
+B|2023|Total (single segment)|4299846000|948336000|2023-01-31
+B|2024|Total (single segment)|4087093000|179488000|2024-01-31
+B|2025|Total (single segment)|3255738000|87858000|2025-01-31
+B|2026|Total (single segment)|4288913000|181167000|2026-01-31

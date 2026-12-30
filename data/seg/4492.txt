@@ -1,4 +1,4 @@
-#|4492|株式会社ゼネテック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 8 FYs
+#|4492|株式会社ゼネテック|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
 B|2019|System Development Service|3243028000|628135000|2019-03-31
 B|2019|Engineering Solution Business|1208794000|201404000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30984000|-46750000|2019-03-31

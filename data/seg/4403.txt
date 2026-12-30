@@ -1,4 +1,4 @@
-#|4403|日油株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4403|日油株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Functional chemicals|120636000000|18785000000|2018-03-31
 B|2018|Life science|27424000000|7216000000|2018-03-31
 B|2018|Explosive and propulsion|30301000000|1057000000|2018-03-31

@@ -1,1 +1,7 @@
-#|4373|シンプレクス・ホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4373|シンプレクス・ホールディングス株式会社|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Total (single segment)|27532000000|4510000000|2021-03-31
+B|2022|Total (single segment)|30579000000|6362000000|2022-03-31
+B|2023|Total (single segment)|34946000000|7451000000|2023-03-31
+B|2024|Total (single segment)|40708000000|8850000000|2024-03-31
+B|2025|Total (single segment)|47394000000|10804000000|2025-03-31
+B|2026|Total (single segment)|58682000000|14420000000|2026-03-31

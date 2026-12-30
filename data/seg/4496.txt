@@ -1,1 +1,9 @@
-#|4496|株式会社コマースＯｎｅホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4496|株式会社コマースＯｎｅホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Total (single segment)|1952433000|320006000|2019-03-31
+B|2020|Total (single segment)|2167289000|375736000|2020-03-31
+B|2021|Total (single segment)|2520037000|572336000|2021-03-31
+B|2022|Total (single segment)|2939619000|676511000|2022-03-31
+B|2023|Total (single segment)|3196433000|580350000|2023-03-31
+B|2024|Total (single segment)|3557276000|644001000|2024-03-31
+B|2025|Total (single segment)|3693315000|638411000|2025-03-31
+B|2026|Total (single segment)|3895734000|380704000|2026-03-31

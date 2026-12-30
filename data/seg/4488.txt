@@ -1,1 +1,9 @@
-#|4488|ＡＩ　ｉｎｓｉｄｅ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4488|AI inside 株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Total, non-consolidated (single segment)|445264000|-181488000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|1591454000|432298000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|4597295000|2360632000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|3310744000|569384000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|3802642000|283668000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|4190866000|448643000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|4399551000|385092000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|4747946000|310976000|2026-03-31

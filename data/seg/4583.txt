@@ -1,1 +1,10 @@
-#|4583|株式会社カイオム・バイオサイエンス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4583|株式会社カイオム・バイオサイエンス|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|259895000|-887868000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|212851000|-1539121000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|447576000|-1401939000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|480853000|-1283622000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|712932000|-1334319000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|630815000|-1258655000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|682464000|-1205168000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|780809000|-1030869000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|593290000|-979774000|2025-12-31

@@ -1,1 +1,8 @@
-#|4493|株式会社サイバーセキュリティクラウド||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4493|株式会社サイバーセキュリティクラウド|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Total (single segment)|816497000|143971000|2019-12-31
+B|2020|Total (single segment)|1194005000|188421000|2020-12-31
+B|2021|Total (single segment)|1817470000|297268000|2021-12-31
+B|2022|Total (single segment)|2275950000|385900000|2022-12-31
+B|2023|Total (single segment)|3060751000|549895000|2023-12-31
+B|2024|Total (single segment)|3857729000|773602000|2024-12-31
+B|2025|Total (single segment)|5084678000|1102708000|2025-12-31

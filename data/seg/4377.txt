@@ -1,1 +1,7 @@
-#|4377|株式会社ワンキャリア||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4377|株式会社ワンキャリア|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 6 FYs
+B|2020|Total (single segment)|1330928000|80539000|2020-12-31
+B|2021|Total (single segment)|1951617000|422254000|2021-12-31
+B|2022|Total (single segment)|2839721000|619002000|2022-12-31
+B|2023|Total (single segment)|3970292000|996039000|2023-12-31
+B|2024|Total (single segment)|5401367000|1296146000|2024-12-31
+B|2025|Total (single segment)|7576830000|2128207000|2025-12-31

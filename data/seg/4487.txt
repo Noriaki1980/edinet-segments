@@ -1,1 +1,10 @@
-#|4487|株式会社スペースマーケット||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4487|株式会社スペースマーケット|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2019|Total (single segment)|873897000|43941000|2019-12-31
+B|2020|Total (single segment)|804633000|-127080000|2020-12-31
+B|2021|Total (single segment)|1228318000|59584000|2021-12-31
+B|2022|Total (single segment)|1232780000|-114098000|2022-12-31
+B|2023|Total (single segment)|1564029000|101707000|2023-12-31
+B|2024|Total (single segment)|1970070000|176894000|2024-12-31
+B|2025|Total (single segment)|2567755000|247030000|2025-09-30
+B|2025|Total (single segment)|2567755000|247030000|2025-12-31
+B|2026|Total (single segment)|2170321000|99585000|2026-09-30

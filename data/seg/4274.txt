@@ -1,1 +1,10 @@
-#|4274|細谷火工株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4274|細谷火工株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|1527025000|141313000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|1649756000|187567000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|1549753000|168395000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|1557656000|198030000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|1794254000|181510000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|1761235000|177856000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|1832731000|194652000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|2038992000|290729000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|2137098000|303003000|2026-03-31

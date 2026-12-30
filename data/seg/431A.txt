@@ -1,1 +1,3 @@
-#|431A|ユーソナー株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|431A|ユーソナー株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 2 FYs
+B|2024|Total, non-consolidated (single segment)|6074883000|910962000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|7191612000|1390867000|2025-12-31

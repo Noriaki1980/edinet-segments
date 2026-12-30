@@ -1,1 +1,10 @@
-#|4369|株式会社　トリケミカル研究所||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4369|株式会社トリケミカル研究所|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Total (single segment)|6445728000|1598202000|2018-01-31
+B|2019|Total (single segment)|7792295000|2153173000|2019-01-31
+B|2020|Total (single segment)|8267457000|2326925000|2020-01-31
+B|2021|Total (single segment)|9801982000|2691380000|2021-01-31
+B|2022|Total (single segment)|11574455000|2976074000|2022-01-31
+B|2023|Total (single segment)|13803392000|3504624000|2023-01-31
+B|2024|Total (single segment)|11246293000|1947989000|2024-01-31
+B|2025|Total (single segment)|18905888000|5256445000|2025-01-31
+B|2026|Total (single segment)|23883175000|5902226000|2026-01-31

@@ -1,1 +1,10 @@
-#|4398|株式会社ブロードバンドセキュリティ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4398|株式会社ブロードバンドセキュリティ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|3346516000|181155000|2018-06-30
+B|2019|Total, non-consolidated (single segment)|3670914000|120786000|2019-06-30
+B|2020|Total, non-consolidated (single segment)|4176183000|342127000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|4342306000|210660000|2021-06-30
+B|2022|Total, non-consolidated (single segment)|5216754000|509000000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|5904427000|531910000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|6457471000|689206000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|6103956000|257905000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|6779831000|511649000|2026-06-30

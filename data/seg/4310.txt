@@ -1,4 +1,4 @@
-#|4310|株式会社ドリームインキュベータ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4310|株式会社ドリームインキュベータ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Consulting|3270000000|1811000000|2018-03-31
 B|2018|Operating investment|2752000000|632000000|2018-03-31
 B|2018|Insurance|12212000000|402000000|2018-03-31

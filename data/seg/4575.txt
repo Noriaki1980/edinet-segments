@@ -1,1 +1,7 @@
-#|4575|株式会社キャンバス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4575|株式会社キャンバス|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2021-06-30 · 6 FYs
+B|2016|Total, non-consolidated (single segment)|105243000|-399115000|2016-06-30
+B|2017|Total, non-consolidated (single segment)|109852000|-406825000|2017-06-30
+B|2018|Total, non-consolidated (single segment)|110000000|-539456000|2018-06-30
+B|2019|Total, non-consolidated (single segment)|115550000|-533077000|2019-06-30
+B|2020|Total, non-consolidated (single segment)|110000000|-566800000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|108945000|-547671000|2021-06-30

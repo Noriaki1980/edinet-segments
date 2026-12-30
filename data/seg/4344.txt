@@ -1,1 +1,10 @@
-#|4344|ソースネクスト株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4344|ソースネクスト株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2019|Total (single segment)|14710520000|859784000|2019-03-31
+B|2020|Total (single segment)|17282086000|474608000|2020-03-31
+B|2021|Total (single segment)|12851060000|540260000|2021-03-31
+B|2022|Total (single segment)|10307741000|-2259664000|2022-03-31
+B|2023|Total (single segment)|10347679000|-2574832000|2023-03-31
+B|2024|Total (single segment)|11334366000|-2271454000|2024-03-31
+B|2024|Total (single segment)|11455896000|-3480481000|2024-12-31
+B|2025|Total (single segment)|11455896000|-3480481000|2025-03-31
+B|2025|Total (single segment)|9274295000|-1308330000|2025-12-31

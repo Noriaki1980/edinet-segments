@@ -1,1 +1,10 @@
-#|4475|ＨＥＮＮＧＥ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4475|HENNGE株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total (single segment)|2834900000|202052000|2018-09-30
+B|2019|Total (single segment)|3426851000|187223000|2019-09-30
+B|2020|Total (single segment)|4152655000|538649000|2020-09-30
+B|2021|Total (single segment)|4844887000|380100000|2021-09-30
+B|2022|Total (single segment)|5646198000|462301000|2022-09-30
+B|2023|Total (single segment)|6775545000|707676000|2023-09-30
+B|2024|Total (single segment)|8364548000|1014909000|2024-09-30
+B|2025|Total (single segment)|10923564000|1793451000|2025-09-30
+B|2026|Total (single segment)|12781770000|2239372000|2026-09-30

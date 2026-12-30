@@ -1,1 +1,10 @@
-#|4394|株式会社エクスモーション||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4394|株式会社エクスモーション|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Total (single segment)|694132000|125346000|2017-11-30
+B|2018|Total (single segment)|834369000|145931000|2018-11-30
+B|2019|Total (single segment)|976249000|187578000|2019-11-30
+B|2020|Total (single segment)|877186000|89311000|2020-11-30
+B|2021|Total (single segment)|957925000|143911000|2021-11-30
+B|2022|Total (single segment)|1048089000|184770000|2022-11-30
+B|2023|Total (single segment)|1105430000|131712000|2023-11-30
+B|2024|Total (single segment)|1284756000|155544000|2024-11-30
+B|2025|Total (single segment)|1386816000|189955000|2025-11-30

@@ -1,4 +1,4 @@
-#|4483|株式会社ＪＭＤＣ|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 8 FYs
+#|4483|株式会社ＪＭＤＣ|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
 B|2019|Healthcare-Big data|4336000000||2019-03-31
 B|2019|Tele-medicine|3516000000||2019-03-31
 B|2019|Dispensing pharmacy support|2211000000||2019-03-31

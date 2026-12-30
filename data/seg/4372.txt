@@ -1,1 +1,7 @@
-#|4372|ユミルリンク株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4372|ユミルリンク株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 6 FYs
+B|2020|Total (single segment)|1629752000|322918000|2020-12-31
+B|2021|Total (single segment)|1929357000|414354000|2021-12-31
+B|2022|Total (single segment)|2181206000|520647000|2022-12-31
+B|2023|Total (single segment)|2315269000|592466000|2023-12-31
+B|2024|Total (single segment)|2669470000|637593000|2024-12-31
+B|2025|Total (single segment)|3054570000|671214000|2025-12-31

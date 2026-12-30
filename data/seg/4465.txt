@@ -1,4 +1,4 @@
-#|4465|株式会社ニイタカ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 3 FYs
+#|4465|株式会社ニイタカ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 3 FYs
 B|2024|Chemical business|21286539000|1230776000|2024-05-31
 B|2024|Healthcare business|1452585000|245366000|2024-05-31
 B|2025|Chemical business|22228635000|1647299000|2025-05-31

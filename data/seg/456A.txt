@@ -1,1 +1,3 @@
-#|456A|ＨＵＭＡＮ　ＭＡＤＥ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|456A|HUMAN MADE株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-01-31 · 2 FYs
+B|2025|Total, non-consolidated (single segment)|11258349000|3180416000|2025-01-31
+B|2026|Total, non-consolidated (single segment)|14273231000|4531009000|2026-01-31

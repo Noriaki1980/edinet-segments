@@ -1,1 +1,10 @@
-#|4335|ＩＰＳホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4335|IPSホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total (single segment)|2046434000|70465000|2018-06-30
+B|2019|Total (single segment)|2596948000|123386000|2019-06-30
+B|2020|Total (single segment)|2672627000|50001000|2020-06-30
+B|2021|Total (single segment)|2498609000|278246000|2021-06-30
+B|2022|Total (single segment)|2728149000|241745000|2022-06-30
+B|2023|Total (single segment)|2831469000|302867000|2023-06-30
+B|2024|Total (single segment)|3129163000|328440000|2024-06-30
+B|2025|Total (single segment)|3732794000|363030000|2025-06-30
+B|2026|Total (single segment)|3775776000|368957000|2026-06-30

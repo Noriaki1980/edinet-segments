@@ -1,1 +1,10 @@
-#|4430|東海ソフト株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4430|東海ソフト株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Total (single segment)|5790964000|309879000|2018-05-31
+B|2019|Total (single segment)|6306028000|452443000|2019-05-31
+B|2020|Total (single segment)|6730900000|509723000|2020-05-31
+B|2021|Total (single segment)|6676935000|465765000|2021-05-31
+B|2022|Total (single segment)|7303586000|673324000|2022-05-31
+B|2023|Total (single segment)|7718492000|864292000|2023-05-31
+B|2024|Total (single segment)|8738542000|1004514000|2024-05-31
+B|2025|Total (single segment)|10680090000|1120485000|2025-05-31
+B|2026|Total (single segment)|12285207000|1376780000|2026-05-31

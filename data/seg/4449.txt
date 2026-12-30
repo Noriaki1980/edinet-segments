@@ -1,1 +1,9 @@
-#|4449|株式会社ギフティ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4449|株式会社ギフティ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 8 FYs
+B|2018|Total (single segment)|1121392000|285669000|2018-12-31
+B|2019|Total (single segment)|1767428000|538200000|2019-12-31
+B|2020|Total (single segment)|3082824000|1106903000|2020-12-31
+B|2021|Total (single segment)|3725662000|308623000|2021-12-31
+B|2022|Total (single segment)|4723000000|362000000|2022-12-31
+B|2023|Total (single segment)|7226000000|1267000000|2023-12-31
+B|2024|Total (single segment)|9554000000|1743000000|2024-12-31
+B|2025|Total (single segment)|14149000000|2603000000|2025-12-31

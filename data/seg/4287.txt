@@ -1,4 +1,4 @@
-#|4287|株式会社ジャストプランニング|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 9 FYs
+#|4287|株式会社ジャストプランニング|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-01-31 · 9 FYs
 B|2018|Application Service Provider Business|895318000|688690000|2018-01-31
 B|2018|System solution Business|103783000|24807000|2018-01-31
 B|2018|Logistics solution Business|1166264000|129588000|2018-01-31

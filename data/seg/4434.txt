@@ -1,1 +1,10 @@
-#|4434|株式会社サーバーワークス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4434|株式会社サーバーワークス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|6811373000|417570000|2020-02-28
+B|2020|Total (single segment)|6811373000|417570000|2020-02-29
+B|2021|Total (single segment)|8029275000|419799000|2021-02-28
+B|2022|Total (single segment)|10920831000|638712000|2022-02-28
+B|2023|Total (single segment)|17295718000|552008000|2023-02-28
+B|2024|Total (single segment)|27510746000|897485000|2024-02-28
+B|2024|Total (single segment)|27510746000|897485000|2024-02-29
+B|2025|Total (single segment)|35717021000|1072076000|2025-02-28
+B|2026|Total (single segment)|40006534000|625262000|2026-02-28

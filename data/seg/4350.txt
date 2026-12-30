@@ -1,4 +1,4 @@
-#|4350|株式会社メディカルシステムネットワーク|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4350|株式会社メディカルシステムネットワーク|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Medicine and other network|1136000000|1949000000|2018-03-31
 B|2018|Dispensing pharmacy|87160000000|3060000000|2018-03-31
 B|2018|Rental facility related|1483000000|-182000000|2018-03-31

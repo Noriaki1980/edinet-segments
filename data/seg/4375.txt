@@ -1,1 +1,7 @@
-#|4375|セーフィー株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4375|セーフィー株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 6 FYs
+B|2020|Total (single segment)|5047642000|-119573000|2020-12-31
+B|2021|Total (single segment)|8456884000|-76349000|2021-12-31
+B|2022|Total (single segment)|9252550000|-1283749000|2022-12-31
+B|2023|Total (single segment)|11817209000|-1091510000|2023-12-31
+B|2024|Total (single segment)|15049858000|-580565000|2024-12-31
+B|2025|Total (single segment)|19029026000|-81587000|2025-12-31

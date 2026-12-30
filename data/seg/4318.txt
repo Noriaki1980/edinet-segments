@@ -1,4 +1,4 @@
-#|4318|株式会社クイック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4318|株式会社クイック|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Human resource business|9915233000|1735060000|2018-03-31
 B|2018|Recruiting business|3693440000|881467000|2018-03-31
 B|2018|Information publishing business|1762265000|3407000|2018-03-31
