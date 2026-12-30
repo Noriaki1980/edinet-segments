@@ -1,1 +1,10 @@
-#|2300|株式会社きょくとう||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2300|株式会社きょくとう|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|6618536000|81031000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|6618536000|81031000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|4884515000|-624435000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|4580751000|-444597000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|4688683000|-177918000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|4917343000|83295000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|5072139000|83295000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|5380624000|96050000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|5244187000|2942000|2026-02-28

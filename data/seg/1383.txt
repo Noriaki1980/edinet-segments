@@ -1,4 +1,4 @@
-#|1383|ベルグアース株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
+#|1383|ベルグアース株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-10-31 · 9 FYs
 B|2017|Vegetable seedling production and sales|4345685000|364175000|2017-10-31
 B|2017|Agriculture and horticultural seed material sales|258139000|-12244000|2017-10-31
 B|2017|Overseas|18729000|-55241000|2017-10-31

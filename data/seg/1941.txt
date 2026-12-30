@@ -1,4 +1,4 @@
-#|1941|株式会社中電工|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 6 FYs
+#|1941|株式会社中電工|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
 B|2021|Equipment installation|164340000000|8926000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20142000000|472000000|2021-03-31
 B|2022|Equipment installation|170383000000|9210000000|2022-03-31

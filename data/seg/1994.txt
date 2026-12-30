@@ -1,4 +1,4 @@
-#|1994|高橋カーテンウォール工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|1994|高橋カーテンウォール工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Precast concrete curtain wall|7250944000|1139371000|2017-12-31
 B|2017|Aqua|441794000|21527000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|70659000|-24620000|2017-12-31

@@ -1,4 +1,4 @@
-#|1447|SAAFホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 8 FYs
+#|1447|SAAFホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
 B|2019|Consultation Business|1243803000|-161598000|2019-03-31
 B|2019|System Development Business|2024961000|140198000|2019-03-31
 B|2019|Manpower Dispatching Business|2537347000|57334000|2019-03-31

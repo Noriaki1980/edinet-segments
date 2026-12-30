@@ -1,1 +1,10 @@
-#|2303|株式会社ドーン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2303|株式会社ドーン|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|836545000|162765000|2018-05-31
+B|2019|Total, non-consolidated (single segment)|893404000|200308000|2019-05-31
+B|2020|Total, non-consolidated (single segment)|1050916000|290089000|2020-05-31
+B|2021|Total, non-consolidated (single segment)|1119272000|339842000|2021-05-31
+B|2022|Total, non-consolidated (single segment)|1222077000|400595000|2022-05-31
+B|2023|Total, non-consolidated (single segment)|1368390000|443258000|2023-05-31
+B|2024|Total, non-consolidated (single segment)|1500658000|533114000|2024-05-31
+B|2025|Total, non-consolidated (single segment)|1646699000|574136000|2025-05-31
+B|2026|Total, non-consolidated (single segment)|1734668000|655128000|2026-05-31

@@ -1,1 +1,10 @@
-#|2408|株式会社ＫＧ情報||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2408|株式会社ＫＧ情報|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-20 · 9 FYs
+B|2017|Total (single segment)|3500047000|177445000|2017-12-20
+B|2018|Total (single segment)|2828737000|-35145000|2018-12-20
+B|2019|Total (single segment)|2467726000|-228628000|2019-12-20
+B|2020|Total (single segment)|1911075000|-367658000|2020-12-20
+B|2021|Total (single segment)|2172219000|33158000|2021-12-20
+B|2022|Total (single segment)|2488295000|257308000|2022-12-20
+B|2023|Total (single segment)|2657402000|368032000|2023-12-20
+B|2024|Total (single segment)|2467056000|304708000|2024-12-20
+B|2025|Total (single segment)|2736105000|440755000|2025-12-20

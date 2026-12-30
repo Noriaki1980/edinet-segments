@@ -1,4 +1,4 @@
-#|1810|松井建設株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1810|松井建設株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Construction|90778343000|5436106000|2018-03-31
 B|2018|Real estate and other|1565971000|613472000|2018-03-31
 B|2019|Construction|89901523000|4841492000|2019-03-31

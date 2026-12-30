@@ -1,1 +1,10 @@
-#|2335|株式会社キューブシステム||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2335|株式会社キューブシステム|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|13559365000|855116000|2018-03-31
+B|2019|Total (single segment)|14325325000|921590000|2019-03-31
+B|2020|Total (single segment)|14708096000|959012000|2020-03-31
+B|2021|Total (single segment)|14788890000|1174867000|2021-03-31
+B|2022|Total (single segment)|16099838000|1417886000|2022-03-31
+B|2023|Total (single segment)|16325714000|1452495000|2023-03-31
+B|2024|Total (single segment)|18021432000|1536100000|2024-03-31
+B|2025|Total (single segment)|18351000000|1380000000|2025-03-31
+B|2026|Total (single segment)|18498000000|1558000000|2026-03-31

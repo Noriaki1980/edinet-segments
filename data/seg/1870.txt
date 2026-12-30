@@ -1,4 +1,4 @@
-#|1870|矢作建設工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1870|矢作建設工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Building Construction|52363000000|5026000000|2018-03-31
 B|2018|Civil Engineering|24494000000|3517000000|2018-03-31
 B|2018|Real Estate Development and Others|14811000000|2425000000|2018-03-31

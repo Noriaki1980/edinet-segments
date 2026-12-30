@@ -1,4 +1,4 @@
-#|2211|株式会社不二家|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|2211|株式会社不二家|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Pastry business|35190000000|-1814000000|2017-12-31
 B|2017|Confectionery business|68639000000|5977000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2084000000|32000000|2017-12-31

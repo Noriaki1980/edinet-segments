@@ -1,4 +1,4 @@
-#|1711|株式会社ＳＤＳホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 8 FYs
+#|1711|株式会社ＳＤＳホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
 B|2017|Saving energy related|301990000|-33695000|2017-03-31
 B|2017|Renewable energy|2127975000|-1808000|2017-03-31
 B|2018|Saving energy related|544159000|-215521000|2018-03-31

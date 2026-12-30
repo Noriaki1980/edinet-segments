@@ -1,4 +1,4 @@
-#|2185|株式会社シイエム・シイ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-09-30 · 6 FYs
+#|2185|株式会社シイエム・シイ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-09-30 · 6 FYs
 B|2016|Marketing|14720054000|1479590000|2016-09-30
 B|2016|System development|1779141000|70065000|2016-09-30
 B|2017|Marketing|14965116000|1466431000|2017-09-30

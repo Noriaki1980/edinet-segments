@@ -1,4 +1,4 @@
-#|2359|株式会社コア|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|2359|株式会社コア|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|System Integration|12433187000|379629000|2018-03-31
 B|2018|Solution|8109535000|903007000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|67075000|21632000|2018-03-31

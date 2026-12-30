@@ -1,1 +1,5 @@
-#|184A|株式会社学びエイド||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|184A|株式会社学びエイド|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-04-30 · 4 FYs
+B|2023|Total, non-consolidated (single segment)|501333000|111424000|2023-04-30
+B|2024|Total, non-consolidated (single segment)|628721000|146338000|2024-04-30
+B|2025|Total, non-consolidated (single segment)|289910000|-297060000|2025-04-30
+B|2026|Total, non-consolidated (single segment)|366074000|-171739000|2026-04-30

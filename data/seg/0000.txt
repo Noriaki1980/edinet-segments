@@ -1,1 +1,2 @@
-#|0000|クラサスケミカル株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|0000|クラサスケミカル株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-12-31 · 1 FYs
+B|2024|Total (single segment)|303926000000|4211000000|2024-12-31

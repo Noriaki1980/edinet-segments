@@ -1,1 +1,10 @@
-#|1965|株式会社テクノ菱和||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|1965|株式会社テクノ菱和|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|60654000000|3242000000|2018-03-31
+B|2019|Total (single segment)|67391000000|4518000000|2019-03-31
+B|2020|Total (single segment)|60926000000|4263000000|2020-03-31
+B|2021|Total (single segment)|54871000000|1709000000|2021-03-31
+B|2022|Total (single segment)|56905000000|3013000000|2022-03-31
+B|2023|Total (single segment)|61030000000|3175000000|2023-03-31
+B|2024|Total (single segment)|73688000000|5792000000|2024-03-31
+B|2025|Total (single segment)|84190000000|9629000000|2025-03-31
+B|2026|Total (single segment)|98681000000|15760000000|2026-03-31

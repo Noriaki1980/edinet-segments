@@ -1,1 +1,5 @@
-#|147A|株式会社ソラコム||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|147A|株式会社ソラコム|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Total (single segment)|6299403000|101376000|2023-03-31
+B|2024|Total (single segment)|7928778000|727336000|2024-03-31
+B|2025|Total (single segment)|8993031000|656539000|2025-03-31
+B|2026|Total (single segment)|12423747000|871335000|2026-03-31

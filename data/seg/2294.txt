@@ -1,4 +1,4 @@
-#|2294|株式会社柿安本店|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-04-30 · 8 FYs
+#|2294|株式会社柿安本店|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-04-30 · 8 FYs
 B|2017|Dressed Meat|14790000000|1102000000|2017-02-28
 B|2017|Delicatessen|13024000000|1218000000|2017-02-28
 B|2017|Japanese confectionery|7124000000|675000000|2017-02-28

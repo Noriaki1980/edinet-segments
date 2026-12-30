@@ -1,1 +1,10 @@
-#|2163|株式会社アルトナー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2163|株式会社アルトナー|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Total (single segment)|5765117000|681372000|2018-01-31
+B|2019|Total (single segment)|6331692000|785600000|2019-01-31
+B|2020|Total (single segment)|7002175000|886007000|2020-01-31
+B|2021|Total (single segment)|7174725000|887075000|2021-01-31
+B|2022|Total (single segment)|8102991000|1010409000|2022-01-31
+B|2023|Total (single segment)|9242360000|1194108000|2023-01-31
+B|2024|Total (single segment)|10110524000|1522849000|2024-01-31
+B|2025|Total (single segment)|11125970000|1810142000|2025-01-31
+B|2026|Total (single segment)|12046664000|1821714000|2026-01-31

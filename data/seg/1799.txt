@@ -1,1 +1,10 @@
-#|1799|第一建設工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|1799|第一建設工業株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|50616139000|6117090000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|49839715000|5067747000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|47940352000|4005613000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|54952417000|5127639000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|42748375000|2794163000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|47367104000|3569152000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|53993410000|3772246000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|58005615000|7193895000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|60003444000|6911842000|2026-03-31

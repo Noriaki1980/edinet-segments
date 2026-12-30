@@ -1,1 +1,10 @@
-#|2327|日鉄ソリューションズ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2327|日鉄ソリューションズ株式会社|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|244215000000|22671000000|2018-03-31
+B|2019|Total (single segment)|265278000000|25676000000|2019-03-31
+B|2020|Total (single segment)|274843000000|28387000000|2020-03-31
+B|2021|Total (single segment)|251992000000|24549000000|2021-03-31
+B|2022|Total (single segment)|270332000000|29815000000|2022-03-31
+B|2023|Total (single segment)|291688000000|31738000000|2023-03-31
+B|2024|Total (single segment)|310632000000|35001000000|2024-03-31
+B|2025|Total (single segment)|338301000000|38497000000|2025-03-31
+B|2026|Total (single segment)|381340000000|44242000000|2026-03-31

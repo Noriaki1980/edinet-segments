@@ -1,1 +1,5 @@
-#|211A|株式会社カドス・コーポレーション||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|211A|株式会社カドス・コーポレーション|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 4 FYs
+B|2023|Total, non-consolidated (single segment)|5659947000|521343000|2023-07-31
+B|2024|Total, non-consolidated (single segment)|6475089000|637497000|2024-07-31
+B|2025|Total, non-consolidated (single segment)|7587908000|937291000|2025-07-31
+B|2026|Total, non-consolidated (single segment)|5883646000|457726000|2026-07-31

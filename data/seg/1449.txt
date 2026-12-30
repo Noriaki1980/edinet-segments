@@ -1,1 +1,10 @@
-#|1449|株式会社ＦＵＪＩジャパン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|1449|株式会社ＦＵＪＩジャパン|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|1235978000|43396000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|1322591000|59153000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|1507871000|79303000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|1481391000|49493000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|1694673000|60516000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|1551744000|-27818000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|1337541000|-49575000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|1113684000|-64477000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|989140000|-67590000|2025-12-31

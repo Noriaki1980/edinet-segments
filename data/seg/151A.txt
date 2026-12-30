@@ -1,1 +1,5 @@
-#|151A|株式会社ダイブグループ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|151A|株式会社ダイブ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 4 FYs
+B|2023|Total, non-consolidated (single segment)|8265919000|120007000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|12363389000|542316000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|13781848000|755966000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|15325418000|819147000|2026-06-30

@@ -1,1 +1,5 @@
-#|189A|株式会社Ｄ＆Ｍカンパニー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|189A|株式会社D&Mカンパニー|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 4 FYs
+B|2023|Total (single segment)|1111038000|236407000|2023-05-31
+B|2024|Total (single segment)|1189515000|281044000|2024-05-31
+B|2025|Total (single segment)|1502672000|299552000|2025-05-31
+B|2026|Total (single segment)|1624119000|272349000|2026-05-31

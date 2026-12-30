@@ -1,1 +1,5 @@
-#|155A|株式会社情報戦略テクノロジー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|155A|株式会社情報戦略テクノロジー|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 4 FYs
+B|2022|Total (single segment)|4939952000|302037000|2022-12-31
+B|2023|Total (single segment)|5298404000|388134000|2023-12-31
+B|2024|Total (single segment)|5847966000|413118000|2024-12-31
+B|2025|Total (single segment)|8019568000|553165000|2025-12-31

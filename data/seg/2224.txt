@@ -1,1 +1,10 @@
-#|2224|株式会社コモ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2224|株式会社コモ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|5652737000|202151000|2018-03-31
+B|2019|Total (single segment)|5792929000|237141000|2019-03-31
+B|2020|Total (single segment)|6289973000|393793000|2020-03-31
+B|2021|Total (single segment)|6514303000|425750000|2021-03-31
+B|2022|Total (single segment)|6510505000|212815000|2022-03-31
+B|2023|Total (single segment)|7040413000|46849000|2023-03-31
+B|2024|Total (single segment)|7309694000|81980000|2024-03-31
+B|2025|Total (single segment)|7111216000|66184000|2025-03-31
+B|2026|Total (single segment)|7323754000|172065000|2026-03-31

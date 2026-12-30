@@ -1,4 +1,4 @@
-#|1377|株式会社　サカタのタネ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+#|1377|株式会社　サカタのタネ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
 B|2018|Domestic wholesaling|16837000000|5166000000|2018-05-31
 B|2018|Overseas wholesaling|37274000000|11174000000|2018-05-31
 B|2018|Retailing|7102000000|51000000|2018-05-31

@@ -1,4 +1,4 @@
-#|1663|Ｋ＆Ｏエナジーグループ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|1663|Ｋ＆Ｏエナジーグループ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Gas business|53939000000|4440000000|2017-12-31
 B|2017|Iodine business|3297000000|1114000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2362000000|159000000|2017-12-31

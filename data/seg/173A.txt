@@ -1,1 +1,5 @@
-#|173A|株式会社ハンモック||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|173A|株式会社ハンモック|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Total, non-consolidated (single segment)|3993779000|508053000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|4282705000|670106000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|4707880000|791514000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|4889796000|834695000|2026-03-31

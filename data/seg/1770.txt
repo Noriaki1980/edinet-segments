@@ -1,4 +1,4 @@
-#|1770|藤田エンジニアリング株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1770|藤田エンジニアリング株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Construction of equipment and facilities|16843778000|1041848000|2018-03-31
 B|2018|Sales of industrial equipment and software development|5600746000|246164000|2018-03-31
 B|2018|Maintenance of equipment and facilities|5495124000|552992000|2018-03-31

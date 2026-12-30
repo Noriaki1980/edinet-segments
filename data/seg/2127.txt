@@ -1,1 +1,10 @@
-#|2127|株式会社日本Ｍ＆Ａセンターホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2127|株式会社日本Ｍ＆Ａセンターホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|24625469000|11605643000|2018-03-31
+B|2019|Total (single segment)|28463098000|12533106000|2019-03-31
+B|2020|Total (single segment)|32009882000|14247322000|2020-03-31
+B|2021|Total (single segment)|36130466000|16408193000|2021-03-31
+B|2022|Total (single segment)|40401573000|16430102000|2022-03-31
+B|2023|Total (single segment)|41315716000|15298332000|2023-03-31
+B|2024|Total (single segment)|44136889000|16066977000|2024-03-31
+B|2025|Total (single segment)|44077707000|16715661000|2025-03-31
+B|2026|Total (single segment)|50257000000|18761000000|2026-03-31

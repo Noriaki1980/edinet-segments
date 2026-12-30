@@ -1,4 +1,4 @@
-#|1766|東建コーポレーション株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-04-30 · 9 FYs
+#|1766|東建コーポレーション株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-04-30 · 9 FYs
 B|2018|Construction|167983000000|20846000000|2018-04-30
 B|2018|Leasing|157682000000|7401000000|2018-04-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2902000000|356000000|2018-04-30

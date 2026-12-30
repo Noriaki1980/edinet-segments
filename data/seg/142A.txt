@@ -1,1 +1,5 @@
-#|142A|株式会社ジンジブ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|142A|株式会社ジンジブ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Total, non-consolidated (single segment)|1517574000|73773000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|2082994000|272411000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|2400260000|62545000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|2687952000|166010000|2026-03-31

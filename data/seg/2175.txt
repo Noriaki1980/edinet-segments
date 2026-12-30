@@ -1,1 +1,10 @@
-#|2175|株式会社エス・エム・エス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2175|株式会社エス・エム・エス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|26611000000|4021000000|2018-03-31
+B|2019|Total (single segment)|30836000000|4743000000|2019-03-31
+B|2020|Total (single segment)|35140000000|4935000000|2020-03-31
+B|2021|Total (single segment)|35960000000|5470000000|2021-03-31
+B|2022|Total (single segment)|38899000000|6318000000|2022-03-31
+B|2023|Total (single segment)|45667000000|7279000000|2023-03-31
+B|2024|Total (single segment)|53973000000|8269000000|2024-03-31
+B|2025|Total (single segment)|60952000000|6335000000|2025-03-31
+B|2026|Total (single segment)|64735000000|6787000000|2026-03-31

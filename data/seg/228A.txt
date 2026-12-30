@@ -1,1 +1,4 @@
-#|228A|株式会社オプロ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|228A|株式会社オプロ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 3 FYs
+B|2023|Total, non-consolidated (single segment)|1618158000|111191000|2023-11-30
+B|2024|Total, non-consolidated (single segment)|2104685000|214215000|2024-11-30
+B|2025|Total, non-consolidated (single segment)|2552601000|331299000|2025-11-30

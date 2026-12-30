@@ -1,1 +1,10 @@
-#|2391|株式会社プラネット||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2391|株式会社プラネット|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|2998645000|705659000|2018-07-31
+B|2019|Total, non-consolidated (single segment)|3026120000|707679000|2019-07-31
+B|2020|Total, non-consolidated (single segment)|3052636000|729666000|2020-07-31
+B|2021|Total, non-consolidated (single segment)|3066992000|705321000|2021-07-31
+B|2022|Total, non-consolidated (single segment)|3130947000|705468000|2022-07-31
+B|2023|Total, non-consolidated (single segment)|3131844000|625723000|2023-07-31
+B|2024|Total, non-consolidated (single segment)|3172551000|642297000|2024-07-31
+B|2025|Total, non-consolidated (single segment)|3162307000|564043000|2025-07-31
+B|2026|Total, non-consolidated (single segment)|3148985000|557160000|2026-07-31

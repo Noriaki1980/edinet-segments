@@ -1,4 +1,4 @@
-#|1379|ホクト株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1379|ホクト株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Domestic Mushrooms Business|44664000000|4289000000|2018-03-31
 B|2018|Overseas Mushrooms Business|4790000000|319000000|2018-03-31
 B|2018|Processed Food Business|7463000000|621000000|2018-03-31

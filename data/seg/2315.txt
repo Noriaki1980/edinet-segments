@@ -1,4 +1,4 @@
-#|2315|株式会社ＣＡＩＣＡ ＤＩＧＩＴＡＬ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 8 FYs
+#|2315|株式会社ＣＡＩＣＡ ＤＩＧＩＴＡＬ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-10-31 · 8 FYs
 B|2018|Information Service Business|7289805000|238969000|2018-10-31
 B|2018|Virtual currencies related|-82306000|-671010000|2018-10-31
 B|2018|Financial Instruments Trading|432744000|-19241000|2018-10-31

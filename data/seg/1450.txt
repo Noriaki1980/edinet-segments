@@ -1,1 +1,10 @@
-#|1450|ＴＡＮＡＫＥＮ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|1450|ＴＡＮＡＫＥＮ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|7861876000|1258883000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|6234824000|781045000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|6662518000|796263000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|9011368000|1433847000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|9824388000|1418169000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|11246057000|1560916000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|10676415000|1608193000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|12286088000|2328352000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|14820418000|2185894000|2026-03-31

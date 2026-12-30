@@ -1,1 +1,10 @@
-#|2221|岩塚製菓株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2221|岩塚製菓株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|23792403000|66031000|2018-03-31
+B|2019|Total (single segment)|22977307000|8116000|2019-03-31
+B|2020|Total (single segment)|22840120000|173524000|2020-03-31
+B|2021|Total (single segment)|22167631000|181136000|2021-03-31
+B|2022|Total (single segment)|18043966000|-326863000|2022-03-31
+B|2023|Total (single segment)|20386268000|-213564000|2023-03-31
+B|2024|Total (single segment)|22000284000|603257000|2024-03-31
+B|2025|Total (single segment)|24954321000|815214000|2025-03-31
+B|2026|Total (single segment)|28848672000|867577000|2026-03-31

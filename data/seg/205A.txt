@@ -1,1 +1,5 @@
-#|205A|株式会社ロゴスホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|205A|株式会社ロゴスホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 4 FYs
+B|2023|Total (single segment)|28025793000|-118517000|2023-05-31
+B|2024|Total (single segment)|31714580000|1391344000|2024-05-31
+B|2025|Total (single segment)|36269311000|487266000|2025-05-31
+B|2026|Total (single segment)|49502925000|1449416000|2026-05-31

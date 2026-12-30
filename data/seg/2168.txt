@@ -1,4 +1,4 @@
-#|2168|株式会社パソナグループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+#|2168|株式会社パソナグループ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
 B|2018|Expert service (temporary employee placement), insourcing(consignment, contract) and other|256828000000|5075000000|2018-05-31
 B|2018|Career solutions (placement / recruiting, outplacement)|16568000000|3020000000|2018-05-31
 B|2018|Outsourcing|31813000000|6211000000|2018-05-31

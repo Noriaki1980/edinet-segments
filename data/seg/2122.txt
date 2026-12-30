@@ -1,4 +1,4 @@
-#|2122|株式会社インタースペース|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|2122|株式会社インタースペース|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Internet Advertising Business|27315229000|676907000|2018-09-30
 B|2018|Media Business|897476000|122520000|2018-09-30
 B|2019|Internet Advertising Business|27667826000|884288000|2019-09-30

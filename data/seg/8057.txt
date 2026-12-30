@@ -1,4 +1,4 @@
-#|8057|株式会社内田洋行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-07-20 · 9 FYs
+#|8057|株式会社内田洋行|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-07-20 · 9 FYs
 B|2018|Public related|54794000000|1132000000|2018-07-20
 B|2018|Office related|47180000000|-80000000|2018-07-20
 B|2018|Information related|48551000000|1653000000|2018-07-20

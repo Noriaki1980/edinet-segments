@@ -1,1 +1,5 @@
-#|149A|株式会社シンカ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|149A|株式会社シンカ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 4 FYs
+B|2022|Total, non-consolidated (single segment)|768268000|-150966000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|1040169000|101364000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|1232218000|78065000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|1464358000|60108000|2025-12-31

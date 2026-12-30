@@ -1,4 +1,4 @@
-#|2325|株式会社NJS|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|2325|株式会社NJS|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Domestic operations|10560155000|922135000|2017-12-31
 B|2017|Overseas operations|5809263000|215236000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|218495000|98937000|2017-12-31

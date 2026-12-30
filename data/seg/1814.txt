@@ -1,1 +1,10 @@
-#|1814|大末建設株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-30
+#|1814|大末建設株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|52872000000|2601000000|2018-03-31
+B|2019|Total (single segment)|64864000000|3899000000|2019-03-31
+B|2020|Total (single segment)|65167000000|2763000000|2020-03-31
+B|2021|Total (single segment)|56490000000|2214000000|2021-03-31
+B|2022|Total (single segment)|69645000000|2708000000|2022-03-31
+B|2023|Total (single segment)|71834000000|1887000000|2023-03-31
+B|2024|Total (single segment)|77815000000|1590000000|2024-03-31
+B|2025|Total (single segment)|89027000000|3695000000|2025-03-31
+B|2026|Total (single segment)|105554000000|6579000000|2026-03-31

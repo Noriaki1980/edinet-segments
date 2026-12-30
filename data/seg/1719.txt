@@ -1,4 +1,4 @@
-#|1719|株式会社 安藤・間（呼称：安藤ハザマ）|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1719|株式会社 安藤・間（呼称：安藤ハザマ）|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Civil engineering|127589000000|22365000000|2018-03-31
 B|2018|Building construction|215944000000|16561000000|2018-03-31
 B|2018|Consolidated subsidiaries|27026000000|1441000000|2018-03-31

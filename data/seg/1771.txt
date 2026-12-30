@@ -1,4 +1,4 @@
-#|1771|日本乾溜工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|1771|日本乾溜工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Construction business|10196593000|880511000|2018-09-30
 B|2018|Disaster prevention security|2028360000|179161000|2018-09-30
 B|2018|Chemical products|534933000|117845000|2018-09-30

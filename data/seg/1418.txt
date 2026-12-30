@@ -1,4 +1,4 @@
-#|1418|インターライフホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|1418|インターライフホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Engineering facilities construction|12876960000|608030000|2020-02-28
 B|2020|Temporary employee agency training education|2531126000|9440000|2020-02-28
 B|2020|Store support service|3305755000|120864000|2020-02-28

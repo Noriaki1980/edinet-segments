@@ -1,4 +1,4 @@
-#|2395|株式会社新日本科学|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|2395|株式会社新日本科学|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Preclinical Services|13904878000|-623505000|2018-03-31
 B|2018|Clinical Services|1741530000|127425000|2018-03-31
 B|2018|Translational Research|39687000|-245819000|2018-03-31

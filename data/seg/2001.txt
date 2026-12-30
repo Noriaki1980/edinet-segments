@@ -1,4 +1,4 @@
-#|2001|株式会社ニップン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|2001|株式会社ニップン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Flour milling business|97752000000|5216000000|2018-03-31
 B|2018|Food business|191643000000|4435000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34099000000|374000000|2018-03-31

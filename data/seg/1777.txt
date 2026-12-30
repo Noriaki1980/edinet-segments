@@ -1,1 +1,10 @@
-#|1777|川崎設備工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|1777|川崎設備工業株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|24271802000|1397462000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|24124370000|1580402000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|23123136000|1618735000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|21894402000|1071258000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|23604000000|1268000000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|20809000000|1040000000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|22482000000|1333000000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|29159000000|2713000000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|37652000000|4904000000|2026-03-31

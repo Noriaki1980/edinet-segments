@@ -1,1 +1,10 @@
-#|2153|Ｅ・Ｊホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2153|Ｅ・Ｊホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Total (single segment)|25819000000|1594000000|2018-05-31
+B|2019|Total (single segment)|26172000000|1711000000|2019-05-31
+B|2020|Total (single segment)|30394000000|2984000000|2020-05-31
+B|2021|Total (single segment)|34334000000|3857000000|2021-05-31
+B|2022|Total (single segment)|36668000000|4491000000|2022-05-31
+B|2023|Total (single segment)|37509000000|4462000000|2023-05-31
+B|2024|Total (single segment)|37207000000|4348000000|2024-05-31
+B|2025|Total (single segment)|42705000000|4481000000|2025-05-31
+B|2026|Total (single segment)|46586000000|4669000000|2026-05-31

@@ -1,1 +1,10 @@
-#|1401|株式会社エムビーエス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|1401|株式会社エムビーエス|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|3017440000|311946000|2018-05-31
+B|2019|Total, non-consolidated (single segment)|3340619000|313050000|2019-05-31
+B|2020|Total, non-consolidated (single segment)|3345618000|283859000|2020-05-31
+B|2021|Total, non-consolidated (single segment)|3439594000|243108000|2021-05-31
+B|2022|Total, non-consolidated (single segment)|4030131000|440385000|2022-05-31
+B|2023|Total, non-consolidated (single segment)|4004117000|432502000|2023-05-31
+B|2024|Total, non-consolidated (single segment)|4356628000|495022000|2024-05-31
+B|2025|Total, non-consolidated (single segment)|4713002000|626038000|2025-05-31
+B|2026|Total, non-consolidated (single segment)|5029712000|721863000|2026-05-31

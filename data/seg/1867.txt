@@ -1,4 +1,4 @@
-#|1867|株式会社植木組|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1867|株式会社植木組|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|construction business|39714436000|1303272000|2018-03-31
 B|2018|real estate business|2846200000|246721000|2018-03-31
 B|2018|a business that manufactures and sells construction material|493238000|161830000|2018-03-31

@@ -1,1 +1,10 @@
-#|1853|株式会社　森組||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|1853|株式会社森組|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|34791000000|2833000000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|34201000000|3149000000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|26695000000|1368000000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|28579000000|1961000000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|31319000000|1902000000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|24620000000|833000000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|27582000000|1072000000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|29454000000|1081000000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|28040000000|1335000000|2026-03-31

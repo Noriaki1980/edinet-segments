@@ -1,1 +1,4 @@
-#|212A|フィットイージー株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|212A|フィットイージー株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-10-31 · 3 FYs
+B|2023|Total, non-consolidated (single segment)|4481348000|1113356000|2023-10-31
+B|2024|Total, non-consolidated (single segment)|6673497000|1631691000|2024-10-31
+B|2025|Total, non-consolidated (single segment)|9731508000|2311797000|2025-10-31

@@ -1,4 +1,4 @@
-#|1407|株式会社ウエストホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 9 FYs
+#|1407|株式会社ウエストホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-08-31 · 9 FYs
 B|2018|Renewable energy business|24130000000|4248000000|2018-08-31
 B|2018|Energy saving business|1232000000|40000000|2018-08-31
 B|2018|Electric power business|26357000000|370000000|2018-08-31

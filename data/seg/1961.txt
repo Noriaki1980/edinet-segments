@@ -1,4 +1,4 @@
-#|1961|三機工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1961|三機工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Building equipment|139204000000|6010000000|2018-03-31
 B|2018|Machinery system|9253000000|-40000000|2018-03-31
 B|2018|Environmental system|19797000000|575000000|2018-03-31

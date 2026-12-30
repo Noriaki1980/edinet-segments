@@ -1,4 +1,4 @@
-#|1887|日本国土開発株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+#|1887|日本国土開発株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
 B|2018|Engineering|53407000000|11329000000|2018-05-31
 B|2018|Construction|48020000000|2296000000|2018-05-31
 B|2018|Related business|1716000000|51000000|2018-05-31

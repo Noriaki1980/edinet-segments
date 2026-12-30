@@ -1,1 +1,10 @@
-#|2424|株式会社ブラス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2424|株式会社ブラス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 9 FYs
+B|2018|Total (single segment)|9711990000|691180000|2018-07-31
+B|2019|Total (single segment)|10390299000|558618000|2019-07-31
+B|2020|Total (single segment)|7987918000|-989951000|2020-07-31
+B|2021|Total (single segment)|9343894000|327802000|2021-07-31
+B|2022|Total (single segment)|11415969000|874596000|2022-07-31
+B|2023|Total (single segment)|13260522000|1173482000|2023-07-31
+B|2024|Total (single segment)|12726515000|454319000|2024-07-31
+B|2025|Total (single segment)|13562102000|751976000|2025-07-31
+B|2026|Total (single segment)|14315497000|588425000|2026-07-31

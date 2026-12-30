@@ -1,4 +1,4 @@
-#|1764|工藤建設株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 2 FYs
+#|1764|工藤建設株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 2 FYs
 B|2025|Construction Business|12869422000|774121000|2025-06-30
 B|2025|Real Estate Business|3512123000|206811000|2025-06-30
 B|2025|Long-Term Care Business|6115746000|311561000|2025-06-30

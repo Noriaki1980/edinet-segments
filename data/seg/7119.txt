@@ -1,4 +1,4 @@
-#|7119|株式会社ハルメクホールディングス|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 5 FYs
+#|7119|株式会社ハルメクホールディングス|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 5 FYs
 B|2022|Halmek business|18765000000|767000000|2022-03-31
 B|2022|Nationwide mail order business|6611000000|97000000|2022-03-31
 B|2022|Adjustments|-144000000|475000000|2022-03-31

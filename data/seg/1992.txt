@@ -1,4 +1,4 @@
-#|1992|神田通信機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1992|神田通信機株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Construction business|5086158000|166336000|2018-03-31
 B|2018|Information system business|697460000|-47019000|2018-03-31
 B|2018|Real estate rent business|66801000|40431000|2018-03-31

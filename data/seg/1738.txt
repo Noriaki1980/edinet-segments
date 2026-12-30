@@ -1,4 +1,4 @@
-#|1738|株式会社ニットー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1738|株式会社ニットー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Construction work|5493914000|300878000|2018-03-31
 B|2018|Housing related service|1123033000|127979000|2018-03-31
 B|2018|Building maintenance|1748986000|159492000|2018-03-31

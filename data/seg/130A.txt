@@ -1,1 +1,5 @@
-#|130A|株式会社Ｖｅｒｉｔａｓ　Ｉｎ　Ｓｉｌｉｃｏ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|130A|株式会社Ｖｅｒｉｔａｓ　Ｉｎ　Ｓｉｌｉｃｏ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 4 FYs
+B|2022|Total, non-consolidated (single segment)|178801000|-138909000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|360356000|37623000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|194643000|-212851000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|91140000|-396748000|2025-12-31

@@ -1,1 +1,10 @@
-#|7191|株式会社イントラスト||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7191|株式会社イントラスト|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|2951559000|772449000|2018-03-31
+B|2019|Total (single segment)|3136794000|842302000|2019-03-31
+B|2020|Total (single segment)|3626851000|1021906000|2020-03-31
+B|2021|Total (single segment)|4203625000|1149933000|2021-03-31
+B|2022|Total (single segment)|4943697000|1184297000|2022-03-31
+B|2023|Total (single segment)|6491803000|1627024000|2023-03-31
+B|2024|Total (single segment)|8971530000|2073971000|2024-03-31
+B|2025|Total (single segment)|10572954000|2329655000|2025-03-31
+B|2026|Total (single segment)|12283305000|2766795000|2026-03-31

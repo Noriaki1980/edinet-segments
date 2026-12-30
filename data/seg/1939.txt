@@ -1,4 +1,4 @@
-#|1939|株式会社四電工|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1939|株式会社四電工|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Equipment work|72327000000|2209000000|2018-03-31
 B|2018|Leasing|2089000000|278000000|2018-03-31
 B|2018|Photovoltaic power generation|1554000000|577000000|2018-03-31

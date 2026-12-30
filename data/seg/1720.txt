@@ -1,4 +1,4 @@
-#|1720|東急建設株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1720|東急建設株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Construction (construction)|244618000000|22130000000|2018-03-31
 B|2018|Construction (engineering)|74089000000|5214000000|2018-03-31
 B|2018|Real estate|2003000000|245000000|2018-03-31

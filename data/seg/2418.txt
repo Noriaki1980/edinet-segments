@@ -1,4 +1,4 @@
-#|2418|株式会社ツカダ・グローバルホールディング|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|2418|株式会社ツカダ・グローバルホールディング|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|bridal operations|35339000000|5060000000|2017-12-31
 B|2017|hotel operations|18290000000|1296000000|2017-12-31
 B|2017|wellness relaxation operations|3623000000|-406000000|2017-12-31

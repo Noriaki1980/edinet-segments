@@ -1,1 +1,6 @@
-#|135A|株式会社ＶＲＡＩＮ　Ｓｏｌｕｔｉｏｎ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|135A|株式会社ＶＲＡＩＮ　Ｓｏｌｕｔｉｏｎ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 5 FYs
+B|2023|Total, non-consolidated (single segment)|617397000|64319000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|1411008000|508156000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|1411008000|508156000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|2144641000|594987000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|3278000000|914000000|2026-02-28

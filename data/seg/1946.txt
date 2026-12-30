@@ -1,4 +1,4 @@
-#|1946|株式会社トーエネック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1946|株式会社トーエネック|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Equipment installation|198794000000|12812000000|2018-03-31
 B|2018|Energy business|4328000000|1139000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4074000000|664000000|2018-03-31

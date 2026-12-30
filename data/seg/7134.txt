@@ -1,1 +1,7 @@
-#|7134|株式会社アップガレージグループ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|7134|株式会社アップガレージグループ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Total (single segment)|9922951000|448240000|2021-03-31
+B|2022|Total (single segment)|10530617000|689016000|2022-03-31
+B|2023|Total (single segment)|11355991000|846739000|2023-03-31
+B|2024|Total (single segment)|12557434000|964647000|2024-03-31
+B|2025|Total (single segment)|13981821000|1044571000|2025-03-31
+B|2026|Total (single segment)|15384974000|1103813000|2026-03-31

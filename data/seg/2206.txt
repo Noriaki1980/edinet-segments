@@ -1,4 +1,4 @@
-#|2206|江崎グリコ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|2206|江崎グリコ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2018|Confectioneries|94905000000|6134000000|2018-12-31
 B|2018|Ice Cream|85037000000|6864000000|2018-12-31
 B|2018|Milk and Dairy Products|90149000000|2821000000|2018-12-31

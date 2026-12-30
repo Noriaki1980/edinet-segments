@@ -1,1 +1,10 @@
-#|2208|株式会社ブルボン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2208|株式会社ブルボン|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|117696000000|5177000000|2018-03-31
+B|2019|Total (single segment)|117572000000|4449000000|2019-03-31
+B|2020|Total (single segment)|117551000000|2919000000|2020-03-31
+B|2021|Total (single segment)|118443000000|4179000000|2021-03-31
+B|2022|Total (single segment)|94451000000|4117000000|2022-03-31
+B|2023|Total (single segment)|97383000000|1613000000|2023-03-31
+B|2024|Total (single segment)|103717000000|3810000000|2024-03-31
+B|2025|Total (single segment)|113475000000|7470000000|2025-03-31
+B|2026|Total (single segment)|120303000000|7496000000|2026-03-31

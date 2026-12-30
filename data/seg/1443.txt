@@ -1,4 +1,4 @@
-#|1443|技研ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1443|技研ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Engineering works allied enterprise|2804915000|165108000|2018-03-31
 B|2018|Building allied enterprise|4708793000|538574000|2018-03-31
 B|2018|Steel form leasing allied enterprise|4243342000|61325000|2018-03-31

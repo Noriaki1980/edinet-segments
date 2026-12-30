@@ -1,1 +1,10 @@
-#|1793|株式会社大本組||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|1793|株式会社大本組|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|96268000000|5605000000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|83873000000|5434000000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|79060000000|3085000000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|73360000000|3747000000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|71276000000|2337000000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|94477000000|580000000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|83060000000|1686000000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|70092000000|1814000000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|87448000000|2362000000|2026-03-31

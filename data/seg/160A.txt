@@ -1,1 +1,5 @@
-#|160A|株式会社アズパートナーズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|160A|株式会社アズパートナーズ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Total, non-consolidated (single segment)|12782486000|201092000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|17150524000|805502000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|17917807000|1305131000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|23661011000|1524486000|2026-03-31

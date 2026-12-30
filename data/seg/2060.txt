@@ -1,4 +1,4 @@
-#|2060|フィード・ワン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|2060|フィード・ワン株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Feed|151240000000|5009000000|2018-03-31
 B|2018|Food Business|53557000000|754000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2764000000|345000000|2018-03-31

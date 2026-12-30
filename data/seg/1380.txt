@@ -1,4 +1,4 @@
-#|1380|株式会社秋川牧園|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1380|株式会社秋川牧園|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Production and wholesale business|4342553000|411199000|2018-03-31
 B|2018|Direct sales business|1156277000|-396000|2018-03-31
 B|2019|Production and wholesale business|4592923000|400744000|2019-03-31

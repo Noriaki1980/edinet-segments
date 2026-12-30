@@ -1,1 +1,5 @@
-#|218A|株式会社Ｌｉｂｅｒａｗａｒｅ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|218A|株式会社Liberaware|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 4 FYs
+B|2023|Total (single segment)|379604000|-630906000|2023-07-31
+B|2024|Total (single segment)|815308000|-440786000|2024-07-31
+B|2025|Total (single segment)|1406949000|-1588703000|2025-07-31
+B|2026|Total (single segment)|1595120000|-2397300000|2026-07-31

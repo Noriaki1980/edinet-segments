@@ -1,1 +1,5 @@
-#|146A|コロンビア・ワークス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|146A|コロンビア・ワークス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 4 FYs
+B|2022|Total (single segment)|11013000000|2190000000|2022-12-31
+B|2023|Total (single segment)|14469000000|2718000000|2023-12-31
+B|2024|Total (single segment)|20981000000|3892000000|2024-12-31
+B|2025|Total (single segment)|37084000000|6028000000|2025-12-31

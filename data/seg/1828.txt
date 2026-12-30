@@ -1,4 +1,4 @@
-#|1828|田辺工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1828|田辺工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Equipment Construction Industry|29116631000|1982528000|2018-03-31
 B|2018|Surface Treatment Industry|1293564000|47968000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|165334000|9829000|2018-03-31

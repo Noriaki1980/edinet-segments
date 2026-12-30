@@ -1,4 +1,4 @@
-#|1436|株式会社グリーンエナジー＆カンパニー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-04-30 · 2 FYs
+#|1436|株式会社グリーンエナジー＆カンパニー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-04-30 · 2 FYs
 B|2021|Clean energy business|2664219000|332288000|2021-04-30
 B|2021|Smart home business|2472547000|100857000|2021-04-30
 B|2021|Recurring revenue business|854062000|205584000|2021-04-30

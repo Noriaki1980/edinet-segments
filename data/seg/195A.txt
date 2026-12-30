@@ -1,1 +1,4 @@
-#|195A|株式会社ＭＵＳＣＡＴ　ＧＲＯＵＰ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|195A|株式会社MUSCAT GROUP|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 3 FYs
+B|2024|Total (single segment)|2374756000|87986000|2024-03-31
+B|2025|Total (single segment)|2986723000|88007000|2025-03-31
+B|2026|Total (single segment)|4129746000|-399197000|2026-03-31

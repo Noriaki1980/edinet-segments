@@ -1,4 +1,4 @@
-#|2292|エスフーズ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|2292|エスフーズ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Meat manufacturing and meat wholesale business|321013000000|10631000000|2020-02-28
 B|2020|Meat retailing business|21588000000|1031000000|2020-02-28
 B|2020|Meat food service business|8044000000|319000000|2020-02-28

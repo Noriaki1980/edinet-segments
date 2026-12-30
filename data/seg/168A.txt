@@ -1,1 +1,5 @@
-#|168A|株式会社イタミアート||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|168A|株式会社イタミアート|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-01-31 · 4 FYs
+B|2023|Total (single segment)|2506542000|113979000|2023-01-31
+B|2024|Total (single segment)|3112305000|192856000|2024-01-31
+B|2025|Total (single segment)|3605561000|271569000|2025-01-31
+B|2026|Total (single segment)|4761203000|216602000|2026-01-31

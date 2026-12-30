@@ -1,4 +1,4 @@
-#|1871|ピーエス・コンストラクション株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1871|ピーエス・コンストラクション株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Civil engineering and construction business|63798000000|9178000000|2018-03-31
 B|2018|Building and construction business|48770000000|4361000000|2018-03-31
 B|2018|Concrete product manufacturing business|1638000000|3000000|2018-03-31

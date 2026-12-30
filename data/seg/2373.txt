@@ -1,4 +1,4 @@
-#|2373|株式会社ケア21|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
+#|2373|株式会社ケア21|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-10-31 · 9 FYs
 B|2017|Home-based care|8851876000|1363058000|2017-10-31
 B|2017|Facility-based care|13142576000|332105000|2017-10-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3231437000|216087000|2017-10-31

@@ -1,4 +1,4 @@
-#|1301|株式会社極洋|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1301|株式会社極洋|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Marine products Purchasing Business|132056000000|2625000000|2018-03-31
 B|2018|Frozen Foods Business|73188000000|884000000|2018-03-31
 B|2018|Shelf-stable Foods Business|18973000000|363000000|2018-03-31

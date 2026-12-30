@@ -1,1 +1,10 @@
-#|1758|太洋基礎工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|1758|太洋基礎工業株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|12182173000|434206000|2018-01-31
+B|2019|Total, non-consolidated (single segment)|10750457000|434292000|2019-01-31
+B|2020|Total, non-consolidated (single segment)|11853390000|591135000|2020-01-31
+B|2021|Total, non-consolidated (single segment)|13308092000|593353000|2021-01-31
+B|2022|Total, non-consolidated (single segment)|12933901000|575896000|2022-01-31
+B|2023|Total, non-consolidated (single segment)|14709755000|797282000|2023-01-31
+B|2024|Total, non-consolidated (single segment)|14571648000|225316000|2024-01-31
+B|2025|Total, non-consolidated (single segment)|13482097000|170132000|2025-01-31
+B|2026|Total, non-consolidated (single segment)|14511488000|551290000|2026-01-31

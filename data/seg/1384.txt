@@ -1,4 +1,4 @@
-#|1384|株式会社ホクリヨウ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2018-03-31 · 4 FYs
+#|1384|株式会社ホクリヨウ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2018-03-31 · 4 FYs
 B|2016|EggBusiness|13470815000|1854811000|2016-08-31
 B|2016|FoodBusiness|2210775000|91777000|2016-08-31
 B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|746000|66000|2016-08-31

@@ -1,1 +1,10 @@
-#|2354|株式会社ＹＥ　ＤＩＧＩＴＡＬ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2354|株式会社ＹＥ ＤＩＧＩＴＡＬ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|13794354000|585163000|2020-02-28
+B|2020|Total (single segment)|13794354000|585163000|2020-02-29
+B|2021|Total (single segment)|14481536000|921965000|2021-02-28
+B|2022|Total (single segment)|13725533000|842967000|2022-02-28
+B|2023|Total (single segment)|16151052000|909994000|2023-02-28
+B|2024|Total (single segment)|19504878000|1488905000|2024-02-28
+B|2024|Total (single segment)|19504878000|1488905000|2024-02-29
+B|2025|Total (single segment)|19944692000|1408098000|2025-02-28
+B|2026|Total (single segment)|20263161000|1628448000|2026-02-28

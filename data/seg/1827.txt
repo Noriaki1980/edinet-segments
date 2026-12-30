@@ -1,4 +1,4 @@
-#|1827|株式会社ナカノフドー建設|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1827|株式会社ナカノフドー建設|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Japan, Construction|73895000000|2985000000|2018-03-31
 B|2018|Southeast Asia, Construction|29416000000|691000000|2018-03-31
 B|2018|Construction|103312000000|3677000000|2018-03-31

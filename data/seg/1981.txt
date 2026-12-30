@@ -1,1 +1,10 @@
-#|1981|株式会社協和日成||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|1981|株式会社協和日成|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|34049126000|948651000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|34374196000|987517000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|34947998000|1183936000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|34485637000|1407119000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|34244246000|1259201000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|34472729000|1141836000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|35889933000|1247784000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|37416616000|1483251000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|39384999000|1369547000|2026-03-31

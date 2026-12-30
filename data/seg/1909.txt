@@ -1,1 +1,10 @@
-#|1909|日本ドライケミカル株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|1909|日本ドライケミカル株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|32622772000|1109353000|2018-03-31
+B|2019|Total (single segment)|36304107000|1702968000|2019-03-31
+B|2020|Total (single segment)|39846863000|2974829000|2020-03-31
+B|2021|Total (single segment)|43073810000|3396316000|2021-03-31
+B|2022|Total (single segment)|44793090000|2827895000|2022-03-31
+B|2023|Total (single segment)|50224931000|3858287000|2023-03-31
+B|2024|Total (single segment)|55878150000|4775095000|2024-03-31
+B|2025|Total (single segment)|55727078000|6128252000|2025-03-31
+B|2026|Total (single segment)|60518763000|7985631000|2026-03-31

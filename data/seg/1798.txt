@@ -1,4 +1,4 @@
-#|1798|株式会社守谷商会|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1798|株式会社守谷商会|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Building Construction|30379306000|2157802000|2018-03-31
 B|2018|Civil Engineering|7006926000|430292000|2018-03-31
 B|2018|estate business|2955425000|296623000|2018-03-31

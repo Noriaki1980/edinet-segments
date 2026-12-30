@@ -1,4 +1,4 @@
-#|1982|日比谷総合設備株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1982|日比谷総合設備株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Construction|58029000000|2622000000|2018-03-31
 B|2018|Equipment sales|5742000000|338000000|2018-03-31
 B|2018|Equipment manufacturing|3066000000|200000000|2018-03-31

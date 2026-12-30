@@ -1,4 +1,4 @@
-#|2120|株式会社LIFULL|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|2120|株式会社LIFULL|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|LIFULL HOME'S business|28602177000|3864941000|2018-09-30
 B|2018|Global business|3861345000|490116000|2018-09-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2101393000|-186330000|2018-09-30

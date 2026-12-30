@@ -1,1 +1,5 @@
-#|197A|株式会社タウンズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|197A|株式会社タウンズ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 4 FYs
+B|2023|Total, non-consolidated (single segment)|15673099000|4967275000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|18434863000|8030094000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|18627990000|8265025000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|14369220000|4200408000|2026-06-30

@@ -1,4 +1,4 @@
-#|2323|株式会社ｆｏｎｆｕｎ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 8 FYs
+#|2323|株式会社ｆｏｎｆｕｎ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
 B|2017|Remote mail business|323296000|115885000|2017-03-31
 B|2017|SMS business|49911000|-9126000|2017-03-31
 B|2017|date entry business|120071000|3818000|2017-03-31

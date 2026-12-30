@@ -1,4 +1,4 @@
-#|2134|北浜キャピタルパートナーズ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|2134|北浜キャピタルパートナーズ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Investment|271651000|-283478000|2017-03-31
 B|2017|Asset management|1320000|1320000|2017-03-31
 B|2017|Other|16871000|16319000|2017-03-31

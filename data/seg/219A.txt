@@ -1,1 +1,5 @@
-#|219A|Ｈｅａｒｔｓｅｅｄ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|219A|Ｈｅａｒｔｓｅｅｄ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 4 FYs
+B|2023|Total, non-consolidated (single segment)|344725000|-1459614000|2023-10-31
+B|2024|Total, non-consolidated (single segment)|873610000|-1038802000|2024-10-31
+B|2024|Total, non-consolidated (single segment)|873610000|-1038802000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|3026500000|272156000|2025-12-31

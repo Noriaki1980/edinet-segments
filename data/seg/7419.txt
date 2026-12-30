@@ -1,4 +1,4 @@
-#|7419|株式会社ノジマ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7419|株式会社ノジマ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Digital home electronics retail stores|198820000000|10875000000|2018-03-31
 B|2018|Mobile carrier stores|245246000000|6169000000|2018-03-31
 B|2018|Internet business|49997000000|810000000|2018-03-31

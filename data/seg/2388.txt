@@ -1,4 +1,4 @@
-#|2388|株式会社ウェッジホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-09-30 · 6 FYs
+#|2388|株式会社ウェッジホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-09-30 · 6 FYs
 B|2016|Digital finance|8767420000|3498524000|2016-09-30
 B|2016|Content|526375000|68788000|2016-09-30
 B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|210000|-117846000|2016-09-30

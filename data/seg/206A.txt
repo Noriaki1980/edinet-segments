@@ -1,1 +1,5 @@
-#|206A|株式会社ＰＲＩＳＭ　ＢｉｏＬａｂ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|206A|株式会社ＰＲＩＳＭ　ＢｉｏＬａｂ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 4 FYs
+B|2023|Total, non-consolidated (single segment)|112926000|-496868000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|305620000|-782392000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|677330000|-774453000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|518827000|-1119408000|2026-09-30

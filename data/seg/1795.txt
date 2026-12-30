@@ -1,4 +1,4 @@
-#|1795|株式会社マサル|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|1795|株式会社マサル|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|construction work|7528761000|253803000|2018-09-30
 B|2018|plumbing work|711827000|71233000|2018-09-30
 B|2019|construction work|8138997000|412741000|2019-09-30

@@ -1,4 +1,4 @@
-#|7552|株式会社ハピネット|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|7552|株式会社ハピネット|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Toy business|71403000000|2467000000|2018-03-31
 B|2018|Visual and Music business|42466000000|882000000|2018-03-31
 B|2018|Video-game business|63107000000|1180000000|2018-03-31

@@ -1,1 +1,10 @@
-#|2229|カルビー株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2229|カルビー株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|251575000000|26828000000|2018-03-31
+B|2019|Total (single segment)|248655000000|26964000000|2019-03-31
+B|2020|Total (single segment)|255938000000|27664000000|2020-03-31
+B|2021|Total (single segment)|266745000000|27064000000|2021-03-31
+B|2022|Total (single segment)|245419000000|25135000000|2022-03-31
+B|2023|Total (single segment)|279315000000|22233000000|2023-03-31
+B|2024|Total (single segment)|303027000000|27304000000|2024-03-31
+B|2025|Total (single segment)|322564000000|29066000000|2025-03-31
+B|2026|Total (single segment)|340151000000|26173000000|2026-03-31

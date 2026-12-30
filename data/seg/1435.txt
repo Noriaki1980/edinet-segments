@@ -1,4 +1,4 @@
-#|1435|株式会社robot home|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|1435|株式会社robot home|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|TATERU Apartment business|65824555000|8085808000|2017-12-31
 B|2017|TATERU Funding business|67041000|-25625000|2017-12-31
 B|2017|TATERU bnb business|106794000|-59364000|2017-12-31

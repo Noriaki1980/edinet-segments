@@ -1,4 +1,4 @@
-#|1808|株式会社長谷工コーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|1808|株式会社長谷工コーポレーション|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Construction-related Business|589776000000|91266000000|2018-03-31
 B|2018|Service related Business|210895000000|13841000000|2018-03-31
 B|2018|Overseas related Business|12605000000|348000000|2018-03-31

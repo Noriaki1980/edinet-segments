@@ -1,1 +1,10 @@
-#|2216|カンロ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2216|カンロ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|21303921000|935004000|2017-12-31
+B|2018|Total (single segment)|22949928000|1003887000|2018-12-31
+B|2019|Total (single segment)|24039072000|923941000|2019-12-31
+B|2020|Total (single segment)|23321485000|836499000|2020-12-31
+B|2021|Total (single segment)|25663917000|1259584000|2021-12-31
+B|2022|Total (single segment)|25118401000|1933193000|2022-12-31
+B|2023|Total (single segment)|29015855000|3388810000|2023-12-31
+B|2024|Total (single segment)|31778392000|4284214000|2024-12-31
+B|2025|Total (single segment)|34771829000|4691307000|2025-12-31

@@ -1,1 +1,5 @@
-#|192A|インテグループ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|192A|インテグループ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 4 FYs
+B|2023|Total, non-consolidated (single segment)|1273611000|238290000|2023-05-31
+B|2024|Total, non-consolidated (single segment)|2197835000|983874000|2024-05-31
+B|2025|Total, non-consolidated (single segment)|1892197000|497305000|2025-05-31
+B|2026|Total, non-consolidated (single segment)|1558064000|119931000|2026-05-31

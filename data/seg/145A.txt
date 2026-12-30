@@ -1,1 +1,5 @@
-#|145A|株式会社Ｌ　ｉｓ　Ｂ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|145A|株式会社L is B|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 4 FYs
+B|2022|Total (single segment)|970589000|-263996000|2022-12-31
+B|2023|Total (single segment)|1279912000|38106000|2023-12-31
+B|2024|Total (single segment)|1594038000|47256000|2024-12-31
+B|2025|Total (single segment)|2132680000|169142000|2025-12-31

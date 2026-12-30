@@ -1,1 +1,10 @@
-#|2410|株式会社キャリアデザインセンター||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2410|株式会社キャリアデザインセンター|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|10975692000|1166200000|2018-09-30
+B|2019|Total, non-consolidated (single segment)|12154765000|995237000|2019-09-30
+B|2020|Total, non-consolidated (single segment)|11021168000|-244648000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|9436878000|140736000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|15507606000|1102384000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|17388327000|1585491000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|17734862000|1432861000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|18646255000|1582805000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|18744342000|1586576000|2026-09-30

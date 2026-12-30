@@ -1,1 +1,10 @@
-#|2137|株式会社光ハイツ・ヴェラス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2137|株式会社　光ハイツ・ヴェラス|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|3255385000|297589000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|3387430000|365199000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|3163140000|143988000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|3108888000|125730000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|3085400000|61586000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|3053769000|10341000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|3025019000|-11214000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|3043804000|-361158000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|3036308000|-444975000|2026-03-31

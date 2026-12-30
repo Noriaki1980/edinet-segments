@@ -1,1 +1,10 @@
-#|1429|株式会社日本アクア||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|1429|株式会社日本アクア|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|18052875000|1313594000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|19417166000|766928000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|21366509000|1909971000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|21872218000|1896370000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|23903421000|1412091000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|25670205000|2329177000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|28341797000|2881973000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|30265345000|2575689000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|33670846000|2774429000|2025-12-31

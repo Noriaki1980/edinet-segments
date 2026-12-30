@@ -1,4 +1,4 @@
-#|9702|株式会社アイ・エス・ビー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|9702|株式会社アイ・エス・ビー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Information service business|13405680000|465534000|2017-12-31
 B|2017|Security system|3262514000|131130000|2017-12-31
 B|2018|Information service business|14132195000|711426000|2018-12-31

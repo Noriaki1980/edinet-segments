@@ -1,4 +1,4 @@
-#|2385|株式会社総医研ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
+#|2385|株式会社総医研ホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Clinical evidence service|448555000|-13352000|2018-06-30
 B|2018|Health care support service|285171000|12602000|2018-06-30
 B|2018|Functional cosmetic retailing|1668445000|312447000|2018-06-30
