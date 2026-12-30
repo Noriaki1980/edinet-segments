@@ -1,1 +1,10 @@
-#|4657|株式会社環境管理センター||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4657|株式会社　環境管理センター|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total (single segment)|3572609000|-125044000|2018-06-30
+B|2019|Total (single segment)|3963304000|173912000|2019-06-30
+B|2020|Total (single segment)|4261356000|227285000|2020-06-30
+B|2021|Total (single segment)|4391040000|252272000|2021-06-30
+B|2022|Total (single segment)|4748193000|113416000|2022-06-30
+B|2023|Total (single segment)|5343580000|52969000|2023-06-30
+B|2024|Total (single segment)|5594555000|329166000|2024-06-30
+B|2025|Total (single segment)|6099354000|109548000|2025-06-30
+B|2026|Total (single segment)|5587339000|267931000|2026-06-30

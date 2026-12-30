@@ -1,1 +1,9 @@
-#|4691|ワシントンホテル株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4691|ワシントンホテル株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Total, non-consolidated (single segment)|21410636000|2988521000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|19786345000|1269556000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|4761970000|-7056697000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|8547875000|-3243623000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|17532879000|2989781000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|18294607000|1490336000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|21347826000|2240593000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|24192829000|3818053000|2026-03-31

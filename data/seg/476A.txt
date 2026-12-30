@@ -1,1 +1,3 @@
-#|476A|辻・本郷ＩＴコンサルティング株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|476A|辻・本郷ITコンサルティング株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 2 FYs
+B|2025|Total (single segment)|2124225000|320471000|2025-09-30
+B|2026|Total (single segment)|2679854000|302209000|2026-09-30

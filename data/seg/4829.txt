@@ -1,4 +1,4 @@
-#|4829|日本エンタープライズ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+#|4829|日本エンタープライズ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
 B|2018|Creation business|2007346000|513267000|2018-05-31
 B|2018|Solution business|1885608000|155387000|2018-05-31
 B|2019|Creation business|1855028000|549254000|2019-05-31

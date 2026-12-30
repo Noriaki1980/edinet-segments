@@ -1,4 +1,4 @@
-#|4678|株式会社秀英予備校|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4678|株式会社秀英予備校|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Elementary and junior high school department|9487812000|1210209000|2018-03-31
 B|2018|High school department|1392648000|-146719000|2018-03-31
 B|2018|Other education department|129929000|-30558000|2018-03-31

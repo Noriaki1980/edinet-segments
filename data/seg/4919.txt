@@ -1,1 +1,10 @@
-#|4919|株式会社ミルボン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4919|株式会社ミルボン|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|33456268000|5345165000|2017-12-31
+B|2018|Total (single segment)|35185374000|6260524000|2018-12-31
+B|2019|Total (single segment)|36266444000|6751939000|2019-12-31
+B|2020|Total (single segment)|35725069000|6394794000|2020-12-31
+B|2021|Total (single segment)|41582267000|7817698000|2021-12-31
+B|2022|Total (single segment)|45238377000|7551711000|2022-12-31
+B|2023|Total (single segment)|47762432000|5525210000|2023-12-31
+B|2024|Total (single segment)|51316414000|6839518000|2024-12-31
+B|2025|Total (single segment)|52863291000|5652803000|2025-12-31

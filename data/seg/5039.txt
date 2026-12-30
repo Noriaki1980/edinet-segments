@@ -1,1 +1,6 @@
-#|5039|株式会社キットアライブ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5039|株式会社キットアライブ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 5 FYs
+B|2021|Total, non-consolidated (single segment)|577056000|113065000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|706347000|183436000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|816472000|197146000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|835191000|138390000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|924633000|160394000|2025-12-31

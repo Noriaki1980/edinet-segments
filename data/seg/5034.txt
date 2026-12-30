@@ -1,1 +1,7 @@
-#|5034|株式会社ｕｎｅｒｒｙ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5034|株式会社unerry|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 6 FYs
+B|2021|Total (single segment)|783018000|-160170000|2021-06-30
+B|2022|Total (single segment)|1446325000|74984000|2022-06-30
+B|2023|Total (single segment)|2076737000|35158000|2023-06-30
+B|2024|Total (single segment)|2834907000|179061000|2024-06-30
+B|2025|Total (single segment)|3726133000|311894000|2025-06-30
+B|2026|Total (single segment)|4879542000|424591000|2026-06-30

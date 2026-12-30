@@ -1,1 +1,10 @@
-#|4918|株式会社アイビー化粧品||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4918|株式会社アイビー化粧品|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|5624341000|144266000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|3335542000|-989184000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|3832236000|-54912000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|3762844000|51822000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|3534133000|83280000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|2942229000|-18067000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|2713742000|187068000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|2929931000|422626000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|2641736000|195129000|2026-03-31

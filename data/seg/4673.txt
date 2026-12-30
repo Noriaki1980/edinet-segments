@@ -1,1 +1,10 @@
-#|4673|川崎地質株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4673|川崎地質株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Total (single segment)|6842088000|152709000|2017-11-30
+B|2018|Total (single segment)|7448136000|161458000|2018-11-30
+B|2019|Total (single segment)|7597027000|125166000|2019-11-30
+B|2020|Total (single segment)|7663581000|172034000|2020-11-30
+B|2021|Total (single segment)|8755254000|501288000|2021-11-30
+B|2022|Total (single segment)|9383433000|515774000|2022-11-30
+B|2023|Total (single segment)|9292048000|115658000|2023-11-30
+B|2024|Total (single segment)|9559436000|431112000|2024-11-30
+B|2025|Total (single segment)|12708831000|665970000|2025-11-30

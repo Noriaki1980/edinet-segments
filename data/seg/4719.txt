@@ -1,1 +1,10 @@
-#|4719|株式会社アルファシステムズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4719|株式会社アルファシステムズ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|27754747000|2837608000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|29100234000|3075366000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|30825856000|3337546000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|31318573000|3370342000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|33874714000|4033440000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|35548872000|4213779000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|36383278000|4348562000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|38484142000|4422873000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|40722469000|4945023000|2026-03-31

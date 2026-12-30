@@ -1,1 +1,10 @@
-#|4776|サイボウズ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4776|サイボウズ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|9502000000|802000000|2017-12-31
+B|2018|Total (single segment)|11303000000|1103000000|2018-12-31
+B|2019|Total (single segment)|13417000000|1732000000|2019-12-31
+B|2020|Total (single segment)|15674000000|2270000000|2020-12-31
+B|2021|Total (single segment)|18489000000|1441000000|2021-12-31
+B|2022|Total (single segment)|22067000000|611000000|2022-12-31
+B|2023|Total (single segment)|25432000000|3394000000|2023-12-31
+B|2024|Total (single segment)|29675000000|4892000000|2024-12-31
+B|2025|Total (single segment)|37430000000|10101000000|2025-12-31

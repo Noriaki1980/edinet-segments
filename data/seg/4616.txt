@@ -1,1 +1,10 @@
-#|4616|川上塗料株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4616|川上塗料株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Total (single segment)|5854030000|316028000|2017-11-30
+B|2018|Total (single segment)|5692019000|243342000|2018-11-30
+B|2019|Total (single segment)|5741928000|206964000|2019-11-30
+B|2020|Total (single segment)|4880826000|-62083000|2020-11-30
+B|2021|Total (single segment)|5312034000|140405000|2021-11-30
+B|2022|Total (single segment)|5632700000|161292000|2022-11-30
+B|2023|Total (single segment)|6142590000|188312000|2023-11-30
+B|2024|Total (single segment)|5913405000|93096000|2024-11-30
+B|2025|Total (single segment)|5932496000|54330000|2025-11-30

@@ -1,4 +1,4 @@
-#|4751|株式会社サイバーエージェント|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|4751|株式会社サイバーエージェント|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Media, Reportable segmemts|24728000000|-17764000000|2018-09-30
 B|2018|Game business|146154000000|25303000000|2018-09-30
 B|2018|Internet advertisement business|228442000000|21340000000|2018-09-30

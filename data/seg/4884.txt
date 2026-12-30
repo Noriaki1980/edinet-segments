@@ -1,1 +1,8 @@
-#|4884|クリングルファーマ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4884|クリングルファーマ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 7 FYs
+B|2020|Total, non-consolidated (single segment)|467616000|-171603000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|289756000|-357880000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|391829000|-426165000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|69250000|-888762000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|80038000|-817882000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|72215000|-909452000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|442922000|-813446000|2026-09-30

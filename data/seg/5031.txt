@@ -1,1 +1,6 @@
-#|5031|モイ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5031|モイ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-01-31 · 5 FYs
+B|2022|Total, non-consolidated (single segment)|6552032000|202103000|2022-01-31
+B|2023|Total, non-consolidated (single segment)|6607710000|104354000|2023-01-31
+B|2024|Total, non-consolidated (single segment)|6433375000|142658000|2024-01-31
+B|2025|Total, non-consolidated (single segment)|6592963000|232568000|2025-01-31
+B|2026|Total, non-consolidated (single segment)|6688610000|339425000|2026-01-31

@@ -1,1 +1,10 @@
-#|4995|サンケイ化学株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4995|サンケイ化学株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Total (single segment)|6617082000|87767000|2017-11-30
+B|2018|Total (single segment)|6692841000|96604000|2018-11-30
+B|2019|Total (single segment)|6729824000|135851000|2019-11-30
+B|2020|Total (single segment)|6711735000|158826000|2020-11-30
+B|2021|Total (single segment)|7032273000|392274000|2021-11-30
+B|2022|Total (single segment)|7242723000|233249000|2022-11-30
+B|2023|Total (single segment)|5998087000|-11573000|2023-11-30
+B|2024|Total (single segment)|6052381000|45368000|2024-11-30
+B|2025|Total (single segment)|6444435000|180704000|2025-11-30

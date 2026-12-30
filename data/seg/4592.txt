@@ -1,1 +1,10 @@
-#|4592|サンバイオ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4592|サンバイオ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-01-31 · 9 FYs
+B|2017|Total (single segment)|949543000|-1932229000|2017-01-31
+B|2018|Total (single segment)|490509000|-4378381000|2018-01-31
+B|2019|Total (single segment)|741614000|-3733919000|2019-01-31
+B|2020|Total (single segment)|447226000|-5486070000|2020-01-31
+B|2021|Total (single segment)|175453000|-5801740000|2021-01-31
+B|2023|Total (single segment)|1434000|-7899308000|2023-01-31
+B|2024|Total (single segment)|35941000|-4539730000|2024-01-31
+B|2025|Total (single segment)|864000|-3516093000|2025-01-31
+B|2026|Total (single segment)|1776000|-3794811000|2026-01-31

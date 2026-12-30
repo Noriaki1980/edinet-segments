@@ -1,1 +1,7 @@
-#|4890|株式会社坪田ラボ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4890|株式会社坪田ラボ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Total, non-consolidated (single segment)|687502000|250242000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|640921000|136169000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|954693000|167031000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|673532000|-649554000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|1357133000|235467000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|200022000|-787816000|2026-03-31

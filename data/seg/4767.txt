@@ -1,1 +1,10 @@
-#|4767|株式会社テー・オー・ダブリュー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4767|株式会社テー・オー・ダブリュー|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total (single segment)|16688881000|1825694000|2018-06-30
+B|2019|Total (single segment)|16278697000|1995648000|2019-06-30
+B|2020|Total (single segment)|19325800000|2316519000|2020-06-30
+B|2021|Total (single segment)|12209473000|655751000|2021-06-30
+B|2022|Total (single segment)|11134027000|883574000|2022-06-30
+B|2023|Total (single segment)|11774484000|1150573000|2023-06-30
+B|2024|Total (single segment)|17503626000|2006751000|2024-06-30
+B|2025|Total (single segment)|17782855000|2152920000|2025-06-30
+B|2026|Total (single segment)|18682892000|2024004000|2026-06-30

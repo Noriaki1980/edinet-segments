@@ -1,1 +1,10 @@
-#|4733|株式会社オービックビジネスコンサルタント||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4733|株式会社オービックビジネスコンサルタント|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|23513216000|9737013000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|29525109000|13113239000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|30068682000|12979274000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|29252330000|12942282000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|34757850000|16357922000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|33704514000|14709352000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|41954365000|18748086000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|46984282000|21744246000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|51400590000|23580942000|2026-03-31

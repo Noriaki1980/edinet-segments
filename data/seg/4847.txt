@@ -1,1 +1,10 @@
-#|4847|株式会社インテリジェント　ウェイブ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4847|株式会社インテリジェント ウェイブ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|10603964000|547650000|2018-06-30
+B|2019|Total, non-consolidated (single segment)|10443300000|921588000|2019-06-30
+B|2020|Total, non-consolidated (single segment)|10920848000|1036335000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|11187679000|1130503000|2021-06-30
+B|2022|Total, non-consolidated (single segment)|11493480000|1519919000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|13374937000|1556595000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|14518293000|2030956000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|15596131000|1848368000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|17247009000|2076108000|2026-06-30

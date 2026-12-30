@@ -1,1 +1,10 @@
-#|4658|日本空調サービス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4658|日本空調サービス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|45467000000|2481000000|2018-03-31
+B|2019|Total (single segment)|46389000000|2600000000|2019-03-31
+B|2020|Total (single segment)|49675000000|3105000000|2020-03-31
+B|2021|Total (single segment)|49152000000|3007000000|2021-03-31
+B|2022|Total (single segment)|49886000000|2617000000|2022-03-31
+B|2023|Total (single segment)|52886000000|2847000000|2023-03-31
+B|2024|Total (single segment)|58232000000|3630000000|2024-03-31
+B|2025|Total (single segment)|64438000000|4191000000|2025-03-31
+B|2026|Total (single segment)|69245000000|4758000000|2026-03-31

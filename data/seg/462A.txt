@@ -1,1 +1,3 @@
-#|462A|株式会社ＦＵＮＤＩＮＮＯ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|462A|株式会社ＦＵＮＤＩＮＮＯ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-10-31 · 2 FYs
+B|2024|Total (single segment)|1184805000|-1059168000|2024-10-31
+B|2025|Total (single segment)|2501057000|213722000|2025-10-31

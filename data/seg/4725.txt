@@ -1,4 +1,4 @@
-#|4725|株式会社CAC Holdings|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|4725|株式会社CAC Holdings|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Systems development services|22060000000|-22000000|2017-12-31
 B|2017|Systems operation and maintenance services|18879000000|372000000|2017-12-31
 B|2017|BPO/BTO services|12328000000|348000000|2017-12-31

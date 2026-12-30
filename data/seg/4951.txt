@@ -1,1 +1,10 @@
-#|4951|エステー株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4951|エステー株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|48626567000|3480691000|2018-03-31
+B|2019|Total (single segment)|47782294000|2839103000|2019-03-31
+B|2020|Total (single segment)|47545804000|3374495000|2020-03-31
+B|2021|Total (single segment)|49673733000|3945100000|2021-03-31
+B|2022|Total (single segment)|45469615000|3250874000|2022-03-31
+B|2023|Total (single segment)|45576000000|2416000000|2023-03-31
+B|2024|Total (single segment)|44472000000|1341000000|2024-03-31
+B|2025|Total (single segment)|48114000000|1658000000|2025-03-31
+B|2026|Total (single segment)|48492000000|1986000000|2026-03-31

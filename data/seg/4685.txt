@@ -1,1 +1,10 @@
-#|4685|株式会社菱友システムズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4685|株式会社菱友システムズ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|30078000000|1642000000|2018-03-31
+B|2019|Total (single segment)|33183000000|2301000000|2019-03-31
+B|2020|Total (single segment)|33119000000|2582000000|2020-03-31
+B|2021|Total (single segment)|31557000000|2287000000|2021-03-31
+B|2022|Total (single segment)|30260000000|2333000000|2022-03-31
+B|2023|Total (single segment)|33138000000|2673000000|2023-03-31
+B|2024|Total (single segment)|37062000000|3581000000|2024-03-31
+B|2025|Total (single segment)|42763000000|4816000000|2025-03-31
+B|2026|Total (single segment)|43229000000|5488000000|2026-03-31

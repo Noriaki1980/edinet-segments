@@ -1,4 +1,4 @@
-#|4651|株式会社サニックスホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4651|株式会社サニックスホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Solar Engineering|17870000000|1668000000|2018-03-31
 B|2018|Home Sanitation (HS) Division|8922000000|1471000000|2018-03-31
 B|2018|Establishment Sanitation (ES) Division|1444000000|179000000|2018-03-31

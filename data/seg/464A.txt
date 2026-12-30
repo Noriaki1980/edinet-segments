@@ -1,1 +1,2 @@
-#|464A|株式会社ＱＰＳホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|464A|株式会社ＱＰＳホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 1 FYs
+B|2026|Total (single segment)|3803000000|-833000000|2026-05-31

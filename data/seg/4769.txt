@@ -1,1 +1,10 @@
-#|4769|株式会社ＩＣ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4769|株式会社ＩＣ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total (single segment)|7804255000|455254000|2018-09-30
+B|2019|Total (single segment)|8355352000|497028000|2019-09-30
+B|2020|Total (single segment)|8487019000|591487000|2020-09-30
+B|2021|Total (single segment)|8107632000|598541000|2021-09-30
+B|2022|Total (single segment)|8489321000|633053000|2022-09-30
+B|2023|Total (single segment)|8562325000|404609000|2023-09-30
+B|2024|Total (single segment)|9290040000|443085000|2024-09-30
+B|2025|Total (single segment)|10136104000|516370000|2025-09-30
+B|2026|Total (single segment)|10430252000|584472000|2026-09-30

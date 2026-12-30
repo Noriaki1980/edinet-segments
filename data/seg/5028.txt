@@ -1,1 +1,8 @@
-#|5028|セカンドサイトアナリティカ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5028|セカンドサイトアナリティカ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
+B|2021|Total (single segment)|495131000|47021000|2021-03-31
+B|2022|Total (single segment)|738063000|154437000|2022-03-31
+B|2022|Total (single segment)|905951000|223924000|2022-12-31
+B|2023|Total (single segment)|905951000|223924000|2023-03-31
+B|2023|Total (single segment)|680837000|36717000|2023-12-31
+B|2024|Total (single segment)|1141098000|159888000|2024-12-31
+B|2025|Total (single segment)|1436294000|171140000|2025-12-31

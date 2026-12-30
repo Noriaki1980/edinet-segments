@@ -1,1 +1,2 @@
-#|4891|㈱ティムス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4891|株式会社ティムス|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2022-02-28 · 1 FYs
+B|2022|Total, non-consolidated (single segment)|1946520000|1135635000|2022-02-28

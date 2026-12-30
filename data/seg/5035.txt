@@ -1,4 +1,4 @@
-#|5035|ＨＯＵＳＥＩ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 5 FYs
+#|5035|ＨＯＵＳＥＩ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 5 FYs
 B|2021|Information System|4027690000|215877000|2021-12-31
 B|2021|Cross-border e-commerce|74422000|-12912000|2021-12-31
 B|2022|Information System|4126593000|235520000|2022-12-31

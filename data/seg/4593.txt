@@ -1,1 +1,10 @@
-#|4593|株式会社ヘリオス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4593|株式会社ヘリオス|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2016|Total (single segment)|77640000|-3507464000|2016-12-31
+B|2017|Total (single segment)|27666000|-2348208000|2017-12-31
+B|2019|Total (single segment)|89000000|-4297000000|2019-12-31
+B|2020|Total (single segment)|27000000|-4183000000|2020-12-31
+B|2021|Total (single segment)|41000000|-5384000000|2021-12-31
+B|2022|Total (single segment)|90000000|-5179000000|2022-12-31
+B|2023|Total (single segment)|121000000|-3379000000|2023-12-31
+B|2024|Total (single segment)|560000000|-2843000000|2024-12-31
+B|2025|Total (single segment)|104000000|-3340000000|2025-12-31

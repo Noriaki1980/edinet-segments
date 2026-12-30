@@ -1,1 +1,7 @@
-#|4888|ステラファーマ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4888|ステラファーマ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Total, non-consolidated (single segment)|205968000|-680567000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|100096000|-741902000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|229067000|-806775000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|269491000|-760300000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|961058000|-90246000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|323389000|-748957000|2026-03-31

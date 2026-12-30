@@ -1,1 +1,10 @@
-#|4809|パラカ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4809|パラカ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|13670000000|2153000000|2018-09-30
+B|2019|Total, non-consolidated (single segment)|14085000000|2272000000|2019-09-30
+B|2020|Total, non-consolidated (single segment)|12471000000|1393000000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|11761000000|1786000000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|12974000000|2253000000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|14774000000|2934000000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|16380000000|3021000000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|17630000000|3266000000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|18874000000|3238000000|2026-09-30

@@ -1,1 +1,6 @@
-#|5038|株式会社ｅＷｅＬＬ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5038|株式会社ｅＷｅＬＬ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 5 FYs
+B|2021|Total, non-consolidated (single segment)|1192791000|401907000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|1603179000|692796000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|2069577000|908739000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|2571852000|1135932000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|3392422000|1537470000|2025-12-31

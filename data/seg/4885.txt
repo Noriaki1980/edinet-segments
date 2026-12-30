@@ -1,1 +1,8 @@
-#|4885|室町ケミカル株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4885|室町ケミカル株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 7 FYs
+B|2020|Total, non-consolidated (single segment)|5280306000||2020-05-31
+B|2021|Total, non-consolidated (single segment)|4942963000|369336000|2021-05-31
+B|2022|Total, non-consolidated (single segment)|5681099000|437341000|2022-05-31
+B|2023|Total, non-consolidated (single segment)|6291379000|369413000|2023-05-31
+B|2024|Total, non-consolidated (single segment)|6369097000|421837000|2024-05-31
+B|2025|Total, non-consolidated (single segment)|6653028000|432188000|2025-05-31
+B|2026|Total, non-consolidated (single segment)|7840931000|742930000|2026-05-31

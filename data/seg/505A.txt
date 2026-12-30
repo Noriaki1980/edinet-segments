@@ -1,1 +1,3 @@
-#|505A|株式会社ギークリー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|505A|株式会社ギークリー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 2 FYs
+B|2025|Total, non-consolidated (single segment)|7147966000|703852000|2025-05-31
+B|2026|Total, non-consolidated (single segment)|9783346000|2156540000|2026-05-31

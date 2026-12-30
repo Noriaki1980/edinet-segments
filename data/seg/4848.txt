@@ -1,4 +1,4 @@
-#|4848|株式会社フルキャストホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|4848|株式会社フルキャストホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Short-term operation support business|26555000000|4881000000|2017-12-31
 B|2017|Sales support business|3596000000|255000000|2017-12-31
 B|2017|Security business and other|1915000000|116000000|2017-12-31

@@ -1,1 +1,3 @@
-#|460A|ＢＲＡＮＵ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|460A|ＢＲＡＮＵ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-10-31 · 2 FYs
+B|2024|Total, non-consolidated (single segment)|1412031000|100179000|2024-10-31
+B|2025|Total, non-consolidated (single segment)|2122790000|331550000|2025-10-31

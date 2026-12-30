@@ -1,1 +1,7 @@
-#|5032|ＡＮＹＣＯＬＯＲ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5032|ＡＮＹＣＯＬＯＲ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-04-30 · 6 FYs
+B|2021|Total, non-consolidated (single segment)|7636041000|1452015000|2021-04-30
+B|2022|Total, non-consolidated (single segment)|14164140000|4191075000|2022-04-30
+B|2023|Total, non-consolidated (single segment)|25341711000|9410018000|2023-04-30
+B|2024|Total, non-consolidated (single segment)|31995554000|12361867000|2024-04-30
+B|2025|Total, non-consolidated (single segment)|42876000000|16279000000|2025-04-30
+B|2026|Total, non-consolidated (single segment)|55681000000|20172000000|2026-04-30

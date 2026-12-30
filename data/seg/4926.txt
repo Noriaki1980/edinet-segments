@@ -1,1 +1,10 @@
-#|4926|株式会社シーボン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4926|株式会社シーボン|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|12564671000|572094000|2018-03-31
+B|2019|Total (single segment)|12541309000|251698000|2019-03-31
+B|2020|Total (single segment)|11101799000|-318266000|2020-03-31
+B|2021|Total (single segment)|9101930000|-903749000|2021-03-31
+B|2022|Total (single segment)|9153473000|193706000|2022-03-31
+B|2023|Total (single segment)|8525428000|-145253000|2023-03-31
+B|2024|Total (single segment)|8498973000|29399000|2024-03-31
+B|2025|Total (single segment)|8838895000|171019000|2025-03-31
+B|2026|Total (single segment)|9267050000|253259000|2026-03-31

@@ -1,1 +1,10 @@
-#|4588|オンコリスバイオファーマ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4588|オンコリスバイオファーマ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|229139000|-1078389000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|168549000|-1247563000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|1303844000|-511463000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|314179000|-1674652000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|642494000|-1454554000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|976182000|-1204506000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|63038000|-1929986000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|31384000|-1681403000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|28546000|-2024068000|2025-12-31

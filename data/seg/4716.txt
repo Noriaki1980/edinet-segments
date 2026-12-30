@@ -1,1 +1,10 @@
-#|4716|日本オラクル株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4716|日本オラクル株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|185481000000|56009000000|2018-05-31
+B|2019|Total, non-consolidated (single segment)|202389000000|62337000000|2019-05-31
+B|2020|Total, non-consolidated (single segment)|211357000000|68865000000|2020-05-31
+B|2021|Total, non-consolidated (single segment)|208523000000|70904000000|2021-05-31
+B|2022|Total, non-consolidated (single segment)|214691000000|73213000000|2022-05-31
+B|2023|Total, non-consolidated (single segment)|226914000000|74396000000|2023-05-31
+B|2024|Total, non-consolidated (single segment)|244542000000|79820000000|2024-05-31
+B|2025|Total, non-consolidated (single segment)|263510000000|86832000000|2025-05-31
+B|2026|Total, non-consolidated (single segment)|285073000000|89795000000|2026-05-31

@@ -1,1 +1,5 @@
-#|4598|ＤｅｌｔａーＦｌｙ　Ｐｈａｒｍａ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4598|Delta-Fly Pharma株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2022-03-31 · 4 FYs
+B|2018|Total, non-consolidated (single segment)|150000000|-243818000|2018-03-31
+B|2020|Total, non-consolidated (single segment)|100000000|-1545531000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|300000000|-852231000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|300000000|-961462000|2022-03-31

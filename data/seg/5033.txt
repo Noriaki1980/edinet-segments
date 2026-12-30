@@ -1,1 +1,6 @@
-#|5033|株式会社ヌーラボ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5033|株式会社ヌーラボ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Total (single segment)|2328264000|167355000|2022-03-31
+B|2023|Total (single segment)|2706183000|101150000|2023-03-31
+B|2024|Total (single segment)|3662842000|332124000|2024-03-31
+B|2025|Total (single segment)|4112318000|640363000|2025-03-31
+B|2026|Total (single segment)|4393663000|354591000|2026-03-31

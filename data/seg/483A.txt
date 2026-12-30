@@ -1,1 +1,3 @@
-#|483A|テラテクノロジー株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|483A|テラテクノロジー株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 2 FYs
+B|2025|Total (single segment)|4387144000|506805000|2025-03-31
+B|2026|Total (single segment)|4749023000|555566000|2026-03-31

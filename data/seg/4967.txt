@@ -1,4 +1,4 @@
-#|4967|小林製薬株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|4967|小林製薬株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Domestic Consumer Products Business|123494000000|20831000000|2017-12-31
 B|2017|Overseas Consumer Products Business|21767000000|828000000|2017-12-31
 B|2017|Direct Marketing Business|10179000000|-72000000|2017-12-31

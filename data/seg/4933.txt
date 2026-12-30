@@ -1,4 +1,4 @@
-#|4933|株式会社Ｉ－ｎｅ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 7 FYs
+#|4933|株式会社Ｉ－ｎｅ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
 B|2019|Domestic business|20111000000|1483000000|2019-12-31
 B|2019|Overseas business|1094000000|39000000|2019-12-31
 B|2020|Domestic business|22465000000|2465000000|2020-12-31

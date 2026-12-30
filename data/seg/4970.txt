@@ -1,1 +1,10 @@
-#|4970|東洋合成工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4970|東洋合成工業株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|20536743000|1300737000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|22975020000|1559700000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|24455632000|2184385000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|27164079000|2939274000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|33144669000|4624126000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|34156802000|4968377000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|31956000000|3512000000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|38665000000|4103000000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|41956000000|3668000000|2026-03-31

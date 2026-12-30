@@ -1,1 +1,10 @@
-#|4929|株式会社アジュバンホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4929|株式会社アジュバンホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-20 · 9 FYs
+B|2018|Total (single segment)|5097923000|500457000|2018-03-20
+B|2019|Total (single segment)|5163649000|169785000|2019-03-20
+B|2020|Total (single segment)|4674081000|-184618000|2020-03-20
+B|2021|Total (single segment)|4885682000|292934000|2021-03-20
+B|2022|Total (single segment)|4427063000|390360000|2022-03-20
+B|2023|Total (single segment)|4377402000|232685000|2023-03-20
+B|2024|Total (single segment)|4438221000|-1425000|2024-03-20
+B|2025|Total (single segment)|4098140000|126600000|2025-03-20
+B|2026|Total (single segment)|3813665000|170715000|2026-03-20

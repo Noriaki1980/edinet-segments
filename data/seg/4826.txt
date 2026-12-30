@@ -1,1 +1,10 @@
-#|4826|株式会社ＣＩＪ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4826|株式会社ＣＩＪ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total (single segment)|18844809000|1436121000|2018-06-30
+B|2019|Total (single segment)|19604280000|1770812000|2019-06-30
+B|2020|Total (single segment)|20685379000|1557211000|2020-06-30
+B|2021|Total (single segment)|20392280000|1386621000|2021-06-30
+B|2022|Total (single segment)|21467114000|1570266000|2022-06-30
+B|2023|Total (single segment)|22859362000|1829982000|2023-06-30
+B|2024|Total (single segment)|25733333000|1964967000|2024-06-30
+B|2025|Total (single segment)|26899791000|2170380000|2025-06-30
+B|2026|Total (single segment)|29424871000|2619083000|2026-06-30

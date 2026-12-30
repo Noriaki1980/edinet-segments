@@ -1,1 +1,10 @@
-#|4597|ソレイジア・ファーマ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4597|ソレイジア・ファーマ株式会社|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|410851000||2017-12-31
+B|2018|Total (single segment)|318000000||2018-12-31
+B|2019|Total (single segment)|1310000000|-1762000000|2019-12-31
+B|2020|Total (single segment)|454000000|-4116000000|2020-12-31
+B|2021|Total (single segment)|559000000|-2419000000|2021-12-31
+B|2022|Total (single segment)|1092000000|-2470000000|2022-12-31
+B|2023|Total (single segment)|617000000|-1139000000|2023-12-31
+B|2024|Total (single segment)|316000000|-1951000000|2024-12-31
+B|2025|Total (single segment)|429000000|-861000000|2025-12-31

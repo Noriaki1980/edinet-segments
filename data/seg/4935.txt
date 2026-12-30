@@ -1,1 +1,8 @@
-#|4935|株式会社リベルタ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4935|株式会社リベルタ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Total (single segment)|4203757000|134134000|2019-12-31
+B|2020|Total (single segment)|5110247000|295367000|2020-12-31
+B|2021|Total (single segment)|5029442000|251381000|2021-12-31
+B|2022|Total (single segment)|6638096000|167318000|2022-12-31
+B|2023|Total (single segment)|7087805000|172525000|2023-12-31
+B|2024|Total (single segment)|8635801000|71935000|2024-12-31
+B|2025|Total (single segment)|10031969000|133219000|2025-12-31

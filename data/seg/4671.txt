@@ -1,4 +1,4 @@
-#|4671|株式会社ファルコホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4671|株式会社ファルコホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Clinical Testing Business|27769000000|980000000|2018-03-31
 B|2018|Dispensing Pharmacy Business|18193000000|1403000000|2018-03-31
 B|2019|Clinical Testing Business|27174000000|634000000|2019-03-31

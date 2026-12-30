@@ -1,4 +1,4 @@
-#|4728|株式会社トーセ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 9 FYs
+#|4728|株式会社トーセ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-08-31 · 9 FYs
 B|2018|Digital entertainment development|4243087000|359032000|2018-08-31
 B|2018|Other business|274761000|-130378000|2018-08-31
 B|2019|Digital entertainment development|4873836000|369079000|2019-08-31

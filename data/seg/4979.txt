@@ -1,1 +1,10 @@
-#|4979|ＯＡＴアグリオ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4979|ＯＡＴアグリオ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|14118000000|1882000000|2017-12-31
+B|2018|Total (single segment)|15278000000|1762000000|2018-12-31
+B|2019|Total (single segment)|21909000000|1077000000|2019-12-31
+B|2020|Total (single segment)|20288000000|1512000000|2020-12-31
+B|2021|Total (single segment)|22657000000|1982000000|2021-12-31
+B|2022|Total (single segment)|26960000000|3346000000|2022-12-31
+B|2023|Total (single segment)|28988000000|3766000000|2023-12-31
+B|2024|Total (single segment)|29773000000|3114000000|2024-12-31
+B|2025|Total (single segment)|31950000000|3450000000|2025-12-31

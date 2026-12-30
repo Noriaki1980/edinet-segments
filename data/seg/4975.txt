@@ -1,4 +1,4 @@
-#|4975|株式会社ＪＣＵ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4975|株式会社ＪＣＵ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Chemical business|19925687000|7933033000|2018-03-31
 B|2018|Equipment business|1768362000|23619000|2018-03-31
 B|2018|New business|1426172000|-150628000|2018-03-31

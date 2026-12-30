@@ -1,4 +1,4 @@
-#|4735|株式会社京進|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|4735|株式会社京進|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2019|Cram School Business|10617131000|1704317000|2019-05-31
 B|2019|Language Education Business|2910713000|-167945000|2019-05-31
 B|2019|Nursing Care Business|6623855000|-46587000|2019-05-31

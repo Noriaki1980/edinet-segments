@@ -1,1 +1,10 @@
-#|4679|株式会社　田　谷||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4679|株式会社　田　谷|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|10545777000|-46682000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|9727888000|14353000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|8746902000|-384854000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|6785071000|-1264152000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|6519442000|-1106565000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|6004926000|-619887000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|5839861000|-23757000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|5444575000|3885000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|5075549000|37969000|2026-03-31

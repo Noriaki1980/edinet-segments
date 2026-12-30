@@ -1,1 +1,3 @@
-#|472A|株式会社ミラティブ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|472A|株式会社ミラティブ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 2 FYs
+B|2024|Total (single segment)|6096112000|-245939000|2024-12-31
+B|2025|Total (single segment)|7188192000|349229000|2025-12-31

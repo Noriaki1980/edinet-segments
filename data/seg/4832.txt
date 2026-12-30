@@ -1,1 +1,10 @@
-#|4832|ＪＦＥシステムズ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4832|ＪＦＥシステムズ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|40281486000|2805917000|2018-03-31
+B|2019|Total (single segment)|42581131000|3472730000|2019-03-31
+B|2020|Total (single segment)|47953363000|4803234000|2020-03-31
+B|2021|Total (single segment)|46467767000|4666046000|2021-03-31
+B|2022|Total (single segment)|50394813000|5608910000|2022-03-31
+B|2023|Total (single segment)|56472106000|6247828000|2023-03-31
+B|2024|Total (single segment)|62033011000|7401956000|2024-03-31
+B|2025|Total (single segment)|63971753000|7589259000|2025-03-31
+B|2026|Total (single segment)|57410583000|6346222000|2026-03-31

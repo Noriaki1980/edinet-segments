@@ -1,1 +1,6 @@
-#|4892|株式会社サイフューズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4892|株式会社サイフューズ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 5 FYs
+B|2021|Total, non-consolidated (single segment)|708245000|70569000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|374477000|-425089000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|61112000|-697437000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|54446000|-896133000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|230999000|-828179000|2025-12-31

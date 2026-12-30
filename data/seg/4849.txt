@@ -1,4 +1,4 @@
-#|4849|エン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 3 FYs
+#|4849|エン株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2019-03-31 · 3 FYs
 B|2017|Hiring Business|30695000000|7052000000|2017-03-31
 B|2017|Education/Evaluation Business|1023000000|-176000000|2017-03-31
 B|2018|Hiring Business|39735000000|9691000000|2018-03-31

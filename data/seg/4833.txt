@@ -1,1 +1,10 @@
-#|4833|株式会社Ｄｅｆ　ｃｏｎｓｕｌｔｉｎｇ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4833|株式会社Ｄｅｆ　ｃｏｎｓｕｌｔｉｎｇ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|7198857000|234338000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|7997794000|-197269000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|10866445000|-210520000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|1827185000|-754730000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|1557075000|-366676000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|620411000|-423938000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|532351000|-300435000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|619677000|-427214000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|854116000|-419966000|2026-03-31

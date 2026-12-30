@@ -1,1 +1,10 @@
-#|4762|株式会社エックスネット||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4762|株式会社エックスネット|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|4204569000|678492000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|4435259000|696983000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|4670698000|711511000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|5039496000|694374000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|5419400000|968044000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|5357948000|950414000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|5547529000|1066741000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|5300593000|860661000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|5658343000|1021294000|2026-03-31

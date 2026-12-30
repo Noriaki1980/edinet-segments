@@ -1,1 +1,8 @@
-#|5025|株式会社マーキュリー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5025|株式会社マーキュリー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 7 FYs
+B|2021|Total, non-consolidated (single segment)|1254860000|63083000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|1372800000|203425000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|1414567000|138969000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|1437040000|56818000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|1437040000|56818000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|1763285000|170149000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|1601996000|74315000|2026-02-28

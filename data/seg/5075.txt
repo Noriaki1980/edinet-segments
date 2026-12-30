@@ -1,1 +1,6 @@
-#|5075|アップコン株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5075|アップコン株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-01-31 · 5 FYs
+B|2022|Total, non-consolidated (single segment)|673439000|55251000|2022-01-31
+B|2023|Total, non-consolidated (single segment)|917223000|168918000|2023-01-31
+B|2024|Total, non-consolidated (single segment)|852483000|89878000|2024-01-31
+B|2025|Total, non-consolidated (single segment)|1194781000|331888000|2025-01-31
+B|2026|Total, non-consolidated (single segment)|1387514000|420606000|2026-01-31

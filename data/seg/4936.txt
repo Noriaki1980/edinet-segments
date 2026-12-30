@@ -1,1 +1,8 @@
-#|4936|株式会社アクシージア||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4936|株式会社アクシージア|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 7 FYs
+B|2020|Total (single segment)|4290404000|1075984000|2020-07-31
+B|2021|Total (single segment)|5787495000|1383039000|2021-07-31
+B|2022|Total (single segment)|8215618000|1633768000|2022-07-31
+B|2023|Total (single segment)|11341033000|1899770000|2023-07-31
+B|2024|Total (single segment)|12192379000|918344000|2024-07-31
+B|2025|Total (single segment)|13478088000|513372000|2025-07-31
+B|2026|Total (single segment)|13466653000|-176456000|2026-07-31

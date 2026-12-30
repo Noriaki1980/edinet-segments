@@ -1,4 +1,4 @@
-#|4922|株式会社コーセーホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|4922|株式会社コーセーホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2019|Cosmetics Business|254965000000|51401000000|2019-03-31
 B|2019|Cosmetaries Business|74632000000|5043000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3398000000|1537000000|2019-03-31

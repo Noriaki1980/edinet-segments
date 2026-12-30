@@ -1,4 +1,4 @@
-#|4996|クミアイ化学工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
+#|4996|クミアイ化学工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-10-31 · 9 FYs
 B|2017|Agricultual chemicals and agriculture related reportable segments member|60636000000|3554000000|2017-10-31
 B|2017|Chemicals|10937000000|858000000|2017-10-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6243000000|552000000|2017-10-31

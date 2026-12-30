@@ -1,4 +1,4 @@
-#|4722|フューチャー株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|4722|フューチャー株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|IT consulting and service business|29520022000|4777380000|2017-12-31
 B|2017|Business innovation business|6745755000|-363491000|2017-12-31
 B|2018|IT consulting and service business|32883395000|5651265000|2018-12-31

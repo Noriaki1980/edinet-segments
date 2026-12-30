@@ -1,1 +1,10 @@
-#|4994|大成ラミックグループ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4994|大成ラミックグループ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|25657272000|1618720000|2018-03-31
+B|2019|Total (single segment)|27049369000|1452879000|2019-03-31
+B|2020|Total (single segment)|26495946000|1760897000|2020-03-31
+B|2021|Total (single segment)|25937398000|2407924000|2021-03-31
+B|2022|Total (single segment)|28161422000|2999556000|2022-03-31
+B|2023|Total (single segment)|29220101000|2518648000|2023-03-31
+B|2024|Total (single segment)|28029007000|1621968000|2024-03-31
+B|2025|Total (single segment)|30849520000|2372949000|2025-03-31
+B|2026|Total (single segment)|32484199000|2416122000|2026-03-31

@@ -1,1 +1,8 @@
-#|4932|株式会社アルマード||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4932|株式会社アルマード|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Total, non-consolidated (single segment)|5796105000|985027000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|4547908000|527037000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|5365098000|835732000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|6528885000|831726000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|7538775000|960534000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|8477456000|946454000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|10118869000|685387000|2026-03-31

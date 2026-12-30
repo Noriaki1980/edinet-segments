@@ -1,1 +1,3 @@
-#|478A|株式会社フツパー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|478A|株式会社フツパー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 2 FYs
+B|2024|Total, non-consolidated (single segment)|602796000|-69074000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|1256503000|396535000|2025-12-31

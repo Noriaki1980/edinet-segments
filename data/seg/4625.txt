@@ -1,4 +1,4 @@
-#|4625|アトミクス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4625|アトミクス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Paint sale business|10044128000|861177000|2018-03-31
 B|2018|Construction business|1134811000|70969000|2018-03-31
 B|2019|Paint sale business|9494783000|558184000|2019-03-31

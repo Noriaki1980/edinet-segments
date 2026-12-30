@@ -1,1 +1,5 @@
-#|4883|株式会社モダリス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4883|株式会社モダリス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2022-12-31 · 4 FYs
+B|2019|Total (single segment)|644500000|157194000|2019-12-31
+B|2020|Total (single segment)|342000000|-398351000|2020-12-31
+B|2021|Total (single segment)|1100000|-1239444000|2021-12-31
+B|2022|Total (single segment)|40500000|-2063194000|2022-12-31

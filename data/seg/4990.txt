@@ -1,1 +1,10 @@
-#|4990|昭和化学工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4990|昭和化学工業株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|8113531000|559724000|2018-03-31
+B|2019|Total (single segment)|8318875000|490543000|2019-03-31
+B|2020|Total (single segment)|8205626000|412603000|2020-03-31
+B|2021|Total (single segment)|7676107000|366423000|2021-03-31
+B|2022|Total (single segment)|7779603000|300230000|2022-03-31
+B|2023|Total (single segment)|9225603000|600705000|2023-03-31
+B|2024|Total (single segment)|9196549000|503871000|2024-03-31
+B|2025|Total (single segment)|9237406000|346085000|2025-03-31
+B|2026|Total (single segment)|9272889000|446281000|2026-03-31

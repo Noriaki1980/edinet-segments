@@ -1,1 +1,10 @@
-#|4591|株式会社リボミック||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4591|株式会社リボミック|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|93773000|-785903000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|64727000|-899894000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|7949000|-928626000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|121385000|-914580000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|91963000|-1239643000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|80909000|-1748112000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|65969000|-1786041000|2023-03-31
+B|2025|Total, non-consolidated (single segment)|2107000|-1050589000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|3000000|-1207132000|2026-03-31

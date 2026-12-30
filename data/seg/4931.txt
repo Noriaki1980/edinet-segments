@@ -1,1 +1,10 @@
-#|4931|新日本製薬株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4931|新日本製薬株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total (single segment)|31210000000|2493000000|2018-09-30
+B|2019|Total (single segment)|33570000000|2864000000|2019-09-30
+B|2020|Total (single segment)|33728000000|3329000000|2020-09-30
+B|2021|Total (single segment)|33899000000|3424000000|2021-09-30
+B|2022|Total (single segment)|36107000000|3522000000|2022-09-30
+B|2023|Total (single segment)|37653000000|3754000000|2023-09-30
+B|2024|Total (single segment)|40043000000|4176000000|2024-09-30
+B|2025|Total (single segment)|41140000000|4782000000|2025-09-30
+B|2026|Total (single segment)|43455000000|5176000000|2026-09-30

@@ -1,1 +1,10 @@
-#|5010|日本精蝋株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5010|日本精蝋株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|26649000000|1367000000|2017-12-31
+B|2018|Total (single segment)|29599000000|194000000|2018-12-31
+B|2019|Total (single segment)|27265000000|-655000000|2019-12-31
+B|2020|Total (single segment)|22234000000|-2079000000|2020-12-31
+B|2021|Total (single segment)|27918000000|587000000|2021-12-31
+B|2022|Total (single segment)|38457000000|-2043000000|2022-12-31
+B|2023|Total (single segment)|21704000000|-552000000|2023-12-31
+B|2024|Total (single segment)|22045000000|2245000000|2024-12-31
+B|2025|Total (single segment)|19776000000|1173000000|2025-12-31

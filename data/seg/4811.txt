@@ -1,4 +1,4 @@
-#|4811|株式会社ドリーム・アーツ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 4 FYs
+#|4811|株式会社ドリーム・アーツ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 4 FYs
 B|2022|Cloud business|2319222000|494150000|2022-12-31
 B|2022|On-premises business|598879000|237529000|2022-12-31
 B|2022|Professional service business|752205000|152119000|2022-12-31

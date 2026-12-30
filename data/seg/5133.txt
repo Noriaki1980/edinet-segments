@@ -1,1 +1,5 @@
-#|5133|株式会社テリロジーホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5133|株式会社テリロジーホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 4 FYs
+B|2023|Total (single segment)|5676728000|115448000|2023-03-31
+B|2024|Total (single segment)|6881042000|272471000|2024-03-31
+B|2025|Total (single segment)|8653567000|273193000|2025-03-31
+B|2026|Total (single segment)|10646435000|549020000|2026-03-31

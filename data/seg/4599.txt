@@ -1,1 +1,9 @@
-#|4599|株式会社ステムリム||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4599|株式会社ステムリム|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-07-31 · 8 FYs
+B|2018|Total, non-consolidated (single segment)|200000000|-375141000|2018-07-31
+B|2019|Total, non-consolidated (single segment)|100000000|-726861000|2019-07-31
+B|2020|Total, non-consolidated (single segment)|2100000000|415713000|2020-07-31
+B|2021|Total, non-consolidated (single segment)|1400000000|-593729000|2021-07-31
+B|2022|Total, non-consolidated (single segment)|22976000|-1980687000|2022-07-31
+B|2023|Total, non-consolidated (single segment)|380000|142391000|2023-07-31
+B|2024|Total, non-consolidated (single segment)|256000|-2076084000|2024-07-31
+B|2025|Total, non-consolidated (single segment)|463000|-1971532000|2025-07-31

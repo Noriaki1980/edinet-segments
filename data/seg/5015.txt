@@ -1,1 +1,10 @@
-#|5015|ビーピー・カストロール株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|5015|ビーピー・カストロール株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|12641584000|2988157000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|12681843000|2433289000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|12534244000|2515147000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|10829191000|2398401000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|11091255000|2231736000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|11188033000|869156000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|12037024000|1108177000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|13652991000|1354494000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|14689719000|1561650000|2025-12-31

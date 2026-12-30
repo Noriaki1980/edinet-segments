@@ -1,1 +1,10 @@
-#|4960|ケミプロ化成株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4960|ケミプロ化成株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|9317009000|367166000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|9373308000|326110000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|10596125000|386951000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|9553323000|349138000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|9743874000|552575000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|9760638000|357795000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|9236157000|482411000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|9710828000|402277000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|8946058000|341371000|2026-03-31

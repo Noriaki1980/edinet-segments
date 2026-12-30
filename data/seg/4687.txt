@@ -1,1 +1,10 @@
-#|4687|ＴＤＣソフト株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4687|ＴＤＣソフト株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|23946541000|1851396000|2018-03-31
+B|2019|Total (single segment)|26590095000|2157563000|2019-03-31
+B|2020|Total (single segment)|27795304000|2206987000|2020-03-31
+B|2021|Total (single segment)|27292772000|2358559000|2021-03-31
+B|2022|Total (single segment)|30925122000|2967102000|2022-03-31
+B|2023|Total (single segment)|35242866000|3458912000|2023-03-31
+B|2024|Total (single segment)|39698050000|3807693000|2024-03-31
+B|2025|Total (single segment)|44417991000|4772529000|2025-03-31
+B|2026|Total (single segment)|48359422000|5159962000|2026-03-31
