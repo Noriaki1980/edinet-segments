@@ -1,4 +1,4 @@
-#|9278|ブックオフグループホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 5 FYs
+#|9278|ブックオフグループホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 5 FYs
 B|2019|reuse store business|72444000000|3666000000|2019-03-31
 B|2019|bookoff online business|7506000000|-289000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|845000000|-52000000|2019-03-31

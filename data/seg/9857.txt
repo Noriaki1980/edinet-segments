@@ -1,1 +1,10 @@
-#|9857|英和株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9857|英和株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|34367497000|1064190000|2018-03-31
+B|2019|Total (single segment)|37394317000|1470308000|2019-03-31
+B|2020|Total (single segment)|37682312000|1709295000|2020-03-31
+B|2021|Total (single segment)|39159455000|1742359000|2021-03-31
+B|2022|Total (single segment)|37378121000|1561958000|2022-03-31
+B|2023|Total (single segment)|41284194000|1894128000|2023-03-31
+B|2024|Total (single segment)|43292426000|2325354000|2024-03-31
+B|2025|Total (single segment)|47136291000|2786226000|2025-03-31
+B|2026|Total (single segment)|48846182000|2975453000|2026-03-31

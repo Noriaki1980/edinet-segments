@@ -1,1 +1,10 @@
-#|9709|ＮＣＳ＆Ａ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9709|ＮＣＳ＆Ａ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|18792566000|81403000|2018-03-31
+B|2019|Total (single segment)|20457182000|688253000|2019-03-31
+B|2020|Total (single segment)|22408241000|896860000|2020-03-31
+B|2021|Total (single segment)|19751585000|830239000|2021-03-31
+B|2022|Total (single segment)|20458330000|1297252000|2022-03-31
+B|2023|Total (single segment)|19385644000|1540752000|2023-03-31
+B|2024|Total (single segment)|18907673000|1638052000|2024-03-31
+B|2025|Total (single segment)|20493251000|1993825000|2025-03-31
+B|2026|Total (single segment)|22485991000|2714391000|2026-03-31

@@ -1,1 +1,10 @@
-#|9679|ホウライ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9679|ホウライ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|5335629000|227133000|2018-09-30
+B|2019|Total, non-consolidated (single segment)|5399762000|160741000|2019-09-30
+B|2020|Total, non-consolidated (single segment)|4718772000|-143733000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|4846745000|206991000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|4937592000|443716000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|5185512000|527518000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|5480189000|571354000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|6111745000|616770000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|6618709000|653413000|2026-09-30

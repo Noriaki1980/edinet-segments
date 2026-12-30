@@ -1,4 +1,4 @@
-#|1805|飛島建設株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|1805|飛島建設株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Engineering|66957000000|4000000000|2017-03-31
 B|2017|Construction|49554000000|3329000000|2017-03-31
 B|2017|Development business and other|1294000000|107000000|2017-03-31

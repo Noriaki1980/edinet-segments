@@ -1,4 +1,4 @@
-#|1775|富士古河Ｅ＆Ｃ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|1775|富士古河Ｅ＆Ｃ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Industrial plant business|22174000000|2384000000|2017-03-31
 B|2017|Industrial air conditioning business|20661000000|1685000000|2017-03-31
 B|2017|Electric facilities and construction business|22229000000|2465000000|2017-03-31

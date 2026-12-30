@@ -1,1 +1,8 @@
-#|3085|アークランドサービスホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3085|アークランドサービスホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2022-12-31 · 7 FYs
+B|2016|Total (single segment)|23286000000|3350000000|2016-12-31
+B|2017|Total (single segment)|26541000000|3762000000|2017-12-31
+B|2018|Total (single segment)|30605000000|4116000000|2018-12-31
+B|2019|Total (single segment)|33327000000|4486000000|2019-12-31
+B|2020|Total (single segment)|38634000000|4538000000|2020-12-31
+B|2021|Total (single segment)|44207000000|4905000000|2021-12-31
+B|2022|Total (single segment)|47163000000|4932000000|2022-12-31

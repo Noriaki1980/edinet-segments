@@ -1,1 +1,10 @@
-#|9279|株式会社ギフトホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9279|株式会社ギフトホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-10-31 · 9 FYs
+B|2017|Total (single segment)|5612325000|627109000|2017-10-31
+B|2018|Total (single segment)|6971827000|775556000|2018-10-31
+B|2019|Total (single segment)|9052421000|1006929000|2019-10-31
+B|2020|Total (single segment)|10982335000|461265000|2020-10-31
+B|2021|Total (single segment)|13474995000|936117000|2021-10-31
+B|2022|Total (single segment)|17015009000|1571488000|2022-10-31
+B|2023|Total (single segment)|22982625000|2352549000|2023-10-31
+B|2024|Total (single segment)|28472954000|2909253000|2024-10-31
+B|2025|Total (single segment)|35878100000|3367903000|2025-10-31

@@ -1,4 +1,4 @@
-#|1413|株式会社ヒノキヤグループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-12-31 · 6 FYs
+#|1413|株式会社ヒノキヤグループ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-12-31 · 6 FYs
 B|2016|Order house businesss|51870516000|3341381000|2016-12-31
 B|2016|Real estate business|19595919000|947131000|2016-12-31
 B|2016|Insulation materials installation project|14389619000|1348753000|2016-12-31

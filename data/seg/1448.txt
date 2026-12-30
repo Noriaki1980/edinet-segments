@@ -1,4 +1,4 @@
-#|1448|株式会社スペースバリューホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 3 FYs
+#|1448|株式会社スペースバリューホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 3 FYs
 B|2019|Prefabricated houses|47323000000|5247000000|2019-03-31
 B|2019|General construction|18400000000|974000000|2019-03-31
 B|2019|Parking structure|16010000000|951000000|2019-03-31

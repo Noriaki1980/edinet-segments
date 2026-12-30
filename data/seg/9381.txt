@@ -1,4 +1,4 @@
-#|9381|株式会社エーアイテイー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|9381|株式会社エーアイテイー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Japan|35443613000|1072504000|2020-02-28
 B|2020|China|8432378000|410900000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1127854000|92578000|2020-02-28

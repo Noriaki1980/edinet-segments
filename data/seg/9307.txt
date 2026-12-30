@@ -1,4 +1,4 @@
-#|9307|株式会社杉村倉庫|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9307|株式会社杉村倉庫|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Logistics business|8474833000|410004000|2018-03-31
 B|2018|Real estate business|1282708000|1053122000|2018-03-31
 B|2018|Other|309967000|93498000|2018-03-31

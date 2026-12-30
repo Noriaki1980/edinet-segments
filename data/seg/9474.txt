@@ -1,4 +1,4 @@
-#|9474|株式会社ゼンリン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|9474|株式会社ゼンリン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Map Database segment|49092000000|3836000000|2017-03-31
 B|2017|General Printing segment|3503000000|56000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5222000000|256000000|2017-03-31

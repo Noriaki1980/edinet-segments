@@ -1,1 +1,8 @@
-#|2402|株式会社アマナ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2402|株式会社アマナ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2022-12-31 · 7 FYs
+B|2016|Total (single segment)|21498263000|385401000|2016-12-31
+B|2017|Total (single segment)|21752329000|774568000|2017-12-31
+B|2018|Total (single segment)|22290231000|550312000|2018-12-31
+B|2019|Total (single segment)|23031825000|97501000|2019-12-31
+B|2020|Total (single segment)|17268578000|-1523133000|2020-12-31
+B|2021|Total (single segment)|17748490000|163021000|2021-12-31
+B|2022|Total (single segment)|14165720000|-1146202000|2022-12-31

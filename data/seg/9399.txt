@@ -1,1 +1,10 @@
-#|9399|ビート・ホールディングス・リミテッド　（貝德控股有限公司、Ｂｅａｔ　Ｈｏｌｄｉｎｇｓ　Ｌｉｍｉｔｅｄ）||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9399|ビート・ホールディングス・リミテッド|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|10160000|-2170000|2017-12-31
+B|2018|Total (single segment)|12152000|-4864000|2018-12-31
+B|2019|Total (single segment)|14052000|-5783000|2019-12-31
+B|2020|Total (single segment)|6653000|-6595000|2020-12-31
+B|2021|Total (single segment)|3845000|-4195000|2021-12-31
+B|2022|Total (single segment)|2298000|-2274000|2022-12-31
+B|2023|Total (single segment)|2348000|-2604000|2023-12-31
+B|2024|Total (single segment)|1822000|-2631000|2024-12-31
+B|2025|Total (single segment)|1021000|-3903000|2025-12-31

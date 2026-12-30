@@ -1,1 +1,10 @@
-#|9942|株式会社ジョイフル||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9942|株式会社ジョイフル|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total (single segment)|32187000000|868000000|2018-06-30
+B|2019|Total (single segment)|72882000000|414000000|2019-06-30
+B|2020|Total (single segment)|62324000000|-3785000000|2020-06-30
+B|2021|Total (single segment)|47645000000|-3373000000|2021-06-30
+B|2022|Total (single segment)|46615000000|-3104000000|2022-06-30
+B|2023|Total (single segment)|59056000000|1709000000|2023-06-30
+B|2024|Total (single segment)|65957000000|3936000000|2024-06-30
+B|2025|Total (single segment)|69551000000|3202000000|2025-06-30
+B|2026|Total (single segment)|72726000000|4610000000|2026-06-30

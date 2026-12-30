@@ -1,4 +1,4 @@
-#|9706|日本空港ビルデング株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9706|日本空港ビルデング株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Facilities Management|58443000000|6714000000|2018-03-31
 B|2018|Merchandise Sales|147787000000|11322000000|2018-03-31
 B|2018|Food and Beverage|19722000000|896000000|2018-03-31

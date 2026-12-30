@@ -1,4 +1,4 @@
-#|9506|東北電力株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9506|東北電力株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Electricity|1854398000000|84087000000|2018-03-31
 B|2018|Construction|128903000000|15129000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|88077000000|10716000000|2018-03-31

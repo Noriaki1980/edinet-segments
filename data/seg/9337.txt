@@ -1,1 +1,6 @@
-#|9337|株式会社トリドリ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9337|株式会社トリドリ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 5 FYs
+B|2021|Total (single segment)|1057864000|-400217000|2021-12-31
+B|2022|Total (single segment)|2054814000|-370842000|2022-12-31
+B|2023|Total (single segment)|3222096000|123697000|2023-12-31
+B|2024|Total (single segment)|4273709000|454579000|2024-12-31
+B|2025|Total (single segment)|5372804000|707758000|2025-12-31

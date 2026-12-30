@@ -1,4 +1,4 @@
-#|1954|日本工営株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2022-06-30 · 7 FYs
+#|1954|日本工営株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2022-06-30 · 7 FYs
 B|2016|Consultant domestic business|40778000000|2965000000|2016-06-30
 B|2016|Consultant overseas business|22070000000|382000000|2016-06-30
 B|2016|Engineering operations|17522000000|3024000000|2016-06-30

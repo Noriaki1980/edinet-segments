@@ -1,4 +1,4 @@
-#|1782|常磐開発株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+#|1782|常磐開発株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-03-31 · 4 FYs
 B|2017|Construction business|12089605000|1393498000|2017-03-31
 B|2017|Civil engineering business|4631676000|615734000|2017-03-31
 B|2017|environmental associated business|1092275000|354106000|2017-03-31

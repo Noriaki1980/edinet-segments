@@ -1,4 +1,4 @@
-#|9854|愛眼株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9854|愛眼株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|retail sales of glasses001|15546000000|330000000|2018-03-31
 B|2018|Eyewear wholesale business|479000000|1000000|2018-03-31
 B|2018|photostudio002|162000000|-39000000|2018-03-31

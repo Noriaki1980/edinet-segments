@@ -1,1 +1,6 @@
-#|9339|株式会社コーチ・エィ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9339|株式会社コーチ・エィ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 5 FYs
+B|2021|Total (single segment)|3306541000|361938000|2021-12-31
+B|2022|Total (single segment)|3600607000|473149000|2022-12-31
+B|2023|Total (single segment)|3648872000|290074000|2023-12-31
+B|2024|Total (single segment)|3642692000|155242000|2024-12-31
+B|2025|Total (single segment)|3501884000|211816000|2025-12-31

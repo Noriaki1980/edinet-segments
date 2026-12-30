@@ -1,4 +1,4 @@
-#|9478|SEホールディングス・アンド・インキュベーションズ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9478|SEホールディングス・アンド・インキュベーションズ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Publishing|2968000000|451000000|2018-03-31
 B|2018|Corporate service|681000000|34000000|2018-03-31
 B|2018|Software and network|919000000|58000000|2018-03-31

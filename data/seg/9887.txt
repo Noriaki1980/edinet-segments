@@ -1,1 +1,10 @@
-#|9887|株式会社松屋フーズホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9887|株式会社松屋フーズホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|93006081000|4119529000|2018-03-31
+B|2019|Total (single segment)|98158634000|3884931000|2019-03-31
+B|2020|Total (single segment)|106511113000|5079631000|2020-03-31
+B|2021|Total (single segment)|94410893000|-1683664000|2021-03-31
+B|2022|Total (single segment)|94472163000|-4200433000|2022-03-31
+B|2023|Total (single segment)|106598594000|1468400000|2023-03-31
+B|2024|Total (single segment)|127611491000|5322763000|2024-03-31
+B|2025|Total (single segment)|154223084000|4406724000|2025-03-31
+B|2026|Total (single segment)|184474683000|7594605000|2026-03-31

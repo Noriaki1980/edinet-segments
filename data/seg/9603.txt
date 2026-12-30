@@ -1,4 +1,4 @@
-#|9603|株式会社エイチ・アイ・エス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
+#|9603|株式会社エイチ・アイ・エス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-10-31 · 9 FYs
 B|2017|Travel Business|535512000000|9900000000|2017-10-31
 B|2017|Huis Ten Bosch Group|35239000000|7688000000|2017-10-31
 B|2017|Hotel Business|7213000000|764000000|2017-10-31

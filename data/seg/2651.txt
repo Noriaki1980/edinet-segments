@@ -1,4 +1,4 @@
-#|2651|株式会社ローソン|IFRS|JPY|updated 2026-12-28 · latest FYE 2024-02-29 · 9 FYs
+#|2651|株式会社ローソン|IFRS|JPY|updated 2026-12-30 · latest FYE 2024-02-29 · 9 FYs
 B|2017|Domestic convenience store|419690000000|59865000000|2017-02-28
 B|2017|Seijo ishii|85824000000|6911000000|2017-02-28
 B|2017|Entertainment related business|71545000000|3988000000|2017-02-28

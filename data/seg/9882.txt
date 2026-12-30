@@ -1,4 +1,4 @@
-#|9882|株式会社イエローハット|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9882|株式会社イエローハット|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Automobile parts sales and motorbike parts sales|131418000000|8594000000|2018-03-31
 B|2018|Leasing|6446000000|967000000|2018-03-31
 B|2019|Automobile parts sales and motorbike parts sales|132812000000|8482000000|2019-03-31

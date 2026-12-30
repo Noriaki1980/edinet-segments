@@ -1,4 +1,4 @@
-#|9955|株式会社ヨンキュウ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9955|株式会社ヨンキュウ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Sale business of the fresh fish|26833557000|486148000|2018-03-31
 B|2018|Sale business of the bait charges feed|11723052000|1314576000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|33577000|-17909000|2018-03-31

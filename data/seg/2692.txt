@@ -1,1 +1,10 @@
-#|2692|伊藤忠食品株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2692|伊藤忠食品株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Total (single segment)|631002000000|3779000000|2017-03-31
+B|2018|Total (single segment)|660899000000|4246000000|2018-03-31
+B|2019|Total (single segment)|667128000000|4042000000|2019-03-31
+B|2020|Total (single segment)|661244000000|4430000000|2020-03-31
+B|2021|Total (single segment)|656743000000|5023000000|2021-03-31
+B|2022|Total (single segment)|612658000000|5887000000|2022-03-31
+B|2023|Total (single segment)|642953000000|7507000000|2023-03-31
+B|2024|Total (single segment)|672451000000|7660000000|2024-03-31
+B|2025|Total (single segment)|699369000000|8505000000|2025-03-31

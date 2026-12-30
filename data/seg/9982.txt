@@ -1,4 +1,4 @@
-#|9982|タキヒヨー株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|9982|タキヒヨー株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Apparel and textiles|53800000000|-641000000|2020-02-28
 B|2020|Rental Business|861000000|561000000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5612000000|-28000000|2020-02-28

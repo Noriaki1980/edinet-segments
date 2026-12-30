@@ -1,1 +1,8 @@
-#|9565|ＧＬＯＥ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9565|GLOE株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 7 FYs
+B|2021|Total (single segment)|1671476000|128326000|2021-10-31
+B|2022|Total (single segment)|2050703000|211070000|2022-10-31
+B|2023|Total (single segment)|2264139000|14221000|2023-10-31
+B|2024|Total (single segment)|2260874000|16712000|2024-10-31
+B|2025|Total (single segment)|2843521000|18655000|2025-06-30
+B|2025|Total (single segment)|2843521000|18655000|2025-10-31
+B|2026|Total (single segment)|1923312000|25409000|2026-06-30

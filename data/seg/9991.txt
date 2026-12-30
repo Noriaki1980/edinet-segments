@@ -1,4 +1,4 @@
-#|9991|ジェコス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9991|ジェコス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Temporary construction materials|93177000000|5477000000|2018-03-31
 B|2018|Construction machines|11648000000|1424000000|2018-03-31
 B|2019|Construction machines|12500000000|1388000000|2019-03-31

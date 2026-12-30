@@ -1,4 +1,4 @@
-#|9818|大丸エナウィン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9818|大丸エナウィン株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Living|11928630000|905120000|2018-03-31
 B|2018|Aqua|947215000|-27698000|2018-03-31
 B|2018|Medical and industrial gas|3689051000|-72028000|2018-03-31

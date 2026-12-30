@@ -1,4 +1,4 @@
-#|9791|株式会社ビケンテクノ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9791|株式会社ビケンテクノ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Building maintenance business|23853995000|2237274000|2018-03-31
 B|2018|Real estate business|3596253000|692998000|2018-03-31
 B|2018|Nursing care business|1129824000|-24694000|2018-03-31

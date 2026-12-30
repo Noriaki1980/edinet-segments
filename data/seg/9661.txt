@@ -1,4 +1,4 @@
-#|9661|株式会社歌舞伎座|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|9661|株式会社歌舞伎座|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Leasing|1908545000|719999000|2020-02-28
 B|2020|Dining room and food and beverage|727706000|29636000|2020-02-28
 B|2020|Shop|1106700000|58884000|2020-02-28

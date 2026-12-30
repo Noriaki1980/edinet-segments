@@ -1,1 +1,10 @@
-#|9723|株式会社京都ホテル||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9723|株式会社京都ホテル|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|12715019000|566914000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|10573326000|563005000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|9625986000|89636000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|3847484000|-2567218000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|4267951000|-1959204000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|7350277000|-29984000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|9138086000|953007000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|9358753000|916467000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|9772113000|1108669000|2026-03-31

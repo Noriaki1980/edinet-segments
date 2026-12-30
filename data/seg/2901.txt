@@ -1,4 +1,4 @@
-#|2901|株式会社ウェルディッシュ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-08-31 · 9 FYs
+#|2901|株式会社ウェルディッシュ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-08-31 · 9 FYs
 B|2019|Beverage|165153000|9223000|2019-03-31
 B|2019|Delicacy|201691000|-12084000|2019-03-31
 B|2019|Internet shopping business|2269206000|-148970000|2019-03-31

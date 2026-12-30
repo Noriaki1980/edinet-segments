@@ -1,1 +1,6 @@
-#|9346|株式会社ココルポート||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9346|株式会社ココルポート|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 5 FYs
+B|2022|Total, non-consolidated (single segment)|4176184000|380376000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|5083804000|612349000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|5750811000|704041000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|6376772000|771938000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|7112619000|813567000|2026-06-30

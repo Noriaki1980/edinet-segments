@@ -1,1 +1,10 @@
-#|9795|株式会社ステップ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9795|株式会社ステップ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|11033723000|2680575000|2018-09-30
+B|2019|Total, non-consolidated (single segment)|11592745000|2689266000|2019-09-30
+B|2020|Total, non-consolidated (single segment)|10927597000|1929641000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|13036092000|3509117000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|13653445000|3656326000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|14442008000|3192335000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|15098935000|3511470000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|15846886000|3780121000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|16421784000|4049988000|2026-09-30

@@ -1,4 +1,4 @@
-#|1757|株式会社創建エース|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|1757|株式会社創建エース|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Construction work|159283000|-65428000|2017-03-31
 B|2017|Real estate work|13896000|-6371000|2017-03-31
 B|2017|Automobile work|60966000|-40890000|2017-03-31

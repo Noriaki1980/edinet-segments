@@ -1,4 +1,4 @@
-#|9416|株式会社ビジョン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|9416|株式会社ビジョン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Global WiFi business|10392099000|1593098000|2017-12-31
 B|2017|Telecommunication service business|7104359000|1172634000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|58379000|-102799000|2017-12-31

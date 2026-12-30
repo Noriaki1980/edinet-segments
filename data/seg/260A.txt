@@ -1,1 +1,3 @@
-#|260A|株式会社オルツ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|260A|株式会社オルツ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-12-31 · 2 FYs
+B|2023|Total (single segment)|4111995000|-1485892000|2023-12-31
+B|2024|Total (single segment)|6057288000|-2324616000|2024-12-31

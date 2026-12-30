@@ -1,4 +1,4 @@
-#|9302|三井倉庫ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9302|三井倉庫ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Logistics segment|224842000000|5855000000|2018-03-31
 B|2018|Real estate Segment|8400000000|5045000000|2018-03-31
 B|2019|Logistics segment|233404000000|9844000000|2019-03-31

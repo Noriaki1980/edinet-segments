@@ -1,4 +1,4 @@
-#|9816|株式会社ストライダーズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9816|株式会社ストライダーズ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Real Estate Business Segment|5543176000|203641000|2018-03-31
 B|2018|Hotel Business Segment|1373942000|138769000|2018-03-31
 B|2018|Overseas Business Segment|612229000|37991000|2018-03-31

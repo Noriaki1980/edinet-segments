@@ -1,4 +1,4 @@
-#|9308|乾汽船株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9308|乾汽船株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Overseas shipping enterprise|11715000000|-853000000|2018-03-31
 B|2018|Warehousing and Transportation Enterprise|4259000000|17000000|2018-03-31
 B|2018|Real Estate Enterprise|4600000000|2491000000|2018-03-31

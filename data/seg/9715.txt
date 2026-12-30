@@ -1,4 +1,4 @@
-#|9715|トランス・コスモス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9715|トランス・コスモス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Stand-alone service|202851000000|5834000000|2018-03-31
 B|2018|Domestic affiliated companies|15156000000|256000000|2018-03-31
 B|2018|Overseas affiliated companies|48637000000|-24000000|2018-03-31

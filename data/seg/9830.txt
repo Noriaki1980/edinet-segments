@@ -1,4 +1,4 @@
-#|9830|トラスコ中山株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 7 FYs
+#|9830|トラスコ中山株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
 B|2019|Factory route|170041000000|10932000000|2019-12-31
 B|2019|E-business route|34492000000|3155000000|2019-12-31
 B|2019|Home center route|14703000000|64000000|2019-12-31

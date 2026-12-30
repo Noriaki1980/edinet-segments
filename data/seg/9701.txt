@@ -1,1 +1,10 @@
-#|9701|株式会社東京會舘||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9701|株式会社東京會舘|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|5341882000|-1505684000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|7062741000|-2826757000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|11504107000|148359000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|4034280000|-3374034000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|8399564000|-1743043000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|12885690000|228881000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|14883779000|1047875000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|15273384000|1275487000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|16259831000|1437656000|2026-03-31

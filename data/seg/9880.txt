@@ -1,4 +1,4 @@
-#|9880|イノテック株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9880|イノテック株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Design and Development Solution Business|17295646000|1189645000|2018-03-31
 B|2018|Product Solution Business|11440043000|472075000|2018-03-31
 B|2019|Design and Development Solution Business|18396581000|1390792000|2019-03-31

@@ -1,4 +1,4 @@
-#|9767|日建工学株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9767|日建工学株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Sales on lease business of metal form|1449233000|-158066000|2018-03-31
 B|2018|Sales on materials and product|7309583000|-179257000|2018-03-31
 B|2019|Sales on lease business of metal form|1881660000|85781000|2019-03-31

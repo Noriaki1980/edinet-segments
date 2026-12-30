@@ -1,1 +1,7 @@
-#|2761|トシン・グループ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2761|トシン・グループ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2022-05-20 · 6 FYs
+B|2017|Total (single segment)|43407973000|1949753000|2017-05-20
+B|2018|Total (single segment)|43285498000|2271306000|2018-05-20
+B|2019|Total (single segment)|43998977000|2228540000|2019-05-20
+B|2020|Total (single segment)|42857941000|1918945000|2020-05-20
+B|2021|Total (single segment)|40628295000|1613401000|2021-05-20
+B|2022|Total (single segment)|39935200000|1615821000|2022-05-20

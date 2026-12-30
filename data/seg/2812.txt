@@ -1,4 +1,4 @@
-#|2812|焼津水産化学工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 7 FYs
+#|2812|焼津水産化学工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-03-31 · 7 FYs
 B|2017|Seasoning|7840760000|828310000|2017-03-31
 B|2017|Functional food|3070007000|542212000|2017-03-31
 B|2017|Marine products|2979773000|-30213000|2017-03-31

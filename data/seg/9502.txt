@@ -1,4 +1,4 @@
-#|9502|中部電力株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9502|中部電力株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Power generation company|47509000000|38274000000|2018-03-31
 B|2018|Power network company|85785000000|55268000000|2018-03-31
 B|2018|Customer service and sales company|2527909000000|38145000000|2018-03-31

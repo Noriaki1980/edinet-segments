@@ -1,1 +1,6 @@
-#|2675|株式会社ダイナックホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2675|株式会社ダイナックホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2020-12-31 · 5 FYs
+B|2016|Total (single segment)|36007584000|757646000|2016-12-31
+B|2017|Total (single segment)|35913687000|737919000|2017-12-31
+B|2018|Total (single segment)|36096469000|271244000|2018-12-31
+B|2019|Total (single segment)|37189875000|129137000|2019-12-31
+B|2020|Total (single segment)|19696056000|-6079275000|2020-12-31

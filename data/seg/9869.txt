@@ -1,4 +1,4 @@
-#|9869|加藤産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|9869|加藤産業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Processed foods business|714538000000|7648000000|2018-09-30
 B|2018|Frozen and chilled business|100938000000|216000000|2018-09-30
 B|2018|Alcoholic beverages business|187250000000|1304000000|2018-09-30

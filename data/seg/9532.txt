@@ -1,4 +1,4 @@
-#|9532|大阪瓦斯株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9532|大阪瓦斯株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Domestic energy gas|959511000000|42615000000|2018-03-31
 B|2018|Domestic energy electricity|156497000000|20714000000|2018-03-31
 B|2018|International energy|14313000000|-5338000000|2018-03-31

@@ -1,4 +1,4 @@
-#|9355|株式会社リンコーコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9355|株式会社リンコーコーポレーション|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Common carriers segments|9740263000|62234000|2018-03-31
 B|2018|Real estate sales segments|285399000|192664000|2018-03-31
 B|2018|Machine sales segments|1370574000|-2569000|2018-03-31

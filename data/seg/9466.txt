@@ -1,1 +1,10 @@
-#|9466|株式会社アイドママーケティングコミュニケーション||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9466|株式会社アイドママーケティングコミュニケーション|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|8615800000|918263000|2018-03-31
+B|2019|Total (single segment)|8593534000|940766000|2019-03-31
+B|2020|Total (single segment)|9372784000|738156000|2020-03-31
+B|2021|Total (single segment)|6095742000|212903000|2021-03-31
+B|2022|Total (single segment)|6117062000|233782000|2022-03-31
+B|2023|Total (single segment)|5955385000|317545000|2023-03-31
+B|2024|Total (single segment)|5837501000|301648000|2024-03-31
+B|2025|Total (single segment)|5586340000|359662000|2025-03-31
+B|2026|Total (single segment)|4761878000|268589000|2026-03-31

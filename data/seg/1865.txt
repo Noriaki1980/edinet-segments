@@ -1,4 +1,4 @@
-#|1865|青木あすなろ建設株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 3 FYs
+#|1865|青木あすなろ建設株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2019-03-31 · 3 FYs
 B|2017|Building Construction|45204000000|4989000000|2017-03-31
 B|2017|Civil Engineering|91580000000|4997000000|2017-03-31
 B|2017|Real estate|1150000000|-78000000|2017-03-31

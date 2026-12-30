@@ -1,1 +1,7 @@
-#|2406|株式会社アルテサロンホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2406|株式会社アルテ サロン ホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2021-12-31 · 6 FYs
+B|2016|Total (single segment)|7324537000|369413000|2016-12-31
+B|2017|Total (single segment)|7567684000|522613000|2017-12-31
+B|2018|Total (single segment)|8063458000|502072000|2018-12-31
+B|2019|Total (single segment)|8500086000|513749000|2019-12-31
+B|2020|Total (single segment)|7867546000|123465000|2020-12-31
+B|2021|Total (single segment)|8639175000|570696000|2021-12-31

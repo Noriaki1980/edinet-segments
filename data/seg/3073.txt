@@ -1,4 +1,4 @@
-#|3073|株式会社ＤＤグループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-02-28 · 9 FYs
+#|3073|株式会社ＤＤグループ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-02-28 · 9 FYs
 B|2019|Restaurant business|41637055000|3018320000|2019-02-28
 B|2019|Amusement|9336128000|1686602000|2019-02-28
 B|2020|Restaurant business|47507741000|2750135000|2020-02-28

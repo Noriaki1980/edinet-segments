@@ -1,4 +1,4 @@
-#|9782|株式会社ディーエムエス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+#|9782|株式会社ディーエムエス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-03-31 · 6 FYs
 B|2017|Direct-mail business|20972354000|1497629000|2017-03-31
 B|2017|Sales promotion business|1025866000|159717000|2017-03-31
 B|2017|Event business|560392000|-2727000|2017-03-31

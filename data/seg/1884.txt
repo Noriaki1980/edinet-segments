@@ -1,4 +1,4 @@
-#|1884|日本道路株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|1884|日本道路株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Construction|105365000000|4273000000|2017-03-31
 B|2017|Material sales|22297000000|5728000000|2017-03-31
 B|2017|Leasing business|5164000000|268000000|2017-03-31

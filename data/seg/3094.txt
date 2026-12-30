@@ -1,1 +1,10 @@
-#|3094|株式会社スーパーバリュー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3094|株式会社スーパーバリュー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-02-28 · 9 FYs
+B|2019|Total, non-consolidated (single segment)|75875076000|-592163000|2019-02-28
+B|2020|Total, non-consolidated (single segment)|76643373000|-927921000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|76643373000|-927921000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|79720179000|1306127000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|72084742000|-803338000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|67792841000|-1624299000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|70001964000|-2226751000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|70001964000|-2226751000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|65781290000|-2756872000|2025-02-28

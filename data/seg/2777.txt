@@ -1,1 +1,8 @@
-#|2777|株式会社カッシーナ・イクスシー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2777|株式会社カッシーナ・イクスシー|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2022-12-31 · 7 FYs
+B|2016|Total (single segment)|10107053000|465996000|2016-12-31
+B|2017|Total (single segment)|11642852000|571859000|2017-12-31
+B|2018|Total (single segment)|12435676000|694354000|2018-12-31
+B|2019|Total (single segment)|12263119000|522457000|2019-12-31
+B|2020|Total (single segment)|11049075000|755889000|2020-12-31
+B|2021|Total (single segment)|11460406000|587806000|2021-12-31
+B|2022|Total (single segment)|9092893000|433486000|2022-12-31

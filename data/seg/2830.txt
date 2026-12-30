@@ -1,1 +1,10 @@
-#|2830|アヲハタ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2830|アヲハタ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-11-30 · 9 FYs
+B|2016|Total (single segment)|24354360000|758970000|2016-11-30
+B|2017|Total (single segment)|22011842000|879698000|2017-11-30
+B|2018|Total (single segment)|22196982000|953107000|2018-11-30
+B|2019|Total (single segment)|20282541000|501360000|2019-11-30
+B|2020|Total (single segment)|20439267000|780689000|2020-11-30
+B|2021|Total (single segment)|20183044000|904205000|2021-11-30
+B|2022|Total (single segment)|19532312000|346933000|2022-11-30
+B|2023|Total (single segment)|20287135000|342726000|2023-11-30
+B|2024|Total (single segment)|20513627000|386061000|2024-11-30

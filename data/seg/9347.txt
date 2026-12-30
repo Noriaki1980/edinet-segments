@@ -1,4 +1,4 @@
-#|9347|日本管財ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 3 FYs
+#|9347|日本管財ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 3 FYs
 B|2024|Residential management and operation|20864000000|1498000000|2024-03-31
 B|2024|Real estate fund management|4132000000|535000000|2024-03-31
 B|2024|Building management and operation|80528000000|7550000000|2024-03-31

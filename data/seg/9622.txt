@@ -1,1 +1,10 @@
-#|9622|株式会社スペース||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9622|株式会社スペース|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|19114000|3672417000|2017-12-31
+B|2018|Total (single segment)|21211000|3330383000|2018-12-31
+B|2019|Total (single segment)|24325000|3145334000|2019-12-31
+B|2020|Total (single segment)|5811000|1343648000|2020-12-31
+B|2021|Total (single segment)|6282000|2227793000|2021-12-31
+B|2022|Total (single segment)|46707111000|2096132000|2022-12-31
+B|2023|Total (single segment)|52793177000|2574209000|2023-12-31
+B|2024|Total (single segment)|64182558000|3477315000|2024-12-31
+B|2025|Total (single segment)|71511451000|4830872000|2025-12-31

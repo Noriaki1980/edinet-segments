@@ -1,1 +1,9 @@
-#|9388|株式会社パパネッツ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9388|株式会社パパネッツ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 8 FYs
+B|2020|Total, non-consolidated (single segment)|3643856000|255811000|2020-02-28
+B|2021|Total, non-consolidated (single segment)|3541515000|161906000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|3629241000|242130000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|4007972000|293892000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|4491921000|337551000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|4491921000|337551000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|5367436000|369256000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|5771133000|464877000|2026-02-28

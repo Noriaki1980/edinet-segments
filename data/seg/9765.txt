@@ -1,1 +1,10 @@
-#|9765|株式会社オオバ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9765|株式会社オオバ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Total (single segment)|16086336000|1073719000|2018-05-31
+B|2019|Total (single segment)|15581374000|1104404000|2019-05-31
+B|2020|Total (single segment)|15202709000|1144501000|2020-05-31
+B|2021|Total (single segment)|15862054000|1334093000|2021-05-31
+B|2022|Total (single segment)|15933022000|1582821000|2022-05-31
+B|2023|Total (single segment)|15647518000|1714914000|2023-05-31
+B|2024|Total (single segment)|16485974000|1842500000|2024-05-31
+B|2025|Total (single segment)|18096690000|1936747000|2025-05-31
+B|2026|Total (single segment)|17011233000|1965476000|2026-05-31

@@ -1,4 +1,4 @@
-#|9446|株式会社サカイホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|9446|株式会社サカイホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Renewable energy business|1650385000|829458000|2018-09-30
 B|2018|Mobile telecommunications equipment sales business|15286903000|448952000|2018-09-30
 B|2018|Insurance agency business|1189333000|138018000|2018-09-30

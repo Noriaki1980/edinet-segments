@@ -1,1 +1,7 @@
-#|9342|株式会社スマサポ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9342|株式会社スマサポ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 6 FYs
+B|2021|Total (single segment)|2029085000|-70207000|2021-09-30
+B|2022|Total (single segment)|2041623000|76730000|2022-09-30
+B|2023|Total (single segment)|1949787000|-133180000|2023-09-30
+B|2024|Total (single segment)|2674994000|108419000|2024-09-30
+B|2025|Total (single segment)|2816558000|190339000|2025-09-30
+B|2026|Total (single segment)|2789737000|80039000|2026-09-30

@@ -1,1 +1,10 @@
-#|9793|株式会社ダイセキ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9793|株式会社ダイセキ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|54088000000|10865000000|2020-02-28
+B|2020|Total (single segment)|54088000000|10865000000|2020-02-29
+B|2021|Total (single segment)|51530000000|10242000000|2021-02-28
+B|2022|Total (single segment)|56867000000|12940000000|2022-02-28
+B|2023|Total (single segment)|58572000000|12711000000|2023-02-28
+B|2024|Total (single segment)|69216000000|14814000000|2024-02-28
+B|2024|Total (single segment)|69216000000|14814000000|2024-02-29
+B|2025|Total (single segment)|67304000000|14318000000|2025-02-28
+B|2026|Total (single segment)|71845000000|14588000000|2026-02-28

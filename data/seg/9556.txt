@@ -1,1 +1,7 @@
-#|9556|ＩＮＴＬＯＯＰ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9556|ＩＮＴＬＯＯＰ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 6 FYs
+B|2021|Total (single segment)|9249348000|401372000|2021-07-31
+B|2022|Total (single segment)|13120534000|793107000|2022-07-31
+B|2023|Total (single segment)|17823203000|1105574000|2023-07-31
+B|2024|Total (single segment)|27077592000|1506819000|2024-07-31
+B|2025|Total (single segment)|33551838000|2186452000|2025-07-31
+B|2026|Total (single segment)|40399528000|1337569000|2026-07-31

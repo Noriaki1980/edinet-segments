@@ -1,1 +1,10 @@
-#|9425|ＲｅＹｕｕ　Ｊａｐａｎ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9425|ReYuu Japan株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-10-31 · 9 FYs
+B|2019|Total, non-consolidated (single segment)|5340732000|-45524000|2019-04-30
+B|2020|Total, non-consolidated (single segment)|4339734000|62481000|2020-04-30
+B|2021|Total, non-consolidated (single segment)|5694377000|83664000|2021-04-30
+B|2021|Total, non-consolidated (single segment)|5457439000|-107478000|2021-10-31
+B|2022|Total, non-consolidated (single segment)|5457439000|-107478000|2022-04-30
+B|2022|Total, non-consolidated (single segment)|1551764000|-126426000|2022-10-31
+B|2023|Total, non-consolidated (single segment)|4089201000|-185344000|2023-10-31
+B|2024|Total, non-consolidated (single segment)|4731991000|-64040000|2024-10-31
+B|2025|Total, non-consolidated (single segment)|6259161000|-163843000|2025-10-31

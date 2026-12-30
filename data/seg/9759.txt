@@ -1,4 +1,4 @@
-#|9759|株式会社ＮＳＤ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9759|株式会社ＮＳＤ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|System solution services|57704891000|7845286000|2018-03-31
 B|2018|Real estate services|375670000|119125000|2018-03-31
 B|2019|System solution services|61573286000|8547102000|2019-03-31

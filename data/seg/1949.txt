@@ -1,4 +1,4 @@
-#|1949|住友電設株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+#|1949|住友電設株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Equipment installation|127150000000|7926000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10076000000|321000000|2017-03-31
 B|2018|Equipment installation|138062000000|9517000000|2018-03-31

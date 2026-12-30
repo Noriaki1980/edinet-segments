@@ -1,1 +1,10 @@
-#|9876|株式会社コックス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9876|株式会社コックス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|17130242000|-595905000|2020-02-28
+B|2020|Total (single segment)|17130242000|-595905000|2020-02-29
+B|2021|Total (single segment)|16309939000|-691583000|2021-02-28
+B|2022|Total (single segment)|13276374000|-872853000|2022-02-28
+B|2023|Total (single segment)|14859037000|427002000|2023-02-28
+B|2024|Total (single segment)|14885916000|1199096000|2024-02-28
+B|2024|Total (single segment)|14885916000|1199096000|2024-02-29
+B|2025|Total (single segment)|15302247000|1263446000|2025-02-28
+B|2026|Total (single segment)|14955340000|1324332000|2026-02-28

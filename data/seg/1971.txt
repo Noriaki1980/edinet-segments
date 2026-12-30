@@ -1,1 +1,8 @@
-#|1971|中央ビルト工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|1971|中央ビルト工業株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2023-03-31 · 7 FYs
+B|2017|Total, non-consolidated (single segment)|5977163000|163234000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|5885905000|-107395000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|6055019000|186568000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|7231454000|111704000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|7947478000|-349916000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|8104257000|154627000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|9592256000|102849000|2023-03-31

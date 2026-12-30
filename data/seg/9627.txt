@@ -1,4 +1,4 @@
-#|9627|株式会社アインホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-04-30 · 9 FYs
+#|9627|株式会社アインホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-04-30 · 9 FYs
 B|2018|Dispensing pharmacy|238645001000|22668935000|2018-04-30
 B|2018|Drug and cosmetic store|24117511000|657560000|2018-04-30
 B|2018|Other|5623205000|-1164950000|2018-04-30

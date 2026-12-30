@@ -1,1 +1,10 @@
-#|9441|株式会社ベルパーク||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9441|株式会社ベルパーク|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|88894393000|3151302000|2017-12-31
+B|2018|Total (single segment)|98088102000|3229269000|2018-12-31
+B|2019|Total (single segment)|103303605000|4375573000|2019-12-31
+B|2020|Total (single segment)|98843080000|5052632000|2020-12-31
+B|2021|Total (single segment)|107281892000|4677723000|2021-12-31
+B|2022|Total (single segment)|102778658000|3534586000|2022-12-31
+B|2023|Total (single segment)|115485316000|3531169000|2023-12-31
+B|2024|Total (single segment)|116038727000|4263735000|2024-12-31
+B|2025|Total (single segment)|129301029000|5880182000|2025-12-31

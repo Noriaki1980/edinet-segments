@@ -1,1 +1,10 @@
-#|9423|株式会社フォーバル・リアルストレート||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9423|株式会社フォーバル・リアルストレート|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|1281470000|56168000|2018-03-31
+B|2019|Total (single segment)|1517561000|68124000|2019-03-31
+B|2020|Total (single segment)|1752670000|78432000|2020-03-31
+B|2021|Total (single segment)|1901479000|85618000|2021-03-31
+B|2022|Total (single segment)|2153940000|52294000|2022-03-31
+B|2023|Total (single segment)|2975312000|156501000|2023-03-31
+B|2024|Total (single segment)|3066270000|169000000|2024-03-31
+B|2025|Total (single segment)|3139777000|126414000|2025-03-31
+B|2026|Total (single segment)|4563715000|139147000|2026-03-31

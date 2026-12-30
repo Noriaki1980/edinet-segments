@@ -1,1 +1,10 @@
-#|9363|株式会社大運||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9363|株式会社大運|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|6862256000|38633000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|7365469000|10818000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|7410713000|-12679000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|7473942000|100093000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|8765910000|325673000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|8930561000|163752000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|8091889000|194584000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|8672391000|243572000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|9211685000|347338000|2026-03-31

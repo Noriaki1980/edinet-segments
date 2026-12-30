@@ -1,1 +1,10 @@
-#|9636|株式会社きんえい||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9636|株式会社きんえい|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|3544832000|205657000|2018-01-31
+B|2019|Total, non-consolidated (single segment)|3618059000|196459000|2019-01-31
+B|2020|Total, non-consolidated (single segment)|3882383000|222196000|2020-01-31
+B|2021|Total, non-consolidated (single segment)|2857560000|93654000|2021-01-31
+B|2022|Total, non-consolidated (single segment)|3001191000|135179000|2022-01-31
+B|2023|Total, non-consolidated (single segment)|3344564000|174856000|2023-01-31
+B|2024|Total, non-consolidated (single segment)|3570520000|255771000|2024-01-31
+B|2025|Total, non-consolidated (single segment)|3571956000|282628000|2025-01-31
+B|2026|Total, non-consolidated (single segment)|3771317000|301544000|2026-01-31

@@ -1,4 +1,4 @@
-#|9812|株式会社テーオーホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+#|9812|株式会社テーオーホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
 B|2018|Timber business|10135391000|-210000000|2018-05-31
 B|2018|Distribution business|14379556000|-187657000|2018-05-31
 B|2018|Housing business|1071784000|-22683000|2018-05-31

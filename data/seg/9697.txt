@@ -1,4 +1,4 @@
-#|9697|株式会社カプコン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9697|株式会社カプコン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Degital contents|74141000000|19103000000|2018-03-31
 B|2018|Arcade operations|10231000000|879000000|2018-03-31
 B|2018|Amusement equipments|7803000000|-764000000|2018-03-31

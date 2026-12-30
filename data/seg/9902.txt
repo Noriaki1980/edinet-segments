@@ -1,1 +1,10 @@
-#|9902|株式会社日伝||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9902|株式会社日伝|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|119712000000|6051000000|2018-03-31
+B|2019|Total (single segment)|124604000000|6595000000|2019-03-31
+B|2020|Total (single segment)|112334000000|5154000000|2020-03-31
+B|2021|Total (single segment)|102751000000|3943000000|2021-03-31
+B|2022|Total (single segment)|123964000000|5502000000|2022-03-31
+B|2023|Total (single segment)|131609000000|6287000000|2023-03-31
+B|2024|Total (single segment)|126912000000|5809000000|2024-03-31
+B|2025|Total (single segment)|134771000000|6824000000|2025-03-31
+B|2026|Total (single segment)|141033000000|6622000000|2026-03-31

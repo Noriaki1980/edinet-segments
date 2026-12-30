@@ -1,1 +1,10 @@
-#|2487|株式会社ＣＤＧ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2487|株式会社ＣＤＧ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2023-12-31 · 9 FYs
+B|2017|Total (single segment)|11251525000|672807000|2017-03-31
+B|2018|Total (single segment)|10823078000|636423000|2018-03-31
+B|2019|Total (single segment)|10260858000|285200000|2019-03-31
+B|2020|Total (single segment)|9936197000|363440000|2020-03-31
+B|2021|Total (single segment)|11620755000|551961000|2021-03-31
+B|2021|Total (single segment)|11261744000|501577000|2021-12-31
+B|2022|Total (single segment)|11261744000|501577000|2022-03-31
+B|2022|Total (single segment)|8044822000|277988000|2022-12-31
+B|2023|Total (single segment)|11312769000|458847000|2023-12-31

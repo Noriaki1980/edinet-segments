@@ -1,1 +1,10 @@
-#|9419|株式会社ワイヤレスゲート||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9419|株式会社ワイヤレスゲート|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|11830540000|922731000|2017-12-31
+B|2018|Total (single segment)|11416775000|190646000|2018-12-31
+B|2019|Total (single segment)|11329855000|97348000|2019-12-31
+B|2020|Total (single segment)|10745349000|71801000|2020-12-31
+B|2021|Total (single segment)|9776033000|-283909000|2021-12-31
+B|2022|Total (single segment)|8531068000|191275000|2022-12-31
+B|2023|Total (single segment)|8483383000|224661000|2023-12-31
+B|2024|Total (single segment)|8462593000|305559000|2024-12-31
+B|2025|Total (single segment)|8348613000|171119000|2025-12-31

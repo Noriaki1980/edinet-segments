@@ -1,1 +1,9 @@
-#|1730|麻生フオームクリート株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|1730|麻生フオームクリート株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Total, non-consolidated (single segment)|3984497000|129876000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|3773273000|-112581000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|4282536000|40467000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|4030373000|64648000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|4623870000|215884000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|3594613000|-73278000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|3572124000|-24906000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|3139575000|-182847000|2024-03-31

@@ -1,4 +1,4 @@
-#|1883|前田道路株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|1883|前田道路株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Construction|153249000000|13482000000|2017-03-31
 B|2017|Manufacturing and selling|79281000000|17316000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|575000000|127000000|2017-03-31

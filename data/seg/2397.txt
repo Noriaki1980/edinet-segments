@@ -1,1 +1,9 @@
-#|2397|株式会社ＤＮＡチップ研究所||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2397|株式会社ＤＮＡチップ研究所|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Total, non-consolidated (single segment)|324646000|-152564000|2017-03-31
+B|2018|Total, non-consolidated (single segment)|362843000|-125027000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|360807000|-99534000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|361713000|-123317000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|324501000|-172196000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|427935000|-166614000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|327535000|-362890000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|490462000|-258216000|2024-03-31

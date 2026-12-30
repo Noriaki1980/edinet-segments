@@ -1,1 +1,10 @@
-#|9476|株式会社中央経済社ホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9476|株式会社中央経済社ホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total (single segment)|3167811000|105591000|2018-09-30
+B|2019|Total (single segment)|3077359000|69660000|2019-09-30
+B|2020|Total (single segment)|3009588000|5817000|2020-09-30
+B|2021|Total (single segment)|3155930000|162621000|2021-09-30
+B|2022|Total (single segment)|3169931000|146264000|2022-09-30
+B|2023|Total (single segment)|3031434000|89909000|2023-09-30
+B|2024|Total (single segment)|3100472000|119539000|2024-09-30
+B|2025|Total (single segment)|3256664000|234501000|2025-09-30
+B|2026|Total (single segment)|3207690000|273682000|2026-09-30

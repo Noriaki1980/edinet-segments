@@ -1,1 +1,10 @@
-#|9780|株式会社ハリマビステム||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9780|株式会社ハリマビステム|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|21408610000|277611000|2018-03-31
+B|2019|Total (single segment)|22173100000|383648000|2019-03-31
+B|2020|Total (single segment)|23337175000|553545000|2020-03-31
+B|2021|Total (single segment)|24175437000|679451000|2021-03-31
+B|2022|Total (single segment)|24999231000|901175000|2022-03-31
+B|2023|Total (single segment)|25316061000|813720000|2023-03-31
+B|2024|Total (single segment)|26618066000|964923000|2024-03-31
+B|2025|Total (single segment)|28025552000|1136091000|2025-03-31
+B|2026|Total (single segment)|30944787000|1516321000|2026-03-31

@@ -1,1 +1,10 @@
-#|9267|Ｇｅｎｋｙ　ＤｒｕｇＳｔｏｒｅｓ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9267|Ｇｅｎｋｙ　ＤｒｕｇＳｔｏｒｅｓ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-20 · 9 FYs
+B|2018|Total (single segment)|94869235000|4128821000|2018-06-20
+B|2019|Total (single segment)|103897310000|4046823000|2019-06-20
+B|2020|Total (single segment)|123603493000|4341730000|2020-06-20
+B|2021|Total (single segment)|142376114000|6294955000|2021-06-20
+B|2022|Total (single segment)|154639641000|5675011000|2022-06-20
+B|2023|Total (single segment)|169059000000|6709000000|2023-06-20
+B|2024|Total (single segment)|184860000000|9015000000|2024-06-20
+B|2025|Total (single segment)|200786000000|9658000000|2025-06-20
+B|2026|Total (single segment)|220638000000|10985000000|2026-06-20

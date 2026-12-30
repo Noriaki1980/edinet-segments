@@ -1,4 +1,4 @@
-#|9997|株式会社ベルーナ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9997|株式会社ベルーナ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Specialty online shopping|45873000000|2662000000|2018-03-31
 B|2018|Store-based sales|14265000000|1157000000|2018-03-31
 B|2018|Solution|5895000000|2370000000|2018-03-31

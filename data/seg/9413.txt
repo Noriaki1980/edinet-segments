@@ -1,4 +1,4 @@
-#|9413|株式会社テレビ東京ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9413|株式会社テレビ東京ホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Terrestrial broadcasting business|105194000000|7528000000|2018-03-31
 B|2018|Peripheral businesses|22058000000|2178000000|2018-03-31
 B|2018|Satellite broadcasting business|15122000000|978000000|2018-03-31

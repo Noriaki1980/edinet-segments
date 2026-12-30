@@ -1,1 +1,10 @@
-#|9778|株式会社昴||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9778|株式会社昴|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|3448020000|295235000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|3448020000|295235000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|3666503000|163332000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|3840185000|325673000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|3511937000|281082000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|3530937000|144352000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|3530937000|144352000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|3450884000|93944000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|3375506000|112368000|2026-02-28

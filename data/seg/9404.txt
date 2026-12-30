@@ -1,4 +1,4 @@
-#|9404|日本テレビホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9404|日本テレビホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Media and content business|379846000000|46898000000|2018-03-31
 B|2018|Lifestyle and health business|37862000000|1207000000|2018-03-31
 B|2018|Real estate rental/leasing business|2678000000|3297000000|2018-03-31

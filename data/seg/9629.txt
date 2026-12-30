@@ -1,1 +1,10 @@
-#|9629|ピー・シー・エー株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9629|ピー・シー・エー株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|9785504000|807009000|2018-03-31
+B|2019|Total (single segment)|11439005000|1248450000|2019-03-31
+B|2020|Total (single segment)|14266104000|2781719000|2020-03-31
+B|2021|Total (single segment)|13308787000|2314588000|2021-03-31
+B|2022|Total (single segment)|13382214000|2655351000|2022-03-31
+B|2023|Total (single segment)|12981027000|1288770000|2023-03-31
+B|2024|Total (single segment)|15018561000|2309402000|2024-03-31
+B|2025|Total (single segment)|16237000000|2637000000|2025-03-31
+B|2026|Total (single segment)|17306000000|2463000000|2026-03-31

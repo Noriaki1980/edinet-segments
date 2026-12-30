@@ -1,1 +1,10 @@
-#|9720|株式会社ホテル、ニューグランド||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9720|株式会社ホテル、ニューグランド|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|5048819000|-363456000|2017-11-30
+B|2018|Total, non-consolidated (single segment)|5117658000|30737000|2018-11-30
+B|2019|Total, non-consolidated (single segment)|5124004000|-11584000|2019-11-30
+B|2020|Total, non-consolidated (single segment)|3060721000|-885087000|2020-11-30
+B|2021|Total, non-consolidated (single segment)|3195670000|-742139000|2021-11-30
+B|2022|Total, non-consolidated (single segment)|4281960000|-385375000|2022-11-30
+B|2023|Total, non-consolidated (single segment)|5372600000|283653000|2023-11-30
+B|2024|Total, non-consolidated (single segment)|5856242000|254902000|2024-11-30
+B|2025|Total, non-consolidated (single segment)|6529518000|303611000|2025-11-30

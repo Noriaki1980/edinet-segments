@@ -1,1 +1,10 @@
-#|9643|中日本興業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9643|中日本興業株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|3716833000|111678000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|3854213000|151544000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|3809428000|137234000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|1961789000|-391982000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|2758040000|-243259000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|3335459000|-67758000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|3541673000|82591000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|3366559000|-106677000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|4123430000|164679000|2026-03-31

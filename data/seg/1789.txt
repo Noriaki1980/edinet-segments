@@ -1,4 +1,4 @@
-#|1789|株式会社ETSホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-09-30 · 8 FYs
+#|1789|株式会社ETSホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-09-30 · 8 FYs
 B|2016|Electrical construction|5556758000|124873000|2016-09-30
 B|2016|Building management and janitorial services|913356000|51137000|2016-09-30
 B|2017|Electrical construction|4773120000|399292000|2017-09-30

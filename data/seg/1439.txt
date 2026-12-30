@@ -1,4 +1,4 @@
-#|1439|株式会社安江工務店|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-12-31 · 7 FYs
+#|1439|株式会社安江工務店|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-12-31 · 7 FYs
 B|2017|Home renovation business|2900128000|122233000|2017-12-31
 B|2017|Home construction business|576140000|-21814000|2017-12-31
 B|2017|Real estate agency business|299579000|-1761000|2017-12-31

@@ -1,1 +1,9 @@
-#|2706|株式会社ブロッコリー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2706|株式会社ブロッコリー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2023-02-28 · 8 FYs
+B|2017|Total, non-consolidated (single segment)|5692664000|707271000|2017-02-28
+B|2018|Total, non-consolidated (single segment)|5410533000|581027000|2018-02-28
+B|2019|Total, non-consolidated (single segment)|5975201000|809222000|2019-02-28
+B|2020|Total, non-consolidated (single segment)|6479464000|680675000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|6479464000|680675000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|6306519000|967642000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|6563040000|283555000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|6083259000|202092000|2023-02-28

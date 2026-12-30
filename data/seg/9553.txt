@@ -1,1 +1,7 @@
-#|9553|株式会社マイクロアド||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9553|株式会社マイクロアド|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 6 FYs
+B|2021|Total (single segment)|11671312000|186258000|2021-09-30
+B|2022|Total (single segment)|12227257000|626954000|2022-09-30
+B|2023|Total (single segment)|12868467000|833424000|2023-09-30
+B|2024|Total (single segment)|13712977000|307485000|2024-09-30
+B|2025|Total (single segment)|15670556000|613120000|2025-09-30
+B|2026|Total (single segment)|20452401000|1114227000|2026-09-30

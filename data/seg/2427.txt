@@ -1,4 +1,4 @@
-#|2427|株式会社アウトソーシング|IFRS|JPY|updated 2026-12-28 · latest FYE 2023-12-31 · 6 FYs
+#|2427|株式会社アウトソーシング|IFRS|JPY|updated 2026-12-30 · latest FYE 2023-12-31 · 6 FYs
 B|2018|Domestic Engineering Outsourcing Business|72434000000|7248000000|2018-12-31
 B|2018|Domestic Manufacturing Outsourcing Business|62302000000|7294000000|2018-12-31
 B|2018|Domestic Service Operations Outsourcing Business|18003000000|1371000000|2018-12-31

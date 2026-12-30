@@ -1,4 +1,4 @@
-#|9508|九州電力株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9508|九州電力株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Electric power|1804418000000|81422000000|2018-03-31
 B|2018|Energy related business|73134000000|11732000000|2018-03-31
 B|2018|IT and Telecommunications|70512000000|7321000000|2018-03-31

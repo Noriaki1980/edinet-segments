@@ -1,1 +1,5 @@
-#|2714|プラマテルズ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2714|プラマテルズ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Total (single segment)|51752393000|791780000|2017-03-31
+B|2018|Total (single segment)|60077294000|1200928000|2018-03-31
+B|2019|Total (single segment)|65096967000|1233505000|2019-03-31
+B|2020|Total (single segment)|59246818000|1132283000|2020-03-31

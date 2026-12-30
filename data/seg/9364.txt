@@ -1,4 +1,4 @@
-#|9364|株式会社上組|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9364|株式会社上組|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Domestic Distribution Business|215115000000|21172000000|2018-03-31
 B|2018|International Distribution Business|29213000000|1496000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17091000000|306000000|2018-03-31

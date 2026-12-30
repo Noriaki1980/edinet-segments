@@ -1,4 +1,4 @@
-#|2150|株式会社ケアネット|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-12-31 · 9 FYs
+#|2150|株式会社ケアネット|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-12-31 · 9 FYs
 B|2016|Medical operating support service|1819997000|669977000|2016-12-31
 B|2016|Medical contents service|376834000|113962000|2016-12-31
 B|2017|Medical operating support service|2447843000|945545000|2017-12-31

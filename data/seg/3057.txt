@@ -1,1 +1,10 @@
-#|3057|株式会社ゼットン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3057|株式会社ゼットン|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-01-31 · 9 FYs
+B|2018|Total (single segment)|9230349000|428029000|2018-02-28
+B|2019|Total (single segment)|9727488000|463643000|2019-02-28
+B|2020|Total (single segment)|10284869000|467296000|2020-02-28
+B|2020|Total (single segment)|10284869000|467296000|2020-02-29
+B|2021|Total (single segment)|4716430000|-1692599000|2021-02-28
+B|2022|Total (single segment)|4619510000|-1179656000|2022-01-31
+B|2022|Total (single segment)|4619510000|-1179656000|2022-02-28
+B|2023|Total (single segment)|9053726000|372761000|2023-01-31
+B|2024|Total (single segment)|12570017000|203329000|2024-01-31

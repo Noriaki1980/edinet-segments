@@ -1,1 +1,10 @@
-#|9753|アイエックス・ナレッジ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9753|アイエックス・ナレッジ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|16666499000|650182000|2018-03-31
+B|2019|Total (single segment)|17761736000|823807000|2019-03-31
+B|2020|Total (single segment)|17456323000|784982000|2020-03-31
+B|2021|Total (single segment)|17289478000|868892000|2021-03-31
+B|2022|Total (single segment)|18541969000|1149774000|2022-03-31
+B|2023|Total (single segment)|20206062000|1459377000|2023-03-31
+B|2024|Total (single segment)|21748232000|1655122000|2024-03-31
+B|2025|Total (single segment)|22828117000|1867757000|2025-03-31
+B|2026|Total (single segment)|24351168000|2207413000|2026-03-31

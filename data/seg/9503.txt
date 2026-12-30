@@ -1,4 +1,4 @@
-#|9503|関西電力株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9503|関西電力株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Electric Power|2596114000000|170335000000|2018-03-31
 B|2018|Gas/Other energies|141240000000|941000000|2018-03-31
 B|2018|Comprehensive Energy/Power transmission and distribution business|2737354000000|171276000000|2018-03-31

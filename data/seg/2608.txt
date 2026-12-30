@@ -1,1 +1,5 @@
-#|2608|ボーソー油脂株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2608|ボーソー油脂株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Total (single segment)|16956511000|126589000|2017-03-31
+B|2018|Total (single segment)|13264045000|-519931000|2018-03-31
+B|2019|Total (single segment)|11872576000|-450441000|2019-03-31
+B|2020|Total (single segment)|12303700000|-255314000|2020-03-31

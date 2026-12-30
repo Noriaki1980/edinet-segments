@@ -1,1 +1,4 @@
-#|202A|株式会社豆蔵デジタルホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|202A|株式会社豆蔵デジタルホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-03-31 · 3 FYs
+B|2023|Total (single segment)|8859249000|1562989000|2023-03-31
+B|2024|Total (single segment)|9586457000|1799161000|2024-03-31
+B|2025|Total (single segment)|10551965000|2070328000|2025-03-31

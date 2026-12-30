@@ -1,1 +1,10 @@
-#|9872|北恵株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9872|北恵株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-11-20 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|55704376000|780132000|2017-11-20
+B|2018|Total, non-consolidated (single segment)|57003746000|763104000|2018-11-20
+B|2019|Total, non-consolidated (single segment)|56557177000|818161000|2019-11-20
+B|2020|Total, non-consolidated (single segment)|53762794000|525378000|2020-11-20
+B|2021|Total, non-consolidated (single segment)|57225522000|811112000|2021-11-20
+B|2022|Total, non-consolidated (single segment)|60874559000|822674000|2022-11-20
+B|2023|Total, non-consolidated (single segment)|62368994000|974086000|2023-11-20
+B|2024|Total, non-consolidated (single segment)|61286027000|920394000|2024-11-20
+B|2025|Total, non-consolidated (single segment)|58977000000|713000000|2025-11-20

@@ -1,4 +1,4 @@
-#|9369|株式会社キユーソー流通システム|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-11-30 · 9 FYs
+#|9369|株式会社キユーソー流通システム|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-11-30 · 9 FYs
 B|2017|Common logistics business|104037000000|3054000000|2017-11-30
 B|2017|Customized logistics business|49989000000|1473000000|2017-11-30
 B|2017|Associate business|5695000000|347000000|2017-11-30

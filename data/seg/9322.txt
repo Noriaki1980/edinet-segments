@@ -1,4 +1,4 @@
-#|9322|川西倉庫株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9322|川西倉庫株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Domestic logistics|18963517000|1225271000|2018-03-31
 B|2018|International logistics|3007013000|7934000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|373080000|228599000|2018-03-31

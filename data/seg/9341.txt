@@ -1,4 +1,4 @@
-#|9341|株式会社GENOVA|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 5 FYs
+#|9341|株式会社GENOVA|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 5 FYs
 B|2022|Medical platform business|2896096000|1449944000|2022-03-31
 B|2022|Smart clinic business|1253058000|298092000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|652902000|230938000|2022-03-31

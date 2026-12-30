@@ -1,4 +1,4 @@
-#|9651|日本プロセス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+#|9651|日本プロセス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
 B|2018|Control Systems|1188278000|272279000|2018-05-31
 B|2018|Automotive Systems|1650153000|359417000|2018-05-31
 B|2018|Particular Information Systems|561209000|124005000|2018-05-31

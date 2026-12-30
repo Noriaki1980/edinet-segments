@@ -1,4 +1,4 @@
-#|9692|株式会社シーイーシー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 9 FYs
+#|9692|株式会社シーイーシー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-01-31 · 9 FYs
 B|2018|Industry Automation Business Group|11365081000|1921634000|2018-01-31
 B|2018|System Integration Business Group|21397891000|3430770000|2018-01-31
 B|2018|Platform Integration Business Group|13232011000|1780413000|2018-01-31

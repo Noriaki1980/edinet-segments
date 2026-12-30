@@ -1,1 +1,7 @@
-#|9554|株式会社ＡＶｉＣ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9554|株式会社ＡＶｉＣ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 6 FYs
+B|2021|Total (single segment)|1329789000|120372000|2021-09-30
+B|2022|Total (single segment)|1245789000|316366000|2022-09-30
+B|2023|Total (single segment)|1488596000|318211000|2023-09-30
+B|2024|Total (single segment)|1934785000|446508000|2024-09-30
+B|2025|Total (single segment)|2680875000|724544000|2025-09-30
+B|2026|Total (single segment)|4067886000|1135534000|2026-09-30

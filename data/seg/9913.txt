@@ -1,4 +1,4 @@
-#|9913|日邦産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9913|日邦産業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Mobility|15259765000|-18655000|2018-03-31
 B|2018|Electronics|15458267000|258089000|2018-03-31
 B|2018|Precision machinery|7394611000|82362000|2018-03-31

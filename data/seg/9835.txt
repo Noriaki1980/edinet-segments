@@ -1,1 +1,10 @@
-#|9835|株式会社ジュンテンドー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9835|株式会社ジュンテンドー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|40715085000|291491000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|40715085000|291491000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|46370357000|2279894000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|44334982000|1233327000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|44057870000|906526000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|43764600000|319195000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|43764600000|319195000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|43482525000|472680000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|42111179000|238051000|2026-02-28

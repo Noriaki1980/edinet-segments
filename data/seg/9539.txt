@@ -1,4 +1,4 @@
-#|9539|京葉瓦斯株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|9539|京葉瓦斯株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Gas|69248000000|8144000000|2017-12-31
 B|2017|Real Estate|990000000|783000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13659000000|861000000|2017-12-31

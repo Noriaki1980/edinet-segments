@@ -1,1 +1,6 @@
-#|2230|五洋食品産業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2230|五洋食品産業株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2021-05-31 · 5 FYs
+B|2017|Total, non-consolidated (single segment)|1987618000|109751000|2017-05-31
+B|2018|Total, non-consolidated (single segment)|2054369000|5328000|2018-05-31
+B|2019|Total, non-consolidated (single segment)|2132473000|18227000|2019-05-31
+B|2020|Total, non-consolidated (single segment)|2044184000|65305000|2020-05-31
+B|2021|Total, non-consolidated (single segment)|2158819000|136632000|2021-05-31

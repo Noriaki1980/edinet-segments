@@ -1,4 +1,4 @@
-#|9417|株式会社スマートバリュー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 8 FYs
+#|9417|株式会社スマートバリュー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 8 FYs
 B|2019|Cloud solution business|3962244000|312380000|2019-06-30
 B|2019|Mobile business|3780812000|462405000|2019-06-30
 B|2020|Cloud solution business|3736579000|84953000|2020-06-30

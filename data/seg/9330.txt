@@ -1,1 +1,6 @@
-#|9330|株式会社揚羽||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9330|株式会社揚羽|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 5 FYs
+B|2022|Total, non-consolidated (single segment)|1398556000|113168000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|1736902000|113803000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|1560997000|1959000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|1547053000|-73617000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|1674569000|4210000|2026-09-30

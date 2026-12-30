@@ -1,4 +1,4 @@
-#|9757|株式会社船井総研ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|9757|株式会社船井総研ホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Management consulting business|16181762000|4292831000|2017-12-31
 B|2017|Logistics|1882423000|144181000|2017-12-31
 B|2017|Other|597363000|53479000|2017-12-31

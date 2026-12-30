@@ -1,4 +1,4 @@
-#|9305|株式会社ヤマタネ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9305|株式会社ヤマタネ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Logistics related|20898000000|3035000000|2018-03-31
 B|2018|Grocery related|26983000000|620000000|2018-03-31
 B|2018|Information related|2276000000|245000000|2018-03-31

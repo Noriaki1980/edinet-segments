@@ -1,1 +1,10 @@
-#|9974|株式会社ベルク||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9974|株式会社ベルク|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|236904000000|10463000000|2020-02-28
+B|2020|Total (single segment)|236904000000|10463000000|2020-02-29
+B|2021|Total (single segment)|281656000000|11932000000|2021-02-28
+B|2022|Total (single segment)|297019000000|13072000000|2022-02-28
+B|2023|Total (single segment)|305561000000|14018000000|2023-02-28
+B|2024|Total (single segment)|346072000000|14495000000|2024-02-28
+B|2024|Total (single segment)|346072000000|14495000000|2024-02-29
+B|2025|Total (single segment)|381440000000|17011000000|2025-02-28
+B|2026|Total (single segment)|416514000000|17900000000|2026-02-28

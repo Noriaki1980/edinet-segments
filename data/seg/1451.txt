@@ -1,1 +1,8 @@
-#|1451|株式会社ＫＨＣ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|1451|株式会社ＫＨＣ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2024-03-31 · 7 FYs
+B|2018|Total (single segment)|13506402000|870349000|2018-03-31
+B|2019|Total (single segment)|13364552000|812372000|2019-03-31
+B|2020|Total (single segment)|11805988000|670574000|2020-03-31
+B|2021|Total (single segment)|11632122000|521562000|2021-03-31
+B|2022|Total (single segment)|11888106000|562644000|2022-03-31
+B|2023|Total (single segment)|11047187000|602925000|2023-03-31
+B|2024|Total (single segment)|10062575000|574626000|2024-03-31

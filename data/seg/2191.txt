@@ -1,4 +1,4 @@
-#|2191|テラ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-12-31 · 5 FYs
+#|2191|テラ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-12-31 · 5 FYs
 B|2016|Cell Therapy Business|807078000|-517186000|2016-12-31
 B|2016|Medical Support Business|994758000|-10345000|2016-12-31
 B|2017|Cell Therapy Business|518505000|49544000|2017-12-31

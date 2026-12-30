@@ -1,1 +1,7 @@
-#|9557|株式会社エアークローゼット||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9557|株式会社エアークローゼット|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 6 FYs
+B|2021|Total, non-consolidated (single segment)|2887057000|38378000|2021-06-30
+B|2022|Total, non-consolidated (single segment)|3390339000|-51776000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|3740043000|-188024000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|4216157000|-35627000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|4957589000|102423000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|5175679000|-234470000|2026-06-30

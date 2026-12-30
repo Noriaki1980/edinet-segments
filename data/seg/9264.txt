@@ -1,4 +1,4 @@
-#|9264|ポエック株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 9 FYs
+#|9264|ポエック株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-08-31 · 9 FYs
 B|2018|Environment and energy|2559177000|117974000|2018-08-31
 B|2018|Power and heavy machine|2016098000|89657000|2018-08-31
 B|2018|Disaster prevention and safety|1155531000|96068000|2018-08-31

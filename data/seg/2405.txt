@@ -1,4 +1,4 @@
-#|2405|株式会社フジコー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-06-30 · 3 FYs
+#|2405|株式会社フジコー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2019-06-30 · 3 FYs
 B|2017|Construction related recycle|1456772000|160991000|2017-06-30
 B|2017|Grocery related recycle|217253000|26137000|2017-06-30
 B|2017|Termite demolition work|187961000|7601000|2017-06-30

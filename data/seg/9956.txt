@@ -1,4 +1,4 @@
-#|9956|株式会社バローホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9956|株式会社バローホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Supermarket business|345960000000|8518000000|2018-03-31
 B|2018|Drugstore business|117949000000|2532000000|2018-03-31
 B|2018|DIY and home improvement business|53555000000|2149000000|2018-03-31

@@ -1,4 +1,4 @@
-#|1739|株式会社メルディアＤＣ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-06-30 · 1 FYs
+#|1739|株式会社メルディアＤＣ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-06-30 · 1 FYs
 B|2023|Construction contract|15068551000||2023-06-30
 B|2023|Real estate sales|9642531000||2023-06-30
 B|2023|Revenue from detached housing|11033956000||2023-06-30

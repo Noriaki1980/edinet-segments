@@ -1,1 +1,10 @@
-#|9976|株式会社　セキチュー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9976|株式会社　セキチュー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-20 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|31349166000|306234000|2018-02-20
+B|2019|Total, non-consolidated (single segment)|30164796000|340477000|2019-02-20
+B|2020|Total, non-consolidated (single segment)|30118151000|468992000|2020-02-20
+B|2021|Total, non-consolidated (single segment)|31904942000|989268000|2021-02-20
+B|2022|Total, non-consolidated (single segment)|31120118000|576484000|2022-02-20
+B|2023|Total, non-consolidated (single segment)|30321103000|751852000|2023-02-20
+B|2024|Total, non-consolidated (single segment)|29721415000|730264000|2024-02-20
+B|2025|Total, non-consolidated (single segment)|30743057000|589270000|2025-02-20
+B|2026|Total, non-consolidated (single segment)|31018934000|619414000|2026-02-20

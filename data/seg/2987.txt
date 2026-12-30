@@ -1,4 +1,4 @@
-#|2987|株式会社タスキ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-09-30 · 2 FYs
+#|2987|株式会社タスキ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-09-30 · 2 FYs
 B|2022|Life Platform segment|12212974000|1701476000|2022-09-30
 B|2022|Finance Consulting segment|63914000|3524000|2022-09-30
 B|2023|Life Platform segment|18430350000|2373684000|2023-09-30

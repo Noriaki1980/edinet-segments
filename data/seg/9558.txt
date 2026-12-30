@@ -1,1 +1,6 @@
-#|9558|ジャパニアス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9558|ジャパニアス株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 5 FYs
+B|2021|Total, non-consolidated (single segment)|7243666000|341780000|2021-11-30
+B|2022|Total, non-consolidated (single segment)|8324606000|611390000|2022-11-30
+B|2023|Total, non-consolidated (single segment)|9885472000|836878000|2023-11-30
+B|2024|Total, non-consolidated (single segment)|11211465000|945885000|2024-11-30
+B|2025|Total, non-consolidated (single segment)|12084720000|982692000|2025-11-30

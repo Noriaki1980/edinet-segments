@@ -1,4 +1,4 @@
-#|9438|株式会社エムティーアイ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 7 FYs
+#|9438|株式会社エムティーアイ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 7 FYs
 B|2020|Content business|20185734000|7306630000|2020-09-30
 B|2020|Healthcare business|3505858000|-1530213000|2020-09-30
 B|2020|Other business|2390459000|-617091000|2020-09-30

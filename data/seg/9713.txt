@@ -1,1 +1,10 @@
-#|9713|株式会社ロイヤルホテル||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9713|株式会社ロイヤルホテル|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|41076000000|2442000000|2018-03-31
+B|2019|Total (single segment)|40884000000|2047000000|2019-03-31
+B|2020|Total (single segment)|37601000000|-257000000|2020-03-31
+B|2021|Total (single segment)|15638000000|-9794000000|2021-03-31
+B|2022|Total (single segment)|16465000000|-8217000000|2022-03-31
+B|2023|Total (single segment)|26397000000|-2986000000|2023-03-31
+B|2024|Total (single segment)|20668000000|557000000|2024-03-31
+B|2025|Total (single segment)|25164000000|912000000|2025-03-31
+B|2026|Total (single segment)|29273000000|1162000000|2026-03-31

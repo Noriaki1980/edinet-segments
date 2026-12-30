@@ -1,1 +1,10 @@
-#|9990|株式会社サックスバーホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9990|株式会社サックスバー ホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|55756135000|3800073000|2018-03-31
+B|2019|Total (single segment)|55774125000|3723855000|2019-03-31
+B|2020|Total (single segment)|52523351000|2670699000|2020-03-31
+B|2021|Total (single segment)|34836577000|-2036483000|2021-03-31
+B|2022|Total (single segment)|36798550000|-903507000|2022-03-31
+B|2023|Total (single segment)|47236678000|2484212000|2023-03-31
+B|2024|Total (single segment)|52093519000|3764217000|2024-03-31
+B|2025|Total (single segment)|52289541000|4044542000|2025-03-31
+B|2026|Total (single segment)|51270536000|3163900000|2026-03-31

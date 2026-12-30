@@ -1,4 +1,4 @@
-#|2107|東洋精糖株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|2107|東洋精糖株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Sugar business|13363000000|1143000000|2017-03-31
 B|2017|Functional ingredients business|1007000000|68000000|2017-03-31
 B|2018|Sugar business|12789000000|1130000000|2018-03-31

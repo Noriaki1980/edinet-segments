@@ -1,4 +1,4 @@
-#|9658|株式会社ビジネスブレイン太田昭和|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9658|株式会社ビジネスブレイン太田昭和|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Consulting and System Integration Service|16920031000|747329000|2018-03-31
 B|2018|Managed Service(BPO)|6588524000|411934000|2018-03-31
 B|2019|Consulting and System Integration Service|17734369000|1258467000|2019-03-31

@@ -1,1 +1,10 @@
-#|9900|株式会社サガミホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9900|株式会社サガミホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|26184223000|883520000|2018-03-31
+B|2019|Total (single segment)|26636971000|715557000|2019-03-31
+B|2020|Total (single segment)|26437378000|55215000|2020-03-31
+B|2021|Total (single segment)|20344856000|-1689623000|2021-03-31
+B|2022|Total (single segment)|21339433000|-620314000|2022-03-31
+B|2023|Total (single segment)|26423094000|910350000|2023-03-31
+B|2024|Total (single segment)|31006212000|1656043000|2024-03-31
+B|2025|Total (single segment)|35034150000|2058508000|2025-03-31
+B|2026|Total (single segment)|39359936000|2977931000|2026-03-31

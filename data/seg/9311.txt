@@ -1,4 +1,4 @@
-#|9311|アサガミ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9311|アサガミ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Logistics business|23110660000|1350981000|2018-03-31
 B|2018|Real estate business|2085659000|1551709000|2018-03-31
 B|2018|Printing business|20963353000|883642000|2018-03-31
