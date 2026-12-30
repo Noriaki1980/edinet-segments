@@ -1,4 +1,4 @@
-#|2931|株式会社ユーグレナ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|2931|株式会社ユーグレナ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2018|Health care Business|15159582000|-13110000|2018-09-30
 B|2018|Energy Environment Business|15000000|-485478000|2018-09-30
 B|2019|Health care Business|13934183000|648823000|2019-09-30

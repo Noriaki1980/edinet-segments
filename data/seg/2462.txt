@@ -1,4 +1,4 @@
-#|2462|ライク株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+#|2462|ライク株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
 B|2018|Comprehensive staffing services|21786808000|2170353000|2018-05-31
 B|2018|Childcare-related services|17776905000|387983000|2018-05-31
 B|2018|Care-related services|5525160000|90964000|2018-05-31

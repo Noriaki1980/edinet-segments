@@ -1,1 +1,10 @@
-#|2730|株式会社エディオン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2730|株式会社エディオン|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|686284000000|15378000000|2018-03-31
+B|2019|Total (single segment)|718638000000|17842000000|2019-03-31
+B|2020|Total (single segment)|733575000000|12284000000|2020-03-31
+B|2021|Total (single segment)|768113000000|26785000000|2021-03-31
+B|2022|Total (single segment)|713768000000|18796000000|2022-03-31
+B|2023|Total (single segment)|720584000000|19186000000|2023-03-31
+B|2024|Total (single segment)|721085000000|16929000000|2024-03-31
+B|2025|Total (single segment)|768129000000|23394000000|2025-03-31
+B|2026|Total (single segment)|793746000000|25782000000|2026-03-31

@@ -1,4 +1,4 @@
-#|2918|わらべや日洋ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|2918|わらべや日洋ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Food Products Business|175503000000|3136000000|2020-02-28
 B|2020|Food Ingredients Business|16283000000|-216000000|2020-02-28
 B|2020|Logistics Business|14000000000|216000000|2020-02-28

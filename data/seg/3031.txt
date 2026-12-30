@@ -1,4 +1,4 @@
-#|3031|株式会社ラクーンホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-04-30 · 9 FYs
+#|3031|株式会社ラクーンホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-04-30 · 9 FYs
 B|2018|E-commerce business|1695226000|225539000|2018-04-30
 B|2018|Paid Business|303381000|44828000|2018-04-30
 B|2018|Accounts Receivable Guarantee Business|547472000|166441000|2018-04-30

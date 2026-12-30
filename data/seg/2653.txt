@@ -1,1 +1,10 @@
-#|2653|イオン九州株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2653|イオン九州株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|205477000000|625000000|2020-02-28
+B|2020|Total (single segment)|205477000000|625000000|2020-02-29
+B|2021|Total (single segment)|330095000000|3139000000|2021-02-28
+B|2022|Total (single segment)|460925000000|5663000000|2022-02-28
+B|2023|Total (single segment)|459422000000|8330000000|2023-02-28
+B|2024|Total (single segment)|484742000000|10382000000|2024-02-28
+B|2024|Total (single segment)|484742000000|10382000000|2024-02-29
+B|2025|Total (single segment)|505530000000|10537000000|2025-02-28
+B|2026|Total (single segment)|520588000000|10748000000|2026-02-28

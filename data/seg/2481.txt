@@ -1,1 +1,10 @@
-#|2481|株式会社タウンニュース社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2481|株式会社タウンニュース社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|3098261000|291857000|2018-06-30
+B|2019|Total, non-consolidated (single segment)|3121982000|323202000|2019-06-30
+B|2020|Total, non-consolidated (single segment)|2810492000|123501000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|2942872000|243274000|2021-06-30
+B|2022|Total, non-consolidated (single segment)|3248705000|378565000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|3692545000|569571000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|3736173000|576739000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|3677022000|462346000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|3987635000|593761000|2026-06-30

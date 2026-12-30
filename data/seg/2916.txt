@@ -1,1 +1,10 @@
-#|2916|仙波糖化工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2916|仙波糖化工業株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|18675322000|926965000|2018-03-31
+B|2019|Total (single segment)|20555888000|1078464000|2019-03-31
+B|2020|Total (single segment)|20742514000|1056946000|2020-03-31
+B|2021|Total (single segment)|19533042000|1081964000|2021-03-31
+B|2022|Total (single segment)|18418560000|745626000|2022-03-31
+B|2023|Total (single segment)|18620569000|269534000|2023-03-31
+B|2024|Total (single segment)|19137788000|690644000|2024-03-31
+B|2025|Total (single segment)|18701074000|755538000|2025-03-31
+B|2026|Total (single segment)|19423632000|902253000|2026-03-31

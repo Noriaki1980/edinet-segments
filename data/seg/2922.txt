@@ -1,4 +1,4 @@
-#|2922|株式会社なとり|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|2922|株式会社なとり|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Grocery manufacturing and selling business|45176074000|1100369000|2018-03-31
 B|2018|Real estate rent business|305689000|196011000|2018-03-31
 B|2019|Grocery manufacturing and selling business|46057380000|1342364000|2019-03-31

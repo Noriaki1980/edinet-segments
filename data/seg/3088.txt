@@ -1,4 +1,4 @@
-#|3088|株式会社マツキヨココカラ＆カンパニー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3088|株式会社マツキヨココカラ＆カンパニー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Retail business of matsumotokiyoshi co., Ltd.|351101000000|24230000000|2018-03-31
 B|2018|Retail business of other subsidiaries|187268000000|9252000000|2018-03-31
 B|2018|Wholesale business of Matsumotokiyoshi holdings Co., Ltd|60000000|1494000000|2018-03-31

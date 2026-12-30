@@ -1,4 +1,4 @@
-#|2818|株式会社ピエトロ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|2818|株式会社ピエトロ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Food Business|6908739000|2027003000|2018-03-31
 B|2018|Restaurant business|2543027000|-72800000|2018-03-31
 B|2018|Other business(rental of headquarters building)|166233000|92413000|2018-03-31

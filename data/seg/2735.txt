@@ -1,1 +1,10 @@
-#|2735|株式会社ワッツ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2735|株式会社ワッツ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Total (single segment)|49444899000|975924000|2018-08-31
+B|2019|Total (single segment)|51399073000|716943000|2019-08-31
+B|2020|Total (single segment)|52795694000|1768703000|2020-08-31
+B|2021|Total (single segment)|50702569000|1669549000|2021-08-31
+B|2022|Total (single segment)|58347501000|998512000|2022-08-31
+B|2023|Total (single segment)|59309148000|621793000|2023-08-31
+B|2024|Total (single segment)|61257283000|1246767000|2024-08-31
+B|2025|Total (single segment)|61578772000|1419443000|2025-08-31
+B|2026|Total (single segment)|64504314000|1645428000|2026-08-31

@@ -1,1 +1,10 @@
-#|2597|株式会社ユニカフェ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2597|株式会社ユニカフェ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|10454358000|293703000|2017-12-31
+B|2018|Total (single segment)|10448475000|326543000|2018-12-31
+B|2019|Total (single segment)|19043075000|85808000|2019-12-31
+B|2020|Total (single segment)|14609726000|-315421000|2020-12-31
+B|2021|Total (single segment)|15218566000|13930000|2021-12-31
+B|2022|Total (single segment)|10713988000|-66589000|2022-12-31
+B|2023|Total (single segment)|12357899000|385392000|2023-12-31
+B|2024|Total (single segment)|12935995000|538346000|2024-12-31
+B|2025|Total (single segment)|16056227000|710340000|2025-12-31

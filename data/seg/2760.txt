@@ -1,4 +1,4 @@
-#|2760|東京エレクトロン デバイス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|2760|東京エレクトロン デバイス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Semiconductor and electronic device|142076000000|1619000000|2018-03-31
 B|2018|Computer system|17764000000|1018000000|2018-03-31
 B|2019|Semiconductor and electronic device|119660000000|1319000000|2019-03-31

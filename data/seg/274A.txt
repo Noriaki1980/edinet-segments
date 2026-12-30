@@ -1,1 +1,4 @@
-#|274A|株式会社ガーデン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|274A|株式会社ガーデン|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 3 FYs
+B|2024|Total, non-consolidated (single segment)|15311567000|1516403000|2024-02-28
+B|2025|Total, non-consolidated (single segment)|17159077000|1849975000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|17895282000|1301568000|2026-02-28

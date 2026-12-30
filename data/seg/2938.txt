@@ -1,4 +1,4 @@
-#|2938|株式会社オカムラ食品工業|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 5 FYs
+#|2938|株式会社オカムラ食品工業|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 5 FYs
 B|2022|Culture enterprise|3708000000|1055000000|2022-06-30
 B|2022|Domestic processing|8397000000|1634000000|2022-06-30
 B|2022|Overseas processing|7006000000|765000000|2022-06-30

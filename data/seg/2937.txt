@@ -1,1 +1,6 @@
-#|2937|株式会社サンクゼール||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2937|株式会社サンクゼール|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 5 FYs
+B|2022|Total (single segment)|14165059000|1316454000|2022-03-31
+B|2023|Total (single segment)|17865650000|1599789000|2023-03-31
+B|2024|Total (single segment)|19162919000|1289191000|2024-03-31
+B|2025|Total (single segment)|19467260000|835995000|2025-03-31
+B|2026|Total (single segment)|20600612000|791440000|2026-03-31

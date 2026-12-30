@@ -1,4 +1,4 @@
-#|2488|JTP株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 7 FYs
+#|2488|JTP株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2023-03-31 · 7 FYs
 B|2017|Education solution business|640056000|104226000|2017-03-31
 B|2017|ICT solution business|2583275000|538154000|2017-03-31
 B|2017|West Japan solution business|535929000|55314000|2017-03-31

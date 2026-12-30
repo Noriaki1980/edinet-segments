@@ -1,4 +1,4 @@
-#|2796|ファーマライズホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+#|2796|ファーマライズホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
 B|2018|Dispensing pharmacy|43202000000|1529000000|2018-05-31
 B|2018|Cosmetic,drug and convenience store|9490000000|-235000000|2018-05-31
 B|2018|Custody of medical documents|760000000|151000000|2018-05-31

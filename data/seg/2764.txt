@@ -1,4 +1,4 @@
-#|2764|株式会社ひらまつ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 6 FYs
+#|2764|株式会社ひらまつ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 6 FYs
 B|2020|Restaurant|8068097000|934579000|2020-03-31
 B|2020|Hotel|1715014000|-282096000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|104063000|-19668000|2020-03-31

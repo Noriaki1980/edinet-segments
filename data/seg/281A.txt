@@ -1,1 +1,4 @@
-#|281A|インフォメティス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|281A|インフォメティス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 3 FYs
+B|2023|Total (single segment)|923322000|-169374000|2023-12-31
+B|2024|Total (single segment)|982352000|49517000|2024-12-31
+B|2025|Total (single segment)|530019000|-628704000|2025-12-31

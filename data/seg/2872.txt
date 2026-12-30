@@ -1,1 +1,10 @@
-#|2872|株式会社セイヒョー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2872|株式会社セイヒョー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|3733556000|-72949000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|3733556000|-72949000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|3502405000|17327000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|3957810000|56751000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|4192988000|11488000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|4256002000|54586000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|4256002000|54586000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|4484618000|96300000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|4796658000|35373000|2026-02-28

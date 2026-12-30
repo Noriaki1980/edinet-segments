@@ -1,1 +1,10 @@
-#|2440|株式会社ぐるなび||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2440|株式会社ぐるなび|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|36226323000|4742155000|2018-03-31
+B|2019|Total (single segment)|32728553000|1216354000|2019-03-31
+B|2020|Total (single segment)|30927243000|1821826000|2020-03-31
+B|2021|Total (single segment)|16181206000|-7423750000|2021-03-31
+B|2022|Total (single segment)|12852305000|-4786280000|2022-03-31
+B|2023|Total (single segment)|12296066000|-1724088000|2023-03-31
+B|2024|Total (single segment)|12982592000|-339088000|2024-03-31
+B|2025|Total (single segment)|13458275000|262473000|2025-03-31
+B|2026|Total (single segment)|14132741000|400782000|2026-03-31

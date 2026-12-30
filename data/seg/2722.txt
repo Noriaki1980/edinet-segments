@@ -1,4 +1,4 @@
-#|2722|株式会社ＩＫホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+#|2722|株式会社ＩＫホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
 B|2018|Maker vendor business|17089896000|657682000|2018-05-31
 B|2018|SKINFOOD business|1033109000|232648000|2018-05-31
 B|2018|Information Technology business|214352000|2681000|2018-05-31

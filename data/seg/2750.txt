@@ -1,1 +1,10 @@
-#|2750|石光商事株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2750|石光商事株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|38545497000|567248000|2018-03-31
+B|2019|Total (single segment)|38549609000|573770000|2019-03-31
+B|2020|Total (single segment)|38179095000|369068000|2020-03-31
+B|2021|Total (single segment)|40512200000|910813000|2021-03-31
+B|2022|Total (single segment)|46729996000|695657000|2022-03-31
+B|2023|Total (single segment)|58972245000|1317418000|2023-03-31
+B|2024|Total (single segment)|62025489000|1654676000|2024-03-31
+B|2025|Total (single segment)|64953996000|1557458000|2025-03-31
+B|2026|Total (single segment)|76527292000|2707580000|2026-03-31

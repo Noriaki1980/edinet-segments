@@ -1,1 +1,10 @@
-#|2791|大黒天物産株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2791|大黒天物産株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Total (single segment)|164035000000|5244000000|2018-05-31
+B|2019|Total (single segment)|183462000000|2741000000|2019-05-31
+B|2020|Total (single segment)|212059000000|5935000000|2020-05-31
+B|2021|Total (single segment)|221551000000|8599000000|2021-05-31
+B|2022|Total (single segment)|224150000000|8540000000|2022-05-31
+B|2023|Total (single segment)|242243000000|4497000000|2023-05-31
+B|2024|Total (single segment)|270077000000|9352000000|2024-05-31
+B|2025|Total (single segment)|292940000000|9812000000|2025-05-31
+B|2026|Total (single segment)|319208000000|5297000000|2026-05-31

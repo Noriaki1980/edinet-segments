@@ -1,1 +1,10 @@
-#|2698|株式会社キャンドゥ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2698|株式会社キャンドゥ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2019|Total (single segment)|71297000000|1193000000|2019-11-30
+B|2020|Total (single segment)|73034000000|1558000000|2020-11-30
+B|2021|Total (single segment)|73130000000|964000000|2021-11-30
+B|2022|Total (single segment)|73130000000|964000000|2022-02-28
+B|2023|Total (single segment)|93150000000|538000000|2023-02-28
+B|2024|Total (single segment)|80357000000|242000000|2024-02-28
+B|2024|Total (single segment)|80357000000|242000000|2024-02-29
+B|2025|Total (single segment)|83380000000|849000000|2025-02-28
+B|2026|Total (single segment)|87057000000|1532000000|2026-02-28

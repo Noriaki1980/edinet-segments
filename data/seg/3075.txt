@@ -1,1 +1,10 @@
-#|3075|株式会社銚子丸||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3075|株式会社銚子丸|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2019|Total, non-consolidated (single segment)|19316912000|937559000|2019-05-15
+B|2020|Total, non-consolidated (single segment)|18076831000|71656000|2020-05-15
+B|2021|Total, non-consolidated (single segment)|17794593000|603102000|2021-05-15
+B|2022|Total, non-consolidated (single segment)|17033375000|227637000|2022-05-15
+B|2023|Total, non-consolidated (single segment)|19310283000|669387000|2023-05-15
+B|2024|Total, non-consolidated (single segment)|21360275000|1709008000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|21360275000|1709008000|2024-05-15
+B|2025|Total, non-consolidated (single segment)|17388182000|1052302000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|23667462000|1575461000|2026-02-28

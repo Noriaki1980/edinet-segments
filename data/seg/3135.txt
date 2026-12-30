@@ -1,4 +1,4 @@
-#|3135|株式会社マーケットエンタープライズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 7 FYs
+#|3135|株式会社マーケットエンタープライズ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 7 FYs
 B|2020|Web-based reuse business|6650520000|547290000|2020-06-30
 B|2020|Internet media business|380488000|481690000|2020-06-30
 B|2020|Mobile business|3873248000|390082000|2020-06-30

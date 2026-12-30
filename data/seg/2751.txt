@@ -1,4 +1,4 @@
-#|2751|株式会社テンポスホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-04-30 · 9 FYs
+#|2751|株式会社テンポスホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-04-30 · 9 FYs
 B|2018|Retail|14485000000|1089000000|2018-04-30
 B|2018|Information Service Business|4649000000|361000000|2018-04-30
 B|2018|Food and beverage|9948000000|764000000|2018-04-30

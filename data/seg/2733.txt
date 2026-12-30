@@ -1,1 +1,10 @@
-#|2733|株式会社あらた||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2733|株式会社あらた|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|732914000000|8857000000|2018-03-31
+B|2019|Total (single segment)|754447000000|8892000000|2019-03-31
+B|2020|Total (single segment)|796227000000|9326000000|2020-03-31
+B|2021|Total (single segment)|834033000000|11521000000|2021-03-31
+B|2022|Total (single segment)|857087000000|12743000000|2022-03-31
+B|2023|Total (single segment)|891600000000|12812000000|2023-03-31
+B|2024|Total (single segment)|944149000000|14508000000|2024-03-31
+B|2025|Total (single segment)|986212000000|14989000000|2025-03-31
+B|2026|Total (single segment)|1004749000000|13207000000|2026-03-31

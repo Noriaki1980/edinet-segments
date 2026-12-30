@@ -1,1 +1,10 @@
-#|2806|ユタカフーズ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2806|ユタカフーズ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|22191000000|985000000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|21269000000|1161000000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|20285000000|1015000000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|21238000000|1393000000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|15010000000|1358000000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|13740000000|892000000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|13804000000|586000000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|14455000000|681000000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|14988000000|143000000|2026-03-31

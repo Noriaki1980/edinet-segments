@@ -1,4 +1,4 @@
-#|253A|株式会社ＥＴＳグループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 2 FYs
+#|253A|株式会社ＥＴＳグループ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 2 FYs
 B|2025|Electrical construction|9548950000|515468000|2025-09-30
 B|2025|Real estate-related segment|1685675000|155651000|2025-09-30
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26552000|-14843000|2025-09-30

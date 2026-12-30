@@ -1,1 +1,7 @@
-#|2936|ベースフード株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2936|ベースフード株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 6 FYs
+B|2022|Total, non-consolidated (single segment)|5545758000|-454212000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|9857651000|-970985000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|14874087000|-902889000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|14874087000|-902889000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|15241454000|136510000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|15191882000|217441000|2026-02-28

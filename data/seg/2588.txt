@@ -1,1 +1,10 @@
-#|2588|株式会社プレミアムウォーターホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2588|株式会社プレミアムウォーターホールディングス|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|27716957000|-1179122000|2018-03-31
+B|2019|Total (single segment)|37732408000|715702000|2019-03-31
+B|2020|Total (single segment)|45453672000|1859631000|2020-03-31
+B|2021|Total (single segment)|56339000000|4394000000|2021-03-31
+B|2022|Total (single segment)|68452000000|6097000000|2022-03-31
+B|2023|Total (single segment)|76463000000|7346000000|2023-03-31
+B|2024|Total (single segment)|80578000000|9436000000|2024-03-31
+B|2025|Total (single segment)|76895000000|11482000000|2025-03-31
+B|2026|Total (single segment)|80323000000|12647000000|2026-03-31

@@ -1,1 +1,5 @@
-#|264A|株式会社Ｓｃｈｏｏ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|264A|株式会社Ｓｃｈｏｏ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 4 FYs
+B|2023|Total (single segment)|2007927000|-623721000|2023-09-30
+B|2024|Total (single segment)|2852780000|116260000|2024-09-30
+B|2025|Total (single segment)|3360107000|290402000|2025-09-30
+B|2026|Total (single segment)|3438464000|131755000|2026-09-30

@@ -1,4 +1,4 @@
-#|2533|オエノンホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|2533|オエノンホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Liquor|70450000000|211000000|2017-12-31
 B|2017|Starch for processing|3772000000|241000000|2017-12-31
 B|2017|Enzymatic medicine|4162000000|1155000000|2017-12-31

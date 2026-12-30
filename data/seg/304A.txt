@@ -1,1 +1,4 @@
-#|304A|フォルシア株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|304A|フォルシア株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 3 FYs
+B|2024|Total, non-consolidated (single segment)|1946946000|139155000|2024-02-28
+B|2025|Total, non-consolidated (single segment)|2310220000|215336000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|2197552000|71458000|2026-02-28

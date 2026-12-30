@@ -1,4 +1,4 @@
-#|242A|株式会社リプライオリティ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 4 FYs
+#|242A|株式会社リプライオリティ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 4 FYs
 B|2023|Catalog and internet sales support|1982246000|228569000|2023-09-30
 B|2023|Catalog and internet sales|651069000|-15301000|2023-09-30
 B|2024|Catalog and internet sales support|2018682000|305878000|2024-09-30

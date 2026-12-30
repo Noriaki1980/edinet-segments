@@ -1,4 +1,4 @@
-#|2974|大英産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|2974|大英産業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Condominiums|14639465000|1241405000|2018-09-30
 B|2018|Housing business|13133875000|867932000|2018-09-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|58631000|28347000|2018-09-30

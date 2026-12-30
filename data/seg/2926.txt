@@ -1,1 +1,10 @@
-#|2926|株式会社　篠崎屋||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2926|株式会社　篠崎屋|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|3878810000|-70252000|2018-09-30
+B|2019|Total, non-consolidated (single segment)|3136083000|53475000|2019-09-30
+B|2020|Total, non-consolidated (single segment)|2881698000|35954000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|3022641000|36501000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|2791296000|-60831000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|2680382000|-77077000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|2785774000|-9349000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|2940221000|59089000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|3230819000|77347000|2026-09-30

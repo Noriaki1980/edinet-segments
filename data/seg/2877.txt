@@ -1,1 +1,10 @@
-#|2877|日東ベスト株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2877|日東ベスト株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|52253186000|1370511000|2018-03-31
+B|2019|Total (single segment)|52449603000|948293000|2019-03-31
+B|2020|Total (single segment)|54261974000|1336369000|2020-03-31
+B|2021|Total (single segment)|48897381000|743350000|2021-03-31
+B|2022|Total (single segment)|49746826000|843841000|2022-03-31
+B|2023|Total (single segment)|51878643000|380795000|2023-03-31
+B|2024|Total (single segment)|54271009000|504836000|2024-03-31
+B|2025|Total (single segment)|55860401000|574430000|2025-03-31
+B|2026|Total (single segment)|57492655000|647291000|2026-03-31

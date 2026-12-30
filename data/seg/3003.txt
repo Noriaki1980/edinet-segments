@@ -1,4 +1,4 @@
-#|3003|ヒューリック株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|3003|ヒューリック株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Real estate business|258597000000|69208000000|2017-12-31
 B|2017|Insurance agency business|3479000000|1077000000|2017-12-31
 B|2017|Human resource related business|18620000000|335000000|2017-12-31

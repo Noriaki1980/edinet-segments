@@ -1,1 +1,10 @@
-#|2477|手間いらず株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2477|手間いらず株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|1111432000|691804000|2018-06-30
+B|2019|Total, non-consolidated (single segment)|1358576000|883942000|2019-06-30
+B|2020|Total, non-consolidated (single segment)|1650002000|1163733000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|1610382000|1144273000|2021-06-30
+B|2022|Total, non-consolidated (single segment)|1631008000|1168218000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|1809499000|1331929000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|2023990000|1476791000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|2185279000|1608943000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|2414083000|1747457000|2026-06-30

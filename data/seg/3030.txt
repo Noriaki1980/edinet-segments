@@ -1,1 +1,10 @@
-#|3030|株式会社ハブ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3030|株式会社ハブ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|12052970000|710750000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|12052970000|710750000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|3828878000|-1566183000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|2386097000|-1185445000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|7550814000|-541917000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|9780764000|277002000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|9780764000|277002000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|10632044000|453158000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|11335384000|534482000|2026-02-28

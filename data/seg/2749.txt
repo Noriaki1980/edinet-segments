@@ -1,1 +1,10 @@
-#|2749|株式会社ＪＰホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2749|株式会社ＪＰホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|26779234000|1303115000|2018-03-31
+B|2019|Total (single segment)|29298670000|1531294000|2019-03-31
+B|2020|Total (single segment)|31719442000|1538774000|2020-03-31
+B|2021|Total (single segment)|32911956000|2268400000|2021-03-31
+B|2022|Total (single segment)|34373668000|3344921000|2022-03-31
+B|2023|Total (single segment)|35507855000|3667265000|2023-03-31
+B|2024|Total (single segment)|37856480000|4584821000|2024-03-31
+B|2025|Total (single segment)|41147032000|5809002000|2025-03-31
+B|2026|Total (single segment)|43325923000|6533894000|2026-03-31

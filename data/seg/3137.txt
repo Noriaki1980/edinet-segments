@@ -1,1 +1,10 @@
-#|3137|株式会社ファンデリー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3137|株式会社ファンデリー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|3306281000|649425000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|3394826000|713485000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|3348269000|539883000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|3062696000|-553192000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|3123619000|-177466000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|2810524000|-285016000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|2646721000|58710000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|2464162000|-133610000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|2624090000|131097000|2026-03-31

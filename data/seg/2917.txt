@@ -1,4 +1,4 @@
-#|2917|株式会社大森屋|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2018-09-30 · 3 FYs
+#|2917|株式会社大森屋|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2018-09-30 · 3 FYs
 B|2016|Grocery manufacturing and selling business|16529962000|167472000|2016-09-30
 B|2016|Real estate rent business|9990000|2996000|2016-09-30
 B|2017|Grocery manufacturing and selling business|16658718000|197630000|2017-09-30

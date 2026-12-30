@@ -1,4 +1,4 @@
-#|3063|株式会社ジェイグループホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|3063|株式会社ジェイグループホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Restaurant Business|12161226000|517956000|2020-02-28
 B|2020|Real Estate|829527000|460277000|2020-02-28
 B|2020|Bridal Business|764580000|4181000|2020-02-28

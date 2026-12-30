@@ -1,4 +1,4 @@
-#|3109|シキボウ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3109|シキボウ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Textile|23586000000|55000000|2018-03-31
 B|2018|Industrial materials|12329000000|1165000000|2018-03-31
 B|2018|Real estate and service|5440000000|2056000000|2018-03-31

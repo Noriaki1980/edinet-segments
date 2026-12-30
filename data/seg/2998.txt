@@ -1,1 +1,7 @@
-#|2998|クリアル株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2998|クリアル株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Total (single segment)|7141139000|183886000|2021-03-31
+B|2022|Total (single segment)|10581003000|313700000|2022-03-31
+B|2023|Total (single segment)|16436599000|547365000|2023-03-31
+B|2024|Total (single segment)|21044942000|980389000|2024-03-31
+B|2025|Total (single segment)|41823444000|1968257000|2025-03-31
+B|2026|Total (single segment)|37795040000|2941637000|2026-03-31

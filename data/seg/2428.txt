@@ -1,1 +1,10 @@
-#|2428|ウェルネット株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2428|ウェルネット株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|9783582000|677910000|2018-06-30
+B|2019|Total, non-consolidated (single segment)|10032138000|503207000|2019-06-30
+B|2020|Total, non-consolidated (single segment)|9379528000|817404000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|8842004000|567519000|2021-06-30
+B|2022|Total, non-consolidated (single segment)|8950177000|735886000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|9424198000|939332000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|10132265000|1222366000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|10918645000|1502289000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|10059578000|1411053000|2026-06-30

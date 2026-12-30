@@ -1,1 +1,10 @@
-#|2908|フジッコ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2908|フジッコ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|62917000000|5396000000|2018-03-31
+B|2019|Total (single segment)|64145000000|5214000000|2019-03-31
+B|2020|Total (single segment)|66171000000|4489000000|2020-03-31
+B|2021|Total (single segment)|64204000000|4317000000|2021-03-31
+B|2022|Total (single segment)|55074000000|3152000000|2022-03-31
+B|2023|Total (single segment)|53915000000|1249000000|2023-03-31
+B|2024|Total (single segment)|55715000000|1530000000|2024-03-31
+B|2025|Total (single segment)|57077000000|1131000000|2025-03-31
+B|2026|Total (single segment)|55534000000|1466000000|2026-03-31

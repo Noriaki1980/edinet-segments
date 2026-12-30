@@ -1,4 +1,4 @@
-#|2934|ジェイフロンティア株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 5 FYs
+#|2934|ジェイフロンティア株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 5 FYs
 B|2022|Medical care sales business|4988568000|339874000|2022-05-31
 B|2022|Healthcare marketing business|3844864000|37454000|2022-05-31
 B|2022|Healthcare sales business|3043248000|779434000|2022-05-31

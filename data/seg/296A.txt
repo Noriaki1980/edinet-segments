@@ -1,1 +1,4 @@
-#|296A|令和アカウンティング・ホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|296A|令和アカウンティング・ホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 3 FYs
+B|2024|Total (single segment)|4423406000|822693000|2024-03-31
+B|2025|Total (single segment)|4979471000|1494675000|2025-03-31
+B|2026|Total (single segment)|5705099000|1988013000|2026-03-31

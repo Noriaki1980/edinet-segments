@@ -1,1 +1,5 @@
-#|269A|株式会社Ｓａｐｅｅｔ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|269A|株式会社Sapeet|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 4 FYs
+B|2023|Total, non-consolidated (single segment)|421163000|-147761000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|634946000|-19068000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|996301000|55166000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|1920489000|176545000|2026-09-30

@@ -1,1 +1,6 @@
-#|2962|株式会社テクニスコ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2962|株式会社テクニスコ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 5 FYs
+B|2022|Total (single segment)|5480794000|619590000|2022-06-30
+B|2023|Total (single segment)|5347037000|273140000|2023-06-30
+B|2024|Total (single segment)|4683182000|-476939000|2024-06-30
+B|2025|Total (single segment)|3362209000|-1443128000|2025-06-30
+B|2026|Total (single segment)|3745882000|-74890000|2026-06-30

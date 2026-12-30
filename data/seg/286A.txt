@@ -1,4 +1,4 @@
-#|286A|株式会社ユカリア|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 3 FYs
+#|286A|株式会社ユカリア|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 3 FYs
 B|2023|Comprehensive medical management support business|5404197000|2010525000|2023-12-31
 B|2023|Elderly care related business|6653231000|625598000|2023-12-31
 B|2023|Specially-controlled medical device business|5961475000|377016000|2023-12-31

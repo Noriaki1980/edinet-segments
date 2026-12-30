@@ -1,1 +1,10 @@
-#|2652|株式会社まんだらけ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2652|株式会社まんだらけ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|9865114000|703661000|2018-09-30
+B|2019|Total, non-consolidated (single segment)|10059003000|890944000|2019-09-30
+B|2020|Total, non-consolidated (single segment)|9017937000|257274000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|9626151000|600510000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|10588800000|934067000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|12839503000|1874142000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|14455416000|2078085000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|15183051000|1792120000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|17100218000|2243829000|2026-09-30

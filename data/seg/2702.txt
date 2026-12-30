@@ -1,1 +1,10 @@
-#|2702|日本マクドナルドホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2702|日本マクドナルドホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|253640000000|18912000000|2017-12-31
+B|2018|Total (single segment)|272257000000|25045000000|2018-12-31
+B|2019|Total (single segment)|281763000000|28018000000|2019-12-31
+B|2020|Total (single segment)|288332000000|31290000000|2020-12-31
+B|2021|Total (single segment)|317695000000|34518000000|2021-12-31
+B|2022|Total (single segment)|352300000000|33807000000|2022-12-31
+B|2023|Total (single segment)|381989000000|40877000000|2023-12-31
+B|2024|Total (single segment)|405477000000|48021000000|2024-12-31
+B|2025|Total (single segment)|416602000000|53257000000|2025-12-31

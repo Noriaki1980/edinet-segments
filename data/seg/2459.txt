@@ -1,4 +1,4 @@
-#|2459|アウンコンサルティング株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-05-31 · 7 FYs
+#|2459|アウンコンサルティング株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-05-31 · 7 FYs
 B|2016|Marketing business|1837859000|163877000|2016-05-31
 B|2016|Asset business|24055000|-8501000|2016-05-31
 B|2017|Marketing business|1878379000|207051000|2017-05-31

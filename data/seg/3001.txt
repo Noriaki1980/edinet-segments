@@ -1,4 +1,4 @@
-#|3001|片倉工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|3001|片倉工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Textiles business|9132000000|-135000000|2017-12-31
 B|2017|Pharmaceuticals business|14271000000|581000000|2017-12-31
 B|2017|Machinery business|9689000000|-168000000|2017-12-31

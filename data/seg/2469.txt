@@ -1,4 +1,4 @@
-#|2469|ヒビノ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|2469|ヒビノ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Import and sales of audio equipment and system|16914369000|900209000|2018-03-31
 B|2018|Development, manufacture and sales of visual equipment and system|1420535000|65320000|2018-03-31
 B|2018|Rental and operation of audio and visual equipment and system|10876838000|1163878000|2018-03-31

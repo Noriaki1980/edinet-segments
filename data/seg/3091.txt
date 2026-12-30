@@ -1,1 +1,10 @@
-#|3091|株式会社ブロンコビリー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3091|株式会社ブロンコビリー|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|19765310000|2446318000|2017-12-31
+B|2018|Total (single segment)|22432139000|2597137000|2018-12-31
+B|2019|Total (single segment)|22324319000|2395147000|2019-12-31
+B|2020|Total (single segment)|17272890000|162274000|2020-12-31
+B|2021|Total (single segment)|15773728000|-48379000|2021-12-31
+B|2022|Total (single segment)|19508034000|746239000|2022-12-31
+B|2023|Total (single segment)|23377650000|1644264000|2023-12-31
+B|2024|Total (single segment)|26617496000|2531267000|2024-12-31
+B|2025|Total (single segment)|30219000000|2930000000|2025-12-31

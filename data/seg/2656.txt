@@ -1,4 +1,4 @@
-#|2656|株式会社ベクターホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 3 FYs
+#|2656|株式会社ベクターホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 3 FYs
 B|2024|ICT business|116029000|-82693000|2024-03-31
 B|2024|Renewable energy business|35818000|-162672000|2024-03-31
 B|2024|Other|6935000|-62514000|2024-03-31

@@ -1,4 +1,4 @@
-#|2983|株式会社アールプランナー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 7 FYs
+#|2983|株式会社アールプランナー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-01-31 · 7 FYs
 B|2020|Detached houses|18435421000|1432571000|2020-01-31
 B|2020|Other real estate|722012000|167051000|2020-01-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25638000|24775000|2020-01-31

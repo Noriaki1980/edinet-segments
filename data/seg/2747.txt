@@ -1,1 +1,10 @@
-#|2747|北雄ラッキー株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2747|北雄ラッキー株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|39935114000|400046000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|39935114000|400046000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|39762572000|462519000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|38965230000|356133000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|37714879000|376176000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|37919504000|509834000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|37919504000|509834000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|36912687000|243143000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|37199649000|229593000|2026-02-28

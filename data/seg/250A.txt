@@ -1,1 +1,4 @@
-#|250A|シマダヤ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|250A|シマダヤ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 3 FYs
+B|2024|Total (single segment)|38973985000|3353167000|2024-03-31
+B|2025|Total (single segment)|39625126000|3372803000|2025-03-31
+B|2026|Total (single segment)|41061218000|3768033000|2026-03-31

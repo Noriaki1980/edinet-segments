@@ -1,1 +1,4 @@
-#|299A|クラシル株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|299A|クラシル株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 3 FYs
+B|2024|Total (single segment)|9897633000|2340427000|2024-03-31
+B|2025|Total (single segment)|13101675000|2662664000|2025-03-31
+B|2026|Total (single segment)|17001320000|3463148000|2026-03-31

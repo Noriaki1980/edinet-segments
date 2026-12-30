@@ -1,1 +1,7 @@
-#|2585|株式会社ライフドリンク　カンパニー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2585|株式会社ライフドリンク カンパニー|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Total (single segment)|22735000000|1386000000|2021-03-31
+B|2022|Total (single segment)|25389000000|2251000000|2022-03-31
+B|2023|Total (single segment)|30250000000|3116000000|2023-03-31
+B|2024|Total (single segment)|38236000000|4712000000|2024-03-31
+B|2025|Total (single segment)|44537000000|4742000000|2025-03-31
+B|2026|Total (single segment)|52651000000|5326000000|2026-03-31

@@ -1,4 +1,4 @@
-#|2981|株式会社ランディックス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 8 FYs
+#|2981|株式会社ランディックス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
 B|2019|Sumuzu|6363274000|1017518000|2019-03-31
 B|2019|Lease|75178000|38240000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2640000|2640000|2019-03-31

@@ -1,4 +1,4 @@
-#|3123|サイボー株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3123|サイボー株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Textiles|4710901000|-103652000|2018-03-31
 B|2018|Real estate businesses|2415462000|-116784000|2018-03-31
 B|2018|Golf driving range|906177000|46547000|2018-03-31

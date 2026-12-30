@@ -1,1 +1,10 @@
-#|3066|株式会社ＪＢイレブン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3066|株式会社ＪＢイレブン|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|7016343000|103684000|2018-03-31
+B|2019|Total (single segment)|7272619000|120954000|2019-03-31
+B|2020|Total (single segment)|7436537000|51601000|2020-03-31
+B|2021|Total (single segment)|5978708000|-87547000|2021-03-31
+B|2022|Total (single segment)|6099246000|-131894000|2022-03-31
+B|2023|Total (single segment)|7117984000|-288887000|2023-03-31
+B|2024|Total (single segment)|7642855000|132853000|2024-03-31
+B|2025|Total (single segment)|7969224000|184129000|2025-03-31
+B|2026|Total (single segment)|8614201000|40962000|2026-03-31

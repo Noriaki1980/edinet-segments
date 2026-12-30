@@ -1,1 +1,5 @@
-#|245A|株式会社ＩＮＧＳ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|245A|株式会社ＩＮＧＳ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-08-31 · 4 FYs
+B|2023|Total, non-consolidated (single segment)|5261600000|283017000|2023-08-31
+B|2024|Total, non-consolidated (single segment)|6418581000|450592000|2024-08-31
+B|2025|Total, non-consolidated (single segment)|7732630000|490824000|2025-08-31
+B|2026|Total, non-consolidated (single segment)|9353852000|618042000|2026-08-31

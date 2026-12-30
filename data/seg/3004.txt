@@ -1,4 +1,4 @@
-#|3004|神栄株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3004|神栄株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Apparel and textiles related|8348000000|-146000000|2018-03-31
 B|2018|Foodstuffs related|26347000000|1566000000|2018-03-31
 B|2018|Materials related|3339000000|199000000|2018-03-31

@@ -1,4 +1,4 @@
-#|2497|ユナイテッド株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|2497|ユナイテッド株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Advertisement business|7736355000|569032000|2018-03-31
 B|2018|Contents business|5755777000|1105494000|2018-03-31
 B|2018|Investment business|952287000|837559000|2018-03-31

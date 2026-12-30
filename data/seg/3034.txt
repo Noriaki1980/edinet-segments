@@ -1,4 +1,4 @@
-#|3034|クオールホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3034|クオールホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Health insurance pharmacy|135084000000|8652000000|2018-03-31
 B|2018|BPO|10431000000|1341000000|2018-03-31
 B|2019|Health insurance pharmacy|134122000000|6349000000|2019-03-31

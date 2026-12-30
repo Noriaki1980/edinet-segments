@@ -1,1 +1,4 @@
-#|290A|株式会社Ｓｙｎｓｐｅｃｔｉｖｅ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|290A|株式会社Synspective|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 3 FYs
+B|2023|Total (single segment)|1386283000|-1795927000|2023-12-31
+B|2024|Total (single segment)|2316649000|-3070206000|2024-12-31
+B|2025|Total (single segment)|2376506000|-4137638000|2025-12-31

@@ -1,1 +1,10 @@
-#|3065|株式会社ライフフーズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3065|株式会社ライフフーズ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|13227348000|89345000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|13227348000|89345000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|9226387000|-1215793000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|8715679000|-1294601000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|9888281000|-593794000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|10426241000|-25186000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|10426241000|-25186000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|9783103000|347458000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|9614830000|87507000|2026-02-28

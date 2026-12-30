@@ -1,1 +1,10 @@
-#|2736|フェスタリアホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2736|フェスタリアホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Total (single segment)|9695741000|57786000|2018-08-31
+B|2019|Total (single segment)|9962114000|145338000|2019-08-31
+B|2020|Total (single segment)|8428324000|-498332000|2020-08-31
+B|2021|Total (single segment)|8724802000|382788000|2021-08-31
+B|2022|Total (single segment)|8781985000|407446000|2022-08-31
+B|2023|Total (single segment)|8660063000|193287000|2023-08-31
+B|2024|Total (single segment)|9305952000|270418000|2024-08-31
+B|2025|Total (single segment)|9403118000|289453000|2025-08-31
+B|2026|Total (single segment)|10315902000|239771000|2026-08-31

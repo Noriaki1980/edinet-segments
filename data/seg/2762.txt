@@ -1,1 +1,10 @@
-#|2762|株式会社ＳＡＮＫＯ　ＭＡＲＫＥＴＩＮＧ　ＦＯＯＤＳ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2762|株式会社SANKO MARKETING FOODS|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total (single segment)|12464344000|-493726000|2018-06-30
+B|2019|Total (single segment)|10701425000|-995745000|2019-06-30
+B|2020|Total (single segment)|7391000000|-2009000000|2020-06-30
+B|2021|Total (single segment)|2102000000|-1747000000|2021-06-30
+B|2022|Total (single segment)|2410000000|-1097000000|2022-06-30
+B|2023|Total (single segment)|7119000000|-748000000|2023-06-30
+B|2024|Total (single segment)|9328000000|-683000000|2024-06-30
+B|2025|Total (single segment)|9679000000|-666000000|2025-06-30
+B|2026|Total (single segment)|10570000000|-635000000|2026-06-30

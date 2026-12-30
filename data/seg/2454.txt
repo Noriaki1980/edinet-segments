@@ -1,4 +1,4 @@
-#|2454|株式会社オールアバウト|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|2454|株式会社オールアバウト|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Marketing solution|3831899000|813634000|2018-03-31
 B|2018|Consumer service|10109976000|254479000|2018-03-31
 B|2019|Marketing solution|3563743000|451837000|2019-03-31

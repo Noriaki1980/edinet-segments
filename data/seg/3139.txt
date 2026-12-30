@@ -1,1 +1,10 @@
-#|3139|株式会社ラクト・ジャパン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3139|株式会社ラクト・ジャパン|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Total (single segment)|101334802000|1923737000|2017-11-30
+B|2018|Total (single segment)|115440661000|3009204000|2018-11-30
+B|2019|Total (single segment)|116794379000|3144345000|2019-11-30
+B|2020|Total (single segment)|110837536000|2958939000|2020-11-30
+B|2021|Total (single segment)|110883524000|2787370000|2021-11-30
+B|2022|Total (single segment)|147423378000|2971311000|2022-11-30
+B|2023|Total (single segment)|158328290000|3184472000|2023-11-30
+B|2024|Total (single segment)|170907000000|4455000000|2024-11-30
+B|2025|Total (single segment)|182816000000|5947000000|2025-11-30

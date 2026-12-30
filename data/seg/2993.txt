@@ -1,1 +1,7 @@
-#|2993|株式会社長栄||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2993|株式会社長栄|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Total, non-consolidated (single segment)|8031258000|1813218000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|8475491000|2015408000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|9162387000|2329318000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|9368596000|1824146000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|10018008000|1800825000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|11008008000|1968554000|2026-03-31

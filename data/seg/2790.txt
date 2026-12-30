@@ -1,1 +1,10 @@
-#|2790|株式会社ナフコ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2790|株式会社ナフコ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|225511000000|7654000000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|223246000000|6997000000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|217753000000|8319000000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|234578000000|18221000000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|206549000000|12002000000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|202259000000|9219000000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|192116000000|5164000000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|181133000000|1266000000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|174477000000|1636000000|2026-03-31

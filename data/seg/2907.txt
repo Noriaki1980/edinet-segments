@@ -1,4 +1,4 @@
-#|2907|株式会社あじかん|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|2907|株式会社あじかん|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|food for business use|39702622000|2672747000|2018-03-31
 B|2018|health food|3244095000|626654000|2018-03-31
 B|2019|food for business use|40321390000|2279837000|2019-03-31

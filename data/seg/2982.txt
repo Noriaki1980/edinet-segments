@@ -1,4 +1,4 @@
-#|2982|株式会社ＡＤワークスグループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 6 FYs
+#|2982|株式会社ＡＤワークスグループ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 6 FYs
 B|2020|Stock type fee business|3306724000|568547000|2020-12-31
 B|2020|Real estate|13534073000|1048320000|2020-12-31
 B|2021|Stock type fee business|4642396000|652117000|2021-12-31

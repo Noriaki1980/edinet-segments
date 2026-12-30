@@ -1,1 +1,10 @@
-#|2930|株式会社北の達人コーポレーション||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2930|株式会社北の達人コーポレーション|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|10093343000|2915329000|2020-02-28
+B|2020|Total (single segment)|10093343000|2915329000|2020-02-29
+B|2021|Total (single segment)|9270604000|2031091000|2021-02-28
+B|2022|Total (single segment)|9510793000|2082238000|2022-02-28
+B|2023|Total (single segment)|9831486000|510148000|2023-02-28
+B|2024|Total (single segment)|14665867000|1449145000|2024-02-28
+B|2024|Total (single segment)|14665867000|1449145000|2024-02-29
+B|2025|Total (single segment)|11826401000|1675335000|2025-02-28
+B|2026|Total (single segment)|11210259000|1000995000|2026-02-28

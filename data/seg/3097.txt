@@ -1,1 +1,10 @@
-#|3097|株式会社物語コーポレーション||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3097|株式会社物語コーポレーション|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total (single segment)|52123947000|3355958000|2018-06-30
+B|2019|Total (single segment)|58924277000|3933004000|2019-06-30
+B|2020|Total (single segment)|57960592000|3033589000|2020-06-30
+B|2021|Total (single segment)|64018515000|2555235000|2021-06-30
+B|2022|Total (single segment)|73277762000|2873821000|2022-06-30
+B|2023|Total (single segment)|92274000000|7202000000|2023-06-30
+B|2024|Total (single segment)|107156000000|8165000000|2024-06-30
+B|2025|Total (single segment)|123921000000|9242000000|2025-06-30
+B|2026|Total (single segment)|151689000000|12145000000|2026-06-30

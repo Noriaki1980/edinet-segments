@@ -1,1 +1,10 @@
-#|2669|カネ美食品株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2669|カネ美食品株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|84703347000|1728899000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|84703347000|1728899000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|75529652000|465649000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|77630023000|1941695000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|81059326000|2686224000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|87107882000|3162114000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|87107882000|3162114000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|90481370000|3077551000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|86653533000|2757401000|2026-02-28

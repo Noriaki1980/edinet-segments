@@ -1,1 +1,10 @@
-#|2815|アリアケジャパン株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2815|アリアケジャパン株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|54348006000|11329561000|2018-03-31
+B|2019|Total (single segment)|56550168000|11949976000|2019-03-31
+B|2020|Total (single segment)|52329618000|11789676000|2020-03-31
+B|2021|Total (single segment)|49684501000|10046398000|2021-03-31
+B|2022|Total (single segment)|52658574000|10682933000|2022-03-31
+B|2023|Total (single segment)|55698315000|8455938000|2023-03-31
+B|2024|Total (single segment)|59981459000|8662730000|2024-03-31
+B|2025|Total (single segment)|65400887000|11117439000|2025-03-31
+B|2026|Total (single segment)|66957024000|11782860000|2026-03-31

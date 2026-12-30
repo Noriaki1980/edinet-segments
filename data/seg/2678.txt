@@ -1,4 +1,4 @@
-#|2678|アスクル株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-20 · 9 FYs
+#|2678|アスクル株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-20 · 9 FYs
 B|2018|E-commerce|353316000000|3797000000|2018-05-20
 B|2018|Logistics|6422000000|997000000|2018-05-20
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|706000000|22000000|2018-05-20

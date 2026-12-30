@@ -1,1 +1,10 @@
-#|2666|株式会社　オートウェーブ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2666|株式会社オートウェーブ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|7354790000|131710000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|7828428000|124651000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|7601141000|70090000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|7063933000|118249000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|7426456000|142818000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|7994236000|296115000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|8422889000|333716000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|8871344000|274463000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|9835820000|318701000|2026-03-31

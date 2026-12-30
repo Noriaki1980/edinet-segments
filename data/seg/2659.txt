@@ -1,4 +1,4 @@
-#|2659|株式会社サンエー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|2659|株式会社サンエー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Retail business|191027000000|8945000000|2020-02-28
 B|2020|Convenience store business|8264000000|1798000000|2020-02-28
 B|2020|Retail business|191027000000|8945000000|2020-02-29

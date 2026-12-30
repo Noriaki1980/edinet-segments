@@ -1,4 +1,4 @@
-#|3048|株式会社ビックカメラ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 8 FYs
+#|3048|株式会社ビックカメラ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-08-31 · 8 FYs
 B|2019|Merchandise sales|880590000000|24118000000|2019-08-31
 B|2019|BS Digital Broadcasting|11713000000|1621000000|2019-08-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1717000000|131000000|2019-08-31

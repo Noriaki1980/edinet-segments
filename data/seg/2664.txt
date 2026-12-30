@@ -1,1 +1,10 @@
-#|2664|株式会社カワチ薬品||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2664|株式会社カワチ薬品|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-15 · 9 FYs
+B|2018|Total (single segment)|268205000000|4573000000|2018-03-15
+B|2019|Total (single segment)|264926000000|3886000000|2019-03-15
+B|2020|Total (single segment)|270313000000|5675000000|2020-03-15
+B|2021|Total (single segment)|284492000000|10560000000|2021-03-15
+B|2022|Total (single segment)|279462000000|7709000000|2022-03-15
+B|2023|Total (single segment)|281871000000|6611000000|2023-03-15
+B|2024|Total (single segment)|285960000000|7601000000|2024-03-15
+B|2025|Total (single segment)|287816000000|7461000000|2025-03-15
+B|2026|Total (single segment)|284492000000|6779000000|2026-03-15

@@ -1,1 +1,10 @@
-#|2883|株式会社大冷||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2883|株式会社大冷|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|27442741000|846673000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|27235722000|1066464000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|26864859000|1185364000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|22507264000|954626000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|22964096000|1045619000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|27239662000|1525232000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|27416847000|1066297000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|25732929000|840931000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|25053423000|660319000|2026-03-31

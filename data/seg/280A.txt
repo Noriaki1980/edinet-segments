@@ -1,1 +1,4 @@
-#|280A|株式会社ＴＭＨ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|280A|株式会社ＴＭＨ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 3 FYs
+B|2023|Total (single segment)|1747118000|-127288000|2023-11-30
+B|2024|Total (single segment)|6017239000|323598000|2024-11-30
+B|2025|Total (single segment)|8628372000|355605000|2025-11-30

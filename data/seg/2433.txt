@@ -1,1 +1,10 @@
-#|2433|株式会社博報堂ＤＹホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2433|株式会社博報堂ＤＹホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|1335030000000|52187000000|2018-03-31
+B|2019|Total (single segment)|1445614000000|65392000000|2019-03-31
+B|2020|Total (single segment)|1466249000000|55131000000|2020-03-31
+B|2021|Total (single segment)|1297947000000|45033000000|2021-03-31
+B|2022|Total (single segment)|895080000000|71642000000|2022-03-31
+B|2023|Total (single segment)|991137000000|55409000000|2023-03-31
+B|2024|Total (single segment)|946776000000|34288000000|2024-03-31
+B|2025|Total (single segment)|953316000000|37581000000|2025-03-31
+B|2026|Total (single segment)|861003000000|44675000000|2026-03-31

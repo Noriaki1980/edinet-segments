@@ -1,1 +1,10 @@
-#|2540|養命酒製造株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2540|養命酒製造株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|10655361000|520851000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|10523794000|558105000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|10478935000|598984000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|10383596000|648372000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|10577246000|996399000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|10647235000|1077331000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|10242250000|473840000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|10017259000|128301000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|9628105000|255377000|2026-03-31

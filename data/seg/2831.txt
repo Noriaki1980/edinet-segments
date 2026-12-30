@@ -1,1 +1,10 @@
-#|2831|はごろもフーズ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2831|はごろもフーズ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|79856091000|1405772000|2018-03-31
+B|2019|Total (single segment)|79920570000|1559485000|2019-03-31
+B|2020|Total (single segment)|82852186000|3067894000|2020-03-31
+B|2021|Total (single segment)|83347208000|3412826000|2021-03-31
+B|2022|Total (single segment)|68447247000|2268658000|2022-03-31
+B|2023|Total (single segment)|70452491000|-1133883000|2023-03-31
+B|2024|Total (single segment)|73501607000|1834835000|2024-03-31
+B|2025|Total (single segment)|74650697000|2849482000|2025-03-31
+B|2026|Total (single segment)|75078037000|3146394000|2026-03-31

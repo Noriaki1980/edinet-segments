@@ -1,1 +1,5 @@
-#|244A|グロースエクスパートナーズ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|244A|グロースエクスパートナーズ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-08-31 · 4 FYs
+B|2023|Total (single segment)|3736293000|386061000|2023-08-31
+B|2024|Total (single segment)|4422114000|602600000|2024-08-31
+B|2025|Total (single segment)|5086725000|774446000|2025-08-31
+B|2026|Total (single segment)|4670341000|503900000|2026-08-31

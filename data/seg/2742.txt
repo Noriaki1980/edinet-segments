@@ -1,1 +1,10 @@
-#|2742|株式会社ハローズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2742|株式会社ハローズ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|131217000000|5290000000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|131217000000|5290000000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|148257000000|7604000000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|159147000000|8688000000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|168819000000|9052000000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|189932000000|10870000000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|189932000000|10870000000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|204846000000|12270000000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|219357000000|12473000000|2026-02-28

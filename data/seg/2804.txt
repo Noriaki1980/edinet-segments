@@ -1,1 +1,10 @@
-#|2804|ブルドックソース株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2804|ブルドックソース株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|16791350000|724326000|2018-03-31
+B|2019|Total (single segment)|17010140000|430138000|2019-03-31
+B|2020|Total (single segment)|17235633000|639979000|2020-03-31
+B|2021|Total (single segment)|17708524000|721058000|2021-03-31
+B|2022|Total (single segment)|13300692000|651636000|2022-03-31
+B|2023|Total (single segment)|13529381000|430895000|2023-03-31
+B|2024|Total (single segment)|14482597000|163814000|2024-03-31
+B|2025|Total (single segment)|14617674000|223072000|2025-03-31
+B|2026|Total (single segment)|14688678000|613134000|2026-03-31

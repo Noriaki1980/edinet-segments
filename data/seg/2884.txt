@@ -1,4 +1,4 @@
-#|2884|株式会社ヨシムラ・フード・ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|2884|株式会社ヨシムラ・フード・ホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Manufacturing business|20639352000|758306000|2020-02-28
 B|2020|Sales business|9236381000|566434000|2020-02-28
 B|2020|Manufacturing business|20639352000|758306000|2020-02-29

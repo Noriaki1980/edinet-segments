@@ -1,1 +1,8 @@
-#|2961|日本調理機株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2961|日本調理機株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 7 FYs
+B|2020|Total, non-consolidated (single segment)|15902295000|464106000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|17061477000|664095000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|15467759000|343235000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|17642103000|541409000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|18443815000|1058939000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|18118892000|844615000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|20886843000|1344361000|2026-09-30

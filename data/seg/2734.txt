@@ -1,4 +1,4 @@
-#|2734|株式会社サーラコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-11-30 · 9 FYs
+#|2734|株式会社サーラコーポレーション|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-11-30 · 9 FYs
 B|2017|Energy and solutions segments|85948000000|2139000000|2017-11-30
 B|2017|Engineering and maintenance segments|28129000000|1037000000|2017-11-30
 B|2017|Housing segments|34359000000|869000000|2017-11-30

@@ -1,1 +1,10 @@
-#|2919|株式会社　マルタイ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2919|株式会社マルタイ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|8178483000|436862000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|8251154000|452238000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|8565427000|568810000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|9333454000|976793000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|7949931000|659022000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|8332451000|300822000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|8944370000|357831000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|9604431000|635271000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|9552962000|550991000|2026-03-31

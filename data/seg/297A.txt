@@ -1,4 +1,4 @@
-#|297A|アルピコホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 3 FYs
+#|297A|アルピコホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 3 FYs
 B|2024|Merchandise Sales|74844619000|1635485000|2024-03-31
 B|2024|Transportation|12144538000|882965000|2024-03-31
 B|2024|Leisure business|11147262000|373042000|2024-03-31

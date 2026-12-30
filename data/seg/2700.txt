@@ -1,4 +1,4 @@
-#|2700|木徳神糧株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|2700|木徳神糧株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Rice business|89865486000|1248230000|2017-12-31
 B|2017|Food business|3901879000|-86302000|2017-12-31
 B|2017|Feed business|6505012000|359331000|2017-12-31

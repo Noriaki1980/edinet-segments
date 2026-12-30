@@ -1,4 +1,4 @@
-#|2798|株式会社ワイズテーブルコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|2798|株式会社ワイズテーブルコーポレーション|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|XEX group|4454389000|361180000|2020-02-28
 B|2020|Casual group|9263235000|896752000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15230000|-39236000|2020-02-28

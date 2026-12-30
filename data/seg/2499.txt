@@ -1,1 +1,10 @@
-#|2499|日本和装ホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2499|日本和装ホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|5246474000|498524000|2017-12-31
+B|2018|Total (single segment)|5659724000|683953000|2018-12-31
+B|2019|Total (single segment)|5510785000|626978000|2019-12-31
+B|2020|Total (single segment)|4550407000|160044000|2020-12-31
+B|2021|Total (single segment)|5058797000|445148000|2021-12-31
+B|2022|Total (single segment)|4770320000|419754000|2022-12-31
+B|2023|Total (single segment)|4504060000|393764000|2023-12-31
+B|2024|Total (single segment)|4704858000|480316000|2024-12-31
+B|2025|Total (single segment)|4485990000|375323000|2025-12-31

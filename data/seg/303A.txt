@@ -1,1 +1,4 @@
-#|303A|株式会社ｖｉｓｕｍｏ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|303A|株式会社ｖｉｓｕｍｏ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 3 FYs
+B|2024|Total, non-consolidated (single segment)|678869000|18659000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|829121000|79987000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|973156000|81757000|2026-03-31

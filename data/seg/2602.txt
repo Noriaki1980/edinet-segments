@@ -1,4 +1,4 @@
-#|2602|日清オイリオグループ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|2602|日清オイリオグループ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Oil, meal and processed food business|222742000000|3186000000|2018-03-31
 B|2018|Processed oil and fat business|93233000000|4589000000|2018-03-31
 B|2018|Fine chemical business|18076000000|1388000000|2018-03-31

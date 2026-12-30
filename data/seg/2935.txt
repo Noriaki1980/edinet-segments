@@ -1,1 +1,6 @@
-#|2935|株式会社ピックルスホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2935|株式会社ピックルスホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 5 FYs
+B|2023|Total (single segment)|41052000000|1538000000|2023-02-28
+B|2024|Total (single segment)|43028000000|1668000000|2024-02-28
+B|2024|Total (single segment)|43028000000|1668000000|2024-02-29
+B|2025|Total (single segment)|41518000000|1279000000|2025-02-28
+B|2026|Total (single segment)|40923000000|2085000000|2026-02-28

@@ -1,4 +1,4 @@
-#|2667|株式会社イメージワン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 4 FYs
+#|2667|株式会社イメージワン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 4 FYs
 B|2017|Medical image|1274821000|83504000|2017-09-30
 B|2017|Satellite image|110696000|22776000|2017-09-30
 B|2017|Web Service|153000|-69030000|2017-09-30

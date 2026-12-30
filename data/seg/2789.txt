@@ -1,1 +1,10 @@
-#|2789|株式会社カルラ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|2789|株式会社カルラ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|7736022000|57886000|2020-02-28
+B|2020|Total (single segment)|7736022000|57886000|2020-02-29
+B|2021|Total (single segment)|5294844000|-566112000|2021-02-28
+B|2022|Total (single segment)|5199610000|-410104000|2022-02-28
+B|2023|Total (single segment)|6041392000|-6913000|2023-02-28
+B|2024|Total (single segment)|6840572000|348612000|2024-02-28
+B|2024|Total (single segment)|6840572000|348612000|2024-02-29
+B|2025|Total (single segment)|7263713000|365960000|2025-02-28
+B|2026|Total (single segment)|7544571000|306809000|2026-02-28

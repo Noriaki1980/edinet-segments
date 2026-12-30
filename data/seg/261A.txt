@@ -1,1 +1,4 @@
-#|261A|株式会社日水コン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|261A|株式会社日水コン|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 3 FYs
+B|2023|Total (single segment)|21884075000|1867872000|2023-12-31
+B|2024|Total (single segment)|23533494000|2176647000|2024-12-31
+B|2025|Total (single segment)|24413727000|2379974000|2025-12-31
