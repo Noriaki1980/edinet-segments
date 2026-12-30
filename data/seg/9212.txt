@@ -1,1 +1,8 @@
-#|9212|Ｇｒｅｅｎ　Ｅａｒｔｈ　Ｉｎｓｔｉｔｕｔｅ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9212|Green Earth Institute株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 7 FYs
+B|2020|Total, non-consolidated (single segment)|334338000|-114531000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|502559000|-63373000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|585161000|-99065000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|897422000|-106917000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|1002540000|-148793000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|1075413000|-4202000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|1042445000|-314887000|2026-09-30

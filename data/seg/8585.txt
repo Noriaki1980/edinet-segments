@@ -1,4 +1,4 @@
-#|8585|株式会社オリエントコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8585|株式会社オリエントコーポレーション|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Installment credit|77512000000|61573000000|2018-03-31
 B|2018|Credit cards and direct cash loans|73495000000|60452000000|2018-03-31
 B|2018|Bank loan guarantee|43488000000|24760000000|2018-03-31

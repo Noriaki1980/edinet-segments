@@ -1,1 +1,6 @@
-#|9238|バリュークリエーション株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9238|バリュークリエーション株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 5 FYs
+B|2023|Total, non-consolidated (single segment)|2823748000|113472000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|2948333000|172777000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|2948333000|172777000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|3431976000|121616000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|3127333000|-423841000|2026-02-28

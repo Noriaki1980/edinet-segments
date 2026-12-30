@@ -1,1 +1,10 @@
-#|8173|株式会社Ｊｏｓｈｉｎ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8173|株式会社Joshin|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|391726000000|9680000000|2018-03-31
+B|2019|Total (single segment)|403832000000|10987000000|2019-03-31
+B|2020|Total (single segment)|415643000000|8979000000|2020-03-31
+B|2021|Total (single segment)|449121000000|16550000000|2021-03-31
+B|2022|Total (single segment)|409508000000|8884000000|2022-03-31
+B|2023|Total (single segment)|408460000000|8311000000|2023-03-31
+B|2024|Total (single segment)|403692000000|8364000000|2024-03-31
+B|2025|Total (single segment)|403259000000|3688000000|2025-03-31
+B|2026|Total (single segment)|436650000000|5422000000|2026-03-31

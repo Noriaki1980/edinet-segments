@@ -1,4 +1,4 @@
-#|8795|株式会社Ｔ＆Ｄホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8795|株式会社Ｔ＆Ｄホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Taiyo life insurance|737487000000|738716000000|2018-03-31
 B|2018|Daido life insurance|987614000000|988070000000|2018-03-31
 B|2018|T and D financial life insurance|196492000000|196492000000|2018-03-31

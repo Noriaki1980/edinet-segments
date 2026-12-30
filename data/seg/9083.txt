@@ -1,4 +1,4 @@
-#|9083|神姫バス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9083|神姫バス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Vehicle Transportation|20139000000|651000000|2018-03-31
 B|2018|Vehicle sales and maintenance|6005000000|402000000|2018-03-31
 B|2018|Contract research|3247000000|201000000|2018-03-31

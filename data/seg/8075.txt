@@ -1,4 +1,4 @@
-#|8075|神鋼商事株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8075|神鋼商事株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Iron and Steel|338628000000|4048000000|2018-03-31
 B|2018|Steel's raw material|303069000000|1394000000|2018-03-31
 B|2018|Nonferrous metal|242648000000|2175000000|2018-03-31

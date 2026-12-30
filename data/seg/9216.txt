@@ -1,1 +1,7 @@
-#|9216|ビーウィズ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9216|ビーウィズ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 6 FYs
+B|2021|Total (single segment)|28845675000|2131532000|2021-05-31
+B|2022|Total (single segment)|32405568000|2565250000|2022-05-31
+B|2023|Total (single segment)|35158816000|2225126000|2023-05-31
+B|2024|Total (single segment)|38253042000|2543039000|2024-05-31
+B|2025|Total (single segment)|36424310000|1069944000|2025-05-31
+B|2026|Total (single segment)|36322000000|1167000000|2026-05-31

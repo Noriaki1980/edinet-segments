@@ -1,4 +1,4 @@
-#|8365|株式会社富山銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8365|株式会社富山銀行|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Banking|7620000000|1698000000|2018-03-31
 B|2018|Leasing|1852000000|81000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30000000|15000000|2018-03-31

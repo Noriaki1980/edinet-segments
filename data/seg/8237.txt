@@ -1,4 +1,4 @@
-#|8237|株式会社松屋|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|8237|株式会社松屋|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Department|81372000000|1013000000|2020-02-28
 B|2020|Restaurant|4878000000|-124000000|2020-02-28
 B|2020|Building total service and advertisement|2897000000|60000000|2020-02-28

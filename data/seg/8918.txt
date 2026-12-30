@@ -1,4 +1,4 @@
-#|8918|株式会社ランド|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|8918|株式会社ランド|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Real Estate Investment Business|1067766000|902928000|2020-02-28
 B|2020|Renewable energy related business|1131000000|989287000|2020-02-28
 B|2020|Renovation business|679577000|10734000|2020-02-28

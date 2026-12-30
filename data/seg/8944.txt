@@ -1,4 +1,4 @@
-#|8944|株式会社ランドビジネス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 5 FYs
+#|8944|株式会社ランドビジネス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 5 FYs
 B|2022|Real estate related business|4510343000|1580501000|2022-09-30
 B|2022|Restaurants business|82320000|-243321000|2022-09-30
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52573000|3098000|2022-09-30

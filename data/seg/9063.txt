@@ -1,4 +1,4 @@
-#|9063|岡山県貨物運送株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9063|岡山県貨物運送株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Freight relevance|39820726000|1317379000|2018-03-31
 B|2018|Oil products sale|1237387000|7137000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|599236000|160031000|2018-03-31

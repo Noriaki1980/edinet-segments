@@ -1,4 +1,4 @@
-#|9036|東部ネットワーク株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 4 FYs
+#|9036|東部ネットワーク株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 4 FYs
 B|2023|Transportation business|8972837000|332544000|2023-03-31
 B|2023|Real estate rent business|656082000|428315000|2023-03-31
 B|2023|Other|245864000|80018000|2023-03-31

@@ -1,4 +1,4 @@
-#|8129|東邦ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8129|東邦ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Medical products retail|1113903000000|17155000000|2018-03-31
 B|2018|Dispensing pharmacy|97651000000|3564000000|2018-03-31
 B|2018|Clinical pharmacology units support|323000000|89000000|2018-03-31

@@ -1,1 +1,10 @@
-#|9233|アジア航測株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9233|アジア航測株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total (single segment)|24593772000|947911000|2018-09-30
+B|2019|Total (single segment)|28480784000|1346201000|2019-09-30
+B|2020|Total (single segment)|30120012000|2073872000|2020-09-30
+B|2021|Total (single segment)|32506681000|2338622000|2021-09-30
+B|2022|Total (single segment)|33674202000|2465570000|2022-09-30
+B|2023|Total (single segment)|37304148000|2746135000|2023-09-30
+B|2024|Total (single segment)|40270804000|2850108000|2024-09-30
+B|2025|Total (single segment)|41591491000|2856466000|2025-09-30
+B|2026|Total (single segment)|42240760000|2864247000|2026-09-30

@@ -1,4 +1,4 @@
-#|8060|キヤノンマーケティングジャパン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|8060|キヤノンマーケティングジャパン株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Business Solutions|338145000000|12238000000|2017-12-31
 B|2017|IT Solutions|107368000000|4559000000|2017-12-31
 B|2017|Imaging System|152339000000|11688000000|2017-12-31

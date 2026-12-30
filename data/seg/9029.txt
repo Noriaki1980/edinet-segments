@@ -1,4 +1,4 @@
-#|9029|株式会社ヒガシホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9029|株式会社ヒガシホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Transportation|14323929000|1276579000|2018-03-31
 B|2018|Warehouse|4444598000|692689000|2018-03-31
 B|2018|Goods sale|700333000|2936000|2018-03-31

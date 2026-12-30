@@ -1,4 +1,4 @@
-#|8398|株式会社筑邦銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8398|株式会社筑邦銀行|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Banking|13816000000|1709000000|2018-03-31
 B|2018|Leasing|5309000000|175000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26000000|91000000|2018-03-31

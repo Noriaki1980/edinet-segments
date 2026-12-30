@@ -1,1 +1,10 @@
-#|8559|株式会社豊和銀行||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8559|株式会社豊和銀行|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|45000000||2018-03-31
+B|2019|Total, non-consolidated (single segment)|0||2019-03-31
+B|2020|Total, non-consolidated (single segment)|33000000||2020-03-31
+B|2021|Total, non-consolidated (single segment)|37000000||2021-03-31
+B|2022|Total, non-consolidated (single segment)|36000000||2022-03-31
+B|2023|Total, non-consolidated (single segment)|48000000||2023-03-31
+B|2024|Total, non-consolidated (single segment)|48000000||2024-03-31
+B|2025|Total, non-consolidated (single segment)|9000000||2025-03-31
+B|2026|Total, non-consolidated (single segment)|71000000||2026-03-31

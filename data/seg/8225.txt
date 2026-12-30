@@ -1,4 +1,4 @@
-#|8225|株式会社　タカチホ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8225|株式会社　タカチホ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Souvenir wholesale business|6073415000|327596000|2018-03-31
 B|2018|Souvenir retail business|1368907000|65000|2018-03-31
 B|2018|Souvenir production business|210180000|25369000|2018-03-31

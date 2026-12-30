@@ -1,4 +1,4 @@
-#|9251|株式会社ＡＢ＆Ｃｏｍｐａｎｙ|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 6 FYs
+#|9251|株式会社ＡＢ＆Ｃｏｍｐａｎｙ|IFRS|JPY|updated 2026-12-30 · latest FYE 2025-10-31 · 6 FYs
 B|2020|The business directly operated|7777000000|114000000|2020-10-31
 B|2020|Franchise business|832000000|754000000|2020-10-31
 B|2020|Interior Business|1021000000|116000000|2020-10-31

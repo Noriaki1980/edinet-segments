@@ -1,4 +1,4 @@
-#|8596|株式会社九州リースサービス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8596|株式会社九州リースサービス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Leasing and installment|16842000000|1229000000|2018-03-31
 B|2018|Finance|974000000|560000000|2018-03-31
 B|2018|Real estate|4661000000|1528000000|2018-03-31

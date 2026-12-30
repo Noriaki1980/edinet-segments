@@ -1,4 +1,4 @@
-#|8291|日産東京販売ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|8291|日産東京販売ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Automobile related|140140000000|5371000000|2017-03-31
 B|2017|Information system related|8974000000|371000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|410000000|125000000|2017-03-31

@@ -1,4 +1,4 @@
-#|8750|株式会社第一ライフグループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8750|株式会社第一ライフグループ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Domestic life insurance business|5613667000000|5616282000000|2018-03-31
 B|2018|Overseas insurance business|1460270000000|1461512000000|2018-03-31
 B|2018|Other|8046000000|64591000000|2018-03-31

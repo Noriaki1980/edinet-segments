@@ -1,4 +1,4 @@
-#|9020|東日本旅客鉄道株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9020|東日本旅客鉄道株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Transportation|2017876000000|340412000000|2018-03-31
 B|2018|Trading and Service|514962000000|38998000000|2018-03-31
 B|2018|Real estate and Hotel|340144000000|80986000000|2018-03-31

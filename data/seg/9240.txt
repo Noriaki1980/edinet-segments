@@ -1,1 +1,8 @@
-#|9240|株式会社デリバリーコンサルティング||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9240|株式会社デリバリーコンサルティング|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 7 FYs
+B|2020|Total (single segment)|1509152000|122371000|2020-07-31
+B|2021|Total (single segment)|1790175000|277791000|2021-07-31
+B|2022|Total (single segment)|2131849000|352816000|2022-07-31
+B|2023|Total (single segment)|2190968000|52337000|2023-07-31
+B|2024|Total (single segment)|2703725000|211779000|2024-07-31
+B|2025|Total (single segment)|2740744000|51788000|2025-07-31
+B|2026|Total (single segment)|2841418000|147086000|2026-07-31

@@ -1,1 +1,10 @@
-#|9040|大宝運輸株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9040|大宝運輸株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-20 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|8401979000|204774000|2018-03-20
+B|2019|Total, non-consolidated (single segment)|8386866000|194020000|2019-03-20
+B|2020|Total, non-consolidated (single segment)|8466752000|106457000|2020-03-20
+B|2021|Total, non-consolidated (single segment)|8009036000|175622000|2021-03-20
+B|2022|Total, non-consolidated (single segment)|7762246000|245128000|2022-03-20
+B|2023|Total, non-consolidated (single segment)|7851918000|234843000|2023-03-20
+B|2024|Total, non-consolidated (single segment)|7675720000|250917000|2024-03-20
+B|2025|Total, non-consolidated (single segment)|7758230000|245370000|2025-03-20
+B|2026|Total, non-consolidated (single segment)|8084610000|321359000|2026-03-20

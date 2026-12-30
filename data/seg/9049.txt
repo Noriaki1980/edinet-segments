@@ -1,4 +1,4 @@
-#|9049|京福電気鉄道株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9049|京福電気鉄道株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Transportation|7616000000|202000000|2018-03-31
 B|2018|Real estate|2302000000|476000000|2018-03-31
 B|2018|Leisure and service|1526000000|3000000|2018-03-31

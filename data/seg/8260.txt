@@ -1,4 +1,4 @@
-#|8260|株式会社井筒屋|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|8260|株式会社井筒屋|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Department store|66147000000|1502000000|2020-02-28
 B|2020|Tomonokai|579000000|-19000000|2020-02-28
 B|2020|Adjustments|-581000000|-180000000|2020-02-28

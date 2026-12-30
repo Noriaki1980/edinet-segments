@@ -1,1 +1,10 @@
-#|8706|極東証券株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8706|極東証券株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|8289000000|3097000000|2018-03-31
+B|2019|Total (single segment)|6485000000|1447000000|2019-03-31
+B|2020|Total (single segment)|3754000000|-1191000000|2020-03-31
+B|2021|Total (single segment)|8948000000|3913000000|2021-03-31
+B|2022|Total (single segment)|6492000000|1300000000|2022-03-31
+B|2023|Total (single segment)|4315000000|-312000000|2023-03-31
+B|2024|Total (single segment)|7730000000|2951000000|2024-03-31
+B|2025|Total (single segment)|7989000000|2691000000|2025-03-31
+B|2026|Total (single segment)|8317000000|3039000000|2026-03-31

@@ -1,4 +1,4 @@
-#|9104|株式会社　商船三井|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9104|株式会社　商船三井|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Dry Bulk Business|272956000000|15414000000|2018-03-31
 B|2018|Energy Transport Business|262245000000|13633000000|2018-03-31
 B|2018|Containerships|749714000000|-10691000000|2018-03-31

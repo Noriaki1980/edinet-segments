@@ -1,4 +1,4 @@
-#|8078|阪和興業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8078|阪和興業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Steel business|920269000000|20324000000|2018-03-31
 B|2018|Metal raw materials business|198330000000|4958000000|2018-03-31
 B|2018|Nonferrous metal business|97356000000|2038000000|2018-03-31

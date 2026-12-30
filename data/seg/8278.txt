@@ -1,4 +1,4 @@
-#|8278|株式会社フジ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-02-28 · 7 FYs
+#|8278|株式会社フジ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-02-28 · 7 FYs
 B|2017|Retail|299391000000|5499000000|2017-02-28
 B|2017|Retail related|14869000000|1316000000|2017-02-28
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3119000000|582000000|2017-02-28

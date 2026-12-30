@@ -1,4 +1,4 @@
-#|8030|中央魚類株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8030|中央魚類株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Marine product wholesale|194131000000|-23000000|2018-03-31
 B|2018|Stock freezer|5024000000|422000000|2018-03-31
 B|2018|Real estate rental|469000000|399000000|2018-03-31

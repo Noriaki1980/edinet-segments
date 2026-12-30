@@ -1,4 +1,4 @@
-#|8927|株式会社明豊エンタープライズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-07-31 · 9 FYs
+#|8927|株式会社明豊エンタープライズ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-07-31 · 9 FYs
 B|2018|Detached real estate|12046754000|2612776000|2018-07-31
 B|2018|Real estate leasing|2047681000|222455000|2018-07-31
 B|2018|Real estate intermediary|21177000|21179000|2018-07-31

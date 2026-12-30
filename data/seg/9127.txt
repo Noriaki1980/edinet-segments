@@ -1,4 +1,4 @@
-#|9127|玉井商船株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9127|玉井商船株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|International shipping|3937471000|98403000|2018-03-31
 B|2018|Coastal shipping|930299000|106331000|2018-03-31
 B|2018|Real estate rent business|144077000|43474000|2018-03-31

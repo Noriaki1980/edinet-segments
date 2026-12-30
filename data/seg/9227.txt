@@ -1,1 +1,8 @@
-#|9227|マイクロ波化学株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9227|マイクロ波化学株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 7 FYs
+B|2021|Total, non-consolidated (single segment)|458026000|-348382000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|860510000|-87495000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|1215353000|59841000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|1863320000|134409000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|1608403000|187394000|2025-03-31
+B|2025|Total, non-consolidated (single segment)|1608403000|187394000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|1057759000|-927404000|2026-06-30

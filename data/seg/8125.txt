@@ -1,4 +1,4 @@
-#|8125|株式会社ワキタ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|8125|株式会社ワキタ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Construction machinery business|61378000000|3968000000|2020-02-28
 B|2020|Commercial business|15577000000|470000000|2020-02-28
 B|2020|Real estate business|5319000000|1449000000|2020-02-28

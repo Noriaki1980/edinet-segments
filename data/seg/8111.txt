@@ -1,1 +1,10 @@
-#|8111|株式会社ゴールドウイン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8111|株式会社ゴールドウイン|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|70420000000|7102000000|2018-03-31
+B|2019|Total (single segment)|84934000000|11861000000|2019-03-31
+B|2020|Total (single segment)|97899000000|17480000000|2020-03-31
+B|2021|Total (single segment)|90479000000|14838000000|2021-03-31
+B|2022|Total (single segment)|98235000000|16501000000|2022-03-31
+B|2023|Total (single segment)|115052000000|21904000000|2023-03-31
+B|2024|Total (single segment)|126907000000|23847000000|2024-03-31
+B|2025|Total (single segment)|132305000000|21905000000|2025-03-31
+B|2026|Total (single segment)|137516000000|25859000000|2026-03-31

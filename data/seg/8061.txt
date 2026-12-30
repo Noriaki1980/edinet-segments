@@ -1,4 +1,4 @@
-#|8061|西華産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8061|西華産業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Power plant business|49720000000|1977000000|2018-03-31
 B|2018|Chemical and energy plant business|24890000000|691000000|2018-03-31
 B|2018|Industrial machinery business|76142000000|1774000000|2018-03-31

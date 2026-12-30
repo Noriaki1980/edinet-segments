@@ -1,1 +1,10 @@
-#|8914|エリアリンク株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8914|エリアリンク株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|21489217000|2379597000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|28828272000|2782067000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|29333252000|3030393000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|22477251000|2275858000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|20572156000|3044657000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|20878046000|3742026000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|22463576000|4155603000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|24695794000|4906750000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|26418207000|5470160000|2025-12-31

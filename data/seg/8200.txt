@@ -1,4 +1,4 @@
-#|8200|株式会社リンガーハット|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|8200|株式会社リンガーハット|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Nagasaki Champon|36904241000|1062218000|2020-02-28
 B|2020|Tonkatsu|10190094000|272242000|2020-02-28
 B|2020|Maintenance|185127000|229961000|2020-02-28

@@ -1,4 +1,4 @@
-#|8789|フィンテック　グローバル株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|8789|フィンテック　グローバル株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Investment banking|3074811000|880943000|2018-09-30
 B|2018|Public consulting|449240000|-60432000|2018-09-30
 B|2018|Entertainment service|127456000|-966727000|2018-09-30

@@ -1,1 +1,7 @@
-#|9245|株式会社リベロ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9245|株式会社リベロ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 6 FYs
+B|2020|Total (single segment)|2136583000|315024000|2020-12-31
+B|2021|Total (single segment)|2376765000|359596000|2021-12-31
+B|2022|Total (single segment)|2555046000|77861000|2022-12-31
+B|2023|Total (single segment)|2900886000|178605000|2023-12-31
+B|2024|Total (single segment)|3586529000|455340000|2024-12-31
+B|2025|Total (single segment)|4364484000|760303000|2025-12-31

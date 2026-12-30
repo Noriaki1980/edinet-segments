@@ -1,1 +1,8 @@
-#|9244|株式会社デジタリフト||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9244|株式会社デジタリフト|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 7 FYs
+B|2020|Total (single segment)|2065315000|110852000|2020-09-30
+B|2021|Total (single segment)|2336176000|199058000|2021-09-30
+B|2022|Total (single segment)|2633197000|185187000|2022-09-30
+B|2023|Total (single segment)|3560973000|100427000|2023-09-30
+B|2024|Total (single segment)|3326038000|33861000|2024-09-30
+B|2025|Total (single segment)|3490010000|187494000|2025-09-30
+B|2026|Total (single segment)|3191567000|121838000|2026-09-30

@@ -1,1 +1,10 @@
-#|8898|株式会社センチュリー２１・ジャパン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8898|株式会社センチュリー21・ジャパン|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|4077342000|1206288000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|4151699000|1207434000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|4113178000|1105452000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|3867254000|943337000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|3726871000|867235000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|3797773000|875730000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|3850817000|936084000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|4045647000|1071667000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|4300314000|1064637000|2026-03-31

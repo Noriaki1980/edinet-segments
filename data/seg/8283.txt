@@ -1,1 +1,10 @@
-#|8283|株式会社ＰＡＬＴＡＣ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8283|株式会社ＰＡＬＴＡＣ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|966684000000|23006000000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|1015253000000|25399000000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|1046412000000|24708000000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|1033275000000|25487000000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|1045735000000|25921000000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|1104152000000|24472000000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|1151966000000|27172000000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|1188097000000|28008000000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|1237846000000|26430000000|2026-03-31

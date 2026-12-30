@@ -1,1 +1,10 @@
-#|8919|株式会社カチタス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8919|株式会社カチタス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|69202000000|7374000000|2018-03-31
+B|2019|Total (single segment)|81356000000|9104000000|2019-03-31
+B|2020|Total (single segment)|89978000000|10121000000|2020-03-31
+B|2021|Total (single segment)|97735000000|11343000000|2021-03-31
+B|2022|Total (single segment)|101269000000|13127000000|2022-03-31
+B|2023|Total (single segment)|121341000000|14060000000|2023-03-31
+B|2024|Total (single segment)|126718000000|12672000000|2024-03-31
+B|2025|Total (single segment)|129537000000|14222000000|2025-03-31
+B|2026|Total (single segment)|151851000000|18279000000|2026-03-31

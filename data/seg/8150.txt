@@ -1,4 +1,4 @@
-#|8150|三信電気株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8150|三信電気株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Device business|143701000000|724000000|2018-03-31
 B|2018|Solution business|13555000000|1062000000|2018-03-31
 B|2019|Device business|133275000000|465000000|2019-03-31

@@ -1,1 +1,6 @@
-#|9225|ブリッジコンサルティンググループ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9225|ブリッジコンサルティンググループ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 5 FYs
+B|2022|Total, non-consolidated (single segment)|1270624000|96092000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|1654667000|155360000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|2017730000|231210000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|2239359000|202618000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|2302627000|83180000|2026-09-30

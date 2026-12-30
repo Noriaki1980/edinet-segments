@@ -1,4 +1,4 @@
-#|8058|三菱商事株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 4 FYs
+#|8058|三菱商事株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 4 FYs
 B|2018|Global environmental and infrastructure business group|85699000000|38140000000|2018-03-31
 B|2018|Industrial finance,logistics and development group|101369000000|49949000000|2018-03-31
 B|2018|Energy business group|1239419000000|55711000000|2018-03-31

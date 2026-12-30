@@ -1,4 +1,4 @@
-#|8999|グランディハウス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8999|グランディハウス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Real estate sales|41492209000|2485266000|2018-03-31
 B|2018|Construction material sales|2970910000|147685000|2018-03-31
 B|2018|Real estate leasing|262999000|172579000|2018-03-31

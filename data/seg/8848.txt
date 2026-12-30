@@ -1,4 +1,4 @@
-#|8848|株式会社レオパレス２１|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8848|株式会社レオパレス２１|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Leasing business|435537000000|26062000000|2018-03-31
 B|2018|Development business|76587000000|3663000000|2018-03-31
 B|2018|Elderly care business|12807000000|-1596000000|2018-03-31

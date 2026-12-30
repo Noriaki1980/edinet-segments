@@ -1,4 +1,4 @@
-#|9076|セイノーホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9076|セイノーホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Transportation services|443167000000|20965000000|2018-03-31
 B|2018|Vehicle sales|103342000000|4922000000|2018-03-31
 B|2018|Merchandise sales|31575000000|809000000|2018-03-31

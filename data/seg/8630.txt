@@ -1,4 +1,4 @@
-#|8630|ＳＯＭＰＯホールディングス株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8630|ＳＯＭＰＯホールディングス株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Domestic P And C insurance business|2218407000000|2218407000000|2018-03-31
 B|2018|Domestic life insurance business|341998000000|341998000000|2018-03-31
 B|2018|Nursing care and healthcare business|125047000000|127883000000|2018-03-31

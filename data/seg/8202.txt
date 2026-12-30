@@ -1,4 +1,4 @@
-#|8202|ラオックスホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|8202|ラオックスホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Domestic retail business|60587512000|1295240000|2017-12-31
 B|2017|Overseas business|1950882000|16858000|2017-12-31
 B|2017|Other|1753118000|334367000|2017-12-31

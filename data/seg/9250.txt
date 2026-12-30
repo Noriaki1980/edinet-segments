@@ -1,1 +1,7 @@
-#|9250|株式会社ＧＲＣＳ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9250|株式会社GRCS|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 6 FYs
+B|2020|Total (single segment)|1431849000|26758000|2020-11-30
+B|2021|Total (single segment)|1758422000|123161000|2021-11-30
+B|2022|Total (single segment)|2398915000|-187526000|2022-11-30
+B|2023|Total (single segment)|2783909000|-145537000|2023-11-30
+B|2024|Total (single segment)|3288826000|44162000|2024-11-30
+B|2025|Total (single segment)|3333680000|-67827000|2025-11-30

@@ -1,4 +1,4 @@
-#|9028|株式会社ゼロ|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
+#|9028|株式会社ゼロ|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Automobile related businesses|59515000000|4658000000|2018-06-30
 B|2018|Human resource businesses|16489000000|529000000|2018-06-30
 B|2018|General cargo businesses|5371000000|882000000|2018-06-30

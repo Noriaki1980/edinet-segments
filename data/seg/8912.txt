@@ -1,1 +1,10 @@
-#|8912|株式会社エリアクエスト||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8912|株式会社エリアクエスト|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total (single segment)|2675089000|426136000|2018-06-30
+B|2019|Total (single segment)|2511249000|334850000|2019-06-30
+B|2020|Total (single segment)|2166441000|220374000|2020-06-30
+B|2021|Total (single segment)|2142816000|215646000|2021-06-30
+B|2022|Total (single segment)|2181747000|177553000|2022-06-30
+B|2023|Total (single segment)|2319192000|232705000|2023-06-30
+B|2024|Total (single segment)|2329426000|113054000|2024-06-30
+B|2025|Total (single segment)|2476579000|291087000|2025-06-30
+B|2026|Total (single segment)|2521604000|276961000|2026-06-30

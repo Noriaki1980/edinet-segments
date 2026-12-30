@@ -1,1 +1,7 @@
-#|9229|株式会社サンウェルズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9229|株式会社サンウェルズ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Total, non-consolidated (single segment)|5404604000|322307000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|8419898000|490430000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|13716884000|1434381000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|21360000000|3490000000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|26496000000|1114000000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|28136000000|-1223000000|2026-03-31

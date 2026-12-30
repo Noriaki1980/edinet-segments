@@ -1,4 +1,4 @@
-#|9082|大和自動車交通株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9082|大和自動車交通株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|General passenger vehicle transportation|12467000000|5000000|2018-03-31
 B|2018|Real estate|975000000|396000000|2018-03-31
 B|2018|Sales|3286000000|113000000|2018-03-31

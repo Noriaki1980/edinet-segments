@@ -1,4 +1,4 @@
-#|8119|株式会社三栄コーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8119|株式会社三栄コーポレーション|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|furniture and houseware|23053894000|1306611000|2018-03-31
 B|2018|Fashion Accessories|13683640000|607338000|2018-03-31
 B|2018|Home Appliance|5668594000|258744000|2018-03-31

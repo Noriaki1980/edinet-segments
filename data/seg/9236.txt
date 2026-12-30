@@ -1,1 +1,5 @@
-#|9236|ジャパンＭ＆Ａソリューション株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9236|ジャパンＭ＆Ａソリューション株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-10-31 · 4 FYs
+B|2022|Total, non-consolidated (single segment)|434298000|60914000|2022-10-31
+B|2023|Total, non-consolidated (single segment)|752874000|176194000|2023-10-31
+B|2024|Total, non-consolidated (single segment)|602292000|-14894000|2024-10-31
+B|2025|Total, non-consolidated (single segment)|654208000|-56652000|2025-10-31

@@ -1,4 +1,4 @@
-#|8410|株式会社セブン銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8410|株式会社セブン銀行|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Domestic Business|116749000000|42333000000|2018-03-31
 B|2018|Overseas Business|10907000000|-4183000000|2018-03-31
 B|2018|Adjustments|0|154000000|2018-03-31

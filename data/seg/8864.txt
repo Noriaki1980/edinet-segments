@@ -1,4 +1,4 @@
-#|8864|空港施設株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8864|空港施設株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Rent on estates service|16950039000|2919882000|2018-03-31
 B|2018|Heat supply service|3208872000|1034925000|2018-03-31
 B|2018|Water supply and drainage or other business|2632788000|148955000|2018-03-31

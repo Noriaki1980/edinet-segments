@@ -1,4 +1,4 @@
-#|9202|ＡＮＡホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9202|ＡＮＡホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Air Transportation|1642994000000|156873000000|2018-03-31
 B|2018|Airline Related|51355000000|10635000000|2018-03-31
 B|2018|Travel Services|149009000000|3745000000|2018-03-31

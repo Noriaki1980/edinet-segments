@@ -1,1 +1,10 @@
-#|8594|中道リース株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8594|中道リース株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|38277265000|816534000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|39343141000|827560000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|39536824000|906635000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|40302110000|687543000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|39293481000|669318000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|43567596000|743717000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|43176624000|1043630000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|49540252000|1531707000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|51233507000|1670497000|2025-12-31

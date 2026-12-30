@@ -1,4 +1,4 @@
-#|8071|東海エレクトロニクス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8071|東海エレクトロニクス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Device solution Kanto and Koshinetsu company|3711947000|449206000|2018-03-31
 B|2018|Device solution Chubu and Kansai 1st company|9052083000|446829000|2018-03-31
 B|2018|Device solution Chubu and Kansai 2nd company|16835303000|776301000|2018-03-31

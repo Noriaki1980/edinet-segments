@@ -1,4 +1,4 @@
-#|9051|センコン物流株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9051|センコン物流株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Transportation|4837583000|27561000|2018-03-31
 B|2018|Warehousing|2489049000|560268000|2018-03-31
 B|2018|Passenger car selling|7235139000|206400000|2018-03-31

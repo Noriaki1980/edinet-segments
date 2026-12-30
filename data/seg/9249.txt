@@ -1,4 +1,4 @@
-#|9249|日本エコシステム株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 7 FYs
+#|9249|日本エコシステム株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 7 FYs
 B|2020|Public service business|3167505000|212508000|2020-09-30
 B|2020|Environment business|559079000|49540000|2020-09-30
 B|2020|Transport infrastructure business|1846099000|539165000|2020-09-30

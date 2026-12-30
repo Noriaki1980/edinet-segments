@@ -1,4 +1,4 @@
-#|9022|東海旅客鉄道株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9022|東海旅客鉄道株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Transportation|1412182000000|623077000000|2018-03-31
 B|2018|Merchandise and other|243228000000|8224000000|2018-03-31
 B|2018|Real estate|46117000000|18534000000|2018-03-31

@@ -1,1 +1,10 @@
-#|8046|丸藤シートパイル株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8046|丸藤シートパイル株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|32950000000|1174000000|2018-03-31
+B|2019|Total (single segment)|35311000000|1298000000|2019-03-31
+B|2020|Total (single segment)|34391000000|1433000000|2020-03-31
+B|2021|Total (single segment)|32695000000|943000000|2021-03-31
+B|2022|Total (single segment)|31876000000|559000000|2022-03-31
+B|2023|Total (single segment)|35104000000|1063000000|2023-03-31
+B|2024|Total (single segment)|34543000000|1410000000|2024-03-31
+B|2025|Total (single segment)|35585000000|1579000000|2025-03-31
+B|2026|Total (single segment)|40340000000|2110000000|2026-03-31

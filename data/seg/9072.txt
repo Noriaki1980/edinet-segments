@@ -1,4 +1,4 @@
-#|9072|ニッコンホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9072|ニッコンホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Transportation segment|88771000000|4782000000|2018-03-31
 B|2018|Warehouse segment|27721000000|5980000000|2018-03-31
 B|2018|Packaging segment|44089000000|3921000000|2018-03-31

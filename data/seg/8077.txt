@@ -1,1 +1,10 @@
-#|8077|トルク株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8077|トルク株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-10-31 · 9 FYs
+B|2017|Total (single segment)|20868165000|455033000|2017-10-31
+B|2018|Total (single segment)|22777110000|600970000|2018-10-31
+B|2019|Total (single segment)|22050805000|432845000|2019-10-31
+B|2020|Total (single segment)|18950541000|-57641000|2020-10-31
+B|2021|Total (single segment)|19252955000|158316000|2021-10-31
+B|2022|Total (single segment)|20477806000|419073000|2022-10-31
+B|2023|Total (single segment)|21757123000|772418000|2023-10-31
+B|2024|Total (single segment)|22409823000|905171000|2024-10-31
+B|2025|Total (single segment)|22538290000|1009912000|2025-10-31

@@ -1,1 +1,10 @@
-#|8218|株式会社コメリ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8218|株式会社コメリ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|330711000000|16964000000|2018-03-31
+B|2019|Total (single segment)|335107000000|18123000000|2019-03-31
+B|2020|Total (single segment)|337326000000|18469000000|2020-03-31
+B|2021|Total (single segment)|373253000000|30326000000|2021-03-31
+B|2022|Total (single segment)|362630000000|27825000000|2022-03-31
+B|2023|Total (single segment)|365704000000|26053000000|2023-03-31
+B|2024|Total (single segment)|356940000000|22081000000|2024-03-31
+B|2025|Total (single segment)|365074000000|22396000000|2025-03-31
+B|2026|Total (single segment)|370535000000|23055000000|2026-03-31

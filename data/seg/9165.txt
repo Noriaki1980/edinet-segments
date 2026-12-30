@@ -1,1 +1,6 @@
-#|9165|株式会社クオルテック||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9165|株式会社クオルテック|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 5 FYs
+B|2022|Total, non-consolidated (single segment)|3155813000|348204000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|3274204000|304399000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|3623929000|381323000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|4025193000|384786000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|4306885000|489507000|2026-06-30

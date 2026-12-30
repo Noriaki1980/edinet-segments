@@ -1,4 +1,4 @@
-#|9012|秩父鉄道株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9012|秩父鉄道株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|railway operation|3451011000|161000|2018-03-31
 B|2018|real estate business|358065000|188762000|2018-03-31
 B|2018|tourism|521821000|51001000|2018-03-31

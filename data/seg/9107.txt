@@ -1,4 +1,4 @@
-#|9107|川崎汽船株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9107|川崎汽船株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Containership|598473000000|3366000000|2018-03-31
 B|2018|Bulk Shipping|521156000000|3202000000|2018-03-31
 B|2018|Offshore Energy Exploration and Production Support and Heavy Lifter|7472000000|-965000000|2018-03-31

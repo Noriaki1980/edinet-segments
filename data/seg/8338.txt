@@ -1,4 +1,4 @@
-#|8338|株式会社筑波銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|8338|株式会社筑波銀行|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Banking|40614000000|5308000000|2017-03-31
 B|2017|Credit guarantee, Credit administration consignee|425000000|472000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|147000000|52000000|2017-03-31

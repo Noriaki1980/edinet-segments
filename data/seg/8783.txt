@@ -1,4 +1,4 @@
-#|8783|ａｂｃ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 9 FYs
+#|8783|ａｂｃ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-08-31 · 9 FYs
 B|2020|Financial service|2112392000|-247391000|2020-03-31
 B|2020|Cyber security business|279733000|-51429000|2020-03-31
 B|2021|Space produce business|360381000|-413138000|2021-03-31

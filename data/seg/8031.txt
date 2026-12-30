@@ -1,4 +1,4 @@
-#|8031|三井物産株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8031|三井物産株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Iron and Steel Products|238240000000|41874000000|2018-03-31
 B|2018|Mineral and Metal Resources|946369000000|206767000000|2018-03-31
 B|2018|Machinery and Infrastructure|447088000000|121943000000|2018-03-31

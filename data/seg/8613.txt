@@ -1,1 +1,10 @@
-#|8613|丸三証券株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8613|丸三証券株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|18985000000|3039000000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|15648000000|68000000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|16493000000|1015000000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|19188000000|3661000000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|18670000000|3219000000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|14931000000|379000000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|18608000000|3694000000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|18849000000|3545000000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|21725000000|5375000000|2026-03-31

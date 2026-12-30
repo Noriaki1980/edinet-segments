@@ -1,4 +1,4 @@
-#|8159|株式会社立花エレテック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8159|株式会社立花エレテック|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|FA system|104157000000|4710000000|2018-03-31
 B|2018|Semiconductor device|54773000000|1584000000|2018-03-31
 B|2018|Facilities|15156000000|197000000|2018-03-31

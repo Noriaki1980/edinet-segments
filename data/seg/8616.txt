@@ -1,1 +1,10 @@
-#|8616|東海東京フィナンシャル・ホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8616|東海東京フィナンシャル・ホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|85261000000|17446000000|2018-03-31
+B|2019|Total (single segment)|64772000000|-391000000|2019-03-31
+B|2020|Total (single segment)|61694000000|-823000000|2020-03-31
+B|2021|Total (single segment)|69362000000|9232000000|2021-03-31
+B|2022|Total (single segment)|80975000000|9881000000|2022-03-31
+B|2023|Total (single segment)|73383000000|3159000000|2023-03-31
+B|2024|Total (single segment)|89201000000|15304000000|2024-03-31
+B|2025|Total (single segment)|86328000000|11739000000|2025-03-31
+B|2026|Total (single segment)|97716000000|14815000000|2026-03-31

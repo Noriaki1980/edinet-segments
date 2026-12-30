@@ -1,1 +1,10 @@
-#|9262|株式会社シルバーライフ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9262|株式会社シルバーライフ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|6547120000|599536000|2018-07-31
+B|2019|Total, non-consolidated (single segment)|7800676000|885125000|2019-07-31
+B|2020|Total, non-consolidated (single segment)|8832415000|934511000|2020-07-31
+B|2021|Total, non-consolidated (single segment)|10050070000|839808000|2021-07-31
+B|2022|Total, non-consolidated (single segment)|11215914000|561562000|2022-07-31
+B|2023|Total, non-consolidated (single segment)|12266758000|670152000|2023-07-31
+B|2024|Total, non-consolidated (single segment)|13555288000|768408000|2024-07-31
+B|2025|Total, non-consolidated (single segment)|14918337000|850439000|2025-07-31
+B|2026|Total, non-consolidated (single segment)|16212562000|1034923000|2026-07-31

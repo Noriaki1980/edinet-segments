@@ -1,1 +1,10 @@
-#|8145|中部水産株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8145|中部水産株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|41387688000|122028000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|40956564000|148561000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|40221087000|178021000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|40840299000|288365000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|35533363000|255517000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|35930353000|128040000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|36146225000|345000000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|36760920000|330176000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|37400793000|446237000|2026-03-31

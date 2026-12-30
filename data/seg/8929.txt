@@ -1,1 +1,10 @@
-#|8929|株式会社青山財産ネットワークス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8929|株式会社青山財産ネットワークス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|14562504000|1094394000|2017-12-31
+B|2018|Total (single segment)|17227477000|1464993000|2018-12-31
+B|2019|Total (single segment)|19061077000|1603232000|2019-12-31
+B|2020|Total (single segment)|19118353000|1303384000|2020-12-31
+B|2021|Total (single segment)|24213197000|1856162000|2021-12-31
+B|2022|Total (single segment)|35952000000|2629000000|2022-12-31
+B|2023|Total (single segment)|36098000000|3265000000|2023-12-31
+B|2024|Total (single segment)|45618000000|3506000000|2024-12-31
+B|2025|Total (single segment)|41785000000|3858000000|2025-12-31

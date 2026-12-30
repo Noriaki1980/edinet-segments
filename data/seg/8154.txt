@@ -1,4 +1,4 @@
-#|8154|加賀電子株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8154|加賀電子株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Electric Components|172248000000|5312000000|2018-03-31
 B|2018|Information Equipment|47582000000|2202000000|2018-03-31
 B|2018|Soft ware|2568000000|172000000|2018-03-31

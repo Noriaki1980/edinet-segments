@@ -1,4 +1,4 @@
-#|8304|株式会社あおぞら銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8304|株式会社あおぞら銀行|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Retail Banking Group|12759000000|2242000000|2018-03-31
 B|2018|Institutional Banking Group|28335000000|13330000000|2018-03-31
 B|2018|Specialized Banking Group|29935000000|14290000000|2018-03-31

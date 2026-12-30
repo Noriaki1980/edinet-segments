@@ -1,4 +1,4 @@
-#|8273|株式会社イズミ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|8273|株式会社イズミ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Retail business|722257000000|26607000000|2020-02-28
 B|2020|Retail-related business|18720000000|4351000000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3371000000|1064000000|2020-02-28

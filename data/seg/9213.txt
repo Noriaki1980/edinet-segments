@@ -1,1 +1,7 @@
-#|9213|株式会社セイファート||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9213|株式会社セイファート|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 6 FYs
+B|2020|Total (single segment)|2204720000|85997000|2020-12-31
+B|2021|Total (single segment)|2284070000|264859000|2021-12-31
+B|2022|Total (single segment)|2241984000|234827000|2022-12-31
+B|2023|Total (single segment)|2166905000|174537000|2023-12-31
+B|2024|Total (single segment)|2130602000|21661000|2024-12-31
+B|2025|Total (single segment)|1928222000|-113177000|2025-12-31

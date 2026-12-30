@@ -1,1 +1,10 @@
-#|8217|株式会社オークワ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8217|株式会社オークワ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-20 · 9 FYs
+B|2018|Total (single segment)|259523000000|2144000000|2018-02-20
+B|2019|Total (single segment)|255027000000|2840000000|2019-02-20
+B|2020|Total (single segment)|255225000000|3448000000|2020-02-20
+B|2021|Total (single segment)|268679000000|7845000000|2021-02-20
+B|2022|Total (single segment)|255996000000|5233000000|2022-02-20
+B|2023|Total (single segment)|234726000000|2927000000|2023-02-20
+B|2024|Total (single segment)|235038000000|2888000000|2024-02-20
+B|2025|Total (single segment)|237528000000|1328000000|2025-02-20
+B|2026|Total (single segment)|239549000000|1878000000|2026-02-20

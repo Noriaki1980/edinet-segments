@@ -1,1 +1,10 @@
-#|8931|和田興産株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8931|和田興産株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|40093101000|3290240000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|40093101000|3290240000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|39806779000|2737732000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|41785812000|3883712000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|42712180000|4387518000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|38825853000|4528650000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|38825853000|4528650000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|40130553000|5285803000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|42144739000|4988298000|2026-02-28

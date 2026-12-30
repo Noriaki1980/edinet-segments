@@ -1,4 +1,4 @@
-#|9170|成友興業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 5 FYs
+#|9170|成友興業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 5 FYs
 B|2022|Environment business|5955623000|488087000|2022-09-30
 B|2022|Construction business|4466512000|476432000|2022-09-30
 B|2022|Environment engineering|318309000|10233000|2022-09-30

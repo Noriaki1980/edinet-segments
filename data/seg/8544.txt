@@ -1,1 +1,10 @@
-#|8544|株式会社　京葉銀行||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8544|株式会社　京葉銀行|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|58032000000||2018-03-31
+B|2019|Total (single segment)|63924000000||2019-03-31
+B|2020|Total (single segment)|124169000000||2020-03-31
+B|2021|Total (single segment)|147021000000||2021-03-31
+B|2022|Total (single segment)|145991000000||2022-03-31
+B|2023|Total (single segment)|155760000000||2023-03-31
+B|2024|Total (single segment)|208480000000||2024-03-31
+B|2025|Total (single segment)|309011000000||2025-03-31
+B|2026|Total (single segment)|448599000000||2026-03-31

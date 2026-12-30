@@ -1,4 +1,4 @@
-#|8115|ムーンバット株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8115|ムーンバット株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|clothing and accessories|1563689000|118287000|2018-03-31
 B|2018|personal belongings|10789744000|736648000|2018-03-31
 B|2019|clothing and accessories|1263245000|-20434000|2019-03-31

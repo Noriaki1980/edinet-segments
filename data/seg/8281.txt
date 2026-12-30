@@ -1,1 +1,10 @@
-#|8281|ゼビオホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8281|ゼビオホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|234595000000|10921000000|2018-03-31
+B|2019|Total (single segment)|231629000000|5766000000|2019-03-31
+B|2020|Total (single segment)|225312000000|5247000000|2020-03-31
+B|2021|Total (single segment)|202438000000|2767000000|2021-03-31
+B|2022|Total (single segment)|223282000000|4999000000|2022-03-31
+B|2023|Total (single segment)|239293000000|8327000000|2023-03-31
+B|2024|Total (single segment)|242433000000|4204000000|2024-03-31
+B|2025|Total (single segment)|250603000000|7006000000|2025-03-31
+B|2026|Total (single segment)|252331000000|2370000000|2026-03-31

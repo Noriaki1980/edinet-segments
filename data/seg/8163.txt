@@ -1,1 +1,10 @@
-#|8163|ＳＲＳホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8163|ＳＲＳホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|44155516000|741335000|2018-03-31
+B|2019|Total (single segment)|44512381000|1019200000|2019-03-31
+B|2020|Total (single segment)|44643353000|186514000|2020-03-31
+B|2021|Total (single segment)|43707743000|-3802986000|2021-03-31
+B|2022|Total (single segment)|42885172000|-4635567000|2022-03-31
+B|2023|Total (single segment)|54505020000|-606746000|2023-03-31
+B|2024|Total (single segment)|60228472000|2157300000|2024-03-31
+B|2025|Total (single segment)|67478441000|2678804000|2025-03-31
+B|2026|Total (single segment)|76421955000|3051279000|2026-03-31

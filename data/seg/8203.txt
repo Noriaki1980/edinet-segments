@@ -1,1 +1,10 @@
-#|8203|株式会社ミスターマックス・ホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8203|株式会社　ミスターマックス・ホールディングス　（商号　株式会社ＭｒＭａｘＨＤ）|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|117508000000|2450000000|2020-02-28
+B|2020|Total (single segment)|117508000000|2450000000|2020-02-29
+B|2021|Total (single segment)|126913000000|6011000000|2021-02-28
+B|2022|Total (single segment)|119975000000|4487000000|2022-02-28
+B|2023|Total (single segment)|122107000000|4632000000|2023-02-28
+B|2024|Total (single segment)|124514000000|3021000000|2024-02-28
+B|2024|Total (single segment)|124514000000|3021000000|2024-02-29
+B|2025|Total (single segment)|131331000000|3823000000|2025-02-28
+B|2026|Total (single segment)|142134000000|4445000000|2026-02-28

@@ -1,4 +1,4 @@
-#|9115|明海グループ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9115|明海グループ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|International shipping|28770348000|3874258000|2018-03-31
 B|2018|Hotel and Hotel related business|12466322000|1389661000|2018-03-31
 B|2018|Leasing|531524000|327282000|2018-03-31

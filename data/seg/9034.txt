@@ -1,4 +1,4 @@
-#|9034|南総通運株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9034|南総通運株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Truck transportation|4726439000|369902000|2018-03-31
 B|2018|Warehouse|2905899000|812953000|2018-03-31
 B|2018|Incidental|3773056000|182268000|2018-03-31

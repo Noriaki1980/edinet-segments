@@ -1,4 +1,4 @@
-#|9221|フルハシＥＰＯ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 6 FYs
+#|9221|フルハシＥＰＯ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
 B|2021|Biomaterial business|5453565000|671753000|2021-03-31
 B|2021|Resource circulation business|1442519000|108258000|2021-03-31
 B|2021|Environmental logistics business|631826000|-35216000|2021-03-31

@@ -1,4 +1,4 @@
-#|8344|株式会社山形銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8344|株式会社山形銀行|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Banking|35957000000|6367000000|2018-03-31
 B|2018|Leasing|5108000000|-2000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1423000000|640000000|2018-03-31

@@ -1,4 +1,4 @@
-#|8946|株式会社ASIAN STAR|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|8946|株式会社ASIAN STAR|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Sales of Real estate|540668000|8542000|2017-12-31
 B|2017|Real estate management|458613000|191537000|2017-12-31
 B|2017|Real estate leasing and renting|525488000|108206000|2017-12-31

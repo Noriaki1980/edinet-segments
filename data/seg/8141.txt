@@ -1,4 +1,4 @@
-#|8141|新光商事株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8141|新光商事株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Electronic equipment component|101655000000|4797000000|2018-03-31
 B|2018|Assembly product|19938000000|355000000|2018-03-31
 B|2018|Other equipment|6333000000|255000000|2018-03-31

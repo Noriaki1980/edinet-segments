@@ -1,4 +1,4 @@
-#|8705|日産証券グループ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+#|8705|日産証券グループ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-03-31 · 4 FYs
 B|2017|Commodity exchange related|2523530000|-464827000|2017-03-31
 B|2017|Securities related|316654000|11110000|2017-03-31
 B|2018|Commodity exchange related|1984622000|-467063000|2018-03-31

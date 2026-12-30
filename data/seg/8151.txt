@@ -1,4 +1,4 @@
-#|8151|株式会社東陽テクニカ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|8151|株式会社東陽テクニカ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Information and communications technologies|4457407000|335999000|2018-09-30
 B|2018|Mechatronics/noise and vibration|5605379000|1040405000|2018-09-30
 B|2018|Materials/energy|3917156000|609743000|2018-09-30

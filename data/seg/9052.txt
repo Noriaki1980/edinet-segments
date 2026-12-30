@@ -1,4 +1,4 @@
-#|9052|山陽電気鉄道株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|9052|山陽電気鉄道株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Transportation|19311000000|1422000000|2018-03-31
 B|2018|Retailing|20735000000|40000000|2018-03-31
 B|2018|Real estate business|3832000000|1822000000|2018-03-31

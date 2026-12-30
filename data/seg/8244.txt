@@ -1,4 +1,4 @@
-#|8244|株式会社近鉄百貨店|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|8244|株式会社近鉄百貨店|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Department store business|258107000000|3221000000|2020-02-28
 B|2020|Wholesale and retail business|15481000000|248000000|2020-02-28
 B|2020|interior decoration business|6389000000|763000000|2020-02-28

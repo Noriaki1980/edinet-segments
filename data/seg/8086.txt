@@ -1,4 +1,4 @@
-#|8086|ニプロ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8086|ニプロ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Medical treatment related|300117000000|36522000000|2018-03-31
 B|2018|Medicine related|66846000000|13104000000|2018-03-31
 B|2018|PharmaPackaging|28404000000|-1308000000|2018-03-31

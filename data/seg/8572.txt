@@ -1,4 +1,4 @@
-#|8572|アコム株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8572|アコム株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Loan and credit card business|139826000000|46864000000|2018-03-31
 B|2018|Guarantee business|65171000000|17808000000|2018-03-31
 B|2018|Overseas finance business|51895000000|15478000000|2018-03-31

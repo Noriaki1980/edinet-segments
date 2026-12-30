@@ -1,1 +1,10 @@
-#|8043|スターゼン株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8043|スターゼン株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|340119000000|5844000000|2018-03-31
+B|2019|Total (single segment)|351212000000|4788000000|2019-03-31
+B|2020|Total (single segment)|351356000000|4229000000|2020-03-31
+B|2021|Total (single segment)|349242000000|6686000000|2021-03-31
+B|2022|Total (single segment)|381432000000|6905000000|2022-03-31
+B|2023|Total (single segment)|425173000000|8162000000|2023-03-31
+B|2024|Total (single segment)|410534000000|8978000000|2024-03-31
+B|2025|Total (single segment)|436112000000|9046000000|2025-03-31
+B|2026|Total (single segment)|448213000000|8762000000|2026-03-31

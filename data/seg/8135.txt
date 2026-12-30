@@ -1,1 +1,10 @@
-#|8135|ゼット株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8135|ゼット株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|38833814000|507048000|2018-03-31
+B|2019|Total (single segment)|42362634000|561633000|2019-03-31
+B|2020|Total (single segment)|41854375000|334974000|2020-03-31
+B|2021|Total (single segment)|37611132000|-129708000|2021-03-31
+B|2022|Total (single segment)|44762000000|491000000|2022-03-31
+B|2023|Total (single segment)|49887000000|997000000|2023-03-31
+B|2024|Total (single segment)|51957000000|876000000|2024-03-31
+B|2025|Total (single segment)|55309000000|1072000000|2025-03-31
+B|2026|Total (single segment)|58655000000|1251000000|2026-03-31

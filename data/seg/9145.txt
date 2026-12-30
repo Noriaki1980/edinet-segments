@@ -1,1 +1,8 @@
-#|9145|株式会社ビーイングホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|9145|株式会社ビーイングホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Total (single segment)|16219000000|540000000|2019-12-31
+B|2020|Total (single segment)|18390000000|755000000|2020-12-31
+B|2021|Total (single segment)|20029000000|1117000000|2021-12-31
+B|2022|Total (single segment)|23022000000|1301000000|2022-12-31
+B|2023|Total (single segment)|26322000000|1796000000|2023-12-31
+B|2024|Total (single segment)|30190000000|2243000000|2024-12-31
+B|2025|Total (single segment)|33515000000|2304000000|2025-12-31

@@ -1,4 +1,4 @@
-#|8359|株式会社八十二長野銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8359|株式会社八十二長野銀行|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Banking|142607000000|37216000000|2018-03-31
 B|2018|Leasing|33690000000|2606000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4953000000|1694000000|2018-03-31

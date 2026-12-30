@@ -1,4 +1,4 @@
-#|8367|株式会社南都銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8367|株式会社南都銀行|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Banking and security|71848000000|17175000000|2018-03-31
 B|2018|Leasing|5766000000|475000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2217000000|982000000|2018-03-31

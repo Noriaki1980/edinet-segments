@@ -1,4 +1,4 @@
-#|8117|中央自動車工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 7 FYs
+#|8117|中央自動車工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 7 FYs
 B|2020|Automotive Parts And Equipment Selling Segment|23890429000|5042337000|2020-03-31
 B|2020|Automotive Disposal Business Segment|2052574000|-19942000|2020-03-31
 B|2021|Automotive Parts And Equipment Selling Segment|22537953000|5584393000|2021-03-31

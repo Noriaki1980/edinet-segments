@@ -1,1 +1,10 @@
-#|8772|株式会社アサックス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|8772|株式会社アサックス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|6066960000|4265487000|2018-03-31
+B|2019|Total (single segment)|6002256000|4266935000|2019-03-31
+B|2020|Total (single segment)|5822202000|4048651000|2020-03-31
+B|2021|Total (single segment)|5910937000|4114465000|2021-03-31
+B|2022|Total (single segment)|5651716000|3865637000|2022-03-31
+B|2023|Total (single segment)|6180844000|4294067000|2023-03-31
+B|2024|Total (single segment)|6754821000|4746919000|2024-03-31
+B|2025|Total (single segment)|7519934000|5214754000|2025-03-31
+B|2026|Total (single segment)|8779361000|5819760000|2026-03-31

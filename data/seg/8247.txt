@@ -1,4 +1,4 @@
-#|8247|株式会社大和|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+#|8247|株式会社大和|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Department store business|41496643000|317526000|2020-02-28
 B|2020|Hotel trade|1263795000|-13260000|2020-02-28
 B|2020|Publishing industry|642224000|17310000|2020-02-28

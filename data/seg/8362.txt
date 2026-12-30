@@ -1,4 +1,4 @@
-#|8362|株式会社福井銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+#|8362|株式会社福井銀行|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2021-03-31 · 5 FYs
 B|2017|Banking|37079000000|6790000000|2017-03-31
 B|2017|Leasing|7297000000|417000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|306000000|389000000|2017-03-31

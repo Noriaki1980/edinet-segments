@@ -1,4 +1,4 @@
-#|8995|株式会社誠建設工業|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|8995|株式会社誠建設工業|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Built-for-sale house, Detached house for installment sales|2162234000|319215000|2018-03-31
 B|2018|Contract housing, Detached house for installment sales|1267164000|226668000|2018-03-31
 B|2018|Detached house for installment sales|3429399000|545883000|2018-03-31
