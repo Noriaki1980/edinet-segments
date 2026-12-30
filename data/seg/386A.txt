@@ -1,1 +1,4 @@
-#|386A|株式会社みのや||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|386A|株式会社みのや|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 3 FYs
+B|2024|Total, non-consolidated (single segment)|22540002000|967660000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|24016722000|678605000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|25666099000|673396000|2026-06-30

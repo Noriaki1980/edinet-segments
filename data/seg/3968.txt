@@ -1,1 +1,10 @@
-#|3968|セグエグループ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3968|セグエグループ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|7792741000|382292000|2017-12-31
+B|2018|Total (single segment)|8767376000|484465000|2018-12-31
+B|2019|Total (single segment)|9646836000|548221000|2019-12-31
+B|2020|Total (single segment)|10992813000|843618000|2020-12-31
+B|2021|Total (single segment)|12038775000|638711000|2021-12-31
+B|2022|Total (single segment)|13622780000|906271000|2022-12-31
+B|2023|Total (single segment)|17443211000|1086072000|2023-12-31
+B|2024|Total (single segment)|18717665000|720213000|2024-12-31
+B|2025|Total (single segment)|25074483000|1854284000|2025-12-31

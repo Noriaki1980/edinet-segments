@@ -1,1 +1,6 @@
-#|3958|笹徳印刷株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3958|笹徳印刷株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 5 FYs
+B|2022|Total (single segment)|12373824000|339439000|2022-06-30
+B|2023|Total (single segment)|13040868000|363535000|2023-06-30
+B|2024|Total (single segment)|12953184000|378640000|2024-06-30
+B|2025|Total (single segment)|12555556000|185608000|2025-06-30
+B|2026|Total (single segment)|12223565000|63267000|2026-06-30

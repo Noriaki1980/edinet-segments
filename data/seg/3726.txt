@@ -1,4 +1,4 @@
-#|3726|株式会社フォーシーズＨＤ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|3726|株式会社フォーシーズＨＤ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Communication and sales|1477398000|-35818000|2018-09-30
 B|2018|Cosmetics wholesale|770926000|184969000|2018-09-30
 B|2019|Communication and sales|1284083000|-258283000|2019-09-30

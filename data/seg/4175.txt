@@ -1,1 +1,8 @@
-#|4175|株式会社ｃｏｌｙ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4175|株式会社coly|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-01-31 · 7 FYs
+B|2020|Total, non-consolidated (single segment)|3359421000|274800000|2020-01-31
+B|2021|Total, non-consolidated (single segment)|6331634000|2071796000|2021-01-31
+B|2022|Total, non-consolidated (single segment)|6519896000|1498599000|2022-01-31
+B|2023|Total, non-consolidated (single segment)|5537488000|-207318000|2023-01-31
+B|2024|Total, non-consolidated (single segment)|5064540000|-813715000|2024-01-31
+B|2025|Total, non-consolidated (single segment)|6500875000|-516473000|2025-01-31
+B|2026|Total, non-consolidated (single segment)|7020100000|-144075000|2026-01-31

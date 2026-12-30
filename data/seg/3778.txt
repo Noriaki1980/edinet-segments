@@ -1,1 +1,10 @@
-#|3778|さくらインターネット株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3778|さくらインターネット株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|17033374000|745974000|2018-03-31
+B|2019|Total (single segment)|19501463000|567208000|2019-03-31
+B|2020|Total (single segment)|21908899000|939206000|2020-03-31
+B|2021|Total (single segment)|22168022000|1372469000|2021-03-31
+B|2022|Total (single segment)|20019177000|763141000|2022-03-31
+B|2023|Total (single segment)|20622900000|1093053000|2023-03-31
+B|2024|Total (single segment)|21826794000|884507000|2024-03-31
+B|2025|Total (single segment)|31412382000|4145586000|2025-03-31
+B|2026|Total (single segment)|35301649000|-403654000|2026-03-31

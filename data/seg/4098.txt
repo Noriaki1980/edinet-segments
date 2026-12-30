@@ -1,4 +1,4 @@
-#|4098|チタン工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 7 FYs
+#|4098|チタン工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 7 FYs
 B|2020|Titanium dioxide|6712000000|642000000|2020-03-31
 B|2020|Iron dioxide|2003000000|-147000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45000000|13000000|2020-03-31

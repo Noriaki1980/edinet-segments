@@ -1,1 +1,3 @@
-#|421A|株式会社ムービン・ストラテジック・キャリア||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|421A|株式会社ムービン・ストラテジック・キャリア|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 2 FYs
+B|2024|Total (single segment)|2387925000|861587000|2024-12-31
+B|2025|Total (single segment)|3799672000|1763190000|2025-12-31

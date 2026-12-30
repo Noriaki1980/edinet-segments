@@ -1,1 +1,8 @@
-#|4069|株式会社ＢｌｕｅＭｅｍｅ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4069|株式会社ＢｌｕｅＭｅｍｅ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Total (single segment)|1800132000|31926000|2020-03-31
+B|2021|Total (single segment)|2101710000|175229000|2021-03-31
+B|2022|Total (single segment)|1929747000|363925000|2022-03-31
+B|2023|Total (single segment)|2244083000|309869000|2023-03-31
+B|2024|Total (single segment)|2506780000|253037000|2024-03-31
+B|2025|Total (single segment)|2349515000|31254000|2025-03-31
+B|2026|Total (single segment)|3298875000|47423000|2026-03-31

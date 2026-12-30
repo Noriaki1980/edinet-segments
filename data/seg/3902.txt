@@ -1,1 +1,10 @@
-#|3902|メディカル・データ・ビジョン株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3902|メディカル・データ・ビジョン株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|3225842000|569085000|2017-12-31
+B|2018|Total (single segment)|3577612000|351619000|2018-12-31
+B|2019|Total (single segment)|4026576000|809608000|2019-12-31
+B|2020|Total (single segment)|4579731000|1146395000|2020-12-31
+B|2021|Total (single segment)|5672300000|1594218000|2021-12-31
+B|2022|Total (single segment)|6104599000|1758053000|2022-12-31
+B|2023|Total (single segment)|6419026000|1770921000|2023-12-31
+B|2024|Total (single segment)|5906958000|3765000|2024-12-31
+B|2025|Total (single segment)|6539159000|349464000|2025-12-31

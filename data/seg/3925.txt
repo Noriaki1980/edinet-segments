@@ -1,1 +1,10 @@
-#|3925|株式会社ダブルスタンダード||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3925|株式会社ダブルスタンダード|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|1997206000|551452000|2018-03-31
+B|2019|Total (single segment)|2812981000|866218000|2019-03-31
+B|2020|Total (single segment)|3667107000|1101535000|2020-03-31
+B|2021|Total (single segment)|4411540000|1108849000|2021-03-31
+B|2022|Total (single segment)|7077843000|1757894000|2022-03-31
+B|2023|Total (single segment)|6911071000|2121071000|2023-03-31
+B|2024|Total (single segment)|7147568000|2309385000|2024-03-31
+B|2025|Total (single segment)|8000645000|2606351000|2025-03-31
+B|2026|Total (single segment)|7010865000|1721657000|2026-03-31

@@ -1,1 +1,10 @@
-#|3896|阿波製紙株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3896|阿波製紙株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|16083456000|416025000|2018-03-31
+B|2019|Total (single segment)|16158141000|275682000|2019-03-31
+B|2020|Total (single segment)|15353164000|246859000|2020-03-31
+B|2021|Total (single segment)|12551062000|-153832000|2021-03-31
+B|2022|Total (single segment)|15023034000|269393000|2022-03-31
+B|2023|Total (single segment)|17309115000|376154000|2023-03-31
+B|2024|Total (single segment)|16115606000|354771000|2024-03-31
+B|2025|Total (single segment)|17124457000|432414000|2025-03-31
+B|2026|Total (single segment)|18494493000|58716000|2026-03-31

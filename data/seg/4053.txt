@@ -1,1 +1,8 @@
-#|4053|株式会社Ｓｕｎ　Ａｓｔｅｒｉｓｋ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4053|株式会社Sun Asterisk|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Total (single segment)|4529508000|474572000|2019-12-31
+B|2020|Total (single segment)|5367633000|886425000|2020-12-31
+B|2021|Total (single segment)|8030849000|1411268000|2021-12-31
+B|2022|Total (single segment)|10745068000|902057000|2022-12-31
+B|2023|Total (single segment)|12516000000|1775000000|2023-12-31
+B|2024|Total (single segment)|13568000000|1444000000|2024-12-31
+B|2025|Total (single segment)|14835000000|1052000000|2025-12-31

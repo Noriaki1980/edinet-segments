@@ -1,1 +1,7 @@
-#|4125|三和油化工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4125|三和油化工業株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Total (single segment)|12460844000|1060399000|2021-03-31
+B|2022|Total (single segment)|15537807000|1629203000|2022-03-31
+B|2023|Total (single segment)|17367350000|1885545000|2023-03-31
+B|2024|Total (single segment)|15633044000|1279813000|2024-03-31
+B|2025|Total (single segment)|16040490000|836260000|2025-03-31
+B|2026|Total (single segment)|20263153000|1543532000|2026-03-31

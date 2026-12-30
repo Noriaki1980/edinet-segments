@@ -1,4 +1,4 @@
-#|3865|北越コーポレーション株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3865|北越コーポレーション株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Paper pulp|242082000000|8808000000|2018-03-31
 B|2018|Packaging and paper processing|19428000000|1128000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7589000000|815000000|2018-03-31

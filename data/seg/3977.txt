@@ -1,1 +1,10 @@
-#|3977|フュージョン株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3977|フュージョン株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|1324830000|34002000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|1324830000|34002000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|1242218000|927000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|1402554000|27188000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|1455568000|54959000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|1467931000|50237000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|1467931000|50237000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|1504315000|16796000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|1490439000|17270000|2026-02-28

@@ -1,4 +1,4 @@
-#|3951|朝日印刷株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3951|朝日印刷株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Printed Packaging Materials Business|34493263000|8381180000|2018-03-31
 B|2018|Packaging Machinery Sales Business|3770425000|460030000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|266380000|57649000|2018-03-31

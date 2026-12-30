@@ -1,1 +1,10 @@
-#|3940|株式会社ノムラシステムコーポレーション||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3940|株式会社ノムラシステムコーポレーション|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total, non-consolidated (single segment)|2533914000|407263000|2017-12-31
+B|2018|Total, non-consolidated (single segment)|2540800000|390769000|2018-12-31
+B|2019|Total, non-consolidated (single segment)|2411749000|334403000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|2539510000|373223000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|2790775000|475537000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|2695794000|351880000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|2945981000|464347000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|3275015000|514507000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|3320879000|586394000|2025-12-31

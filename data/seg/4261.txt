@@ -1,1 +1,7 @@
-#|4261|アジアクエスト株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4261|アジアクエスト株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 6 FYs
+B|2020|Total (single segment)|1800960000|97802000|2020-12-31
+B|2021|Total (single segment)|2236268000|293873000|2021-12-31
+B|2022|Total (single segment)|2612888000|367071000|2022-12-31
+B|2023|Total (single segment)|3139811000|310480000|2023-12-31
+B|2024|Total (single segment)|4061428000|458782000|2024-12-31
+B|2025|Total (single segment)|4920288000|439411000|2025-12-31

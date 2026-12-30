@@ -1,1 +1,4 @@
-#|373A|株式会社リップス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|373A|株式会社リップス|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-08-31 · 3 FYs
+B|2024|Total, non-consolidated (single segment)|3760918000|720970000|2024-08-31
+B|2025|Total, non-consolidated (single segment)|4409577000|949306000|2025-08-31
+B|2026|Total, non-consolidated (single segment)|4666835000|676874000|2026-08-31

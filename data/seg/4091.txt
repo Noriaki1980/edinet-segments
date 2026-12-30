@@ -1,4 +1,4 @@
-#|4091|日本酸素ホールディングス株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4091|日本酸素ホールディングス株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Gas Business in Japan|345048000000|31380000000|2018-03-31
 B|2018|Gas Business in the United States|172646000000|13559000000|2018-03-31
 B|2018|Gas Business in Asia and Oceania|103166000000|9236000000|2018-03-31

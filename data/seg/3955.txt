@@ -1,4 +1,4 @@
-#|3955|株式会社イムラ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 9 FYs
+#|3955|株式会社イムラ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-01-31 · 9 FYs
 B|2018|Envelopes|17764000000|330000000|2018-01-31
 B|2018|Mailing services|3081000000|62000000|2018-01-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1779000000|104000000|2018-01-31

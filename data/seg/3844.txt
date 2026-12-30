@@ -1,4 +1,4 @@
-#|3844|コムチュア株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+#|3844|コムチュア株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2020-03-31 · 4 FYs
 B|2017|Solution service related|9384151000|1007645000|2017-03-31
 B|2017|Products sales related|54789000|56474000|2017-03-31
 B|2017|Network service related|4458338000|458543000|2017-03-31

@@ -1,1 +1,8 @@
-#|4196|株式会社ネオマーケティング||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4196|株式会社ネオマーケティング|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 7 FYs
+B|2020|Total (single segment)|1427555000|173600000|2020-09-30
+B|2021|Total (single segment)|1829276000|303454000|2021-09-30
+B|2022|Total (single segment)|2251134000|280386000|2022-09-30
+B|2023|Total (single segment)|2275453000|311608000|2023-09-30
+B|2024|Total (single segment)|2098078000|15501000|2024-09-30
+B|2025|Total (single segment)|2306479000|10849000|2025-09-30
+B|2026|Total (single segment)|2712298000|41414000|2026-09-30

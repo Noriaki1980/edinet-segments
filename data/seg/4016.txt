@@ -1,1 +1,8 @@
-#|4016|ＭＩＴホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4016|ＭＩＴホールディングス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 7 FYs
+B|2019|Total (single segment)|3845187000|120268000|2019-11-30
+B|2020|Total (single segment)|3851067000|135948000|2020-11-30
+B|2021|Total (single segment)|3865268000|59633000|2021-11-30
+B|2022|Total (single segment)|4357363000|120124000|2022-11-30
+B|2023|Total (single segment)|4786307000|84181000|2023-11-30
+B|2024|Total (single segment)|5240301000|197339000|2024-11-30
+B|2025|Total (single segment)|5117826000|169243000|2025-11-30

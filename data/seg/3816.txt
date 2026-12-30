@@ -1,4 +1,4 @@
-#|3816|株式会社大和コンピューター|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-07-31 · 9 FYs
+#|3816|株式会社大和コンピューター|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-07-31 · 9 FYs
 B|2018|Software development allied enterprise|1772991000|163137000|2018-07-31
 B|2018|Service integration business|540869000|149436000|2018-07-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|100000000|-2102000|2018-07-31

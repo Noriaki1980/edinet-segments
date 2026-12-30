@@ -1,1 +1,7 @@
-#|4074|株式会社ラキール||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4074|株式会社ラキール|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 6 FYs
+B|2020|Total (single segment)|5331307000|254084000|2020-12-31
+B|2021|Total (single segment)|5830059000|549267000|2021-12-31
+B|2022|Total (single segment)|6880844000|772194000|2022-12-31
+B|2023|Total (single segment)|7653414000|774580000|2023-12-31
+B|2024|Total (single segment)|7968676000|560124000|2024-12-31
+B|2025|Total (single segment)|7728364000|445486000|2025-12-31

@@ -1,1 +1,8 @@
-#|4019|株式会社スタメン||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4019|株式会社スタメン|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Total (single segment)|396451000|-36426000|2019-12-31
+B|2020|Total (single segment)|620719000|21402000|2020-12-31
+B|2021|Total (single segment)|913801000|33626000|2021-12-31
+B|2022|Total (single segment)|1300965000|131619000|2022-12-31
+B|2023|Total (single segment)|1879144000|164763000|2023-12-31
+B|2024|Total (single segment)|2692572000|224666000|2024-12-31
+B|2025|Total (single segment)|3817816000|291225000|2025-12-31

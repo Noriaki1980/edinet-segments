@@ -1,1 +1,10 @@
-#|3839|株式会社ＯＤＫソリューションズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3839|株式会社ＯＤＫソリューションズ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|4898519000|365877000|2018-03-31
+B|2019|Total (single segment)|5337969000|571317000|2019-03-31
+B|2020|Total (single segment)|5151966000|523805000|2020-03-31
+B|2021|Total (single segment)|5412052000|669231000|2021-03-31
+B|2022|Total (single segment)|5500750000|436549000|2022-03-31
+B|2023|Total (single segment)|5566335000|420593000|2023-03-31
+B|2024|Total (single segment)|5867050000|572511000|2024-03-31
+B|2025|Total (single segment)|6472393000|516119000|2025-03-31
+B|2026|Total (single segment)|6657915000|606811000|2026-03-31

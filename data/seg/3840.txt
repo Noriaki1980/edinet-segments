@@ -1,4 +1,4 @@
-#|3840|パス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3840|パス株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2017|Consulting Business|26461000|8937000|2017-03-31
 B|2017|payment agency|10778000|3553000|2017-03-31
 B|2017|travels|309405000|-5574000|2017-03-31

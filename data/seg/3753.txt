@@ -1,4 +1,4 @@
-#|3753|株式会社フライトソリューションズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+#|3753|株式会社フライトソリューションズ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-03-31 · 8 FYs
 B|2017|consulting and solution division|724812000|27725000|2017-03-31
 B|2017|service division|2339180000|789085000|2017-03-31
 B|2017|ECsolution segment|89873000|8209000|2017-03-31

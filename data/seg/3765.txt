@@ -1,1 +1,10 @@
-#|3765|ガンホー・オンライン・エンターテイメント株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3765|ガンホー・オンライン・エンターテイメント株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|92306000000|34384000000|2017-12-31
+B|2018|Total (single segment)|92101000000|26577000000|2018-12-31
+B|2019|Total (single segment)|101392000000|28349000000|2019-12-31
+B|2020|Total (single segment)|98844000000|30157000000|2020-12-31
+B|2021|Total (single segment)|104626000000|32802000000|2021-12-31
+B|2022|Total (single segment)|105505000000|27649000000|2022-12-31
+B|2023|Total (single segment)|125315000000|27880000000|2023-12-31
+B|2024|Total (single segment)|103600000000|17491000000|2024-12-31
+B|2025|Total (single segment)|93242000000|5056000000|2025-12-31

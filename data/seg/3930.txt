@@ -1,1 +1,10 @@
-#|3930|株式会社はてな||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3930|株式会社はてな|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|2092409000|319651000|2018-07-31
+B|2019|Total, non-consolidated (single segment)|2520452000|452442000|2019-07-31
+B|2020|Total, non-consolidated (single segment)|2542737000|276811000|2020-07-31
+B|2021|Total, non-consolidated (single segment)|2621220000|248711000|2021-07-31
+B|2022|Total, non-consolidated (single segment)|3063179000|324906000|2022-07-31
+B|2023|Total, non-consolidated (single segment)|3150290000|173402000|2023-07-31
+B|2024|Total, non-consolidated (single segment)|3309422000|68169000|2024-07-31
+B|2025|Total, non-consolidated (single segment)|3794875000|339492000|2025-07-31
+B|2026|Total, non-consolidated (single segment)|3647171000|173606000|2026-07-31

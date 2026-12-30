@@ -1,1 +1,8 @@
-#|4058|トヨクモ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4058|トヨクモ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Total (single segment)|761226000|97628000|2019-12-31
+B|2020|Total (single segment)|1095565000|246012000|2020-12-31
+B|2021|Total (single segment)|1576514000|418518000|2021-12-31
+B|2022|Total (single segment)|1937067000|639331000|2022-12-31
+B|2023|Total (single segment)|2434152000|875040000|2023-12-31
+B|2024|Total (single segment)|3146000000|1162000000|2024-12-31
+B|2025|Total (single segment)|4858000000|1605000000|2025-12-31

@@ -1,1 +1,8 @@
-#|4199|ワンダープラネット株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4199|ワンダープラネット株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-08-31 · 7 FYs
+B|2020|Total, non-consolidated (single segment)|3434910000||2020-08-31
+B|2021|Total, non-consolidated (single segment)|3585606000|260618000|2021-08-31
+B|2022|Total, non-consolidated (single segment)|3422040000|-1272138000|2022-08-31
+B|2023|Total, non-consolidated (single segment)|3464236000|49816000|2023-08-31
+B|2024|Total, non-consolidated (single segment)|2449916000|121002000|2024-08-31
+B|2025|Total, non-consolidated (single segment)|2316539000|-129648000|2025-08-31
+B|2026|Total, non-consolidated (single segment)|1944860000|-162097000|2026-08-31

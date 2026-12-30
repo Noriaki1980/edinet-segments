@@ -1,4 +1,4 @@
-#|3760|株式会社ケイブ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 7 FYs
+#|3760|株式会社ケイブ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 7 FYs
 B|2020|Game Business|1641051000|-200309000|2020-05-31
 B|2020|Live distribution related business|37882000|-71522000|2020-05-31
 B|2021|Game Business|1361246000|-105040000|2021-05-31

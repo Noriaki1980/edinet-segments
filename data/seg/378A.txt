@@ -1,1 +1,4 @@
-#|378A|株式会社ヒット||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|378A|株式会社ヒット|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 3 FYs
+B|2024|Total (single segment)|4122330000|1397145000|2024-06-30
+B|2025|Total (single segment)|4419389000|1387038000|2025-06-30
+B|2026|Total (single segment)|5159325000|1433564000|2026-06-30

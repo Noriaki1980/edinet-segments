@@ -1,4 +1,4 @@
-#|4031|片倉コープアグリ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4031|片倉コープアグリ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Fertilizer|29227000000|1736000000|2018-03-31
 B|2018|Chemical products|5446000000|358000000|2018-03-31
 B|2018|Real estate|603000000|348000000|2018-03-31

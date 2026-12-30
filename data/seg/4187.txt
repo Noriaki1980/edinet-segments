@@ -1,4 +1,4 @@
-#|4187|大阪有機化学工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-11-30 · 9 FYs
+#|4187|大阪有機化学工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-11-30 · 9 FYs
 B|2017|Chemical products|11046487000|792249000|2017-11-30
 B|2017|Electronics materials|9396375000|1779871000|2017-11-30
 B|2017|Specialty chemicals|6119344000|643514000|2017-11-30

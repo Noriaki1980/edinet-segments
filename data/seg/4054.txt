@@ -1,1 +1,9 @@
-#|4054|日本情報クリエイト株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4054|日本情報クリエイト株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 8 FYs
+B|2019|Total, non-consolidated (single segment)|2148160000|310039000|2019-06-30
+B|2020|Total, non-consolidated (single segment)|2375552000|524801000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|2617526000|585806000|2021-06-30
+B|2022|Total, non-consolidated (single segment)|3053753000|500963000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|3770377000|329719000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|4436894000|709517000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|5075325000|1004019000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|5472633000|867139000|2026-06-30

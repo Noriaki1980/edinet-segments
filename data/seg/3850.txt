@@ -1,4 +1,4 @@
-#|3850|株式会社エヌ・ティ・ティ・データ・イントラマート|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3850|株式会社エヌ・ティ・ティ・データ・イントラマート|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Sales of packaged software|3304517000|1149000000|2018-03-31
 B|2018|Service sales|2017927000|24295000|2018-03-31
 B|2019|Sales of packaged software|3627740000|1237209000|2019-03-31

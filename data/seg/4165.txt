@@ -1,1 +1,8 @@
-#|4165|株式会社プレイド||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4165|株式会社プレイド|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-09-30 · 7 FYs
+B|2019|Total (single segment)|2937299000|-534218000|2019-09-30
+B|2020|Total (single segment)|4007850000|-1079316000|2020-09-30
+B|2021|Total (single segment)|5444810000|170616000|2021-09-30
+B|2022|Total (single segment)|7295234000|-882541000|2022-09-30
+B|2023|Total (single segment)|8633638000|-881423000|2023-09-30
+B|2024|Total (single segment)|10992713000|260915000|2024-09-30
+B|2025|Total (single segment)|13396474000|1431874000|2025-09-30

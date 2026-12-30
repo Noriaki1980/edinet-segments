@@ -1,1 +1,10 @@
-#|4240|クラスターテクノロジー株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4240|クラスターテクノロジー株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|743402000|25277000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|835377000|24736000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|835661000|26346000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|736734000|34544000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|905978000|100839000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|925047000|72753000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|918994000|68881000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|1022740000|108729000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|1299249000|164141000|2026-03-31

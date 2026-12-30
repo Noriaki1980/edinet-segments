@@ -1,1 +1,10 @@
-#|3854|株式会社アイル||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3854|株式会社アイル|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 9 FYs
+B|2018|Total (single segment)|9412201000|526132000|2018-07-31
+B|2019|Total (single segment)|10522550000|951046000|2019-07-31
+B|2020|Total (single segment)|12679627000|1700135000|2020-07-31
+B|2021|Total (single segment)|13203819000|1829770000|2021-07-31
+B|2022|Total (single segment)|12944157000|2100414000|2022-07-31
+B|2023|Total (single segment)|15924604000|3547609000|2023-07-31
+B|2024|Total (single segment)|17508405000|4263812000|2024-07-31
+B|2025|Total (single segment)|19294870000|4818844000|2025-07-31
+B|2026|Total (single segment)|20889513000|5565654000|2026-07-31

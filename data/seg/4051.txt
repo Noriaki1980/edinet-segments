@@ -1,1 +1,9 @@
-#|4051|ＧＭＯフィナンシャルゲート株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4051|GMOフィナンシャルゲート株式会社|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 8 FYs
+B|2019|Total (single segment)|2379019000|226387000|2019-09-30
+B|2020|Total (single segment)|3691567000|452875000|2020-09-30
+B|2021|Total (single segment)|7089506000|589336000|2021-09-30
+B|2022|Total (single segment)|10295454000|740527000|2022-09-30
+B|2023|Total (single segment)|15909069000|1120324000|2023-09-30
+B|2024|Total (single segment)|18705381000|1531804000|2024-09-30
+B|2025|Total (single segment)|17927780000|2230646000|2025-09-30
+B|2026|Total (single segment)|22596320000|2908922000|2026-09-30

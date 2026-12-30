@@ -1,1 +1,10 @@
-#|3849|日本テクノ・ラボ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3849|日本テクノ・ラボ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|557988000|2578000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|757240000|100882000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|840375000|158545000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|475952000|-77705000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|626989000|19519000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|762581000|119204000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|815469000|122383000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|637500000|3242000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|910646000|141477000|2026-03-31

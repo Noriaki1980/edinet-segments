@@ -1,4 +1,4 @@
-#|4118|株式会社カネカ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4118|株式会社カネカ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Material Solutions Unit|238880000000|27109000000|2018-03-31
 B|2018|Quality of Life Solutions Unit|149360000000|13730000000|2018-03-31
 B|2018|Health Care Solutions Unit|45856000000|9849000000|2018-03-31

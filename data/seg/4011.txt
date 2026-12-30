@@ -1,1 +1,8 @@
-#|4011|株式会社ヘッドウォータース||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4011|株式会社ヘッドウォータース|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Total (single segment)|1067746000|120575000|2019-12-31
+B|2020|Total (single segment)|1153196000|169533000|2020-12-31
+B|2021|Total (single segment)|1171289000|91414000|2021-12-31
+B|2022|Total (single segment)|1574596000|110019000|2022-12-31
+B|2023|Total (single segment)|2315088000|94861000|2023-12-31
+B|2024|Total (single segment)|2905981000|307954000|2024-12-31
+B|2025|Total (single segment)|3900040000|229250000|2025-12-31

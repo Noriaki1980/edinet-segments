@@ -1,1 +1,9 @@
-#|4014|株式会社カラダノート||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4014|株式会社カラダノート|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 8 FYs
+B|2019|Total (single segment)|637637000|89502000|2019-07-31
+B|2020|Total (single segment)|732883000|123201000|2020-07-31
+B|2021|Total (single segment)|1002043000|223208000|2021-07-31
+B|2022|Total (single segment)|1306130000|-205197000|2022-07-31
+B|2023|Total (single segment)|2056447000|-137816000|2023-07-31
+B|2024|Total (single segment)|2193966000|100676000|2024-07-31
+B|2025|Total (single segment)|1270151000|-34721000|2025-07-31
+B|2026|Total (single segment)|1059274000|218864000|2026-07-31

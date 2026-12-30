@@ -1,4 +1,4 @@
-#|4045|東亞合成株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|4045|東亞合成株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Commodity chemicals|66630000000|5795000000|2017-12-31
 B|2017|Polymer and Oligomer|28096000000|4429000000|2017-12-31
 B|2017|Adhesive material|12010000000|2659000000|2017-12-31

@@ -1,4 +1,4 @@
-#|3762|テクマトリックス株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3762|テクマトリックス株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Information infrastructure|15839367000|1553208000|2018-03-31
 B|2018|Application service|7672659000|349546000|2018-03-31
 B|2019|Information infrastructure|16957584000|1777893000|2019-03-31

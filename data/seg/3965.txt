@@ -1,1 +1,10 @@
-#|3965|株式会社キャピタル・アセット・プランニング||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3965|株式会社キャピタル・アセット・プランニング|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total (single segment)|6548010000|501493000|2018-09-30
+B|2019|Total (single segment)|7290476000|625224000|2019-09-30
+B|2020|Total (single segment)|6880005000|169218000|2020-09-30
+B|2021|Total (single segment)|6631364000|120496000|2021-09-30
+B|2022|Total (single segment)|6747089000|-260240000|2022-09-30
+B|2023|Total (single segment)|8046862000|324673000|2023-09-30
+B|2024|Total (single segment)|8178887000|297347000|2024-09-30
+B|2025|Total (single segment)|9689408000|530589000|2025-09-30
+B|2026|Total (single segment)|10643202000|906402000|2026-09-30

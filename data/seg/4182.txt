@@ -1,4 +1,4 @@
-#|4182|三菱瓦斯化学株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4182|三菱瓦斯化学株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Natural gas chemicals|167035000000|14928000000|2018-03-31
 B|2018|Aromatic chemicals|212050000000|25106000000|2018-03-31
 B|2018|Specialty chemicals|203561000000|38633000000|2018-03-31

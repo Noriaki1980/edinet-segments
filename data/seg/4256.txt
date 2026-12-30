@@ -1,1 +1,7 @@
-#|4256|株式会社サインド||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4256|株式会社サインド|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Total (single segment)|799307000|188006000|2021-03-31
+B|2022|Total (single segment)|1089125000|298424000|2022-03-31
+B|2023|Total (single segment)|1303191000|359966000|2023-03-31
+B|2024|Total (single segment)|1952047000|161672000|2024-03-31
+B|2025|Total (single segment)|2241255000|237079000|2025-03-31
+B|2026|Total (single segment)|2542083000|331170000|2026-03-31

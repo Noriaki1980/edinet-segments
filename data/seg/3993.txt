@@ -1,4 +1,4 @@
-#|3993|株式会社ＰＫＳＨＡ　Ｔｅｃｈｎｏｌｏｇｙ|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 8 FYs
+#|3993|株式会社ＰＫＳＨＡ　Ｔｅｃｈｎｏｌｏｇｙ|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 8 FYs
 B|2019|Cloud intelligence|1908639000|681489000|2019-09-30
 B|2019|Mobility and mobility as a service|1152830000|210182000|2019-09-30
 B|2020|Cloud intelligence|2167414000|477493000|2020-09-30

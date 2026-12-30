@@ -1,1 +1,8 @@
-#|4012|株式会社アクシス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4012|株式会社アクシス|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Total, non-consolidated (single segment)|3410572000|167091000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|3723231000|350923000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|4774221000|505004000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|5854855000|576655000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|6581363000|652552000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|7434787000|790052000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|8134225000|888319000|2025-12-31

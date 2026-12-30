@@ -1,4 +1,4 @@
-#|4046|株式会社大阪ソーダ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4046|株式会社大阪ソーダ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Basic Chemical Products|44513000000|2221000000|2018-03-31
 B|2018|Functional Chemical Products|40680000000|6017000000|2018-03-31
 B|2018|Housing Facilities and others|16038000000|137000000|2018-03-31

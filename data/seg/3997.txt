@@ -1,1 +1,10 @@
-#|3997|株式会社トレードワークス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3997|株式会社トレードワークス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|1385830000|219073000|2017-12-31
+B|2018|Total (single segment)|2011735000|509532000|2018-12-31
+B|2019|Total (single segment)|1989161000|124523000|2019-12-31
+B|2020|Total (single segment)|2110619000|107256000|2020-12-31
+B|2021|Total (single segment)|2553687000|287909000|2021-12-31
+B|2022|Total (single segment)|3270911000|318629000|2022-12-31
+B|2023|Total (single segment)|3753841000|31281000|2023-12-31
+B|2024|Total (single segment)|4591524000|-55267000|2024-12-31
+B|2025|Total (single segment)|5052458000|259797000|2025-12-31

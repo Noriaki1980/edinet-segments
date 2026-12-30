@@ -1,1 +1,10 @@
-#|4102|丸尾カルシウム株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4102|丸尾カルシウム株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|12036330000|504914000|2018-03-31
+B|2019|Total (single segment)|12771420000|514040000|2019-03-31
+B|2020|Total (single segment)|11869711000|114430000|2020-03-31
+B|2021|Total (single segment)|10844295000|151834000|2021-03-31
+B|2022|Total (single segment)|11567261000|138482000|2022-03-31
+B|2023|Total (single segment)|12594212000|33618000|2023-03-31
+B|2024|Total (single segment)|12889040000|137443000|2024-03-31
+B|2025|Total (single segment)|12843448000|5724000|2025-03-31
+B|2026|Total (single segment)|12639007000|85465000|2026-03-31

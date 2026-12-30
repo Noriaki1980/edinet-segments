@@ -1,4 +1,4 @@
-#|3936|株式会社グローバルウェイ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 8 FYs
+#|3936|株式会社グローバルウェイ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
 B|2019|Social Web Media|654052000|35378000|2019-03-31
 B|2019|Business Application|689401000|68669000|2019-03-31
 B|2020|Social Web Media|627936000|105579000|2020-03-31

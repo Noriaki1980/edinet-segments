@@ -1,4 +1,4 @@
-#|4114|株式会社日本触媒|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4114|株式会社日本触媒|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Basic chemical products|120025000000|12912000000|2018-03-31
 B|2018|Functional chemical products|173965000000|13935000000|2018-03-31
 B|2018|Environment and catalyst|28811000000|268000000|2018-03-31

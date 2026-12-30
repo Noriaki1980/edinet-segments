@@ -1,1 +1,10 @@
-#|4055|ティアンドエスグループ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4055|ティアンドエスグループ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2019|Total (single segment)|2297249000|269706000|2019-11-30
+B|2020|Total (single segment)|2266994000|304618000|2020-11-30
+B|2021|Total (single segment)|2732771000|412952000|2021-11-30
+B|2022|Total (single segment)|3256855000|617913000|2022-11-30
+B|2023|Total (single segment)|3442875000|643595000|2023-09-30
+B|2023|Total (single segment)|3442875000|643595000|2023-11-30
+B|2024|Total (single segment)|2980491000|519799000|2024-09-30
+B|2025|Total (single segment)|4103317000|756443000|2025-09-30
+B|2026|Total (single segment)|4563850000|857380000|2026-09-30

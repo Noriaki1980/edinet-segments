@@ -1,1 +1,8 @@
-#|4179|株式会社ジーネクスト||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4179|株式会社ジーネクスト|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Total (single segment)|531252000|-178382000|2020-03-31
+B|2021|Total (single segment)|872860000|202877000|2021-03-31
+B|2022|Total (single segment)|495150000|-383532000|2022-03-31
+B|2023|Total (single segment)|647183000|-252567000|2023-03-31
+B|2024|Total (single segment)|610779000|-148433000|2024-03-31
+B|2025|Total (single segment)|691648000|-174243000|2025-03-31
+B|2026|Total (single segment)|1015668000|-70183000|2026-03-31

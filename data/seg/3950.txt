@@ -1,4 +1,4 @@
-#|3950|ザ・パック株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|3950|ザ・パック株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Paper products business|55577000000|5492000000|2017-12-31
 B|2017|Chemical products business|19557000000|1202000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15178000000|1389000000|2017-12-31

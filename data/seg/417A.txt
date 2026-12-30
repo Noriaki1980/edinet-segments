@@ -1,1 +1,2 @@
-#|417A|株式会社ブルーゾーンホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|417A|株式会社ブルーゾーンホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 1 FYs
+B|2026|Total (single segment)|783434000000|36392000000|2026-03-31

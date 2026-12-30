@@ -1,1 +1,7 @@
-#|4262|ニフティライフスタイル株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4262|ニフティライフスタイル株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Total (single segment)|2264393000|802216000|2021-03-31
+B|2022|Total (single segment)|2756825000|935477000|2022-03-31
+B|2023|Total (single segment)|3007792000|571400000|2023-03-31
+B|2024|Total (single segment)|3559637000|933643000|2024-03-31
+B|2025|Total (single segment)|4938823000|1004031000|2025-03-31
+B|2026|Total (single segment)|5238123000|1189978000|2026-03-31

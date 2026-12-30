@@ -1,1 +1,10 @@
-#|3891|ニッポン高度紙工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3891|ニッポン高度紙工業株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|17128528000|1698431000|2018-03-31
+B|2019|Total (single segment)|14373323000|1346963000|2019-03-31
+B|2020|Total (single segment)|13099452000|995046000|2020-03-31
+B|2021|Total (single segment)|15918459000|2761584000|2021-03-31
+B|2022|Total (single segment)|18074074000|4066578000|2022-03-31
+B|2023|Total (single segment)|17586806000|3327251000|2023-03-31
+B|2024|Total (single segment)|14828225000|1719229000|2024-03-31
+B|2025|Total (single segment)|16033765000|2460650000|2025-03-31
+B|2026|Total (single segment)|18624523000|3533412000|2026-03-31

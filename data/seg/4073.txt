@@ -1,1 +1,8 @@
-#|4073|株式会社ジィ・シィ企画||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4073|株式会社ジィ・シィ企画|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 7 FYs
+B|2020|Total, non-consolidated (single segment)|2638337000|386181000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|2078125000|199591000|2021-06-30
+B|2022|Total, non-consolidated (single segment)|1588807000|-55715000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|1549384000|-273013000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|1740431000|58558000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|1844329000|-80040000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|2252030000|69373000|2026-06-30

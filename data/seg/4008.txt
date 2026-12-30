@@ -1,4 +1,4 @@
-#|4008|住友精化株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4008|住友精化株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Chemical products|18293000000|1879000000|2018-03-31
 B|2018|Water-absorbing resin|71532000000|6023000000|2018-03-31
 B|2018|Gas and engineering|16057000000|1815000000|2018-03-31

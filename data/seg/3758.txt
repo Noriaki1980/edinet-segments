@@ -1,4 +1,4 @@
-#|3758|株式会社アエリア|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|3758|株式会社アエリア|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Information technology service business|4616792000|440075000|2017-12-31
 B|2017|Contents business|8874393000|2420282000|2017-12-31
 B|2017|Asset Management|2380671000|-94514000|2017-12-31

@@ -1,4 +1,4 @@
-#|3970|株式会社イノベーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 8 FYs
+#|3970|株式会社イノベーション|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 8 FYs
 B|2019|Online media service|1175348000|335886000|2019-03-31
 B|2019|Sales cloud service|309357000|54367000|2019-03-31
 B|2019|Other|3000000|1402000|2019-03-31

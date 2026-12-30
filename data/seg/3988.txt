@@ -1,1 +1,10 @@
-#|3988|株式会社ＳＹＳホールディングス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3988|株式会社ＳＹＳホールディングス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 9 FYs
+B|2018|Total (single segment)|4163419000|199000000|2018-07-31
+B|2019|Total (single segment)|5130859000|216475000|2019-07-31
+B|2020|Total (single segment)|5890748000|344435000|2020-07-31
+B|2021|Total (single segment)|6296857000|381653000|2021-07-31
+B|2022|Total (single segment)|7576146000|435697000|2022-07-31
+B|2023|Total (single segment)|10518537000|520248000|2023-07-31
+B|2024|Total (single segment)|12397057000|684902000|2024-07-31
+B|2025|Total (single segment)|14051094000|705229000|2025-07-31
+B|2026|Total (single segment)|15673698000|797851000|2026-07-31

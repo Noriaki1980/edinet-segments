@@ -1,4 +1,4 @@
-#|3880|大王製紙株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3880|大王製紙株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Paper and Paperboard|313553000000|700000000|2018-03-31
 B|2018|Home and Personal Care|196970000000|8085000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20788000000|2024000000|2018-03-31

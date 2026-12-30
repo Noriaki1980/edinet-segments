@@ -1,1 +1,10 @@
-#|3892|株式会社岡山製紙||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3892|株式会社岡山製紙|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|9070405000|35416000|2018-05-31
+B|2019|Total, non-consolidated (single segment)|10030609000|752662000|2019-05-31
+B|2020|Total, non-consolidated (single segment)|10032377000|1350975000|2020-05-31
+B|2021|Total, non-consolidated (single segment)|9401584000|824600000|2021-05-31
+B|2022|Total, non-consolidated (single segment)|10084173000|687681000|2022-05-31
+B|2023|Total, non-consolidated (single segment)|10870057000|613831000|2023-05-31
+B|2024|Total, non-consolidated (single segment)|11511853000|1681990000|2024-05-31
+B|2025|Total, non-consolidated (single segment)|11522767000|1032587000|2025-05-31
+B|2026|Total, non-consolidated (single segment)|11221529000|940808000|2026-05-31

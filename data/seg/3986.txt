@@ -1,1 +1,10 @@
-#|3986|株式会社ビーブレイクシステムズ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3986|株式会社ビーブレイクシステムズ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|1132097000|168638000|2018-06-30
+B|2019|Total, non-consolidated (single segment)|1128435000|160742000|2019-06-30
+B|2020|Total, non-consolidated (single segment)|1156854000|138592000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|1166442000|120476000|2021-06-30
+B|2022|Total, non-consolidated (single segment)|1263284000|153586000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|1379212000|176470000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|1391519000|152054000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|1377558000|109827000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|1386732000|124769000|2026-06-30

@@ -1,4 +1,4 @@
-#|4208|ＵＢＥ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4208|ＵＢＥ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Chemicals|303653000000|28974000000|2018-03-31
 B|2018|Pharmaceutical|10173000000|2107000000|2018-03-31
 B|2018|Cement and construction materials|232167000000|12340000000|2018-03-31

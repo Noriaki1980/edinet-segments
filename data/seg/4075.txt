@@ -1,1 +1,8 @@
-#|4075|ブレインズテクノロジー株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4075|ブレインズテクノロジー株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-07-31 · 7 FYs
+B|2020|Total, non-consolidated (single segment)|631597000|69487000|2020-07-31
+B|2021|Total, non-consolidated (single segment)|854501000|158165000|2021-07-31
+B|2022|Total, non-consolidated (single segment)|934255000|174041000|2022-07-31
+B|2023|Total, non-consolidated (single segment)|1053861000|163245000|2023-07-31
+B|2024|Total, non-consolidated (single segment)|1004611000|73261000|2024-07-31
+B|2025|Total, non-consolidated (single segment)|1255876000|165849000|2025-07-31
+B|2026|Total, non-consolidated (single segment)|1433260000|250251000|2026-07-31

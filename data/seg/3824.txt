@@ -1,4 +1,4 @@
-#|3824|メディアファイブ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-05-31 · 9 FYs
+#|3824|メディアファイブ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2024-05-31 · 9 FYs
 B|2016|BtoB Solution|869785000|195404000|2016-05-31
 B|2016|Operation and Support|269059000|59708000|2016-05-31
 B|2016|BtoC Solution|69617000|-9903000|2016-05-31

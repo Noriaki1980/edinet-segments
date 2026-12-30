@@ -1,4 +1,4 @@
-#|3974|ＳＣＡＴ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
+#|3974|ＳＣＡＴ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-10-31 · 9 FYs
 B|2017|ICT business for beauty salons|1474867000|62145000|2017-10-31
 B|2017|Business service business for small and medium-sized enterprises|352492000|9854000|2017-10-31
 B|2017|Nursing care service business|724720000|64226000|2017-10-31

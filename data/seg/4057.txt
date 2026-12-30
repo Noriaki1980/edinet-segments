@@ -1,1 +1,9 @@
-#|4057|株式会社インターファクトリー||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4057|株式会社インターファクトリー|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 8 FYs
+B|2019|Total, non-consolidated (single segment)|1502894000|93401000|2019-05-31
+B|2020|Total, non-consolidated (single segment)|1830313000|171340000|2020-05-31
+B|2021|Total, non-consolidated (single segment)|2170319000|208550000|2021-05-31
+B|2022|Total, non-consolidated (single segment)|2283193000|36420000|2022-05-31
+B|2023|Total, non-consolidated (single segment)|2487178000|53336000|2023-05-31
+B|2024|Total, non-consolidated (single segment)|2595333000|-24931000|2024-05-31
+B|2025|Total, non-consolidated (single segment)|2864934000|196284000|2025-05-31
+B|2026|Total, non-consolidated (single segment)|2862170000|64721000|2026-05-31

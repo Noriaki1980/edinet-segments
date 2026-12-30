@@ -1,1 +1,4 @@
-#|372A|株式会社レント||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|372A|株式会社レント|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 3 FYs
+B|2024|Total (single segment)|43690004000|3182040000|2024-05-31
+B|2025|Total (single segment)|49088449000|3906776000|2025-05-31
+B|2026|Total (single segment)|52945301000|4382829000|2026-05-31

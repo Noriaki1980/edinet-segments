@@ -1,4 +1,4 @@
-#|4198|株式会社テンダ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 7 FYs
+#|4198|株式会社テンダ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-05-31 · 7 FYs
 B|2020|IT solution|1999118000|432526000|2020-05-31
 B|2020|Business products|561937000|219345000|2020-05-31
 B|2020|Online game|632744000|143233000|2020-05-31

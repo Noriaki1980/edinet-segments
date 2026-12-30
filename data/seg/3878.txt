@@ -1,4 +1,4 @@
-#|3878|株式会社巴川コーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3878|株式会社巴川コーポレーション|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Plastic material processing business|22009000000|1078000000|2018-03-31
 B|2018|Functional paper business|12290000000|-155000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|74000000|33000000|2018-03-31

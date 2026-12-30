@@ -1,4 +1,4 @@
-#|3976|株式会社シャノン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 6 FYs
+#|3976|株式会社シャノン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 6 FYs
 B|2021|Subscription Business|1606205000|219874000|2021-10-31
 B|2021|Event Cloud Business|529978000|190779000|2021-10-31
 B|2021|Advertising Business|59909000|3701000|2021-10-31

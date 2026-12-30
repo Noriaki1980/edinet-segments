@@ -1,4 +1,4 @@
-#|4112|保土谷化学工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4112|保土谷化学工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Functional Colorants|10997000000|1413000000|2018-03-31
 B|2018|Specialty Polymers|12046000000|653000000|2018-03-31
 B|2018|Basic Chemicals|7024000000|805000000|2018-03-31

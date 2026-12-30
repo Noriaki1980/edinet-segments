@@ -1,4 +1,4 @@
-#|3981|株式会社ビーグリー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 6 FYs
+#|3981|株式会社ビーグリー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 6 FYs
 B|2020|Platform Segment|11102481000|894533000|2020-12-31
 B|2020|Contents segment|1275643000|242684000|2020-12-31
 B|2021|Platform segment|12365762000|154276000|2021-12-31

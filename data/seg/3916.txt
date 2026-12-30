@@ -1,4 +1,4 @@
-#|3916|デジタル・インフォメーション・テクノロジー株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
+#|3916|デジタル・インフォメーション・テクノロジー株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Software development business|10457161000|798849000|2018-06-30
 B|2018|System sales business|619763000|-10650000|2018-06-30
 B|2019|Software development business|11677207000|1041831000|2019-06-30

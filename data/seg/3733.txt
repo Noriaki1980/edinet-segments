@@ -1,1 +1,10 @@
-#|3733|株式会社ソフトウェア・サービス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3733|株式会社ソフトウェア・サービス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-10-31 · 9 FYs
+B|2017|Total (single segment)|14617413000|2605852000|2017-10-31
+B|2018|Total (single segment)|17572586000|3603976000|2018-10-31
+B|2019|Total (single segment)|22353557000|3868638000|2019-10-31
+B|2020|Total (single segment)|20499889000|3352187000|2020-10-31
+B|2021|Total (single segment)|25276963000|4281363000|2021-10-31
+B|2022|Total (single segment)|27569963000|4853890000|2022-10-31
+B|2023|Total (single segment)|33720497000|6516652000|2023-10-31
+B|2024|Total (single segment)|38425000000|7274000000|2024-10-31
+B|2025|Total (single segment)|42298000000|8388000000|2025-10-31

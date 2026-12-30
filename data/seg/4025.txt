@@ -1,4 +1,4 @@
-#|4025|多木化学株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|4025|多木化学株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Fertilizer|9059000000|710000000|2017-12-31
 B|2017|Chemical products|12885000000|1743000000|2017-12-31
 B|2017|Gypsum board|3186000000|168000000|2017-12-31

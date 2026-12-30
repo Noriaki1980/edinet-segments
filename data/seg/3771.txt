@@ -1,1 +1,10 @@
-#|3771|株式会社システムリサーチ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3771|株式会社システムリサーチ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|12716090000|983852000|2018-03-31
+B|2019|Total (single segment)|14151681000|1291547000|2019-03-31
+B|2020|Total (single segment)|16250973000|1723049000|2020-03-31
+B|2021|Total (single segment)|16158130000|1567129000|2021-03-31
+B|2022|Total (single segment)|18405466000|2078275000|2022-03-31
+B|2023|Total (single segment)|21556087000|2501504000|2023-03-31
+B|2024|Total (single segment)|23320409000|2703739000|2024-03-31
+B|2025|Total (single segment)|25931487000|2997558000|2025-03-31
+B|2026|Total (single segment)|29083482000|3470309000|2026-03-31

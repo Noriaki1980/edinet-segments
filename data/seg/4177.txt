@@ -1,1 +1,8 @@
-#|4177|株式会社ｉ－ｐｌｕｇ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4177|株式会社ｉ－ｐｌｕｇ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 7 FYs
+B|2020|Total (single segment)|1598291000|33145000|2020-03-31
+B|2021|Total (single segment)|2151386000|313836000|2021-03-31
+B|2022|Total (single segment)|3041482000|367336000|2022-03-31
+B|2023|Total (single segment)|3741454000|-411825000|2023-03-31
+B|2024|Total (single segment)|4602623000|139478000|2024-03-31
+B|2025|Total (single segment)|5084450000|578502000|2025-03-31
+B|2026|Total (single segment)|5756915000|715653000|2026-03-31

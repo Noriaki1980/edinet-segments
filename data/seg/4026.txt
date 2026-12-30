@@ -1,1 +1,10 @@
-#|4026|神島化学工業株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4026|神島化学工業株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-04-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|21604000000|776000000|2018-04-30
+B|2019|Total, non-consolidated (single segment)|22201000000|948000000|2019-04-30
+B|2020|Total, non-consolidated (single segment)|21198000000|927000000|2020-04-30
+B|2021|Total, non-consolidated (single segment)|19784000000|1507000000|2021-04-30
+B|2022|Total, non-consolidated (single segment)|21787000000|2078000000|2022-04-30
+B|2023|Total, non-consolidated (single segment)|23986000000|2167000000|2023-04-30
+B|2024|Total, non-consolidated (single segment)|25974000000|2117000000|2024-04-30
+B|2025|Total, non-consolidated (single segment)|27405000000|1786000000|2025-04-30
+B|2026|Total, non-consolidated (single segment)|28008000000|2679000000|2026-04-30

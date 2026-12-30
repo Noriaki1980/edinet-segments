@@ -1,1 +1,8 @@
-#|4068|ベイシス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4068|ベイシス株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 7 FYs
+B|2020|Total (single segment)|3263020000|123902000|2020-06-30
+B|2021|Total (single segment)|4894065000|383755000|2021-06-30
+B|2022|Total (single segment)|6264470000|490091000|2022-06-30
+B|2023|Total (single segment)|6863464000|382606000|2023-06-30
+B|2024|Total (single segment)|6822403000|79274000|2024-06-30
+B|2025|Total (single segment)|7984144000|177862000|2025-06-30
+B|2026|Total (single segment)|8427008000|216040000|2026-06-30

@@ -1,4 +1,4 @@
-#|3769|GMOペイメントゲートウェイ株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|3769|GMOペイメントゲートウェイ株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Payment Processing Business|14801499000|8064804000|2018-09-30
 B|2018|Money Service Business|6254505000|1377684000|2018-09-30
 B|2018|Payment enhancement business|5361315000|-177971000|2018-09-30

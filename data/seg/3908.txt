@@ -1,1 +1,10 @@
-#|3908|株式会社コラボス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3908|株式会社コラボス|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|1942171000|306726000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|1968726000|310398000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|2019443000|191480000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|2102253000|100404000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|2368907000|69238000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|2349041000|101439000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|2153973000|-294326000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|1906946000|75493000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|1699015000|74317000|2026-03-31

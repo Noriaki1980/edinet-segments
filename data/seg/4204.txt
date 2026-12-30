@@ -1,4 +1,4 @@
-#|4204|積水化学工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4204|積水化学工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Housing|497320000000|37935000000|2018-03-31
 B|2018|Urban infrastructure and environmental products|225753000000|14791000000|2018-03-31
 B|2018|High performance plastics|378676000000|57821000000|2018-03-31

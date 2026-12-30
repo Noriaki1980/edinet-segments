@@ -1,4 +1,4 @@
-#|4061|デンカ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4061|デンカ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Elastomers and Performance Plastics|178444000000|16808000000|2018-03-31
 B|2018|Infrastructure and Social Solutions|53146000000|189000000|2018-03-31
 B|2018|Electronics and Innovative Products|54279000000|9512000000|2018-03-31

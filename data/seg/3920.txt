@@ -1,1 +1,10 @@
-#|3920|アイビーシー株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3920|アイビーシー株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|1290676000|202193000|2018-09-30
+B|2019|Total, non-consolidated (single segment)|1833266000|244408000|2019-09-30
+B|2020|Total, non-consolidated (single segment)|1946940000|198665000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|2013300000|280804000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|1501125000|-48017000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|1900885000|212212000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|2184658000|382276000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|2404511000|565083000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|2686747000|611288000|2026-09-30

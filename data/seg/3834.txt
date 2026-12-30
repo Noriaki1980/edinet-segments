@@ -1,1 +1,10 @@
-#|3834|株式会社朝日ネット||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3834|株式会社朝日ネット|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total, non-consolidated (single segment)|9338000000|843000000|2018-03-31
+B|2019|Total, non-consolidated (single segment)|9739000000|1269000000|2019-03-31
+B|2020|Total, non-consolidated (single segment)|10265000000|1606000000|2020-03-31
+B|2021|Total, non-consolidated (single segment)|11351000000|1690000000|2021-03-31
+B|2022|Total, non-consolidated (single segment)|11577000000|1834000000|2022-03-31
+B|2023|Total, non-consolidated (single segment)|12170000000|1841000000|2023-03-31
+B|2024|Total, non-consolidated (single segment)|12217000000|1965000000|2024-03-31
+B|2025|Total, non-consolidated (single segment)|13078000000|2345000000|2025-03-31
+B|2026|Total, non-consolidated (single segment)|13517000000|1791000000|2026-03-31

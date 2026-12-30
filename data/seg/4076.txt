@@ -1,1 +1,8 @@
-#|4076|株式会社シイエヌエス||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4076|株式会社シイエヌエス|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-05-31 · 7 FYs
+B|2020|Total (single segment)|4577752000|437184000|2020-05-31
+B|2021|Total (single segment)|4841026000|458240000|2021-05-31
+B|2022|Total (single segment)|5419409000|533343000|2022-05-31
+B|2023|Total (single segment)|5989475000|559098000|2023-05-31
+B|2024|Total (single segment)|6657083000|619974000|2024-05-31
+B|2025|Total (single segment)|7004976000|555336000|2025-05-31
+B|2026|Total (single segment)|7774309000|685445000|2026-05-31

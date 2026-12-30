@@ -1,4 +1,4 @@
-#|3750|株式会社ＡＤＲ１２０Ｓ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 8 FYs
+#|3750|株式会社ＡＤＲ１２０Ｓ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 8 FYs
 B|2017|Real Estate and Financial Business|2734353000|13584000|2017-03-31
 B|2017|Media and Marketing Business|-41475000|-291323000|2017-03-31
 B|2018|Real Estate and Financial Business|546263000|284260000|2018-03-31

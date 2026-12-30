@@ -1,4 +1,4 @@
-#|4250|株式会社フロンティア|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-11-30 · 6 FYs
+#|4250|株式会社フロンティア|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-11-30 · 6 FYs
 B|2020|Sales of private label products|918765000|153050000|2020-11-30
 B|2020|OEM/ODM|562108000|24865000|2020-11-30
 B|2021|Sales of private label products|1033821000|169008000|2021-11-30

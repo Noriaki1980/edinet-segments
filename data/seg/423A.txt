@@ -1,1 +1,4 @@
-#|423A|株式会社ライオン事務器||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|423A|株式会社ライオン事務器|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 3 FYs
+B|2024|Total (single segment)|34894000000|1089000000|2024-09-30
+B|2025|Total (single segment)|37022000000|1189000000|2025-09-30
+B|2026|Total (single segment)|40090000000|1405000000|2026-09-30

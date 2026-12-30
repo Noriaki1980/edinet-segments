@@ -1,4 +1,4 @@
-#|3796|株式会社いい生活|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2018-03-31 · 2 FYs
+#|3796|株式会社いい生活|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2018-03-31 · 2 FYs
 B|2017|Cloud Solution Business|1986499000|150778000|2017-03-31
 B|2017|Related Business|103000|2058000|2017-03-31
 B|2018|Cloud Solution Business|1909860000|46933000|2018-03-31

@@ -1,4 +1,4 @@
-#|4169|ＥＮＥＣＨＡＮＧＥ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 7 FYs
+#|4169|ＥＮＥＣＨＡＮＧＥ株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-03-31 · 7 FYs
 B|2019|Energy Platform|681456000|32013000|2019-12-31
 B|2019|Energy Data|586654000|19253000|2019-12-31
 B|2020|Energy Platform|989166000|190208000|2020-12-31

@@ -1,1 +1,8 @@
-#|4060|ｒａｋｕｍｏ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4060|ｒａｋｕｍｏ株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Total (single segment)|664845000|24584000|2019-12-31
+B|2020|Total (single segment)|822422000|134317000|2020-12-31
+B|2021|Total (single segment)|963779000|227909000|2021-12-31
+B|2022|Total (single segment)|1096831000|232297000|2022-12-31
+B|2023|Total (single segment)|1295450000|303978000|2023-12-31
+B|2024|Total (single segment)|1443455000|383468000|2024-12-31
+B|2025|Total (single segment)|1830057000|428094000|2025-12-31

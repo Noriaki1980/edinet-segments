@@ -1,4 +1,4 @@
-#|3856|Abalance株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3856|Abalance株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2019|IT business|172269000|62676000|2019-06-30
 B|2019|Sales of construction equipment business|595642000|2678000|2019-06-30
 B|2019|Green energy|5177920000|931937000|2019-06-30

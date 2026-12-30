@@ -1,4 +1,4 @@
-#|4097|高圧ガス工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4097|高圧ガス工業株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Gas business|60751845000|4856958000|2018-03-31
 B|2018|Chemical products business|18349482000|1234761000|2018-03-31
 B|2018|Other business|592102000|-33846000|2018-03-31

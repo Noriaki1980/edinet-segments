@@ -1,4 +1,4 @@
-#|3964|株式会社オークネット|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|3964|株式会社オークネット|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Automobile business|11251076000|3412350000|2017-12-31
 B|2017|Digital products business|4125376000|2036384000|2017-12-31
 B|2017|Other information distribution business|2606757000|781077000|2017-12-31

@@ -1,4 +1,4 @@
-#|3793|株式会社ドリコム|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3793|株式会社ドリコム|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Contents Service|12298728000|336517000|2018-03-31
 B|2018|AdMediaService|893907000|-145928000|2018-03-31
 B|2019|Entertainment Service|9880150000|-355810000|2019-03-31

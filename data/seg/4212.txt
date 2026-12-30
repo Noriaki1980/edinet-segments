@@ -1,4 +1,4 @@
-#|4212|積水樹脂株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4212|積水樹脂株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Public Sector Business|27449000000|4376000000|2018-03-31
 B|2018|Private Sector Business|41391000000|6660000000|2018-03-31
 B|2019|Public Sector Business|31535000000|4926000000|2019-03-31

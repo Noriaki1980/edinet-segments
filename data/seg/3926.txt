@@ -1,1 +1,10 @@
-#|3926|株式会社オープンドア||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3926|株式会社オープンドア|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Total (single segment)|4009795000|1155526000|2018-03-31
+B|2019|Total (single segment)|4969755000|1703402000|2019-03-31
+B|2020|Total (single segment)|4936987000|1538415000|2020-03-31
+B|2021|Total (single segment)|1122453000|-772113000|2021-03-31
+B|2022|Total (single segment)|1201541000|-653602000|2022-03-31
+B|2023|Total (single segment)|2055457000|-52108000|2023-03-31
+B|2024|Total (single segment)|2561009000|-181284000|2024-03-31
+B|2025|Total (single segment)|2405078000|-102059000|2025-03-31
+B|2026|Total (single segment)|2453720000|-45179000|2026-03-31

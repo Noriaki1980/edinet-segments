@@ -1,1 +1,4 @@
-#|387A|フラー株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|387A|フラー株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 3 FYs
+B|2024|Total, non-consolidated (single segment)|1517907000|12962000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|2008991000|189734000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|2009583000|57117000|2026-06-30

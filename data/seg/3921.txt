@@ -1,4 +1,4 @@
-#|3921|株式会社ネオジャパン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 7 FYs
+#|3921|株式会社ネオジャパン|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-01-31 · 7 FYs
 B|2020|Software|3081926000|639381000|2020-01-31
 B|2020|System Development Service|661057000|59681000|2020-01-31
 B|2021|Software|3460789000|771108000|2021-01-31

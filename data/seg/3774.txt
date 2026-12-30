@@ -1,4 +1,4 @@
-#|3774|株式会社インターネットイニシアティブ|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|3774|株式会社インターネットイニシアティブ|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Network services and SI business|172552792000|5437563000|2018-03-31
 B|2018|ATM operation business|4030684000|1510176000|2018-03-31
 B|2018|Adjustments|-350155000|-178122000|2018-03-31

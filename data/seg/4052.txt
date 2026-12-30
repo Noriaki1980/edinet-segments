@@ -1,1 +1,9 @@
-#|4052|フィーチャ株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4052|フィーチャ株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 8 FYs
+B|2019|Total, non-consolidated (single segment)|282465000|-3521000|2019-06-30
+B|2020|Total, non-consolidated (single segment)|419701000|98513000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|260356000|-64442000|2021-06-30
+B|2022|Total, non-consolidated (single segment)|382688000|25677000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|389705000|-23168000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|494209000|-3567000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|497614000|-9374000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|543871000|41119000|2026-06-30

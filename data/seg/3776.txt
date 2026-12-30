@@ -1,4 +1,4 @@
-#|3776|株式会社ブロードバンドタワー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|3776|株式会社ブロードバンドタワー|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2018|Computer platform business|7339375000|136876000|2018-06-30
 B|2018|IoT/AI solution business|603931000|-366678000|2018-06-30
 B|2018|Media solution business|2788222000|221745000|2018-06-30

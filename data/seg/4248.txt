@@ -1,1 +1,10 @@
-#|4248|竹本容器株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4248|竹本容器株式会社|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|14201056000|1412279000|2017-12-31
+B|2018|Total (single segment)|16022096000|1630675000|2018-12-31
+B|2019|Total (single segment)|15196008000|1538252000|2019-12-31
+B|2020|Total (single segment)|14863393000|1778479000|2020-12-31
+B|2021|Total (single segment)|15776284000|1754886000|2021-12-31
+B|2022|Total (single segment)|14885397000|836172000|2022-12-31
+B|2023|Total (single segment)|14317109000|522045000|2023-12-31
+B|2024|Total (single segment)|15626605000|945188000|2024-12-31
+B|2025|Total (single segment)|14491278000|991082000|2025-12-31

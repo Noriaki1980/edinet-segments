@@ -1,1 +1,9 @@
-#|4017|株式会社クリーマ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4017|株式会社クリーマ|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 8 FYs
+B|2020|Total (single segment)|1517668000|48685000|2020-02-28
+B|2021|Total (single segment)|2062479000|226094000|2021-02-28
+B|2022|Total (single segment)|2294800000|322744000|2022-02-28
+B|2023|Total (single segment)|2500071000|-385647000|2023-02-28
+B|2024|Total (single segment)|2508966000|41436000|2024-02-28
+B|2024|Total (single segment)|2508966000|41436000|2024-02-29
+B|2025|Total (single segment)|2507008000|103126000|2025-02-28
+B|2026|Total (single segment)|2535110000|42706000|2026-02-28

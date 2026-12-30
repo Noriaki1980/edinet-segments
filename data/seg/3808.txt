@@ -1,4 +1,4 @@
-#|3808|株式会社オーケーウェブ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-06-30 · 7 FYs
+#|3808|株式会社オーケーウェブ|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2022-06-30 · 7 FYs
 B|2016|Social media|466162000|-83870000|2016-06-30
 B|2016|Enterprise solution|1213499000|633451000|2016-06-30
 B|2016|Multilingual CRM|730652000|105842000|2016-06-30

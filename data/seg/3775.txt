@@ -1,4 +1,4 @@
-#|3775|株式会社ガイアックス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+#|3775|株式会社ガイアックス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Social service business|3194623000|183243000|2017-12-31
 B|2017|Consignmental development business|2317287000|60132000|2017-12-31
 B|2017|Incubation Business|469957000|-916133000|2017-12-31

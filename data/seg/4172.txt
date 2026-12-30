@@ -1,1 +1,9 @@
-#|4172|Ｈｉクラテス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4172|Hiクラテス株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 8 FYs
+B|2019|Total, non-consolidated (single segment)|1906425000|381586000|2019-09-30
+B|2020|Total, non-consolidated (single segment)|1910043000|384200000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|2369643000|601601000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|2215419000|416487000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|2041688000|230931000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|2114068000|422226000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|2406943000|549606000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|2516241000|568830000|2026-09-30

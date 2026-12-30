@@ -1,1 +1,10 @@
-#|3996|サインポスト株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3996|サインポスト株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total, non-consolidated (single segment)|2122272000|-176471000|2020-02-28
+B|2020|Total, non-consolidated (single segment)|2122272000|-176471000|2020-02-29
+B|2021|Total, non-consolidated (single segment)|2037394000|-596894000|2021-02-28
+B|2022|Total, non-consolidated (single segment)|2119080000|-378672000|2022-02-28
+B|2023|Total, non-consolidated (single segment)|2574056000|-110656000|2023-02-28
+B|2024|Total, non-consolidated (single segment)|2929659000|101729000|2024-02-28
+B|2024|Total, non-consolidated (single segment)|2929659000|101729000|2024-02-29
+B|2025|Total, non-consolidated (single segment)|3023515000|200016000|2025-02-28
+B|2026|Total, non-consolidated (single segment)|3138857000|98413000|2026-02-28

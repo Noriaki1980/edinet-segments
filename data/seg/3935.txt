@@ -1,1 +1,10 @@
-#|3935|株式会社エディア||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|3935|株式会社エディア|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Total (single segment)|2454361000|-176950000|2020-02-28
+B|2020|Total (single segment)|2454361000|-176950000|2020-02-29
+B|2021|Total (single segment)|2470556000|-23535000|2021-02-28
+B|2022|Total (single segment)|2494085000|123253000|2022-02-28
+B|2023|Total (single segment)|2760874000|153972000|2023-02-28
+B|2024|Total (single segment)|3277503000|161612000|2024-02-28
+B|2024|Total (single segment)|3277503000|161612000|2024-02-29
+B|2025|Total (single segment)|3607053000|262857000|2025-02-28
+B|2026|Total (single segment)|4659720000|444704000|2026-02-28

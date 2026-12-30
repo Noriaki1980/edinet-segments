@@ -1,1 +1,10 @@
-#|4235|ウルトラファブリックス・ホールディングス株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4235|ウルトラファブリックス・ホールディングス株式会社|IFRS|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Total (single segment)|7845000000||2017-12-31
+B|2018|Total (single segment)|11901000000||2018-12-31
+B|2019|Total (single segment)|11439000000|933000000|2019-12-31
+B|2020|Total (single segment)|10000000000|406000000|2020-12-31
+B|2021|Total (single segment)|14134000000|1481000000|2021-12-31
+B|2022|Total (single segment)|19595000000|3197000000|2022-12-31
+B|2023|Total (single segment)|21045000000|3546000000|2023-12-31
+B|2024|Total (single segment)|20296000000|2799000000|2024-12-31
+B|2025|Total (single segment)|20553000000|1621000000|2025-12-31

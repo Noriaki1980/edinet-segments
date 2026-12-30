@@ -1,1 +1,8 @@
-#|4020|ビートレンド株式会社||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4020|ビートレンド株式会社|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2025-12-31 · 7 FYs
+B|2019|Total, non-consolidated (single segment)|746824000|51609000|2019-12-31
+B|2020|Total, non-consolidated (single segment)|857152000|110524000|2020-12-31
+B|2021|Total, non-consolidated (single segment)|1052304000|88911000|2021-12-31
+B|2022|Total, non-consolidated (single segment)|1088701000|147192000|2022-12-31
+B|2023|Total, non-consolidated (single segment)|1091132000|98930000|2023-12-31
+B|2024|Total, non-consolidated (single segment)|1155773000|80142000|2024-12-31
+B|2025|Total, non-consolidated (single segment)|1159416000|-81816000|2025-12-31

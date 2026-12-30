@@ -1,1 +1,9 @@
-#|4059|株式会社まぐまぐ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4059|株式会社まぐまぐ|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-09-30 · 8 FYs
+B|2019|Total, non-consolidated (single segment)|713772000|205144000|2019-09-30
+B|2020|Total, non-consolidated (single segment)|683174000|145672000|2020-09-30
+B|2021|Total, non-consolidated (single segment)|666031000|127949000|2021-09-30
+B|2022|Total, non-consolidated (single segment)|572555000|9271000|2022-09-30
+B|2023|Total, non-consolidated (single segment)|475427000|-78926000|2023-09-30
+B|2024|Total, non-consolidated (single segment)|454935000|5606000|2024-09-30
+B|2025|Total, non-consolidated (single segment)|438853000|20234000|2025-09-30
+B|2026|Total, non-consolidated (single segment)|487661000|-22483000|2026-09-30

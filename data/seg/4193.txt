@@ -1,4 +1,4 @@
-#|4193|株式会社ファブリカホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 7 FYs
+#|4193|株式会社ファブリカホールディングス|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 7 FYs
 B|2020|SMS Solution|1668211000|379744000|2020-03-31
 B|2020|U-CAR Solution|855743000|225596000|2020-03-31
 B|2020|Internet Service|250132000|46684000|2020-03-31

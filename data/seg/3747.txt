@@ -1,4 +1,4 @@
-#|3747|株式会社インタートレード|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+#|3747|株式会社インタートレード|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Financial Solution Service Division|1366704000|136076000|2018-09-30
 B|2018|Business solution|264816000|11110000|2018-09-30
 B|2018|Health care Business Division|257312000|-176490000|2018-09-30

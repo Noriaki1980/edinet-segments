@@ -1,4 +1,4 @@
-#|4005|住友化学株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+#|4005|住友化学株式会社|IFRS|JPY|updated 2026-12-30 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Petrochemistry|674116000000|94567000000|2018-03-31
 B|2018|Energy and functional materials|250988000000|19189000000|2018-03-31
 B|2018|Information electronic chemistry|368709000000|12341000000|2018-03-31

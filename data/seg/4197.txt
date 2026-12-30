@@ -1,1 +1,5 @@
-#|4197|株式会社アスマーク||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4197|株式会社アスマーク|Japan GAAP|JPY|single segment — consolidated totals · updated 2026-12-30 · latest FYE 2025-11-30 · 4 FYs
+B|2022|Total (single segment)|3892498000|323708000|2022-11-30
+B|2023|Total (single segment)|4282413000|317593000|2023-11-30
+B|2024|Total (single segment)|4363456000|360772000|2024-11-30
+B|2025|Total (single segment)|4416257000|280298000|2025-11-30

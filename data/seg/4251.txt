@@ -1,4 +1,4 @@
-#|4251|恵和株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 8 FYs
+#|4251|恵和株式会社|Japan GAAP|JPY|updated 2026-12-30 · latest FYE 2025-12-31 · 8 FYs
 B|2018|Optical sheets|9392379000|1922725000|2018-12-31
 B|2018|Functional products|6366286000|53812000|2018-12-31
 B|2019|Optical sheets|9864351000|2427428000|2019-12-31

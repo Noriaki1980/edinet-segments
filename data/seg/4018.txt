@@ -1,1 +1,8 @@
-#|4018|株式会社Ｇｅｏｌｏｃａｔｉｏｎ　Ｔｅｃｈｎｏｌｏｇｙ||JPY|no segment breakdown in the annual report (single segment) · checked 2026-12-28
+#|4018|株式会社Geolocation Technology|Japan GAAP|JPY|single segment — non-consolidated totals · updated 2026-12-30 · latest FYE 2026-06-30 · 7 FYs
+B|2020|Total, non-consolidated (single segment)|475145000|32172000|2020-06-30
+B|2021|Total, non-consolidated (single segment)|583658000|49915000|2021-06-30
+B|2022|Total, non-consolidated (single segment)|727936000|155767000|2022-06-30
+B|2023|Total, non-consolidated (single segment)|767480000|116130000|2023-06-30
+B|2024|Total, non-consolidated (single segment)|716937000|76261000|2024-06-30
+B|2025|Total, non-consolidated (single segment)|686088000|37501000|2025-06-30
+B|2026|Total, non-consolidated (single segment)|710496000|-71488000|2026-06-30
