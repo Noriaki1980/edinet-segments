@@ -1,15 +1,15 @@
-#|6578|株式会社コレックホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
-B|2020|Sales outsourcing business, Reportable segment [member]|3729376000|124058000|2020-02-28
-B|2020|Iepla, Reportable segment [member]|471091000|-14517000|2020-02-28
-B|2020|Altema, Reportable segment [member]|552442000|-31524000|2020-02-28
+#|6578|株式会社コレックホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Sales outsourcing business|3729376000|124058000|2020-02-28
+B|2020|Iepla|471091000|-14517000|2020-02-28
+B|2020|Altema|552442000|-31524000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23901000|-51000|2020-02-28
-B|2020|Sales outsourcing business, Reportable segment [member]|3729376000|124058000|2020-02-29
-B|2020|Iepla, Reportable segment [member]|471091000|-14517000|2020-02-29
-B|2020|Altema, Reportable segment [member]|552442000|-31524000|2020-02-29
+B|2020|Sales outsourcing business|3729376000|124058000|2020-02-29
+B|2020|Iepla|471091000|-14517000|2020-02-29
+B|2020|Altema|552442000|-31524000|2020-02-29
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23901000|-51000|2020-02-29
-B|2021|Sales outsourcing business, Reportable segment [member]|2718829000|-761281000|2021-02-28
-B|2021|Iepla, Reportable segment [member]|467406000|-76800000|2021-02-28
-B|2021|Altema, Reportable segment [member]|854260000|-100261000|2021-02-28
+B|2021|Sales outsourcing business|2718829000|-761281000|2021-02-28
+B|2021|Iepla|467406000|-76800000|2021-02-28
+B|2021|Altema|854260000|-100261000|2021-02-28
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6866000|-6672000|2021-02-28
 B|2022|App development and operation business|21555000|-546992000|2022-02-28
 B|2022|Sales outsourcing business|3277552000|285086000|2022-02-28

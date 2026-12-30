@@ -1,5 +1,5 @@
-#|7071|株式会社アンビスホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 2 FYs
-B|2025|Ishinkan, Reportable segment [member]|48620000000|5925000000|2025-09-30
+#|7071|株式会社アンビスホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 2 FYs
+B|2025|Ishinkan|48620000000|5925000000|2025-09-30
 B|2025|Comprehensive Medical Support|553000000|237000000|2025-09-30
-B|2026|Ishinkan, Reportable segment [member]|48927000000|3264000000|2026-09-30
+B|2026|Ishinkan|48927000000|3264000000|2026-09-30
 B|2026|Comprehensive Medical Support|1193000000|773000000|2026-09-30

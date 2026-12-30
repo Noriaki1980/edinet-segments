@@ -1,21 +1,21 @@
-#|4633|サカタインクス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Printing inks and graphic arts materials (Japan),Reportable segments [member]|54960000000|2253000000|2017-12-31
-B|2017|Printing inks (Asia), Reportable segments [member]|30190000000|2347000000|2017-12-31
-B|2017|Printing inks (North America), Reportable segments [member]|42218000000|1830000000|2017-12-31
-B|2017|Printing inks (Europe), Reportable segments [member]|8739000000|25000000|2017-12-31
-B|2017|Digital and Specialty products, Reportable segments[member]|11240000000|1140000000|2017-12-31
+#|4633|サカタインクス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Printing inks and graphic arts materials (Japan)|54960000000|2253000000|2017-12-31
+B|2017|Printing inks (Asia)|30190000000|2347000000|2017-12-31
+B|2017|Printing inks (North America)|42218000000|1830000000|2017-12-31
+B|2017|Printing inks (Europe)|8739000000|25000000|2017-12-31
+B|2017|Digital and Specialty products|11240000000|1140000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9952000000|350000000|2017-12-31
-B|2018|Printing inks and graphic arts materials (Japan),Reportable segments [member]|54931000000|1125000000|2018-12-31
-B|2018|Printing inks (Asia), Reportable segments [member]|32012000000|1529000000|2018-12-31
-B|2018|Printing inks (North America), Reportable segments [member]|43439000000|992000000|2018-12-31
-B|2018|Printing inks (Europe), Reportable segments [member]|9239000000|-791000000|2018-12-31
-B|2018|Digital and Specialty products, Reportable segments[member]|12101000000|1222000000|2018-12-31
+B|2018|Printing inks and graphic arts materials (Japan)|54931000000|1125000000|2018-12-31
+B|2018|Printing inks (Asia)|32012000000|1529000000|2018-12-31
+B|2018|Printing inks (North America)|43439000000|992000000|2018-12-31
+B|2018|Printing inks (Europe)|9239000000|-791000000|2018-12-31
+B|2018|Digital and Specialty products|12101000000|1222000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10332000000|390000000|2018-12-31
-B|2019|Printing inks and graphic arts materials (Japan),Reportable segments [member]|51857000000|822000000|2019-12-31
-B|2019|Printing inks (Americas), Reportable segments [member]|47595000000|1945000000|2019-12-31
-B|2019|Digital and Specialty products, Reportable segments[member]|12359000000|926000000|2019-12-31
-B|2019|Printing inks (Asia), Reportable segments [member]|35204000000|2420000000|2019-12-31
-B|2019|Printing inks (Europe), Reportable segments [member]|9481000000|-985000000|2019-12-31
+B|2019|Printing inks and graphic arts materials (Japan)|51857000000|822000000|2019-12-31
+B|2019|Printing inks (Americas)|47595000000|1945000000|2019-12-31
+B|2019|Digital and Specialty products|12359000000|926000000|2019-12-31
+B|2019|Printing inks (Asia)|35204000000|2420000000|2019-12-31
+B|2019|Printing inks (Europe)|9481000000|-985000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10740000000|369000000|2019-12-31
 B|2020|Printing inks and graphic arts materials (Japan)|48056000000|983000000|2020-12-31
 B|2020|Printing inks (Americas)|48770000000|2953000000|2020-12-31

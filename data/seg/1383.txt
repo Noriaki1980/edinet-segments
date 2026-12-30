@@ -1,23 +1,23 @@
-#|1383|ベルグアース株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-10-31 · 9 FYs
-B|2017|Vegetable seedling production and sales, Reportable segments[member]|4345685000|364175000|2017-10-31
-B|2017|Agriculture and horticultural seed material sales, Reportable segment [member]|258139000|-12244000|2017-10-31
-B|2017|Overseas, Reportable segments [member]|18729000|-55241000|2017-10-31
+#|1383|ベルグアース株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
+B|2017|Vegetable seedling production and sales|4345685000|364175000|2017-10-31
+B|2017|Agriculture and horticultural seed material sales|258139000|-12244000|2017-10-31
+B|2017|Overseas|18729000|-55241000|2017-10-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|612000|-12095000|2017-10-31
-B|2018|Vegetable seedling production and sales, Reportable segments[member]|4601799000|427258000|2018-10-31
-B|2018|Agriculture and horticultural seed material sales, Reportable segment [member]|74981000|3150000|2018-10-31
-B|2018|Overseas, Reportable segments [member]|18450000|-47850000|2018-10-31
+B|2018|Vegetable seedling production and sales|4601799000|427258000|2018-10-31
+B|2018|Agriculture and horticultural seed material sales|74981000|3150000|2018-10-31
+B|2018|Overseas|18450000|-47850000|2018-10-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3276000|-22952000|2018-10-31
-B|2019|Vegetable seedling production and sales, Reportable segments[member]|4777203000|499894000|2019-10-31
-B|2019|Overseas, Reportable segments [member]|29304000|-42425000|2019-10-31
-B|2019|Agriculture and horticultural seed material sales, Reportable segment [member]|76587000|-5174000|2019-10-31
+B|2019|Vegetable seedling production and sales|4777203000|499894000|2019-10-31
+B|2019|Overseas|29304000|-42425000|2019-10-31
+B|2019|Agriculture and horticultural seed material sales|76587000|-5174000|2019-10-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2463000|-4173000|2019-10-31
-B|2020|Vegetable seedling and Seedling related, Reportable segment [member]|5063823000|371467000|2020-10-31
-B|2020|Overseas, Reportable segments [member]|48129000|-63828000|2020-10-31
-B|2020|Agriculture and horticultural seed material sales, Reportable segment [member]|85143000|-4452000|2020-10-31
-B|2021|Vegetable seedling and Seedling related, Reportable segment [member]|5131401000|459826000|2021-10-31
-B|2021|Overseas, Reportable segments [member]|29646000|-37099000|2021-10-31
-B|2021|Agriculture and horticultural seed material sales, Reportable segment [member]|79453000|1328000|2021-10-31
-B|2021|Retail, Reportable segment [member]|131632000|-11513000|2021-10-31
+B|2020|Vegetable seedling and Seedling related|5063823000|371467000|2020-10-31
+B|2020|Overseas|48129000|-63828000|2020-10-31
+B|2020|Agriculture and horticultural seed material sales|85143000|-4452000|2020-10-31
+B|2021|Vegetable seedling and Seedling related|5131401000|459826000|2021-10-31
+B|2021|Overseas|29646000|-37099000|2021-10-31
+B|2021|Agriculture and horticultural seed material sales|79453000|1328000|2021-10-31
+B|2021|Retail|131632000|-11513000|2021-10-31
 B|2022|Vegetable seedling and Seedling related|5058657000|438665000|2022-10-31
 B|2022|Wholesale|1040733000|-14999000|2022-10-31
 B|2022|Agriculture and horticultural seed material sales|108112000|1147000|2022-10-31

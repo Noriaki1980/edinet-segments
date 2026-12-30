@@ -1,38 +1,38 @@
-#|2784|アルフレッサ ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Ethical Pharmaceuticals Wholesaling business, Reportable segments [member]|2277544000000|35282000000|2018-03-31
-B|2018|Self-medication Products Wholesaling business, Reportable segments [member]|259401000000|2626000000|2018-03-31
-B|2018|Manufacturing business, Reportable segments [member]|32036000000|2832000000|2018-03-31
-B|2018|Medical-Related Business, Reportable segments [member]|33934000000|881000000|2018-03-31
+#|2784|アルフレッサ ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Ethical Pharmaceuticals Wholesaling business|2277544000000|35282000000|2018-03-31
+B|2018|Self-medication Products Wholesaling business|259401000000|2626000000|2018-03-31
+B|2018|Manufacturing business|32036000000|2832000000|2018-03-31
+B|2018|Medical-Related Business|33934000000|881000000|2018-03-31
 B|2018|Adjustments|1000000|134000000|2018-03-31
-B|2019|Ethical Pharmaceuticals Wholesaling business, Reportable segments [member]|2311312000000|40268000000|2019-03-31
-B|2019|Self-medication Products Wholesaling business, Reportable segments [member]|263493000000|2712000000|2019-03-31
-B|2019|Manufacturing business, Reportable segments [member]|30894000000|1559000000|2019-03-31
-B|2019|Medical-Related Business, Reportable segments [member]|34811000000|295000000|2019-03-31
-B|2020|Ethical Pharmaceuticals Wholesaling business, Reportable segments [member]|2360340000000|41709000000|2020-03-31
-B|2020|Self-medication Products Wholesaling business, Reportable segments [member]|268193000000|2886000000|2020-03-31
-B|2020|Manufacturing business, Reportable segments [member]|34338000000|2349000000|2020-03-31
-B|2020|Medical-Related Business, Reportable segments [member]|35638000000|428000000|2020-03-31
-B|2021|Ethical Pharmaceuticals Wholesaling business, Reportable segments [member]|2275576000000|18308000000|2021-03-31
-B|2021|Self-medication Products Wholesaling business, Reportable segments [member]|261099000000|2401000000|2021-03-31
-B|2021|Manufacturing business, Reportable segments [member]|33192000000|-144000000|2021-03-31
-B|2021|Medical-Related Business, Reportable segments [member]|33300000000|-369000000|2021-03-31
-B|2022|Ethical Pharmaceuticals Wholesaling business, Reportable segments [member]|2272357000000|24839000000|2022-03-31
-B|2022|Self-medication Products Wholesaling business, Reportable segments [member]|244212000000|1869000000|2022-03-31
-B|2022|Manufacturing business, Reportable segments [member]|34605000000|1867000000|2022-03-31
-B|2022|Medical-Related Business, Reportable segments [member]|34468000000|183000000|2022-03-31
+B|2019|Ethical Pharmaceuticals Wholesaling business|2311312000000|40268000000|2019-03-31
+B|2019|Self-medication Products Wholesaling business|263493000000|2712000000|2019-03-31
+B|2019|Manufacturing business|30894000000|1559000000|2019-03-31
+B|2019|Medical-Related Business|34811000000|295000000|2019-03-31
+B|2020|Ethical Pharmaceuticals Wholesaling business|2360340000000|41709000000|2020-03-31
+B|2020|Self-medication Products Wholesaling business|268193000000|2886000000|2020-03-31
+B|2020|Manufacturing business|34338000000|2349000000|2020-03-31
+B|2020|Medical-Related Business|35638000000|428000000|2020-03-31
+B|2021|Ethical Pharmaceuticals Wholesaling business|2275576000000|18308000000|2021-03-31
+B|2021|Self-medication Products Wholesaling business|261099000000|2401000000|2021-03-31
+B|2021|Manufacturing business|33192000000|-144000000|2021-03-31
+B|2021|Medical-Related Business|33300000000|-369000000|2021-03-31
+B|2022|Ethical Pharmaceuticals Wholesaling business|2272357000000|24839000000|2022-03-31
+B|2022|Self-medication Products Wholesaling business|244212000000|1869000000|2022-03-31
+B|2022|Manufacturing business|34605000000|1867000000|2022-03-31
+B|2022|Medical-Related Business|34468000000|183000000|2022-03-31
 B|2023|Ethical Pharmaceuticals Wholesaling business|2378531000000|26970000000|2023-03-31
 B|2023|Self-medication Products Wholesaling business|246152000000|2110000000|2023-03-31
 B|2023|Manufacturing business|35183000000|420000000|2023-03-31
 B|2023|Medical-Related Business|36202000000|330000000|2023-03-31
 B|2024|Ethical Pharmaceuticals Wholesaling business|2521906000000|33091000000|2024-03-31
 B|2024|Self-medication Products Wholesaling business|262344000000|2683000000|2024-03-31
-B|2024|Manufacturing business, Reportable segments [member]|37594000000|1894000000|2024-03-31
+B|2024|Manufacturing business|37594000000|1894000000|2024-03-31
 B|2024|Medical-Related Business|36654000000|713000000|2024-03-31
 B|2025|Ethical Pharmaceuticals Wholesaling business|2621062000000|33055000000|2025-03-31
 B|2025|Self-medication Products Wholesaling business|265275000000|2950000000|2025-03-31
 B|2025|Manufacturing business|37690000000|1294000000|2025-03-31
 B|2025|Medical-Related Business|37023000000|596000000|2025-03-31
-B|2026|Ethical Pharmaceuticals Wholesaling business, Reportable segments [member]|2763082000000|33297000000|2026-03-31
-B|2026|Self-medication Products Wholesaling business, Reportable segments [member]|266626000000|3012000000|2026-03-31
-B|2026|Manufacturing business, Reportable segments [member]|37181000000|1203000000|2026-03-31
+B|2026|Ethical Pharmaceuticals Wholesaling business|2763082000000|33297000000|2026-03-31
+B|2026|Self-medication Products Wholesaling business|266626000000|3012000000|2026-03-31
+B|2026|Manufacturing business|37181000000|1203000000|2026-03-31
 B|2026|Dispensing Pharmacy and Related businesses|37174000000|499000000|2026-03-31

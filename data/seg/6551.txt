@@ -1,18 +1,18 @@
-#|6551|株式会社ツナググループ・ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
-B|2018|Personnel service business, Reportable segment [member]|6304449000|1862000|2018-09-30
-B|2018|Media service business, Reportable segment [member]|1625440000|207920000|2018-09-30
-B|2018|Retail service business, Reportable segment [member]|738831000|-8305000|2018-09-30
-B|2019|HR, Reportable segment [member]|5931549000|98274000|2019-09-30
-B|2019|Media technology business, Reportable segment [member]|3186265000|142270000|2019-09-30
-B|2019|Stuffing business, Reportable segment [member]|1469889000|-57835000|2019-09-30
+#|6551|株式会社ツナググループ・ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Personnel service business|6304449000|1862000|2018-09-30
+B|2018|Media service business|1625440000|207920000|2018-09-30
+B|2018|Retail service business|738831000|-8305000|2018-09-30
+B|2019|HR|5931549000|98274000|2019-09-30
+B|2019|Media technology business|3186265000|142270000|2019-09-30
+B|2019|Stuffing business|1469889000|-57835000|2019-09-30
 B|2019|Adjustments|29345000|37302000|2019-09-30
-B|2020|HR, Reportable segment [member]|2933011000|-84850000|2020-09-30
-B|2020|Media technology business, Reportable segment [member]|6028443000|-305224000|2020-09-30
-B|2020|Stuffing business, Reportable segment [member]|3127654000|-137457000|2020-09-30
+B|2020|HR|2933011000|-84850000|2020-09-30
+B|2020|Media technology business|6028443000|-305224000|2020-09-30
+B|2020|Stuffing business|3127654000|-137457000|2020-09-30
 B|2020|Adjustments|9856000|-82930000|2020-09-30
-B|2021|HR, Reportable segment [member]|2374775000|-62797000|2021-09-30
-B|2021|Media technology business, Reportable segment [member]|5843370000|-59105000|2021-09-30
-B|2021|Stuffing business, Reportable segment [member]|2757600000|-46945000|2021-09-30
+B|2021|HR|2374775000|-62797000|2021-09-30
+B|2021|Media technology business|5843370000|-59105000|2021-09-30
+B|2021|Stuffing business|2757600000|-46945000|2021-09-30
 B|2021|Adjustments|49962000|63799000|2021-09-30
 B|2022|Human capital business|10061492000|225527000|2022-09-30
 B|2022|Stuffing business|2652065000|-27863000|2022-09-30
@@ -21,7 +21,7 @@ B|2023|Human capital business|11184740000|491907000|2023-09-30
 B|2023|Stuffing business|3839585000|-18116000|2023-09-30
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2980000|69560000|2023-09-30
 B|2024|Human capital business|12522406000|1274784000|2024-09-30
-B|2024|Stuffing business, Reportable segment [member]|3864857000|-105756000|2024-09-30
+B|2024|Stuffing business|3864857000|-105756000|2024-09-30
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1463000|-539072000|2024-09-30
 B|2025|Human capital business|13861596000|1830250000|2025-09-30
 B|2025|Stuffing business|4374192000|-116319000|2025-09-30

@@ -1,5 +1,5 @@
-#|6494|株式会社ＮＦＫホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Industrial furnace and combustion equipment, Reportable segments [member]|2367403000|-118056000|2018-03-31
+#|6494|株式会社ＮＦＫホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Industrial furnace and combustion equipment|2367403000|-118056000|2018-03-31
 B|2018|Other|1800000|265314000|2018-03-31
 B|2019|Industrial furnace and combustion equipment|2500818000|42811000|2019-03-31
 B|2019|Other|1800000|244592000|2019-03-31

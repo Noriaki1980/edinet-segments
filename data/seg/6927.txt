@@ -1,22 +1,22 @@
-#|6927|ヘリオス テクノ ホールディング株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Lamp Business, Reportable segment [member]|3578945000|3561000|2018-03-31
-B|2018|Manufacturing Equipment Business, Reportable segment [member]|15402442000|3236658000|2018-03-31
-B|2018|Staffing Services Business, Reportable segments[member]|4502109000|217495000|2018-03-31
-B|2019|Lamp Business, Reportable segment [member]|3315251000|-58956000|2019-03-31
-B|2019|Manufacturing Equipment Business, Reportable segment [member]|14591051000|2644768000|2019-03-31
-B|2019|Staffing Services Business, Reportable segments[member]|5183880000|258798000|2019-03-31
-B|2020|Lamp Business, Reportable segment [member]|3173908000|-56163000|2020-03-31
-B|2020|Manufacturing Equipment Business, Reportable segment [member]|6686028000|807429000|2020-03-31
-B|2020|Staffing Services Business, Reportable segments[member]|4136409000|200816000|2020-03-31
-B|2021|Lamp Business, Reportable segment [member]|2988581000|259811000|2021-03-31
-B|2021|Manufacturing Equipment Business, Reportable segment [member]|5091094000|678958000|2021-03-31
-B|2022|Lamp Business, Reportable segment [member]|2442839000|42587000|2022-03-31
-B|2022|Manufacturing Equipment Business, Reportable segment [member]|6509642000|842411000|2022-03-31
-B|2023|Lamp Business, Reportable segment [member]|2490570000|-19399000|2023-03-31
-B|2023|Manufacturing Equipment Business, Reportable segment [member]|5496976000|893455000|2023-03-31
+#|6927|ヘリオス テクノ ホールディング株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Lamp Business|3578945000|3561000|2018-03-31
+B|2018|Manufacturing Equipment Business|15402442000|3236658000|2018-03-31
+B|2018|Staffing Services Business|4502109000|217495000|2018-03-31
+B|2019|Lamp Business|3315251000|-58956000|2019-03-31
+B|2019|Manufacturing Equipment Business|14591051000|2644768000|2019-03-31
+B|2019|Staffing Services Business|5183880000|258798000|2019-03-31
+B|2020|Lamp Business|3173908000|-56163000|2020-03-31
+B|2020|Manufacturing Equipment Business|6686028000|807429000|2020-03-31
+B|2020|Staffing Services Business|4136409000|200816000|2020-03-31
+B|2021|Lamp Business|2988581000|259811000|2021-03-31
+B|2021|Manufacturing Equipment Business|5091094000|678958000|2021-03-31
+B|2022|Lamp Business|2442839000|42587000|2022-03-31
+B|2022|Manufacturing Equipment Business|6509642000|842411000|2022-03-31
+B|2023|Lamp Business|2490570000|-19399000|2023-03-31
+B|2023|Manufacturing Equipment Business|5496976000|893455000|2023-03-31
 B|2024|Lamp Business|2659229000|273765000|2024-03-31
-B|2024|Manufacturing Equipment Business, Reportable segment [member]|8211843000|1631058000|2024-03-31
+B|2024|Manufacturing Equipment Business|8211843000|1631058000|2024-03-31
 B|2025|Lamp Business|2002266000|-7436000|2025-03-31
 B|2025|Manufacturing Equipment Business|7867731000|1540361000|2025-03-31
 B|2026|Lamp Business|2667024000|327478000|2026-03-31
-B|2026|Manufacturing Equipment Business, Reportable segment [member]|11521744000|2083127000|2026-03-31
+B|2026|Manufacturing Equipment Business|11521744000|2083127000|2026-03-31

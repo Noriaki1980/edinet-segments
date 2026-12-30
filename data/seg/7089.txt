@@ -1,5 +1,5 @@
-#|7089|フォースタートアップス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 2 FYs
+#|7089|フォースタートアップス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 2 FYs
 B|2025|Human Capital|3122957000|1308331000|2025-03-31
-B|2025|Open Innovation, Reportable segment [member]|570809000|94213000|2025-03-31
+B|2025|Open Innovation|570809000|94213000|2025-03-31
 B|2026|Human Capital|4476024000|2013891000|2026-03-31
-B|2026|Open Innovation, Reportable segment [member]|792580000|237696000|2026-03-31
+B|2026|Open Innovation|792580000|237696000|2026-03-31

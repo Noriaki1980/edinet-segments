@@ -1,12 +1,12 @@
-#|6834|株式会社精工技研|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Precision machinery related products[member]|7686568000|493931000|2018-03-31
-B|2018|Optical related products, Reportable segments[member]|5860539000|436832000|2018-03-31
-B|2019|Precision machinery related products[member]|8729058000|753221000|2019-03-31
-B|2019|Optical related products, Reportable segments[member]|6773325000|865836000|2019-03-31
-B|2020|Precision machinery related products[member]|8808078000|809228000|2020-03-31
-B|2020|Optical related products, Reportable segments[member]|6921596000|804919000|2020-03-31
-B|2021|Precision machinery related products[member]|8675946000|652227000|2021-03-31
-B|2021|Optical related products, Reportable segments[member]|6142083000|672499000|2021-03-31
+#|6834|株式会社精工技研|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Precision machinery related products|7686568000|493931000|2018-03-31
+B|2018|Optical related products|5860539000|436832000|2018-03-31
+B|2019|Precision machinery related products|8729058000|753221000|2019-03-31
+B|2019|Optical related products|6773325000|865836000|2019-03-31
+B|2020|Precision machinery related products|8808078000|809228000|2020-03-31
+B|2020|Optical related products|6921596000|804919000|2020-03-31
+B|2021|Precision machinery related products|8675946000|652227000|2021-03-31
+B|2021|Optical related products|6142083000|672499000|2021-03-31
 B|2022|Precision machinery related products|8478455000|381670000|2022-03-31
 B|2022|Optical related products|7710341000|1143121000|2022-03-31
 B|2023|Precision machinery related products|8303093000|392606000|2023-03-31

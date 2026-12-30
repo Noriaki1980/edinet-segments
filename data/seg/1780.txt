@@ -1,22 +1,22 @@
-#|1780|株式会社ヤマウラ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Construction business, Reportable segments[member]|11601158000|1225363000|2018-03-31
-B|2018|Engineering business, Reportable segments[member]|1105862000|92210000|2018-03-31
-B|2018|Development business and other, Reportable segments[member]|1428506000|120592000|2018-03-31
-B|2019|Construction business, Reportable segments[member]|25797756000|2650560000|2019-03-31
-B|2019|Engineering business, Reportable segments[member]|2334141000|111989000|2019-03-31
-B|2019|Development business and other, Reportable segments[member]|4173971000|-87110000|2019-03-31
-B|2020|Construction business, Reportable segments[member]|17997806000|1244779000|2020-03-31
-B|2020|Engineering business, Reportable segments[member]|2336599000|305640000|2020-03-31
-B|2020|Development business and other, Reportable segments[member]|3434946000|257236000|2020-03-31
-B|2021|Construction business, Reportable segments[member]|20310798000|1525092000|2021-03-31
-B|2021|Engineering business, Reportable segments[member]|2776312000|464913000|2021-03-31
-B|2021|Development business and other, Reportable segments[member]|1742248000|-68723000|2021-03-31
+#|1780|株式会社ヤマウラ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction business|11601158000|1225363000|2018-03-31
+B|2018|Engineering business|1105862000|92210000|2018-03-31
+B|2018|Development business and other|1428506000|120592000|2018-03-31
+B|2019|Construction business|25797756000|2650560000|2019-03-31
+B|2019|Engineering business|2334141000|111989000|2019-03-31
+B|2019|Development business and other|4173971000|-87110000|2019-03-31
+B|2020|Construction business|17997806000|1244779000|2020-03-31
+B|2020|Engineering business|2336599000|305640000|2020-03-31
+B|2020|Development business and other|3434946000|257236000|2020-03-31
+B|2021|Construction business|20310798000|1525092000|2021-03-31
+B|2021|Engineering business|2776312000|464913000|2021-03-31
+B|2021|Development business and other|1742248000|-68723000|2021-03-31
 B|2022|Construction business|22903513000|2143762000|2022-03-31
 B|2022|Engineering business|2491298000|366453000|2022-03-31
-B|2022|Development business and other, Reportable segments[member]|2551558000|94596000|2022-03-31
+B|2022|Development business and other|2551558000|94596000|2022-03-31
 B|2023|Construction business|24105597000|2612063000|2023-03-31
 B|2023|Engineering business|2477575000|360605000|2023-03-31
-B|2023|Development business and other, Reportable segments[member]|4798588000|459909000|2023-03-31
+B|2023|Development business and other|4798588000|459909000|2023-03-31
 B|2024|Construction business|29575919000|3549645000|2024-03-31
 B|2024|Engineering business|3555306000|584582000|2024-03-31
 B|2024|Development business and other|4415370000|422675000|2024-03-31
@@ -24,5 +24,5 @@ B|2025|Construction business|28636728000|4358190000|2025-03-31
 B|2025|Engineering business|4005160000|668377000|2025-03-31
 B|2025|Development business and other|2971884000|225446000|2025-03-31
 B|2026|Construction business|35471200000|5145291000|2026-03-31
-B|2026|Engineering business, Reportable segments[member]|3069332000|548461000|2026-03-31
+B|2026|Engineering business|3069332000|548461000|2026-03-31
 B|2026|Development business and other|1985987000|59152000|2026-03-31

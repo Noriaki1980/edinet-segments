@@ -1,27 +1,27 @@
-#|3569|セーレン株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Automotive Interior, Reportable segment [member]|67191000000|6680000000|2018-03-31
-B|2018|High fashion, Reportable segments [member]|24868000000|750000000|2018-03-31
-B|2018|Electronics, Reportable segments[member]|7910000000|1859000000|2018-03-31
-B|2018|Environment and Life Materials, Reportable segment [member]|7523000000|842000000|2018-03-31
-B|2018|Medical, Reportable segments[member]|6362000000|1560000000|2018-03-31
+#|3569|セーレン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automotive Interior|67191000000|6680000000|2018-03-31
+B|2018|High fashion|24868000000|750000000|2018-03-31
+B|2018|Electronics|7910000000|1859000000|2018-03-31
+B|2018|Environment and Life Materials|7523000000|842000000|2018-03-31
+B|2018|Medical|6362000000|1560000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|917000000|518000000|2018-03-31
-B|2019|Automotive Interior, Reportable segment [member]|73828000000|6398000000|2019-03-31
-B|2019|High fashion, Reportable segments [member]|25398000000|1052000000|2019-03-31
-B|2019|Electronics, Reportable segments[member]|8395000000|2161000000|2019-03-31
-B|2019|Environment and Life Materials, Reportable segment [member]|8016000000|903000000|2019-03-31
-B|2019|Medical, Reportable segments[member]|6149000000|1178000000|2019-03-31
+B|2019|Automotive Interior|73828000000|6398000000|2019-03-31
+B|2019|High fashion|25398000000|1052000000|2019-03-31
+B|2019|Electronics|8395000000|2161000000|2019-03-31
+B|2019|Environment and Life Materials|8016000000|903000000|2019-03-31
+B|2019|Medical|6149000000|1178000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|914000000|542000000|2019-03-31
-B|2020|Automotive Interior, Reportable segment [member]|69766000000|6278000000|2020-03-31
-B|2020|High fashion, Reportable segments [member]|24681000000|1101000000|2020-03-31
-B|2020|Electronics, Reportable segments[member]|10785000000|1788000000|2020-03-31
-B|2020|Environment and Life Materials, Reportable segment [member]|8261000000|883000000|2020-03-31
-B|2020|Medical, Reportable segments[member]|5870000000|1411000000|2020-03-31
+B|2020|Automotive Interior|69766000000|6278000000|2020-03-31
+B|2020|High fashion|24681000000|1101000000|2020-03-31
+B|2020|Electronics|10785000000|1788000000|2020-03-31
+B|2020|Environment and Life Materials|8261000000|883000000|2020-03-31
+B|2020|Medical|5870000000|1411000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|894000000|542000000|2020-03-31
-B|2021|Automotive Interior, Reportable segment [member]|58845000000|6596000000|2021-03-31
-B|2021|High fashion, Reportable segments [member]|16378000000|-338000000|2021-03-31
-B|2021|Electronics, Reportable segments[member]|9501000000|1278000000|2021-03-31
-B|2021|Environment and Life Materials, Reportable segment [member]|7294000000|747000000|2021-03-31
-B|2021|Medical, Reportable segments[member]|5805000000|1148000000|2021-03-31
+B|2021|Automotive Interior|58845000000|6596000000|2021-03-31
+B|2021|High fashion|16378000000|-338000000|2021-03-31
+B|2021|Electronics|9501000000|1278000000|2021-03-31
+B|2021|Environment and Life Materials|7294000000|747000000|2021-03-31
+B|2021|Medical|5805000000|1148000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|862000000|503000000|2021-03-31
 B|2022|Automotive Interior|64446000000|7635000000|2022-03-31
 B|2022|High fashion|18628000000|178000000|2022-03-31
@@ -33,13 +33,13 @@ B|2023|Automotive Interior|82085000000|9108000000|2023-03-31
 B|2023|High fashion|21542000000|763000000|2023-03-31
 B|2023|Electronics|11043000000|1896000000|2023-03-31
 B|2023|Environment and Life Materials|9703000000|998000000|2023-03-31
-B|2023|Medical, Reportable segments[member]|7111000000|1066000000|2023-03-31
+B|2023|Medical|7111000000|1066000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|878000000|510000000|2023-03-31
 B|2024|Automotive Interior|93914000000|10707000000|2024-03-31
 B|2024|High fashion|20245000000|997000000|2024-03-31
-B|2024|Electronics, Reportable segments[member]|9900000000|1548000000|2024-03-31
+B|2024|Electronics|9900000000|1548000000|2024-03-31
 B|2024|Environment and Life Materials|9532000000|945000000|2024-03-31
-B|2024|Medical, Reportable segments[member]|7456000000|886000000|2024-03-31
+B|2024|Medical|7456000000|886000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|865000000|465000000|2024-03-31
 B|2025|Automotive Interior|109816000000|13954000000|2025-03-31
 B|2025|High fashion|21911000000|1544000000|2025-03-31
@@ -48,8 +48,8 @@ B|2025|Environment and Life Materials|9714000000|875000000|2025-03-31
 B|2025|Medical|6786000000|690000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|727000000|517000000|2025-03-31
 B|2026|Automotive Interior|115258000000|16199000000|2026-03-31
-B|2026|High fashion, Reportable segments [member]|21324000000|1411000000|2026-03-31
+B|2026|High fashion|21324000000|1411000000|2026-03-31
 B|2026|Electronics|13388000000|3086000000|2026-03-31
-B|2026|Environment and Life Materials, Reportable segment [member]|13284000000|1033000000|2026-03-31
+B|2026|Environment and Life Materials|13284000000|1033000000|2026-03-31
 B|2026|Medical|6676000000|739000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1832000000|558000000|2026-03-31

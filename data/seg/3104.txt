@@ -1,20 +1,20 @@
-#|3104|富士紡ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Abrasive, Reportable segments [member]|10642000000|2251000000|2018-03-31
-B|2018|Chemical industry products, Reportable segments [member]|9716000000|606000000|2018-03-31
-B|2018|Fiber, Reportable segments [member]|12376000000|971000000|2018-03-31
+#|3104|富士紡ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Abrasive|10642000000|2251000000|2018-03-31
+B|2018|Chemical industry products|9716000000|606000000|2018-03-31
+B|2018|Fiber|12376000000|971000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3155000000|160000000|2018-03-31
-B|2019|Abrasive, Reportable segments [member]|10733000000|2081000000|2019-03-31
-B|2019|Fiber, Reportable segments [member]|11550000000|636000000|2019-03-31
+B|2019|Abrasive|10733000000|2081000000|2019-03-31
+B|2019|Fiber|11550000000|636000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3508000000|143000000|2019-03-31
-B|2019|Chemical industry products, Reportable segments [member]|11305000000|919000000|2019-03-31
-B|2020|Abrasive, Reportable segments [member]|11695000000|2540000000|2020-03-31
-B|2020|Fiber, Reportable segments [member]|9753000000|162000000|2020-03-31
+B|2019|Chemical industry products|11305000000|919000000|2019-03-31
+B|2020|Abrasive|11695000000|2540000000|2020-03-31
+B|2020|Fiber|9753000000|162000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3952000000|110000000|2020-03-31
-B|2020|Chemical industry products, Reportable segments [member]|13300000000|1265000000|2020-03-31
-B|2021|Abrasive, Reportable segments [member]|13168000000|3533000000|2021-03-31
-B|2021|Fiber, Reportable segments [member]|7067000000|224000000|2021-03-31
+B|2020|Chemical industry products|13300000000|1265000000|2020-03-31
+B|2021|Abrasive|13168000000|3533000000|2021-03-31
+B|2021|Fiber|7067000000|224000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3032000000|143000000|2021-03-31
-B|2021|Chemical industry products, Reportable segments [member]|13664000000|1383000000|2021-03-31
+B|2021|Chemical industry products|13664000000|1383000000|2021-03-31
 B|2022|Abrasive|15137000000|3682000000|2022-03-31
 B|2022|Lifestyle Apparel|6988000000|759000000|2022-03-31
 B|2022|Chemical industry products|11407000000|1367000000|2022-03-31
@@ -34,4 +34,4 @@ B|2025|Chemical industry products|13474000000|1217000000|2025-03-31
 B|2026|Abrasive|22561000000|6385000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2930000000|-98000000|2026-03-31
 B|2026|Chemical industry products|14113000000|1417000000|2026-03-31
-B|2026|Lifestyle Apparel, Reportable segment [member]|6323000000|438000000|2026-03-31
+B|2026|Lifestyle Apparel|6323000000|438000000|2026-03-31

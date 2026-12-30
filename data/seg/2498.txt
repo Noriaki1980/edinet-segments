@@ -1,4 +1,4 @@
-#|2498|株式会社オリエンタルコンサルタンツホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
+#|2498|株式会社オリエンタルコンサルタンツホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
 B|2018|infra management Service|44759753000|1748276000|2018-09-30
 B|2018|environment management Service|7239461000|157812000|2018-09-30
 B|2018|Other|1201769000|77457000|2018-09-30

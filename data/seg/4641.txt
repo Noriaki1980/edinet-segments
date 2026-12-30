@@ -1,4 +1,4 @@
-#|4641|株式会社アルプス技研|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+#|4641|株式会社アルプス技研|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
 B|2017|outsourcing service|28745008000|3191319000|2017-12-31
 B|2017|global service|1515227000|43680000|2017-12-31
 B|2018|outsourcing service|31397335000|3460959000|2018-12-31
@@ -7,12 +7,12 @@ B|2019|outsourcing service|33911160000|3831052000|2019-12-31
 B|2019|global service|2460134000|180758000|2019-12-31
 B|2020|outsourcing service|34715400000|3430032000|2020-12-31
 B|2020|global service|1038332000|207998000|2020-12-31
-B|2021|Outsourcing service, Reportable segment [member]|37519511000|3671640000|2021-12-31
-B|2021|Global service, Reportable segment [member]|1742066000|201721000|2021-12-31
-B|2022|Outsourcing service, Reportable segment [member]|40141746000|4430158000|2022-12-31
-B|2022|Global service, Reportable segment [member]|3505952000|216386000|2022-12-31
-B|2023|Outsourcing service, Reportable segment [member]|42688153000|4548440000|2023-12-31
-B|2023|Global service, Reportable segment [member]|3527883000|431507000|2023-12-31
+B|2021|Outsourcing service|37519511000|3671640000|2021-12-31
+B|2021|Global service|1742066000|201721000|2021-12-31
+B|2022|Outsourcing service|40141746000|4430158000|2022-12-31
+B|2022|Global service|3505952000|216386000|2022-12-31
+B|2023|Outsourcing service|42688153000|4548440000|2023-12-31
+B|2023|Global service|3527883000|431507000|2023-12-31
 B|2024|Outsourcing service|45754300000|4882750000|2024-12-31
 B|2024|Global service|4017163000|342706000|2024-12-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|87069000|-68676000|2024-12-31

@@ -1,21 +1,21 @@
-#|4570|株式会社免疫生物研究所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Diagnosis and reagent, Reportable segments [member]|601156000|127506000|2018-03-31
-B|2018|Gene recombination silkworm, Reportable segments [member]|21744000|-179240000|2018-03-31
-B|2018|Inspection, Reportable segments [member]|114118000|10634000|2018-03-31
-B|2018|Cosmetics, Reportable segments [member]|21267000|-8651000|2018-03-31
-B|2019|Diagnosis and reagent, Reportable segments [member]|582778000|67079000|2019-03-31
-B|2019|Gene recombination silkworm, Reportable segments [member]|30232000|-247914000|2019-03-31
-B|2019|Inspection, Reportable segments [member]|125400000|12847000|2019-03-31
-B|2019|Cosmetics, Reportable segments [member]|42803000|-6654000|2019-03-31
-B|2020|Diagnosis and reagent, Reportable segments [member]|468614000|-124457000|2020-03-31
-B|2020|Gene recombination silkworm, Reportable segments [member]|25245000|-391891000|2020-03-31
-B|2020|Inspection, Reportable segments [member]|69959000|-26227000|2020-03-31
-B|2020|Cosmetics, Reportable segments [member]|12873000|-53741000|2020-03-31
-B|2021|Diagnosis and reagent, Reportable segments [member]|482244000|23434000|2021-03-31
-B|2021|Gene recombination silkworm, Reportable segments [member]|29797000|-234514000|2021-03-31
-B|2021|Inspection, Reportable segments [member]|76560000|-17043000|2021-03-31
-B|2021|Cosmetics, Reportable segments [member]|14146000|-13820000|2021-03-31
-B|2022|Immunity Related, Reportable segment [member]|634223000|-14958000|2022-03-31
+#|4570|株式会社免疫生物研究所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Diagnosis and reagent|601156000|127506000|2018-03-31
+B|2018|Gene recombination silkworm|21744000|-179240000|2018-03-31
+B|2018|Inspection|114118000|10634000|2018-03-31
+B|2018|Cosmetics|21267000|-8651000|2018-03-31
+B|2019|Diagnosis and reagent|582778000|67079000|2019-03-31
+B|2019|Gene recombination silkworm|30232000|-247914000|2019-03-31
+B|2019|Inspection|125400000|12847000|2019-03-31
+B|2019|Cosmetics|42803000|-6654000|2019-03-31
+B|2020|Diagnosis and reagent|468614000|-124457000|2020-03-31
+B|2020|Gene recombination silkworm|25245000|-391891000|2020-03-31
+B|2020|Inspection|69959000|-26227000|2020-03-31
+B|2020|Cosmetics|12873000|-53741000|2020-03-31
+B|2021|Diagnosis and reagent|482244000|23434000|2021-03-31
+B|2021|Gene recombination silkworm|29797000|-234514000|2021-03-31
+B|2021|Inspection|76560000|-17043000|2021-03-31
+B|2021|Cosmetics|14146000|-13820000|2021-03-31
+B|2022|Immunity Related|634223000|-14958000|2022-03-31
 B|2022|Cosmetics|13352000|-12565000|2022-03-31
 B|2023|Immunity Related|790600000|152132000|2023-03-31
 B|2023|Cosmetics|4021000|-13344000|2023-03-31

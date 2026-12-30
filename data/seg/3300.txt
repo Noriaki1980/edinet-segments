@@ -1,4 +1,4 @@
-#|3300|株式会社アンビションDXホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 9 FYs
+#|3300|株式会社アンビションDXホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Property management business|12777304000|1024108000|2018-06-30
 B|2018|Real estates agency business|1011730000|114819000|2018-06-30
 B|2018|Invest business|9356543000|1143417000|2018-06-30
@@ -11,27 +11,27 @@ B|2020|Property management business|14769225000|1283599000|2020-06-30
 B|2020|Real estates agency business|563646000|-95731000|2020-06-30
 B|2020|Invest business|11632575000|1310022000|2020-06-30
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|448611000|-183157000|2020-06-30
-B|2021|Property management business,Reportable segment [member]|15515074000|1120297000|2021-06-30
-B|2021|Real estates agency business,Reportable segment [member]|741127000|73111000|2021-06-30
-B|2021|Invest business,Reportable segment [member]|13817764000|1473476000|2021-06-30
+B|2021|Property management business|15515074000|1120297000|2021-06-30
+B|2021|Real estates agency business|741127000|73111000|2021-06-30
+B|2021|Invest business|13817764000|1473476000|2021-06-30
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|455646000|-259334000|2021-06-30
-B|2022|Leasing DX Property Management Business, Reportable segment [member]|17167530000|1039286000|2022-06-30
-B|2022|(Leasing DX Leasing Brokerage Business, Reportable segment [member]|762794000|99649000|2022-06-30
-B|2022|Sales/Purchase DX Investment Business, Reportable segment [member]|12641669000|1570418000|2022-06-30
-B|2022|Incubation business, Reportable segment [member]|559442000|524242000|2022-06-30
+B|2022|Leasing DX Property Management Business|17167530000|1039286000|2022-06-30
+B|2022|(Leasing DX Leasing Brokerage Business|762794000|99649000|2022-06-30
+B|2022|Sales/Purchase DX Investment Business|12641669000|1570418000|2022-06-30
+B|2022|Incubation business|559442000|524242000|2022-06-30
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|476378000|-213125000|2022-06-30
-B|2023|Leasing DX Property Management Business, Reportable segment [member]|19156654000|1466011000|2023-06-30
-B|2023|(Leasing DX Leasing Brokerage Business, Reportable segment [member]|865399000|28831000|2023-06-30
-B|2023|Sales/Purchase DX Investment Business, Reportable segment [member]|15558287000|1860135000|2023-06-30
-B|2023|Incubation business, Reportable segment [member]|63437000|12024000|2023-06-30
+B|2023|Leasing DX Property Management Business|19156654000|1466011000|2023-06-30
+B|2023|(Leasing DX Leasing Brokerage Business|865399000|28831000|2023-06-30
+B|2023|Sales/Purchase DX Investment Business|15558287000|1860135000|2023-06-30
+B|2023|Incubation business|63437000|12024000|2023-06-30
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|595512000|-93245000|2023-06-30
-B|2024|Leasing DX Property Management Business, Reportable segment [member]|20232459000|1954420000|2024-06-30
-B|2024|(Leasing DX Leasing Brokerage Business, Reportable segment [member]|920346000|13619000|2024-06-30
+B|2024|Leasing DX Property Management Business|20232459000|1954420000|2024-06-30
+B|2024|(Leasing DX Leasing Brokerage Business|920346000|13619000|2024-06-30
 B|2024|Sales/Purchase DX Investment Business|19627613000|2709038000|2024-06-30
 B|2024|Incubation business|154500000|32740000|2024-06-30
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1130473000|-28283000|2024-06-30
 B|2025|Leasing DX Property Management Business|21649995000|2411401000|2025-06-30
-B|2025|(Leasing DX Leasing Brokerage Business, Reportable segment [member]|1020221000|54708000|2025-06-30
+B|2025|(Leasing DX Leasing Brokerage Business|1020221000|54708000|2025-06-30
 B|2025|Sales/Purchase DX Investment Business|28061763000|3833884000|2025-06-30
 B|2025|Incubation business|9317000|-36779000|2025-06-30
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1631025000|49155000|2025-06-30

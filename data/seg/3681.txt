@@ -1,4 +1,4 @@
-#|3681|株式会社ブイキューブ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 8 FYs
+#|3681|株式会社ブイキューブ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 8 FYs
 B|2018|Visual Communication Segment|4132596000|580181000|2018-12-31
 B|2018|Learning Management System Segment|1776563000|99451000|2018-12-31
 B|2018|Appliance Segment|2051519000|66938000|2018-12-31

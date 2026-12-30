@@ -1,4 +1,4 @@
-#|8074|株式会社ＹＵＡＳＡ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8074|株式会社ＹＵＡＳＡ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Industrial equipment and tools|70418000000|2123000000|2018-03-31
 B|2018|Machine tools|114843000000|5213000000|2018-03-31
 B|2018|Housing, air and fluidic control|144820000000|4905000000|2018-03-31

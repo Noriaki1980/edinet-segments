@@ -1,19 +1,19 @@
-#|9020|東日本旅客鉄道株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Transportation, Reportable segment [member]|2017876000000|340412000000|2018-03-31
-B|2018|Trading and Service, Reportable segment [member]|514962000000|38998000000|2018-03-31
-B|2018|Real estate and Hotel, Reportable segment [member]|340144000000|80986000000|2018-03-31
+#|9020|東日本旅客鉄道株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Transportation|2017876000000|340412000000|2018-03-31
+B|2018|Trading and Service|514962000000|38998000000|2018-03-31
+B|2018|Real estate and Hotel|340144000000|80986000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|77172000000|22588000000|2018-03-31
-B|2019|Transportation, Reportable segment [member]|2038195000000|341945000000|2019-03-31
-B|2019|Trading and Service, Reportable segment [member]|521877000000|39230000000|2019-03-31
-B|2019|Real estate and Hotel, Reportable segment [member]|349013000000|81420000000|2019-03-31
+B|2019|Transportation|2038195000000|341945000000|2019-03-31
+B|2019|Trading and Service|521877000000|39230000000|2019-03-31
+B|2019|Real estate and Hotel|349013000000|81420000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|92956000000|23808000000|2019-03-31
-B|2020|Transportation, Reportable segment [member]|1994522000000|250575000000|2020-03-31
-B|2020|Trading and Service, Reportable segment [member]|502074000000|34387000000|2020-03-31
-B|2020|Real estate and Hotel, Reportable segment [member]|348521000000|74602000000|2020-03-31
+B|2020|Transportation|1994522000000|250575000000|2020-03-31
+B|2020|Trading and Service|502074000000|34387000000|2020-03-31
+B|2020|Real estate and Hotel|348521000000|74602000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|101519000000|23877000000|2020-03-31
-B|2021|Transportation, Reportable segment [member]|1095730000000|-532369000000|2021-03-31
-B|2021|Trading and Service, Reportable segment [member]|318075000000|-13546000000|2021-03-31
-B|2021|Real estate and Hotel, Reportable segment [member]|271247000000|15156000000|2021-03-31
+B|2021|Transportation|1095730000000|-532369000000|2021-03-31
+B|2021|Trading and Service|318075000000|-13546000000|2021-03-31
+B|2021|Real estate and Hotel|271247000000|15156000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|79530000000|14760000000|2021-03-31
 B|2022|Transportation|1277035000000|-285346000000|2022-03-31
 B|2022|Trading and Service|278186000000|14116000000|2022-03-31

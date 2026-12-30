@@ -1,25 +1,25 @@
-#|8358|スルガ銀行株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Banking, Reportable segments[member]|141333000000|8670000000|2018-03-31
+#|8358|スルガ銀行株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Banking|141333000000|8670000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14939000000|1980000000|2018-03-31
 B|2018|Adjustments|4000000|-125000000|2018-03-31
-B|2019|Banking, Reportable segments[member]|124603000000|-74985000000|2019-03-31
+B|2019|Banking|124603000000|-74985000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15031000000|1532000000|2019-03-31
 B|2019|Adjustments|1000000|-889000000|2019-03-31
-B|2020|Banking, Reportable segments[member]|104171000000|39991000000|2020-03-31
+B|2020|Banking|104171000000|39991000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14061000000|2314000000|2020-03-31
 B|2020|Adjustments|-224000000|-543000000|2020-03-31
-B|2021|Banking, Reportable segments[member]|89026000000|19982000000|2021-03-31
-B|2021|Garantee, Reportable segment [member]|3187000000|2089000000|2021-03-31
+B|2021|Banking|89026000000|19982000000|2021-03-31
+B|2021|Garantee|3187000000|2089000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7577000000|1171000000|2021-03-31
-B|2022|Banking, Reportable segments[member]|83509000000|10093000000|2022-03-31
-B|2022|Garantee, Reportable segment [member]|1753000000|71000000|2022-03-31
+B|2022|Banking|83509000000|10093000000|2022-03-31
+B|2022|Garantee|1753000000|71000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6809000000|550000000|2022-03-31
 B|2023|Banking|80966000000|11267000000|2023-03-31
-B|2023|Garantee,Reportable segment|3630000000|3435000000|2023-03-31
+B|2023|Garantee|3630000000|3435000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7737000000|2443000000|2023-03-31
 B|2023|Adjustments|68000000|-3880000000|2023-03-31
 B|2024|Banking|83491000000|20156000000|2024-03-31
-B|2024|Garantee,Reportable segment|1087000000|181000000|2024-03-31
+B|2024|Garantee|1087000000|181000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7041000000|560000000|2024-03-31
 B|2024|Adjustments|-172000000|-256000000|2024-03-31
 B|2025|Banking|83039000000|25649000000|2025-03-31

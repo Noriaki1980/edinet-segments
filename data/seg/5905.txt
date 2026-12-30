@@ -1,4 +1,4 @@
-#|5905|日本製罐株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 8 FYs
+#|5905|日本製罐株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 8 FYs
 B|2019|Steel Can Manufacturer|10335226000|68645000|2019-03-31
 B|2019|Real Estate Lease|161334000|78562000|2019-03-31
 B|2020|Steel Can Manufacturer|9982764000|-42251000|2020-03-31

@@ -1,4 +1,4 @@
-#|9663|株式会社ナガワ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-03-31 · 8 FYs
+#|9663|株式会社ナガワ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Modular building business|22666000000|3860000000|2017-03-31
 B|2017|Prefabricated building and system buildings business|3052000000|196000000|2017-03-31
 B|2017|Construction machinery business|1338000000|300000000|2017-03-31
@@ -21,5 +21,5 @@ B|2023|Modular building business|26332000000|3907000000|2023-03-31
 B|2023|Prefabricated building and system buildings business|4196000000|366000000|2023-03-31
 B|2023|Construction machinery business|1123000000|84000000|2023-03-31
 B|2024|Modular building business|26470000000|3516000000|2024-03-31
-B|2024|Prefabricated building and system buildings business, Reportable segment [member]|4925000000|729000000|2024-03-31
+B|2024|Prefabricated building and system buildings business|4925000000|729000000|2024-03-31
 B|2024|Construction machinery business|1181000000|40000000|2024-03-31

@@ -1,4 +1,4 @@
-#|9090|ＡＺ－ＣＯＭ丸和ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|9090|ＡＺ－ＣＯＭ丸和ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Logistics|73488750000|4238351000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|871111000|268190000|2018-03-31
 B|2019|Logistics|84689146000|5608359000|2019-03-31

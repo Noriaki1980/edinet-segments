@@ -1,16 +1,16 @@
-#|2976|日本グランデ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Real estate lot, Reportable segment [member]|3285113000|67706000|2018-03-31
-B|2018|Real estate leasing business, Reportable segment [member]|372923000|201485000|2018-03-31
-B|2018|Real estate related, Reportable segment [member]|114695000|14083000|2018-03-31
-B|2019|Real estate lot, Reportable segment [member]|4510170000|292930000|2019-03-31
-B|2019|Real estate leasing business, Reportable segment [member]|384614000|220024000|2019-03-31
-B|2019|Real estate related, Reportable segment [member]|130122000|18589000|2019-03-31
-B|2020|Real estate leasing business, Reportable segment [member]|451852000|175119000|2020-03-31
-B|2020|Real estate lot, Reportable segment [member]|3926372000|374244000|2020-03-31
-B|2020|Real estate related, Reportable segment [member]|139568000|24860000|2020-03-31
-B|2021|Real estate lot, Reportable segment [member]|3681362000|130244000|2021-03-31
-B|2021|Real estate leasing business, Reportable segment [member]|487029000|185442000|2021-03-31
-B|2021|Real estate related, Reportable segment [member]|146000000|26381000|2021-03-31
+#|2976|日本グランデ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Real estate lot|3285113000|67706000|2018-03-31
+B|2018|Real estate leasing business|372923000|201485000|2018-03-31
+B|2018|Real estate related|114695000|14083000|2018-03-31
+B|2019|Real estate lot|4510170000|292930000|2019-03-31
+B|2019|Real estate leasing business|384614000|220024000|2019-03-31
+B|2019|Real estate related|130122000|18589000|2019-03-31
+B|2020|Real estate leasing business|451852000|175119000|2020-03-31
+B|2020|Real estate lot|3926372000|374244000|2020-03-31
+B|2020|Real estate related|139568000|24860000|2020-03-31
+B|2021|Real estate lot|3681362000|130244000|2021-03-31
+B|2021|Real estate leasing business|487029000|185442000|2021-03-31
+B|2021|Real estate related|146000000|26381000|2021-03-31
 B|2022|Real estate leasing business|531870000|207705000|2022-03-31
 B|2022|Real estate lot|3991699000|158478000|2022-03-31
 B|2022|Real estate related|142384000|38663000|2022-03-31

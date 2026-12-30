@@ -1,4 +1,4 @@
-#|9979|株式会社大庄|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-08-31 · 9 FYs
+#|9979|株式会社大庄|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 9 FYs
 B|2018|restaurant business|48371000000|2045000000|2018-08-31
 B|2018|wholesale business|4032000000|195000000|2018-08-31
 B|2018|real estate business|1179000000|311000000|2018-08-31
@@ -29,14 +29,14 @@ B|2022|real estate business|1512000000|376000000|2022-08-31
 B|2022|Transportation business|7891000000|92000000|2022-08-31
 B|2022|chain-style business|252000000|71000000|2022-08-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|338000000|-67000000|2022-08-31
-B|2023|Restaurant business, Reportable segment [member]|22525000000|528000000|2023-08-31
+B|2023|Restaurant business|22525000000|528000000|2023-08-31
 B|2023|Wholesale business|12236000000|84000000|2023-08-31
 B|2023|Real estate business|1623000000|362000000|2023-08-31
-B|2023|Transportation business, Reportable segment [member]|7952000000|206000000|2023-08-31
+B|2023|Transportation business|7952000000|206000000|2023-08-31
 B|2023|Chain-style business|870000000|326000000|2023-08-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|286000000|-27000000|2023-08-31
 B|2024|Restaurant business|23499000000|1448000000|2024-08-31
-B|2024|Wholesale and logistics business, Reportable segment [member]|24213000000|715000000|2024-08-31
+B|2024|Wholesale and logistics business|24213000000|715000000|2024-08-31
 B|2024|Real estate business|1630000000|384000000|2024-08-31
 B|2024|Chain-style business|914000000|347000000|2024-08-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|327000000|0|2024-08-31

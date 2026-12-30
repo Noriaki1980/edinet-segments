@@ -1,4 +1,4 @@
-#|3954|昭和パックス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|3954|昭和パックス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Heavy Duty Packaging|13451190000|1271856000|2018-03-31
 B|2018|Plastic Film Product|3657507000|207739000|2018-03-31
 B|2018|Container|1708597000|20017000|2018-03-31

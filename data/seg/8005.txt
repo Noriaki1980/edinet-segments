@@ -1,4 +1,4 @@
-#|8005|株式会社スクロール|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8005|株式会社スクロール|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Mail-order Business|33462000000|1527000000|2018-03-31
 B|2018|E-commerce Business|13572000000|81000000|2018-03-31
 B|2018|Health and Beauty Business|4961000000|-792000000|2018-03-31
@@ -46,5 +46,5 @@ B|2025|E-commerce Business|15057000000|163000000|2025-03-31
 B|2025|Group Jurisdiction Business|37000000|175000000|2025-03-31
 B|2026|Business Solutions|36418000000|1570000000|2026-03-31
 B|2026|Mail-order Business|36662000000|4181000000|2026-03-31
-B|2026|E-commerce Business, Reportable segment [member]|15179000000|385000000|2026-03-31
+B|2026|E-commerce Business|15179000000|385000000|2026-03-31
 B|2026|Group Jurisdiction Business|288000000|22000000|2026-03-31

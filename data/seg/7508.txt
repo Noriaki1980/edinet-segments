@@ -1,4 +1,4 @@
-#|7508|株式会社Ｇ‐７ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|7508|株式会社Ｇ‐７ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|AUTOBACS/Car related Business|37446000000|1651000000|2018-03-31
 B|2018|Business Supermarket/Quality Food Business|75632000000|2651000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6737000000|-108000000|2018-03-31

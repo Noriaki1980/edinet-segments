@@ -1,23 +1,23 @@
-#|5994|株式会社ファインシンター|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Powder metallurgical products, Reportable segments [member]|37037040000|3288572000|2018-03-31
-B|2018|Oil hydraulic equipment products, Reportable segments [member]|1942089000|560115000|2018-03-31
+#|5994|株式会社ファインシンター|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Powder metallurgical products|37037040000|3288572000|2018-03-31
+B|2018|Oil hydraulic equipment products|1942089000|560115000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8433000|2195000|2018-03-31
-B|2019|Powder metallurgical products, Reportable segments [member]|38634969000|3208744000|2019-03-31
-B|2019|Oil hydraulic equipment products, Reportable segments [member]|1857653000|517636000|2019-03-31
+B|2019|Powder metallurgical products|38634969000|3208744000|2019-03-31
+B|2019|Oil hydraulic equipment products|1857653000|517636000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8654000|3152000|2019-03-31
-B|2020|Powder metallurgical products, Reportable segments [member]|38357370000|2798891000|2020-03-31
-B|2020|Oil hydraulic equipment products, Reportable segments [member]|1956305000|556694000|2020-03-31
+B|2020|Powder metallurgical products|38357370000|2798891000|2020-03-31
+B|2020|Oil hydraulic equipment products|1956305000|556694000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8591000|3738000|2020-03-31
-B|2021|Powder metallurgical products, Reportable segments [member]|33195094000|1622584000|2021-03-31
-B|2021|Oil hydraulic equipment products, Reportable segments [member]|1403159000|326885000|2021-03-31
+B|2021|Powder metallurgical products|33195094000|1622584000|2021-03-31
+B|2021|Oil hydraulic equipment products|1403159000|326885000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8281000|4001000|2021-03-31
-B|2022|Automobile sintering products, Reportable segment [member]|35293251000|1539443000|2022-03-31
-B|2022|Railway sintering products, Reportable segment [member]|1515627000|128882000|2022-03-31
-B|2022|Oil hydraulic equipment products, Reportable segments [member]|2139831000|608821000|2022-03-31
+B|2022|Automobile sintering products|35293251000|1539443000|2022-03-31
+B|2022|Railway sintering products|1515627000|128882000|2022-03-31
+B|2022|Oil hydraulic equipment products|2139831000|608821000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8562000|1774000|2022-03-31
 B|2023|Automobile sintering products|36002877000|250963000|2023-03-31
 B|2023|Railway sintering products|1491541000|212921000|2023-03-31
-B|2023|Oil hydraulic equipment products, Reportable segments [member]|2171015000|583736000|2023-03-31
+B|2023|Oil hydraulic equipment products|2171015000|583736000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9518000|2297000|2023-03-31
 B|2024|Automobile sintering products|38417201000|1999424000|2024-03-31
 B|2024|Railway sintering products|2261299000|489741000|2024-03-31
@@ -29,5 +29,5 @@ B|2025|Oil hydraulic equipment products|1866398000|419187000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5121000|-1339000|2025-03-31
 B|2026|Automobile sintering products|41895070000|2943014000|2026-03-31
 B|2026|Railway sintering products|2381655000|646217000|2026-03-31
-B|2026|Oil hydraulic equipment products, Reportable segments [member]|1920773000|453067000|2026-03-31
+B|2026|Oil hydraulic equipment products|1920773000|453067000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9254000|1822000|2026-03-31

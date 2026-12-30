@@ -1,4 +1,4 @@
-#|5255|株式会社モンスターラボ|IFRS|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 5 FYs
+#|5255|株式会社モンスターラボ|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 5 FYs
 B|2021|Degital consulting segment|8891856000|-563243000|2021-12-31
 B|2021|Other business segment|493800000|-231124000|2021-12-31
 B|2021|Adjustments|-39233000|-2428536000|2021-12-31

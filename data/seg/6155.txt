@@ -1,28 +1,28 @@
-#|6155|高松機械工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Machine tools, Reportable segments[member]|17721000000|1532000000|2018-03-31
-B|2018|IT related manufacturing equipment, Reportable segments[member]|1300000000|113000000|2018-03-31
-B|2018|Automobile car parts processing, Reportable segments[member]|758000000|-45000000|2018-03-31
-B|2019|Machine tools, Reportable segments[member]|20557000000|2242000000|2019-03-31
-B|2019|Automobile car parts processing, Reportable segments[member]|764000000|-32000000|2019-03-31
-B|2019|IT related manufacturing equipment, Reportable segments[member]|1327000000|120000000|2019-03-31
-B|2020|Machine tools, Reportable segments[member]|19358000000|1645000000|2020-03-31
-B|2020|Automobile car parts processing, Reportable segments[member]|814000000|-33000000|2020-03-31
-B|2020|IT related manufacturing equipment, Reportable segments[member]|1774000000|257000000|2020-03-31
-B|2021|Machine tools, Reportable segments[member]|11108000000|-150000000|2021-03-31
-B|2021|Automobile car parts processing, Reportable segments[member]|688000000|-21000000|2021-03-31
-B|2021|IT related manufacturing equipment, Reportable segments[member]|1636000000|183000000|2021-03-31
-B|2022|Machine tools, Reportable segments[member]|14834000000|990000000|2022-03-31
-B|2022|Automobile car parts processing, Reportable segments[member]|298000000|-29000000|2022-03-31
-B|2022|IT related manufacturing equipment, Reportable segments[member]|1587000000|130000000|2022-03-31
-B|2023|Machine tools, Reportable segments[member]|15074000000|469000000|2023-03-31
-B|2023|IT related manufacturing equipment, Reportable segments[member]|1304000000|80000000|2023-03-31
-B|2023|Automobile car parts processing, Reportable segments[member]|296000000|-32000000|2023-03-31
-B|2024|Machine tools, Reportable segments[member]|12618000000|-414000000|2024-03-31
-B|2024|IT related manufacturing equipment, Reportable segments[member]|1283000000|60000000|2024-03-31
-B|2024|Automobile car parts processing, Reportable segments[member]|282000000|-19000000|2024-03-31
+#|6155|高松機械工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Machine tools|17721000000|1532000000|2018-03-31
+B|2018|IT related manufacturing equipment|1300000000|113000000|2018-03-31
+B|2018|Automobile car parts processing|758000000|-45000000|2018-03-31
+B|2019|Machine tools|20557000000|2242000000|2019-03-31
+B|2019|Automobile car parts processing|764000000|-32000000|2019-03-31
+B|2019|IT related manufacturing equipment|1327000000|120000000|2019-03-31
+B|2020|Machine tools|19358000000|1645000000|2020-03-31
+B|2020|Automobile car parts processing|814000000|-33000000|2020-03-31
+B|2020|IT related manufacturing equipment|1774000000|257000000|2020-03-31
+B|2021|Machine tools|11108000000|-150000000|2021-03-31
+B|2021|Automobile car parts processing|688000000|-21000000|2021-03-31
+B|2021|IT related manufacturing equipment|1636000000|183000000|2021-03-31
+B|2022|Machine tools|14834000000|990000000|2022-03-31
+B|2022|Automobile car parts processing|298000000|-29000000|2022-03-31
+B|2022|IT related manufacturing equipment|1587000000|130000000|2022-03-31
+B|2023|Machine tools|15074000000|469000000|2023-03-31
+B|2023|IT related manufacturing equipment|1304000000|80000000|2023-03-31
+B|2023|Automobile car parts processing|296000000|-32000000|2023-03-31
+B|2024|Machine tools|12618000000|-414000000|2024-03-31
+B|2024|IT related manufacturing equipment|1283000000|60000000|2024-03-31
+B|2024|Automobile car parts processing|282000000|-19000000|2024-03-31
 B|2025|Machine tools|12327000000|-200000000|2025-03-31
-B|2025|IT related manufacturing equipment, Reportable segments[member]|1383000000|31000000|2025-03-31
+B|2025|IT related manufacturing equipment|1383000000|31000000|2025-03-31
 B|2025|Automobile car parts processing|182000000|8000000|2025-03-31
 B|2026|Machine tools|11215000000|-156000000|2026-03-31
-B|2026|IT related manufacturing equipment, Reportable segments[member]|1338000000|77000000|2026-03-31
+B|2026|IT related manufacturing equipment|1338000000|77000000|2026-03-31
 B|2026|Automobile car parts processing|168000000|14000000|2026-03-31

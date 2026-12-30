@@ -1,27 +1,27 @@
-#|9361|伏木海陸運送株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
-B|2018|Harbor transportation, Reportable segments[member]|9498850000|775629000|2018-06-30
-B|2018|Leal Estate Business, Reportable segments [member]|973177000|290659000|2018-06-30
-B|2018|Fiber products manufacturing, Reportable segments [member]|2475425000|44656000|2018-06-30
+#|9361|伏木海陸運送株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
+B|2018|Harbor transportation|9498850000|775629000|2018-06-30
+B|2018|Leal Estate Business|973177000|290659000|2018-06-30
+B|2018|Fiber products manufacturing|2475425000|44656000|2018-06-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1415315000|57935000|2018-06-30
-B|2019|Harbor transportation, Reportable segments[member]|9526161000|896641000|2019-06-30
-B|2019|Fiber products manufacturing, Reportable segments [member]|2334687000|7291000|2019-06-30
-B|2019|Leal Estate Business, Reportable segments [member]|1039406000|318218000|2019-06-30
+B|2019|Harbor transportation|9526161000|896641000|2019-06-30
+B|2019|Fiber products manufacturing|2334687000|7291000|2019-06-30
+B|2019|Leal Estate Business|1039406000|318218000|2019-06-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1245633000|37591000|2019-06-30
-B|2020|Harbor transportation, Reportable segments[member]|9214103000|953948000|2020-06-30
-B|2020|Leal Estate Business, Reportable segments [member]|803378000|271714000|2020-06-30
-B|2020|Fiber products manufacturing, Reportable segments [member]|1977869000|-106324000|2020-06-30
+B|2020|Harbor transportation|9214103000|953948000|2020-06-30
+B|2020|Leal Estate Business|803378000|271714000|2020-06-30
+B|2020|Fiber products manufacturing|1977869000|-106324000|2020-06-30
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1211232000|52719000|2020-06-30
-B|2021|Harbor transportation, Reportable segments[member]|8812899000|838274000|2021-06-30
-B|2021|Leal Estate Business, Reportable segments [member]|969570000|166313000|2021-06-30
-B|2021|Fiber products manufacturing, Reportable segments [member]|1720159000|-142014000|2021-06-30
+B|2021|Harbor transportation|8812899000|838274000|2021-06-30
+B|2021|Leal Estate Business|969570000|166313000|2021-06-30
+B|2021|Fiber products manufacturing|1720159000|-142014000|2021-06-30
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|851572000|13614000|2021-06-30
-B|2022|Harbor transportation, Reportable segments[member]|8550691000|1077643000|2022-06-30
-B|2022|Leal Estate Business, Reportable segments [member]|1116319000|241533000|2022-06-30
-B|2022|Fiber products manufacturing, Reportable segments [member]|1731782000|-44911000|2022-06-30
+B|2022|Harbor transportation|8550691000|1077643000|2022-06-30
+B|2022|Leal Estate Business|1116319000|241533000|2022-06-30
+B|2022|Fiber products manufacturing|1731782000|-44911000|2022-06-30
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|810231000|-16946000|2022-06-30
-B|2023|Harbor transportation, Reportable segments[member]|9235753000|1532103000|2023-06-30
-B|2023|Leal Estate Business, Reportable segments [member]|1108287000|265511000|2023-06-30
-B|2023|Fiber products manufacturing, Reportable segments [member]|1828039000|-61542000|2023-06-30
+B|2023|Harbor transportation|9235753000|1532103000|2023-06-30
+B|2023|Leal Estate Business|1108287000|265511000|2023-06-30
+B|2023|Fiber products manufacturing|1828039000|-61542000|2023-06-30
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|894040000|42606000|2023-06-30
 B|2024|Harbor transportation|8488287000|902981000|2024-06-30
 B|2024|Leal Estate Business|1158721000|316085000|2024-06-30

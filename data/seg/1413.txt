@@ -1,37 +1,37 @@
-#|1413|株式会社ヒノキヤグループ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2021-12-31 · 6 FYs
-B|2016|Order house businesss, Reportable segments[member]|51870516000|3341381000|2016-12-31
-B|2016|Real estate business, Reportable segments[member]|19595919000|947131000|2016-12-31
-B|2016|Insulation materials installation project, Reportable segments[member]|14389619000|1348753000|2016-12-31
-B|2016|Remodeling business,Reportable segments[member]|2425179000|218928000|2016-12-31
-B|2016|Nursing care business, Reportable segments[member]|4387367000|117547000|2016-12-31
+#|1413|株式会社ヒノキヤグループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-12-31 · 6 FYs
+B|2016|Order house businesss|51870516000|3341381000|2016-12-31
+B|2016|Real estate business|19595919000|947131000|2016-12-31
+B|2016|Insulation materials installation project|14389619000|1348753000|2016-12-31
+B|2016|Remodeling business|2425179000|218928000|2016-12-31
+B|2016|Nursing care business|4387367000|117547000|2016-12-31
 B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|470038000|120016000|2016-12-31
-B|2017|Order house businesss, Reportable segments[member]|55308646000|3447182000|2017-12-31
-B|2017|Real estate business, Reportable segments[member]|24941158000|1239926000|2017-12-31
-B|2017|Insulation materials installation project, Reportable segments[member]|16831474000|1258189000|2017-12-31
-B|2017|Remodeling business,Reportable segments[member]|2690495000|248495000|2017-12-31
-B|2017|Nursing care business, Reportable segments[member]|4704632000|102359000|2017-12-31
+B|2017|Order house businesss|55308646000|3447182000|2017-12-31
+B|2017|Real estate business|24941158000|1239926000|2017-12-31
+B|2017|Insulation materials installation project|16831474000|1258189000|2017-12-31
+B|2017|Remodeling business|2690495000|248495000|2017-12-31
+B|2017|Nursing care business|4704632000|102359000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|531309000|17035000|2017-12-31
-B|2018|Order house businesss, Reportable segments[member]|60953239000|4487692000|2018-12-31
-B|2018|Real estate business, Reportable segments[member]|22671241000|792081000|2018-12-31
-B|2018|Insulation materials installation project, Reportable segments[member]|18121925000|709354000|2018-12-31
-B|2018|Remodeling business,Reportable segments[member]|2858892000|331597000|2018-12-31
-B|2018|Nursing care business, Reportable segments[member]|5185091000|-31410000|2018-12-31
+B|2018|Order house businesss|60953239000|4487692000|2018-12-31
+B|2018|Real estate business|22671241000|792081000|2018-12-31
+B|2018|Insulation materials installation project|18121925000|709354000|2018-12-31
+B|2018|Remodeling business|2858892000|331597000|2018-12-31
+B|2018|Nursing care business|5185091000|-31410000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|469250000|163479000|2018-12-31
-B|2019|Housing Business, Reportable segment [member]|87219357000|5808636000|2019-12-31
-B|2019|Real estate investment business, Reportable segments [member]|2257408000|206313000|2019-12-31
-B|2019|Insulation materials installation project, Reportable segments[member]|19948106000|1853287000|2019-12-31
-B|2019|Nursing care business, Reportable segments[member]|5297015000|108797000|2019-12-31
-B|2019|Remodeling business,Reportable segments[member]|2707058000|218840000|2019-12-31
+B|2019|Housing Business|87219357000|5808636000|2019-12-31
+B|2019|Real estate investment business|2257408000|206313000|2019-12-31
+B|2019|Insulation materials installation project|19948106000|1853287000|2019-12-31
+B|2019|Nursing care business|5297015000|108797000|2019-12-31
+B|2019|Remodeling business|2707058000|218840000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|258409000|-1829000|2019-12-31
-B|2020|Housing Business, Reportable segment [member]|85049814000|6242878000|2020-12-31
-B|2020|Insulation materials installation project, Reportable segments[member]|20439576000|1855215000|2020-12-31
-B|2020|Real estate investment business, Reportable segments [member]|866076000|27877000|2020-12-31
-B|2020|Remodeling business,Reportable segments[member]|2708975000|226032000|2020-12-31
-B|2020|Nursing care business, Reportable segments[member]|5204437000|155896000|2020-12-31
+B|2020|Housing Business|85049814000|6242878000|2020-12-31
+B|2020|Insulation materials installation project|20439576000|1855215000|2020-12-31
+B|2020|Real estate investment business|866076000|27877000|2020-12-31
+B|2020|Remodeling business|2708975000|226032000|2020-12-31
+B|2020|Nursing care business|5204437000|155896000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|96163000|-16311000|2020-12-31
-B|2021|Housing Business, Reportable segment [member]|90645442000|6364400000|2021-12-31
-B|2021|Real estate investment business, Reportable segments [member]|3859014000|354840000|2021-12-31
-B|2021|Insulation materials installation project, Reportable segments[member]|22313345000|1410925000|2021-12-31
-B|2021|Remodeling business,Reportable segments[member]|2619760000|224365000|2021-12-31
-B|2021|Nursing care business, Reportable segments[member]|2981481000|-46701000|2021-12-31
+B|2021|Housing Business|90645442000|6364400000|2021-12-31
+B|2021|Real estate investment business|3859014000|354840000|2021-12-31
+B|2021|Insulation materials installation project|22313345000|1410925000|2021-12-31
+B|2021|Remodeling business|2619760000|224365000|2021-12-31
+B|2021|Nursing care business|2981481000|-46701000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|84607000|-21194000|2021-12-31

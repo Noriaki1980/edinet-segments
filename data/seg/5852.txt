@@ -1,4 +1,4 @@
-#|5852|株式会社アーレスティ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|5852|株式会社アーレスティ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Die Casting Business Japan|66818000000|1458000000|2018-03-31
 B|2018|Die Casting Business North America|39937000000|291000000|2018-03-31
 B|2018|Die Casting Business Asia|30442000000|2378000000|2018-03-31
@@ -40,7 +40,7 @@ B|2025|Die Casting Business Asia|36534000000|1810000000|2025-03-31
 B|2025|Aluminum Business|7212000000|226000000|2025-03-31
 B|2025|Proprietary Products Business|4886000000|796000000|2025-03-31
 B|2026|Die Casting Business Japan|68574000000|2638000000|2026-03-31
-B|2026|Die Casting Business North America, Reportable segment [member]|52209000000|-428000000|2026-03-31
+B|2026|Die Casting Business North America|52209000000|-428000000|2026-03-31
 B|2026|Die Casting Business Asia|36228000000|828000000|2026-03-31
 B|2026|Aluminum Business|6622000000|253000000|2026-03-31
 B|2026|Proprietary Products Business|3457000000|437000000|2026-03-31

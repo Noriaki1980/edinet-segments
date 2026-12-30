@@ -1,7 +1,7 @@
-#|7222|日産車体株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Automobile related report, Reportable segments[member]|551695000000|1041000000|2018-03-31
-B|2018|Meintenance of equipment, Reportable segment [member]|2604000000|60000000|2018-03-31
-B|2018|IT-related services, Reportable segment [member]|2342000000|152000000|2018-03-31
+#|7222|日産車体株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automobile related report|551695000000|1041000000|2018-03-31
+B|2018|Meintenance of equipment|2604000000|60000000|2018-03-31
+B|2018|IT-related services|2342000000|152000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1959000000|99000000|2018-03-31
 B|2019|Automobile related report|596765000000|7586000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6117000000|164000000|2019-03-31

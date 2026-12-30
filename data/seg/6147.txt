@@ -1,12 +1,12 @@
-#|6147|株式会社ヤマザキ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Motorcycle and other parts, Reportable segments[member]|1308635000|55635000|2018-03-31
-B|2018|Machine tool, Reportable segments[member]|1756688000|18124000|2018-03-31
-B|2019|Motorcycle and other parts, Reportable segments[member]|1198172000|42761000|2019-03-31
-B|2019|Machine tool, Reportable segments[member]|2174807000|240370000|2019-03-31
-B|2020|Motorcycle and other parts, Reportable segments[member]|1124917000|11649000|2020-03-31
-B|2020|Machine tool, Reportable segments[member]|2541096000|104367000|2020-03-31
-B|2021|Transport equipment, Reportable segments [member]|957095000|-43731000|2021-03-31
-B|2021|Machine tool, Reportable segments[member]|1360048000|-340393000|2021-03-31
+#|6147|株式会社ヤマザキ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Motorcycle and other parts|1308635000|55635000|2018-03-31
+B|2018|Machine tool|1756688000|18124000|2018-03-31
+B|2019|Motorcycle and other parts|1198172000|42761000|2019-03-31
+B|2019|Machine tool|2174807000|240370000|2019-03-31
+B|2020|Motorcycle and other parts|1124917000|11649000|2020-03-31
+B|2020|Machine tool|2541096000|104367000|2020-03-31
+B|2021|Transport equipment|957095000|-43731000|2021-03-31
+B|2021|Machine tool|1360048000|-340393000|2021-03-31
 B|2022|Transport equipment|1216630000|12815000|2022-03-31
 B|2022|Machine tool|1417139000|-253898000|2022-03-31
 B|2023|Transport equipment|1498941000|61718000|2023-03-31

@@ -1,29 +1,29 @@
-#|4221|大倉工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Synthetic resin business, Reportable segments [member]|49341000000|4029000000|2017-12-31
-B|2017|New material business, Reportable segments [member]|27010000000|2720000000|2017-12-31
-B|2017|Construction material business, Reportable segments [member]|8188000000|123000000|2017-12-31
+#|4221|大倉工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Synthetic resin business|49341000000|4029000000|2017-12-31
+B|2017|New material business|27010000000|2720000000|2017-12-31
+B|2017|Construction material business|8188000000|123000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6272000000|715000000|2017-12-31
-B|2018|Synthetic resin business, Reportable segments [member]|49654000000|3219000000|2018-12-31
-B|2018|New material business, Reportable segments [member]|22220000000|1822000000|2018-12-31
-B|2018|Construction material business, Reportable segments [member]|8068000000|382000000|2018-12-31
+B|2018|Synthetic resin business|49654000000|3219000000|2018-12-31
+B|2018|New material business|22220000000|1822000000|2018-12-31
+B|2018|Construction material business|8068000000|382000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6316000000|810000000|2018-12-31
-B|2019|Synthetic resin business, Reportable segments [member]|49311000000|3642000000|2019-12-31
-B|2019|New material business, Reportable segments [member]|22915000000|1110000000|2019-12-31
-B|2019|Construction material business, Reportable segments [member]|7410000000|465000000|2019-12-31
+B|2019|Synthetic resin business|49311000000|3642000000|2019-12-31
+B|2019|New material business|22915000000|1110000000|2019-12-31
+B|2019|Construction material business|7410000000|465000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5727000000|531000000|2019-12-31
-B|2020|Synthetic resin business, Reportable segments [member]|46501000000|4458000000|2020-12-31
-B|2020|New material business, Reportable segments [member]|23424000000|1134000000|2020-12-31
-B|2020|Construction material business, Reportable segments [member]|6254000000|372000000|2020-12-31
+B|2020|Synthetic resin business|46501000000|4458000000|2020-12-31
+B|2020|New material business|23424000000|1134000000|2020-12-31
+B|2020|Construction material business|6254000000|372000000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4778000000|256000000|2020-12-31
-B|2021|Synthetic resin business, Reportable segments [member]|47829000000|4267000000|2021-12-31
-B|2021|New material business, Reportable segments [member]|28524000000|2373000000|2021-12-31
+B|2021|Synthetic resin business|47829000000|4267000000|2021-12-31
+B|2021|New material business|28524000000|2373000000|2021-12-31
 B|2021|Construction material business|6912000000|456000000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5154000000|302000000|2021-12-31
 B|2022|Synthetic resin business|51610000000|3476000000|2022-12-31
-B|2022|New material business, Reportable segments [member]|10854000000|1342000000|2022-12-31
+B|2022|New material business|10854000000|1342000000|2022-12-31
 B|2022|Construction material business|13341000000|862000000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1454000000|365000000|2022-12-31
-B|2023|Synthetic resin business, Reportable segments [member]|51005000000|4144000000|2023-12-31
+B|2023|Synthetic resin business|51005000000|4144000000|2023-12-31
 B|2023|New material business|13691000000|1854000000|2023-12-31
 B|2023|Construction material business|12612000000|900000000|2023-12-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1553000000|456000000|2023-12-31

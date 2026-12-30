@@ -1,12 +1,12 @@
-#|1882|東亜道路工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Construction, Reportable segments[member]|63741000000|2482000000|2018-03-31
-B|2018|Manufacturing sales and environment, Reportable segments[member]|34477000000|3575000000|2018-03-31
-B|2019|Construction, Reportable segments[member]|68064000000|2599000000|2019-03-31
-B|2019|Manufacturing sales and environment, Reportable segments[member]|35611000000|2841000000|2019-03-31
-B|2020|Construction, Reportable segments[member]|72520000000|3367000000|2020-03-31
-B|2020|Manufacturing sales and environment, Reportable segments[member]|36602000000|3454000000|2020-03-31
-B|2021|Construction, Reportable segments[member]|73537000000|4057000000|2021-03-31
-B|2021|Manufacturing sales and environment, Reportable segments[member]|38263000000|5120000000|2021-03-31
+#|1882|東亜道路工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction|63741000000|2482000000|2018-03-31
+B|2018|Manufacturing sales and environment|34477000000|3575000000|2018-03-31
+B|2019|Construction|68064000000|2599000000|2019-03-31
+B|2019|Manufacturing sales and environment|35611000000|2841000000|2019-03-31
+B|2020|Construction|72520000000|3367000000|2020-03-31
+B|2020|Manufacturing sales and environment|36602000000|3454000000|2020-03-31
+B|2021|Construction|73537000000|4057000000|2021-03-31
+B|2021|Manufacturing sales and environment|38263000000|5120000000|2021-03-31
 B|2022|Construction|68754000000|5227000000|2022-03-31
 B|2022|Manufacturing sales and environment|43363000000|2306000000|2022-03-31
 B|2023|Construction|70045000000|3296000000|2023-03-31
@@ -15,5 +15,5 @@ B|2024|Construction|70247000000|3468000000|2024-03-31
 B|2024|Manufacturing sales and environment|47813000000|4162000000|2024-03-31
 B|2025|Construction|77401000000|3816000000|2025-03-31
 B|2025|Manufacturing sales and environment|49173000000|3464000000|2025-03-31
-B|2026|Construction, Reportable segments[member]|74298000000|4413000000|2026-03-31
+B|2026|Construction|74298000000|4413000000|2026-03-31
 B|2026|Manufacturing sales and environment|47028000000|3835000000|2026-03-31

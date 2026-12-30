@@ -1,4 +1,4 @@
-#|3242|株式会社アーバネットコーポレーション|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-06-30 · 6 FYs
+#|3242|株式会社アーバネットコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 6 FYs
 B|2021|Real Estate Business|20930875000|3409708000|2021-06-30
 B|2021|Hotel Business|24528000|-113126000|2021-06-30
 B|2022|Real Estate Business|19538656000|3252644000|2022-06-30

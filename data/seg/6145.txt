@@ -1,16 +1,16 @@
-#|6145|ＮＩＴＴＯＫＵ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Winding system and mechatronics, Reportable segment [member]|29389101000|4688217000|2018-03-31
-B|2018|Contactless IC tag and card, Reportable segments[member]|1302861000|311743000|2018-03-31
-B|2019|Winding system and mechatronics, Reportable segment [member]|30861504000|4723784000|2019-03-31
-B|2019|Contactless IC tag and card, Reportable segments[member]|974419000|119499000|2019-03-31
-B|2020|Winding system and mechatronics, Reportable segment [member]|26087189000|3253798000|2020-03-31
-B|2020|Contactless IC tag and card, Reportable segments[member]|1404932000|366207000|2020-03-31
-B|2021|Winding system and mechatronics, Reportable segment [member]|20071443000|1679944000|2021-03-31
-B|2021|Contactless IC tag and card, Reportable segments[member]|1974720000|480485000|2021-03-31
-B|2022|Winding system and mechatronics, Reportable segment [member]|26470000000|3154000000|2022-03-31
-B|2022|Contactless IC tag and card, Reportable segments[member]|1651000000|552000000|2022-03-31
-B|2023|Winding system and mechatronics, Reportable segment [member]|26752000000|3224000000|2023-03-31
-B|2023|Contactless IC tag and card, Reportable segments[member]|2709000000|767000000|2023-03-31
+#|6145|ＮＩＴＴＯＫＵ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Winding system and mechatronics|29389101000|4688217000|2018-03-31
+B|2018|Contactless IC tag and card|1302861000|311743000|2018-03-31
+B|2019|Winding system and mechatronics|30861504000|4723784000|2019-03-31
+B|2019|Contactless IC tag and card|974419000|119499000|2019-03-31
+B|2020|Winding system and mechatronics|26087189000|3253798000|2020-03-31
+B|2020|Contactless IC tag and card|1404932000|366207000|2020-03-31
+B|2021|Winding system and mechatronics|20071443000|1679944000|2021-03-31
+B|2021|Contactless IC tag and card|1974720000|480485000|2021-03-31
+B|2022|Winding system and mechatronics|26470000000|3154000000|2022-03-31
+B|2022|Contactless IC tag and card|1651000000|552000000|2022-03-31
+B|2023|Winding system and mechatronics|26752000000|3224000000|2023-03-31
+B|2023|Contactless IC tag and card|2709000000|767000000|2023-03-31
 B|2024|Winding system and mechatronics|28365000000|4408000000|2024-03-31
 B|2024|Contactless IC tag and card|2437000000|786000000|2024-03-31
 B|2025|Winding system and mechatronics|31474000000|1786000000|2025-03-31

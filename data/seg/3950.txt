@@ -1,12 +1,12 @@
-#|3950|ザ・パック株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Paper products business, Reportable segments [member]|55577000000|5492000000|2017-12-31
-B|2017|Chemical products business, Reportable segments [member]|19557000000|1202000000|2017-12-31
+#|3950|ザ・パック株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Paper products business|55577000000|5492000000|2017-12-31
+B|2017|Chemical products business|19557000000|1202000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15178000000|1389000000|2017-12-31
-B|2018|Paper products business, Reportable segments [member]|57972000000|5244000000|2018-12-31
-B|2018|Chemical products business, Reportable segments [member]|19641000000|996000000|2018-12-31
+B|2018|Paper products business|57972000000|5244000000|2018-12-31
+B|2018|Chemical products business|19641000000|996000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15512000000|1511000000|2018-12-31
-B|2019|Paper products business, Reportable segments [member]|60353000000|5265000000|2019-12-31
-B|2019|Chemical products business, Reportable segments [member]|19666000000|1042000000|2019-12-31
+B|2019|Paper products business|60353000000|5265000000|2019-12-31
+B|2019|Chemical products business|19666000000|1042000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15483000000|1492000000|2019-12-31
 B|2020|Paper products business|51386000000|3124000000|2020-12-31
 B|2020|Chemical products business|13484000000|511000000|2020-12-31

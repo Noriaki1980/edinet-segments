@@ -1,20 +1,20 @@
-#|4316|株式会社ビーマップ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-03-31 · 9 FYs
-B|2017|Navigation, Reportable segments [member]|188726000|38468000|2017-03-31
-B|2017|Wireless innovation, Reportable segments [member]|654317000|74234000|2017-03-31
-B|2017|Solution, Reportable segments[member]|152534000|-122878000|2017-03-31
-B|2018|Navigation, Reportable segments [member]|199086000|46632000|2018-03-31
-B|2018|Wireless innovation, Reportable segments [member]|857676000|163515000|2018-03-31
-B|2018|Solution, Reportable segments[member]|211035000|-94658000|2018-03-31
-B|2019|Navigation, Reportable segments [member]|214041000|71918000|2019-03-31
-B|2019|Wireless innovation, Reportable segments [member]|1051094000|169497000|2019-03-31
-B|2019|Solution, Reportable segments[member]|217319000|-64208000|2019-03-31
-B|2020|Navigation, Reportable segments [member]|249985000|81609000|2020-03-31
-B|2020|Wireless innovation, Reportable segments [member]|1022238000|136138000|2020-03-31
-B|2020|Solution, Reportable segments[member]|222090000|-15923000|2020-03-31
-B|2021|Mobility innovation, Reportable segment [member]|225531000|60013000|2021-03-31
-B|2021|Wireless innovation, Reportable segments [member]|812597000|87790000|2021-03-31
-B|2021|Solution, Reportable segments[member]|305934000|-469000|2021-03-31
-B|2022|Mobility innovation, Reportable segment [member]|106131000|-40612000|2022-03-31
+#|4316|株式会社ビーマップ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Navigation|188726000|38468000|2017-03-31
+B|2017|Wireless innovation|654317000|74234000|2017-03-31
+B|2017|Solution|152534000|-122878000|2017-03-31
+B|2018|Navigation|199086000|46632000|2018-03-31
+B|2018|Wireless innovation|857676000|163515000|2018-03-31
+B|2018|Solution|211035000|-94658000|2018-03-31
+B|2019|Navigation|214041000|71918000|2019-03-31
+B|2019|Wireless innovation|1051094000|169497000|2019-03-31
+B|2019|Solution|217319000|-64208000|2019-03-31
+B|2020|Navigation|249985000|81609000|2020-03-31
+B|2020|Wireless innovation|1022238000|136138000|2020-03-31
+B|2020|Solution|222090000|-15923000|2020-03-31
+B|2021|Mobility innovation|225531000|60013000|2021-03-31
+B|2021|Wireless innovation|812597000|87790000|2021-03-31
+B|2021|Solution|305934000|-469000|2021-03-31
+B|2022|Mobility innovation|106131000|-40612000|2022-03-31
 B|2022|Wireless innovation|630589000|19975000|2022-03-31
 B|2022|Solution|284485000|-20874000|2022-03-31
 B|2023|Mobility innovation|75991000|-30644000|2023-03-31
@@ -23,6 +23,6 @@ B|2023|Solution|320792000|-80834000|2023-03-31
 B|2024|Mobility innovation|119773000|-7205000|2024-03-31
 B|2024|Wireless innovation|703229000|139275000|2024-03-31
 B|2024|Solution|775966000|-92307000|2024-03-31
-B|2025|Mobility innovation, Reportable segment [member]|99947000|-29580000|2025-03-31
+B|2025|Mobility innovation|99947000|-29580000|2025-03-31
 B|2025|Wireless innovation|418889000|-47045000|2025-03-31
 B|2025|Solution|975476000|2334000|2025-03-31

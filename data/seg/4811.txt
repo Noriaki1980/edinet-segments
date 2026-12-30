@@ -1,13 +1,13 @@
-#|4811|株式会社ドリーム・アーツ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 4 FYs
+#|4811|株式会社ドリーム・アーツ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 4 FYs
 B|2022|Cloud business|2319222000|494150000|2022-12-31
 B|2022|On-premises business|598879000|237529000|2022-12-31
-B|2022|Professional service business, Reportable segment [member]|752205000|152119000|2022-12-31
+B|2022|Professional service business|752205000|152119000|2022-12-31
 B|2023|Cloud business|3127016000|991789000|2023-12-31
 B|2023|On-premises business|597436000|270455000|2023-12-31
-B|2023|Professional service business, Reportable segment [member]|715603000|111679000|2023-12-31
+B|2023|Professional service business|715603000|111679000|2023-12-31
 B|2024|Cloud business|3891219000|1500100000|2024-12-31
 B|2024|On-premises business|558394000|228906000|2024-12-31
-B|2024|Professional service business, Reportable segment [member]|584242000|53681000|2024-12-31
+B|2024|Professional service business|584242000|53681000|2024-12-31
 B|2025|Cloud business|4468787000|1806533000|2025-12-31
 B|2025|On-premises business|525032000|235860000|2025-12-31
 B|2025|Professional service business|660263000|115168000|2025-12-31

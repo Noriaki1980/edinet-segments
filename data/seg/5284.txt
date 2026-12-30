@@ -1,32 +1,32 @@
-#|5284|ヤマウホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Concrete products manufacturing and sales, Reportable segments[member]|16233222000|293798000|2018-03-31
-B|2018|Flood gate and sluice manufacturing, work, and maintenance, Reportable segments[member]|3209803000|23595000|2018-03-31
-B|2018|Geological survey, consulting and civil engineering work, Reportable segments [member]|2144727000|72273000|2018-03-31
-B|2018|Concrete structure inspection and investigation, Reportable segments[member]|651964000|94416000|2018-03-31
-B|2018|Information equipment sales and maintenance and environment related products sales, Reportable segments[member]|396137000|6468000|2018-03-31
-B|2019|Concrete products manufacturing and sales, Reportable segments[member]|17912415000|618298000|2019-03-31
-B|2019|Flood gate and sluice manufacturing, work, and maintenance, Reportable segments[member]|3397115000|15510000|2019-03-31
-B|2019|Geological survey, consulting and civil engineering work, Reportable segments [member]|1666579000|71668000|2019-03-31
-B|2019|Concrete structure inspection and investigation,repair work, Reportable segments [member]|684373000|64637000|2019-03-31
-B|2019|Information equipment sales and maintenance and environment related products sales, Reportable segments[member]|329529000|12547000|2019-03-31
-B|2019|Real estate business, Reportable segment [member]|78357000|29655000|2019-03-31
-B|2020|Concrete products manufacturing and sales, Reportable segments[member]|16593744000|766610000|2020-03-31
-B|2020|Flood gate and sluice manufacturing, work, and maintenance, Reportable segments[member]|3397068000|131371000|2020-03-31
-B|2020|Geological survey, consulting and civil engineering work, Reportable segments [member]|1746101000|157352000|2020-03-31
-B|2020|Concrete structure inspection and investigation,repair work, Reportable segments [member]|896113000|109157000|2020-03-31
-B|2020|Information equipment sales and maintenance, Reportable segment [member]|374663000|24937000|2020-03-31
-B|2020|Real estate business, Reportable segment [member]|81361000|34198000|2020-03-31
-B|2021|Concrete products manufacturing and sales, Reportable segments[member]|17666146000|1088130000|2021-03-31
-B|2021|Flood gate and sluice manufacturing, work, and maintenance, Reportable segments[member]|3432698000|292448000|2021-03-31
-B|2021|Manufacturing, sales, and installation of expansion devices for bridges and elevated roads, Reportable segment [member]|2364093000|96636000|2021-03-31
-B|2021|Geological survey, consulting and civil engineering work, Reportable segments [member]|1732827000|200687000|2021-03-31
-B|2021|Concrete structure inspection and investigation,repair work, Reportable segments [member]|1010816000|120139000|2021-03-31
-B|2021|Information equipment sales and maintenance, Reportable segment [member]|430351000|38051000|2021-03-31
-B|2021|Real estate business, Reportable segment [member]|74085000|27761000|2021-03-31
-B|2022|Concrete products manufacturing and sales, Reportable segments[member]|10097824000|1198913000|2022-03-31
+#|5284|ヤマウホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Concrete products manufacturing and sales|16233222000|293798000|2018-03-31
+B|2018|Flood gate and sluice manufacturing, work, and maintenance|3209803000|23595000|2018-03-31
+B|2018|Geological survey, consulting and civil engineering work|2144727000|72273000|2018-03-31
+B|2018|Concrete structure inspection and investigation|651964000|94416000|2018-03-31
+B|2018|Information equipment sales and maintenance and environment related products sales|396137000|6468000|2018-03-31
+B|2019|Concrete products manufacturing and sales|17912415000|618298000|2019-03-31
+B|2019|Flood gate and sluice manufacturing, work, and maintenance|3397115000|15510000|2019-03-31
+B|2019|Geological survey, consulting and civil engineering work|1666579000|71668000|2019-03-31
+B|2019|Concrete structure inspection and investigation,repair work|684373000|64637000|2019-03-31
+B|2019|Information equipment sales and maintenance and environment related products sales|329529000|12547000|2019-03-31
+B|2019|Real estate business|78357000|29655000|2019-03-31
+B|2020|Concrete products manufacturing and sales|16593744000|766610000|2020-03-31
+B|2020|Flood gate and sluice manufacturing, work, and maintenance|3397068000|131371000|2020-03-31
+B|2020|Geological survey, consulting and civil engineering work|1746101000|157352000|2020-03-31
+B|2020|Concrete structure inspection and investigation,repair work|896113000|109157000|2020-03-31
+B|2020|Information equipment sales and maintenance|374663000|24937000|2020-03-31
+B|2020|Real estate business|81361000|34198000|2020-03-31
+B|2021|Concrete products manufacturing and sales|17666146000|1088130000|2021-03-31
+B|2021|Flood gate and sluice manufacturing, work, and maintenance|3432698000|292448000|2021-03-31
+B|2021|Manufacturing, sales, and installation of expansion devices for bridges and elevated roads|2364093000|96636000|2021-03-31
+B|2021|Geological survey, consulting and civil engineering work|1732827000|200687000|2021-03-31
+B|2021|Concrete structure inspection and investigation,repair work|1010816000|120139000|2021-03-31
+B|2021|Information equipment sales and maintenance|430351000|38051000|2021-03-31
+B|2021|Real estate business|74085000|27761000|2021-03-31
+B|2022|Concrete products manufacturing and sales|10097824000|1198913000|2022-03-31
 B|2022|Flood gate and sluice manufacturing, work, and maintenance|3551127000|236342000|2022-03-31
 B|2022|Manufacturing, sales, and installation of expansion devices for bridges and elevated roads|2920207000|198076000|2022-03-31
-B|2022|Geological survey, consulting and civil engineering work, Reportable segments [member]|1838464000|324276000|2022-03-31
+B|2022|Geological survey, consulting and civil engineering work|1838464000|324276000|2022-03-31
 B|2022|Concrete structure inspection and investigation,repair work|837315000|92380000|2022-03-31
 B|2022|Information equipment sales and maintenance|189026000|43479000|2022-03-31
 B|2022|Real estate business|70017000|155111000|2022-03-31
@@ -37,10 +37,10 @@ B|2023|Geological survey, consulting and civil engineering work|1825005000|22621
 B|2023|Concrete structure inspection and investigation,repair work|813736000|117787000|2023-03-31
 B|2023|Information equipment sales and maintenance|176395000|37295000|2023-03-31
 B|2023|Real estate business|72900000|157977000|2023-03-31
-B|2024|Concrete products manufacturing and sales, Reportable segments[member]|9416239000|1381650000|2024-03-31
+B|2024|Concrete products manufacturing and sales|9416239000|1381650000|2024-03-31
 B|2024|Manufacturing, sales, and installation of expansion devices for bridges and elevated roads|3151008000|229674000|2024-03-31
 B|2024|Flood gate and sluice manufacturing, work, and maintenance|3678806000|363245000|2024-03-31
-B|2024|Geological survey, consulting and civil engineering work, Reportable segments [member]|2244147000|260368000|2024-03-31
+B|2024|Geological survey, consulting and civil engineering work|2244147000|260368000|2024-03-31
 B|2024|Concrete structure inspection and investigation,repair work|1029240000|151434000|2024-03-31
 B|2024|Information equipment sales and maintenance|153974000|35903000|2024-03-31
 B|2024|Real estate business|71818000|164215000|2024-03-31

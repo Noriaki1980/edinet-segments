@@ -1,7 +1,7 @@
-#|2721|株式会社ジェイホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Sports business, Reportable segments [member]|103791000|24724000|2017-12-31
-B|2017|Real estate business, Reportable segments [member]|3616811000|143344000|2017-12-31
-B|2017|Web business, Reportable segments [member]|144105000|90965000|2017-12-31
+#|2721|株式会社ジェイホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Sports business|103791000|24724000|2017-12-31
+B|2017|Real estate business|3616811000|143344000|2017-12-31
+B|2017|Web business|144105000|90965000|2017-12-31
 B|2018|Sports business|97966000|24308000|2018-12-31
 B|2018|Real estate business|1380962000|74662000|2018-12-31
 B|2018|Web business|134805000|75839000|2018-12-31

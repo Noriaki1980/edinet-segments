@@ -1,36 +1,36 @@
-#|9507|四国電力株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|9507|四国電力株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Electric Power|642495000000|18098000000|2018-03-31
 B|2018|Information Technology Communications|27657000000|5052000000|2018-03-31
 B|2018|Construction Engineering|28496000000|2224000000|2018-03-31
 B|2018|Energy|16707000000|1766000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16418000000|1905000000|2018-03-31
-B|2019|Electric Power, Reportable segments [member]|639601000000|13637000000|2019-03-31
-B|2019|Information Technology Communications, Reportable segments [member]|33475000000|7316000000|2019-03-31
-B|2019|Construction Engineering,Reportable segments [member]|25621000000|1176000000|2019-03-31
-B|2019|Energy, Reportable segments [member]|19819000000|1182000000|2019-03-31
+B|2019|Electric Power|639601000000|13637000000|2019-03-31
+B|2019|Information Technology Communications|33475000000|7316000000|2019-03-31
+B|2019|Construction Engineering|25621000000|1176000000|2019-03-31
+B|2019|Energy|19819000000|1182000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18756000000|1858000000|2019-03-31
-B|2020|Electric Power, Reportable segments [member]|631479000000|18038000000|2020-03-31
-B|2020|Information Technology Communications, Reportable segments [member]|35285000000|6879000000|2020-03-31
-B|2020|Construction Engineering,Reportable segments [member]|25192000000|1657000000|2020-03-31
-B|2020|Energy, Reportable segments [member]|20292000000|2243000000|2020-03-31
+B|2020|Electric Power|631479000000|18038000000|2020-03-31
+B|2020|Information Technology Communications|35285000000|6879000000|2020-03-31
+B|2020|Construction Engineering|25192000000|1657000000|2020-03-31
+B|2020|Energy|20292000000|2243000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20937000000|2197000000|2020-03-31
-B|2021|Power Generation and Sales, Reportable segment [member]|545430000000|-22612000000|2021-03-31
-B|2021|Transmission and Distribution, Reportable segment [member]|70945000000|16185000000|2021-03-31
-B|2021|Information Technology Communications, Reportable segments [member]|35952000000|6765000000|2021-03-31
-B|2021|Construction Engineering,Reportable segments [member]|31372000000|1840000000|2021-03-31
-B|2021|Energy, Reportable segments [member]|16693000000|2628000000|2021-03-31
+B|2021|Power Generation and Sales|545430000000|-22612000000|2021-03-31
+B|2021|Transmission and Distribution|70945000000|16185000000|2021-03-31
+B|2021|Information Technology Communications|35952000000|6765000000|2021-03-31
+B|2021|Construction Engineering|31372000000|1840000000|2021-03-31
+B|2021|Energy|16693000000|2628000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18837000000|1578000000|2021-03-31
-B|2022|Power Generation and Sales, Reportable segment [member]|461444000000|-40217000000|2022-03-31
-B|2022|Transmission and Distribution, Reportable segment [member]|73796000000|10581000000|2022-03-31
-B|2022|Information Technology Communications, Reportable segments [member]|35606000000|8114000000|2022-03-31
-B|2022|Energy, Reportable segments [member]|22879000000|2959000000|2022-03-31
-B|2022|Construction Engineering,Reportable segments [member]|38422000000|3989000000|2022-03-31
+B|2022|Power Generation and Sales|461444000000|-40217000000|2022-03-31
+B|2022|Transmission and Distribution|73796000000|10581000000|2022-03-31
+B|2022|Information Technology Communications|35606000000|8114000000|2022-03-31
+B|2022|Energy|22879000000|2959000000|2022-03-31
+B|2022|Construction Engineering|38422000000|3989000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9799000000|3158000000|2022-03-31
-B|2023|Power Generation and Sales, Reportable segment [member]|631572000000|-28941000000|2023-03-31
-B|2023|Transmission and Distribution, Reportable segment [member]|103497000000|7264000000|2023-03-31
-B|2023|Information Technology Communications, Reportable segments [member]|36455000000|9370000000|2023-03-31
-B|2023|Energy, Reportable segments [member]|21953000000|-15118000000|2023-03-31
-B|2023|Construction Engineering,Reportable segments [member]|26624000000|3509000000|2023-03-31
+B|2023|Power Generation and Sales|631572000000|-28941000000|2023-03-31
+B|2023|Transmission and Distribution|103497000000|7264000000|2023-03-31
+B|2023|Information Technology Communications|36455000000|9370000000|2023-03-31
+B|2023|Energy|21953000000|-15118000000|2023-03-31
+B|2023|Construction Engineering|26624000000|3509000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13099000000|2150000000|2023-03-31
 B|2024|Power Generation and Sales|612135000000|35782000000|2024-03-31
 B|2024|Transmission and Distribution|77395000000|20074000000|2024-03-31
@@ -48,5 +48,5 @@ B|2026|Power Generation and Sales|584658000000|34886000000|2026-03-31
 B|2026|Transmission and Distribution|77592000000|8538000000|2026-03-31
 B|2026|Information Technology Communications|40436000000|11289000000|2026-03-31
 B|2026|Energy|23126000000|5366000000|2026-03-31
-B|2026|Construction Engineering,Reportable segments [member]|24215000000|5175000000|2026-03-31
+B|2026|Construction Engineering|24215000000|5175000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11832000000|3933000000|2026-03-31

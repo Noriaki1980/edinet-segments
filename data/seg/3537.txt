@@ -1,22 +1,22 @@
-#|3537|昭栄薬品株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Chemical products, Reportable segments [member]|18148335000|394271000|2018-03-31
-B|2018|Commodity products, Reportable segments [member]|806051000|114344000|2018-03-31
-B|2018|Engineering and construction materials, Reportable segments [member]|1244496000|-7751000|2018-03-31
-B|2019|Chemical products, Reportable segments [member]|18072569000|325176000|2019-03-31
-B|2019|Commodity products, Reportable segments [member]|819248000|121132000|2019-03-31
-B|2019|Engineering and construction materials, Reportable segments [member]|1218433000|-5762000|2019-03-31
-B|2020|Chemical products, Reportable segments [member]|15985562000|231361000|2020-03-31
-B|2020|Commodity products, Reportable segments [member]|744008000|91783000|2020-03-31
-B|2020|Engineering and construction materials, Reportable segments [member]|1004373000|-24117000|2020-03-31
-B|2021|Chemical products, Reportable segments [member]|15132309000|197812000|2021-03-31
-B|2021|Commodity products, Reportable segments [member]|919177000|142437000|2021-03-31
-B|2021|Engineering and construction materials, Reportable segments [member]|980774000|-21818000|2021-03-31
-B|2022|Chemical products, Reportable segments [member]|18999211000|380723000|2022-03-31
-B|2022|Commodity products, Reportable segments [member]|870655000|115127000|2022-03-31
-B|2022|Engineering and construction materials, Reportable segments [member]|1277954000|-16053000|2022-03-31
+#|3537|昭栄薬品株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Chemical products|18148335000|394271000|2018-03-31
+B|2018|Commodity products|806051000|114344000|2018-03-31
+B|2018|Engineering and construction materials|1244496000|-7751000|2018-03-31
+B|2019|Chemical products|18072569000|325176000|2019-03-31
+B|2019|Commodity products|819248000|121132000|2019-03-31
+B|2019|Engineering and construction materials|1218433000|-5762000|2019-03-31
+B|2020|Chemical products|15985562000|231361000|2020-03-31
+B|2020|Commodity products|744008000|91783000|2020-03-31
+B|2020|Engineering and construction materials|1004373000|-24117000|2020-03-31
+B|2021|Chemical products|15132309000|197812000|2021-03-31
+B|2021|Commodity products|919177000|142437000|2021-03-31
+B|2021|Engineering and construction materials|980774000|-21818000|2021-03-31
+B|2022|Chemical products|18999211000|380723000|2022-03-31
+B|2022|Commodity products|870655000|115127000|2022-03-31
+B|2022|Engineering and construction materials|1277954000|-16053000|2022-03-31
 B|2023|Chemical products|22583500000|600204000|2023-03-31
 B|2023|Commodity products|830221000|87119000|2023-03-31
-B|2023|Engineering and construction materials, Reportable segments [member]|1115316000|-28260000|2023-03-31
+B|2023|Engineering and construction materials|1115316000|-28260000|2023-03-31
 B|2024|Chemical products|20520355000|530452000|2024-03-31
 B|2024|Commodity products|750323000|76293000|2024-03-31
 B|2024|Engineering and construction materials|1325151000|468000|2024-03-31
@@ -24,5 +24,5 @@ B|2025|Chemical products|22872368000|642601000|2025-03-31
 B|2025|Commodity products|799320000|75086000|2025-03-31
 B|2025|Engineering and construction materials|1341179000|6629000|2025-03-31
 B|2026|Chemical products|24899279000|630306000|2026-03-31
-B|2026|Commodity products, Reportable segments [member]|726685000|49670000|2026-03-31
+B|2026|Commodity products|726685000|49670000|2026-03-31
 B|2026|Engineering and construction materials|1295698000|-4855000|2026-03-31

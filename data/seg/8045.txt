@@ -1,4 +1,4 @@
-#|8045|横浜丸魚株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8045|横浜丸魚株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|wholesale business of fisheries products|40345964000|60649000|2018-03-31
 B|2018|sale business of fisheries products|10145111000|64335000|2018-03-31
 B|2018|property lease business|98241000|52912000|2018-03-31

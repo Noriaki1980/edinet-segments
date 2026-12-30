@@ -1,14 +1,14 @@
-#|7681|株式会社レオクラン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
-B|2018|Remote image diagnosis service business, Reportable segment [member]|552207000|67347000|2018-09-30
-B|2018|Food service, Reportable segment [member]|393620000|23363000|2018-09-30
-B|2019|Remote image diagnosis service business, Reportable segment [member]|575916000|77749000|2019-09-30
-B|2019|Food service, Reportable segment [member]|432408000|41191000|2019-09-30
-B|2020|Remote image diagnosis service business, Reportable segment [member]|567261000|45224000|2020-09-30
-B|2020|Food service, Reportable segment [member]|458879000|38482000|2020-09-30
-B|2021|Remote image diagnosis service business, Reportable segment [member]|647108000|72596000|2021-09-30
-B|2021|Food service, Reportable segment [member]|464259000|36601000|2021-09-30
-B|2022|Remote image diagnosis service business, Reportable segment [member]|676467000|66852000|2022-09-30
-B|2022|Food service, Reportable segment [member]|402522000|6868000|2022-09-30
+#|7681|株式会社レオクラン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Remote image diagnosis service business|552207000|67347000|2018-09-30
+B|2018|Food service|393620000|23363000|2018-09-30
+B|2019|Remote image diagnosis service business|575916000|77749000|2019-09-30
+B|2019|Food service|432408000|41191000|2019-09-30
+B|2020|Remote image diagnosis service business|567261000|45224000|2020-09-30
+B|2020|Food service|458879000|38482000|2020-09-30
+B|2021|Remote image diagnosis service business|647108000|72596000|2021-09-30
+B|2021|Food service|464259000|36601000|2021-09-30
+B|2022|Remote image diagnosis service business|676467000|66852000|2022-09-30
+B|2022|Food service|402522000|6868000|2022-09-30
 B|2023|Remote image diagnosis service business|724721000|55631000|2023-09-30
 B|2023|Food service|404467000|10992000|2023-09-30
 B|2024|Remote image diagnosis service business|777874000|66999000|2024-09-30
@@ -17,5 +17,5 @@ B|2025|Remote image diagnosis service business|822326000|69232000|2025-09-30
 B|2025|Food service|409595000|8876000|2025-09-30
 B|2026|Remote image diagnosis service business|821990000|66099000|2026-09-30
 B|2026|MinimallyInvasiveMedicalDeviceSalesBusinessReportableSegmentMember|22279821000|381168000|2026-09-30
-B|2026|RentalBusinessReportableSegmentMember, Reportable segment [member]|638117000|81247000|2026-09-30
+B|2026|RentalBusinessReportableSegmentMember|638117000|81247000|2026-09-30
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1886664000|93371000|2026-09-30

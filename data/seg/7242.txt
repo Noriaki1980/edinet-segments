@@ -1,27 +1,27 @@
-#|7242|カヤバ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Automotive components (AC) operations, Reportable segment [member]|243725000000|10421000000|2018-03-31
-B|2018|Hydraulic components (HC) operations, Reportable segment [member]|122787000000|11204000000|2018-03-31
-B|2018|System products, Reportable segment [member]|8510000000|437000000|2018-03-31
-B|2018|Aircraft Components, Reportable segment [member]|6354000000|-216000000|2018-03-31
+#|7242|カヤバ株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automotive components (AC) operations|243725000000|10421000000|2018-03-31
+B|2018|Hydraulic components (HC) operations|122787000000|11204000000|2018-03-31
+B|2018|System products|8510000000|437000000|2018-03-31
+B|2018|Aircraft Components|6354000000|-216000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12367000000|785000000|2018-03-31
-B|2019|Automotive components (AC) operations, Reportable segment [member]|245807000000|9680000000|2019-03-31
-B|2019|Hydraulic components (HC) operations, Reportable segment [member]|140625000000|11836000000|2019-03-31
-B|2019|System products, Reportable segment [member]|8530000000|642000000|2019-03-31
-B|2019|Aircraft Components, Reportable segment [member]|5624000000|-1227000000|2019-03-31
+B|2019|Automotive components (AC) operations|245807000000|9680000000|2019-03-31
+B|2019|Hydraulic components (HC) operations|140625000000|11836000000|2019-03-31
+B|2019|System products|8530000000|642000000|2019-03-31
+B|2019|Aircraft Components|5624000000|-1227000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11628000000|869000000|2019-03-31
-B|2020|Automotive components (AC) operations, Reportable segment [member]|232101000000|11691000000|2020-03-31
-B|2020|Hydraulic components (HC) operations, Reportable segment [member]|125321000000|5531000000|2020-03-31
-B|2020|System products, Reportable segment [member]|8148000000|1531000000|2020-03-31
-B|2020|Aircraft Components, Reportable segment [member]|5481000000|-2185000000|2020-03-31
+B|2020|Automotive components (AC) operations|232101000000|11691000000|2020-03-31
+B|2020|Hydraulic components (HC) operations|125321000000|5531000000|2020-03-31
+B|2020|System products|8148000000|1531000000|2020-03-31
+B|2020|Aircraft Components|5481000000|-2185000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10534000000|999000000|2020-03-31
-B|2021|Automotive components (AC) operations, Reportable segment [member]|197453000000|8195000000|2021-03-31
-B|2021|Hydraulic components (HC) operations, Reportable segment [member]|111348000000|5501000000|2021-03-31
-B|2021|System products, Reportable segment [member]|5990000000|1052000000|2021-03-31
-B|2021|Aircraft Components, Reportable segment [member]|3857000000|-2461000000|2021-03-31
+B|2021|Automotive components (AC) operations|197453000000|8195000000|2021-03-31
+B|2021|Hydraulic components (HC) operations|111348000000|5501000000|2021-03-31
+B|2021|System products|5990000000|1052000000|2021-03-31
+B|2021|Aircraft Components|3857000000|-2461000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9389000000|1037000000|2021-03-31
-B|2022|Automotive components (AC) operations, Reportable segment [member]|232846000000|15417000000|2022-03-31
-B|2022|Hydraulic components (HC) operations, Reportable segment [member]|141572000000|12354000000|2022-03-31
-B|2022|Aircraft Components, Reportable segment [member]|3655000000|-3960000000|2022-03-31
+B|2022|Automotive components (AC) operations|232846000000|15417000000|2022-03-31
+B|2022|Hydraulic components (HC) operations|141572000000|12354000000|2022-03-31
+B|2022|Aircraft Components|3655000000|-3960000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10286000000|919000000|2022-03-31
 B|2023|Automotive components (AC) operations|278511000000|18681000000|2023-03-31
 B|2023|Hydraulic components (HC) operations|137876000000|7507000000|2023-03-31
@@ -36,6 +36,6 @@ B|2025|Hydraulic components (HC) operations|116173000000|1720000000|2025-03-31
 B|2025|Aircraft Components|3678000000|-392000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10832000000|1329000000|2025-03-31
 B|2026|Automotive components (AC) operations|344066000000|23358000000|2026-03-31
-B|2026|Hydraulic components (HC) operations, Reportable segment [member]|123869000000|4461000000|2026-03-31
+B|2026|Hydraulic components (HC) operations|123869000000|4461000000|2026-03-31
 B|2026|Aircraft Components|6721000000|440000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6873000000|1138000000|2026-03-31

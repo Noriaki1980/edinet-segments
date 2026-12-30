@@ -1,4 +1,4 @@
-#|8704|トレイダーズホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8704|トレイダーズホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Financial Instruments Trading|1536991000|-599303000|2018-03-31
 B|2018|Renewable Energy|62247000|-478654000|2018-03-31
 B|2018|System Developing and System Consulting|83190000|-267469000|2018-03-31

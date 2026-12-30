@@ -1,18 +1,18 @@
-#|9502|中部電力株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Power generation company, Reportable segment [member]|47509000000|38274000000|2018-03-31
-B|2018|Power network company, Reportable segment [member]|85785000000|55268000000|2018-03-31
-B|2018|Customer service and sales company, Reportable segment [member]|2527909000000|38145000000|2018-03-31
+#|9502|中部電力株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Power generation company|47509000000|38274000000|2018-03-31
+B|2018|Power network company|85785000000|55268000000|2018-03-31
+B|2018|Customer service and sales company|2527909000000|38145000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|192105000000|7134000000|2018-03-31
-B|2019|Power generation company, Reportable segment [member]|51038000000|7480000000|2019-03-31
-B|2019|Power network company, Reportable segment [member]|123078000000|53038000000|2019-03-31
-B|2019|Customer service and sales company, Reportable segment [member]|2646016000000|65020000000|2019-03-31
+B|2019|Power generation company|51038000000|7480000000|2019-03-31
+B|2019|Power network company|123078000000|53038000000|2019-03-31
+B|2019|Customer service and sales company|2646016000000|65020000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|214950000000|5899000000|2019-03-31
-B|2020|Customer service and sales company, Reportable segment [member]|2604247000000|45075000000|2020-03-31
-B|2020|Power network company, Reportable segment [member]|195500000000|47680000000|2020-03-31
+B|2020|Customer service and sales company|2604247000000|45075000000|2020-03-31
+B|2020|Power network company|195500000000|47680000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|266206000000|41266000000|2020-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|268380000000|57452000000|2021-03-31
-B|2021|Miraiz, Reportable segment [member]|2357018000000|38036000000|2021-03-31
-B|2021|Powergrid, Reportable segment [member]|310010000000|58814000000|2021-03-31
+B|2021|Miraiz|2357018000000|38036000000|2021-03-31
+B|2021|Powergrid|310010000000|58814000000|2021-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|363297000000|123394000000|2022-03-31
 B|2022|Miraiz|1966812000000|-83461000000|2022-03-31
 B|2022|Powergrid|375051000000|-14836000000|2022-03-31

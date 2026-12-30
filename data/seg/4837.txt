@@ -1,4 +1,4 @@
-#|4837|シダックス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2023-03-31 · 7 FYs
+#|4837|シダックス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 7 FYs
 B|2017|Contracted Food Services|28378000000|1661000000|2017-03-31
 B|2017|Medical Food Services|33250000000|1535000000|2017-03-31
 B|2017|Restaurant and Karaoke Businesses|19584000000|-583000000|2017-03-31

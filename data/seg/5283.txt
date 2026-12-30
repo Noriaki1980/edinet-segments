@@ -1,4 +1,4 @@
-#|5283|株式会社高見澤|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+#|5283|株式会社高見澤|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
 B|2018|the construction-related industry|10579000000|211000000|2018-06-30
 B|2018|the electrical equipment material industry|27409000000|468000000|2018-06-30
 B|2018|the oil and automotive industry|15918000000|59000000|2018-06-30

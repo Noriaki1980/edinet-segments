@@ -1,25 +1,25 @@
-#|6942|株式会社ソフィアホールディングス|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6942|株式会社ソフィアホールディングス|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Internet Related Business|1278969000|160808000|2018-03-31
 B|2018|Telecommunications Business|2275533000|321802000|2018-03-31
 B|2018|Health Care Information Service Business|226055000|-37542000|2018-03-31
 B|2018|Genetic Information Service Business|28419000|-29794000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1725000|-7619000|2018-03-31
-B|2019|Internet Related Business, Reportable segments [member]|1067261000|92242000|2019-03-31
-B|2019|Health Care Information Service Business, Reportable segments [member]|91802000|-27364000|2019-03-31
-B|2019|Telecommunications Business, Reportable segments [member]|2424027000|313507000|2019-03-31
-B|2019|Dispensing Pharmacy and Related Business, Reportable segment [member]|951924000|-376191000|2019-03-31
+B|2019|Internet Related Business|1067261000|92242000|2019-03-31
+B|2019|Health Care Information Service Business|91802000|-27364000|2019-03-31
+B|2019|Telecommunications Business|2424027000|313507000|2019-03-31
+B|2019|Dispensing Pharmacy and Related Business|951924000|-376191000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|195000|-1210000|2019-03-31
-B|2020|Internet Related Business, Reportable segments [member]|875387000|99949000|2020-03-31
-B|2020|Telecommunications Business, Reportable segments [member]|2953416000|364374000|2020-03-31
-B|2020|Dispensing Pharmacy and Related Business, Reportable segment [member]|5977429000|-110599000|2020-03-31
+B|2020|Internet Related Business|875387000|99949000|2020-03-31
+B|2020|Telecommunications Business|2953416000|364374000|2020-03-31
+B|2020|Dispensing Pharmacy and Related Business|5977429000|-110599000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40631000|2108000|2020-03-31
-B|2021|Internet Related Business, Reportable segments [member]|969217000|87187000|2021-03-31
-B|2021|Telecommunications Business, Reportable segments [member]|3315245000|433609000|2021-03-31
-B|2021|Dispensing Pharmacy and Related Business, Reportable segment [member]|7099633000|361724000|2021-03-31
-B|2022|Internet Related Business, Reportable segments [member]|1216483000|121068000|2022-03-31
+B|2021|Internet Related Business|969217000|87187000|2021-03-31
+B|2021|Telecommunications Business|3315245000|433609000|2021-03-31
+B|2021|Dispensing Pharmacy and Related Business|7099633000|361724000|2021-03-31
+B|2022|Internet Related Business|1216483000|121068000|2022-03-31
 B|2022|Telecommunications Business|3570524000|483766000|2022-03-31
-B|2022|Dispensing Pharmacy and Related Business, Reportable segment [member]|6996114000|390347000|2022-03-31
-B|2023|Internet Related Business, Reportable segments [member]|1552745000|137565000|2023-03-31
+B|2022|Dispensing Pharmacy and Related Business|6996114000|390347000|2022-03-31
+B|2023|Internet Related Business|1552745000|137565000|2023-03-31
 B|2023|Telecommunications Business|980446000|-21608000|2023-03-31
 B|2023|Dispensing Pharmacy and Related Business|6888933000|280280000|2023-03-31
 B|2024|Internet Related Business|1707459000|147059000|2024-03-31

@@ -1,4 +1,4 @@
-#|3038|株式会社神戸物産|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-10-31 · 9 FYs
+#|3038|株式会社神戸物産|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
 B|2017|Gyomu Super division|217040000000|15761000000|2017-10-31
 B|2017|KOBE COOK division|1247000000|-108000000|2017-10-31
 B|2017|Kobe Cook Innoventure Business|32427000000|1075000000|2017-10-31

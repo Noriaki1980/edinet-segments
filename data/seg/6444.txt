@@ -1,13 +1,13 @@
-#|6444|サンデン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2020-03-31 · 4 FYs
-B|2017|Automotive systems, Reportable segments[member]|199180000000|4418000000|2017-03-31
-B|2017|Commercial store systems, Reportable segments[member]|71311000000|-370000000|2017-03-31
+#|6444|サンデン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Automotive systems|199180000000|4418000000|2017-03-31
+B|2017|Commercial store systems|71311000000|-370000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11569000000|-2466000000|2017-03-31
-B|2018|Automotive systems, Reportable segments[member]|208855000000|6610000000|2018-03-31
-B|2018|Commercial store systems, Reportable segments[member]|68147000000|285000000|2018-03-31
+B|2018|Automotive systems|208855000000|6610000000|2018-03-31
+B|2018|Commercial store systems|68147000000|285000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10605000000|-1426000000|2018-03-31
-B|2019|Automotive systems, Reportable segments[member]|193465000000|560000000|2019-03-31
-B|2019|Commercial store systems, Reportable segments[member]|69423000000|773000000|2019-03-31
+B|2019|Automotive systems|193465000000|560000000|2019-03-31
+B|2019|Commercial store systems|69423000000|773000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11045000000|-445000000|2019-03-31
-B|2020|Automotive systems, Reportable segments[member]|153776000000|-5303000000|2020-03-31
-B|2020|Commercial store systems, Reportable segments[member]|43275000000|2297000000|2020-03-31
+B|2020|Automotive systems|153776000000|-5303000000|2020-03-31
+B|2020|Commercial store systems|43275000000|2297000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7827000000|-395000000|2020-03-31

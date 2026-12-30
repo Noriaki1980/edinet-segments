@@ -1,20 +1,20 @@
-#|9763|丸建リース株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Sale and rental of construction material, Reportable segments[member]|17177000000|1275000000|2018-03-31
-B|2018|Temporary works of construction material, Reportable segments[member]|3024000000|126000000|2018-03-31
-B|2018|Civil works and water and sewerage facilities construction, Reportable segments[member]|1577000000|44000000|2018-03-31
-B|2019|Sale and rental of construction material, Reportable segments[member]|17875000000|1469000000|2019-03-31
-B|2019|Temporary works of construction material, Reportable segments[member]|2592000000|130000000|2019-03-31
-B|2019|Civil works and water and sewerage facilities construction, Reportable segments[member]|1392000000|77000000|2019-03-31
-B|2020|Sale and rental of construction material, Reportable segments[member]|17167000000|1158000000|2020-03-31
-B|2020|Temporary works of construction material, Reportable segments[member]|2576000000|147000000|2020-03-31
-B|2020|Civil works and water and sewerage facilities construction, Reportable segments[member]|1657000000|34000000|2020-03-31
-B|2021|Sale and rental of construction material, Reportable segments[member]|16248000000|1369000000|2021-03-31
-B|2021|Temporary works of construction material, Reportable segments[member]|2390000000|125000000|2021-03-31
-B|2021|Civil works and water and sewerage facilities construction, Reportable segments[member]|1393000000|18000000|2021-03-31
+#|9763|丸建リース株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Sale and rental of construction material|17177000000|1275000000|2018-03-31
+B|2018|Temporary works of construction material|3024000000|126000000|2018-03-31
+B|2018|Civil works and water and sewerage facilities construction|1577000000|44000000|2018-03-31
+B|2019|Sale and rental of construction material|17875000000|1469000000|2019-03-31
+B|2019|Temporary works of construction material|2592000000|130000000|2019-03-31
+B|2019|Civil works and water and sewerage facilities construction|1392000000|77000000|2019-03-31
+B|2020|Sale and rental of construction material|17167000000|1158000000|2020-03-31
+B|2020|Temporary works of construction material|2576000000|147000000|2020-03-31
+B|2020|Civil works and water and sewerage facilities construction|1657000000|34000000|2020-03-31
+B|2021|Sale and rental of construction material|16248000000|1369000000|2021-03-31
+B|2021|Temporary works of construction material|2390000000|125000000|2021-03-31
+B|2021|Civil works and water and sewerage facilities construction|1393000000|18000000|2021-03-31
 B|2022|Sale and rental of construction material|14835000000|1575000000|2022-03-31
 B|2022|Temporary works of construction material|2750000000|132000000|2022-03-31
 B|2022|Civil works and water and sewerage facilities construction|1517000000|76000000|2022-03-31
-B|2023|Sale and rental of construction material, Reportable segments[member]|15755000000|1796000000|2023-03-31
+B|2023|Sale and rental of construction material|15755000000|1796000000|2023-03-31
 B|2023|Temporary works of construction material|2818000000|89000000|2023-03-31
 B|2023|Civil works and water and sewerage facilities construction|1526000000|73000000|2023-03-31
 B|2024|Sale and rental of construction material|16299000000|1806000000|2024-03-31

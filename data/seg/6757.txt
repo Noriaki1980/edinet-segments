@@ -1,4 +1,4 @@
-#|6757|株式会社ＯＳＧコーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-01-31 · 9 FYs
+#|6757|株式会社ＯＳＧコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 9 FYs
 B|2018|Water related apparatus business|2347368000|-247892000|2018-01-31
 B|2018|Maintenance business|1870347000|174022000|2018-01-31
 B|2018|Delivery service business to home and office|1131250000|7624000|2018-01-31
@@ -33,7 +33,7 @@ B|2025|Water related apparatus business|2200535000|38545000|2025-01-31
 B|2025|Maintenance business|2007957000|337697000|2025-01-31
 B|2025|Delivery service business to home and office|1301503000|51112000|2025-01-31
 B|2025|Food business|2419940000|-287256000|2025-01-31
-B|2026|Food, Reportable segment [member]|2494105000|-135572000|2026-01-31
-B|2026|Water related apparatus business, Reportable segment [member]|2217581000|-106784000|2026-01-31
+B|2026|Food|2494105000|-135572000|2026-01-31
+B|2026|Water related apparatus business|2217581000|-106784000|2026-01-31
 B|2026|Maintenance business|2074206000|393236000|2026-01-31
 B|2026|Delivery service business to home and office|1399317000|63720000|2026-01-31

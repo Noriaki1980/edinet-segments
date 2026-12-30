@@ -1,4 +1,4 @@
-#|9368|キムラユニティー株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|9368|キムラユニティー株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Logistics Service|32186484000|2127783000|2018-03-31
 B|2018|IT Solution Service|1400475000|152778000|2018-03-31
 B|2018|Temporary Staffing Service|176027000|-801000|2018-03-31

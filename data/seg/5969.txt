@@ -1,14 +1,14 @@
-#|5969|株式会社ロブテックス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Metal products, Reportable segments[member]|5943677000|472905000|2018-03-31
-B|2018|Leisure and other, Reportable segments[member]|219257000|87361000|2018-03-31
-B|2019|Metal products, Reportable segments[member]|5874886000|353977000|2019-03-31
-B|2019|Leisure, Reportable segments [member]|221758000|85618000|2019-03-31
-B|2020|Metal products, Reportable segments[member]|5443091000|137940000|2020-03-31
-B|2020|Leisure, Reportable segments [member]|230405000|99844000|2020-03-31
-B|2021|Metal products, Reportable segments[member]|5043258000|120902000|2021-03-31
-B|2021|Leisure, Reportable segments [member]|263753000|142848000|2021-03-31
+#|5969|株式会社ロブテックス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Metal products|5943677000|472905000|2018-03-31
+B|2018|Leisure and other|219257000|87361000|2018-03-31
+B|2019|Metal products|5874886000|353977000|2019-03-31
+B|2019|Leisure|221758000|85618000|2019-03-31
+B|2020|Metal products|5443091000|137940000|2020-03-31
+B|2020|Leisure|230405000|99844000|2020-03-31
+B|2021|Metal products|5043258000|120902000|2021-03-31
+B|2021|Leisure|263753000|142848000|2021-03-31
 B|2022|Metal products|5817698000|249102000|2022-03-31
-B|2022|Leisure, Reportable segments [member]|281844000|134451000|2022-03-31
+B|2022|Leisure|281844000|134451000|2022-03-31
 B|2023|Metal products|5672571000|344527000|2023-03-31
 B|2023|Leisure|277960000|140300000|2023-03-31
 B|2024|Metal products|5663384000|224809000|2024-03-31

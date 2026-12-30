@@ -1,4 +1,4 @@
-#|7426|株式会社山大|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 2 FYs
+#|7426|株式会社山大|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 2 FYs
 B|2025|Housing Material Business|2940958000|-152105000|2025-03-31
 B|2025|Construction Business|1131862000|-836000|2025-03-31
 B|2025|Real Estate Business|65726000|39475000|2025-03-31

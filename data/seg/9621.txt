@@ -1,12 +1,12 @@
-#|9621|株式会社建設技術研究所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Domestic construction consultant, Reportable segment [member]|39603000000|2505000000|2017-12-31
-B|2017|Overseas construction consultant, Reportable segment [member]|9697000000|134000000|2017-12-31
-B|2018|Domestic construction consultant, Reportable segment [member]|40871000000|2759000000|2018-12-31
-B|2018|Overseas construction consultant, Reportable segment [member]|17572000000|278000000|2018-12-31
-B|2019|Domestic construction consultant, Reportable segment [member]|45493000000|3832000000|2019-12-31
-B|2019|Overseas construction consultant, Reportable segment [member]|17156000000|441000000|2019-12-31
-B|2020|Domestic construction consultant, Reportable segment [member]|48978000000|5032000000|2020-12-31
-B|2020|Overseas construction consultant, Reportable segment [member]|16211000000|45000000|2020-12-31
+#|9621|株式会社建設技術研究所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Domestic construction consultant|39603000000|2505000000|2017-12-31
+B|2017|Overseas construction consultant|9697000000|134000000|2017-12-31
+B|2018|Domestic construction consultant|40871000000|2759000000|2018-12-31
+B|2018|Overseas construction consultant|17572000000|278000000|2018-12-31
+B|2019|Domestic construction consultant|45493000000|3832000000|2019-12-31
+B|2019|Overseas construction consultant|17156000000|441000000|2019-12-31
+B|2020|Domestic construction consultant|48978000000|5032000000|2020-12-31
+B|2020|Overseas construction consultant|16211000000|45000000|2020-12-31
 B|2021|Domestic construction consultant|53696000000|6032000000|2021-12-31
 B|2021|Overseas construction consultant|20713000000|951000000|2021-12-31
 B|2022|Domestic construction consultant|58160000000|6885000000|2022-12-31

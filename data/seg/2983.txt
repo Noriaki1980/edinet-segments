@@ -1,15 +1,15 @@
-#|2983|株式会社アールプランナー|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-01-31 · 7 FYs
-B|2020|Detached houses, Reportable segment [member]|18435421000|1432571000|2020-01-31
-B|2020|Other real estate, Reportable segment [member]|722012000|167051000|2020-01-31
+#|2983|株式会社アールプランナー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 7 FYs
+B|2020|Detached houses|18435421000|1432571000|2020-01-31
+B|2020|Other real estate|722012000|167051000|2020-01-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25638000|24775000|2020-01-31
-B|2021|Detached houses, Reportable segment [member]|21627532000|1430781000|2021-01-31
-B|2021|Other real estate, Reportable segment [member]|358568000|27021000|2021-01-31
+B|2021|Detached houses|21627532000|1430781000|2021-01-31
+B|2021|Other real estate|358568000|27021000|2021-01-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26227000|22197000|2021-01-31
-B|2022|Detached houses, Reportable segment [member]|27378163000|2349488000|2022-01-31
-B|2022|Real estate reproduction and property resales, Reportable segment [member]|648250000|75018000|2022-01-31
+B|2022|Detached houses|27378163000|2349488000|2022-01-31
+B|2022|Real estate reproduction and property resales|648250000|75018000|2022-01-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30808000|29182000|2022-01-31
-B|2023|Detached houses, Reportable segment [member]|30473930000|1643952000|2023-01-31
-B|2023|Real estate reproduction and property resales, Reportable segment [member]|726600000|56657000|2023-01-31
+B|2023|Detached houses|30473930000|1643952000|2023-01-31
+B|2023|Real estate reproduction and property resales|726600000|56657000|2023-01-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|44414000|44314000|2023-01-31
 B|2024|Detached houses|31348036000|1371005000|2024-01-31
 B|2024|Real estate reproduction and property resales|690779000|98301000|2024-01-31
@@ -18,5 +18,5 @@ B|2025|Detached houses|39888166000|3109050000|2025-01-31
 B|2025|Real estate reproduction and property resales|252563000|32338000|2025-01-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|45186000|45162000|2025-01-31
 B|2026|Detached houses|48340987000|4831374000|2026-01-31
-B|2026|Real estate reproduction and property resales, Reportable segment [member]|242673000|12451000|2026-01-31
+B|2026|Real estate reproduction and property resales|242673000|12451000|2026-01-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|40245000|40223000|2026-01-31

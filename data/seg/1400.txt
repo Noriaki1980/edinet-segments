@@ -1,4 +1,4 @@
-#|1400|ルーデン・ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2022-12-31 · 7 FYs
+#|1400|ルーデン・ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-12-31 · 7 FYs
 B|2016|House care business|864723000|198100000|2016-12-31
 B|2016|Building integrated management business|1268804000|80854000|2016-12-31
 B|2016|General real estate business|332211000|13238000|2016-12-31

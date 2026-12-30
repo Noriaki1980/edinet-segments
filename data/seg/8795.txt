@@ -1,41 +1,41 @@
-#|8795|株式会社Ｔ＆Ｄホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Taiyo life insurance, Reportable segments[member]|737487000000|738716000000|2018-03-31
-B|2018|Daido life insurance, Reportable segments[member]|987614000000|988070000000|2018-03-31
-B|2018|T and D financial life insurance, Reportable segments[member]|196492000000|196492000000|2018-03-31
+#|8795|株式会社Ｔ＆Ｄホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Taiyo life insurance|737487000000|738716000000|2018-03-31
+B|2018|Daido life insurance|987614000000|988070000000|2018-03-31
+B|2018|T and D financial life insurance|196492000000|196492000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31766000000|101066000000|2018-03-31
 B|2018|Adjustments|-25000000000|-95986000000|2018-03-31
-B|2019|Taiyo life insurance, Reportable segments[member]|916451000000|917610000000|2019-03-31
-B|2019|Daido life insurance, Reportable segments[member]|1044933000000|1045561000000|2019-03-31
-B|2019|T and D financial life insurance, Reportable segments[member]|150758000000|150758000000|2019-03-31
+B|2019|Taiyo life insurance|916451000000|917610000000|2019-03-31
+B|2019|Daido life insurance|1044933000000|1045561000000|2019-03-31
+B|2019|T and D financial life insurance|150758000000|150758000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32616000000|92301000000|2019-03-31
 B|2019|Adjustments|-4597000000|-66068000000|2019-03-31
-B|2020|Taiyo life insurance, Reportable segments[member]|801020000000|802538000000|2020-03-31
-B|2020|Daido life insurance, Reportable segments[member]|1014602000000|1015124000000|2020-03-31
-B|2020|T and D financial life insurance, Reportable segments[member]|354495000000|354495000000|2020-03-31
+B|2020|Taiyo life insurance|801020000000|802538000000|2020-03-31
+B|2020|Daido life insurance|1014602000000|1015124000000|2020-03-31
+B|2020|T and D financial life insurance|354495000000|354495000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34136000000|103067000000|2020-03-31
 B|2020|Adjustments|-6326000000|-77297000000|2020-03-31
-B|2021|Taiyo life insurance, Reportable segments[member]|796107000000|797301000000|2021-03-31
-B|2021|Daido life insurance, Reportable segments[member]|1022193000000|1022834000000|2021-03-31
-B|2021|T and D financial life insurance, Reportable segments[member]|460661000000|460661000000|2021-03-31
-B|2021|T and D United Capital(Consolidated), Reportable segment [member]|102991000000|102991000000|2021-03-31
+B|2021|Taiyo life insurance|796107000000|797301000000|2021-03-31
+B|2021|Daido life insurance|1022193000000|1022834000000|2021-03-31
+B|2021|T and D financial life insurance|460661000000|460661000000|2021-03-31
+B|2021|T and D United Capital(Consolidated)|102991000000|102991000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|36930000000|106399000000|2021-03-31
 B|2021|Adjustments|-4930000000|-76236000000|2021-03-31
-B|2022|Taiyo life insurance, Reportable segments[member]|1438620000000|1439893000000|2022-03-31
-B|2022|Daido life insurance, Reportable segments[member]|1032090000000|1032690000000|2022-03-31
-B|2022|T and D financial life insurance, Reportable segments[member]|485311000000|485311000000|2022-03-31
-B|2022|T and D United Capital(Consolidated), Reportable segment [member]|99000000|99000000|2022-03-31
+B|2022|Taiyo life insurance|1438620000000|1439893000000|2022-03-31
+B|2022|Daido life insurance|1032090000000|1032690000000|2022-03-31
+B|2022|T and D financial life insurance|485311000000|485311000000|2022-03-31
+B|2022|T and D United Capital(Consolidated)|99000000|99000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|60321000000|197145000000|2022-03-31
 B|2022|Adjustments|-402066000000|-540763000000|2022-03-31
-B|2023|Taiyo life insurance, Reportable segments[member]|960026000000|961343000000|2023-03-31
-B|2023|Daido life insurance, Reportable segments[member]|1232218000000|1233042000000|2023-03-31
-B|2023|T and D financial life insurance, Reportable segments[member]|980991000000|980991000000|2023-03-31
-B|2023|T and D United Capital(Consolidated), Reportable segment [member]|2318000000|2456000000|2023-03-31
+B|2023|Taiyo life insurance|960026000000|961343000000|2023-03-31
+B|2023|Daido life insurance|1232218000000|1233042000000|2023-03-31
+B|2023|T and D financial life insurance|980991000000|980991000000|2023-03-31
+B|2023|T and D United Capital(Consolidated)|2318000000|2456000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|39665000000|119920000000|2023-03-31
 B|2023|Adjustments|-1110000000|-83644000000|2023-03-31
 B|2024|Taiyo life insurance|985895000000|989290000000|2024-03-31
 B|2024|Daido life insurance|1181553000000|1183799000000|2024-03-31
 B|2024|T and D financial life insurance|1028260000000|1028260000000|2024-03-31
-B|2024|T and D United Capital(Consolidated), Reportable segment [member]|490000000|490000000|2024-03-31
+B|2024|T and D United Capital(Consolidated)|490000000|490000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|43319000000|189445000000|2024-03-31
 B|2024|Adjustments|-31526000000|-183293000000|2024-03-31
 B|2025|Taiyo life insurance|1712800000000|1716301000000|2025-03-31

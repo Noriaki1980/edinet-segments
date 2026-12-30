@@ -1,34 +1,34 @@
-#|9913|日邦産業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Mobility, Reportable segments [member]|15259765000|-18655000|2018-03-31
-B|2018|Electronics, Reportable segments [member]|15458267000|258089000|2018-03-31
-B|2018|Precision machinery, Reportable segments [member]|7394611000|82362000|2018-03-31
-B|2018|Housing equipment, Reportable segments [member]|3672820000|102589000|2018-03-31
+#|9913|日邦産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Mobility|15259765000|-18655000|2018-03-31
+B|2018|Electronics|15458267000|258089000|2018-03-31
+B|2018|Precision machinery|7394611000|82362000|2018-03-31
+B|2018|Housing equipment|3672820000|102589000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2005844000|150653000|2018-03-31
-B|2019|Mobility, Reportable segments [member]|17147000000|-34000000|2019-03-31
+B|2019|Mobility|17147000000|-34000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1956000000|169000000|2019-03-31
-B|2019|Electronics, Reportable segments [member]|14269000000|222000000|2019-03-31
-B|2019|Precision machinery, Reportable segments [member]|7710000000|302000000|2019-03-31
-B|2019|Housing equipment, Reportable segments [member]|3394000000|86000000|2019-03-31
+B|2019|Electronics|14269000000|222000000|2019-03-31
+B|2019|Precision machinery|7710000000|302000000|2019-03-31
+B|2019|Housing equipment|3394000000|86000000|2019-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|704000000|114000000|2020-03-31
-B|2020|Electronics, Reportable segments [member]|17611000000|994000000|2020-03-31
-B|2020|Mobility, Reportable segments [member]|18282000000|931000000|2020-03-31
-B|2020|Precision medical machinery, Reportable segment [member]|6895000000|156000000|2020-03-31
+B|2020|Electronics|17611000000|994000000|2020-03-31
+B|2020|Mobility|18282000000|931000000|2020-03-31
+B|2020|Precision medical machinery|6895000000|156000000|2020-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|604000000|92000000|2021-03-31
-B|2021|Electronics, Reportable segments [member]|17605000000|1037000000|2021-03-31
-B|2021|Mobility, Reportable segments [member]|15908000000|485000000|2021-03-31
-B|2021|Precision medical machinery, Reportable segment [member]|5867000000|-43000000|2021-03-31
-B|2022|Electronics, Reportable segments [member]|16518000000|1324000000|2022-03-31
-B|2022|Mobility, Reportable segments [member]|13041000000|1042000000|2022-03-31
-B|2022|Precision medical machinery, Reportable segment [member]|5930000000|-17000000|2022-03-31
+B|2021|Electronics|17605000000|1037000000|2021-03-31
+B|2021|Mobility|15908000000|485000000|2021-03-31
+B|2021|Precision medical machinery|5867000000|-43000000|2021-03-31
+B|2022|Electronics|16518000000|1324000000|2022-03-31
+B|2022|Mobility|13041000000|1042000000|2022-03-31
+B|2022|Precision medical machinery|5930000000|-17000000|2022-03-31
 B|2023|Electronics|16786000000|1245000000|2023-03-31
 B|2023|Mobility|15228000000|1535000000|2023-03-31
 B|2023|Precision medical machinery|6871000000|126000000|2023-03-31
 B|2024|Electronics|18849000000|1272000000|2024-03-31
-B|2024|Mobility, Reportable segments [member]|16471000000|1543000000|2024-03-31
-B|2024|Precision medical machinery, Reportable segment [member]|6601000000|166000000|2024-03-31
-B|2025|Electronics, Reportable segments [member]|20776000000|1532000000|2025-03-31
+B|2024|Mobility|16471000000|1543000000|2024-03-31
+B|2024|Precision medical machinery|6601000000|166000000|2024-03-31
+B|2025|Electronics|20776000000|1532000000|2025-03-31
 B|2025|Mobility|16706000000|1160000000|2025-03-31
 B|2025|Precision medical machinery|7408000000|396000000|2025-03-31
-B|2026|Electronics, Reportable segments [member]|21451000000|1775000000|2026-03-31
-B|2026|Mobility, Reportable segments [member]|17646000000|1162000000|2026-03-31
+B|2026|Electronics|21451000000|1775000000|2026-03-31
+B|2026|Mobility|17646000000|1162000000|2026-03-31
 B|2026|Precision medical machinery|7305000000|706000000|2026-03-31

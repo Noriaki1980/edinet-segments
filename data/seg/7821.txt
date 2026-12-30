@@ -1,4 +1,4 @@
-#|7821|前田工繊株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+#|7821|前田工繊株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
 B|2019|Social Infrastructure|23061106000|3844951000|2019-09-20
 B|2019|Industrial Infrastructure|2187572000|351335000|2019-09-20
 B|2019|Human Infrastructre|12604567000|2207987000|2019-09-20

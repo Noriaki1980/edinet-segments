@@ -1,29 +1,29 @@
-#|7245|大同メタル工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Automotive engine bearings, Reportable segments [member]|65265003000|9281986000|2018-03-31
-B|2018|Automotive nonmotor bearings, Reportable segments [member]|14266590000|2962945000|2018-03-31
-B|2018|Industrial bearings, Reportable segments [member]|9324881000|1037346000|2018-03-31
-B|2018|Automotive Parts Not Including Bearings, Reportable segment [member]|15573282000|-890004000|2018-03-31
+#|7245|大同メタル工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automotive engine bearings|65265003000|9281986000|2018-03-31
+B|2018|Automotive nonmotor bearings|14266590000|2962945000|2018-03-31
+B|2018|Industrial bearings|9324881000|1037346000|2018-03-31
+B|2018|Automotive Parts Not Including Bearings|15573282000|-890004000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2219099000|680384000|2018-03-31
-B|2019|Industrial bearings, Reportable segments [member]|9889000000|1295000000|2019-03-31
-B|2019|Automotive Parts Not Including Bearings, Reportable segment [member]|16133000000|213000000|2019-03-31
+B|2019|Industrial bearings|9889000000|1295000000|2019-03-31
+B|2019|Automotive Parts Not Including Bearings|16133000000|213000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2222000000|694000000|2019-03-31
-B|2019|Automotive engine bearings, Reportable segments [member]|64427000000|8292000000|2019-03-31
-B|2019|Automotive nonmotor bearings, Reportable segments [member]|15046000000|3228000000|2019-03-31
-B|2020|Industrial bearings, Reportable segments [member]|10645000000|1632000000|2020-03-31
-B|2020|Automotive Parts Not Including Bearings, Reportable segment [member]|13444000000|-812000000|2020-03-31
+B|2019|Automotive engine bearings|64427000000|8292000000|2019-03-31
+B|2019|Automotive nonmotor bearings|15046000000|3228000000|2019-03-31
+B|2020|Industrial bearings|10645000000|1632000000|2020-03-31
+B|2020|Automotive Parts Not Including Bearings|13444000000|-812000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1743000000|528000000|2020-03-31
-B|2020|Automotive engine bearings, Reportable segments [member]|60508000000|7285000000|2020-03-31
-B|2020|Automotive nonmotor bearings, Reportable segments [member]|13817000000|2550000000|2020-03-31
-B|2021|Industrial bearings, Reportable segments [member]|10262000000|1458000000|2021-03-31
-B|2021|Automotive Parts Not Including Bearings, Reportable segment [member]|10358000000|-1852000000|2021-03-31
+B|2020|Automotive engine bearings|60508000000|7285000000|2020-03-31
+B|2020|Automotive nonmotor bearings|13817000000|2550000000|2020-03-31
+B|2021|Industrial bearings|10262000000|1458000000|2021-03-31
+B|2021|Automotive Parts Not Including Bearings|10358000000|-1852000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1440000000|318000000|2021-03-31
-B|2021|Automotive engine bearings, Reportable segments [member]|46718000000|6052000000|2021-03-31
-B|2021|Automotive nonmotor bearings, Reportable segments [member]|15940000000|1829000000|2021-03-31
-B|2022|Industrial bearings, Reportable segments [member]|11033000000|1750000000|2022-03-31
-B|2022|Automotive Parts Not Including Bearings, Reportable segment [member]|13688000000|-1649000000|2022-03-31
+B|2021|Automotive engine bearings|46718000000|6052000000|2021-03-31
+B|2021|Automotive nonmotor bearings|15940000000|1829000000|2021-03-31
+B|2022|Industrial bearings|11033000000|1750000000|2022-03-31
+B|2022|Automotive Parts Not Including Bearings|13688000000|-1649000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1451000000|343000000|2022-03-31
-B|2022|Automotive engine bearings, Reportable segments [member]|57595000000|8380000000|2022-03-31
-B|2022|Automotive nonmotor bearings, Reportable segments [member]|20255000000|3338000000|2022-03-31
+B|2022|Automotive engine bearings|57595000000|8380000000|2022-03-31
+B|2022|Automotive nonmotor bearings|20255000000|3338000000|2022-03-31
 B|2023|Industrial bearings|14768000000|2085000000|2023-03-31
 B|2023|Automotive Parts Not Including Bearings|17358000000|-2096000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1463000000|378000000|2023-03-31
@@ -42,5 +42,5 @@ B|2025|Automotive nonmotor bearings|20966000000|3119000000|2025-03-31
 B|2026|Marine and Energy business|19801000000|4088000000|2026-03-31
 B|2026|Frontier business|22871000000|-755000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1916000000|467000000|2026-03-31
-B|2026|Powertrain business, Reportable segment [member]|74474000000|9806000000|2026-03-31
+B|2026|Powertrain business|74474000000|9806000000|2026-03-31
 B|2026|Life business|22945000000|4064000000|2026-03-31

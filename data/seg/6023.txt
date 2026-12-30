@@ -1,18 +1,18 @@
-#|6023|ダイハツインフィニアース株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Products for marine engines, Reportable segments [member]|45828976000|5080849000|2018-03-31
-B|2018|Products for land engines, Reportable segments [member]|10666079000|214565000|2018-03-31
+#|6023|ダイハツインフィニアース株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Products for marine engines|45828976000|5080849000|2018-03-31
+B|2018|Products for land engines|10666079000|214565000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3671727000|370433000|2018-03-31
-B|2019|Products for marine engines, Reportable segments [member]|44448951000|3840660000|2019-03-31
-B|2019|Products for land engines, Reportable segments [member]|9564961000|801259000|2019-03-31
+B|2019|Products for marine engines|44448951000|3840660000|2019-03-31
+B|2019|Products for land engines|9564961000|801259000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3256617000|335372000|2019-03-31
-B|2020|Products for marine engines, Reportable segments [member]|47739869000|3894844000|2020-03-31
-B|2020|Products for land engines, Reportable segments [member]|9470294000|684857000|2020-03-31
+B|2020|Products for marine engines|47739869000|3894844000|2020-03-31
+B|2020|Products for land engines|9470294000|684857000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2876928000|411191000|2020-03-31
-B|2021|Products for marine engines, Reportable segments [member]|44573068000|3259181000|2021-03-31
-B|2021|Products for land engines, Reportable segments [member]|8567758000|-697436000|2021-03-31
+B|2021|Products for marine engines|44573068000|3259181000|2021-03-31
+B|2021|Products for land engines|8567758000|-697436000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3605023000|557327000|2021-03-31
 B|2022|Products for marine engines|43685324000|2316982000|2022-03-31
-B|2022|Products for land engines, Reportable segments [member]|10192104000|1589162000|2022-03-31
+B|2022|Products for land engines|10192104000|1589162000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3722501000|418655000|2022-03-31
 B|2023|Products for marine engines|56854918000|4603169000|2023-03-31
 B|2023|Products for land engines|10997455000|817293000|2023-03-31
@@ -23,6 +23,6 @@ B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2025|Products for marine engines|72950000000|9223000000|2025-03-31
 B|2025|Products for land engines|11543000000|1712000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4287000000|477000000|2025-03-31
-B|2026|Products for marine engines, Reportable segments [member]|71829000000|9690000000|2026-03-31
+B|2026|Products for marine engines|71829000000|9690000000|2026-03-31
 B|2026|Products for land engines|11545000000|1767000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4691000000|412000000|2026-03-31

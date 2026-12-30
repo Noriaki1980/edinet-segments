@@ -1,18 +1,18 @@
-#|6858|株式会社小野測器|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Measurement hardware, Reportable segments[member]|4908484000|711772000|2017-12-31
-B|2017|Custom-made test equipment and service, Reportable segments[member]|7155439000|-530837000|2017-12-31
+#|6858|株式会社小野測器|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Measurement hardware|4908484000|711772000|2017-12-31
+B|2017|Custom-made test equipment and service|7155439000|-530837000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13113000|44217000|2017-12-31
-B|2018|Measurement hardware, Reportable segments[member]|5041000000|596000000|2018-12-31
-B|2018|Custom-made test equipment and service, Reportable segments[member]|9384000000|365000000|2018-12-31
+B|2018|Measurement hardware|5041000000|596000000|2018-12-31
+B|2018|Custom-made test equipment and service|9384000000|365000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13000000|17000000|2018-12-31
-B|2019|Measurement hardware, Reportable segments[member]|4953000000|347000000|2019-12-31
-B|2019|Custom-made test equipment and service, Reportable segments[member]|8067000000|106000000|2019-12-31
+B|2019|Measurement hardware|4953000000|347000000|2019-12-31
+B|2019|Custom-made test equipment and service|8067000000|106000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12000000|19000000|2019-12-31
-B|2020|Measurement hardware, Reportable segments[member]|3606000000|-645000000|2020-12-31
-B|2020|Custom-made test equipment and service, Reportable segments[member]|8223000000|81000000|2020-12-31
+B|2020|Measurement hardware|3606000000|-645000000|2020-12-31
+B|2020|Custom-made test equipment and service|8223000000|81000000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11000000|15000000|2020-12-31
-B|2021|Measurement hardware, Reportable segments[member]|3765000000|-309000000|2021-12-31
-B|2021|Custom-made test equipment and service, Reportable segments[member]|6075000000|-549000000|2021-12-31
+B|2021|Measurement hardware|3765000000|-309000000|2021-12-31
+B|2021|Custom-made test equipment and service|6075000000|-549000000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12000000|28000000|2021-12-31
 B|2022|Measurement hardware|3959000000|119000000|2022-12-31
 B|2022|Custom-made test equipment and service|6956000000|-63000000|2022-12-31

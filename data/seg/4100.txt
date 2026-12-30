@@ -1,4 +1,4 @@
-#|4100|戸田工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|4100|戸田工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Functional Material Business|15231000000|2484000000|2018-03-31
 B|2018|Electronic Material Business|17550000000|1123000000|2018-03-31
 B|2019|Functional Material Business|15427000000|2014000000|2019-03-31

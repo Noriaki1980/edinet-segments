@@ -1,22 +1,22 @@
-#|6838|株式会社多摩川ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-10-31 · 9 FYs
-B|2019|Electric and communication equipment, Reportable segments[member]|2854416000|221696000|2019-03-31
-B|2019|Renewable energy system selling,Reportable segments[member]|366457000|-83624000|2019-03-31
-B|2019|Rewable Energy power Plant, Reportable segment [member]|615819000|177213000|2019-03-31
+#|6838|株式会社多摩川ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 9 FYs
+B|2019|Electric and communication equipment|2854416000|221696000|2019-03-31
+B|2019|Renewable energy system selling|366457000|-83624000|2019-03-31
+B|2019|Rewable Energy power Plant|615819000|177213000|2019-03-31
 B|2019|Adjustments|5004000|-162117000|2019-03-31
-B|2020|Electric and communication equipment, Reportable segments[member]|3417475000|348307000|2020-03-31
-B|2020|Renewable energy system selling,Reportable segments[member]|823672000|-27325000|2020-03-31
-B|2020|Rewable Energy power Plant, Reportable segment [member]|2091835000|698447000|2020-03-31
-B|2021|Electric and communication equipment, Reportable segments[member]|4007591000|431547000|2021-03-31
-B|2021|Renewable energy system selling,Reportable segments[member]|455423000|-53272000|2021-03-31
-B|2021|Rewable Energy power Plant, Reportable segment [member]|2279397000|154668000|2021-03-31
-B|2022|Electric and communication equipment, Reportable segments[member]|4135658000|607512000|2022-03-31
-B|2022|Renewable energy business, Reportable segment [member]|2100538000|178482000|2022-03-31
-B|2023|Electric and communication equipment, Reportable segments[member]|2713772000|78214000|2023-03-31
-B|2023|Renewable energy business, Reportable segment [member]|580725000|-69581000|2023-03-31
+B|2020|Electric and communication equipment|3417475000|348307000|2020-03-31
+B|2020|Renewable energy system selling|823672000|-27325000|2020-03-31
+B|2020|Rewable Energy power Plant|2091835000|698447000|2020-03-31
+B|2021|Electric and communication equipment|4007591000|431547000|2021-03-31
+B|2021|Renewable energy system selling|455423000|-53272000|2021-03-31
+B|2021|Rewable Energy power Plant|2279397000|154668000|2021-03-31
+B|2022|Electric and communication equipment|4135658000|607512000|2022-03-31
+B|2022|Renewable energy business|2100538000|178482000|2022-03-31
+B|2023|Electric and communication equipment|2713772000|78214000|2023-03-31
+B|2023|Renewable energy business|580725000|-69581000|2023-03-31
 B|2023|Electric and communication equipment|3195522000|168089000|2023-10-31
 B|2023|Renewable energy business|958460000|16633000|2023-10-31
-B|2024|Electric and communication equipment, Reportable segments[member]|3195522000|168089000|2024-03-31
-B|2024|Renewable energy business, Reportable segment [member]|958460000|16633000|2024-03-31
+B|2024|Electric and communication equipment|3195522000|168089000|2024-03-31
+B|2024|Renewable energy business|958460000|16633000|2024-03-31
 B|2024|Electric and communication equipment|2096217000|201995000|2024-10-31
 B|2024|Renewable energy business|260201000|-30206000|2024-10-31
 B|2025|Electric and communication equipment|5029484000|574044000|2025-10-31

@@ -1,28 +1,28 @@
-#|2503|キリンホールディングス株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 8 FYs
-B|2018|Japan Beer and Spirits, Reportable segment [member]|685078000000|82680000000|2018-12-31
-B|2018|Japan Non-alcoholic Beverages, Reportable segment [member]|282967000000|23325000000|2018-12-31
-B|2018|Oceania Integrated Beverages, Reportable segment [member]|329499000000|51828000000|2018-12-31
-B|2018|Pharmaceuticals, Reportable segment [member]|270438000000|50404000000|2018-12-31
+#|2503|キリンホールディングス株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 8 FYs
+B|2018|Japan Beer and Spirits|685078000000|82680000000|2018-12-31
+B|2018|Japan Non-alcoholic Beverages|282967000000|23325000000|2018-12-31
+B|2018|Oceania Integrated Beverages|329499000000|51828000000|2018-12-31
+B|2018|Pharmaceuticals|270438000000|50404000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|362539000000|27122000000|2018-12-31
-B|2019|Japan Beer and Spirits, Reportable segment [member]|681900000000|85167000000|2019-12-31
-B|2019|Japan Non-alcoholic Beverages, Reportable segment [member]|286806000000|26356000000|2019-12-31
-B|2019|Oceania Integrated Beverages, Reportable segment [member]|299733000000|41358000000|2019-12-31
-B|2019|Pharmaceuticals, Reportable segment [member]|304852000000|55381000000|2019-12-31
+B|2019|Japan Beer and Spirits|681900000000|85167000000|2019-12-31
+B|2019|Japan Non-alcoholic Beverages|286806000000|26356000000|2019-12-31
+B|2019|Oceania Integrated Beverages|299733000000|41358000000|2019-12-31
+B|2019|Pharmaceuticals|304852000000|55381000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|368013000000|27049000000|2019-12-31
-B|2020|Japan Beer and Spirits, Reportable segment [member]|651424000000|75491000000|2020-12-31
-B|2020|Japan Non-alcoholic Beverages, Reportable segment [member]|252173000000|21758000000|2020-12-31
-B|2020|Oceania Integrated Beverages, Reportable segment [member]|292120000000|22130000000|2020-12-31
-B|2020|Pharmaceuticals, Reportable segment [member]|317797000000|59015000000|2020-12-31
+B|2020|Japan Beer and Spirits|651424000000|75491000000|2020-12-31
+B|2020|Japan Non-alcoholic Beverages|252173000000|21758000000|2020-12-31
+B|2020|Oceania Integrated Beverages|292120000000|22130000000|2020-12-31
+B|2020|Pharmaceuticals|317797000000|59015000000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|336030000000|29291000000|2020-12-31
-B|2021|Japan Beer and Spirits, Reportable segment [member]|661326000000|70541000000|2021-12-31
-B|2021|Japan Non-alcoholic Beverages, Reportable segment [member]|244386000000|21099000000|2021-12-31
-B|2021|Pharmaceuticals, Reportable segment [member]|351696000000|61197000000|2021-12-31
-B|2021|Oceania, Reportable segment [member]|216258000000|26562000000|2021-12-31
+B|2021|Japan Beer and Spirits|661326000000|70541000000|2021-12-31
+B|2021|Japan Non-alcoholic Beverages|244386000000|21099000000|2021-12-31
+B|2021|Pharmaceuticals|351696000000|61197000000|2021-12-31
+B|2021|Oceania|216258000000|26562000000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|347902000000|31334000000|2021-12-31
-B|2022|Japan Beer and Spirits, Reportable segment [member]|663522000000|74660000000|2022-12-31
-B|2022|Japan Non-alcoholic Beverages, Reportable segment [member]|243257000000|18786000000|2022-12-31
-B|2022|Oceania, Reportable segment [member]|255900000000|31545000000|2022-12-31
-B|2022|Pharmaceuticals, Reportable segment [member]|397863000000|82462000000|2022-12-31
+B|2022|Japan Beer and Spirits|663522000000|74660000000|2022-12-31
+B|2022|Japan Non-alcoholic Beverages|243257000000|18786000000|2022-12-31
+B|2022|Oceania|255900000000|31545000000|2022-12-31
+B|2022|Pharmaceuticals|397863000000|82462000000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|428925000000|37545000000|2022-12-31
 B|2023|Japan Beer and Spirits|684863000000|77741000000|2023-12-31
 B|2023|Japan Non-alcoholic Beverages|255028000000|16887000000|2023-12-31
@@ -35,7 +35,7 @@ B|2024|Pharmaceuticals|495295000000|91866000000|2024-12-31
 B|2024|Health Science|175256000000|-10895000000|2024-12-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21270000000|30000000|2024-12-31
 B|2025|Alcoholic Beverages|1075261000000|135354000000|2025-12-31
-B|2025|Non-Alcoholic Beverages, Reportable segment [member]|578190000000|67667000000|2025-12-31
+B|2025|Non-Alcoholic Beverages|578190000000|67667000000|2025-12-31
 B|2025|Pharmaceuticals|496514000000|102325000000|2025-12-31
-B|2025|Health Science, Reportable segment [member]|251366000000|11105000000|2025-12-31
+B|2025|Health Science|251366000000|11105000000|2025-12-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|32031000000|-1100000000|2025-12-31

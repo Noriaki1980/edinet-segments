@@ -1,4 +1,4 @@
-#|1890|東洋建設株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-03-31 · 9 FYs
+#|1890|東洋建設株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Internal Civil|82773000000|3338000000|2017-03-31
 B|2017|Internal Building|49035000000|3004000000|2017-03-31
 B|2017|Foreign Construction|19879000000|402000000|2017-03-31

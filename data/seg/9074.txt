@@ -1,4 +1,4 @@
-#|9074|日本石油輸送株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|9074|日本石油輸送株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Oil transportation|15740298000|606400000|2018-03-31
 B|2018|High-pressure gas transportation|8445636000|471726000|2018-03-31
 B|2018|Chemical and container transportation|8584702000|89033000|2018-03-31

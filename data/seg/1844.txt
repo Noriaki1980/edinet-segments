@@ -1,4 +1,4 @@
-#|1844|株式会社大盛工業|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-07-31 · 9 FYs
+#|1844|株式会社大盛工業|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-07-31 · 9 FYs
 B|2018|Construction projects|3106785000|312610000|2018-07-31
 B|2018|Real estate business and other|599173000|-42514000|2018-07-31
 B|2018|Telecommunication related businesses|392400000|48164000|2018-07-31

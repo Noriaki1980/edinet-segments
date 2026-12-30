@@ -1,25 +1,25 @@
-#|1805|飛島建設株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-03-31 · 8 FYs
-B|2017|Engineering, Reportable segments [member]|66957000000|4000000000|2017-03-31
-B|2017|Construction, Reportable segments [member]|49554000000|3329000000|2017-03-31
-B|2017|Development business and other, Reportable segments [member]|1294000000|107000000|2017-03-31
-B|2018|Engineering, Reportable segments [member]|73641000000|5478000000|2018-03-31
-B|2018|Construction, Reportable segments [member]|55868000000|4609000000|2018-03-31
-B|2018|Development business and other, Reportable segments [member]|1610000000|126000000|2018-03-31
-B|2019|Development business and other, Reportable segments [member]|1880000000|240000000|2019-03-31
-B|2019|Engineering, Reportable segments [member]|79216000000|6222000000|2019-03-31
-B|2019|Construction, Reportable segments [member]|47769000000|2757000000|2019-03-31
-B|2020|Development business and other, Reportable segments [member]|7146000000|242000000|2020-03-31
-B|2020|Engineering, Reportable segments [member]|77624000000|8149000000|2020-03-31
-B|2020|Construction, Reportable segments [member]|50088000000|1746000000|2020-03-31
-B|2021|Development business and other, Reportable segments [member]|5882000000|-6000000|2021-03-31
-B|2021|Engineering, Reportable segments [member]|65784000000|5811000000|2021-03-31
-B|2021|Construction, Reportable segments [member]|45629000000|477000000|2021-03-31
-B|2022|Development business and other, Reportable segments [member]|7150000000|502000000|2022-03-31
-B|2022|Engineering, Reportable segments [member]|63175000000|5104000000|2022-03-31
-B|2022|Construction, Reportable segments [member]|47338000000|1757000000|2022-03-31
-B|2023|Development business and other, Reportable segments [member]|8505000000|502000000|2023-03-31
-B|2023|Engineering, Reportable segments [member]|65625000000|4945000000|2023-03-31
-B|2023|Construction, Reportable segments [member]|51810000000|1429000000|2023-03-31
-B|2024|Development business and other, Reportable segments [member]|10830000000|662000000|2024-03-31
-B|2024|Engineering, Reportable segments [member]|68062000000|5466000000|2024-03-31
-B|2024|Construction, Reportable segments [member]|53155000000|2680000000|2024-03-31
+#|1805|飛島建設株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Engineering|66957000000|4000000000|2017-03-31
+B|2017|Construction|49554000000|3329000000|2017-03-31
+B|2017|Development business and other|1294000000|107000000|2017-03-31
+B|2018|Engineering|73641000000|5478000000|2018-03-31
+B|2018|Construction|55868000000|4609000000|2018-03-31
+B|2018|Development business and other|1610000000|126000000|2018-03-31
+B|2019|Development business and other|1880000000|240000000|2019-03-31
+B|2019|Engineering|79216000000|6222000000|2019-03-31
+B|2019|Construction|47769000000|2757000000|2019-03-31
+B|2020|Development business and other|7146000000|242000000|2020-03-31
+B|2020|Engineering|77624000000|8149000000|2020-03-31
+B|2020|Construction|50088000000|1746000000|2020-03-31
+B|2021|Development business and other|5882000000|-6000000|2021-03-31
+B|2021|Engineering|65784000000|5811000000|2021-03-31
+B|2021|Construction|45629000000|477000000|2021-03-31
+B|2022|Development business and other|7150000000|502000000|2022-03-31
+B|2022|Engineering|63175000000|5104000000|2022-03-31
+B|2022|Construction|47338000000|1757000000|2022-03-31
+B|2023|Development business and other|8505000000|502000000|2023-03-31
+B|2023|Engineering|65625000000|4945000000|2023-03-31
+B|2023|Construction|51810000000|1429000000|2023-03-31
+B|2024|Development business and other|10830000000|662000000|2024-03-31
+B|2024|Engineering|68062000000|5466000000|2024-03-31
+B|2024|Construction|53155000000|2680000000|2024-03-31

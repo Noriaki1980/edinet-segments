@@ -1,4 +1,4 @@
-#|6674|株式会社 ジーエス・ユアサ コーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6674|株式会社 ジーエス・ユアサ コーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Domestic Operations|89240000000|6143000000|2018-03-31
 B|2018|Overseas Operations|187625000000|9407000000|2018-03-31
 B|2018|Automotive Batteries|276866000000|15551000000|2018-03-31
@@ -36,16 +36,16 @@ B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2023|Domestic Operations|87802000000|6547000000|2023-03-31
 B|2023|Overseas Operations|247329000000|13345000000|2023-03-31
 B|2024|Automotive Batteries|346910000000|23190000000|2024-03-31
-B|2024|Industrial Batteries and Power Supplies,Reportable segment [member]|109668000000|13182000000|2024-03-31
+B|2024|Industrial Batteries and Power Supplies|109668000000|13182000000|2024-03-31
 B|2024|Automotive Lithium-ion Batteries|84787000000|2649000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21531000000|3207000000|2024-03-31
 B|2024|Domestic Operations|94047000000|8071000000|2024-03-31
-B|2024|Overseas Operations, Reportable segment [member]|252863000000|15119000000|2024-03-31
+B|2024|Overseas Operations|252863000000|15119000000|2024-03-31
 B|2025|Automotive Batteries|361999000000|29372000000|2025-03-31
 B|2025|Industrial Batteries and Power Supplies|113134000000|17855000000|2025-03-31
 B|2025|Automotive Lithium-ion Batteries|82791000000|1383000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22415000000|2136000000|2025-03-31
-B|2025|Domestic Operations,Reportable segment [member]|101922000000|10669000000|2025-03-31
+B|2025|Domestic Operations|101922000000|10669000000|2025-03-31
 B|2025|Overseas Operations|260076000000|18703000000|2025-03-31
 B|2026|Automotive Batteries|372518000000|36168000000|2026-03-31
 B|2026|Industrial Batteries and Power Supplies|124093000000|18409000000|2026-03-31

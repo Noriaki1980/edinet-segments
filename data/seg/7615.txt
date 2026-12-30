@@ -1,17 +1,17 @@
-#|7615|株式会社京都きもの友禅ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-03-31 · 8 FYs
-B|2017|Kimono business, Reportable segments[member]|11601162000|245860000|2017-03-31
-B|2017|Financial service business, Reportable segments[member]|529162000|379527000|2017-03-31
-B|2018|Kimono business, Reportable segments[member]|10088160000|-281149000|2018-03-31
-B|2018|Financial service business, Reportable segments[member]|457465000|330939000|2018-03-31
-B|2019|Kimono business, Reportable segments[member]|8856815000|-1199754000|2019-03-31
-B|2019|Financial service business, Reportable segments[member]|383947000|277181000|2019-03-31
-B|2020|Kimono business, Reportable segments[member]|10186790000|-616477000|2020-03-31
-B|2020|Financial service business, Reportable segments[member]|327353000|237552000|2020-03-31
-B|2021|Kimono business, Reportable segments[member]|7383215000|-139682000|2021-03-31
-B|2021|Financial service business, Reportable segments[member]|284789000|204023000|2021-03-31
+#|7615|株式会社京都きもの友禅ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Kimono business|11601162000|245860000|2017-03-31
+B|2017|Financial service business|529162000|379527000|2017-03-31
+B|2018|Kimono business|10088160000|-281149000|2018-03-31
+B|2018|Financial service business|457465000|330939000|2018-03-31
+B|2019|Kimono business|8856815000|-1199754000|2019-03-31
+B|2019|Financial service business|383947000|277181000|2019-03-31
+B|2020|Kimono business|10186790000|-616477000|2020-03-31
+B|2020|Financial service business|327353000|237552000|2020-03-31
+B|2021|Kimono business|7383215000|-139682000|2021-03-31
+B|2021|Financial service business|284789000|204023000|2021-03-31
 B|2022|Kimono store management business|8230290000|598322000|2022-03-31
 B|2022|Other business|254144000|-75515000|2022-03-31
 B|2023|Kimono store management business|7997751000|326190000|2023-03-31
-B|2023|Other business, Reportable segment [member]|332067000|-80004000|2023-03-31
+B|2023|Other business|332067000|-80004000|2023-03-31
 B|2024|Kimono store management business|6654009000|-518566000|2024-03-31
 B|2024|Other business|368857000|-40719000|2024-03-31

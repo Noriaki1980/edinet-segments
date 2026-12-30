@@ -1,4 +1,4 @@
-#|1892|徳倉建設株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|1892|徳倉建設株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|architecture|31584754000|2505316000|2018-03-31
 B|2018|civil engineering|14827285000|1461426000|2018-03-31
 B|2018|real estate|591861000|281208000|2018-03-31

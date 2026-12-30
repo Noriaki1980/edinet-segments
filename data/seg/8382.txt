@@ -19,7 +19,7 @@ B|2021|Banking|97956000000|19045000000|2021-03-31
 B|2021|Leasing|12241000000|537000000|2021-03-31
 B|2021|Securities|3048000000|236000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3729000000|1929000000|2021-03-31
-B|2022|Banking, Reportable segment [member]|108309000000|23408000000|2022-03-31
-B|2022|Leasing, Reportable segment [member]|13103000000|248000000|2022-03-31
-B|2022|Securities, Reportable segment [member]|3351000000|541000000|2022-03-31
+B|2022|Banking|108309000000|23408000000|2022-03-31
+B|2022|Leasing|13103000000|248000000|2022-03-31
+B|2022|Securities|3351000000|541000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3801000000|2194000000|2022-03-31

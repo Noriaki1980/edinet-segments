@@ -1,28 +1,28 @@
-#|2209|井村屋グループ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Retail Business, Reportable segments [member]|39483390000|2471304000|2018-03-31
-B|2018|Seasoning, Reportable segments [member]|5349503000|456332000|2018-03-31
+#|2209|井村屋グループ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Retail Business|39483390000|2471304000|2018-03-31
+B|2018|Seasoning|5349503000|456332000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|228745000|51000000|2018-03-31
-B|2019|Retail Business, Reportable segments [member]|39178737000|2286844000|2019-03-31
-B|2019|Seasoning, Reportable segments [member]|5691983000|501760000|2019-03-31
+B|2019|Retail Business|39178737000|2286844000|2019-03-31
+B|2019|Seasoning|5691983000|501760000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|237408000|6536000|2019-03-31
-B|2020|Retail Business, Reportable segments [member]|36162704000|1161177000|2020-03-31
-B|2020|Seasoning, Reportable segments [member]|5919987000|592309000|2020-03-31
+B|2020|Retail Business|36162704000|1161177000|2020-03-31
+B|2020|Seasoning|5919987000|592309000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|227205000|-62932000|2020-03-31
-B|2021|Retail Business, Reportable segments [member]|36324543000|1329836000|2021-03-31
-B|2021|Seasoning, Reportable segments [member]|5611925000|618044000|2021-03-31
+B|2021|Retail Business|36324543000|1329836000|2021-03-31
+B|2021|Seasoning|5611925000|618044000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|216241000|-17467000|2021-03-31
 B|2022|Retail Business|37656240000|2547731000|2022-03-31
 B|2022|Seasoning|4288043000|689752000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|207053000|11105000|2022-03-31
 B|2023|Retail Business|40136519000|2963857000|2023-03-31
-B|2023|Seasoning, Reportable segments [member]|4331622000|692119000|2023-03-31
+B|2023|Seasoning|4331622000|692119000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|216993000|28430000|2023-03-31
-B|2024|Retail Business, Reportable segments [member]|43745616000|3626197000|2024-03-31
-B|2024|Seasoning, Reportable segments [member]|4248640000|610402000|2024-03-31
+B|2024|Retail Business|43745616000|3626197000|2024-03-31
+B|2024|Seasoning|4248640000|610402000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|228315000|55682000|2024-03-31
 B|2025|Retail Business|46473535000|4214632000|2025-03-31
-B|2025|Seasoning, Reportable segments [member]|4414541000|635657000|2025-03-31
+B|2025|Seasoning|4414541000|635657000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|233612000|61468000|2025-03-31
-B|2026|Retail Business, Reportable segments [member]|48881433000|4417371000|2026-03-31
+B|2026|Retail Business|48881433000|4417371000|2026-03-31
 B|2026|Seasoning|4605293000|662863000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|236801000|71076000|2026-03-31

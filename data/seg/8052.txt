@@ -1,30 +1,30 @@
-#|8052|椿本興業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Eastern Japan headquarters, Reportable segments[member]|36757000000|1713000000|2018-03-31
-B|2018|Western Japan headquarters, Reportable segments[member]|45822000000|2164000000|2018-03-31
-B|2018|Stategic business development center, Reportable segments [member]|16065000000|442000000|2018-03-31
-B|2019|Eastern Japan headquarters, Reportable segments[member]|37465000000|1872000000|2019-03-31
-B|2019|Western Japan headquarters, Reportable segments[member]|51358000000|4235000000|2019-03-31
-B|2019|Stategic business development center, Reportable segments [member]|18626000000|629000000|2019-03-31
-B|2020|Eastern Japan headquarters, Reportable segments[member]|34973000000|1716000000|2020-03-31
-B|2020|Western Japan headquarters, Reportable segments[member]|52588000000|4182000000|2020-03-31
-B|2020|Stategic business development center, Reportable segments [member]|17377000000|618000000|2020-03-31
-B|2021|Eastern Japan headquarters, Reportable segments[member]|32713000000|1481000000|2021-03-31
-B|2021|Western Japan headquarters, Reportable segments[member]|41865000000|2393000000|2021-03-31
-B|2021|Stategic business development center, Reportable segments [member]|15068000000|494000000|2021-03-31
+#|8052|椿本興業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Eastern Japan headquarters|36757000000|1713000000|2018-03-31
+B|2018|Western Japan headquarters|45822000000|2164000000|2018-03-31
+B|2018|Stategic business development center|16065000000|442000000|2018-03-31
+B|2019|Eastern Japan headquarters|37465000000|1872000000|2019-03-31
+B|2019|Western Japan headquarters|51358000000|4235000000|2019-03-31
+B|2019|Stategic business development center|18626000000|629000000|2019-03-31
+B|2020|Eastern Japan headquarters|34973000000|1716000000|2020-03-31
+B|2020|Western Japan headquarters|52588000000|4182000000|2020-03-31
+B|2020|Stategic business development center|17377000000|618000000|2020-03-31
+B|2021|Eastern Japan headquarters|32713000000|1481000000|2021-03-31
+B|2021|Western Japan headquarters|41865000000|2393000000|2021-03-31
+B|2021|Stategic business development center|15068000000|494000000|2021-03-31
 B|2022|Eastern Japan headquarters|34872000000|1954000000|2022-03-31
 B|2022|Western Japan headquarters|33143000000|2351000000|2022-03-31
 B|2022|Central Japan headquarters|12500000000|515000000|2022-03-31
 B|2022|Stategic business development center|16373000000|674000000|2022-03-31
-B|2023|Eastern Japan headquarters, Reportable segments[member]|36280000000|1705000000|2023-03-31
+B|2023|Eastern Japan headquarters|36280000000|1705000000|2023-03-31
 B|2023|Western Japan headquarters|39969000000|3189000000|2023-03-31
 B|2023|Central Japan headquarters|13270000000|631000000|2023-03-31
-B|2023|Stategic business development center, Reportable segments [member]|18442000000|875000000|2023-03-31
+B|2023|Stategic business development center|18442000000|875000000|2023-03-31
 B|2024|Eastern Japan headquarters|39866000000|2213000000|2024-03-31
 B|2024|Western Japan headquarters|36847000000|2818000000|2024-03-31
 B|2024|Central Japan headquarters|16091000000|930000000|2024-03-31
 B|2024|Stategic business development center|20696000000|798000000|2024-03-31
 B|2025|Eastern Japan headquarters|44627000000|3227000000|2025-03-31
-B|2025|Western Japan headquarters, Reportable segments[member]|44562000000|2952000000|2025-03-31
+B|2025|Western Japan headquarters|44562000000|2952000000|2025-03-31
 B|2025|Central Japan headquarters|17900000000|1122000000|2025-03-31
 B|2025|Stategic business development center|17233000000|547000000|2025-03-31
 B|2026|Eastern Japan headquarters|44548000000|2883000000|2026-03-31

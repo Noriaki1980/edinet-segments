@@ -1,42 +1,42 @@
-#|8058|三菱商事株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2021-03-31 · 4 FYs
-B|2018|Global environmental and infrastructure business group, Reportable segment [member]|85699000000|38140000000|2018-03-31
-B|2018|Industrial finance,logistics and development group, Reportable segment [member]|101369000000|49949000000|2018-03-31
-B|2018|Energy business group, Reportable segment [member]|1239419000000|55711000000|2018-03-31
-B|2018|Metals group, Reportable segment [member]|1021707000000|452804000000|2018-03-31
-B|2018|Machinery group, Reportable segment [member]|876452000000|195593000000|2018-03-31
-B|2018|Chemicals group, Reportable segment [member]|1359620000000|116154000000|2018-03-31
-B|2018|Living essentials group, Reportable segment [member]|2876392000000|971796000000|2018-03-31
+#|8058|三菱商事株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 4 FYs
+B|2018|Global environmental and infrastructure business group|85699000000|38140000000|2018-03-31
+B|2018|Industrial finance,logistics and development group|101369000000|49949000000|2018-03-31
+B|2018|Energy business group|1239419000000|55711000000|2018-03-31
+B|2018|Metals group|1021707000000|452804000000|2018-03-31
+B|2018|Machinery group|876452000000|195593000000|2018-03-31
+B|2018|Chemicals group|1359620000000|116154000000|2018-03-31
+B|2018|Living essentials group|2876392000000|971796000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7324000000|7081000000|2018-03-31
 B|2018|Reconciling items|-588000000|-588000000|2018-03-31
-B|2019|Global environmental and infrastructure business group, Reportable segment [member]|144152000000|43679000000|2019-03-31
-B|2019|Industrial finance,logistics and development group, Reportable segment [member]|94399000000|43771000000|2019-03-31
-B|2019|Energy business group, Reportable segment [member]|3837088000000|83437000000|2019-03-31
-B|2019|Metals group, Reportable segment [member]|3926407000000|501971000000|2019-03-31
-B|2019|Machinery group, Reportable segment [member]|1099930000000|214322000000|2019-03-31
-B|2019|Chemicals group, Reportable segment [member]|2032651000000|119146000000|2019-03-31
-B|2019|Living essentials group, Reportable segment [member]|4957116000000|974505000000|2019-03-31
+B|2019|Global environmental and infrastructure business group|144152000000|43679000000|2019-03-31
+B|2019|Industrial finance,logistics and development group|94399000000|43771000000|2019-03-31
+B|2019|Energy business group|3837088000000|83437000000|2019-03-31
+B|2019|Metals group|3926407000000|501971000000|2019-03-31
+B|2019|Machinery group|1099930000000|214322000000|2019-03-31
+B|2019|Chemicals group|2032651000000|119146000000|2019-03-31
+B|2019|Living essentials group|4957116000000|974505000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12804000000|6807000000|2019-03-31
 B|2019|Reconciling items|-784000000|173000000|2019-03-31
-B|2020|Natural Gas, Reportable segment [member]|545822000000|20878000000|2020-03-31
-B|2020|Industrial Materials, Reportable segment [member]|1967594000000|140079000000|2020-03-31
-B|2020|Petroleum and Chemicals, Reportable segment [member]|4033043000000|60563000000|2020-03-31
-B|2020|Mineral Resources, Reportable segment [member]|1743309000000|238575000000|2020-03-31
-B|2020|Industrial Infrastructure, Reportable segment [member]|512627000000|94432000000|2020-03-31
-B|2020|Automotive and Mobility, Reportable segment [member]|711057000000|129535000000|2020-03-31
-B|2020|Food Industry, Reportable segment [member]|1699406000000|254952000000|2020-03-31
-B|2020|Consumer Industry, Reportable segment [member]|3407811000000|763071000000|2020-03-31
-B|2020|Power Solution, Reportable segment [member]|81870000000|41112000000|2020-03-31
-B|2020|Urban Development, Reportable segment [member]|65091000000|38202000000|2020-03-31
+B|2020|Natural Gas|545822000000|20878000000|2020-03-31
+B|2020|Industrial Materials|1967594000000|140079000000|2020-03-31
+B|2020|Petroleum and Chemicals|4033043000000|60563000000|2020-03-31
+B|2020|Mineral Resources|1743309000000|238575000000|2020-03-31
+B|2020|Industrial Infrastructure|512627000000|94432000000|2020-03-31
+B|2020|Automotive and Mobility|711057000000|129535000000|2020-03-31
+B|2020|Food Industry|1699406000000|254952000000|2020-03-31
+B|2020|Consumer Industry|3407811000000|763071000000|2020-03-31
+B|2020|Power Solution|81870000000|41112000000|2020-03-31
+B|2020|Urban Development|65091000000|38202000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12211000000|7517000000|2020-03-31
 B|2020|Reconciling items|-107000000|215000000|2020-03-31
-B|2021|Natural Gas, Reportable segment [member]|592284000000|25016000000|2021-03-31
-B|2021|Industrial Materials, Reportable segment [member]|1571172000000|105027000000|2021-03-31
-B|2021|Petroleum and Chemicals, Reportable segment [member]|1941824000000|95524000000|2021-03-31
-B|2021|Mineral Resources, Reportable segment [member]|1853150000000|78592000000|2021-03-31
-B|2021|Industrial Infrastructure, Reportable segment [member]|580113000000|88197000000|2021-03-31
-B|2021|Automotive and Mobility, Reportable segment [member]|753662000000|137067000000|2021-03-31
-B|2021|Food Industry, Reportable segment [member]|1646949000000|231313000000|2021-03-31
-B|2021|Consumer Industry, Reportable segment [member]|3224788000000|683892000000|2021-03-31
-B|2021|Power Solution, Reportable segment [member]|626197000000|112914000000|2021-03-31
-B|2021|Urban Development, Reportable segment [member]|89451000000|38595000000|2021-03-31
+B|2021|Natural Gas|592284000000|25016000000|2021-03-31
+B|2021|Industrial Materials|1571172000000|105027000000|2021-03-31
+B|2021|Petroleum and Chemicals|1941824000000|95524000000|2021-03-31
+B|2021|Mineral Resources|1853150000000|78592000000|2021-03-31
+B|2021|Industrial Infrastructure|580113000000|88197000000|2021-03-31
+B|2021|Automotive and Mobility|753662000000|137067000000|2021-03-31
+B|2021|Food Industry|1646949000000|231313000000|2021-03-31
+B|2021|Consumer Industry|3224788000000|683892000000|2021-03-31
+B|2021|Power Solution|626197000000|112914000000|2021-03-31
+B|2021|Urban Development|89451000000|38595000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4931000000|7231000000|2021-03-31

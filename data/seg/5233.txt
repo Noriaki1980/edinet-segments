@@ -1,23 +1,23 @@
-#|5233|太平洋セメント株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Cement, Reportable segments[member]|601598000000|40652000000|2018-03-31
-B|2018|Resource, Reportable segments [member]|58185000000|8061000000|2018-03-31
-B|2018|Environmental business, Reportable segments[member]|82964000000|7463000000|2018-03-31
-B|2018|Construction materials and construction engineering, Reportable segments[member]|73210000000|4740000000|2018-03-31
+#|5233|太平洋セメント株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Cement|601598000000|40652000000|2018-03-31
+B|2018|Resource|58185000000|8061000000|2018-03-31
+B|2018|Environmental business|82964000000|7463000000|2018-03-31
+B|2018|Construction materials and construction engineering|73210000000|4740000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|55153000000|3926000000|2018-03-31
-B|2019|Cement, Reportable segments[member]|636385000000|41743000000|2019-03-31
-B|2019|Resource, Reportable segments [member]|59401000000|8242000000|2019-03-31
-B|2019|Environmental business, Reportable segments[member]|85081000000|6614000000|2019-03-31
-B|2019|Construction materials and construction engineering, Reportable segments[member]|77940000000|4999000000|2019-03-31
+B|2019|Cement|636385000000|41743000000|2019-03-31
+B|2019|Resource|59401000000|8242000000|2019-03-31
+B|2019|Environmental business|85081000000|6614000000|2019-03-31
+B|2019|Construction materials and construction engineering|77940000000|4999000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|57263000000|4658000000|2019-03-31
-B|2020|Cement, Reportable segments[member]|617838000000|36526000000|2020-03-31
-B|2020|Resource, Reportable segments [member]|55965000000|7179000000|2020-03-31
-B|2020|Environmental business, Reportable segments[member]|76281000000|7707000000|2020-03-31
-B|2020|Construction materials and construction engineering, Reportable segments[member]|77035000000|4537000000|2020-03-31
+B|2020|Cement|617838000000|36526000000|2020-03-31
+B|2020|Resource|55965000000|7179000000|2020-03-31
+B|2020|Environmental business|76281000000|7707000000|2020-03-31
+B|2020|Construction materials and construction engineering|77035000000|4537000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|57228000000|5327000000|2020-03-31
-B|2021|Cement, Reportable segments[member]|610437000000|41326000000|2021-03-31
-B|2021|Resource, Reportable segments [member]|52684000000|6071000000|2021-03-31
-B|2021|Environmental business, Reportable segments[member]|67656000000|6447000000|2021-03-31
-B|2021|Construction materials and construction engineering, Reportable segments[member]|68603000000|3564000000|2021-03-31
+B|2021|Cement|610437000000|41326000000|2021-03-31
+B|2021|Resource|52684000000|6071000000|2021-03-31
+B|2021|Environmental business|67656000000|6447000000|2021-03-31
+B|2021|Construction materials and construction engineering|68603000000|3564000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|64520000000|6135000000|2021-03-31
 B|2022|Cement|455975000000|24188000000|2022-03-31
 B|2022|Resource|58640000000|6034000000|2022-03-31
@@ -25,8 +25,8 @@ B|2022|Environmental business|68875000000|6647000000|2022-03-31
 B|2022|Construction materials and construction engineering|63570000000|3493000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|61139000000|6920000000|2022-03-31
 B|2023|Cement|545742000000|-14898000000|2023-03-31
-B|2023|Resource, Reportable segments [member]|61929000000|5556000000|2023-03-31
-B|2023|Environmental business, Reportable segments[member]|73456000000|5871000000|2023-03-31
+B|2023|Resource|61929000000|5556000000|2023-03-31
+B|2023|Environmental business|73456000000|5871000000|2023-03-31
 B|2023|Construction materials and construction engineering|67081000000|2351000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|61331000000|5108000000|2023-03-31
 B|2024|Cement|621626000000|32783000000|2024-03-31
@@ -40,7 +40,7 @@ B|2025|Environmental business|64132000000|6909000000|2025-03-31
 B|2025|Construction materials and construction engineering|70144000000|3572000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|61189000000|6032000000|2025-03-31
 B|2026|Cement|661724000000|49332000000|2026-03-31
-B|2026|Resource, Reportable segments [member]|65810000000|10045000000|2026-03-31
+B|2026|Resource|65810000000|10045000000|2026-03-31
 B|2026|Environmental business|78368000000|9262000000|2026-03-31
 B|2026|Construction materials and construction engineering|41727000000|1891000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|50812000000|4193000000|2026-03-31

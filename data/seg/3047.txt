@@ -1,10 +1,10 @@
-#|3047|株式会社ＴＲＵＣＫ－ＯＮＥ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Business car - related, Reportable segments [member]|3623539000|32870000|2017-12-31
-B|2017|Transportation - related, Reportable segments [member]|775282000|17142000|2017-12-31
-B|2018|Business car - related, Reportable segments [member]|3474043000|34025000|2018-12-31
-B|2018|Transportation - related, Reportable segments [member]|765767000|-2657000|2018-12-31
-B|2019|Business car - related, Reportable segments [member]|3823544000|-3614000|2019-12-31
-B|2019|Transportation - related, Reportable segments [member]|774855000|29397000|2019-12-31
+#|3047|株式会社ＴＲＵＣＫ－ＯＮＥ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Business car - related|3623539000|32870000|2017-12-31
+B|2017|Transportation - related|775282000|17142000|2017-12-31
+B|2018|Business car - related|3474043000|34025000|2018-12-31
+B|2018|Transportation - related|765767000|-2657000|2018-12-31
+B|2019|Business car - related|3823544000|-3614000|2019-12-31
+B|2019|Transportation - related|774855000|29397000|2019-12-31
 B|2020|Business car - related|3987647000|30147000|2020-12-31
 B|2020|Transportation - related|752468000|30025000|2020-12-31
 B|2021|Business car - related|5193930000|69113000|2021-12-31

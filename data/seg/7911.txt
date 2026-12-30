@@ -1,27 +1,27 @@
-#|7911|TOPPANホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Information and Communication,Reportable segment[member]|856329000000|44991000000|2018-03-31
-B|2018|Living and Industry, Reportable segment [member]|398219000000|23210000000|2018-03-31
-B|2018|Electronics, Reportable segment [member]|198202000000|14806000000|2018-03-31
-B|2019|Information and Communication,Reportable segment[member]|863975000000|43694000000|2019-03-31
-B|2019|Living and Industry, Reportable segment [member]|405816000000|18716000000|2019-03-31
-B|2019|Electronics, Reportable segment [member]|194963000000|13861000000|2019-03-31
-B|2020|Information and Communication,Reportable segment[member]|897022000000|56306000000|2020-03-31
-B|2020|Living and Industry, Reportable segment [member]|411726000000|28955000000|2020-03-31
-B|2020|Electronics, Reportable segment [member]|177258000000|12171000000|2020-03-31
-B|2021|Information and Communication,Reportable segment[member]|865753000000|51117000000|2021-03-31
-B|2021|Living and Industry, Reportable segment [member]|418134000000|27687000000|2021-03-31
-B|2021|Electronics, Reportable segment [member]|183047000000|11966000000|2021-03-31
-B|2022|Information and Communication,Reportable segment[member]|890839000000|51231000000|2022-03-31
-B|2022|Living and Industry, Reportable segment [member]|436105000000|28524000000|2022-03-31
-B|2022|Electronics, Reportable segment [member]|220589000000|30016000000|2022-03-31
-B|2023|Information and Communication,Reportable segment[member]|871508000000|42883000000|2023-03-31
-B|2023|Living and Industry, Reportable segment [member]|512671000000|23507000000|2023-03-31
-B|2023|Electronics, Reportable segment [member]|254654000000|48208000000|2023-03-31
-B|2024|Information and Communication,Reportable segment[member]|882620000000|45696000000|2024-03-31
-B|2024|Living and Industry, Reportable segment [member]|529443000000|27421000000|2024-03-31
-B|2024|Electronics, Reportable segment [member]|266185000000|49586000000|2024-03-31
+#|7911|TOPPANホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Information and Communication|856329000000|44991000000|2018-03-31
+B|2018|Living and Industry|398219000000|23210000000|2018-03-31
+B|2018|Electronics|198202000000|14806000000|2018-03-31
+B|2019|Information and Communication|863975000000|43694000000|2019-03-31
+B|2019|Living and Industry|405816000000|18716000000|2019-03-31
+B|2019|Electronics|194963000000|13861000000|2019-03-31
+B|2020|Information and Communication|897022000000|56306000000|2020-03-31
+B|2020|Living and Industry|411726000000|28955000000|2020-03-31
+B|2020|Electronics|177258000000|12171000000|2020-03-31
+B|2021|Information and Communication|865753000000|51117000000|2021-03-31
+B|2021|Living and Industry|418134000000|27687000000|2021-03-31
+B|2021|Electronics|183047000000|11966000000|2021-03-31
+B|2022|Information and Communication|890839000000|51231000000|2022-03-31
+B|2022|Living and Industry|436105000000|28524000000|2022-03-31
+B|2022|Electronics|220589000000|30016000000|2022-03-31
+B|2023|Information and Communication|871508000000|42883000000|2023-03-31
+B|2023|Living and Industry|512671000000|23507000000|2023-03-31
+B|2023|Electronics|254654000000|48208000000|2023-03-31
+B|2024|Information and Communication|882620000000|45696000000|2024-03-31
+B|2024|Living and Industry|529443000000|27421000000|2024-03-31
+B|2024|Electronics|266185000000|49586000000|2024-03-31
 B|2025|Information and communication|898405000000|45658000000|2025-03-31
-B|2025|Living and Industry, Reportable segment [member]|539982000000|33329000000|2025-03-31
+B|2025|Living and Industry|539982000000|33329000000|2025-03-31
 B|2025|Electronics|279573000000|52073000000|2025-03-31
 B|2026|Information and communication|903930000000|45001000000|2026-03-31
 B|2026|Living and Industry|715227000000|33053000000|2026-03-31

@@ -1,4 +1,4 @@
-#|3374|内外テック株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|3374|内外テック株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Selling|25925334000|793888000|2018-03-31
 B|2018|Commissioned Manufacturing|2501609000|391544000|2018-03-31
 B|2019|Selling|23269742000|433131000|2019-03-31

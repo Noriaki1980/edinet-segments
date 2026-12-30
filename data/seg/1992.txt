@@ -1,28 +1,28 @@
-#|1992|神田通信機株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Construction business, Reportable segments [member]|5086158000|166336000|2018-03-31
-B|2018|Information system business, Reportable segments [member]|697460000|-47019000|2018-03-31
-B|2018|Real estate rent business, Reportable segments [member]|66801000|40431000|2018-03-31
-B|2019|Information Technology Communications, Reportable segment [member]|5875968000|154552000|2019-03-31
-B|2019|Lighting control business, Reportable segment [member]|281955000|9806000|2019-03-31
-B|2019|Real estate rent business, Reportable segments [member]|67665000|40491000|2019-03-31
-B|2020|Information Technology Communications, Reportable segment [member]|5175288000|155003000|2020-03-31
-B|2020|Lighting control business, Reportable segment [member]|706573000|42393000|2020-03-31
-B|2020|Real estate rent business, Reportable segments [member]|62969000|37140000|2020-03-31
-B|2021|Information Technology Communications, Reportable segment [member]|5965749000|432518000|2021-03-31
-B|2021|Lighting control business, Reportable segment [member]|516704000|27215000|2021-03-31
-B|2021|Real estate rent business, Reportable segments [member]|62570000|37568000|2021-03-31
-B|2022|Information Technology Communications, Reportable segment [member]|5392668000|334860000|2022-03-31
+#|1992|神田通信機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction business|5086158000|166336000|2018-03-31
+B|2018|Information system business|697460000|-47019000|2018-03-31
+B|2018|Real estate rent business|66801000|40431000|2018-03-31
+B|2019|Information Technology Communications|5875968000|154552000|2019-03-31
+B|2019|Lighting control business|281955000|9806000|2019-03-31
+B|2019|Real estate rent business|67665000|40491000|2019-03-31
+B|2020|Information Technology Communications|5175288000|155003000|2020-03-31
+B|2020|Lighting control business|706573000|42393000|2020-03-31
+B|2020|Real estate rent business|62969000|37140000|2020-03-31
+B|2021|Information Technology Communications|5965749000|432518000|2021-03-31
+B|2021|Lighting control business|516704000|27215000|2021-03-31
+B|2021|Real estate rent business|62570000|37568000|2021-03-31
+B|2022|Information Technology Communications|5392668000|334860000|2022-03-31
 B|2022|Lighting control business|492620000|3953000|2022-03-31
 B|2022|Real estate rent business|60073000|31498000|2022-03-31
-B|2023|Information Technology Communications, Reportable segment [member]|5550581000|474422000|2023-03-31
+B|2023|Information Technology Communications|5550581000|474422000|2023-03-31
 B|2023|Lighting control business|367872000|-26993000|2023-03-31
 B|2023|Real estate rent business|60187000|36277000|2023-03-31
-B|2024|Information Technology Communications, Reportable segment [member]|6386139000|607507000|2024-03-31
+B|2024|Information Technology Communications|6386139000|607507000|2024-03-31
 B|2024|Lighting control business|704414000|75786000|2024-03-31
 B|2024|Real estate rent business|61748000|38013000|2024-03-31
-B|2025|Information Technology Communications, Reportable segment [member]|6351093000|446521000|2025-03-31
+B|2025|Information Technology Communications|6351093000|446521000|2025-03-31
 B|2025|Lighting control business|764815000|146837000|2025-03-31
-B|2025|Real estate rent business, Reportable segments [member]|63797000|32231000|2025-03-31
+B|2025|Real estate rent business|63797000|32231000|2025-03-31
 B|2026|Information Technology Communications|6226439000|539733000|2026-03-31
 B|2026|Lighting control business|490636000|-99363000|2026-03-31
 B|2026|Real estate rent business|60781000|-1887000|2026-03-31

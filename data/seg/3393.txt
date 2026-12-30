@@ -1,28 +1,28 @@
-#|3393|スターティアホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Digital marketing business, Reportable segment [member]|1835739000|101235000|2018-03-31
-B|2018|Information technology infrastructure, Reportable segment [member]|9221725000|305367000|2018-03-31
+#|3393|スターティアホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Digital marketing business|1835739000|101235000|2018-03-31
+B|2018|Information technology infrastructure|9221725000|305367000|2018-03-31
 B|2018|Other|1177000|-45343000|2018-03-31
-B|2019|Digital marketing business, Reportable segment [member]|2054946000|154977000|2019-03-31
-B|2019|Information technology infrastructure, Reportable segment [member]|9383637000|349408000|2019-03-31
-B|2019|Business application related, Reportable segments [member]|325657000|-107519000|2019-03-31
-B|2019|Overseas Solution related, Reportable segment [member]|141400000|-11656000|2019-03-31
+B|2019|Digital marketing business|2054946000|154977000|2019-03-31
+B|2019|Information technology infrastructure|9383637000|349408000|2019-03-31
+B|2019|Business application related|325657000|-107519000|2019-03-31
+B|2019|Overseas Solution related|141400000|-11656000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1570000|-4579000|2019-03-31
-B|2020|Digital marketing business, Reportable segment [member]|2257795000|137750000|2020-03-31
-B|2020|Information technology infrastructure, Reportable segment [member]|10395237000|598886000|2020-03-31
-B|2020|CVC application related, Reportable segment [member]|269000|-51581000|2020-03-31
-B|2020|Overseas Solution related, Reportable segment [member]|121286000|3009000|2020-03-31
+B|2020|Digital marketing business|2257795000|137750000|2020-03-31
+B|2020|Information technology infrastructure|10395237000|598886000|2020-03-31
+B|2020|CVC application related|269000|-51581000|2020-03-31
+B|2020|Overseas Solution related|121286000|3009000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4055000|-14721000|2020-03-31
-B|2021|Digital marketing business, Reportable segment [member]|2580785000|-121508000|2021-03-31
-B|2021|Information technology infrastructure, Reportable segment [member]|10641626000|285735000|2021-03-31
-B|2021|CVC application related, Reportable segment [member]|57841000|44961000|2021-03-31
-B|2021|Overseas Solution related, Reportable segment [member]|43499000|-52166000|2021-03-31
+B|2021|Digital marketing business|2580785000|-121508000|2021-03-31
+B|2021|Information technology infrastructure|10641626000|285735000|2021-03-31
+B|2021|CVC application related|57841000|44961000|2021-03-31
+B|2021|Overseas Solution related|43499000|-52166000|2021-03-31
 B|2021|Adjustments|935000|-135344000|2021-03-31
-B|2022|Digital marketing business, Reportable segment [member]|2804934000|-274219000|2022-03-31
-B|2022|Information technology infrastructure, Reportable segment [member]|13135797000|757351000|2022-03-31
-B|2022|CVC application related, Reportable segment [member]|70070000|46529000|2022-03-31
+B|2022|Digital marketing business|2804934000|-274219000|2022-03-31
+B|2022|Information technology infrastructure|13135797000|757351000|2022-03-31
+B|2022|CVC application related|70070000|46529000|2022-03-31
 B|2022|Adjustments|241000|-182107000|2022-03-31
-B|2023|Digital marketing business, Reportable segment [member]|3195829000|-157757000|2023-03-31
-B|2023|Information technology infrastructure, Reportable segment [member]|16807948000|1835622000|2023-03-31
+B|2023|Digital marketing business|3195829000|-157757000|2023-03-31
+B|2023|Information technology infrastructure|16807948000|1835622000|2023-03-31
 B|2023|Adjustments|630000|52332000|2023-03-31
 B|2024|Digital marketing business|3510543000|292143000|2024-03-31
 B|2024|Information technology infrastructure|16057436000|1891081000|2024-03-31

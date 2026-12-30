@@ -1,13 +1,13 @@
-#|3985|テモナ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 5 FYs
+#|3985|テモナ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 5 FYs
 B|2022|E-Commerce Support Business|1922601000|-138394000|2022-09-30
 B|2022|Engineering Business|331211000|1399000|2022-09-30
-B|2023|E-Commerce Support Business, Reportable segment [member]|1878967000|-113407000|2023-09-30
+B|2023|E-Commerce Support Business|1878967000|-113407000|2023-09-30
 B|2023|Engineering Business|462060000|32493000|2023-09-30
 B|2024|E-Commerce Support Business|1466240000|-38773000|2024-09-30
 B|2024|Engineering Business|359659000|-6050000|2024-09-30
 B|2025|E-Commerce Support Business|1412980000|161170000|2025-09-30
 B|2025|Engineering Business|411999000|23385000|2025-09-30
 B|2025|Fintech Business|7579000|-32883000|2025-09-30
-B|2026|E-Commerce Support Business, Reportable segment [member]|1166073000|-70775000|2026-09-30
+B|2026|E-Commerce Support Business|1166073000|-70775000|2026-09-30
 B|2026|Engineering Business|470470000|20442000|2026-09-30
 B|2026|Fintech Business|372774000|66602000|2026-09-30

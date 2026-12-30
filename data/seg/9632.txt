@@ -1,10 +1,10 @@
-#|9632|スバル興業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-01-31 · 9 FYs
-B|2018|Road, Reportable segments [member]|20106797000|3211714000|2018-01-31
-B|2018|Leisure business, Reportable segments[member]|2612972000|189355000|2018-01-31
-B|2018|Real estate business, Reportable segments[member]|619676000|362308000|2018-01-31
-B|2019|Road, Reportable segments [member]|21779878000|3275752000|2019-01-31
-B|2019|Leisure business, Reportable segments[member]|2755206000|141689000|2019-01-31
-B|2019|Real estate business, Reportable segments[member]|629272000|347161000|2019-01-31
+#|9632|スバル興業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 9 FYs
+B|2018|Road|20106797000|3211714000|2018-01-31
+B|2018|Leisure business|2612972000|189355000|2018-01-31
+B|2018|Real estate business|619676000|362308000|2018-01-31
+B|2019|Road|21779878000|3275752000|2019-01-31
+B|2019|Leisure business|2755206000|141689000|2019-01-31
+B|2019|Real estate business|629272000|347161000|2019-01-31
 B|2020|Road|23931931000|4531895000|2020-01-31
 B|2020|Leisure business|2640124000|137104000|2020-01-31
 B|2020|Real estate business|639516000|303716000|2020-01-31

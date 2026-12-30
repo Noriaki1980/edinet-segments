@@ -1,4 +1,4 @@
-#|2176|株式会社イナリサーチ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2018-03-31 · 2 FYs
+#|2176|株式会社イナリサーチ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2018-03-31 · 2 FYs
 B|2017|Contract Research|1986555000|19205000|2017-03-31
 B|2017|Environment|309364000|37168000|2017-03-31
 B|2018|Contract Research|2174776000|185759000|2018-03-31

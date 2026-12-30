@@ -1,13 +1,13 @@
-#|3539|株式会社ＪＭホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-07-31 · 9 FYs
-B|2018|Supermarket, Reportable segment [member]|103317000000|3913000000|2018-07-31
+#|3539|株式会社ＪＭホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-07-31 · 9 FYs
+B|2018|Supermarket|103317000000|3913000000|2018-07-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4972000000|503000000|2018-07-31
-B|2019|Supermarket, Reportable segment [member]|108077000000|4078000000|2019-07-31
+B|2019|Supermarket|108077000000|4078000000|2019-07-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5200000000|488000000|2019-07-31
-B|2020|Supermarket, Reportable segment [member]|122470000000|7027000000|2020-07-31
+B|2020|Supermarket|122470000000|7027000000|2020-07-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4487000000|137000000|2020-07-31
-B|2021|Supermarket, Reportable segment [member]|125551000000|6224000000|2021-07-31
+B|2021|Supermarket|125551000000|6224000000|2021-07-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4272000000|370000000|2021-07-31
-B|2022|Supermarket, Reportable segment [member]|136306000000|6443000000|2022-07-31
+B|2022|Supermarket|136306000000|6443000000|2022-07-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4539000000|326000000|2022-07-31
 B|2023|Supermarket|149757000000|6811000000|2023-07-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5058000000|492000000|2023-07-31

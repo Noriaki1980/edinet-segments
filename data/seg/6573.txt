@@ -1,4 +1,4 @@
-#|6573|CRAVIA株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 3 FYs
+#|6573|CRAVIA株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 3 FYs
 B|2023|Ambassador business|288444000|-209238000|2023-12-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|905000|-21932000|2023-12-31
 B|2024|Ambassador business|293314000|-106991000|2024-12-31

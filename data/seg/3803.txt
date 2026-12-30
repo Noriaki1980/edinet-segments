@@ -1,4 +1,4 @@
-#|3803|イメージ情報開発株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|3803|イメージ情報開発株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|consulting/design/construction|510212000|31658000|2018-03-31
 B|2018|Operation/Maintenance|102413000|33841000|2018-03-31
 B|2018|Commodity sales|32711000|-1772000|2018-03-31

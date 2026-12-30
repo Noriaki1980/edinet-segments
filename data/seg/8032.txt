@@ -1,46 +1,46 @@
-#|8032|日本紙パルプ商事株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Wholesaling:Japan, Reportable segment[member]|292429000000|5412000000|2018-03-31
-B|2018|Overseas wholesaling, Reportable segment [member]|162643000000|1270000000|2018-03-31
-B|2018|Paper manufacture and process, Reportable segment [member]|23277000000|3434000000|2018-03-31
-B|2018|Resources and environment, Reportable segment [member]|40351000000|2041000000|2018-03-31
-B|2018|Real estate leasing, Reportable segment[member]|2826000000|602000000|2018-03-31
-B|2019|Wholesaling:Japan, Reportable segment[member]|290724000000|4903000000|2019-03-31
-B|2019|Overseas wholesaling, Reportable segment [member]|179664000000|2145000000|2019-03-31
-B|2019|Paper manufacture and process, Reportable segment [member]|24455000000|4324000000|2019-03-31
-B|2019|Resources and environment, Reportable segment [member]|37141000000|1462000000|2019-03-31
-B|2019|Real estate leasing, Reportable segment[member]|3510000000|432000000|2019-03-31
-B|2020|Wholesaling:Japan, Reportable segment[member]|289378000000|5078000000|2020-03-31
-B|2020|Overseas wholesaling, Reportable segment [member]|184763000000|-763000000|2020-03-31
-B|2020|Paper manufacture and process, Reportable segment [member]|26185000000|6959000000|2020-03-31
-B|2020|Resources and environment, Reportable segment [member]|29230000000|294000000|2020-03-31
-B|2020|Real estate leasing, Reportable segment[member]|5226000000|1642000000|2020-03-31
-B|2021|Wholesaling:Japan, Reportable segment[member]|249825000000|3720000000|2021-03-31
-B|2021|Overseas wholesaling, Reportable segment [member]|158772000000|-426000000|2021-03-31
-B|2021|Paper manufacture and process, Reportable segment [member]|21977000000|5302000000|2021-03-31
-B|2021|Resources and environment, Reportable segment [member]|27142000000|854000000|2021-03-31
-B|2021|Real estate leasing, Reportable segment[member]|5206000000|1573000000|2021-03-31
-B|2022|Wholesaling:Japan, Reportable segment[member]|173967000000|4298000000|2022-03-31
+#|8032|日本紙パルプ商事株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Wholesaling:Japan|292429000000|5412000000|2018-03-31
+B|2018|Overseas wholesaling|162643000000|1270000000|2018-03-31
+B|2018|Paper manufacture and process|23277000000|3434000000|2018-03-31
+B|2018|Resources and environment|40351000000|2041000000|2018-03-31
+B|2018|Real estate leasing|2826000000|602000000|2018-03-31
+B|2019|Wholesaling:Japan|290724000000|4903000000|2019-03-31
+B|2019|Overseas wholesaling|179664000000|2145000000|2019-03-31
+B|2019|Paper manufacture and process|24455000000|4324000000|2019-03-31
+B|2019|Resources and environment|37141000000|1462000000|2019-03-31
+B|2019|Real estate leasing|3510000000|432000000|2019-03-31
+B|2020|Wholesaling:Japan|289378000000|5078000000|2020-03-31
+B|2020|Overseas wholesaling|184763000000|-763000000|2020-03-31
+B|2020|Paper manufacture and process|26185000000|6959000000|2020-03-31
+B|2020|Resources and environment|29230000000|294000000|2020-03-31
+B|2020|Real estate leasing|5226000000|1642000000|2020-03-31
+B|2021|Wholesaling:Japan|249825000000|3720000000|2021-03-31
+B|2021|Overseas wholesaling|158772000000|-426000000|2021-03-31
+B|2021|Paper manufacture and process|21977000000|5302000000|2021-03-31
+B|2021|Resources and environment|27142000000|854000000|2021-03-31
+B|2021|Real estate leasing|5206000000|1573000000|2021-03-31
+B|2022|Wholesaling:Japan|173967000000|4298000000|2022-03-31
 B|2022|Overseas wholesaling|202211000000|5678000000|2022-03-31
-B|2022|Paper Manufacture and Processing, Reportable segment [member]|41545000000|4199000000|2022-03-31
+B|2022|Paper Manufacture and Processing|41545000000|4199000000|2022-03-31
 B|2022|Raw Materials and Environment|21828000000|1743000000|2022-03-31
 B|2022|Real estate leasing|5206000000|1529000000|2022-03-31
-B|2023|Wholesaling:Japan, Reportable segment[member]|183516000000|5359000000|2023-03-31
+B|2023|Wholesaling:Japan|183516000000|5359000000|2023-03-31
 B|2023|Overseas wholesaling|281858000000|12579000000|2023-03-31
-B|2023|Paper Manufacture and Processing, Reportable segment [member]|48945000000|3614000000|2023-03-31
+B|2023|Paper Manufacture and Processing|48945000000|3614000000|2023-03-31
 B|2023|Raw Materials and Environment|26776000000|1906000000|2023-03-31
 B|2023|Real estate leasing|4184000000|1406000000|2023-03-31
 B|2024|Wholesaling:Japan|196359000000|6673000000|2024-03-31
-B|2024|Overseas wholesaling, Reportable segment [member]|260104000000|3481000000|2024-03-31
+B|2024|Overseas wholesaling|260104000000|3481000000|2024-03-31
 B|2024|Paper Manufacturing and Processing|50051000000|7044000000|2024-03-31
 B|2024|Raw Materials and Environment|23641000000|1645000000|2024-03-31
 B|2024|Real estate leasing|4075000000|1540000000|2024-03-31
-B|2025|Wholesaling:Japan, Reportable segment[member]|200627000000|6000000000|2025-03-31
+B|2025|Wholesaling:Japan|200627000000|6000000000|2025-03-31
 B|2025|Overseas wholesaling|275488000000|3195000000|2025-03-31
 B|2025|Paper Manufacturing and Processing|51597000000|6761000000|2025-03-31
 B|2025|Raw Materials and Environment|22650000000|2012000000|2025-03-31
 B|2025|Real estate leasing|4161000000|1553000000|2025-03-31
 B|2026|Wholesaling:Japan|193118000000|5698000000|2026-03-31
 B|2026|Overseas wholesaling|338078000000|-549000000|2026-03-31
-B|2026|Paper Manufacture and Processing, Reportable segment [member]|51409000000|7260000000|2026-03-31
-B|2026|Raw Materials and Environment, Reportable segment [member]|20044000000|561000000|2026-03-31
+B|2026|Paper Manufacture and Processing|51409000000|7260000000|2026-03-31
+B|2026|Raw Materials and Environment|20044000000|561000000|2026-03-31
 B|2026|Real estate leasing|4130000000|1511000000|2026-03-31

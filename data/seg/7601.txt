@@ -1,4 +1,4 @@
-#|7601|株式会社ポプラ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 6 FYs
+#|7601|株式会社ポプラ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 6 FYs
 B|2022|Smartstore|5224597000|-919382000|2022-02-28
 B|2022|LawsonPoplar|7234925000|-234042000|2022-02-28
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1170002000|9568000|2022-02-28

@@ -1,9 +1,9 @@
-#|7815|東京ボード工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2020-03-31 · 4 FYs
-B|2017|Wood environmental solution business, Reportable segments[member]|5538970000|686731000|2017-03-31
-B|2017|Facility business, Reportable segments[member]|411618000|200316000|2017-03-31
-B|2018|Wood environmental solution business, Reportable segments[member]|5495958000|-855264000|2018-03-31
-B|2018|Facility business, Reportable segments[member]|425700000|198040000|2018-03-31
-B|2019|Wood environmental solution business, Reportable segments[member]|6293715000|-2711044000|2019-03-31
-B|2019|Facility business, Reportable segments[member]|423867000|193044000|2019-03-31
-B|2020|Wood environmental solution business, Reportable segments[member]|7353725000|-2954500000|2020-03-31
-B|2020|Facility business, Reportable segments[member]|401922000|24990000|2020-03-31
+#|7815|東京ボード工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Wood environmental solution business|5538970000|686731000|2017-03-31
+B|2017|Facility business|411618000|200316000|2017-03-31
+B|2018|Wood environmental solution business|5495958000|-855264000|2018-03-31
+B|2018|Facility business|425700000|198040000|2018-03-31
+B|2019|Wood environmental solution business|6293715000|-2711044000|2019-03-31
+B|2019|Facility business|423867000|193044000|2019-03-31
+B|2020|Wood environmental solution business|7353725000|-2954500000|2020-03-31
+B|2020|Facility business|401922000|24990000|2020-03-31

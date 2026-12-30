@@ -1,4 +1,4 @@
-#|7952|株式会社河合楽器製作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|7952|株式会社河合楽器製作所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Musical instruments and Education|55536000000|1637000000|2018-03-31
 B|2018|Material processing|10844000000|1194000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4414000000|-4000000|2018-03-31

@@ -1,17 +1,17 @@
-#|5922|那須電機鉄工株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Electric and communication related, Reportable segments [member]|10660027000|903335000|2018-03-31
-B|2018|Construction and road related, Reportable segments [member]|5009766000|182197000|2018-03-31
-B|2018|Glass and plastic related, Reportable segments [member]|2570052000|112118000|2018-03-31
-B|2019|Electric and communication related, Reportable segments [member]|11321753000|898768000|2019-03-31
-B|2019|Construction and road related, Reportable segments [member]|4787585000|262572000|2019-03-31
-B|2019|Glass and plastic related, Reportable segments [member]|2721403000|274529000|2019-03-31
-B|2020|Electric and communication related, Reportable segments [member]|13715444000|2321677000|2020-03-31
-B|2020|Construction and road related, Reportable segments [member]|5397578000|415731000|2020-03-31
-B|2020|Glass and plastic related, Reportable segments [member]|2567803000|230044000|2020-03-31
-B|2021|Electric and communication related, Reportable segments [member]|13099692000|2275288000|2021-03-31
-B|2021|Construction and road related, Reportable segments [member]|4513531000|-34247000|2021-03-31
-B|2021|Glass and plastic related, Reportable segments [member]|3974813000|193087000|2021-03-31
-B|2022|Electric and communication related, Reportable segments [member]|15235853000|3038626000|2022-03-31
+#|5922|那須電機鉄工株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electric and communication related|10660027000|903335000|2018-03-31
+B|2018|Construction and road related|5009766000|182197000|2018-03-31
+B|2018|Glass and plastic related|2570052000|112118000|2018-03-31
+B|2019|Electric and communication related|11321753000|898768000|2019-03-31
+B|2019|Construction and road related|4787585000|262572000|2019-03-31
+B|2019|Glass and plastic related|2721403000|274529000|2019-03-31
+B|2020|Electric and communication related|13715444000|2321677000|2020-03-31
+B|2020|Construction and road related|5397578000|415731000|2020-03-31
+B|2020|Glass and plastic related|2567803000|230044000|2020-03-31
+B|2021|Electric and communication related|13099692000|2275288000|2021-03-31
+B|2021|Construction and road related|4513531000|-34247000|2021-03-31
+B|2021|Glass and plastic related|3974813000|193087000|2021-03-31
+B|2022|Electric and communication related|15235853000|3038626000|2022-03-31
 B|2022|Construction and road related|4061499000|165547000|2022-03-31
 B|2022|Glass and plastic related|3660496000|137779000|2022-03-31
 B|2023|Electric and communication infrastructure related|18132887000|2818804000|2023-03-31

@@ -1,10 +1,10 @@
-#|4317|株式会社レイ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
-B|2020|Advertisement solution, Reportable segments[member]|5982990000|649186000|2020-02-28
-B|2020|Technical solution, Reportable segments[member]|5942401000|999690000|2020-02-28
-B|2020|Advertisement solution, Reportable segments[member]|5982990000|649186000|2020-02-29
-B|2020|Technical solution, Reportable segments[member]|5942401000|999690000|2020-02-29
-B|2021|Advertisement solution, Reportable segments[member]|4169477000|228391000|2021-02-28
-B|2021|Technical solution, Reportable segments[member]|2875732000|-430978000|2021-02-28
+#|4317|株式会社レイ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Advertisement solution|5982990000|649186000|2020-02-28
+B|2020|Technical solution|5942401000|999690000|2020-02-28
+B|2020|Advertisement solution|5982990000|649186000|2020-02-29
+B|2020|Technical solution|5942401000|999690000|2020-02-29
+B|2021|Advertisement solution|4169477000|228391000|2021-02-28
+B|2021|Technical solution|2875732000|-430978000|2021-02-28
 B|2022|Advertisement solution|6908416000|913572000|2022-02-28
 B|2022|Technical solution|4143502000|329373000|2022-02-28
 B|2023|Advertisement solution|7274090000|856038000|2023-02-28

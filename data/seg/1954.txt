@@ -1,44 +1,44 @@
-#|1954|日本工営株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2022-06-30 · 7 FYs
-B|2016|Consultant domestic business, Reportable segments [member]|40778000000|2965000000|2016-06-30
-B|2016|Consultant overseas business, Reportable segments [member]|22070000000|382000000|2016-06-30
-B|2016|Engineering operations, Reportable segments [member]|17522000000|3024000000|2016-06-30
-B|2016|Real estate leasing business, Reportable segments[member]|514000000|384000000|2016-06-30
+#|1954|日本工営株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2022-06-30 · 7 FYs
+B|2016|Consultant domestic business|40778000000|2965000000|2016-06-30
+B|2016|Consultant overseas business|22070000000|382000000|2016-06-30
+B|2016|Engineering operations|17522000000|3024000000|2016-06-30
+B|2016|Real estate leasing business|514000000|384000000|2016-06-30
 B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|979000000|-2373000000|2016-06-30
-B|2017|Consultant domestic business, Reportable segments [member]|43516000000|3299000000|2017-06-30
-B|2017|Consultant overseas business, Reportable segments [member]|24491000000|1772000000|2017-06-30
-B|2017|Engineering operations, Reportable segments [member]|17577000000|2649000000|2017-06-30
-B|2017|Urban and spatial development, Reportable segments [member]|14347000000|57000000|2017-06-30
-B|2017|Real estate leasing business, Reportable segments[member]|473000000|401000000|2017-06-30
+B|2017|Consultant domestic business|43516000000|3299000000|2017-06-30
+B|2017|Consultant overseas business|24491000000|1772000000|2017-06-30
+B|2017|Engineering operations|17577000000|2649000000|2017-06-30
+B|2017|Urban and spatial development|14347000000|57000000|2017-06-30
+B|2017|Real estate leasing business|473000000|401000000|2017-06-30
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|931000000|-2213000000|2017-06-30
-B|2018|Consultant domestic business, Reportable segments [member]|46595000000|4140000000|2018-06-30
-B|2018|Consultant overseas business, Reportable segments [member]|28889000000|2417000000|2018-06-30
-B|2018|Engineering operations, Reportable segments [member]|15762000000|1987000000|2018-06-30
-B|2018|Urban and spatial development, Reportable segments [member]|13040000000|197000000|2018-06-30
-B|2018|Energy business, Reportable segments [member]|354000000|-52000000|2018-06-30
-B|2018|Real estate leasing business, Reportable segments[member]|440000000|403000000|2018-06-30
+B|2018|Consultant domestic business|46595000000|4140000000|2018-06-30
+B|2018|Consultant overseas business|28889000000|2417000000|2018-06-30
+B|2018|Engineering operations|15762000000|1987000000|2018-06-30
+B|2018|Urban and spatial development|13040000000|197000000|2018-06-30
+B|2018|Energy business|354000000|-52000000|2018-06-30
+B|2018|Real estate leasing business|440000000|403000000|2018-06-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|940000000|-2411000000|2018-06-30
-B|2019|Consultant domestic business, Reportable segments [member]|49593000000|4976000000|2019-06-30
-B|2019|Engineering operations, Reportable segments [member]|16531000000|2047000000|2019-06-30
-B|2019|Urban and spatial development, Reportable segments [member]|15359000000|114000000|2019-06-30
+B|2019|Consultant domestic business|49593000000|4976000000|2019-06-30
+B|2019|Engineering operations|16531000000|2047000000|2019-06-30
+B|2019|Urban and spatial development|15359000000|114000000|2019-06-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1016000000|-2416000000|2019-06-30
-B|2019|Consultant overseas business, Reportable segments [member]|24928000000|574000000|2019-06-30
-B|2019|Energy business, Reportable segments [member]|719000000|-391000000|2019-06-30
-B|2019|Real estate leasing business, Reportable segments[member]|439000000|731000000|2019-06-30
-B|2020|Consultant domestic business, Reportable segments [member]|51333000000|5154000000|2020-06-30
-B|2020|Engineering operations, Reportable segments [member]|16137000000|1816000000|2020-06-30
-B|2020|Consultant overseas business, Reportable segments [member]|24508000000|521000000|2020-06-30
-B|2020|Urban and spatial development, Reportable segments [member]|18160000000|730000000|2020-06-30
-B|2020|Energy business, Reportable segments [member]|1187000000|-445000000|2020-06-30
-B|2020|Real estate leasing business, Reportable segments[member]|451000000|377000000|2020-06-30
+B|2019|Consultant overseas business|24928000000|574000000|2019-06-30
+B|2019|Energy business|719000000|-391000000|2019-06-30
+B|2019|Real estate leasing business|439000000|731000000|2019-06-30
+B|2020|Consultant domestic business|51333000000|5154000000|2020-06-30
+B|2020|Engineering operations|16137000000|1816000000|2020-06-30
+B|2020|Consultant overseas business|24508000000|521000000|2020-06-30
+B|2020|Urban and spatial development|18160000000|730000000|2020-06-30
+B|2020|Energy business|1187000000|-445000000|2020-06-30
+B|2020|Real estate leasing business|451000000|377000000|2020-06-30
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|825000000|-2980000000|2020-06-30
-B|2021|Engineering operations, Reportable segments [member]|15831000000|858000000|2021-06-30
-B|2021|Consultant domestic business, Reportable segments [member]|55345000000|6128000000|2021-06-30
-B|2021|Consultant overseas business, Reportable segments [member]|24753000000|1853000000|2021-06-30
-B|2021|Urban and spatial development, Reportable segments [member]|20274000000|2266000000|2021-06-30
-B|2021|Energy business, Reportable segments [member]|790000000|-1919000000|2021-06-30
+B|2021|Engineering operations|15831000000|858000000|2021-06-30
+B|2021|Consultant domestic business|55345000000|6128000000|2021-06-30
+B|2021|Consultant overseas business|24753000000|1853000000|2021-06-30
+B|2021|Urban and spatial development|20274000000|2266000000|2021-06-30
+B|2021|Energy business|790000000|-1919000000|2021-06-30
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|86000000|-2639000000|2021-06-30
-B|2021|Real estate leasing business, Reportable segments[member]|778000000|585000000|2021-06-30
-B|2022|Consulting Operations, Reportable segment [member]|88510000000|8982000000|2022-06-30
-B|2022|Urban and spatial development, Reportable segments [member]|22580000000|1588000000|2022-06-30
-B|2022|Energy business, Reportable segments [member]|18799000000|1290000000|2022-06-30
+B|2021|Real estate leasing business|778000000|585000000|2021-06-30
+B|2022|Consulting Operations|88510000000|8982000000|2022-06-30
+B|2022|Urban and spatial development|22580000000|1588000000|2022-06-30
+B|2022|Energy business|18799000000|1290000000|2022-06-30
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|783000000|-2794000000|2022-06-30

@@ -1,4 +1,4 @@
-#|8798|株式会社アドバンスクリエイト|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
+#|8798|株式会社アドバンスクリエイト|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Insurance agent|7917658000|843501000|2018-09-30
 B|2018|Media agency|826177000|217346000|2018-09-30
 B|2018|reinsurance|724429000|105733000|2018-09-30

@@ -1,10 +1,10 @@
-#|2341|株式会社アルバイトタイムス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
-B|2020|Information provision, Reportable segments [member]|3757921000|829206000|2020-02-28
-B|2020|Sales promotion support, Reportable segments [member]|792330000|65317000|2020-02-28
-B|2020|Information provision, Reportable segments [member]|3757921000|829206000|2020-02-29
-B|2020|Sales promotion support, Reportable segments [member]|792330000|65317000|2020-02-29
-B|2021|Information provision, Reportable segments [member]|2516316000|111291000|2021-02-28
-B|2021|Sales promotion support, Reportable segments [member]|584250000|42831000|2021-02-28
+#|2341|株式会社アルバイトタイムス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Information provision|3757921000|829206000|2020-02-28
+B|2020|Sales promotion support|792330000|65317000|2020-02-28
+B|2020|Information provision|3757921000|829206000|2020-02-29
+B|2020|Sales promotion support|792330000|65317000|2020-02-29
+B|2021|Information provision|2516316000|111291000|2021-02-28
+B|2021|Sales promotion support|584250000|42831000|2021-02-28
 B|2022|Information provision|3055202000|604068000|2022-02-28
 B|2022|Sales promotion support|567678000|77607000|2022-02-28
 B|2023|Information provision|3442768000|690617000|2023-02-28

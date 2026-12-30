@@ -1,21 +1,21 @@
-#|3034|クオールホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Health insurance pharmacy, Reportable segments[member]|135084000000|8652000000|2018-03-31
-B|2018|BPO, Reportable segments [member]|10431000000|1341000000|2018-03-31
-B|2019|Health insurance pharmacy, Reportable segments[member]|134122000000|6349000000|2019-03-31
-B|2019|BPO, Reportable segments [member]|10660000000|1366000000|2019-03-31
-B|2020|Health insurance pharmacy, Reportable segments[member]|153185000000|7255000000|2020-03-31
-B|2020|BPO, Reportable segments [member]|12226000000|1344000000|2020-03-31
-B|2021|Health insurance pharmacy, Reportable segments[member]|148722000000|6478000000|2021-03-31
-B|2021|Medical related business, Reportable segment [member]|13109000000|1350000000|2021-03-31
-B|2022|Health insurance pharmacy, Reportable segments[member]|153104000000|11865000000|2022-03-31
-B|2022|Medical related business, Reportable segment [member]|13094000000|1190000000|2022-03-31
+#|3034|クオールホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Health insurance pharmacy|135084000000|8652000000|2018-03-31
+B|2018|BPO|10431000000|1341000000|2018-03-31
+B|2019|Health insurance pharmacy|134122000000|6349000000|2019-03-31
+B|2019|BPO|10660000000|1366000000|2019-03-31
+B|2020|Health insurance pharmacy|153185000000|7255000000|2020-03-31
+B|2020|BPO|12226000000|1344000000|2020-03-31
+B|2021|Health insurance pharmacy|148722000000|6478000000|2021-03-31
+B|2021|Medical related business|13109000000|1350000000|2021-03-31
+B|2022|Health insurance pharmacy|153104000000|11865000000|2022-03-31
+B|2022|Medical related business|13094000000|1190000000|2022-03-31
 B|2023|Health insurance pharmacy|155370000000|11499000000|2023-03-31
-B|2023|Medical related business, Reportable segment [member]|14665000000|1534000000|2023-03-31
+B|2023|Medical related business|14665000000|1534000000|2023-03-31
 B|2024|Health insurance pharmacy|165099000000|10730000000|2024-03-31
 B|2024|Medical related business|14952000000|1136000000|2024-03-31
 B|2025|Health insurance pharmacy|171641000000|10028000000|2025-03-31
 B|2025|BPO|13603000000|1706000000|2025-03-31
-B|2025|Pharmaceutical business, Reportable segment [member]|78726000000|5272000000|2025-03-31
+B|2025|Pharmaceutical business|78726000000|5272000000|2025-03-31
 B|2026|Health insurance pharmacy|177461000000|9730000000|2026-03-31
 B|2026|BPO|14300000000|1898000000|2026-03-31
-B|2026|Pharmaceutical business, Reportable segment [member]|99010000000|6960000000|2026-03-31
+B|2026|Pharmaceutical business|99010000000|6960000000|2026-03-31

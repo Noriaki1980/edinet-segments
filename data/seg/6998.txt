@@ -1,20 +1,20 @@
-#|6998|日本タングステン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Machinery parts business department, Reportable segment [member]|6181000000|953000000|2018-03-31
-B|2018|Electrical machinery parts business department, Reportable segment [member]|4917000000|281000000|2018-03-31
+#|6998|日本タングステン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Machinery parts business department|6181000000|953000000|2018-03-31
+B|2018|Electrical machinery parts business department|4917000000|281000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3000000|-3000000|2018-03-31
-B|2019|Machinery parts business department, Reportable segment [member]|7226000000|1039000000|2019-03-31
-B|2019|Electrical machinery parts business department, Reportable segment [member]|5421000000|545000000|2019-03-31
+B|2019|Machinery parts business department|7226000000|1039000000|2019-03-31
+B|2019|Electrical machinery parts business department|5421000000|545000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3000000|-2000000|2019-03-31
-B|2020|Machinery parts business department, Reportable segment [member]|6467000000|498000000|2020-03-31
-B|2020|Electrical machinery parts business department, Reportable segment [member]|5135000000|589000000|2020-03-31
+B|2020|Machinery parts business department|6467000000|498000000|2020-03-31
+B|2020|Electrical machinery parts business department|5135000000|589000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3000000|-6000000|2020-03-31
-B|2021|Machinery parts business department, Reportable segment [member]|5606000000|383000000|2021-03-31
-B|2021|Electrical machinery parts business department, Reportable segment [member]|4288000000|383000000|2021-03-31
-B|2022|Machinery parts business department, Reportable segment [member]|6671000000|936000000|2022-03-31
-B|2022|Electrical machinery parts business department, Reportable segment [member]|5367000000|530000000|2022-03-31
-B|2023|Machinery parts business department, Reportable segment [member]|7037000000|862000000|2023-03-31
-B|2023|Electrical machinery parts business department, Reportable segment [member]|5608000000|602000000|2023-03-31
-B|2024|Machinery parts business department, Reportable segment [member]|6358000000|502000000|2024-03-31
+B|2021|Machinery parts business department|5606000000|383000000|2021-03-31
+B|2021|Electrical machinery parts business department|4288000000|383000000|2021-03-31
+B|2022|Machinery parts business department|6671000000|936000000|2022-03-31
+B|2022|Electrical machinery parts business department|5367000000|530000000|2022-03-31
+B|2023|Machinery parts business department|7037000000|862000000|2023-03-31
+B|2023|Electrical machinery parts business department|5608000000|602000000|2023-03-31
+B|2024|Machinery parts business department|6358000000|502000000|2024-03-31
 B|2024|Electrical machinery parts business department|5106000000|534000000|2024-03-31
 B|2025|Machinery parts business department|7121000000|885000000|2025-03-31
 B|2025|Electrical machinery parts business department|5271000000|398000000|2025-03-31

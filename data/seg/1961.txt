@@ -1,33 +1,33 @@
-#|1961|三機工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Building equipment, Reportable segments [member]|139204000000|6010000000|2018-03-31
-B|2018|Machinery system , Reportable segments [member]|9253000000|-40000000|2018-03-31
-B|2018|Environmental system, Reportable segments [member]|19797000000|575000000|2018-03-31
-B|2018|Real estate, Reportable segments [member]|1753000000|476000000|2018-03-31
+#|1961|三機工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Building equipment|139204000000|6010000000|2018-03-31
+B|2018|Machinery system|9253000000|-40000000|2018-03-31
+B|2018|Environmental system|19797000000|575000000|2018-03-31
+B|2018|Real estate|1753000000|476000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|148000000|49000000|2018-03-31
-B|2019|Building equipment, Reportable segments [member]|178114000000|9905000000|2019-03-31
-B|2019|Machinery system , Reportable segments [member]|11750000000|238000000|2019-03-31
-B|2019|Environmental system, Reportable segments [member]|20377000000|312000000|2019-03-31
-B|2019|Real estate, Reportable segments [member]|1923000000|471000000|2019-03-31
+B|2019|Building equipment|178114000000|9905000000|2019-03-31
+B|2019|Machinery system|11750000000|238000000|2019-03-31
+B|2019|Environmental system|20377000000|312000000|2019-03-31
+B|2019|Real estate|1923000000|471000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|148000000|52000000|2019-03-31
-B|2020|Building equipment, Reportable segments [member]|170877000000|9893000000|2020-03-31
-B|2020|Machinery system , Reportable segments [member]|11161000000|320000000|2020-03-31
-B|2020|Environmental system, Reportable segments [member]|23210000000|20000000|2020-03-31
-B|2020|Real estate, Reportable segments [member]|2207000000|553000000|2020-03-31
+B|2020|Building equipment|170877000000|9893000000|2020-03-31
+B|2020|Machinery system|11161000000|320000000|2020-03-31
+B|2020|Environmental system|23210000000|20000000|2020-03-31
+B|2020|Real estate|2207000000|553000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|227000000|131000000|2020-03-31
-B|2021|Building equipment, Reportable segments [member]|155096000000|7677000000|2021-03-31
-B|2021|Machinery system , Reportable segments [member]|8966000000|-393000000|2021-03-31
-B|2021|Environmental system, Reportable segments [member]|23498000000|20000000|2021-03-31
-B|2021|Real estate, Reportable segments [member]|2372000000|777000000|2021-03-31
+B|2021|Building equipment|155096000000|7677000000|2021-03-31
+B|2021|Machinery system|8966000000|-393000000|2021-03-31
+B|2021|Environmental system|23498000000|20000000|2021-03-31
+B|2021|Real estate|2372000000|777000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|132000000|40000000|2021-03-31
-B|2022|Building equipment, Reportable segments [member]|155165000000|8825000000|2022-03-31
-B|2022|Machinery system , Reportable segments [member]|9660000000|-193000000|2022-03-31
-B|2022|Environmental system, Reportable segments [member]|25816000000|184000000|2022-03-31
-B|2022|Real estate, Reportable segments [member]|2407000000|798000000|2022-03-31
+B|2022|Building equipment|155165000000|8825000000|2022-03-31
+B|2022|Machinery system|9660000000|-193000000|2022-03-31
+B|2022|Environmental system|25816000000|184000000|2022-03-31
+B|2022|Real estate|2407000000|798000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|139000000|6000000|2022-03-31
-B|2023|Building equipment, Reportable segments [member]|155423000000|5497000000|2023-03-31
-B|2023|Machinery system , Reportable segments [member]|7658000000|-1055000000|2023-03-31
-B|2023|Environmental system, Reportable segments [member]|25176000000|805000000|2023-03-31
-B|2023|Real estate, Reportable segments [member]|2468000000|724000000|2023-03-31
+B|2023|Building equipment|155423000000|5497000000|2023-03-31
+B|2023|Machinery system|7658000000|-1055000000|2023-03-31
+B|2023|Environmental system|25176000000|805000000|2023-03-31
+B|2023|Real estate|2468000000|724000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|138000000|-11000000|2023-03-31
 B|2024|Building equipment|182356000000|11876000000|2024-03-31
 B|2024|Machinery system|10586000000|-946000000|2024-03-31

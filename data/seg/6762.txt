@@ -1,4 +1,4 @@
-#|6762|ＴＤＫ株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 6 FYs
+#|6762|ＴＤＫ株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 6 FYs
 B|2021|Passive Components|407126000000|40080000000|2021-03-31
 B|2021|Sensor Application Products|81345000000|-24915000000|2021-03-31
 B|2021|Magnetic Application Products|199253000000|-2266000000|2021-03-31

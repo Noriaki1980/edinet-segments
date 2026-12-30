@@ -1,16 +1,16 @@
-#|1771|日本乾溜工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
-B|2018|Construction business, Reportable segments[member]|10196593000|880511000|2018-09-30
-B|2018|Disaster prevention security, Reportable segments[member]|2028360000|179161000|2018-09-30
-B|2018|Chemical products, Reportable segments[member]|534933000|117845000|2018-09-30
-B|2019|Construction business, Reportable segments[member]|11085832000|1146281000|2019-09-30
-B|2019|Chemical products, Reportable segments[member]|531993000|90490000|2019-09-30
-B|2019|Disaster prevention security, Reportable segments[member]|2039171000|178799000|2019-09-30
-B|2020|Construction business, Reportable segments[member]|11805435000|1254692000|2020-09-30
-B|2020|Chemical products, Reportable segments[member]|414945000|36358000|2020-09-30
-B|2020|Disaster prevention security, Reportable segments[member]|2189403000|207397000|2020-09-30
-B|2021|Construction business, Reportable segments[member]|14585643000|1538838000|2021-09-30
-B|2021|Chemical products, Reportable segments[member]|492425000|98048000|2021-09-30
-B|2021|Disaster prevention security, Reportable segments[member]|2968583000|293512000|2021-09-30
+#|1771|日本乾溜工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Construction business|10196593000|880511000|2018-09-30
+B|2018|Disaster prevention security|2028360000|179161000|2018-09-30
+B|2018|Chemical products|534933000|117845000|2018-09-30
+B|2019|Construction business|11085832000|1146281000|2019-09-30
+B|2019|Chemical products|531993000|90490000|2019-09-30
+B|2019|Disaster prevention security|2039171000|178799000|2019-09-30
+B|2020|Construction business|11805435000|1254692000|2020-09-30
+B|2020|Chemical products|414945000|36358000|2020-09-30
+B|2020|Disaster prevention security|2189403000|207397000|2020-09-30
+B|2021|Construction business|14585643000|1538838000|2021-09-30
+B|2021|Chemical products|492425000|98048000|2021-09-30
+B|2021|Disaster prevention security|2968583000|293512000|2021-09-30
 B|2022|Construction business|14325043000|1367413000|2022-09-30
 B|2022|Disaster prevention security|2099460000|151383000|2022-09-30
 B|2022|Chemical products|414776000|14106000|2022-09-30
@@ -22,4 +22,4 @@ B|2024|Disaster prevention security|2307102000|170347000|2024-09-30
 B|2025|Construction business|14745476000|1203501000|2025-09-30
 B|2025|Disaster prevention security|2848958000|311140000|2025-09-30
 B|2026|Construction business|16556042000|1398049000|2026-09-30
-B|2026|Disaster prevention security, Reportable segments[member]|2860849000|226688000|2026-09-30
+B|2026|Disaster prevention security|2860849000|226688000|2026-09-30

@@ -1,15 +1,15 @@
 #|5008|東亜石油株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 7 FYs
-B|2016|Oil business, Reportable segments[member]|23026000000|2853000000|2016-12-31
-B|2016|Electricity business, Reportable segments[member]|7530000000|584000000|2016-12-31
-B|2017|Oil business, Reportable segments[member]|21905000000|2547000000|2017-12-31
-B|2017|Electricity business, Reportable segments[member]|8073000000|637000000|2017-12-31
-B|2018|Oil business, Reportable segments[member]|23186000000|2883000000|2018-12-31
-B|2018|Electricity business, Reportable segments[member]|7574000000|1268000000|2018-12-31
-B|2019|Oil business, Reportable segments[member]|23186000000|2883000000|2019-03-31
-B|2019|Electricity business, Reportable segments[member]|7574000000|1268000000|2019-03-31
-B|2020|Oil business, Reportable segments[member]|29368000000|-167000000|2020-03-31
-B|2020|Electricity business, Reportable segments[member]|5227000000|-215000000|2020-03-31
-B|2021|Oil business, Reportable segments[member]|22898000000|1522000000|2021-03-31
-B|2021|Electricity business, Reportable segments[member]|5607000000|1211000000|2021-03-31
-B|2022|Oil business, Reportable segments[member]|22373000000|1071000000|2022-03-31
-B|2022|Electricity business, Reportable segments[member]|4374000000|1858000000|2022-03-31
+B|2016|Oil business|23026000000|2853000000|2016-12-31
+B|2016|Electricity business|7530000000|584000000|2016-12-31
+B|2017|Oil business|21905000000|2547000000|2017-12-31
+B|2017|Electricity business|8073000000|637000000|2017-12-31
+B|2018|Oil business|23186000000|2883000000|2018-12-31
+B|2018|Electricity business|7574000000|1268000000|2018-12-31
+B|2019|Oil business|23186000000|2883000000|2019-03-31
+B|2019|Electricity business|7574000000|1268000000|2019-03-31
+B|2020|Oil business|29368000000|-167000000|2020-03-31
+B|2020|Electricity business|5227000000|-215000000|2020-03-31
+B|2021|Oil business|22898000000|1522000000|2021-03-31
+B|2021|Electricity business|5607000000|1211000000|2021-03-31
+B|2022|Oil business|22373000000|1071000000|2022-03-31
+B|2022|Electricity business|4374000000|1858000000|2022-03-31

@@ -1,4 +1,4 @@
-#|5216|株式会社倉元製作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 5 FYs
+#|5216|株式会社倉元製作所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 5 FYs
 B|2016|Glass substrate|2391021000|-501707000|2016-12-31
 B|2016|Industrial machine|203348000|4752000|2016-12-31
 B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|64716000|-121213000|2016-12-31

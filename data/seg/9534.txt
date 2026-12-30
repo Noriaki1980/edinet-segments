@@ -1,37 +1,37 @@
-#|9534|北海道瓦斯株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Gas, Reportable segments[member]|57358566000|3449446000|2018-03-31
-B|2018|Power, Reportable segments [member]|16858777000|750956000|2018-03-31
-B|2018|Other energy business, Reportable segments [member]|28479818000|972368000|2018-03-31
+#|9534|北海道瓦斯株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Gas|57358566000|3449446000|2018-03-31
+B|2018|Power|16858777000|750956000|2018-03-31
+B|2018|Other energy business|28479818000|972368000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|883718000|168649000|2018-03-31
-B|2019|Gas, Reportable segments[member]|65585256000|4383309000|2019-03-31
-B|2019|Power, Reportable segments [member]|24411617000|1303232000|2019-03-31
-B|2019|Other energy business, Reportable segments [member]|30020441000|969648000|2019-03-31
+B|2019|Gas|65585256000|4383309000|2019-03-31
+B|2019|Power|24411617000|1303232000|2019-03-31
+B|2019|Other energy business|30020441000|969648000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1157124000|198951000|2019-03-31
-B|2020|Gas, Reportable segments[member]|66021792000|3853577000|2020-03-31
-B|2020|Power, Reportable segments [member]|27659350000|1209829000|2020-03-31
-B|2020|Other energy business, Reportable segments [member]|31258656000|1697278000|2020-03-31
+B|2020|Gas|66021792000|3853577000|2020-03-31
+B|2020|Power|27659350000|1209829000|2020-03-31
+B|2020|Other energy business|31258656000|1697278000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1435678000|279144000|2020-03-31
-B|2021|Gas, Reportable segments[member]|59545106000|4303316000|2021-03-31
-B|2021|Power, Reportable segments [member]|26726765000|1404974000|2021-03-31
-B|2021|Other energy business, Reportable segments [member]|30211959000|1601289000|2021-03-31
+B|2021|Gas|59545106000|4303316000|2021-03-31
+B|2021|Power|26726765000|1404974000|2021-03-31
+B|2021|Other energy business|30211959000|1601289000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1678021000|205083000|2021-03-31
-B|2022|Gas, Reportable segments[member]|72734010000|7272888000|2022-03-31
-B|2022|Power, Reportable segments [member]|21997454000|962832000|2022-03-31
-B|2022|Other energy business, Reportable segments [member]|30571133000|1150835000|2022-03-31
+B|2022|Gas|72734010000|7272888000|2022-03-31
+B|2022|Power|21997454000|962832000|2022-03-31
+B|2022|Other energy business|30571133000|1150835000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1655377000|297963000|2022-03-31
-B|2023|Gas, Reportable segments[member]|109943000000|13498000000|2023-03-31
-B|2023|Power, Reportable segments [member]|28550000000|674000000|2023-03-31
-B|2023|Other energy business, Reportable segments [member]|34887000000|1312000000|2023-03-31
+B|2023|Gas|109943000000|13498000000|2023-03-31
+B|2023|Power|28550000000|674000000|2023-03-31
+B|2023|Other energy business|34887000000|1312000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1459000000|265000000|2023-03-31
 B|2024|Gas|104235000000|13557000000|2024-03-31
 B|2024|Power|30190000000|2911000000|2024-03-31
-B|2024|Other energy business, Reportable segments [member]|38095000000|1554000000|2024-03-31
+B|2024|Other energy business|38095000000|1554000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1364000000|246000000|2024-03-31
 B|2025|Gas|102465000000|12626000000|2025-03-31
 B|2025|Power|28914000000|3607000000|2025-03-31
-B|2025|Other energy business, Reportable segments [member]|37807000000|1063000000|2025-03-31
+B|2025|Other energy business|37807000000|1063000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1108000000|147000000|2025-03-31
-B|2026|Gas, Reportable segments[member]|105658000000|15129000000|2026-03-31
+B|2026|Gas|105658000000|15129000000|2026-03-31
 B|2026|Power|27530000000|2911000000|2026-03-31
 B|2026|Other energy business|39543000000|1398000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1787000000|464000000|2026-03-31

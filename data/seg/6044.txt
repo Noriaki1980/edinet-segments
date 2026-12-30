@@ -1,11 +1,11 @@
-#|6044|株式会社三機サービス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-05-31 · 5 FYs
+#|6044|株式会社三機サービス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 5 FYs
 B|2016|Air conditioning equipment maintenance business|2609120000|247369000|2016-05-31
 B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|561000|19000|2016-05-31
-B|2023|Mentenans, Reportable segment [member]|14389995000|619487000|2023-05-31
-B|2023|Servise, Reportable segment [member]|343533000|-44327000|2023-05-31
+B|2023|Mentenans|14389995000|619487000|2023-05-31
+B|2023|Servise|343533000|-44327000|2023-05-31
 B|2024|Maintenance services|17459021000|696853000|2024-05-31
 B|2024|Construction-related Products and Services|1971961000|39759000|2024-05-31
-B|2025|Mentenans, Reportable segment [member]|18573354000|909363000|2025-05-31
+B|2025|Mentenans|18573354000|909363000|2025-05-31
 B|2025|Construction-related Products and Services|2062718000|111371000|2025-05-31
 B|2026|Maintenance services|21670000000|1070004000|2026-05-31
 B|2026|Construction-related Products and Services|2583454000|103365000|2026-05-31

@@ -1,25 +1,25 @@
-#|6208|株式会社石川製作所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Paper converting machinery, Reportable segments [member]|3817041000|14018000|2018-03-31
-B|2018|Manufacture on assignment, Reportable segments [member]|2337958000|163638000|2018-03-31
-B|2018|Defense equipment, Reportable segments [member]|6596129000|500921000|2018-03-31
+#|6208|株式会社石川製作所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Paper converting machinery|3817041000|14018000|2018-03-31
+B|2018|Manufacture on assignment|2337958000|163638000|2018-03-31
+B|2018|Defense equipment|6596129000|500921000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1089387000|192558000|2018-03-31
-B|2019|Paper converting machinery, Reportable segments [member]|2078831000|71873000|2019-03-31
-B|2019|Defense equipment, Reportable segments [member]|7120859000|453992000|2019-03-31
+B|2019|Paper converting machinery|2078831000|71873000|2019-03-31
+B|2019|Defense equipment|7120859000|453992000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|836885000|140826000|2019-03-31
-B|2019|Manufacture on assignment, Reportable segments [member]|1719498000|97809000|2019-03-31
-B|2020|Paper converting machinery, Reportable segments [member]|1959783000|-156690000|2020-03-31
-B|2020|Defense equipment, Reportable segments [member]|8336345000|794998000|2020-03-31
+B|2019|Manufacture on assignment|1719498000|97809000|2019-03-31
+B|2020|Paper converting machinery|1959783000|-156690000|2020-03-31
+B|2020|Defense equipment|8336345000|794998000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|603698000|57458000|2020-03-31
-B|2020|Manufacture on assignment, Reportable segments [member]|1327852000|100058000|2020-03-31
-B|2021|Paper converting machinery, Reportable segments [member]|2632355000|24970000|2021-03-31
-B|2021|Defense equipment, Reportable segments [member]|7298448000|554085000|2021-03-31
+B|2020|Manufacture on assignment|1327852000|100058000|2020-03-31
+B|2021|Paper converting machinery|2632355000|24970000|2021-03-31
+B|2021|Defense equipment|7298448000|554085000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|581172000|73132000|2021-03-31
-B|2021|Manufacture on assignment, Reportable segments [member]|871391000|21510000|2021-03-31
+B|2021|Manufacture on assignment|871391000|21510000|2021-03-31
 B|2022|Paper converting machinery|1724723000|-170882000|2022-03-31
 B|2022|Defense equipment|8751403000|836301000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|416506000|28816000|2022-03-31
 B|2022|Manufacture on assignment|1187223000|46293000|2022-03-31
-B|2023|Paper converting machinery, Reportable segments [member]|2743073000|-139857000|2023-03-31
+B|2023|Paper converting machinery|2743073000|-139857000|2023-03-31
 B|2023|Defense equipment|7543567000|729500000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|467628000|63372000|2023-03-31
 B|2023|Manufacture on assignment|1838766000|104923000|2023-03-31
@@ -31,7 +31,7 @@ B|2025|Paper converting machinery|3021494000|-66725000|2025-03-31
 B|2025|Defense equipment|11093604000|1301502000|2025-03-31
 B|2025|Manufacture on assignment|1286218000|78825000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|802580000|169938000|2025-03-31
-B|2026|Paper converting machinery, Reportable segments [member]|2694754000|-23025000|2026-03-31
+B|2026|Paper converting machinery|2694754000|-23025000|2026-03-31
 B|2026|Defense equipment|14190684000|2100887000|2026-03-31
 B|2026|Manufacture on assignment|1112902000|79221000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|474840000|21835000|2026-03-31

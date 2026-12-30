@@ -1,54 +1,54 @@
-#|3513|イチカワ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Japan, Paper Making Tool Business, Reportable segments [member]|8761992000|1932586000|2018-03-31
-B|2018|North America, Paper Making Tool Business, Reportable segments [member]|1236331000|55530000|2018-03-31
-B|2018|Europe, Paper Making Tool Business, Reportable segments [member]|1449640000|61728000|2018-03-31
-B|2018|China, Paper Making Tool Business, Reportable segments [member]|450627000|48859000|2018-03-31
-B|2018|Industrial business, Reportable segments [member]|518683000|51891000|2018-03-31
-B|2019|Japan, Paper Making Tool Business, Reportable segments [member]|8457667000|1710615000|2019-03-31
-B|2019|North America, Paper Making Tool Business, Reportable segments [member]|1477317000|80134000|2019-03-31
-B|2019|Europe, Paper Making Tool Business, Reportable segments [member]|1397362000|26646000|2019-03-31
-B|2019|China, Paper Making Tool Business, Reportable segments [member]|419828000|43978000|2019-03-31
-B|2019|Thailand, Paper Making Tool Business, Reportable segment [member]|15895000|27671000|2019-03-31
-B|2019|Industrial business, Reportable segments [member]|589451000|63150000|2019-03-31
-B|2020|Japan, Paper Making Tool Business, Reportable segments [member]|8158019000|1802063000|2020-03-31
-B|2020|North America, Paper Making Tool Business, Reportable segments [member]|1208046000|43650000|2020-03-31
-B|2020|Europe, Paper Making Tool Business, Reportable segments [member]|1512585000|99434000|2020-03-31
-B|2020|China, Paper Making Tool Business, Reportable segments [member]|387120000|2286000|2020-03-31
-B|2020|Thailand, Paper Making Tool Business, Reportable segment [member]|191424000|9321000|2020-03-31
-B|2020|Industrial business, Reportable segments [member]|488482000|28911000|2020-03-31
-B|2021|Japan, Paper Making Tool Business, Reportable segments [member]|7615900000|1299628000|2021-03-31
-B|2021|North America, Paper Making Tool Business, Reportable segments [member]|1265260000|75601000|2021-03-31
-B|2021|Europe, Paper Making Tool Business, Reportable segments [member]|1684177000|126485000|2021-03-31
-B|2021|China, Paper Making Tool Business, Reportable segments [member]|350699000|43178000|2021-03-31
-B|2021|Thailand, Paper Making Tool Business, Reportable segment [member]|250685000|46415000|2021-03-31
-B|2021|Industrial business, Reportable segments [member]|432096000|39774000|2021-03-31
-B|2022|Japan, Paper Making Tool Business, Reportable segments [member]|7990377000|1817785000|2022-03-31
-B|2022|North America, Paper Making Tool Business, Reportable segments [member]|1394223000|46785000|2022-03-31
-B|2022|Europe, Paper Making Tool Business, Reportable segments [member]|1692236000|100489000|2022-03-31
-B|2022|China, Paper Making Tool Business, Reportable segments [member]|490134000|71895000|2022-03-31
-B|2022|Thailand, Paper Making Tool Business, Reportable segment [member]|273585000|44990000|2022-03-31
-B|2022|Industrial business, Reportable segments [member]|514610000|67041000|2022-03-31
+#|3513|イチカワ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan, Paper Making Tool Business|8761992000|1932586000|2018-03-31
+B|2018|North America, Paper Making Tool Business|1236331000|55530000|2018-03-31
+B|2018|Europe, Paper Making Tool Business|1449640000|61728000|2018-03-31
+B|2018|China, Paper Making Tool Business|450627000|48859000|2018-03-31
+B|2018|Industrial business|518683000|51891000|2018-03-31
+B|2019|Japan, Paper Making Tool Business|8457667000|1710615000|2019-03-31
+B|2019|North America, Paper Making Tool Business|1477317000|80134000|2019-03-31
+B|2019|Europe, Paper Making Tool Business|1397362000|26646000|2019-03-31
+B|2019|China, Paper Making Tool Business|419828000|43978000|2019-03-31
+B|2019|Thailand, Paper Making Tool Business|15895000|27671000|2019-03-31
+B|2019|Industrial business|589451000|63150000|2019-03-31
+B|2020|Japan, Paper Making Tool Business|8158019000|1802063000|2020-03-31
+B|2020|North America, Paper Making Tool Business|1208046000|43650000|2020-03-31
+B|2020|Europe, Paper Making Tool Business|1512585000|99434000|2020-03-31
+B|2020|China, Paper Making Tool Business|387120000|2286000|2020-03-31
+B|2020|Thailand, Paper Making Tool Business|191424000|9321000|2020-03-31
+B|2020|Industrial business|488482000|28911000|2020-03-31
+B|2021|Japan, Paper Making Tool Business|7615900000|1299628000|2021-03-31
+B|2021|North America, Paper Making Tool Business|1265260000|75601000|2021-03-31
+B|2021|Europe, Paper Making Tool Business|1684177000|126485000|2021-03-31
+B|2021|China, Paper Making Tool Business|350699000|43178000|2021-03-31
+B|2021|Thailand, Paper Making Tool Business|250685000|46415000|2021-03-31
+B|2021|Industrial business|432096000|39774000|2021-03-31
+B|2022|Japan, Paper Making Tool Business|7990377000|1817785000|2022-03-31
+B|2022|North America, Paper Making Tool Business|1394223000|46785000|2022-03-31
+B|2022|Europe, Paper Making Tool Business|1692236000|100489000|2022-03-31
+B|2022|China, Paper Making Tool Business|490134000|71895000|2022-03-31
+B|2022|Thailand, Paper Making Tool Business|273585000|44990000|2022-03-31
+B|2022|Industrial business|514610000|67041000|2022-03-31
 B|2023|Japan|8633000000|2041000000|2023-03-31
 B|2023|North America|1735000000|98000000|2023-03-31
 B|2023|Europe|1970000000|126000000|2023-03-31
 B|2023|China|143000000|38000000|2023-03-31
 B|2023|Thailand|313000000|59000000|2023-03-31
 B|2023|Industrial business|547000000|69000000|2023-03-31
-B|2024|Japan, Paper Making Tool Business, Reportable segments [member]|8493000000|2407000000|2024-03-31
-B|2024|North America, Paper Making Tool Business, Reportable segments [member]|1832000000|58000000|2024-03-31
-B|2024|Europe, Paper Making Tool Business, Reportable segments [member]|2217000000|126000000|2024-03-31
+B|2024|Japan, Paper Making Tool Business|8493000000|2407000000|2024-03-31
+B|2024|North America, Paper Making Tool Business|1832000000|58000000|2024-03-31
+B|2024|Europe, Paper Making Tool Business|2217000000|126000000|2024-03-31
 B|2024|China|247000000|63000000|2024-03-31
 B|2024|Thailand|301000000|14000000|2024-03-31
 B|2024|Industrial business|511000000|58000000|2024-03-31
 B|2025|Japan|8876000000|2723000000|2025-03-31
 B|2025|North America|1653000000|26000000|2025-03-31
-B|2025|Europe, Paper Making Tool Business, Reportable segments [member]|2288000000|138000000|2025-03-31
+B|2025|Europe, Paper Making Tool Business|2288000000|138000000|2025-03-31
 B|2025|China|348000000|69000000|2025-03-31
 B|2025|Thailand|335000000|20000000|2025-03-31
-B|2025|Industrial business, Reportable segments [member]|444000000|7000000|2025-03-31
+B|2025|Industrial business|444000000|7000000|2025-03-31
 B|2026|Japan|8361000000|2964000000|2026-03-31
 B|2026|North America|2072000000|83000000|2026-03-31
 B|2026|Europe|2799000000|180000000|2026-03-31
 B|2026|China|593000000|87000000|2026-03-31
-B|2026|Thailand, Paper Making Tool Business, Reportable segment [member]|484000000|19000000|2026-03-31
-B|2026|Industrial business, Reportable segments [member]|479000000|18000000|2026-03-31
+B|2026|Thailand, Paper Making Tool Business|484000000|19000000|2026-03-31
+B|2026|Industrial business|479000000|18000000|2026-03-31

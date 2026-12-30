@@ -1,12 +1,12 @@
-#|2185|株式会社シイエム・シイ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2021-09-30 · 6 FYs
-B|2016|Marketing, Reportable segments[member]|14720054000|1479590000|2016-09-30
-B|2016|System development, Reportable segments[member]|1779141000|70065000|2016-09-30
-B|2017|Marketing, Reportable segments[member]|14965116000|1466431000|2017-09-30
-B|2017|System development, Reportable segments[member]|1923938000|84671000|2017-09-30
-B|2018|Marketing, Reportable segments[member]|16124526000|1927236000|2018-09-30
-B|2018|System development, Reportable segments[member]|1989508000|114024000|2018-09-30
-B|2019|Marketing, Reportable segments[member]|16908600000|2038348000|2019-09-30
-B|2019|System development, Reportable segments[member]|2342612000|200439000|2019-09-30
+#|2185|株式会社シイエム・シイ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-09-30 · 6 FYs
+B|2016|Marketing|14720054000|1479590000|2016-09-30
+B|2016|System development|1779141000|70065000|2016-09-30
+B|2017|Marketing|14965116000|1466431000|2017-09-30
+B|2017|System development|1923938000|84671000|2017-09-30
+B|2018|Marketing|16124526000|1927236000|2018-09-30
+B|2018|System development|1989508000|114024000|2018-09-30
+B|2019|Marketing|16908600000|2038348000|2019-09-30
+B|2019|System development|2342612000|200439000|2019-09-30
 B|2020|Marketing|15180483000|1605599000|2020-09-30
 B|2020|System development|1890655000|194939000|2020-09-30
 B|2021|Marketing|15553877000|2047710000|2021-09-30

@@ -1,4 +1,4 @@
-#|3995|株式会社ＳＫＩＹＡＫＩ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2022-01-31 · 6 FYs
+#|3995|株式会社ＳＫＩＹＡＫＩ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-01-31 · 6 FYs
 B|2017|Platform|1709712000|139505000|2017-01-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12016000|990000|2017-01-31
 B|2018|Platform|2472047000|249137000|2018-01-31

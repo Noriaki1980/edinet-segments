@@ -1,10 +1,10 @@
-#|4734|株式会社ビーイング|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2020-03-31 · 4 FYs
-B|2017|Construction related, Reportable segments[member]|3473570000|179757000|2017-03-31
-B|2017|Facility related, Reportable segments[member]|1463290000|113928000|2017-03-31
-B|2018|Construction related, Reportable segments[member]|3735987000|297799000|2018-03-31
-B|2018|Facility related, Reportable segments[member]|1341597000|42502000|2018-03-31
-B|2019|Construction related, Reportable segments[member]|4346421000|515126000|2019-03-31
-B|2019|Facility related, Reportable segments[member]|1630470000|202199000|2019-03-31
-B|2020|Construction related, Reportable segments[member]|4472054000|346139000|2020-03-31
-B|2020|Facility related, Reportable segments[member]|1770391000|285145000|2020-03-31
-B|2020|Productivity improvement consulting, Reportable segment [member]|244620000|-91000|2020-03-31
+#|4734|株式会社ビーイング|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Construction related|3473570000|179757000|2017-03-31
+B|2017|Facility related|1463290000|113928000|2017-03-31
+B|2018|Construction related|3735987000|297799000|2018-03-31
+B|2018|Facility related|1341597000|42502000|2018-03-31
+B|2019|Construction related|4346421000|515126000|2019-03-31
+B|2019|Facility related|1630470000|202199000|2019-03-31
+B|2020|Construction related|4472054000|346139000|2020-03-31
+B|2020|Facility related|1770391000|285145000|2020-03-31
+B|2020|Productivity improvement consulting|244620000|-91000|2020-03-31

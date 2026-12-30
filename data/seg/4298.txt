@@ -1,23 +1,23 @@
-#|4298|株式会社プロトコーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-03-31 · 8 FYs
-B|2017|Automobile related information, Reportable segments[member]|51025558000|3939136000|2017-03-31
-B|2017|Lifestyle related information, Reportable segments[member]|4236350000|478664000|2017-03-31
-B|2017|Real estate, Reportable segments[member]|187384000|147238000|2017-03-31
+#|4298|株式会社プロトコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Automobile related information|51025558000|3939136000|2017-03-31
+B|2017|Lifestyle related information|4236350000|478664000|2017-03-31
+B|2017|Real estate|187384000|147238000|2017-03-31
 B|2017|Other|1268635000|-136016000|2017-03-31
-B|2018|Automobile related information, Reportable segments[member]|56100813000|4933621000|2018-03-31
-B|2018|Lifestyle related information, Reportable segments[member]|4370810000|370346000|2018-03-31
-B|2018|Real estate, Reportable segments[member]|213784000|170619000|2018-03-31
+B|2018|Automobile related information|56100813000|4933621000|2018-03-31
+B|2018|Lifestyle related information|4370810000|370346000|2018-03-31
+B|2018|Real estate|213784000|170619000|2018-03-31
 B|2018|Other|1426553000|-71717000|2018-03-31
-B|2019|Automobile related information, Reportable segments[member]|56167779000|5758636000|2019-03-31
-B|2019|Lifestyle related information, Reportable segments[member]|4335018000|249542000|2019-03-31
-B|2019|Real estate, Reportable segments[member]|195339000|193304000|2019-03-31
+B|2019|Automobile related information|56167779000|5758636000|2019-03-31
+B|2019|Lifestyle related information|4335018000|249542000|2019-03-31
+B|2019|Real estate|195339000|193304000|2019-03-31
 B|2019|Other|1553030000|57219000|2019-03-31
-B|2020|Automobile related information, Reportable segments[member]|52870000000|6582000000|2020-03-31
-B|2020|Lifestyle related information, Reportable segments[member]|4168000000|169000000|2020-03-31
-B|2020|Real estate, Reportable segments[member]|160000000|135000000|2020-03-31
+B|2020|Automobile related information|52870000000|6582000000|2020-03-31
+B|2020|Lifestyle related information|4168000000|169000000|2020-03-31
+B|2020|Real estate|160000000|135000000|2020-03-31
 B|2020|Other|1928000000|58000000|2020-03-31
-B|2021|Automobile related information, Reportable segments[member]|53679000000|7036000000|2021-03-31
-B|2021|Lifestyle related information, Reportable segments[member]|3914000000|273000000|2021-03-31
-B|2021|Real estate, Reportable segments[member]|157000000|140000000|2021-03-31
+B|2021|Automobile related information|53679000000|7036000000|2021-03-31
+B|2021|Lifestyle related information|3914000000|273000000|2021-03-31
+B|2021|Real estate|157000000|140000000|2021-03-31
 B|2021|Other|2345000000|130000000|2021-03-31
 B|2022|Automobile related information|53159000000|7903000000|2022-03-31
 B|2022|Lifestyle related information|856000000|60000000|2022-03-31

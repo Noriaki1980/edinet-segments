@@ -1,4 +1,4 @@
-#|9059|カンダホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|9059|カンダホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Trucking business|31019149000|1970595000|2018-03-31
 B|2018|International logistics business|8900187000|231260000|2018-03-31
 B|2018|Real-estate leasing business|868625000|449178000|2018-03-31

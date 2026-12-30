@@ -1,18 +1,18 @@
-#|3059|ヒラキ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Catalog and internet sales, Reportable segments[member]|9357573000|1238370000|2018-03-31
-B|2018|Discount, Reportable segments[member]|7871443000|128771000|2018-03-31
-B|2018|Wholesale, Reportable segments[member]|559036000|58943000|2018-03-31
-B|2019|Catalog and internet sales, Reportable segments[member]|8786659000|1055931000|2019-03-31
-B|2019|Discount, Reportable segments[member]|7628893000|78227000|2019-03-31
-B|2019|Wholesale, Reportable segments[member]|444052000|44903000|2019-03-31
-B|2020|Catalog and internet sales, Reportable segments[member]|8286336000|728139000|2020-03-31
-B|2020|Store sales, Reportable segment [member]|7314308000|61549000|2020-03-31
-B|2020|Wholesale, Reportable segments[member]|331518000|6252000|2020-03-31
-B|2021|Catalog and internet sales, Reportable segments[member]|8813088000|1149486000|2021-03-31
-B|2021|Store sales, Reportable segment [member]|6872280000|124018000|2021-03-31
-B|2021|Wholesale, Reportable segments[member]|277243000|-1293000|2021-03-31
+#|3059|ヒラキ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Catalog and internet sales|9357573000|1238370000|2018-03-31
+B|2018|Discount|7871443000|128771000|2018-03-31
+B|2018|Wholesale|559036000|58943000|2018-03-31
+B|2019|Catalog and internet sales|8786659000|1055931000|2019-03-31
+B|2019|Discount|7628893000|78227000|2019-03-31
+B|2019|Wholesale|444052000|44903000|2019-03-31
+B|2020|Catalog and internet sales|8286336000|728139000|2020-03-31
+B|2020|Store sales|7314308000|61549000|2020-03-31
+B|2020|Wholesale|331518000|6252000|2020-03-31
+B|2021|Catalog and internet sales|8813088000|1149486000|2021-03-31
+B|2021|Store sales|6872280000|124018000|2021-03-31
+B|2021|Wholesale|277243000|-1293000|2021-03-31
 B|2022|Catalog and internet sales|8724471000|1080469000|2022-03-31
-B|2022|Store sales, Reportable segment [member]|6213386000|-25046000|2022-03-31
+B|2022|Store sales|6213386000|-25046000|2022-03-31
 B|2022|Wholesale|261459000|-7549000|2022-03-31
 B|2023|Catalog and internet sales|7834997000|532318000|2023-03-31
 B|2023|Store sales|6185476000|10101000|2023-03-31
@@ -21,8 +21,8 @@ B|2024|Catalog and internet sales|6684923000|288312000|2024-03-31
 B|2024|Store sales|6417919000|58032000|2024-03-31
 B|2024|Wholesale|210998000|-10061000|2024-03-31
 B|2025|Catalog and internet sales|6138584000|203678000|2025-03-31
-B|2025|Store sales, Reportable segment [member]|6630500000|176826000|2025-03-31
+B|2025|Store sales|6630500000|176826000|2025-03-31
 B|2025|Wholesale|190989000|6127000|2025-03-31
-B|2026|Catalog and internet sales, Reportable segments[member]|5219644000|-31289000|2026-03-31
+B|2026|Catalog and internet sales|5219644000|-31289000|2026-03-31
 B|2026|Store sales|6535133000|134305000|2026-03-31
-B|2026|Wholesale, Reportable segments[member]|141085000|-3318000|2026-03-31
+B|2026|Wholesale|141085000|-3318000|2026-03-31

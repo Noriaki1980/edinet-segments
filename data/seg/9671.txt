@@ -1,9 +1,9 @@
 #|9671|株式会社よみうりランド|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
-B|2017|Real estate, Reportable segments[member]|1391637000|927186000|2017-03-31
-B|2017|Support service, Reportable segments[member]|632431000|303992000|2017-03-31
-B|2018|Real estate, Reportable segments[member]|1301542000|823034000|2018-03-31
-B|2018|Support service, Reportable segments[member]|720033000|226319000|2018-03-31
-B|2019|Real estate, Reportable segments[member]|1178399000|749972000|2019-03-31
-B|2019|Support service, Reportable segments[member]|610875000|233869000|2019-03-31
-B|2020|Real estate, Reportable segments[member]|1177000000|795879000|2020-03-31
-B|2020|Support service, Reportable segments[member]|497718000|274029000|2020-03-31
+B|2017|Real estate|1391637000|927186000|2017-03-31
+B|2017|Support service|632431000|303992000|2017-03-31
+B|2018|Real estate|1301542000|823034000|2018-03-31
+B|2018|Support service|720033000|226319000|2018-03-31
+B|2019|Real estate|1178399000|749972000|2019-03-31
+B|2019|Support service|610875000|233869000|2019-03-31
+B|2020|Real estate|1177000000|795879000|2020-03-31
+B|2020|Support service|497718000|274029000|2020-03-31

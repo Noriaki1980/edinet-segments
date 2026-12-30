@@ -1,43 +1,43 @@
-#|7986|日本アイ・エス・ケイ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Steel products related business, Reportable segments [member]|1522101000|210097000|2017-12-31
-B|2017|Dental related business, Reportable segments [member]|1441080000|92905000|2017-12-31
-B|2017|Book room and locker related business, Reportable segments [member]|1745682000|169595000|2017-12-31
-B|2017|OA floor related business, Reportable segments [member]|119289000|11314000|2017-12-31
-B|2017|Real estate leasing related business, Reportable segments [member]|216360000|168479000|2017-12-31
+#|7986|日本アイ・エス・ケイ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Steel products related business|1522101000|210097000|2017-12-31
+B|2017|Dental related business|1441080000|92905000|2017-12-31
+B|2017|Book room and locker related business|1745682000|169595000|2017-12-31
+B|2017|OA floor related business|119289000|11314000|2017-12-31
+B|2017|Real estate leasing related business|216360000|168479000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|83356000|17498000|2017-12-31
-B|2018|Steel products related business, Reportable segments [member]|1475312000|169877000|2018-12-31
-B|2018|Dental related business, Reportable segments [member]|1530780000|86563000|2018-12-31
-B|2018|Book room and locker related business, Reportable segments [member]|1834909000|67490000|2018-12-31
-B|2018|OA floor related business, Reportable segments [member]|126369000|5160000|2018-12-31
-B|2018|Real estate leasing related business, Reportable segments [member]|216360000|174401000|2018-12-31
+B|2018|Steel products related business|1475312000|169877000|2018-12-31
+B|2018|Dental related business|1530780000|86563000|2018-12-31
+B|2018|Book room and locker related business|1834909000|67490000|2018-12-31
+B|2018|OA floor related business|126369000|5160000|2018-12-31
+B|2018|Real estate leasing related business|216360000|174401000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|81708000|15607000|2018-12-31
-B|2019|Steel products related business, Reportable segments [member]|1379796000|157212000|2019-12-31
-B|2019|Dental related business, Reportable segments [member]|1685481000|136875000|2019-12-31
-B|2019|Book room and locker related business, Reportable segments [member]|1994805000|223937000|2019-12-31
-B|2019|OA floor related business, Reportable segments [member]|90516000|11847000|2019-12-31
-B|2019|Real estate leasing related business, Reportable segments [member]|216360000|174714000|2019-12-31
+B|2019|Steel products related business|1379796000|157212000|2019-12-31
+B|2019|Dental related business|1685481000|136875000|2019-12-31
+B|2019|Book room and locker related business|1994805000|223937000|2019-12-31
+B|2019|OA floor related business|90516000|11847000|2019-12-31
+B|2019|Real estate leasing related business|216360000|174714000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|102760000|23691000|2019-12-31
-B|2020|Steel products related business, Reportable segments [member]|1398059000|200710000|2020-12-31
-B|2020|Dental related business, Reportable segments [member]|1549964000|108723000|2020-12-31
-B|2020|Book room and locker related business, Reportable segments [member]|1701906000|146462000|2020-12-31
-B|2020|OA floor related business, Reportable segments [member]|47149000|8015000|2020-12-31
-B|2020|Real estate leasing related business, Reportable segments [member]|218074000|179149000|2020-12-31
+B|2020|Steel products related business|1398059000|200710000|2020-12-31
+B|2020|Dental related business|1549964000|108723000|2020-12-31
+B|2020|Book room and locker related business|1701906000|146462000|2020-12-31
+B|2020|OA floor related business|47149000|8015000|2020-12-31
+B|2020|Real estate leasing related business|218074000|179149000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|85807000|20686000|2020-12-31
-B|2021|Steel products related business, Reportable segments [member]|1467700000|260504000|2021-12-31
-B|2021|Dental related business, Reportable segments [member]|1927926000|237561000|2021-12-31
-B|2021|Book room and locker related business, Reportable segments [member]|1843687000|178766000|2021-12-31
-B|2021|Real estate leasing related business, Reportable segments [member]|143590000|107630000|2021-12-31
+B|2021|Steel products related business|1467700000|260504000|2021-12-31
+B|2021|Dental related business|1927926000|237561000|2021-12-31
+B|2021|Book room and locker related business|1843687000|178766000|2021-12-31
+B|2021|Real estate leasing related business|143590000|107630000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|133030000|50703000|2021-12-31
-B|2022|Steel products related business, Reportable segments [member]|1508313000|196084000|2022-12-31
-B|2022|Dental related business, Reportable segments [member]|1712301000|126079000|2022-12-31
-B|2022|Book room and locker related business, Reportable segments [member]|1790793000|-9104000|2022-12-31
+B|2022|Steel products related business|1508313000|196084000|2022-12-31
+B|2022|Dental related business|1712301000|126079000|2022-12-31
+B|2022|Book room and locker related business|1790793000|-9104000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|100802000|26972000|2022-12-31
-B|2022|Real estate leasing related business, Reportable segments [member]|134590000|100617000|2022-12-31
-B|2023|Steel products related business, Reportable segments [member]|1538990000|245934000|2023-12-31
-B|2023|Dental related business, Reportable segments [member]|2057566000|307244000|2023-12-31
-B|2023|Book room and locker related business, Reportable segments [member]|1820490000|77625000|2023-12-31
+B|2022|Real estate leasing related business|134590000|100617000|2022-12-31
+B|2023|Steel products related business|1538990000|245934000|2023-12-31
+B|2023|Dental related business|2057566000|307244000|2023-12-31
+B|2023|Book room and locker related business|1820490000|77625000|2023-12-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|108206000|24030000|2023-12-31
-B|2023|Real estate leasing related business, Reportable segments [member]|156734000|133734000|2023-12-31
+B|2023|Real estate leasing related business|156734000|133734000|2023-12-31
 B|2024|Steel products related business|1616656000|277183000|2024-12-31
 B|2024|Dental related business|1989987000|254952000|2024-12-31
 B|2024|Book room and locker related business|2015861000|170859000|2024-12-31

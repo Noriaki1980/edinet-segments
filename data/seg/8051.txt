@@ -1,4 +1,4 @@
-#|8051|株式会社山善|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8051|株式会社山善|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Production equipments-related business|348810000000|13010000000|2018-03-31
 B|2018|Housing equipment and materials|58415000000|1422000000|2018-03-31
 B|2018|Home products|82156000000|2677000000|2018-03-31

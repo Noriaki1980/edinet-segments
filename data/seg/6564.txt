@@ -1,4 +1,4 @@
-#|6564|株式会社ミダックホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6564|株式会社ミダックホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Wast disposal|3383580000|1109463000|2018-03-31
 B|2018|Waste collection and transportation|692355000|125931000|2018-03-31
 B|2018|Wast brokerage and management|168199000|98108000|2018-03-31

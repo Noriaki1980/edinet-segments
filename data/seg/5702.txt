@@ -1,15 +1,15 @@
-#|5702|株式会社大紀アルミニウム工業所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Secondary aluminum alloys, Reportable segments[member]|182690000000|6825000000|2018-03-31
+#|5702|株式会社大紀アルミニウム工業所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Secondary aluminum alloys|182690000000|6825000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2896000000|53000000|2018-03-31
-B|2019|Secondary aluminum alloys, Reportable segments[member]|192773000000|7863000000|2019-03-31
+B|2019|Secondary aluminum alloys|192773000000|7863000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3975000000|266000000|2019-03-31
-B|2020|Secondary aluminum alloys, Reportable segments[member]|154877000000|7370000000|2020-03-31
+B|2020|Secondary aluminum alloys|154877000000|7370000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4201000000|368000000|2020-03-31
-B|2021|Secondary aluminum alloys, Reportable segments[member]|135096000000|8891000000|2021-03-31
+B|2021|Secondary aluminum alloys|135096000000|8891000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4098000000|365000000|2021-03-31
-B|2022|Secondary aluminum alloys, Reportable segments[member]|231236000000|19608000000|2022-03-31
+B|2022|Secondary aluminum alloys|231236000000|19608000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4819000000|772000000|2022-03-31
-B|2023|Secondary aluminum alloys, Reportable segments[member]|267967000000|13192000000|2023-03-31
+B|2023|Secondary aluminum alloys|267967000000|13192000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5066000000|535000000|2023-03-31
 B|2024|Secondary aluminum alloys|258211000000|4398000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4460000000|202000000|2024-03-31

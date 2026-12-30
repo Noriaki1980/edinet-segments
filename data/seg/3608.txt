@@ -1,12 +1,12 @@
-#|3608|株式会社ＴＳＩホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
-B|2020|Apparel related business, Reportable segments[member]|164755000000|-97000000|2020-02-28
-B|2020|Other business, Reportable segments[member]|5214000000|31000000|2020-02-28
+#|3608|株式会社ＴＳＩホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Apparel related business|164755000000|-97000000|2020-02-28
+B|2020|Other business|5214000000|31000000|2020-02-28
 B|2020|Adjustments|97000000|136000000|2020-02-28
-B|2020|Apparel related business, Reportable segments[member]|164755000000|-97000000|2020-02-29
-B|2020|Other business, Reportable segments[member]|5214000000|31000000|2020-02-29
+B|2020|Apparel related business|164755000000|-97000000|2020-02-29
+B|2020|Other business|5214000000|31000000|2020-02-29
 B|2020|Adjustments|97000000|136000000|2020-02-29
-B|2021|Apparel related business, Reportable segments[member]|129862000000|-11800000000|2021-02-28
-B|2021|Other business, Reportable segments[member]|4138000000|-192000000|2021-02-28
+B|2021|Apparel related business|129862000000|-11800000000|2021-02-28
+B|2021|Other business|4138000000|-192000000|2021-02-28
 B|2021|Adjustments|77000000|150000000|2021-02-28
 B|2022|Apparel related business|135702000000|4627000000|2022-02-28
 B|2022|Other business|4590000000|46000000|2022-02-28

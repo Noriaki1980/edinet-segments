@@ -1,27 +1,27 @@
-#|7808|株式会社シー・エス・ランバー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-05-31 · 9 FYs
-B|2018|Precut, Reportable segment [member]|11154451000|238617000|2018-11-30
-B|2018|Construction contracting, Reportable segment [member]|3054039000|58933000|2018-11-30
-B|2018|Real estate lease, Reportable segment [member]|355052000|247469000|2018-11-30
+#|7808|株式会社シー・エス・ランバー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Precut|11154451000|238617000|2018-11-30
+B|2018|Construction contracting|3054039000|58933000|2018-11-30
+B|2018|Real estate lease|355052000|247469000|2018-11-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|485698000|24110000|2018-11-30
-B|2019|Precut, Reportable segment [member]|5569216000|205693000|2019-05-31
-B|2019|Real estate lease, Reportable segment [member]|166983000|104595000|2019-05-31
-B|2019|Construction contracting, Reportable segment [member]|1690535000|21618000|2019-05-31
+B|2019|Precut|5569216000|205693000|2019-05-31
+B|2019|Real estate lease|166983000|104595000|2019-05-31
+B|2019|Construction contracting|1690535000|21618000|2019-05-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|377231000|33980000|2019-05-31
-B|2020|Precut, Reportable segment [member]|11415358000|581332000|2020-05-31
-B|2020|Construction contracting, Reportable segment [member]|3401415000|48105000|2020-05-31
-B|2020|Real estate lease, Reportable segment [member]|535047000|369736000|2020-05-31
+B|2020|Precut|11415358000|581332000|2020-05-31
+B|2020|Construction contracting|3401415000|48105000|2020-05-31
+B|2020|Real estate lease|535047000|369736000|2020-05-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|213633000|6350000|2020-05-31
-B|2021|Precut, Reportable segment [member]|11757737000|798739000|2021-05-31
-B|2021|Construction contracting, Reportable segment [member]|3505663000|85543000|2021-05-31
-B|2021|Real estate lease, Reportable segment [member]|624975000|459037000|2021-05-31
+B|2021|Precut|11757737000|798739000|2021-05-31
+B|2021|Construction contracting|3505663000|85543000|2021-05-31
+B|2021|Real estate lease|624975000|459037000|2021-05-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|381323000|12515000|2021-05-31
-B|2022|Precut, Reportable segment [member]|20228114000|3349130000|2022-05-31
-B|2022|Real estate lease, Reportable segment [member]|718348000|556219000|2022-05-31
-B|2022|Construction contracting, Reportable segment [member]|3699286000|97704000|2022-05-31
+B|2022|Precut|20228114000|3349130000|2022-05-31
+B|2022|Real estate lease|718348000|556219000|2022-05-31
+B|2022|Construction contracting|3699286000|97704000|2022-05-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|480475000|13196000|2022-05-31
 B|2023|Precut|19506560000|2477176000|2023-05-31
 B|2023|Construction contracting|3522634000|102742000|2023-05-31
-B|2023|Real estate lease, Reportable segment [member]|767279000|490325000|2023-05-31
+B|2023|Real estate lease|767279000|490325000|2023-05-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|750677000|123923000|2023-05-31
 B|2024|Precut|15340847000|1284879000|2024-05-31
 B|2024|Real estate lease|915925000|479380000|2024-05-31
@@ -31,7 +31,7 @@ B|2025|Precut|14056982000|745753000|2025-05-31
 B|2025|Real estate lease|1122506000|579215000|2025-05-31
 B|2025|Construction contracting|5137136000|369249000|2025-05-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|356479000|-1739000|2025-05-31
-B|2026|Precut, Reportable segment [member]|13242906000|55681000|2026-05-31
+B|2026|Precut|13242906000|55681000|2026-05-31
 B|2026|Real estate lease|1343086000|675623000|2026-05-31
 B|2026|Construction contracting|5588842000|336694000|2026-05-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|207092000|6793000|2026-05-31

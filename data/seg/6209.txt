@@ -1,4 +1,4 @@
-#|6209|リケンＮＰＲ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 3 FYs
+#|6209|リケンＮＰＲ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 3 FYs
 B|2024|AutomobileIndustrialMachineryPartsBusiness|108048000000|6507000000|2024-03-31
 B|2024|PipingProductsProductsForConstructionBusiness|17443000000|558000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13093000000|1208000000|2024-03-31

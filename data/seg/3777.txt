@@ -1,4 +1,4 @@
-#|3777|株式会社環境フレンドリーホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+#|3777|株式会社環境フレンドリーホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
 B|2017|IT-related business|80693000|14729000|2017-12-31
 B|2017|Environment business|75758000|-2911000|2017-12-31
 B|2017|Renewable energy business|1141134000|221348000|2017-12-31

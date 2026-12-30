@@ -1,12 +1,12 @@
-#|2156|セーラー広告株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Advertising business, Reportable segments[member]|8792976000|80138000|2018-03-31
-B|2018|Health care, Reportable segments[member]|24613000|-1266000|2018-03-31
-B|2019|Advertising business, Reportable segments[member]|8761731000|145236000|2019-03-31
-B|2019|Health care, Reportable segments[member]|30174000|2747000|2019-03-31
-B|2020|Advertising business, Reportable segments[member]|8186668000|70762000|2020-03-31
-B|2020|Health care, Reportable segments[member]|31036000|1918000|2020-03-31
-B|2021|Advertising business, Reportable segments[member]|6241287000|-136076000|2021-03-31
-B|2021|Health care, Reportable segments[member]|30544000|1699000|2021-03-31
+#|2156|セーラー広告株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Advertising business|8792976000|80138000|2018-03-31
+B|2018|Health care|24613000|-1266000|2018-03-31
+B|2019|Advertising business|8761731000|145236000|2019-03-31
+B|2019|Health care|30174000|2747000|2019-03-31
+B|2020|Advertising business|8186668000|70762000|2020-03-31
+B|2020|Health care|31036000|1918000|2020-03-31
+B|2021|Advertising business|6241287000|-136076000|2021-03-31
+B|2021|Health care|30544000|1699000|2021-03-31
 B|2022|Advertising business|1909506000|58409000|2022-03-31
 B|2022|Health care|29287000|-656000|2022-03-31
 B|2023|Advertising business|2075713000|165857000|2023-03-31

@@ -1,27 +1,27 @@
-#|9265|ヤマシタヘルスケアホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-05-31 · 9 FYs
-B|2018|Medical equipment sales, Reportable segments [member]|58223220000|956335000|2018-05-31
-B|2018|Medical equipment manufacturing and sales, Reportable segment [member]|394983000|85985000|2018-05-31
-B|2018|Medical mall, Reportable segments [member]|74584000|10976000|2018-05-31
-B|2019|Medical equipment sales, Reportable segments [member]|61085318000|1069563000|2019-05-31
-B|2019|Medical equipment manufacturing and sales, Reportable segment [member]|374172000|73739000|2019-05-31
-B|2019|Medical mall, Reportable segments [member]|73764000|8564000|2019-05-31
-B|2020|Medical equipment sales, Reportable segments [member]|64261310000|1243249000|2020-05-31
-B|2020|Medical equipment manufacturing and sales, Reportable segment [member]|325769000|57902000|2020-05-31
-B|2020|Medical mall, Reportable segments [member]|71429000|6047000|2020-05-31
-B|2021|Medical equipment sales, Reportable segments [member]|69704584000|1749061000|2021-05-31
-B|2021|Medical equipment manufacturing and sales, Reportable segment [member]|359364000|72098000|2021-05-31
-B|2021|Medical mall, Reportable segments [member]|67129000|1255000|2021-05-31
+#|9265|ヤマシタヘルスケアホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Medical equipment sales|58223220000|956335000|2018-05-31
+B|2018|Medical equipment manufacturing and sales|394983000|85985000|2018-05-31
+B|2018|Medical mall|74584000|10976000|2018-05-31
+B|2019|Medical equipment sales|61085318000|1069563000|2019-05-31
+B|2019|Medical equipment manufacturing and sales|374172000|73739000|2019-05-31
+B|2019|Medical mall|73764000|8564000|2019-05-31
+B|2020|Medical equipment sales|64261310000|1243249000|2020-05-31
+B|2020|Medical equipment manufacturing and sales|325769000|57902000|2020-05-31
+B|2020|Medical mall|71429000|6047000|2020-05-31
+B|2021|Medical equipment sales|69704584000|1749061000|2021-05-31
+B|2021|Medical equipment manufacturing and sales|359364000|72098000|2021-05-31
+B|2021|Medical mall|67129000|1255000|2021-05-31
 B|2022|Medical equipment sales|54789709000|1974679000|2022-05-31
 B|2022|Medical equipment manufacturing and sales|287484000|20055000|2022-05-31
 B|2022|Medical mall|68636000|-46887000|2022-05-31
 B|2023|Medical equipment sales|57840000000|2148000000|2023-05-31
 B|2023|Medical equipment manufacturing and sales|286000000|12000000|2023-05-31
 B|2023|Medical mall|69000000|0|2023-05-31
-B|2024|Medical equipment sales, Reportable segments [member]|61219000000|2171000000|2024-05-31
+B|2024|Medical equipment sales|61219000000|2171000000|2024-05-31
 B|2024|Medical equipment manufacturing and sales|267000000|-1000000|2024-05-31
 B|2024|Medical mall|68000000|0|2024-05-31
 B|2025|Medical equipment sales|64194000000|2198000000|2025-05-31
-B|2025|Medical equipment manufacturing and sales, Reportable segment [member]|219000000|-220000000|2025-05-31
+B|2025|Medical equipment manufacturing and sales|219000000|-220000000|2025-05-31
 B|2025|Medical mall|72000000|5000000|2025-05-31
 B|2026|Medical equipment sales|63868000000|2132000000|2026-05-31
 B|2026|Medical equipment manufacturing and sales|207000000|-185000000|2026-05-31

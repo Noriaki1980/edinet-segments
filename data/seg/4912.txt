@@ -1,21 +1,21 @@
-#|4912|ライオン株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Consumer products business, Reportable segments [member]|264816000000|18934000000|2017-12-31
-B|2017|Industrial products business, Reportable segments[member]|33322000000|2316000000|2017-12-31
-B|2017|Overseas business, Reportable segments[member]|108248000000|4413000000|2017-12-31
+#|4912|ライオン株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Consumer products business|264816000000|18934000000|2017-12-31
+B|2017|Industrial products business|33322000000|2316000000|2017-12-31
+B|2017|Overseas business|108248000000|4413000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4096000000|1336000000|2017-12-31
-B|2018|General-use consumable products business, Reportable segment [member]|215392000000|17834000000|2018-12-31
-B|2018|Industrial products business, Reportable segment [member]|34050000000|2357000000|2018-12-31
-B|2018|Overseas business, Reportable segment [member]|94763000000|6875000000|2018-12-31
+B|2018|General-use consumable products business|215392000000|17834000000|2018-12-31
+B|2018|Industrial products business|34050000000|2357000000|2018-12-31
+B|2018|Overseas business|94763000000|6875000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5276000000|1717000000|2018-12-31
 B|2018|Adjustments|-79000000|-409000000|2018-12-31
-B|2019|General-use consumable products business, Reportable segment [member]|219380000000|19634000000|2019-12-31
-B|2019|Industrial products business, Reportable segment [member]|32954000000|1755000000|2019-12-31
-B|2019|Overseas business, Reportable segment [member]|91741000000|7552000000|2019-12-31
+B|2019|General-use consumable products business|219380000000|19634000000|2019-12-31
+B|2019|Industrial products business|32954000000|1755000000|2019-12-31
+B|2019|Overseas business|91741000000|7552000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3427000000|1521000000|2019-12-31
 B|2019|Adjustments|16000000|-416000000|2019-12-31
-B|2020|General-use consumable products business, Reportable segment [member]|229746000000|24647000000|2020-12-31
-B|2020|Industrial products business, Reportable segment [member]|31563000000|2171000000|2020-12-31
-B|2020|Overseas business, Reportable segment [member]|91210000000|7144000000|2020-12-31
+B|2020|General-use consumable products business|229746000000|24647000000|2020-12-31
+B|2020|Industrial products business|31563000000|2171000000|2020-12-31
+B|2020|Overseas business|91210000000|7144000000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2827000000|2315000000|2020-12-31
 B|2020|Adjustments|3000000|-340000000|2020-12-31
 B|2021|General-use consumable products business|229595000000|19039000000|2021-12-31
@@ -28,7 +28,7 @@ B|2022|Industrial products business|37849000000|3132000000|2022-12-31
 B|2022|Overseas business|118042000000|5116000000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3475000000|1202000000|2022-12-31
 B|2022|Adjustments|-18000000|2654000000|2022-12-31
-B|2023|General-use consumable products business, Reportable segment [member]|228679000000|4799000000|2023-12-31
+B|2023|General-use consumable products business|228679000000|4799000000|2023-12-31
 B|2023|Industrial products business|38349000000|3013000000|2023-12-31
 B|2023|Overseas business|134118000000|8587000000|2023-12-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1619000000|1375000000|2023-12-31

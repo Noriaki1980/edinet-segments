@@ -1,12 +1,12 @@
-#|8908|株式会社毎日コムネット|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-05-31 · 9 FYs
-B|2018|Real estate solution, Reportable segments[member]|12359060000|2021618000|2018-05-31
-B|2018|School life solution, Reportable segments[member]|4446254000|508729000|2018-05-31
-B|2019|Real estate solution, Reportable segments[member]|12843003000|2256149000|2019-05-31
-B|2019|School life solution, Reportable segments[member]|4568640000|557708000|2019-05-31
-B|2020|Real estate solution, Reportable segments[member]|13822098000|2548690000|2020-05-31
-B|2020|School life solution, Reportable segments[member]|4143966000|517519000|2020-05-31
-B|2021|Real estate solution, Reportable segments[member]|14598149000|2393627000|2021-05-31
-B|2021|School life solution, Reportable segments[member]|2414038000|-100071000|2021-05-31
+#|8908|株式会社毎日コムネット|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Real estate solution|12359060000|2021618000|2018-05-31
+B|2018|School life solution|4446254000|508729000|2018-05-31
+B|2019|Real estate solution|12843003000|2256149000|2019-05-31
+B|2019|School life solution|4568640000|557708000|2019-05-31
+B|2020|Real estate solution|13822098000|2548690000|2020-05-31
+B|2020|School life solution|4143966000|517519000|2020-05-31
+B|2021|Real estate solution|14598149000|2393627000|2021-05-31
+B|2021|School life solution|2414038000|-100071000|2021-05-31
 B|2022|Real estate solution|16389642000|2574355000|2022-05-31
 B|2022|School life solution|2501594000|37842000|2022-05-31
 B|2023|Real estate solution|17742718000|2699917000|2023-05-31

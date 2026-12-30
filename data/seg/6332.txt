@@ -1,24 +1,24 @@
-#|6332|月島ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Water environmental business, Reportable segments [member]|46146000000|2873000000|2018-03-31
-B|2018|Industrial business, Reportable segments [member]|38872000000|1487000000|2018-03-31
+#|6332|月島ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Water environmental business|46146000000|2873000000|2018-03-31
+B|2018|Industrial business|38872000000|1487000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|76000000|69000000|2018-03-31
-B|2019|Water environmental business, Reportable segments [member]|54322000000|3734000000|2019-03-31
-B|2019|Industrial business, Reportable segments [member]|43369000000|3996000000|2019-03-31
+B|2019|Water environmental business|54322000000|3734000000|2019-03-31
+B|2019|Industrial business|43369000000|3996000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|76000000|66000000|2019-03-31
-B|2020|Water environmental business, Reportable segments [member]|52227000000|4239000000|2020-03-31
-B|2020|Industrial business, Reportable segments [member]|48029000000|3760000000|2020-03-31
+B|2020|Water environmental business|52227000000|4239000000|2020-03-31
+B|2020|Industrial business|48029000000|3760000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|76000000|52000000|2020-03-31
-B|2021|Water environmental business, Reportable segments [member]|50929000000|3896000000|2021-03-31
-B|2021|Industrial business, Reportable segments [member]|39548000000|1749000000|2021-03-31
+B|2021|Water environmental business|50929000000|3896000000|2021-03-31
+B|2021|Industrial business|39548000000|1749000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|75000000|15000000|2021-03-31
-B|2022|Water environmental business, Reportable segments [member]|58950000000|3608000000|2022-03-31
-B|2022|Industrial business, Reportable segments [member]|34050000000|2054000000|2022-03-31
+B|2022|Water environmental business|58950000000|3608000000|2022-03-31
+B|2022|Industrial business|34050000000|2054000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|75000000|29000000|2022-03-31
-B|2023|Water environmental business, Reportable segments [member]|61073000000|3372000000|2023-03-31
-B|2023|Industrial business, Reportable segments [member]|36260000000|1927000000|2023-03-31
+B|2023|Water environmental business|61073000000|3372000000|2023-03-31
+B|2023|Industrial business|36260000000|1927000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|444000000|-294000000|2023-03-31
 B|2024|Water environmental business|80959000000|5083000000|2024-03-31
-B|2024|Industrial business, Reportable segments [member]|41912000000|1377000000|2024-03-31
+B|2024|Industrial business|41912000000|1377000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1332000000|308000000|2024-03-31
 B|2025|Water environmental business|92689000000|6136000000|2025-03-31
 B|2025|Industrial business|45208000000|2122000000|2025-03-31

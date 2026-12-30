@@ -1,4 +1,4 @@
-#|2270|雪印メグミルク株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|2270|雪印メグミルク株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Dairy products|239746000000|12132000000|2018-03-31
 B|2018|Beverage and dessert|275499000000|4761000000|2018-03-31
 B|2018|Feed and seeds|44718000000|1350000000|2018-03-31
@@ -15,9 +15,9 @@ B|2021|Dairy products|262337000000|13675000000|2021-03-31
 B|2021|Beverage and dessert|274487000000|4143000000|2021-03-31
 B|2021|Feed and seeds|43349000000|1123000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35012000000|1056000000|2021-03-31
-B|2022|Dairy products, Reportable segment [member]|236936000000|12520000000|2022-03-31
-B|2022|Beverage and dessert, Reportable segment [member]|239729000000|3611000000|2022-03-31
-B|2022|Feed and seeds, Reportable segment [member]|46868000000|695000000|2022-03-31
+B|2022|Dairy products|236936000000|12520000000|2022-03-31
+B|2022|Beverage and dessert|239729000000|3611000000|2022-03-31
+B|2022|Feed and seeds|46868000000|695000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|34868000000|1148000000|2022-03-31
 B|2023|Dairy products|252070000000|9720000000|2023-03-31
 B|2023|Beverage and dessert|241113000000|1629000000|2023-03-31
@@ -29,7 +29,7 @@ B|2024|Feed and seeds|50831000000|296000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|39300000000|2654000000|2024-03-31
 B|2025|Dairy products|263324000000|10405000000|2025-03-31
 B|2025|Beverage and dessert|264326000000|5653000000|2025-03-31
-B|2025|Feed and seeds, Reportable segment [member]|48485000000|363000000|2025-03-31
+B|2025|Feed and seeds|48485000000|363000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|39683000000|2676000000|2025-03-31
 B|2026|Dairy products|268428000000|10515000000|2026-03-31
 B|2026|Beverage and dessert|260271000000|3905000000|2026-03-31

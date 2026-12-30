@@ -1,12 +1,12 @@
-#|9982|タキヒヨー株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
-B|2020|Apparel and textiles, Reportable segments [member]|53800000000|-641000000|2020-02-28
-B|2020|Rental Business, Reportable segments [member]|861000000|561000000|2020-02-28
+#|9982|タキヒヨー株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Apparel and textiles|53800000000|-641000000|2020-02-28
+B|2020|Rental Business|861000000|561000000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5612000000|-28000000|2020-02-28
-B|2020|Apparel and textiles, Reportable segments [member]|53800000000|-641000000|2020-02-29
-B|2020|Rental Business, Reportable segments [member]|861000000|561000000|2020-02-29
+B|2020|Apparel and textiles|53800000000|-641000000|2020-02-29
+B|2020|Rental Business|861000000|561000000|2020-02-29
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5612000000|-28000000|2020-02-29
-B|2021|Apparel and textiles, Reportable segments [member]|44270000000|-1475000000|2021-02-28
-B|2021|Rental Business, Reportable segments [member]|830000000|541000000|2021-02-28
+B|2021|Apparel and textiles|44270000000|-1475000000|2021-02-28
+B|2021|Rental Business|830000000|541000000|2021-02-28
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4942000000|-89000000|2021-02-28
 B|2022|Apparel and textiles|50091000000|-2639000000|2022-02-28
 B|2022|Rental Business|850000000|563000000|2022-02-28
@@ -31,5 +31,5 @@ B|2025|Material|4903000000|335000000|2025-02-28
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1002000000|-43000000|2025-02-28
 B|2026|Apparel and textiles|56742000000|952000000|2026-02-28
 B|2026|Rental Business|917000000|576000000|2026-02-28
-B|2026|Material, Reportable segment [member]|5269000000|408000000|2026-02-28
+B|2026|Material|5269000000|408000000|2026-02-28
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1041000000|7000000|2026-02-28

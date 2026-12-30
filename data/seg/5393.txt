@@ -1,46 +1,46 @@
-#|5393|ニチアス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Energy and industrial plants, Reportable segments [member]|56386000000|4730000000|2018-03-31
-B|2018|Industrial products, Reportable segments [member]|43760000000|6554000000|2018-03-31
-B|2018|Advanced products, Reportable segments [member]|24564000000|4635000000|2018-03-31
-B|2018|Automotive parts, Reportable segments [member]|43812000000|4399000000|2018-03-31
-B|2018|Building materials and contracts, Reportable segments [member]|28971000000|1037000000|2018-03-31
-B|2019|Energy and industrial plants, Reportable segments [member]|67298000000|6177000000|2019-03-31
-B|2019|Industrial products, Reportable segments [member]|46509000000|7463000000|2019-03-31
-B|2019|Advanced products, Reportable segments [member]|24870000000|4199000000|2019-03-31
-B|2019|Automotive parts, Reportable segments [member]|45001000000|3905000000|2019-03-31
-B|2019|Building materials and contracts, Reportable segments [member]|31816000000|884000000|2019-03-31
-B|2020|Energy and industrial plants, Reportable segments [member]|65837000000|7184000000|2020-03-31
-B|2020|Industrial products, Reportable segments [member]|45150000000|5974000000|2020-03-31
-B|2020|Advanced products, Reportable segments [member]|21633000000|2754000000|2020-03-31
-B|2020|Automotive parts, Reportable segments [member]|43739000000|2980000000|2020-03-31
-B|2020|Building materials and contracts, Reportable segments [member]|32514000000|1534000000|2020-03-31
-B|2021|Energy and industrial plants, Reportable segments [member]|63530000000|7998000000|2021-03-31
-B|2021|Industrial products, Reportable segments [member]|42925000000|5904000000|2021-03-31
-B|2021|Advanced products, Reportable segments [member]|24855000000|3601000000|2021-03-31
-B|2021|Automotive parts, Reportable segments [member]|38245000000|1894000000|2021-03-31
-B|2021|Building materials and contracts, Reportable segments [member]|26814000000|218000000|2021-03-31
+#|5393|ニチアス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Energy and industrial plants|56386000000|4730000000|2018-03-31
+B|2018|Industrial products|43760000000|6554000000|2018-03-31
+B|2018|Advanced products|24564000000|4635000000|2018-03-31
+B|2018|Automotive parts|43812000000|4399000000|2018-03-31
+B|2018|Building materials and contracts|28971000000|1037000000|2018-03-31
+B|2019|Energy and industrial plants|67298000000|6177000000|2019-03-31
+B|2019|Industrial products|46509000000|7463000000|2019-03-31
+B|2019|Advanced products|24870000000|4199000000|2019-03-31
+B|2019|Automotive parts|45001000000|3905000000|2019-03-31
+B|2019|Building materials and contracts|31816000000|884000000|2019-03-31
+B|2020|Energy and industrial plants|65837000000|7184000000|2020-03-31
+B|2020|Industrial products|45150000000|5974000000|2020-03-31
+B|2020|Advanced products|21633000000|2754000000|2020-03-31
+B|2020|Automotive parts|43739000000|2980000000|2020-03-31
+B|2020|Building materials and contracts|32514000000|1534000000|2020-03-31
+B|2021|Energy and industrial plants|63530000000|7998000000|2021-03-31
+B|2021|Industrial products|42925000000|5904000000|2021-03-31
+B|2021|Advanced products|24855000000|3601000000|2021-03-31
+B|2021|Automotive parts|38245000000|1894000000|2021-03-31
+B|2021|Building materials and contracts|26814000000|218000000|2021-03-31
 B|2022|Energy and industrial plants|58969000000|6164000000|2022-03-31
-B|2022|Industrial products, Reportable segments [member]|47903000000|8033000000|2022-03-31
+B|2022|Industrial products|47903000000|8033000000|2022-03-31
 B|2022|Advanced products|36019000000|7931000000|2022-03-31
 B|2022|Automotive parts|44662000000|4032000000|2022-03-31
-B|2022|Building materials and contracts, Reportable segments [member]|28681000000|102000000|2022-03-31
+B|2022|Building materials and contracts|28681000000|102000000|2022-03-31
 B|2023|Energy and industrial plants|65242000000|8426000000|2023-03-31
 B|2023|Industrial products|51566000000|8984000000|2023-03-31
 B|2023|Advanced products|45159000000|10957000000|2023-03-31
 B|2023|Automotive parts|46750000000|2467000000|2023-03-31
 B|2023|Building materials and contracts|29396000000|-880000000|2023-03-31
-B|2024|Energy and industrial plants, Reportable segments [member]|73518000000|10580000000|2024-03-31
+B|2024|Energy and industrial plants|73518000000|10580000000|2024-03-31
 B|2024|Industrial products|51209000000|10489000000|2024-03-31
 B|2024|Advanced products|42830000000|9635000000|2024-03-31
-B|2024|Automotive parts, Reportable segments [member]|50133000000|3770000000|2024-03-31
+B|2024|Automotive parts|50133000000|3770000000|2024-03-31
 B|2024|Building materials and contracts|31699000000|733000000|2024-03-31
 B|2025|Energy and industrial plants|78456000000|12504000000|2025-03-31
-B|2025|Industrial products, Reportable segments [member]|53184000000|11052000000|2025-03-31
+B|2025|Industrial products|53184000000|11052000000|2025-03-31
 B|2025|Advanced products|44584000000|10230000000|2025-03-31
 B|2025|Automotive parts|51196000000|4540000000|2025-03-31
-B|2025|Building materials and contracts, Reportable segments [member]|29090000000|1404000000|2025-03-31
+B|2025|Building materials and contracts|29090000000|1404000000|2025-03-31
 B|2026|Energy and industrial plants|79503000000|11982000000|2026-03-31
 B|2026|Industrial products|53321000000|10117000000|2026-03-31
 B|2026|Advanced products|39094000000|6907000000|2026-03-31
 B|2026|Automotive parts|51504000000|5313000000|2026-03-31
-B|2026|Building materials and contracts, Reportable segments [member]|28487000000|2693000000|2026-03-31
+B|2026|Building materials and contracts|28487000000|2693000000|2026-03-31

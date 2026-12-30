@@ -1,28 +1,28 @@
-#|7488|株式会社ヤガミ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-04-20 · 9 FYs
-B|2018|Educational science equipment and facility, Reportable segments [member]|4882318000|622370000|2018-04-20
-B|2018|Health medical equipment, Reportable segments [member]|1871991000|339934000|2018-04-20
-B|2018|Industrial equipment, Reportable segments[member]|1948721000|278412000|2018-04-20
-B|2019|Educational science equipment and facility, Reportable segments [member]|4246115000|389767000|2019-04-20
-B|2019|Health medical equipment, Reportable segments [member]|1974759000|375907000|2019-04-20
-B|2019|Industrial equipment, Reportable segments[member]|2109972000|306385000|2019-04-20
-B|2020|Educational science equipment and facility, Reportable segments [member]|4146133000|419551000|2020-04-20
-B|2020|Health medical equipment, Reportable segments [member]|1958980000|375355000|2020-04-20
-B|2020|Industrial equipment, Reportable segments[member]|1914710000|274839000|2020-04-20
-B|2021|Educational science equipment and facility, Reportable segments [member]|4882069000|734253000|2021-04-20
-B|2021|Health medical equipment, Reportable segments [member]|3003574000|605485000|2021-04-20
-B|2021|Industrial equipment, Reportable segments[member]|2289749000|311882000|2021-04-20
+#|7488|株式会社ヤガミ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-04-20 · 9 FYs
+B|2018|Educational science equipment and facility|4882318000|622370000|2018-04-20
+B|2018|Health medical equipment|1871991000|339934000|2018-04-20
+B|2018|Industrial equipment|1948721000|278412000|2018-04-20
+B|2019|Educational science equipment and facility|4246115000|389767000|2019-04-20
+B|2019|Health medical equipment|1974759000|375907000|2019-04-20
+B|2019|Industrial equipment|2109972000|306385000|2019-04-20
+B|2020|Educational science equipment and facility|4146133000|419551000|2020-04-20
+B|2020|Health medical equipment|1958980000|375355000|2020-04-20
+B|2020|Industrial equipment|1914710000|274839000|2020-04-20
+B|2021|Educational science equipment and facility|4882069000|734253000|2021-04-20
+B|2021|Health medical equipment|3003574000|605485000|2021-04-20
+B|2021|Industrial equipment|2289749000|311882000|2021-04-20
 B|2022|Educational science equipment and facility|5250140000|822570000|2022-04-20
 B|2022|Health medical equipment|3078269000|634838000|2022-04-20
 B|2022|Industrial equipment|2763617000|418974000|2022-04-20
 B|2023|Educational science equipment and facility|4936875000|712216000|2023-04-20
-B|2023|Health medical equipment, Reportable segments [member]|3217148000|677834000|2023-04-20
+B|2023|Health medical equipment|3217148000|677834000|2023-04-20
 B|2023|Industrial equipment|2735262000|464952000|2023-04-20
 B|2024|Educational science equipment and facility|5023158000|767798000|2024-04-20
 B|2024|Health medical equipment|2704523000|539953000|2024-04-20
-B|2024|Industrial equipment, Reportable segments[member]|2817398000|575778000|2024-04-20
+B|2024|Industrial equipment|2817398000|575778000|2024-04-20
 B|2025|Educational science equipment and facility|5562013000|970795000|2025-04-20
 B|2025|Health medical equipment|2652943000|470034000|2025-04-20
-B|2025|Industrial equipment, Reportable segments[member]|2660694000|550248000|2025-04-20
+B|2025|Industrial equipment|2660694000|550248000|2025-04-20
 B|2026|Educational science equipment and facility|5784974000|1158538000|2026-04-20
 B|2026|Health medical equipment|2998481000|544714000|2026-04-20
 B|2026|Industrial equipment|2718805000|595545000|2026-04-20

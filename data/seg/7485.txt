@@ -1,37 +1,37 @@
-#|7485|岡谷鋼機株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
-B|2020|Iron and steel, Reportable segments [member]|345298000000|3766000000|2020-02-28
-B|2020|Information and electronics, Reportable segments [member]|177753000000|3479000000|2020-02-28
-B|2020|Industrial machinery and materials, Reportable segments [member]|291672000000|8721000000|2020-02-28
-B|2020|Living related products, Reportable segments [member]|60899000000|2685000000|2020-02-28
-B|2020|Iron and steel, Reportable segments [member]|345298000000|3766000000|2020-02-29
-B|2020|Information and electronics, Reportable segments [member]|177753000000|3479000000|2020-02-29
-B|2020|Industrial machinery and materials, Reportable segments [member]|291672000000|8721000000|2020-02-29
-B|2020|Living related products, Reportable segments [member]|60899000000|2685000000|2020-02-29
-B|2021|Iron and steel, Reportable segments [member]|311656000000|3342000000|2021-02-28
-B|2021|Information and electronics, Reportable segments [member]|162052000000|2424000000|2021-02-28
-B|2021|Industrial machinery and materials, Reportable segments [member]|231191000000|4443000000|2021-02-28
-B|2021|Living related products, Reportable segments [member]|55542000000|2172000000|2021-02-28
-B|2022|Iron and steel, Reportable segments [member]|426172000000|7139000000|2022-02-28
-B|2022|Information and electronics, Reportable segments [member]|211585000000|5355000000|2022-02-28
-B|2022|Industrial machinery and materials, Reportable segments [member]|263206000000|6257000000|2022-02-28
-B|2022|Living related products, Reportable segments [member]|59844000000|2746000000|2022-02-28
+#|7485|岡谷鋼機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Iron and steel|345298000000|3766000000|2020-02-28
+B|2020|Information and electronics|177753000000|3479000000|2020-02-28
+B|2020|Industrial machinery and materials|291672000000|8721000000|2020-02-28
+B|2020|Living related products|60899000000|2685000000|2020-02-28
+B|2020|Iron and steel|345298000000|3766000000|2020-02-29
+B|2020|Information and electronics|177753000000|3479000000|2020-02-29
+B|2020|Industrial machinery and materials|291672000000|8721000000|2020-02-29
+B|2020|Living related products|60899000000|2685000000|2020-02-29
+B|2021|Iron and steel|311656000000|3342000000|2021-02-28
+B|2021|Information and electronics|162052000000|2424000000|2021-02-28
+B|2021|Industrial machinery and materials|231191000000|4443000000|2021-02-28
+B|2021|Living related products|55542000000|2172000000|2021-02-28
+B|2022|Iron and steel|426172000000|7139000000|2022-02-28
+B|2022|Information and electronics|211585000000|5355000000|2022-02-28
+B|2022|Industrial machinery and materials|263206000000|6257000000|2022-02-28
+B|2022|Living related products|59844000000|2746000000|2022-02-28
 B|2023|Iron and steel|408616000000|9690000000|2023-02-28
 B|2023|Information and electronics|223805000000|8894000000|2023-02-28
 B|2023|Industrial machinery and materials|275932000000|7190000000|2023-02-28
 B|2023|Living related products|53662000000|2616000000|2023-02-28
-B|2024|Iron and steel, Reportable segments [member]|424865000000|10011000000|2024-02-28
+B|2024|Iron and steel|424865000000|10011000000|2024-02-28
 B|2024|Information and electronics|322519000000|9342000000|2024-02-28
 B|2024|Industrial machinery and materials|308751000000|9317000000|2024-02-28
 B|2024|Living related products|55798000000|2858000000|2024-02-28
 B|2024|Iron and steel|424865000000|10011000000|2024-02-29
 B|2024|Information and electronics|322519000000|9342000000|2024-02-29
-B|2024|Industrial machinery and materials, Reportable segments [member]|308751000000|9317000000|2024-02-29
+B|2024|Industrial machinery and materials|308751000000|9317000000|2024-02-29
 B|2024|Living related products|55798000000|2858000000|2024-02-29
-B|2025|Iron and steel, Reportable segments [member]|406369000000|11062000000|2025-02-28
+B|2025|Iron and steel|406369000000|11062000000|2025-02-28
 B|2025|Information and electronics|329056000000|9093000000|2025-02-28
 B|2025|Industrial machinery and materials|316133000000|10845000000|2025-02-28
 B|2025|Living related products|70205000000|3162000000|2025-02-28
-B|2026|Iron and steel, Reportable segments [member]|377823000000|11016000000|2026-02-28
+B|2026|Iron and steel|377823000000|11016000000|2026-02-28
 B|2026|Information and electronics|370348000000|13435000000|2026-02-28
 B|2026|Industrial machinery and materials|321930000000|11071000000|2026-02-28
 B|2026|Living related products|85671000000|3776000000|2026-02-28

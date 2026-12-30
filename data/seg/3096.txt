@@ -1,4 +1,4 @@
-#|3096|株式会社オーシャンシステム|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|3096|株式会社オーシャンシステム|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Supermarket business|22544299000|549188000|2018-03-31
 B|2018|Supermarket for retailer business|16430511000|386927000|2018-03-31
 B|2018|Box lunch and food service business|7562002000|354764000|2018-03-31

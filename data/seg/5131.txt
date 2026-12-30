@@ -1,4 +1,4 @@
-#|5131|リンカーズ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-07-31 · 2 FYs
+#|5131|リンカーズ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-07-31 · 2 FYs
 B|2025|Business matching business|1047585000|-407169000|2025-07-31
 B|2025|Research business|313149000|-50819000|2025-07-31
 B|2026|Business matching business|930108000|-710574000|2026-07-31

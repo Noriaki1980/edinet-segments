@@ -1,4 +1,4 @@
-#|6926|岡谷電機産業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6926|岡谷電機産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Noise Products|8721340000|627429000|2018-03-31
 B|2018|Surge Products|2364261000|794154000|2018-03-31
 B|2018|Display Products|1967738000|125680000|2018-03-31

@@ -1,4 +1,4 @@
-#|9408|株式会社ＢＳＮメディアホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|9408|株式会社ＢＳＮメディアホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Broadcasting business|6678198000|226122000|2018-03-31
 B|2018|Information processing service business|12982363000|516305000|2018-03-31
 B|2018|Building service and other business|968457000|57162000|2018-03-31

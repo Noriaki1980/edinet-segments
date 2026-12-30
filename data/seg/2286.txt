@@ -1,24 +1,24 @@
-#|2286|林兼産業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Marine products, Reportable segments [member]|4496128000|339866000|2018-03-31
-B|2018|Livestock products, Reportable segments [member]|20238380000|561878000|2018-03-31
-B|2018|Feed, Reportable segments [member]|16569899000|990082000|2018-03-31
+#|2286|林兼産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Marine products|4496128000|339866000|2018-03-31
+B|2018|Livestock products|20238380000|561878000|2018-03-31
+B|2018|Feed|16569899000|990082000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1970202000|161248000|2018-03-31
-B|2019|Feed, Reportable segments [member]|17382684000|1057540000|2019-03-31
-B|2019|Marine products, Reportable segments [member]|4746158000|248526000|2019-03-31
-B|2019|Livestock products, Reportable segments [member]|19987118000|593030000|2019-03-31
+B|2019|Feed|17382684000|1057540000|2019-03-31
+B|2019|Marine products|4746158000|248526000|2019-03-31
+B|2019|Livestock products|19987118000|593030000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2285471000|219895000|2019-03-31
-B|2020|Feed, Reportable segments [member]|18111628000|1116301000|2020-03-31
-B|2020|Marine products, Reportable segments [member]|4934825000|394646000|2020-03-31
-B|2020|Livestock products, Reportable segments [member]|19588054000|351632000|2020-03-31
+B|2020|Feed|18111628000|1116301000|2020-03-31
+B|2020|Marine products|4934825000|394646000|2020-03-31
+B|2020|Livestock products|19588054000|351632000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2541103000|253672000|2020-03-31
-B|2021|Feed, Reportable segments [member]|17622839000|909964000|2021-03-31
-B|2021|Marine and Functional products, Reportable segment [member]|4828711000|252372000|2021-03-31
-B|2021|Livestock products, Reportable segments [member]|19613307000|104543000|2021-03-31
+B|2021|Feed|17622839000|909964000|2021-03-31
+B|2021|Marine and Functional products|4828711000|252372000|2021-03-31
+B|2021|Livestock products|19613307000|104543000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2301791000|261809000|2021-03-31
 B|2022|Functional and food products|21608913000|351798000|2022-03-31
 B|2022|Feed|16936184000|1150237000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1844063000|138062000|2022-03-31
-B|2023|Food products, Reportable segment [member]|23295971000|481933000|2023-03-31
+B|2023|Food products|23295971000|481933000|2023-03-31
 B|2023|Feed|19206329000|870190000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|42258000|32757000|2023-03-31
 B|2024|Food products|22566574000|802793000|2024-03-31
@@ -28,5 +28,5 @@ B|2025|Food products|22399000000|463000000|2025-03-31
 B|2025|Feed|26830000000|1661000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38000000|27000000|2025-03-31
 B|2026|Food products|22417000000|846000000|2026-03-31
-B|2026|Feed, Reportable segments [member]|23163000000|1541000000|2026-03-31
+B|2026|Feed|23163000000|1541000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5000000|3000000|2026-03-31

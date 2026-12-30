@@ -1,4 +1,4 @@
-#|1975|株式会社朝日工業社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|1975|株式会社朝日工業社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Installation Work|76316000000|2927000000|2018-03-31
 B|2018|The Manufacture and Sale of Equipment|8747000000|906000000|2018-03-31
 B|2019|Installation Work|78385000000|1684000000|2019-03-31

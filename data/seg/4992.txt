@@ -1,4 +1,4 @@
-#|4992|北興化学工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-11-30 · 9 FYs
+#|4992|北興化学工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-11-30 · 9 FYs
 B|2017|Agricultural chemicals|27249000000|840000000|2017-11-30
 B|2017|Fine chemical|12551000000|1437000000|2017-11-30
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25000000|10000000|2017-11-30

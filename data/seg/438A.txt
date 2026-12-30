@@ -1,4 +1,4 @@
-#|438A|株式会社インフキュリオン|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 2 FYs
+#|438A|株式会社インフキュリオン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 2 FYs
 B|2025|Payment Platform Business|3659649000|-223460000|2025-03-31
 B|2025|Merchant Platform Business|2006631000|79697000|2025-03-31
 B|2025|Consulting Business|1507070000|395414000|2025-03-31

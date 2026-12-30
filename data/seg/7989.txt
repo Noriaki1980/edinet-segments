@@ -1,16 +1,16 @@
-#|7989|立川ブラインド工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Business related to interior and exterior design, Reportable segments [member]|33853632000|3268725000|2017-12-31
-B|2017|Business related to equipment for parking place, Reportable segments[member]|2941085000|239848000|2017-12-31
-B|2017|Business related to reduction gears, Reportable segments[member]|3311059000|134642000|2017-12-31
-B|2018|Business related to interior and exterior design, Reportable segments [member]|33305306000|3329134000|2018-12-31
-B|2018|Business related to equipment for parking place, Reportable segments[member]|2100081000|97870000|2018-12-31
-B|2018|Business related to reduction gears, Reportable segments[member]|3660822000|248787000|2018-12-31
-B|2019|Business related to interior and exterior design, Reportable segments [member]|34790622000|3823750000|2019-12-31
-B|2019|Business related to equipment for parking place, Reportable segments[member]|3687568000|378215000|2019-12-31
-B|2019|Business related to reduction gears, Reportable segments[member]|3576650000|177391000|2019-12-31
-B|2020|Business related to interior and exterior design, Reportable segments [member]|33962672000|4156114000|2020-12-31
-B|2020|Business related to equipment for parking place, Reportable segments[member]|2701307000|227910000|2020-12-31
-B|2020|Business related to reduction gears, Reportable segments[member]|3316888000|151754000|2020-12-31
+#|7989|立川ブラインド工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Business related to interior and exterior design|33853632000|3268725000|2017-12-31
+B|2017|Business related to equipment for parking place|2941085000|239848000|2017-12-31
+B|2017|Business related to reduction gears|3311059000|134642000|2017-12-31
+B|2018|Business related to interior and exterior design|33305306000|3329134000|2018-12-31
+B|2018|Business related to equipment for parking place|2100081000|97870000|2018-12-31
+B|2018|Business related to reduction gears|3660822000|248787000|2018-12-31
+B|2019|Business related to interior and exterior design|34790622000|3823750000|2019-12-31
+B|2019|Business related to equipment for parking place|3687568000|378215000|2019-12-31
+B|2019|Business related to reduction gears|3576650000|177391000|2019-12-31
+B|2020|Business related to interior and exterior design|33962672000|4156114000|2020-12-31
+B|2020|Business related to equipment for parking place|2701307000|227910000|2020-12-31
+B|2020|Business related to reduction gears|3316888000|151754000|2020-12-31
 B|2021|Business related to interior and exterior design|34245702000|4005621000|2021-12-31
 B|2021|Business related to equipment for parking place|3579339000|358194000|2021-12-31
 B|2021|Business related to reduction gears|3411797000|193782000|2021-12-31

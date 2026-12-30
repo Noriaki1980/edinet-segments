@@ -1,4 +1,4 @@
-#|7826|株式会社フルヤ金属|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+#|7826|株式会社フルヤ金属|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Electronics|5342000000|1261000000|2018-06-30
 B|2018|Thin Film|6504000000|1725000000|2018-06-30
 B|2018|Sensor|2446000000|756000000|2018-06-30
@@ -37,13 +37,13 @@ B|2024|Supply Chain Support|5688000000|354000000|2024-06-30
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|440000000|59000000|2024-06-30
 B|2025|Electronics|5904000000|1729000000|2025-06-30
 B|2025|Thin Film|11271000000|4305000000|2025-06-30
-B|2025|Thermal, Reportable segment [member]|4860000000|1548000000|2025-06-30
+B|2025|Thermal|4860000000|1548000000|2025-06-30
 B|2025|Fine Chemicals, Recycling|26328000000|6458000000|2025-06-30
-B|2025|Supply Chain Support, Reportable segment [member]|7653000000|40000000|2025-06-30
+B|2025|Supply Chain Support|7653000000|40000000|2025-06-30
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1361000000|105000000|2025-06-30
 B|2026|Electronics|10807000000|3361000000|2026-06-30
 B|2026|Thin Film|18034000000|9494000000|2026-06-30
 B|2026|Thermal|6688000000|2326000000|2026-06-30
-B|2026|Fine Chemicals, Recycling, Reportable segment [member]|27701000000|9161000000|2026-06-30
+B|2026|Fine Chemicals, Recycling|27701000000|9161000000|2026-06-30
 B|2026|Supply Chain Support|19044000000|2331000000|2026-06-30
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17863000000|3597000000|2026-06-30

@@ -1,19 +1,19 @@
-#|7975|株式会社リヒトラブ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
-B|2020|Office Supplies business, Reportable segments [member]|9373688000|348928000|2020-02-28
-B|2020|Real estate leasing business, Reportable segments [member]|442478000|144179000|2020-02-28
-B|2020|Office Supplies business, Reportable segments [member]|9373688000|348928000|2020-02-29
-B|2020|Real estate leasing business, Reportable segments [member]|442478000|144179000|2020-02-29
-B|2021|Office Supplies business, Reportable segments [member]|8102293000|322730000|2021-02-28
-B|2021|Real estate leasing business, Reportable segments [member]|462291000|177017000|2021-02-28
+#|7975|株式会社リヒトラブ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Office Supplies business|9373688000|348928000|2020-02-28
+B|2020|Real estate leasing business|442478000|144179000|2020-02-28
+B|2020|Office Supplies business|9373688000|348928000|2020-02-29
+B|2020|Real estate leasing business|442478000|144179000|2020-02-29
+B|2021|Office Supplies business|8102293000|322730000|2021-02-28
+B|2021|Real estate leasing business|462291000|177017000|2021-02-28
 B|2022|Office Supplies business|8234353000|181897000|2022-02-28
-B|2022|Real estate leasing business, Reportable segments [member]|459122000|163096000|2022-02-28
+B|2022|Real estate leasing business|459122000|163096000|2022-02-28
 B|2023|Office Supplies business|8059049000|-312130000|2023-02-28
 B|2023|Real estate leasing business|455063000|159107000|2023-02-28
 B|2024|Office Supplies business|8348498000|-223986000|2024-02-28
-B|2024|Real estate leasing business, Reportable segments [member]|454963000|113592000|2024-02-28
+B|2024|Real estate leasing business|454963000|113592000|2024-02-28
 B|2024|Office Supplies business|8348498000|-223986000|2024-02-29
 B|2024|Real estate leasing business|454963000|113592000|2024-02-29
 B|2025|Office Supplies business|8759349000|198693000|2025-02-28
-B|2025|Real estate leasing business, Reportable segments [member]|461172000|150122000|2025-02-28
+B|2025|Real estate leasing business|461172000|150122000|2025-02-28
 B|2026|Office Supplies business|8680104000|203072000|2026-02-28
-B|2026|Real estate leasing business, Reportable segments [member]|444077000|51449000|2026-02-28
+B|2026|Real estate leasing business|444077000|51449000|2026-02-28

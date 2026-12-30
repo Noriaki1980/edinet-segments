@@ -1,4 +1,4 @@
-#|6594|ニデック株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6594|ニデック株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Nidec Corporation|36386000000|25381000000|2018-03-31
 B|2018|Nidec Electronics (Thailand)|109565000000|18380000000|2018-03-31
 B|2018|Nidec Singapore|50244000000|797000000|2018-03-31
@@ -19,60 +19,60 @@ B|2019|Other|210441000000|35617000000|2019-03-31
 B|2019|Nidec Electronics (Thailand)|105323000000|14922000000|2019-03-31
 B|2019|Nidec Singapore|47124000000|764000000|2019-03-31
 B|2019|Nidec (H.K.)|124022000000|861000000|2019-03-31
-B|2020|Nidec Corporation, Reportable segment [member]|31806000000|4254000000|2020-03-31
-B|2020|Nidec Sankyo, Reportable segment [member]|134698000000|8197000000|2020-03-31
-B|2020|Nidec Copal, Reportable segment [member]|33073000000|706000000|2020-03-31
-B|2020|Nidec Techno Motor, Reportable segment [member]|72402000000|10662000000|2020-03-31
-B|2020|Nidec Motor, Reportable segment [member]|487596000000|25260000000|2020-03-31
-B|2020|Nidec Motors and Actuators, Reportable segment [member]|262381000000|31975000000|2020-03-31
+B|2020|Nidec Corporation|31806000000|4254000000|2020-03-31
+B|2020|Nidec Sankyo|134698000000|8197000000|2020-03-31
+B|2020|Nidec Copal|33073000000|706000000|2020-03-31
+B|2020|Nidec Techno Motor|72402000000|10662000000|2020-03-31
+B|2020|Nidec Motor|487596000000|25260000000|2020-03-31
+B|2020|Nidec Motors and Actuators|262381000000|31975000000|2020-03-31
 B|2020|Other|264275000000|29506000000|2020-03-31
-B|2020|Nidec Electronics (Thailand), Reportable segment [member]|102562000000|14533000000|2020-03-31
-B|2020|Nidec Singapore, Reportable segment [member]|31141000000|523000000|2020-03-31
-B|2020|Nidec (H.K.), Reportable segment [member]|114866000000|881000000|2020-03-31
-B|2021|Small Precision Motor and Solutions Business Unit, Reportable segment [member]|364262000000|59077000000|2021-03-31
-B|2021|Automotive Motor and Electronic Control Business Unit, Reportable segment [member]|181925000000|-481000000|2021-03-31
-B|2021|Appliance, Commercial and Industrial Motor Business Unit, Reportable segment [member]|530961000000|42285000000|2021-03-31
-B|2021|Nidec Sankyo Corporation, Reportable segment [member]|129377000000|12810000000|2021-03-31
-B|2021|Nidec Techno Motor Corporation, Reportable segment [member]|68566000000|10811000000|2021-03-31
-B|2021|Nidec Mobility Corporation, Reportable segment [member]|88803000000|8133000000|2021-03-31
-B|2021|Nidec-Shimpo Corporation, Reportable segment [member]|65902000000|10134000000|2021-03-31
+B|2020|Nidec Electronics (Thailand)|102562000000|14533000000|2020-03-31
+B|2020|Nidec Singapore|31141000000|523000000|2020-03-31
+B|2020|Nidec (H.K.)|114866000000|881000000|2020-03-31
+B|2021|Small Precision Motor and Solutions Business Unit|364262000000|59077000000|2021-03-31
+B|2021|Automotive Motor and Electronic Control Business Unit|181925000000|-481000000|2021-03-31
+B|2021|Appliance, Commercial and Industrial Motor Business Unit|530961000000|42285000000|2021-03-31
+B|2021|Nidec Sankyo Corporation|129377000000|12810000000|2021-03-31
+B|2021|Nidec Techno Motor Corporation|68566000000|10811000000|2021-03-31
+B|2021|Nidec Mobility Corporation|88803000000|8133000000|2021-03-31
+B|2021|Nidec-Shimpo Corporation|65902000000|10134000000|2021-03-31
 B|2021|Other|188268000000|29986000000|2021-03-31
-B|2022|Small Precision Motor and Solutions Business Unit, Reportable segment [member]|341049000000|34395000000|2022-03-31
-B|2022|Automotive Motor and Electronic Control Business Unit, Reportable segment [member]|226019000000|-12807000000|2022-03-31
-B|2022|Appliance, Commercial and Industrial Motor Business Unit, Reportable segment [member]|702184000000|66611000000|2022-03-31
-B|2022|Nidec Sankyo Corporation, Reportable segment [member]|145458000000|12599000000|2022-03-31
-B|2022|Nidec Techno Motor Corporation, Reportable segment [member]|81848000000|11552000000|2022-03-31
-B|2022|Nidec Mobility Corporation, Reportable segment [member]|97411000000|10282000000|2022-03-31
-B|2022|Nidec-Shimpo Corporation, Reportable segment [member]|105357000000|19359000000|2022-03-31
+B|2022|Small Precision Motor and Solutions Business Unit|341049000000|34395000000|2022-03-31
+B|2022|Automotive Motor and Electronic Control Business Unit|226019000000|-12807000000|2022-03-31
+B|2022|Appliance, Commercial and Industrial Motor Business Unit|702184000000|66611000000|2022-03-31
+B|2022|Nidec Sankyo Corporation|145458000000|12599000000|2022-03-31
+B|2022|Nidec Techno Motor Corporation|81848000000|11552000000|2022-03-31
+B|2022|Nidec Mobility Corporation|97411000000|10282000000|2022-03-31
+B|2022|Nidec-Shimpo Corporation|105357000000|19359000000|2022-03-31
 B|2022|Other|218848000000|43051000000|2022-03-31
-B|2023|Small Precision Motor and Solutions Business Unit, Reportable segment [member]|339379000000|17089000000|2023-03-31
-B|2023|Automotive Motor and Electronic Control Business Unit, Reportable segment [member]|304733000000|-64663000000|2023-03-31
-B|2023|Motion and Energy Business Unit, Reportable segment [member]|392807000000|38581000000|2023-03-31
-B|2023|Appliance, Commercial and Industrial Motor Business Unit, Reportable segment [member]|428193000000|21349000000|2023-03-31
-B|2023|Nidec Sankyo Corporation, Reportable segment [member]|158675000000|18000000000|2023-03-31
-B|2023|Nidec Techno Motor Corporation, Reportable segment [member]|89187000000|10680000000|2023-03-31
-B|2023|Nidec Mobility Corporation, Reportable segment [member]|118361000000|11410000000|2023-03-31
-B|2023|Nidec-Shimpo Corporation, Reportable segment [member]|173947000000|19121000000|2023-03-31
-B|2023|Nidec-Read Corporation, Reportable segment [member]|60321000000|16101000000|2023-03-31
+B|2023|Small Precision Motor and Solutions Business Unit|339379000000|17089000000|2023-03-31
+B|2023|Automotive Motor and Electronic Control Business Unit|304733000000|-64663000000|2023-03-31
+B|2023|Motion and Energy Business Unit|392807000000|38581000000|2023-03-31
+B|2023|Appliance, Commercial and Industrial Motor Business Unit|428193000000|21349000000|2023-03-31
+B|2023|Nidec Sankyo Corporation|158675000000|18000000000|2023-03-31
+B|2023|Nidec Techno Motor Corporation|89187000000|10680000000|2023-03-31
+B|2023|Nidec Mobility Corporation|118361000000|11410000000|2023-03-31
+B|2023|Nidec-Shimpo Corporation|173947000000|19121000000|2023-03-31
+B|2023|Nidec-Read Corporation|60321000000|16101000000|2023-03-31
 B|2023|Other|177221000000|27358000000|2023-03-31
-B|2024|Small Precision Motor and Solutions Business Unit, Reportable segment [member]|330596000000|25958000000|2024-03-31
-B|2024|Automotive Motor and Electronic Control Business Unit, Reportable segment [member]|338540000000|-55694000000|2024-03-31
-B|2024|Motion and Energy Business Unit, Reportable segment [member]|459828000000|61285000000|2024-03-31
-B|2024|Appliance, Commercial and Industrial Motor Business Unit, Reportable segment [member]|428009000000|42646000000|2024-03-31
-B|2024|Nidec Instruments, Reportable segment [member]|151177000000|16000000000|2024-03-31
-B|2024|Nidec Techno Motor, Reportable segment [member]|78245000000|11004000000|2024-03-31
-B|2024|Nidec Mobility, Reportable segment [member]|133768000000|12570000000|2024-03-31
-B|2024|Nidec Machinery and Automation, Reportable segment [member]|204388000000|29296000000|2024-03-31
-B|2024|Nidec Advance Technology, Reportable segment [member]|39514000000|9179000000|2024-03-31
+B|2024|Small Precision Motor and Solutions Business Unit|330596000000|25958000000|2024-03-31
+B|2024|Automotive Motor and Electronic Control Business Unit|338540000000|-55694000000|2024-03-31
+B|2024|Motion and Energy Business Unit|459828000000|61285000000|2024-03-31
+B|2024|Appliance, Commercial and Industrial Motor Business Unit|428009000000|42646000000|2024-03-31
+B|2024|Nidec Instruments|151177000000|16000000000|2024-03-31
+B|2024|Nidec Techno Motor|78245000000|11004000000|2024-03-31
+B|2024|Nidec Mobility|133768000000|12570000000|2024-03-31
+B|2024|Nidec Machinery and Automation|204388000000|29296000000|2024-03-31
+B|2024|Nidec Advance Technology|39514000000|9179000000|2024-03-31
 B|2024|Other|183094000000|26641000000|2024-03-31
-B|2025|Small Precision Motor and Solutions Business Unit, Reportable segment [member]|391265000000|41130000000|2025-03-31
-B|2025|Automotive Motor and Electronic Control Business Unit, Reportable segment [member]|348685000000|-3004000000|2025-03-31
-B|2025|Motion and Energy Business Unit, Reportable segment [member]|573921000000|70319000000|2025-03-31
+B|2025|Small Precision Motor and Solutions Business Unit|391265000000|41130000000|2025-03-31
+B|2025|Automotive Motor and Electronic Control Business Unit|348685000000|-3004000000|2025-03-31
+B|2025|Motion and Energy Business Unit|573921000000|70319000000|2025-03-31
 B|2025|Appliance, Commercial and Industrial Motor Business Unit|462269000000|40647000000|2025-03-31
 B|2025|Nidec Machinery and Automation|213386000000|17828000000|2025-03-31
 B|2025|Group Company Business|618287000000|87589000000|2025-03-31
-B|2026|Small Precision Motor and Solutions Business Unit, Reportable segment [member]|403997000000|62844000000|2026-03-31
-B|2026|Automotive Motor and Electronic Control Business Unit, Reportable segment [member]|363330000000|-25089000000|2026-03-31
+B|2026|Small Precision Motor and Solutions Business Unit|403997000000|62844000000|2026-03-31
+B|2026|Automotive Motor and Electronic Control Business Unit|363330000000|-25089000000|2026-03-31
 B|2026|Motion and Energy Business Unit|702824000000|-72573000000|2026-03-31
 B|2026|Appliance, Commercial and Industrial Motor Business Unit|441190000000|-289333000000|2026-03-31
 B|2026|Nidec Machinery and Automation|203776000000|-13827000000|2026-03-31

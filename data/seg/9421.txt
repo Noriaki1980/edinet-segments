@@ -1,12 +1,12 @@
-#|9421|株式会社エヌジェイホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
-B|2019|Game, Reportable segments [member]|6546472000|525354000|2019-03-31
-B|2019|Mobile, Reportable segments [member]|4142926000|119496000|2019-03-31
+#|9421|株式会社エヌジェイホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
+B|2019|Game|6546472000|525354000|2019-03-31
+B|2019|Mobile|4142926000|119496000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|374888000|-5017000|2019-03-31
-B|2019|Game, Reportable segments [member]|6546472000|525354000|2019-06-30
-B|2019|Mobile, Reportable segments [member]|4142926000|119496000|2019-06-30
+B|2019|Game|6546472000|525354000|2019-06-30
+B|2019|Mobile|4142926000|119496000|2019-06-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|374888000|-5017000|2019-06-30
-B|2020|Game, Reportable segments [member]|10431179000|535571000|2020-06-30
-B|2020|Mobile, Reportable segments [member]|3961278000|132111000|2020-06-30
+B|2020|Game|10431179000|535571000|2020-06-30
+B|2020|Mobile|3961278000|132111000|2020-06-30
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|98547000|-1543000|2020-06-30
 B|2021|Game|9358763000|516956000|2021-06-30
 B|2021|Mobile|2563748000|52669000|2021-06-30

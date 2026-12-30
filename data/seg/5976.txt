@@ -1,26 +1,26 @@
-#|5976|高周波熱錬株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Specialty Steel and Wire Products Division, Reportable segments [member]|21282000000|1562000000|2018-03-31
-B|2018|Induction Heat Treatment Service and Heating Machine Division, Reportable segments [member]|27569000000|2034000000|2018-03-31
+#|5976|高周波熱錬株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Specialty Steel and Wire Products Division|21282000000|1562000000|2018-03-31
+B|2018|Induction Heat Treatment Service and Heating Machine Division|27569000000|2034000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|128000000|59000000|2018-03-31
-B|2019|Specialty Steel and Wire Products Division, Reportable segments [member]|21552000000|1446000000|2019-03-31
-B|2019|Induction Heat Treatment Service and Heating Machine Division, Reportable segments [member]|31332000000|2065000000|2019-03-31
+B|2019|Specialty Steel and Wire Products Division|21552000000|1446000000|2019-03-31
+B|2019|Induction Heat Treatment Service and Heating Machine Division|31332000000|2065000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|130000000|57000000|2019-03-31
-B|2020|Specialty Steel and Wire Products Division, Reportable segments [member]|26521000000|536000000|2020-03-31
-B|2020|Induction Heat Treatment Service and Heating Machine Division, Reportable segments [member]|22153000000|1482000000|2020-03-31
+B|2020|Specialty Steel and Wire Products Division|26521000000|536000000|2020-03-31
+B|2020|Induction Heat Treatment Service and Heating Machine Division|22153000000|1482000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|132000000|59000000|2020-03-31
-B|2021|Specialty Steel and Wire Products Division, Reportable segments [member]|24537000000|685000000|2021-03-31
-B|2021|Induction Heat Treatment Service and Heating Machine Division, Reportable segments [member]|17898000000|170000000|2021-03-31
+B|2021|Specialty Steel and Wire Products Division|24537000000|685000000|2021-03-31
+B|2021|Induction Heat Treatment Service and Heating Machine Division|17898000000|170000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|131000000|57000000|2021-03-31
-B|2022|Specialty Steel and Wire Products Division, Reportable segments [member]|31205000000|1317000000|2022-03-31
-B|2022|Induction Heat Treatment Service and Heating Machine Division, Reportable segments [member]|21666000000|2327000000|2022-03-31
+B|2022|Specialty Steel and Wire Products Division|31205000000|1317000000|2022-03-31
+B|2022|Induction Heat Treatment Service and Heating Machine Division|21666000000|2327000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|132000000|54000000|2022-03-31
 B|2023|Specialty Steel and Wire Products Division|36870000000|986000000|2023-03-31
 B|2023|Induction Heat Treatment Service and Heating Machine Division|20514000000|1353000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|139000000|51000000|2023-03-31
-B|2024|Specialty Steel and Wire Products Division, Reportable segments [member]|36822000000|123000000|2024-03-31
-B|2024|Induction Heat Treatment Service and Heating Machine Division, Reportable segments [member]|20241000000|1448000000|2024-03-31
+B|2024|Specialty Steel and Wire Products Division|36822000000|123000000|2024-03-31
+B|2024|Induction Heat Treatment Service and Heating Machine Division|20241000000|1448000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|140000000|55000000|2024-03-31
-B|2025|Specialty Steel and Wire Products Division, Reportable segments [member]|36568000000|180000000|2025-03-31
+B|2025|Specialty Steel and Wire Products Division|36568000000|180000000|2025-03-31
 B|2025|Induction Heat Treatment Service and Heating Machine Division|20851000000|1377000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|143000000|56000000|2025-03-31
 B|2026|Specialty Steel and Wire Products Division|36335000000|464000000|2026-03-31

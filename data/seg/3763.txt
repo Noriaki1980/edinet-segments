@@ -1,4 +1,4 @@
-#|3763|株式会社プロシップ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|3763|株式会社プロシップ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Package Solution|4176794000|1385019000|2018-03-31
 B|2018|Other Businesses|170923000|55175000|2018-03-31
 B|2019|Package Solution|4232777000|1474631000|2019-03-31

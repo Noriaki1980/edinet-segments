@@ -1,4 +1,4 @@
-#|4044|セントラル硝子株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|4044|セントラル硝子株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Glass segment|146613000000|-3958000000|2018-03-31
 B|2018|Chemical segment|81196000000|9998000000|2018-03-31
 B|2019|Glass segment|142689000000|-196000000|2019-03-31

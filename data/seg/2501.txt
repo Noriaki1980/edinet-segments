@@ -1,4 +1,4 @@
-#|2501|サッポロホールディングス株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
+#|2501|サッポロホールディングス株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Japanese Alcoholic Business|278692000000|11767000000|2017-12-31
 B|2017|International Business|69837000000|-1214000000|2017-12-31
 B|2017|Beverage and Food Business|137898000000|564000000|2017-12-31

@@ -1,25 +1,25 @@
-#|3161|アゼアス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-04-30 · 9 FYs
-B|2018|Protective Clothing and Equipment, Reportable segments [member]|4174949000|338875000|2018-04-30
-B|2018|Tatami, Reportable segments [member]|1222337000|30492000|2018-04-30
-B|2018|Garment Material, Reportable segments [member]|2786352000|143220000|2018-04-30
+#|3161|アゼアス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-04-30 · 9 FYs
+B|2018|Protective Clothing and Equipment|4174949000|338875000|2018-04-30
+B|2018|Tatami|1222337000|30492000|2018-04-30
+B|2018|Garment Material|2786352000|143220000|2018-04-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1039749000|34568000|2018-04-30
-B|2019|Protective Clothing and Equipment, Reportable segments [member]|4528283000|455466000|2019-04-30
-B|2019|Garment Material, Reportable segments [member]|2927940000|147551000|2019-04-30
+B|2019|Protective Clothing and Equipment|4528283000|455466000|2019-04-30
+B|2019|Garment Material|2927940000|147551000|2019-04-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|881194000|10679000|2019-04-30
-B|2019|Tatami, Reportable segments [member]|1182718000|15598000|2019-04-30
-B|2020|Protective Clothing and Equipment, Reportable segments [member]|5491119000|715854000|2020-04-30
-B|2020|Garment Material, Reportable segments [member]|2552918000|79211000|2020-04-30
+B|2019|Tatami|1182718000|15598000|2019-04-30
+B|2020|Protective Clothing and Equipment|5491119000|715854000|2020-04-30
+B|2020|Garment Material|2552918000|79211000|2020-04-30
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|750934000|11116000|2020-04-30
-B|2020|Tatami, Reportable segments [member]|1146844000|27348000|2020-04-30
-B|2021|Protective Clothing and Equipment, Reportable segments [member]|6194393000|1079094000|2021-04-30
-B|2021|Garment Material, Reportable segments [member]|2180542000|66121000|2021-04-30
+B|2020|Tatami|1146844000|27348000|2020-04-30
+B|2021|Protective Clothing and Equipment|6194393000|1079094000|2021-04-30
+B|2021|Garment Material|2180542000|66121000|2021-04-30
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|865839000|25025000|2021-04-30
-B|2021|Functional Building Material, Reportable segment [member]|965208000|22361000|2021-04-30
+B|2021|Functional Building Material|965208000|22361000|2021-04-30
 B|2022|Protective Clothing and Equipment|5379248000|648472000|2022-04-30
 B|2022|Functional Building Material|946385000|27491000|2022-04-30
 B|2022|Garment Material|2377102000|119330000|2022-04-30
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|842554000|-30900000|2022-04-30
-B|2023|Protective Clothing and Equipment, Reportable segments [member]|5148683000|804203000|2023-04-30
+B|2023|Protective Clothing and Equipment|5148683000|804203000|2023-04-30
 B|2023|Health Care Products|184202000|-74782000|2023-04-30
 B|2023|Life Materials|3273365000|206480000|2023-04-30
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|474788000|-17185000|2023-04-30
@@ -31,7 +31,7 @@ B|2025|Protective Clothing and Equipment|4630009000|494328000|2025-04-30
 B|2025|Health Care Products|273556000|-33626000|2025-04-30
 B|2025|Life Materials|2812570000|166750000|2025-04-30
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|311568000|-40535000|2025-04-30
-B|2026|Protective Clothing and Equipment, Reportable segments [member]|4800908000|559888000|2026-04-30
+B|2026|Protective Clothing and Equipment|4800908000|559888000|2026-04-30
 B|2026|Health Care Products|388992000|-55066000|2026-04-30
 B|2026|Life Materials|2865465000|169028000|2026-04-30
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|234315000|-30918000|2026-04-30

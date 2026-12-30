@@ -1,4 +1,4 @@
-#|8006|ユアサ・フナショク株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8006|ユアサ・フナショク株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Trading Segment|103178000000|1448000000|2018-03-31
 B|2018|Hotel Segment|3980000000|749000000|2018-03-31
 B|2018|Real Estate Segment|720000000|630000000|2018-03-31

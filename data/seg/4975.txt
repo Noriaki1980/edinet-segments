@@ -1,15 +1,15 @@
-#|4975|株式会社ＪＣＵ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Chemical business, Reportable segments[member]|19925687000|7933033000|2018-03-31
-B|2018|Equipment business, Reportable segments[member]|1768362000|23619000|2018-03-31
-B|2018|New business, Reportable segments[member]|1426172000|-150628000|2018-03-31
-B|2019|Chemical business, Reportable segments[member]|20034554000|7867255000|2019-03-31
-B|2019|Equipment business, Reportable segments[member]|4796253000|209557000|2019-03-31
+#|4975|株式会社ＪＣＵ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Chemical business|19925687000|7933033000|2018-03-31
+B|2018|Equipment business|1768362000|23619000|2018-03-31
+B|2018|New business|1426172000|-150628000|2018-03-31
+B|2019|Chemical business|20034554000|7867255000|2019-03-31
+B|2019|Equipment business|4796253000|209557000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|35451000|-70173000|2019-03-31
-B|2020|Chemical business, Reportable segments[member]|19356597000|7347938000|2020-03-31
-B|2020|Equipment business, Reportable segments[member]|2936086000|-8214000|2020-03-31
+B|2020|Chemical business|19356597000|7347938000|2020-03-31
+B|2020|Equipment business|2936086000|-8214000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27144000|-90684000|2020-03-31
-B|2021|Chemical business, Reportable segments[member]|19147087000|7788091000|2021-03-31
-B|2021|Equipment business, Reportable segments[member]|2035551000|-108576000|2021-03-31
+B|2021|Chemical business|19147087000|7788091000|2021-03-31
+B|2021|Equipment business|2035551000|-108576000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9424000|-57797000|2021-03-31
 B|2022|Chemical business|22948955000|10007014000|2022-03-31
 B|2022|Equipment business|1306821000|-88894000|2022-03-31
@@ -23,4 +23,4 @@ B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2025|Chemical business|24154504000|10680936000|2025-03-31
 B|2025|Equipment business|4202463000|740055000|2025-03-31
 B|2026|Chemical business|26926000000|12716000000|2026-03-31
-B|2026|Equipment business, Reportable segments[member]|2746000000|413000000|2026-03-31
+B|2026|Equipment business|2746000000|413000000|2026-03-31

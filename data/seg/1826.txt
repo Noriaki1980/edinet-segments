@@ -1,28 +1,28 @@
-#|1826|佐田建設株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Engineering related, Reportable segments [member]|11017000000|938000000|2018-03-31
-B|2018|Construction related, Reportable segments [member]|18789000000|1762000000|2018-03-31
-B|2018|Side line business, Reportable segments [member]|417000000|192000000|2018-03-31
-B|2019|Engineering related, Reportable segments [member]|10508000000|656000000|2019-03-31
-B|2019|Construction related, Reportable segments [member]|17952000000|1349000000|2019-03-31
-B|2019|Side line business, Reportable segments [member]|367000000|93000000|2019-03-31
-B|2020|Engineering related, Reportable segments [member]|12546000000|1236000000|2020-03-31
-B|2020|Construction related, Reportable segments [member]|23537000000|1676000000|2020-03-31
-B|2020|Side line business, Reportable segments [member]|410000000|124000000|2020-03-31
-B|2021|Engineering related, Reportable segments [member]|13723000000|1211000000|2021-03-31
-B|2021|Construction related, Reportable segments [member]|17606000000|1106000000|2021-03-31
-B|2021|Side line business, Reportable segments [member]|358000000|117000000|2021-03-31
+#|1826|佐田建設株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Engineering related|11017000000|938000000|2018-03-31
+B|2018|Construction related|18789000000|1762000000|2018-03-31
+B|2018|Side line business|417000000|192000000|2018-03-31
+B|2019|Engineering related|10508000000|656000000|2019-03-31
+B|2019|Construction related|17952000000|1349000000|2019-03-31
+B|2019|Side line business|367000000|93000000|2019-03-31
+B|2020|Engineering related|12546000000|1236000000|2020-03-31
+B|2020|Construction related|23537000000|1676000000|2020-03-31
+B|2020|Side line business|410000000|124000000|2020-03-31
+B|2021|Engineering related|13723000000|1211000000|2021-03-31
+B|2021|Construction related|17606000000|1106000000|2021-03-31
+B|2021|Side line business|358000000|117000000|2021-03-31
 B|2022|Engineering related|10451000000|923000000|2022-03-31
 B|2022|Construction related|15820000000|1247000000|2022-03-31
 B|2022|Side line business|388000000|105000000|2022-03-31
 B|2023|Engineering related|11564000000|2418000000|2023-03-31
 B|2023|Construction related|18102000000|996000000|2023-03-31
 B|2023|Side line business|454000000|103000000|2023-03-31
-B|2024|Engineering related, Reportable segments [member]|7248000000|775000000|2024-03-31
+B|2024|Engineering related|7248000000|775000000|2024-03-31
 B|2024|Construction related|18251000000|868000000|2024-03-31
 B|2024|Side line business|583000000|103000000|2024-03-31
-B|2025|Engineering related, Reportable segments [member]|8303000000|988000000|2025-03-31
+B|2025|Engineering related|8303000000|988000000|2025-03-31
 B|2025|Construction related|23489000000|1955000000|2025-03-31
 B|2025|Side line business|472000000|47000000|2025-03-31
 B|2026|Engineering related|11213000000|1455000000|2026-03-31
-B|2026|Construction related, Reportable segments [member]|25125000000|2455000000|2026-03-31
+B|2026|Construction related|25125000000|2455000000|2026-03-31
 B|2026|Side line business|431000000|-1000000|2026-03-31

@@ -1,45 +1,45 @@
-#|3001|片倉工業株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Textiles business, Reportable segments [member]|9132000000|-135000000|2017-12-31
-B|2017|Pharmaceuticals business, Reportable segments [member]|14271000000|581000000|2017-12-31
-B|2017|Machinery business, Reportable segments [member]|9689000000|-168000000|2017-12-31
-B|2017|Real estate business, Reportable segments [member]|10380000000|3575000000|2017-12-31
+#|3001|片倉工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Textiles business|9132000000|-135000000|2017-12-31
+B|2017|Pharmaceuticals business|14271000000|581000000|2017-12-31
+B|2017|Machinery business|9689000000|-168000000|2017-12-31
+B|2017|Real estate business|10380000000|3575000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2712000000|-384000000|2017-12-31
-B|2018|Textiles business, Reportable segments [member]|8259000000|-114000000|2018-12-31
-B|2018|Pharmaceuticals business, Reportable segments [member]|13975000000|164000000|2018-12-31
-B|2018|Machinery business, Reportable segments [member]|9052000000|-456000000|2018-12-31
-B|2018|Real estate business, Reportable segments [member]|10465000000|3774000000|2018-12-31
+B|2018|Textiles business|8259000000|-114000000|2018-12-31
+B|2018|Pharmaceuticals business|13975000000|164000000|2018-12-31
+B|2018|Machinery business|9052000000|-456000000|2018-12-31
+B|2018|Real estate business|10465000000|3774000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2555000000|-288000000|2018-12-31
-B|2019|Textiles business, Reportable segments [member]|7839000000|-123000000|2019-12-31
-B|2019|Pharmaceuticals business, Reportable segments [member]|14191000000|552000000|2019-12-31
-B|2019|Machinery business, Reportable segments [member]|9481000000|-234000000|2019-12-31
+B|2019|Textiles business|7839000000|-123000000|2019-12-31
+B|2019|Pharmaceuticals business|14191000000|552000000|2019-12-31
+B|2019|Machinery business|9481000000|-234000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1799000000|-58000000|2019-12-31
-B|2019|Real estate business, Reportable segments [member]|10731000000|4101000000|2019-12-31
-B|2020|Pharmaceuticals business, Reportable segments [member]|13729000000|579000000|2020-12-31
-B|2020|Machinery business, Reportable segments [member]|8069000000|93000000|2020-12-31
-B|2020|Textiles business, Reportable segments [member]|6353000000|274000000|2020-12-31
-B|2020|Real estate business, Reportable segments [member]|9827000000|3691000000|2020-12-31
+B|2019|Real estate business|10731000000|4101000000|2019-12-31
+B|2020|Pharmaceuticals business|13729000000|579000000|2020-12-31
+B|2020|Machinery business|8069000000|93000000|2020-12-31
+B|2020|Textiles business|6353000000|274000000|2020-12-31
+B|2020|Real estate business|9827000000|3691000000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1659000000|103000000|2020-12-31
-B|2021|Pharmaceuticals business, Reportable segments [member]|12132000000|105000000|2021-12-31
-B|2021|Machinery business, Reportable segments [member]|7171000000|47000000|2021-12-31
-B|2021|Textiles business, Reportable segments [member]|6496000000|115000000|2021-12-31
-B|2021|Real estate business, Reportable segments [member]|10125000000|3590000000|2021-12-31
+B|2021|Pharmaceuticals business|12132000000|105000000|2021-12-31
+B|2021|Machinery business|7171000000|47000000|2021-12-31
+B|2021|Textiles business|6496000000|115000000|2021-12-31
+B|2021|Real estate business|10125000000|3590000000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1702000000|138000000|2021-12-31
-B|2022|Pharmaceuticals business, Reportable segments [member]|10128000000|-1940000000|2022-12-31
-B|2022|Machinery business, Reportable segments [member]|5187000000|-275000000|2022-12-31
-B|2022|Textiles business, Reportable segments [member]|7045000000|443000000|2022-12-31
-B|2022|Real estate business, Reportable segments [member]|10415000000|3946000000|2022-12-31
+B|2022|Pharmaceuticals business|10128000000|-1940000000|2022-12-31
+B|2022|Machinery business|5187000000|-275000000|2022-12-31
+B|2022|Textiles business|7045000000|443000000|2022-12-31
+B|2022|Real estate business|10415000000|3946000000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1497000000|150000000|2022-12-31
 B|2023|Pharmaceuticals business|13059000000|202000000|2023-12-31
 B|2023|Machinery business|5972000000|-83000000|2023-12-31
 B|2023|Textiles business|7481000000|706000000|2023-12-31
-B|2023|Real estate business, Reportable segments [member]|10833000000|3985000000|2023-12-31
+B|2023|Real estate business|10833000000|3985000000|2023-12-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2625000000|144000000|2023-12-31
-B|2024|Pharmaceuticals business, Reportable segments [member]|12403000000|208000000|2024-12-31
+B|2024|Pharmaceuticals business|12403000000|208000000|2024-12-31
 B|2024|Machinery business|6147000000|88000000|2024-12-31
 B|2024|Textiles business|6981000000|652000000|2024-12-31
 B|2024|Real estate business|11139000000|4269000000|2024-12-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2751000000|119000000|2024-12-31
-B|2025|Pharmaceuticals business, Reportable segments [member]|11681000000|957000000|2025-12-31
+B|2025|Pharmaceuticals business|11681000000|957000000|2025-12-31
 B|2025|Machinery business|7819000000|771000000|2025-12-31
 B|2025|Textiles business|6818000000|731000000|2025-12-31
 B|2025|Real estate business|11699000000|4395000000|2025-12-31

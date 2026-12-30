@@ -1,4 +1,4 @@
-#|3347|株式会社トラスト|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-03-31 · 9 FYs
+#|3347|株式会社トラスト|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
 B|2017|used car export business|6109431000|77462000|2017-03-31
 B|2017|rental car business|8156547000|1345044000|2017-03-31
 B|2017|overseas car dealer business|2816401000|38472000|2017-03-31

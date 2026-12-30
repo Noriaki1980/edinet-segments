@@ -1,43 +1,43 @@
-#|8060|キヤノンマーケティングジャパン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Business Solutions, Reportable segments [member]|338145000000|12238000000|2017-12-31
-B|2017|IT Solutions, Reportable segments [member]|107368000000|4559000000|2017-12-31
-B|2017|Imaging System, Reportable segments [member]|152339000000|11688000000|2017-12-31
-B|2017|Industrial /Medical, Reportable segments [member]|34308000000|1543000000|2017-12-31
+#|8060|キヤノンマーケティングジャパン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Business Solutions|338145000000|12238000000|2017-12-31
+B|2017|IT Solutions|107368000000|4559000000|2017-12-31
+B|2017|Imaging System|152339000000|11688000000|2017-12-31
+B|2017|Industrial /Medical|34308000000|1543000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27000000|375000000|2017-12-31
-B|2018|Consumers, Reportable segment [member]|150157000000|7333000000|2018-12-31
-B|2018|Enterprise, Reportable segment [member]|176182000000|9609000000|2018-12-31
-B|2018|Area, Reportable segment [member]|242866000000|13027000000|2018-12-31
-B|2018|Professional, Reportable segment [member]|49668000000|-937000000|2018-12-31
+B|2018|Consumers|150157000000|7333000000|2018-12-31
+B|2018|Enterprise|176182000000|9609000000|2018-12-31
+B|2018|Area|242866000000|13027000000|2018-12-31
+B|2018|Professional|49668000000|-937000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2714000000|48000000|2018-12-31
-B|2019|Enterprise, Reportable segment [member]|186652000000|10070000000|2019-12-31
-B|2019|Area, Reportable segment [member]|256139000000|14398000000|2019-12-31
-B|2019|Professional, Reportable segment [member]|41887000000|1617000000|2019-12-31
-B|2019|Consumers, Reportable segment [member]|132737000000|6865000000|2019-12-31
+B|2019|Enterprise|186652000000|10070000000|2019-12-31
+B|2019|Area|256139000000|14398000000|2019-12-31
+B|2019|Professional|41887000000|1617000000|2019-12-31
+B|2019|Consumers|132737000000|6865000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3717000000|-714000000|2019-12-31
-B|2020|Enterprise, Reportable segment [member]|162068000000|8920000000|2020-12-31
-B|2020|Area, Reportable segment [member]|225893000000|9898000000|2020-12-31
-B|2020|Professional, Reportable segment [member]|29194000000|1879000000|2020-12-31
-B|2020|Consumers, Reportable segment [member]|124830000000|12218000000|2020-12-31
+B|2020|Enterprise|162068000000|8920000000|2020-12-31
+B|2020|Area|225893000000|9898000000|2020-12-31
+B|2020|Professional|29194000000|1879000000|2020-12-31
+B|2020|Consumers|124830000000|12218000000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3073000000|-1566000000|2020-12-31
 B|2021|Consumers|129432000000|13572000000|2021-12-31
-B|2021|Enterprise, Reportable segment [member]|180042000000|13856000000|2021-12-31
+B|2021|Enterprise|180042000000|13856000000|2021-12-31
 B|2021|Area|209198000000|12045000000|2021-12-31
-B|2021|Professional, Reportable segment [member]|30059000000|2488000000|2021-12-31
+B|2021|Professional|30059000000|2488000000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3351000000|-2266000000|2021-12-31
 B|2022|Consumers|136574000000|13940000000|2022-12-31
 B|2022|Enterprise|191507000000|17072000000|2022-12-31
 B|2022|Area|215019000000|15563000000|2022-12-31
-B|2022|Professional, Reportable segment [member]|40377000000|5240000000|2022-12-31
+B|2022|Professional|40377000000|5240000000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4652000000|-1750000000|2022-12-31
 B|2023|Consumers|134692000000|13355000000|2023-12-31
 B|2023|Enterprise|207990000000|19650000000|2023-12-31
 B|2023|Professional|39032000000|3612000000|2023-12-31
-B|2023|Area, Reportable segment [member]|222449000000|18249000000|2023-12-31
+B|2023|Area|222449000000|18249000000|2023-12-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5308000000|-2224000000|2023-12-31
 B|2024|Enterprise|226849000000|20129000000|2024-12-31
 B|2024|Professional|43564000000|4516000000|2024-12-31
 B|2024|Consumers|144571000000|13597000000|2024-12-31
-B|2024|Area, Reportable segment [member]|219825000000|18052000000|2024-12-31
+B|2024|Area|219825000000|18052000000|2024-12-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|19109000000|-3028000000|2024-12-31
 B|2025|Consumers|144782000000|13021000000|2025-12-31
 B|2025|Enterprise|253509000000|21086000000|2025-12-31

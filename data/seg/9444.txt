@@ -1,4 +1,4 @@
-#|9444|株式会社トーシンホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-05-08 · 9 FYs
+#|9444|株式会社トーシンホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-08 · 9 FYs
 B|2020|Mobile communications associated business|19418642000|236680000|2020-04-30
 B|2020|Real estate enterprise|566866000|208313000|2020-04-30
 B|2020|Resort enterprise|1302457000|23783000|2020-04-30

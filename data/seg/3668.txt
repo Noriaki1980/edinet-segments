@@ -1,4 +1,4 @@
-#|3668|株式会社コロプラ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 6 FYs
+#|3668|株式会社コロプラ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 6 FYs
 B|2021|Entertainment business|36953000000|6447000000|2021-09-30
 B|2021|Investment development business|171000000|-129000000|2021-09-30
 B|2022|Entertainment business|31817000000|4661000000|2022-09-30

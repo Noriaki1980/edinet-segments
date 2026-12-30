@@ -1,17 +1,17 @@
-#|6177|ＡｐｐＢａｎｋ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2016|Media business, Reportable segments [member]|910215000|-120037000|2016-12-31
-B|2016|Store business, Reportable segments [member]|1422063000|-4765000|2016-12-31
-B|2017|Media business, Reportable segments [member]|847913000|-214533000|2017-12-31
-B|2017|Store business, Reportable segments [member]|981315000|-66901000|2017-12-31
-B|2018|Media business, Reportable segments [member]|547184000|-188274000|2018-12-31
-B|2018|Store business, Reportable segments [member]|876045000|-27696000|2018-12-31
-B|2019|Media business, Reportable segments [member]|405517000|-69839000|2019-12-31
-B|2019|Store business, Reportable segments [member]|917784000|12271000|2019-12-31
-B|2020|Media business, Reportable segments [member]|288327000|-142065000|2020-12-31
-B|2020|Store business, Reportable segments [member]|247701000|809000|2020-12-31
+#|6177|ＡｐｐＢａｎｋ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2016|Media business|910215000|-120037000|2016-12-31
+B|2016|Store business|1422063000|-4765000|2016-12-31
+B|2017|Media business|847913000|-214533000|2017-12-31
+B|2017|Store business|981315000|-66901000|2017-12-31
+B|2018|Media business|547184000|-188274000|2018-12-31
+B|2018|Store business|876045000|-27696000|2018-12-31
+B|2019|Media business|405517000|-69839000|2019-12-31
+B|2019|Store business|917784000|12271000|2019-12-31
+B|2020|Media business|288327000|-142065000|2020-12-31
+B|2020|Store business|247701000|809000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11454000|4543000|2020-12-31
-B|2021|Media business, Reportable segments [member]|288937000|-172311000|2021-12-31
-B|2021|Store business, Reportable segments [member]|30772000|-21190000|2021-12-31
+B|2021|Media business|288937000|-172311000|2021-12-31
+B|2021|Store business|30772000|-21190000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22400000|-1069000|2021-12-31
 B|2022|Media business|225823000|-177408000|2022-12-31
 B|2022|Store business|115542000|-73495000|2022-12-31

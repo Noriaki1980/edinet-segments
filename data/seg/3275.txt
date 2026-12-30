@@ -1,8 +1,8 @@
-#|3275|ハウスコム株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-03-31 · 5 FYs
-B|2020|Real estate related business, Reportable segment [member]|11672597000|2364438000|2020-03-31
-B|2020|Construction related business, Reportable segment [member]|1343296000|166567000|2020-03-31
-B|2021|Real estate related business, Reportable segment [member]|10757032000|1962536000|2021-03-31
-B|2021|Construction related business, Reportable segment [member]|1542866000|78261000|2021-03-31
+#|3275|ハウスコム株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 5 FYs
+B|2020|Real estate related business|11672597000|2364438000|2020-03-31
+B|2020|Construction related business|1343296000|166567000|2020-03-31
+B|2021|Real estate related business|10757032000|1962536000|2021-03-31
+B|2021|Construction related business|1542866000|78261000|2021-03-31
 B|2022|Real estate related business|12832064000|2010280000|2022-03-31
 B|2022|Construction related business|1374709000|87260000|2022-03-31
 B|2023|Real estate related business|12540795000|2185101000|2023-03-31

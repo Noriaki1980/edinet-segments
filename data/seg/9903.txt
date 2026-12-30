@@ -1,36 +1,36 @@
-#|9903|株式会社カンセキ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2022-02-28 · 7 FYs
-B|2017|Home center, Reportable segments[member]|18281282000|525074000|2017-02-28
-B|2017|WILD-1, Reportable segments[member]|7056414000|386816000|2017-02-28
-B|2017|Specialty store, Reportable segments[member]|6228350000|387569000|2017-02-28
-B|2017|Store development, Reportable segments[member]|663854000|169422000|2017-02-28
+#|9903|株式会社カンセキ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-02-28 · 7 FYs
+B|2017|Home center|18281282000|525074000|2017-02-28
+B|2017|WILD-1|7056414000|386816000|2017-02-28
+B|2017|Specialty store|6228350000|387569000|2017-02-28
+B|2017|Store development|663854000|169422000|2017-02-28
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23955000|21419000|2017-02-28
-B|2018|Home center, Reportable segments[member]|18105202000|459417000|2018-02-28
-B|2018|WILD-1, Reportable segments[member]|7962226000|632063000|2018-02-28
-B|2018|Specialty store, Reportable segments[member]|6570785000|449005000|2018-02-28
-B|2018|Store development, Reportable segments[member]|533422000|172499000|2018-02-28
+B|2018|Home center|18105202000|459417000|2018-02-28
+B|2018|WILD-1|7962226000|632063000|2018-02-28
+B|2018|Specialty store|6570785000|449005000|2018-02-28
+B|2018|Store development|533422000|172499000|2018-02-28
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24010000|21775000|2018-02-28
-B|2019|Home center, Reportable segments[member]|17693314000|438662000|2019-02-28
-B|2019|WILD-1, Reportable segments[member]|9416559000|1061246000|2019-02-28
-B|2019|Specialty store, Reportable segments[member]|6831130000|493710000|2019-02-28
-B|2019|Store development, Reportable segments[member]|457289000|184757000|2019-02-28
+B|2019|Home center|17693314000|438662000|2019-02-28
+B|2019|WILD-1|9416559000|1061246000|2019-02-28
+B|2019|Specialty store|6831130000|493710000|2019-02-28
+B|2019|Store development|457289000|184757000|2019-02-28
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24218000|21498000|2019-02-28
-B|2020|Home center, Reportable segments[member]|17713703000|425274000|2020-02-28
-B|2020|WILD-1, Reportable segments[member]|11032240000|1413187000|2020-02-28
-B|2020|Specialty store, Reportable segments[member]|7935085000|634593000|2020-02-28
-B|2020|Store development, Reportable segments[member]|379993000|165986000|2020-02-28
+B|2020|Home center|17713703000|425274000|2020-02-28
+B|2020|WILD-1|11032240000|1413187000|2020-02-28
+B|2020|Specialty store|7935085000|634593000|2020-02-28
+B|2020|Store development|379993000|165986000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24435000|19440000|2020-02-28
-B|2020|Home center, Reportable segments[member]|17713703000|425274000|2020-02-29
-B|2020|WILD-1, Reportable segments[member]|11032240000|1413187000|2020-02-29
-B|2020|Specialty store, Reportable segments[member]|7935085000|634593000|2020-02-29
-B|2020|Store development, Reportable segments[member]|379993000|165986000|2020-02-29
+B|2020|Home center|17713703000|425274000|2020-02-29
+B|2020|WILD-1|11032240000|1413187000|2020-02-29
+B|2020|Specialty store|7935085000|634593000|2020-02-29
+B|2020|Store development|379993000|165986000|2020-02-29
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24435000|19440000|2020-02-29
-B|2021|Home center, Reportable segments[member]|19128826000|1093545000|2021-02-28
-B|2021|WILD-1, Reportable segments[member]|13637294000|2137015000|2021-02-28
-B|2021|Specialty store, Reportable segments[member]|9211383000|731384000|2021-02-28
-B|2021|Store development, Reportable segments[member]|323881000|122960000|2021-02-28
+B|2021|Home center|19128826000|1093545000|2021-02-28
+B|2021|WILD-1|13637294000|2137015000|2021-02-28
+B|2021|Specialty store|9211383000|731384000|2021-02-28
+B|2021|Store development|323881000|122960000|2021-02-28
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27485000|22948000|2021-02-28
-B|2022|Home center, Reportable segments[member]|17941369000|564844000|2022-02-28
-B|2022|WILD-1, Reportable segments[member]|13808238000|1861219000|2022-02-28
-B|2022|Specialty store, Reportable segments[member]|9481690000|804363000|2022-02-28
-B|2022|Store development, Reportable segments[member]|358358000|152276000|2022-02-28
+B|2022|Home center|17941369000|564844000|2022-02-28
+B|2022|WILD-1|13808238000|1861219000|2022-02-28
+B|2022|Specialty store|9481690000|804363000|2022-02-28
+B|2022|Store development|358358000|152276000|2022-02-28
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26206000|22533000|2022-02-28

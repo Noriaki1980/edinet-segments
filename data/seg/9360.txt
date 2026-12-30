@@ -1,19 +1,19 @@
-#|9360|鈴与シンワート株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Information service, Reportable segments [member]|10914573000|727470000|2018-03-31
-B|2018|Logistics, Reportable segments [member]|3125500000|329741000|2018-03-31
-B|2019|Information service, Reportable segments [member]|11261438000|693939000|2019-03-31
-B|2019|Logistics, Reportable segments [member]|3116154000|283281000|2019-03-31
-B|2020|Information service, Reportable segments [member]|11496625000|1156663000|2020-03-31
-B|2020|Logistics, Reportable segments [member]|3156701000|493908000|2020-03-31
-B|2021|Logistics, Reportable segments [member]|3093000000|501000000|2021-03-31
-B|2021|Information service, Reportable segments [member]|11255000000|1228000000|2021-03-31
-B|2022|Information service, Reportable segments [member]|11346000000|1344000000|2022-03-31
-B|2022|Logistics, Reportable segments [member]|3112000000|486000000|2022-03-31
-B|2023|Information service, Reportable segments [member]|12304000000|1526000000|2023-03-31
+#|9360|鈴与シンワート株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Information service|10914573000|727470000|2018-03-31
+B|2018|Logistics|3125500000|329741000|2018-03-31
+B|2019|Information service|11261438000|693939000|2019-03-31
+B|2019|Logistics|3116154000|283281000|2019-03-31
+B|2020|Information service|11496625000|1156663000|2020-03-31
+B|2020|Logistics|3156701000|493908000|2020-03-31
+B|2021|Logistics|3093000000|501000000|2021-03-31
+B|2021|Information service|11255000000|1228000000|2021-03-31
+B|2022|Information service|11346000000|1344000000|2022-03-31
+B|2022|Logistics|3112000000|486000000|2022-03-31
+B|2023|Information service|12304000000|1526000000|2023-03-31
 B|2023|Logistics|3198000000|544000000|2023-03-31
 B|2024|Information service|13877000000|2295000000|2024-03-31
 B|2024|Logistics|3282000000|622000000|2024-03-31
 B|2025|Information service|15725000000|2907000000|2025-03-31
-B|2025|Logistics, Reportable segments [member]|3390000000|626000000|2025-03-31
+B|2025|Logistics|3390000000|626000000|2025-03-31
 B|2026|Information service|17123000000|3363000000|2026-03-31
-B|2026|Logistics, Reportable segments [member]|3547000000|672000000|2026-03-31
+B|2026|Logistics|3547000000|672000000|2026-03-31

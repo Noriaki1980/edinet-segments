@@ -1,4 +1,4 @@
-#|9251|株式会社ＡＢ＆Ｃｏｍｐａｎｙ|IFRS|JPY|updated 2026-12-27 · latest FYE 2025-10-31 · 6 FYs
+#|9251|株式会社ＡＢ＆Ｃｏｍｐａｎｙ|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-10-31 · 6 FYs
 B|2020|The business directly operated|7777000000|114000000|2020-10-31
 B|2020|Franchise business|832000000|754000000|2020-10-31
 B|2020|Interior Business|1021000000|116000000|2020-10-31
@@ -8,7 +8,7 @@ B|2021|Interior Business|1268000000|139000000|2021-10-31
 B|2022|The business directly operated|9847000000|161000000|2022-10-31
 B|2022|Franchise business|1308000000|870000000|2022-10-31
 B|2022|Interior Business|1437000000|141000000|2022-10-31
-B|2023|The business directly operated, Reportable segment [member]|13881000000|410000000|2023-10-31
+B|2023|The business directly operated|13881000000|410000000|2023-10-31
 B|2023|Franchise business|1320000000|931000000|2023-10-31
 B|2023|Interior business|1589000000|212000000|2023-10-31
 B|2024|The business directly operated|14847000000|139000000|2024-10-31

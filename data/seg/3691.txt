@@ -1,21 +1,21 @@
-#|3691|株式会社デジタルプラス|IFRS|JPY|updated 2026-12-26 · latest FYE 2025-09-30 · 9 FYs
-B|2017|Cloud service, Reportable segments[member]|4324818000|720374000|2017-09-30
-B|2017|Fintech, Reportable segment [member]|11138000|-9906000|2017-09-30
-B|2018|Crowdsourcing service, Reportable segments [member]|2084461000|130305000|2018-09-30
-B|2018|Crowdmedia, Reportable segment [member]|2215153000|89342000|2018-09-30
-B|2018|Fintech, Reportable segment [member]|21440000|-6391000|2018-09-30
-B|2019|Crowdsourcing service, Reportable segments [member]|1325395000|-11612000|2019-09-30
-B|2019|Crowdmedia, Reportable segment [member]|1125105000|41906000|2019-09-30
-B|2019|Fintech, Reportable segment [member]|22805000|22223000|2019-09-30
-B|2020|Crowdsourcing service, Reportable segments [member]|39920000|-75425000|2020-09-30
-B|2020|Crowdmedia, Reportable segment [member]|512086000|50461000|2020-09-30
-B|2020|Fintech, Reportable segment [member]|34679000|18576000|2020-09-30
-B|2021|GAFA Media, Reportable segment [member]|224893000|106342000|2021-09-30
-B|2021|Fintech, Reportable segment [member]|78324000|18311000|2021-09-30
-B|2022|GAFA Media, Reportable segment [member]|442040000|259932000|2022-09-30
-B|2022|Fintech, Reportable segment [member]|181845000|24156000|2022-09-30
-B|2023|Digital, Reportable segment [member]|185032000|25400000|2023-09-30
-B|2023|Fintech, Reportable segment [member]|480431000|78672000|2023-09-30
+#|3691|株式会社デジタルプラス|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-09-30 · 9 FYs
+B|2017|Cloud service|4324818000|720374000|2017-09-30
+B|2017|Fintech|11138000|-9906000|2017-09-30
+B|2018|Crowdsourcing service|2084461000|130305000|2018-09-30
+B|2018|Crowdmedia|2215153000|89342000|2018-09-30
+B|2018|Fintech|21440000|-6391000|2018-09-30
+B|2019|Crowdsourcing service|1325395000|-11612000|2019-09-30
+B|2019|Crowdmedia|1125105000|41906000|2019-09-30
+B|2019|Fintech|22805000|22223000|2019-09-30
+B|2020|Crowdsourcing service|39920000|-75425000|2020-09-30
+B|2020|Crowdmedia|512086000|50461000|2020-09-30
+B|2020|Fintech|34679000|18576000|2020-09-30
+B|2021|GAFA Media|224893000|106342000|2021-09-30
+B|2021|Fintech|78324000|18311000|2021-09-30
+B|2022|GAFA Media|442040000|259932000|2022-09-30
+B|2022|Fintech|181845000|24156000|2022-09-30
+B|2023|Digital|185032000|25400000|2023-09-30
+B|2023|Fintech|480431000|78672000|2023-09-30
 B|2024|Fintech|629237000|212571000|2024-09-30
 B|2024|Digital marketing|209262000|149160000|2024-09-30
 B|2025|Fintech|852464000|316009000|2025-09-30

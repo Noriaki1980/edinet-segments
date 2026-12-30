@@ -1,14 +1,14 @@
-#|2991|株式会社ランドネット|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-07-31 · 7 FYs
-B|2020|Real estate buying and selling, Reportable segment [member]|35240241000|2333772000|2020-07-31
-B|2020|Real estate leasing and management, Reportable segment [member]|533740000|89837000|2020-07-31
-B|2021|Real estate buying and selling, Reportable segment [member]|40518520000|2911570000|2021-07-31
-B|2021|Real estate leasing and management, Reportable segment [member]|644488000|135783000|2021-07-31
-B|2022|Real estate buying and selling, Reportable segment [member]|51153827000|3659512000|2022-07-31
-B|2022|Real estate leasing and management, Reportable segment [member]|716915000|157146000|2022-07-31
-B|2023|Real estate buying and selling, Reportable segment [member]|62759178000|4317075000|2023-07-31
-B|2023|Real estate leasing and management, Reportable segment [member]|888434000|137775000|2023-07-31
+#|2991|株式会社ランドネット|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-07-31 · 7 FYs
+B|2020|Real estate buying and selling|35240241000|2333772000|2020-07-31
+B|2020|Real estate leasing and management|533740000|89837000|2020-07-31
+B|2021|Real estate buying and selling|40518520000|2911570000|2021-07-31
+B|2021|Real estate leasing and management|644488000|135783000|2021-07-31
+B|2022|Real estate buying and selling|51153827000|3659512000|2022-07-31
+B|2022|Real estate leasing and management|716915000|157146000|2022-07-31
+B|2023|Real estate buying and selling|62759178000|4317075000|2023-07-31
+B|2023|Real estate leasing and management|888434000|137775000|2023-07-31
 B|2024|Real estate buying and selling|76696687000|5952366000|2024-07-31
-B|2024|Real estate leasing and management, Reportable segment [member]|1094250000|141331000|2024-07-31
+B|2024|Real estate leasing and management|1094250000|141331000|2024-07-31
 B|2025|Real estate buying and selling|94713923000|7661164000|2025-07-31
 B|2025|Real estate leasing and management|1278804000|153400000|2025-07-31
 B|2026|Real estate buying and selling|108513000000|8415000000|2026-07-31

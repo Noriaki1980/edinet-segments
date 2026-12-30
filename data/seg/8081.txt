@@ -1,4 +1,4 @@
-#|8081|株式会社カナデン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8081|株式会社カナデン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Factory Automation Systems|45820000000|2492000000|2018-03-31
 B|2018|Building Facilities|17476000000|467000000|2018-03-31
 B|2018|Infrastructure|29962000000|590000000|2018-03-31

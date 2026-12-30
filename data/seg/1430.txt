@@ -1,4 +1,4 @@
-#|1430|ファーストコーポレーション株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 4 FYs
+#|1430|ファーストコーポレーション株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 4 FYs
 B|2023|Construction|19796245000|2242291000|2023-05-31
 B|2023|Real estate business|4994660000|683560000|2023-05-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|752616000|3265000|2023-05-31
@@ -9,5 +9,5 @@ B|2025|Construction|22641242000|1740950000|2025-05-31
 B|2025|Real estate business|20274663000|2187394000|2025-05-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|278401000|-234508000|2025-05-31
 B|2026|Construction|27224836000|3036483000|2026-05-31
-B|2026|Real estate business, Reportable segment [member]|8817082000|1106587000|2026-05-31
+B|2026|Real estate business|8817082000|1106587000|2026-05-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|375562000|-23200000|2026-05-31

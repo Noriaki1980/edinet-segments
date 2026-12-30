@@ -1,20 +1,20 @@
-#|3073|株式会社ＤＤグループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-02-28 · 9 FYs
-B|2019|Restaurant business Reportable segments [member]|41637055000|3018320000|2019-02-28
-B|2019|Amusement Reportable segments|9336128000|1686602000|2019-02-28
-B|2020|Restaurant business, Reportable segment [member]|47507741000|2750135000|2020-02-28
-B|2020|Amusement, Reportable segment [member]|9862157000|1948328000|2020-02-28
-B|2020|Restaurant business, Reportable segment [member]|47507741000|2750135000|2020-02-29
-B|2020|Amusement, Reportable segment [member]|9862157000|1948328000|2020-02-29
-B|2021|Restaurant business, Reportable segment [member]|17760348000|-7015575000|2021-02-28
-B|2021|Amusement, Reportable segment [member]|4550681000|-1176824000|2021-02-28
-B|2021|Real estate service business, Reportable segment [member]|1172146000|96097000|2021-02-28
-B|2022|Restaurant and Amusement business Reportable segments|17515000000|-6399000000|2022-02-28
+#|3073|株式会社ＤＤグループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-02-28 · 9 FYs
+B|2019|Restaurant business|41637055000|3018320000|2019-02-28
+B|2019|Amusement|9336128000|1686602000|2019-02-28
+B|2020|Restaurant business|47507741000|2750135000|2020-02-28
+B|2020|Amusement|9862157000|1948328000|2020-02-28
+B|2020|Restaurant business|47507741000|2750135000|2020-02-29
+B|2020|Amusement|9862157000|1948328000|2020-02-29
+B|2021|Restaurant business|17760348000|-7015575000|2021-02-28
+B|2021|Amusement|4550681000|-1176824000|2021-02-28
+B|2021|Real estate service business|1172146000|96097000|2021-02-28
+B|2022|Restaurant and Amusement business|17515000000|-6399000000|2022-02-28
 B|2022|Hotel and Real estate business|1838000000|483000000|2022-02-28
-B|2023|Restaurant and Amusement business Reportable segments|29463000000|873000000|2023-02-28
+B|2023|Restaurant and Amusement business|29463000000|873000000|2023-02-28
 B|2023|Hotel and Real estate business|2772000000|846000000|2023-02-28
-B|2024|Restaurant and Amusement business Reportable segments [member]|34729000000|4195000000|2024-02-28
+B|2024|Restaurant and Amusement business|34729000000|4195000000|2024-02-28
 B|2024|Hotel and Real estate business|2349000000|341000000|2024-02-28
-B|2024|Restaurant and Amusement business Reportable segments|34729000000|4195000000|2024-02-29
+B|2024|Restaurant and Amusement business|34729000000|4195000000|2024-02-29
 B|2024|Hotel and Real estate business|2349000000|341000000|2024-02-29
-B|2025|Restaurant and Amusement business Reportable segments [member]|36471000000|5000000000|2025-02-28
+B|2025|Restaurant and Amusement business|36471000000|5000000000|2025-02-28
 B|2025|Hotel and Real estate business|2106000000|174000000|2025-02-28

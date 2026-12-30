@@ -1,20 +1,20 @@
-#|9417|株式会社スマートバリュー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 8 FYs
-B|2019|Cloud solution business, Reportable segments [member]|3962244000|312380000|2019-06-30
-B|2019|Mobile business, Reportable segments [member]|3780812000|462405000|2019-06-30
-B|2020|Cloud solution business, Reportable segments [member]|3736579000|84953000|2020-06-30
-B|2020|Mobile business, Reportable segments [member]|2222082000|240649000|2020-06-30
-B|2021|Digital government, Reportable segment [member]|1732547000|163864000|2021-06-30
-B|2021|Mobility services, Reportable segment [member]|1713630000|-276272000|2021-06-30
+#|9417|株式会社スマートバリュー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 8 FYs
+B|2019|Cloud solution business|3962244000|312380000|2019-06-30
+B|2019|Mobile business|3780812000|462405000|2019-06-30
+B|2020|Cloud solution business|3736579000|84953000|2020-06-30
+B|2020|Mobile business|2222082000|240649000|2020-06-30
+B|2021|Digital government|1732547000|163864000|2021-06-30
+B|2021|Mobility services|1713630000|-276272000|2021-06-30
 B|2022|Digital government|2249199000|228026000|2022-06-30
 B|2022|Mobility services|1556174000|233098000|2022-06-30
 B|2023|Digital government|1948978000|406901000|2023-06-30
 B|2023|Mobility services|1555345000|288212000|2023-06-30
 B|2023|SmartVenue|369025000|-268216000|2023-06-30
 B|2024|Digital government|1711288000|245114000|2024-06-30
-B|2024|Mobility services, Reportable segment [member]|1462227000|193686000|2024-06-30
+B|2024|Mobility services|1462227000|193686000|2024-06-30
 B|2024|SmartVenue|641203000|-271419000|2024-06-30
-B|2025|Digital government, Reportable segment [member]|1743093000|169991000|2025-06-30
-B|2025|Mobility services, Reportable segment [member]|1103019000|176849000|2025-06-30
+B|2025|Digital government|1743093000|169991000|2025-06-30
+B|2025|Mobility services|1103019000|176849000|2025-06-30
 B|2025|SmartVenue|1515756000|-320679000|2025-06-30
-B|2026|Mobility services, Reportable segment [member]|1143834000|205414000|2026-06-30
-B|2026|SmartVenue, Reportable segment [member]|4720428000|270842000|2026-06-30
+B|2026|Mobility services|1143834000|205414000|2026-06-30
+B|2026|SmartVenue|4720428000|270842000|2026-06-30

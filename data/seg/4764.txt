@@ -1,18 +1,18 @@
-#|4764|Ｎｅｘｕｓ　Ｂａｎｋ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-12-31 · 7 FYs
-B|2017|IT service, Reportable segment [member]|136722000|9031000|2017-01-31
-B|2017|Building lease, Reportable segments [member]|11411000|8699000|2017-01-31
-B|2018|IT service, Reportable segment [member]|73418000|-49586000|2018-01-31
-B|2018|Building lease, Reportable segments [member]|42206000|28885000|2018-01-31
-B|2018|Financial services, Reportable segments [member]|267079000|10542000|2018-01-31
-B|2018|Investment banking, Reportable segment [member]|313501000|-32343000|2018-12-31
-B|2018|IT service, Reportable segment [member]|216744000|34703000|2018-12-31
-B|2019|Investment banking, Reportable segment [member]|313501000|-32343000|2019-01-31
-B|2019|IT service, Reportable segment [member]|216744000|34703000|2019-01-31
-B|2019|Investment banking, Reportable segment [member]|602170000|-115430000|2019-12-31
-B|2019|IT service, Reportable segment [member]|225641000|59359000|2019-12-31
-B|2020|Fintech Business, Reportable segment [member]|3601857000|623692000|2020-12-31
-B|2020|IT Solution, Reportable segment [member]|220944000|42500000|2020-12-31
+#|4764|Ｎｅｘｕｓ　Ｂａｎｋ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-12-31 · 7 FYs
+B|2017|IT service|136722000|9031000|2017-01-31
+B|2017|Building lease|11411000|8699000|2017-01-31
+B|2018|IT service|73418000|-49586000|2018-01-31
+B|2018|Building lease|42206000|28885000|2018-01-31
+B|2018|Financial services|267079000|10542000|2018-01-31
+B|2018|Investment banking|313501000|-32343000|2018-12-31
+B|2018|IT service|216744000|34703000|2018-12-31
+B|2019|Investment banking|313501000|-32343000|2019-01-31
+B|2019|IT service|216744000|34703000|2019-01-31
+B|2019|Investment banking|602170000|-115430000|2019-12-31
+B|2019|IT service|225641000|59359000|2019-12-31
+B|2020|Fintech Business|3601857000|623692000|2020-12-31
+B|2020|IT Solution|220944000|42500000|2020-12-31
 B|2020|Other|52000000|47217000|2020-12-31
-B|2021|Fintech Business, Reportable segment [member]|21830000000|5007000000|2021-12-31
-B|2021|IT Solution, Reportable segment [member]|184000000|20000000|2021-12-31
+B|2021|Fintech Business|21830000000|5007000000|2021-12-31
+B|2021|IT Solution|184000000|20000000|2021-12-31
 B|2021|Other|60000000|55000000|2021-12-31

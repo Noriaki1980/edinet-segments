@@ -1,15 +1,15 @@
-#|7189|株式会社　西日本フィナンシャルホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Banking, Reportable segments [member]|129286000000|41801000000|2018-03-31
+#|7189|株式会社　西日本フィナンシャルホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Banking|129286000000|41801000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13326000000|11143000000|2018-03-31
-B|2019|Banking, Reportable segments [member]|131713000000|29810000000|2019-03-31
+B|2019|Banking|131713000000|29810000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12027000000|10152000000|2019-03-31
-B|2020|Banking, Reportable segments [member]|129080000000|23402000000|2020-03-31
+B|2020|Banking|129080000000|23402000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12618000000|10635000000|2020-03-31
-B|2021|Banking, Reportable segments [member]|122757000000|21167000000|2021-03-31
+B|2021|Banking|122757000000|21167000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12192000000|10023000000|2021-03-31
-B|2022|Banking, Reportable segments [member]|125391000000|32367000000|2022-03-31
+B|2022|Banking|125391000000|32367000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13093000000|11681000000|2022-03-31
-B|2023|Banking, Reportable segments [member]|134704000000|20773000000|2023-03-31
+B|2023|Banking|134704000000|20773000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25743000000|21557000000|2023-03-31
 B|2024|Banking|160848000000|28285000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24746000000|15576000000|2024-03-31

@@ -1,12 +1,12 @@
-#|5952|アマテイ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|For construction and packing, Reportable segments[member]|4070806000|291268000|2018-03-31
-B|2018|For electric and transportation, Reportable segments[member]|1072803000|24553000|2018-03-31
-B|2019|For construction and packing, Reportable segments[member]|4208429000|191082000|2019-03-31
-B|2019|For electric and transportation, Reportable segments[member]|1161903000|45423000|2019-03-31
-B|2020|For construction and packing, Reportable segments[member]|4245231000|201588000|2020-03-31
-B|2020|For electric and transportation, Reportable segments[member]|1193592000|42451000|2020-03-31
-B|2021|For construction and packing, Reportable segments[member]|3399037000|168038000|2021-03-31
-B|2021|For electric and transportation, Reportable segments[member]|1002294000|38334000|2021-03-31
+#|5952|アマテイ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|For construction and packing|4070806000|291268000|2018-03-31
+B|2018|For electric and transportation|1072803000|24553000|2018-03-31
+B|2019|For construction and packing|4208429000|191082000|2019-03-31
+B|2019|For electric and transportation|1161903000|45423000|2019-03-31
+B|2020|For construction and packing|4245231000|201588000|2020-03-31
+B|2020|For electric and transportation|1193592000|42451000|2020-03-31
+B|2021|For construction and packing|3399037000|168038000|2021-03-31
+B|2021|For electric and transportation|1002294000|38334000|2021-03-31
 B|2022|For construction and packing|3832498000|139162000|2022-03-31
 B|2022|For electric and transportation|1252444000|64402000|2022-03-31
 B|2023|For construction and packing|4193813000|313367000|2023-03-31

@@ -1,27 +1,27 @@
-#|6651|日東工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Switchboard related manufacturing, Reportable segments[member]|74053000000|4603000000|2018-03-31
-B|2018|Telecommunication related distribution, Reportable segments[member]|31619000000|1033000000|2018-03-31
-B|2018|Work and service, Reportable segments[member]|2407000000|112000000|2018-03-31
-B|2019|Switchboard related manufacturing, Reportable segments[member]|78569000000|5543000000|2019-03-31
-B|2019|Telecommunication related distribution, Reportable segments[member]|32910000000|932000000|2019-03-31
-B|2019|Work and service, Reportable segments[member]|2719000000|218000000|2019-03-31
-B|2019|Electronic components business, Reportable segments [member]|2785000000|-235000000|2019-03-31
-B|2020|Switchboard related manufacturing, Reportable segments[member]|83866000000|10113000000|2020-03-31
-B|2020|Electronic components business, Reportable segments [member]|11954000000|1011000000|2020-03-31
-B|2020|Telecommunication related distribution, Reportable segments[member]|40774000000|1070000000|2020-03-31
-B|2020|Work and service, Reportable segments[member]|2827000000|204000000|2020-03-31
-B|2021|Switchboard related manufacturing, Reportable segments[member]|74015000000|9432000000|2021-03-31
-B|2021|Electronic components business, Reportable segments [member]|11194000000|689000000|2021-03-31
-B|2021|Telecommunication related distribution, Reportable segments[member]|49893000000|1943000000|2021-03-31
-B|2021|Work and service, Reportable segments[member]|2799000000|251000000|2021-03-31
+#|6651|日東工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Switchboard related manufacturing|74053000000|4603000000|2018-03-31
+B|2018|Telecommunication related distribution|31619000000|1033000000|2018-03-31
+B|2018|Work and service|2407000000|112000000|2018-03-31
+B|2019|Switchboard related manufacturing|78569000000|5543000000|2019-03-31
+B|2019|Telecommunication related distribution|32910000000|932000000|2019-03-31
+B|2019|Work and service|2719000000|218000000|2019-03-31
+B|2019|Electronic components business|2785000000|-235000000|2019-03-31
+B|2020|Switchboard related manufacturing|83866000000|10113000000|2020-03-31
+B|2020|Electronic components business|11954000000|1011000000|2020-03-31
+B|2020|Telecommunication related distribution|40774000000|1070000000|2020-03-31
+B|2020|Work and service|2827000000|204000000|2020-03-31
+B|2021|Switchboard related manufacturing|74015000000|9432000000|2021-03-31
+B|2021|Electronic components business|11194000000|689000000|2021-03-31
+B|2021|Telecommunication related distribution|49893000000|1943000000|2021-03-31
+B|2021|Work and service|2799000000|251000000|2021-03-31
 B|2022|Electrical and telecommunications infrastructure-related manufacturing, construction and service business|77513000000|6485000000|2022-03-31
-B|2022|Electronic parts-related manufacturing business, Reportable segment [member]|14029000000|1039000000|2022-03-31
+B|2022|Electronic parts-related manufacturing business|14029000000|1039000000|2022-03-31
 B|2022|Electrical and telecommunications infrastructure-related distribution business|41192000000|1078000000|2022-03-31
-B|2023|Electrical and telecommunications infrastructure-related manufacturing, construction and service business, Reportable segment [member]|85501000000|6188000000|2023-03-31
+B|2023|Electrical and telecommunications infrastructure-related manufacturing, construction and service business|85501000000|6188000000|2023-03-31
 B|2023|Electronic parts-related manufacturing business|15244000000|356000000|2023-03-31
 B|2023|Electrical and telecommunications infrastructure-related distribution business|45952000000|1579000000|2023-03-31
 B|2024|Electrical and telecommunications infrastructure-related manufacturing, construction and service business|95132000000|9166000000|2024-03-31
-B|2024|Electronic parts-related manufacturing business, Reportable segment [member]|14601000000|872000000|2024-03-31
+B|2024|Electronic parts-related manufacturing business|14601000000|872000000|2024-03-31
 B|2024|Electrical and telecommunications infrastructure-related distribution business|50975000000|1912000000|2024-03-31
 B|2025|Electrical and telecommunications infrastructure-related manufacturing, construction and service business|114230000000|10253000000|2025-03-31
 B|2025|Electronic parts-related manufacturing business|14406000000|959000000|2025-03-31

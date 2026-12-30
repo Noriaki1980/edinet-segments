@@ -1,16 +1,16 @@
-#|2934|ジェイフロンティア株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 5 FYs
-B|2022|Medical care sales business, Reportable segment [member]|4988568000|339874000|2022-05-31
+#|2934|ジェイフロンティア株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 5 FYs
+B|2022|Medical care sales business|4988568000|339874000|2022-05-31
 B|2022|Healthcare marketing business|3844864000|37454000|2022-05-31
-B|2022|Healthcare sales business, Reportable segment [member]|3043248000|779434000|2022-05-31
+B|2022|Healthcare sales business|3043248000|779434000|2022-05-31
 B|2023|Medical care sales business|7675468000|-1098735000|2023-05-31
 B|2023|Healthcare marketing business|5058321000|39261000|2023-05-31
 B|2023|Healthcare sales business|4110782000|-28474000|2023-05-31
-B|2024|Medical care sales business, Reportable segment [member]|6837714000|-257552000|2024-05-31
+B|2024|Medical care sales business|6837714000|-257552000|2024-05-31
 B|2024|Healthcare sales business|4546313000|163423000|2024-05-31
 B|2024|Healthcare marketing business|6330876000|129063000|2024-05-31
 B|2025|Medical care sales business|5735197000|507531000|2025-05-31
 B|2025|Healthcare sales business|6082339000|41819000|2025-05-31
 B|2025|Healthcare marketing business|9686959000|127176000|2025-05-31
-B|2026|Medical care sales business, Reportable segment [member]|5283802000|483550000|2026-05-31
+B|2026|Medical care sales business|5283802000|483550000|2026-05-31
 B|2026|Healthcare sales business|5383857000|-44552000|2026-05-31
 B|2026|Healthcare marketing business|11568326000|236800000|2026-05-31

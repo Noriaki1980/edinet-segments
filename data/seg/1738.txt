@@ -1,16 +1,16 @@
-#|1738|株式会社ニットー|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Construction work, Reportable segments[member]|5493914000|300878000|2018-03-31
-B|2018|Housing related service, Reportable segments[member]|1123033000|127979000|2018-03-31
-B|2018|Building maintenance, Reportable segments[member]|1748986000|159492000|2018-03-31
-B|2019|Construction work, Reportable segments[member]|5932610000|324196000|2019-03-31
-B|2019|Housing related service, Reportable segments[member]|1147042000|149576000|2019-03-31
-B|2019|Building maintenance, Reportable segments[member]|1805163000|145702000|2019-03-31
-B|2020|Construction work, Reportable segments[member]|6190126000|319621000|2020-03-31
-B|2020|Housing related service, Reportable segments[member]|1161519000|153493000|2020-03-31
-B|2020|Building maintenance, Reportable segments[member]|1714994000|106210000|2020-03-31
-B|2021|Construction work, Reportable segments[member]|5852194000|247811000|2021-03-31
-B|2021|Housing related service, Reportable segments[member]|1097760000|157260000|2021-03-31
-B|2021|Building maintenance, Reportable segments[member]|1668942000|146627000|2021-03-31
+#|1738|株式会社ニットー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Construction work|5493914000|300878000|2018-03-31
+B|2018|Housing related service|1123033000|127979000|2018-03-31
+B|2018|Building maintenance|1748986000|159492000|2018-03-31
+B|2019|Construction work|5932610000|324196000|2019-03-31
+B|2019|Housing related service|1147042000|149576000|2019-03-31
+B|2019|Building maintenance|1805163000|145702000|2019-03-31
+B|2020|Construction work|6190126000|319621000|2020-03-31
+B|2020|Housing related service|1161519000|153493000|2020-03-31
+B|2020|Building maintenance|1714994000|106210000|2020-03-31
+B|2021|Construction work|5852194000|247811000|2021-03-31
+B|2021|Housing related service|1097760000|157260000|2021-03-31
+B|2021|Building maintenance|1668942000|146627000|2021-03-31
 B|2022|Construction work|6279087000|278783000|2022-03-31
 B|2022|Housing related service|1250316000|178521000|2022-03-31
 B|2022|Building maintenance|1776390000|199868000|2022-03-31
@@ -23,6 +23,6 @@ B|2024|Building maintenance|1844015000|158157000|2024-03-31
 B|2025|Construction work|7081567000|213616000|2025-03-31
 B|2025|Housing related service|1357391000|167588000|2025-03-31
 B|2025|Building maintenance|1889699000|169856000|2025-03-31
-B|2026|Construction work, Reportable segments[member]|7736240000|399611000|2026-03-31
+B|2026|Construction work|7736240000|399611000|2026-03-31
 B|2026|Housing related service|1356429000|171052000|2026-03-31
 B|2026|Building maintenance|1995816000|158013000|2026-03-31

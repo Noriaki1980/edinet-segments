@@ -1,14 +1,14 @@
-#|9605|東映株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Image related, Reportable segments [member]|81956000000|13899000000|2018-03-31
-B|2018|Picture show business, Reportable segments[member]|20533000000|1902000000|2018-03-31
-B|2018|Special event related, Reportable segments[member]|8521000000|1135000000|2018-03-31
-B|2018|Sightseeing real estate, Reportable segments[member]|6440000000|2852000000|2018-03-31
-B|2018|Architecture interior, Reportable segment [member]|6866000000|259000000|2018-03-31
-B|2019|Image related, Reportable segments [member]|93805000000|19298000000|2019-03-31
-B|2019|Picture show business, Reportable segments[member]|21430000000|1876000000|2019-03-31
-B|2019|Special event related, Reportable segments[member]|8166000000|1179000000|2019-03-31
-B|2019|Sightseeing real estate, Reportable segments[member]|6517000000|2900000000|2019-03-31
-B|2019|Architecture interior, Reportable segment [member]|7119000000|313000000|2019-03-31
+#|9605|東映株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Image related|81956000000|13899000000|2018-03-31
+B|2018|Picture show business|20533000000|1902000000|2018-03-31
+B|2018|Special event related|8521000000|1135000000|2018-03-31
+B|2018|Sightseeing real estate|6440000000|2852000000|2018-03-31
+B|2018|Architecture interior|6866000000|259000000|2018-03-31
+B|2019|Image related|93805000000|19298000000|2019-03-31
+B|2019|Picture show business|21430000000|1876000000|2019-03-31
+B|2019|Special event related|8166000000|1179000000|2019-03-31
+B|2019|Sightseeing real estate|6517000000|2900000000|2019-03-31
+B|2019|Architecture interior|7119000000|313000000|2019-03-31
 B|2020|Image related|93843000000|19250000000|2020-03-31
 B|2020|Picture show business|21547000000|1801000000|2020-03-31
 B|2020|Special event related|8182000000|1057000000|2020-03-31

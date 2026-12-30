@@ -1,28 +1,28 @@
-#|2533|オエノンホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Liquor, Reportable segments[member]|70450000000|211000000|2017-12-31
-B|2017|Starch for processing, Reportable segments[member]|3772000000|241000000|2017-12-31
-B|2017|Enzymatic medicine, Reportable segments[member]|4162000000|1155000000|2017-12-31
-B|2017|Real estate, Reportable segments [member]|334000000|234000000|2017-12-31
+#|2533|オエノンホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Liquor|70450000000|211000000|2017-12-31
+B|2017|Starch for processing|3772000000|241000000|2017-12-31
+B|2017|Enzymatic medicine|4162000000|1155000000|2017-12-31
+B|2017|Real estate|334000000|234000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20000000|10000000|2017-12-31
-B|2018|Liquor, Reportable segments[member]|68839000000|213000000|2018-12-31
-B|2018|Starch for processing, Reportable segments[member]|3871000000|94000000|2018-12-31
-B|2018|Enzymatic medicine, Reportable segments[member]|4096000000|1087000000|2018-12-31
-B|2018|Real estate, Reportable segments [member]|325000000|178000000|2018-12-31
+B|2018|Liquor|68839000000|213000000|2018-12-31
+B|2018|Starch for processing|3871000000|94000000|2018-12-31
+B|2018|Enzymatic medicine|4096000000|1087000000|2018-12-31
+B|2018|Real estate|325000000|178000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|18000000|8000000|2018-12-31
-B|2019|Liquor, Reportable segments[member]|67357000000|319000000|2019-12-31
-B|2019|Enzymatic medicine, Reportable segments[member]|3986000000|1090000000|2019-12-31
-B|2019|Starch for processing, Reportable segments[member]|3708000000|136000000|2019-12-31
-B|2019|Real estate, Reportable segments [member]|340000000|191000000|2019-12-31
+B|2019|Liquor|67357000000|319000000|2019-12-31
+B|2019|Enzymatic medicine|3986000000|1090000000|2019-12-31
+B|2019|Starch for processing|3708000000|136000000|2019-12-31
+B|2019|Real estate|340000000|191000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51000000|13000000|2019-12-31
-B|2020|Liquor, Reportable segments[member]|70412000000|1281000000|2020-12-31
-B|2020|Enzymatic medicine, Reportable segments[member]|3293000000|591000000|2020-12-31
-B|2020|Starch for processing, Reportable segments[member]|3582000000|148000000|2020-12-31
-B|2020|Real estate, Reportable segments [member]|351000000|186000000|2020-12-31
+B|2020|Liquor|70412000000|1281000000|2020-12-31
+B|2020|Enzymatic medicine|3293000000|591000000|2020-12-31
+B|2020|Starch for processing|3582000000|148000000|2020-12-31
+B|2020|Real estate|351000000|186000000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|72000000|13000000|2020-12-31
 B|2021|Liquor|71099000000|499000000|2021-12-31
 B|2021|Enzymatic medicine|3277000000|566000000|2021-12-31
 B|2021|Starch for processing|3810000000|-59000000|2021-12-31
-B|2021|Real estate, Reportable segments [member]|360000000|185000000|2021-12-31
+B|2021|Real estate|360000000|185000000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|71000000|14000000|2021-12-31
 B|2022|Liquor|72904000000|-961000000|2022-12-31
 B|2022|Enzymatic medicine|3395000000|370000000|2022-12-31
@@ -38,7 +38,7 @@ B|2024|Liquor|78715000000|2296000000|2024-12-31
 B|2024|Enzymatic medicine|4155000000|534000000|2024-12-31
 B|2024|Real estate|1144000000|604000000|2024-12-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|88000000|13000000|2024-12-31
-B|2025|Liquor, Reportable segments[member]|81570000000|2555000000|2025-12-31
+B|2025|Liquor|81570000000|2555000000|2025-12-31
 B|2025|Enzymatic medicine|4644000000|807000000|2025-12-31
-B|2025|Real estate, Reportable segments [member]|1322000000|763000000|2025-12-31
+B|2025|Real estate|1322000000|763000000|2025-12-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|92000000|9000000|2025-12-31

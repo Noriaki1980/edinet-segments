@@ -1,17 +1,17 @@
-#|4321|ケネディクス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2019-12-31 · 4 FYs
-B|2016|Asset management, Reportable segments[member]|7793000000|5302000000|2016-12-31
-B|2016|Property management business, Reportable segments [member]|2333000000|640000000|2016-12-31
-B|2016|Leasing operations business, Reportable segments [member]|3618000000|-42000000|2016-12-31
-B|2016|Real estate investment, Reportable segments [member]|9000000000|4727000000|2016-12-31
-B|2017|Asset management, Reportable segments[member]|11689000000|7914000000|2017-12-31
-B|2017|Property management business, Reportable segments [member]|2793000000|798000000|2017-12-31
-B|2017|Leasing operations business, Reportable segments [member]|3429000000|-263000000|2017-12-31
-B|2017|Real estate investment, Reportable segments [member]|8437000000|4799000000|2017-12-31
-B|2018|Asset management, Reportable segments[member]|9776000000|6228000000|2018-12-31
-B|2018|Property management business, Reportable segments [member]|3098000000|914000000|2018-12-31
-B|2018|Leasing operations business, Reportable segments [member]|3543000000|39000000|2018-12-31
-B|2018|Real estate investment, Reportable segments [member]|46953000000|8778000000|2018-12-31
-B|2019|Asset management, Reportable segments[member]|10679000000|7709000000|2019-12-31
-B|2019|Leasing operations business, Reportable segments [member]|4356000000|333000000|2019-12-31
-B|2019|Real estate investment, Reportable segments [member]|51482000000|7959000000|2019-12-31
-B|2019|Property management business, Reportable segments [member]|3808000000|1251000000|2019-12-31
+#|4321|ケネディクス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-12-31 · 4 FYs
+B|2016|Asset management|7793000000|5302000000|2016-12-31
+B|2016|Property management business|2333000000|640000000|2016-12-31
+B|2016|Leasing operations business|3618000000|-42000000|2016-12-31
+B|2016|Real estate investment|9000000000|4727000000|2016-12-31
+B|2017|Asset management|11689000000|7914000000|2017-12-31
+B|2017|Property management business|2793000000|798000000|2017-12-31
+B|2017|Leasing operations business|3429000000|-263000000|2017-12-31
+B|2017|Real estate investment|8437000000|4799000000|2017-12-31
+B|2018|Asset management|9776000000|6228000000|2018-12-31
+B|2018|Property management business|3098000000|914000000|2018-12-31
+B|2018|Leasing operations business|3543000000|39000000|2018-12-31
+B|2018|Real estate investment|46953000000|8778000000|2018-12-31
+B|2019|Asset management|10679000000|7709000000|2019-12-31
+B|2019|Leasing operations business|4356000000|333000000|2019-12-31
+B|2019|Real estate investment|51482000000|7959000000|2019-12-31
+B|2019|Property management business|3808000000|1251000000|2019-12-31

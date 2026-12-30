@@ -1,4 +1,4 @@
-#|3107|ダイワボウホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|3107|ダイワボウホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|IT Infrastructure Distribution Business|582700000000|9927000000|2018-03-31
 B|2018|Fiber Business|71021000000|3309000000|2018-03-31
 B|2018|Machine Tool And Automatic Packaging Machine Business|11972000000|931000000|2018-03-31

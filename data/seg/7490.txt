@@ -1,4 +1,4 @@
-#|7490|日新商事株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|7490|日新商事株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Oil-related business|57295562000|179166000|2018-03-31
 B|2018|Food business|1194570000|-91972000|2018-03-31
 B|2018|Real estate leasing business|576811000|394731000|2018-03-31

@@ -1,38 +1,38 @@
-#|3023|ラサ商事株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Resource and metal materials related, Reportable segments[member]|9142000000|428000000|2018-03-31
-B|2018|Industrial machinery and construction machinery related, Reportable segments[member]|7911000000|790000000|2018-03-31
-B|2018|Environment and facility related, Reportable segments [member]|1353000000|145000000|2018-03-31
-B|2018|Plant engineering and construction related, Reportable segments [member]|3843000000|185000000|2018-03-31
-B|2018|Chemicals related, Reportable segments[member]|6613000000|159000000|2018-03-31
-B|2018|Leasing related, Reportable segments[member]|212000000|154000000|2018-03-31
-B|2019|Resource and metal materials related, Reportable segments[member]|9562000000|437000000|2019-03-31
-B|2019|Industrial machinery and construction machinery related, Reportable segments[member]|8757000000|770000000|2019-03-31
-B|2019|Environment and facility related, Reportable segments [member]|1567000000|237000000|2019-03-31
-B|2019|Plant engineering and construction related, Reportable segments [member]|5029000000|265000000|2019-03-31
-B|2019|Chemicals related, Reportable segments[member]|6608000000|145000000|2019-03-31
-B|2019|Leasing related, Reportable segments[member]|230000000|173000000|2019-03-31
-B|2020|Resource and metal materials related, Reportable segments[member]|7083000000|205000000|2020-03-31
-B|2020|Industrial machinery and construction machinery related, Reportable segments[member]|8436000000|810000000|2020-03-31
-B|2020|Environment and facility related, Reportable segments [member]|2296000000|296000000|2020-03-31
-B|2020|Plant engineering and construction related, Reportable segments [member]|5269000000|338000000|2020-03-31
-B|2020|Chemicals related, Reportable segments[member]|5938000000|129000000|2020-03-31
-B|2020|Leasing related, Reportable segments[member]|239000000|193000000|2020-03-31
-B|2021|Resource and metal materials related, Reportable segments[member]|5156000000|15000000|2021-03-31
-B|2021|Industrial machinery and construction machinery related, Reportable segments[member]|8098000000|862000000|2021-03-31
-B|2021|Environment and facility related, Reportable segments [member]|2038000000|340000000|2021-03-31
-B|2021|Plant engineering and construction related, Reportable segments [member]|6144000000|685000000|2021-03-31
-B|2021|Chemicals related, Reportable segments[member]|5060000000|90000000|2021-03-31
-B|2021|Leasing related, Reportable segments[member]|229000000|195000000|2021-03-31
-B|2022|Resource and metal materials related, Reportable segments[member]|7670000000|358000000|2022-03-31
-B|2022|Industrial machinery and construction machinery related, Reportable segments[member]|8195000000|884000000|2022-03-31
-B|2022|Environment and facility related, Reportable segments [member]|1687000000|256000000|2022-03-31
-B|2022|Plant engineering and construction related, Reportable segments [member]|7190000000|721000000|2022-03-31
-B|2022|Chemicals related, Reportable segments[member]|6344000000|141000000|2022-03-31
-B|2022|Leasing related, Reportable segments[member]|241000000|187000000|2022-03-31
+#|3023|ラサ商事株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Resource and metal materials related|9142000000|428000000|2018-03-31
+B|2018|Industrial machinery and construction machinery related|7911000000|790000000|2018-03-31
+B|2018|Environment and facility related|1353000000|145000000|2018-03-31
+B|2018|Plant engineering and construction related|3843000000|185000000|2018-03-31
+B|2018|Chemicals related|6613000000|159000000|2018-03-31
+B|2018|Leasing related|212000000|154000000|2018-03-31
+B|2019|Resource and metal materials related|9562000000|437000000|2019-03-31
+B|2019|Industrial machinery and construction machinery related|8757000000|770000000|2019-03-31
+B|2019|Environment and facility related|1567000000|237000000|2019-03-31
+B|2019|Plant engineering and construction related|5029000000|265000000|2019-03-31
+B|2019|Chemicals related|6608000000|145000000|2019-03-31
+B|2019|Leasing related|230000000|173000000|2019-03-31
+B|2020|Resource and metal materials related|7083000000|205000000|2020-03-31
+B|2020|Industrial machinery and construction machinery related|8436000000|810000000|2020-03-31
+B|2020|Environment and facility related|2296000000|296000000|2020-03-31
+B|2020|Plant engineering and construction related|5269000000|338000000|2020-03-31
+B|2020|Chemicals related|5938000000|129000000|2020-03-31
+B|2020|Leasing related|239000000|193000000|2020-03-31
+B|2021|Resource and metal materials related|5156000000|15000000|2021-03-31
+B|2021|Industrial machinery and construction machinery related|8098000000|862000000|2021-03-31
+B|2021|Environment and facility related|2038000000|340000000|2021-03-31
+B|2021|Plant engineering and construction related|6144000000|685000000|2021-03-31
+B|2021|Chemicals related|5060000000|90000000|2021-03-31
+B|2021|Leasing related|229000000|195000000|2021-03-31
+B|2022|Resource and metal materials related|7670000000|358000000|2022-03-31
+B|2022|Industrial machinery and construction machinery related|8195000000|884000000|2022-03-31
+B|2022|Environment and facility related|1687000000|256000000|2022-03-31
+B|2022|Plant engineering and construction related|7190000000|721000000|2022-03-31
+B|2022|Chemicals related|6344000000|141000000|2022-03-31
+B|2022|Leasing related|241000000|187000000|2022-03-31
 B|2023|Resource and metal materials related|8249000000|841000000|2023-03-31
 B|2023|Industrial machinery and construction machinery related|8986000000|1104000000|2023-03-31
-B|2023|Environment and facility related, Reportable segments [member]|1800000000|267000000|2023-03-31
-B|2023|Plant engineering and construction related, Reportable segments [member]|3459000000|284000000|2023-03-31
+B|2023|Environment and facility related|1800000000|267000000|2023-03-31
+B|2023|Plant engineering and construction related|3459000000|284000000|2023-03-31
 B|2023|Chemicals related|6912000000|143000000|2023-03-31
 B|2023|Leasing related|248000000|203000000|2023-03-31
 B|2024|Resource and metal materials related|6441000000|399000000|2024-03-31
@@ -46,10 +46,10 @@ B|2025|Plant engineering and construction related|2389000000|144000000|2025-03-3
 B|2025|Resource and metal materials related|5478000000|177000000|2025-03-31
 B|2025|Environment and facility related|1858000000|370000000|2025-03-31
 B|2025|Chemicals related|6166000000|127000000|2025-03-31
-B|2025|Leasing related, Reportable segments[member]|255000000|204000000|2025-03-31
+B|2025|Leasing related|255000000|204000000|2025-03-31
 B|2026|Industrial machinery and construction machinery related|9990000000|1581000000|2026-03-31
 B|2026|Plant engineering and construction related|2595000000|163000000|2026-03-31
 B|2026|Leasing related|259000000|205000000|2026-03-31
 B|2026|Resource and metal materials related|5549000000|108000000|2026-03-31
-B|2026|Environment and facility related, Reportable segments [member]|3087000000|753000000|2026-03-31
+B|2026|Environment and facility related|3087000000|753000000|2026-03-31
 B|2026|Chemicals related|6718000000|127000000|2026-03-31

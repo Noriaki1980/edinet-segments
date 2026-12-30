@@ -1,4 +1,4 @@
-#|4735|株式会社京進|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+#|4735|株式会社京進|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
 B|2019|Cram School Business|10617131000|1704317000|2019-05-31
 B|2019|Language Education Business|2910713000|-167945000|2019-05-31
 B|2019|Nursing Care Business|6623855000|-46587000|2019-05-31
@@ -6,26 +6,26 @@ B|2020|Cram School Business|10557188000|1823855000|2020-05-31
 B|2020|Language Education Business|3168888000|-451107000|2020-05-31
 B|2020|Nursing Care Business|8299609000|-361221000|2020-05-31
 B|2020|Adjustments|1416000|-1185010000|2020-05-31
-B|2021|Cram School Business, Reportable segment [member]|10810136000|2009846000|2021-05-31
-B|2021|Language Education Business, Reportable segment [member]|2589775000|-784777000|2021-05-31
-B|2021|Nursing Care Business, Reportable segment [member]|9745111000|-132609000|2021-05-31
+B|2021|Cram School Business|10810136000|2009846000|2021-05-31
+B|2021|Language Education Business|2589775000|-784777000|2021-05-31
+B|2021|Nursing Care Business|9745111000|-132609000|2021-05-31
 B|2021|Adjustments|11000|-1015180000|2021-05-31
-B|2022|Cram School Business, Reportable segment [member]|11031380000|2186535000|2022-05-31
-B|2022|Language Education Business, Reportable segment [member]|2380260000|-692908000|2022-05-31
-B|2022|Nursing Care Business, Reportable segment [member]|10241979000|-252403000|2022-05-31
-B|2023|Cram School Business, Reportable segment [member]|10711213000|1840001000|2023-05-31
-B|2023|Language Education Business, Reportable segment [member]|3721738000|-144698000|2023-05-31
-B|2023|Nursing Care Business, Reportable segment [member]|10987232000|361375000|2023-05-31
+B|2022|Cram School Business|11031380000|2186535000|2022-05-31
+B|2022|Language Education Business|2380260000|-692908000|2022-05-31
+B|2022|Nursing Care Business|10241979000|-252403000|2022-05-31
+B|2023|Cram School Business|10711213000|1840001000|2023-05-31
+B|2023|Language Education Business|3721738000|-144698000|2023-05-31
+B|2023|Nursing Care Business|10987232000|361375000|2023-05-31
 B|2024|Cram School Business|10035079000|1406859000|2024-05-31
 B|2024|Language Education Business|4377703000|98062000|2024-05-31
 B|2024|Nursing Care Business|11686635000|834092000|2024-05-31
 B|2024|Adjustments|79000|-1465993000|2024-05-31
 B|2025|Cram School Business|9835155000|1166545000|2025-02-28
-B|2025|Language Education Business, Reportable segment [member]|4342761000|76328000|2025-02-28
-B|2025|Nursing Care Business, Reportable segment [member]|12277734000|846170000|2025-02-28
+B|2025|Language Education Business|4342761000|76328000|2025-02-28
+B|2025|Nursing Care Business|12277734000|846170000|2025-02-28
 B|2025|Cram School Business|9835155000|1166545000|2025-05-31
 B|2025|Language Education Business|4342761000|76328000|2025-05-31
-B|2025|Nursing Care Business, Reportable segment [member]|12277734000|846170000|2025-05-31
+B|2025|Nursing Care Business|12277734000|846170000|2025-05-31
 B|2026|Cram School Business|7710590000|1326088000|2026-02-28
-B|2026|Language Education Business, Reportable segment [member]|3333922000|25751000|2026-02-28
-B|2026|Nursing Care Business, Reportable segment [member]|9241778000|303152000|2026-02-28
+B|2026|Language Education Business|3333922000|25751000|2026-02-28
+B|2026|Nursing Care Business|9241778000|303152000|2026-02-28

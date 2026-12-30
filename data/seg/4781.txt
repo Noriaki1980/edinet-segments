@@ -1,4 +1,4 @@
-#|4781|日本ハウズイング株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-03-31 · 8 FYs
+#|4781|日本ハウズイング株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
 B|2017|MansionBusinessAdministration|45629000000|3854000000|2017-03-31
 B|2017|BuildingBusinessAdministration|10710000000|706000000|2017-03-31
 B|2017|RealEstateBusinessAdministration|5442000000|641000000|2017-03-31

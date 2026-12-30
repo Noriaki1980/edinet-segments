@@ -1,12 +1,12 @@
-#|8705|日産証券グループ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2020-03-31 · 4 FYs
-B|2017|Commodity exchange related, Reportable segments [member]|2523530000|-464827000|2017-03-31
-B|2017|Securities related, Reportable segments [member]|316654000|11110000|2017-03-31
-B|2018|Commodity exchange related, Reportable segments [member]|1984622000|-467063000|2018-03-31
-B|2018|Securities related, Reportable segments [member]|726471000|432646000|2018-03-31
+#|8705|日産証券グループ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
+B|2017|Commodity exchange related|2523530000|-464827000|2017-03-31
+B|2017|Securities related|316654000|11110000|2017-03-31
+B|2018|Commodity exchange related|1984622000|-467063000|2018-03-31
+B|2018|Securities related|726471000|432646000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|26337000|22251000|2018-03-31
-B|2019|Commodity exchange related, Reportable segments [member]|1576406000|-82350000|2019-03-31
-B|2019|Securities related, Reportable segments [member]|374866000|-28841000|2019-03-31
-B|2019|Daily futures contracts related, Reportable segment [member]|715213000|298003000|2019-03-31
-B|2020|Commodity exchange related, Reportable segments [member]|943858000|-580497000|2020-03-31
-B|2020|Securities related, Reportable segments [member]|199560000|-256275000|2020-03-31
-B|2020|Daily futures contracts related, Reportable segment [member]|1706724000|814495000|2020-03-31
+B|2019|Commodity exchange related|1576406000|-82350000|2019-03-31
+B|2019|Securities related|374866000|-28841000|2019-03-31
+B|2019|Daily futures contracts related|715213000|298003000|2019-03-31
+B|2020|Commodity exchange related|943858000|-580497000|2020-03-31
+B|2020|Securities related|199560000|-256275000|2020-03-31
+B|2020|Daily futures contracts related|1706724000|814495000|2020-03-31

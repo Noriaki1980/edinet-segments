@@ -1,9 +1,9 @@
-#|1433|ベステラ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-01-31 · 8 FYs
+#|1433|ベステラ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 8 FYs
 B|2019|plant dismantling|4761641000|1021748000|2019-01-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|165795000|32401000|2019-01-31
 B|2020|plant dismantling|3224539000|665565000|2020-01-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|211614000|43305000|2020-01-31
-B|2021|Plant dismantling, Reportable segment [member]|3414395000|665716000|2021-01-31
+B|2021|Plant dismantling|3414395000|665716000|2021-01-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|268468000|67059000|2021-01-31
 B|2022|Plant dismantling|5736886000|1301460000|2022-01-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|229996000|55740000|2022-01-31

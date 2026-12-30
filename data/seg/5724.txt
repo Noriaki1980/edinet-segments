@@ -1,4 +1,4 @@
-#|5724|株式会社アサカ理研|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
+#|5724|株式会社アサカ理研|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
 B|2018|Precious Metal Division|7849140000|203714000|2018-09-30
 B|2018|Environment Division|801099000|96474000|2018-09-30
 B|2018|System Division|102850000|24595000|2018-09-30

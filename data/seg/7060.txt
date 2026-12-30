@@ -1,39 +1,39 @@
-#|7060|ギークス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|IT job matching business, Reportable segment [member]|921007000|499725000|2018-03-31
-B|2018|IT human resource development business, Reportable segment [member]|161648000|34871000|2018-03-31
-B|2018|Game business, Reportable segment [member]|1266860000|170593000|2018-03-31
-B|2018|Video business, Reportable segment [member]|98093000|16216000|2018-03-31
-B|2018|Internet business, Reportable segment [member]|15458000|-86662000|2018-03-31
+#|7060|ギークス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|IT job matching business|921007000|499725000|2018-03-31
+B|2018|IT human resource development business|161648000|34871000|2018-03-31
+B|2018|Game business|1266860000|170593000|2018-03-31
+B|2018|Video business|98093000|16216000|2018-03-31
+B|2018|Internet business|15458000|-86662000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|118902000|-5846000|2018-03-31
-B|2019|IT job matching business, Reportable segment [member]|1101023000|566182000|2019-03-31
-B|2019|IT human resource development business, Reportable segment [member]|216133000|35229000|2019-03-31
-B|2019|Game business, Reportable segment [member]|1541184000|311667000|2019-03-31
-B|2019|Video business, Reportable segment [member]|128628000|35010000|2019-03-31
-B|2019|Internet business, Reportable segment [member]|63443000|-70581000|2019-03-31
-B|2020|IT job matching business, Reportable segment [member]|1329529000|719772000|2020-03-31
-B|2020|IT human resource development business, Reportable segment [member]|218294000|-4200000|2020-03-31
-B|2020|Game business, Reportable segment [member]|1789880000|323423000|2020-03-31
-B|2020|Video business, Reportable segment [member]|124889000|22987000|2020-03-31
-B|2020|Internet business, Reportable segment [member]|81715000|-47539000|2020-03-31
-B|2021|IT job matching business, Reportable segment [member]|1444289000|823498000|2021-03-31
-B|2021|IT human resource development business, Reportable segment [member]|100816000|-15615000|2021-03-31
-B|2021|Game business, Reportable segment [member]|1616506000|270112000|2021-03-31
-B|2021|X-Tech business, Reportable segment [member]|266204000|-12187000|2021-03-31
+B|2019|IT job matching business|1101023000|566182000|2019-03-31
+B|2019|IT human resource development business|216133000|35229000|2019-03-31
+B|2019|Game business|1541184000|311667000|2019-03-31
+B|2019|Video business|128628000|35010000|2019-03-31
+B|2019|Internet business|63443000|-70581000|2019-03-31
+B|2020|IT job matching business|1329529000|719772000|2020-03-31
+B|2020|IT human resource development business|218294000|-4200000|2020-03-31
+B|2020|Game business|1789880000|323423000|2020-03-31
+B|2020|Video business|124889000|22987000|2020-03-31
+B|2020|Internet business|81715000|-47539000|2020-03-31
+B|2021|IT job matching business|1444289000|823498000|2021-03-31
+B|2021|IT human resource development business|100816000|-15615000|2021-03-31
+B|2021|Game business|1616506000|270112000|2021-03-31
+B|2021|X-Tech business|266204000|-12187000|2021-03-31
 B|2022|IT job matching business|1814443000|996534000|2022-03-31
 B|2022|Game business|3153713000|584016000|2022-03-31
 B|2022|X-Tech business|304296000|15054000|2022-03-31
 B|2022|Seed Techbusiness|116194000|-26880000|2022-03-31
-B|2023|IT job matching business, Reportable segment [member]|12755089000|1060457000|2023-03-31
+B|2023|IT job matching business|12755089000|1060457000|2023-03-31
 B|2023|Game business|2896010000|121198000|2023-03-31
 B|2023|Seed Techbusiness|163391000|-31652000|2023-03-31
 B|2023|X-Tech business|183346000|39688000|2023-03-31
-B|2024|IT job matching business(domestic), Reportable segment [member]|14066896000|1143739000|2024-03-31
+B|2024|IT job matching business(domestic)|14066896000|1143739000|2024-03-31
 B|2024|IT job matching business(overseas)|7162173000|-135083000|2024-03-31
 B|2024|Game business|2111376000|-356674000|2024-03-31
 B|2024|Seed Techbusiness|270942000|-23132000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|128446000|4398000|2024-03-31
 B|2025|IT job matching business(domestic)|15343584000|1284091000|2025-03-31
-B|2025|IT job matching business(overseas), Reportable segment [member]|9414655000|-155854000|2025-03-31
+B|2025|IT job matching business(overseas)|9414655000|-155854000|2025-03-31
 B|2025|Seed Techbusiness|321903000|5702000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|82304000|-18658000|2025-03-31
 B|2026|IT job matching business(domestic)|16600755000|1397269000|2026-03-31

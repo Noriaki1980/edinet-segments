@@ -1,7 +1,7 @@
 #|6747|ＫＩホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2018-09-30 · 2 FYs
-B|2017|Transportation equipment related, Reportable segments[member]|20865000000|3609000000|2017-09-30
-B|2017|Electrical equipment related, Reportable segments[member]|22346000000|817000000|2017-09-30
-B|2017|Housing and environment related, Reportable segments[member]|1608000000|-103000000|2017-09-30
-B|2018|Transportation equipment related, Reportable segments[member]|22651000000|3621000000|2018-09-30
-B|2018|Electrical equipment related, Reportable segments[member]|22570000000|2138000000|2018-09-30
-B|2018|Housing and environment related, Reportable segments[member]|1567000000|-54000000|2018-09-30
+B|2017|Transportation equipment related|20865000000|3609000000|2017-09-30
+B|2017|Electrical equipment related|22346000000|817000000|2017-09-30
+B|2017|Housing and environment related|1608000000|-103000000|2017-09-30
+B|2018|Transportation equipment related|22651000000|3621000000|2018-09-30
+B|2018|Electrical equipment related|22570000000|2138000000|2018-09-30
+B|2018|Housing and environment related|1567000000|-54000000|2018-09-30

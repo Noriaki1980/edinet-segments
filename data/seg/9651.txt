@@ -1,10 +1,10 @@
-#|9651|日本プロセス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-05-31 · 9 FYs
-B|2018|Control Systems, Reportable segments[member]|1188278000|272279000|2018-05-31
-B|2018|Automotive Systems, Reportable segments [member]|1650153000|359417000|2018-05-31
-B|2018|Particular Information Systems, Reportable segments[member]|561209000|124005000|2018-05-31
-B|2018|Embedded Systems, Reportable segments[member]|798101000|195911000|2018-05-31
-B|2018|Industrial and Public Information Systems, Reportable segments[member]|1284324000|308798000|2018-05-31
-B|2018|IT management Services, Reportable segments[member]|807212000|100908000|2018-05-31
+#|9651|日本プロセス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Control Systems|1188278000|272279000|2018-05-31
+B|2018|Automotive Systems|1650153000|359417000|2018-05-31
+B|2018|Particular Information Systems|561209000|124005000|2018-05-31
+B|2018|Embedded Systems|798101000|195911000|2018-05-31
+B|2018|Industrial and Public Information Systems|1284324000|308798000|2018-05-31
+B|2018|IT management Services|807212000|100908000|2018-05-31
 B|2019|Control Systems|1290488000|287974000|2019-05-31
 B|2019|Automotive Systems|1867985000|420287000|2019-05-31
 B|2019|Particular Information Systems|594365000|107332000|2019-05-31

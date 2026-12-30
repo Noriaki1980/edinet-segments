@@ -1,4 +1,4 @@
-#|6151|日東工器株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6151|日東工器株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Quick Connect Couplings|12340000000|3321000000|2018-03-31
 B|2018|Machine Tools|9382000000|1305000000|2018-03-31
 B|2018|Air Compressors and Vacuum Pumps|4294000000|507000000|2018-03-31

@@ -1,4 +1,4 @@
-#|3853|アステリア株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2023-03-31 · 4 FYs
+#|3853|アステリア株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 4 FYs
 B|2020|Software business|2676809000|149724000|2020-03-31
 B|2020|Investment business|45651000|-7600000|2020-03-31
 B|2020|Adjustments|-45716000|-53000|2020-03-31

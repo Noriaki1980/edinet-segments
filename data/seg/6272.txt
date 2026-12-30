@@ -1,52 +1,52 @@
-#|6272|レオン自動機株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Japan, food processing machinery manufacturing and sales[member]|11161501000|3273329000|2018-03-31
-B|2018|North and South America, food processing machinery manufacturing and sales[member]|2006251000|111511000|2018-03-31
-B|2018|Europe, food processing machinery manufacturing and sales[member]|2887631000|265995000|2018-03-31
-B|2018|Asia, food processing machinery manufacturing and sales[member]|3286151000|1023449000|2018-03-31
-B|2018|Food processing machinery manufacturing and sales [member]|19341535000|4674286000|2018-03-31
-B|2018|North and South America, grocery manufacturing and sales[member]|8080766000|508004000|2018-03-31
-B|2018|Japan, grocery manufacturing and sales[member]|490327000|88987000|2018-03-31
-B|2018|Grocery manufacturing and sales [member]|8571094000|596992000|2018-03-31
-B|2019|Japan, food processing machinery manufacturing and sales[member]|12914961000|3662589000|2019-03-31
-B|2019|North and South America, food processing machinery manufacturing and sales[member]|2029543000|102185000|2019-03-31
-B|2019|Europe, food processing machinery manufacturing and sales[member]|3307657000|99756000|2019-03-31
-B|2019|Asia, food processing machinery manufacturing and sales[member]|2921945000|1166867000|2019-03-31
-B|2019|Food processing machinery manufacturing and sales [member]|21174108000|5031398000|2019-03-31
-B|2019|North and South America, grocery manufacturing and sales[member]|6789399000|41582000|2019-03-31
-B|2019|Japan, grocery manufacturing and sales[member]|469309000|55767000|2019-03-31
-B|2019|Grocery manufacturing and sales [member]|7258709000|97349000|2019-03-31
-B|2020|Japan, food processing machinery manufacturing and sales[member]|10858389000|2705456000|2020-03-31
-B|2020|North and South America, food processing machinery manufacturing and sales[member]|2231689000|79206000|2020-03-31
-B|2020|Europe, food processing machinery manufacturing and sales[member]|3322105000|270906000|2020-03-31
-B|2020|Asia, food processing machinery manufacturing and sales[member]|3552686000|1247657000|2020-03-31
-B|2020|Food processing machinery manufacturing and sales [member]|19964870000|4303227000|2020-03-31
-B|2020|North and South America, grocery manufacturing and sales[member]|6471702000|369282000|2020-03-31
-B|2020|Japan, grocery manufacturing and sales[member]|460341000|64629000|2020-03-31
-B|2020|Grocery manufacturing and sales [member]|6932043000|433912000|2020-03-31
-B|2021|Japan, food processing machinery manufacturing and sales[member]|9033094000|1949065000|2021-03-31
-B|2021|North and South America, food processing machinery manufacturing and sales[member]|1591130000|63935000|2021-03-31
-B|2021|Europe, food processing machinery manufacturing and sales[member]|3176374000|317868000|2021-03-31
-B|2021|Asia, food processing machinery manufacturing and sales[member]|2277605000|733385000|2021-03-31
-B|2021|Food processing machinery manufacturing and sales [member]|16078204000|3064255000|2021-03-31
-B|2021|North and South America, grocery manufacturing and sales[member]|5741645000|103657000|2021-03-31
-B|2021|Japan, grocery manufacturing and sales[member]|461096000|79837000|2021-03-31
-B|2021|Grocery manufacturing and sales [member]|6202741000|183494000|2021-03-31
-B|2022|Japan, food processing machinery manufacturing and sales[member]|9260157000|2326050000|2022-03-31
-B|2022|North and South America, food processing machinery manufacturing and sales[member]|2494964000|165702000|2022-03-31
-B|2022|Europe, food processing machinery manufacturing and sales[member]|3457451000|343103000|2022-03-31
-B|2022|Asia, food processing machinery manufacturing and sales[member]|2516225000|719819000|2022-03-31
-B|2022|Food processing machinery manufacturing and sales [member]|17728798000|3554674000|2022-03-31
-B|2022|North and South America, grocery manufacturing and sales[member]|8381224000|-553836000|2022-03-31
-B|2022|Japan, grocery manufacturing and sales[member]|474982000|71679000|2022-03-31
-B|2022|Grocery manufacturing and sales [member]|8856207000|-482156000|2022-03-31
-B|2023|Japan, food processing machinery manufacturing and sales[member]|11646540000|3244943000|2023-03-31
-B|2023|North and South America, food processing machinery manufacturing and sales[member]|3663599000|158887000|2023-03-31
-B|2023|Europe, food processing machinery manufacturing and sales[member]|3515469000|353371000|2023-03-31
-B|2023|Asia, food processing machinery manufacturing and sales[member]|2697615000|698829000|2023-03-31
-B|2023|Food processing machinery manufacturing and sales [member]|21523225000|4456030000|2023-03-31
-B|2023|North and South America, grocery manufacturing and sales[member]|13247238000|612169000|2023-03-31
-B|2023|Japan, grocery manufacturing and sales[member]|498817000|43068000|2023-03-31
-B|2023|Grocery manufacturing and sales [member]|13746055000|655237000|2023-03-31
+#|6272|レオン自動機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan, food processing machinery manufacturing and sales|11161501000|3273329000|2018-03-31
+B|2018|North and South America, food processing machinery manufacturing and sales|2006251000|111511000|2018-03-31
+B|2018|Europe, food processing machinery manufacturing and sales|2887631000|265995000|2018-03-31
+B|2018|Asia, food processing machinery manufacturing and sales|3286151000|1023449000|2018-03-31
+B|2018|Food processing machinery manufacturing and sales|19341535000|4674286000|2018-03-31
+B|2018|North and South America, grocery manufacturing and sales|8080766000|508004000|2018-03-31
+B|2018|Japan, grocery manufacturing and sales|490327000|88987000|2018-03-31
+B|2018|Grocery manufacturing and sales|8571094000|596992000|2018-03-31
+B|2019|Japan, food processing machinery manufacturing and sales|12914961000|3662589000|2019-03-31
+B|2019|North and South America, food processing machinery manufacturing and sales|2029543000|102185000|2019-03-31
+B|2019|Europe, food processing machinery manufacturing and sales|3307657000|99756000|2019-03-31
+B|2019|Asia, food processing machinery manufacturing and sales|2921945000|1166867000|2019-03-31
+B|2019|Food processing machinery manufacturing and sales|21174108000|5031398000|2019-03-31
+B|2019|North and South America, grocery manufacturing and sales|6789399000|41582000|2019-03-31
+B|2019|Japan, grocery manufacturing and sales|469309000|55767000|2019-03-31
+B|2019|Grocery manufacturing and sales|7258709000|97349000|2019-03-31
+B|2020|Japan, food processing machinery manufacturing and sales|10858389000|2705456000|2020-03-31
+B|2020|North and South America, food processing machinery manufacturing and sales|2231689000|79206000|2020-03-31
+B|2020|Europe, food processing machinery manufacturing and sales|3322105000|270906000|2020-03-31
+B|2020|Asia, food processing machinery manufacturing and sales|3552686000|1247657000|2020-03-31
+B|2020|Food processing machinery manufacturing and sales|19964870000|4303227000|2020-03-31
+B|2020|North and South America, grocery manufacturing and sales|6471702000|369282000|2020-03-31
+B|2020|Japan, grocery manufacturing and sales|460341000|64629000|2020-03-31
+B|2020|Grocery manufacturing and sales|6932043000|433912000|2020-03-31
+B|2021|Japan, food processing machinery manufacturing and sales|9033094000|1949065000|2021-03-31
+B|2021|North and South America, food processing machinery manufacturing and sales|1591130000|63935000|2021-03-31
+B|2021|Europe, food processing machinery manufacturing and sales|3176374000|317868000|2021-03-31
+B|2021|Asia, food processing machinery manufacturing and sales|2277605000|733385000|2021-03-31
+B|2021|Food processing machinery manufacturing and sales|16078204000|3064255000|2021-03-31
+B|2021|North and South America, grocery manufacturing and sales|5741645000|103657000|2021-03-31
+B|2021|Japan, grocery manufacturing and sales|461096000|79837000|2021-03-31
+B|2021|Grocery manufacturing and sales|6202741000|183494000|2021-03-31
+B|2022|Japan, food processing machinery manufacturing and sales|9260157000|2326050000|2022-03-31
+B|2022|North and South America, food processing machinery manufacturing and sales|2494964000|165702000|2022-03-31
+B|2022|Europe, food processing machinery manufacturing and sales|3457451000|343103000|2022-03-31
+B|2022|Asia, food processing machinery manufacturing and sales|2516225000|719819000|2022-03-31
+B|2022|Food processing machinery manufacturing and sales|17728798000|3554674000|2022-03-31
+B|2022|North and South America, grocery manufacturing and sales|8381224000|-553836000|2022-03-31
+B|2022|Japan, grocery manufacturing and sales|474982000|71679000|2022-03-31
+B|2022|Grocery manufacturing and sales|8856207000|-482156000|2022-03-31
+B|2023|Japan, food processing machinery manufacturing and sales|11646540000|3244943000|2023-03-31
+B|2023|North and South America, food processing machinery manufacturing and sales|3663599000|158887000|2023-03-31
+B|2023|Europe, food processing machinery manufacturing and sales|3515469000|353371000|2023-03-31
+B|2023|Asia, food processing machinery manufacturing and sales|2697615000|698829000|2023-03-31
+B|2023|Food processing machinery manufacturing and sales|21523225000|4456030000|2023-03-31
+B|2023|North and South America, grocery manufacturing and sales|13247238000|612169000|2023-03-31
+B|2023|Japan, grocery manufacturing and sales|498817000|43068000|2023-03-31
+B|2023|Grocery manufacturing and sales|13746055000|655237000|2023-03-31
 B|2024|Japan|11828048000|4306820000|2024-03-31
 B|2024|North and South America|4165156000|375170000|2024-03-31
 B|2024|Europe|4445798000|308954000|2024-03-31
@@ -54,12 +54,12 @@ B|2024|Asia|2169850000|494433000|2024-03-31
 B|2024|Food processing machinery manufacturing and sales|22608853000|5485379000|2024-03-31
 B|2024|North and South America|14615879000|1693508000|2024-03-31
 B|2024|Japan|478704000|45986000|2024-03-31
-B|2024|Grocery manufacturing and sales [member]|15094584000|1739494000|2024-03-31
+B|2024|Grocery manufacturing and sales|15094584000|1739494000|2024-03-31
 B|2025|Japan|11536514000|4380598000|2025-03-31
 B|2025|North and South America|4821413000|375631000|2025-03-31
 B|2025|Europe|4618168000|390383000|2025-03-31
 B|2025|Asia|2051989000|503413000|2025-03-31
-B|2025|Food processing machinery manufacturing and sales [member]|23028084000|5650026000|2025-03-31
+B|2025|Food processing machinery manufacturing and sales|23028084000|5650026000|2025-03-31
 B|2025|North and South America|15693446000|1796798000|2025-03-31
 B|2025|Japan|492899000|68122000|2025-03-31
 B|2025|Grocery manufacturing and sales|16186346000|1864920000|2025-03-31

@@ -1,21 +1,21 @@
-#|3907|シリコンスタジオ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-11-30 · 9 FYs
-B|2016|Development promotion and support, Reportable segments[member]|2904323000|-14481000|2016-11-30
-B|2016|Content, Reportable segments[member]|2975922000|-18047000|2016-11-30
-B|2016|Human resource, Reportable segments[member]|1121181000|194562000|2016-11-30
-B|2017|Development promotion and support, Reportable segments[member]|3082713000|-376345000|2017-11-30
-B|2017|Content, Reportable segments[member]|1560463000|-627622000|2017-11-30
-B|2017|Human resource, Reportable segments[member]|1472535000|301499000|2017-11-30
-B|2018|Development promotion and support, Reportable segments[member]|2900708000|174827000|2018-11-30
-B|2018|Content, Reportable segments[member]|364626000|-749338000|2018-11-30
-B|2018|Human resource, Reportable segments[member]|1737503000|369331000|2018-11-30
-B|2019|Development promotion and support, Reportable segments[member]|2630000000|132000000|2019-11-30
-B|2019|Human resource, Reportable segments[member]|1841000000|376000000|2019-11-30
+#|3907|シリコンスタジオ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-11-30 · 9 FYs
+B|2016|Development promotion and support|2904323000|-14481000|2016-11-30
+B|2016|Content|2975922000|-18047000|2016-11-30
+B|2016|Human resource|1121181000|194562000|2016-11-30
+B|2017|Development promotion and support|3082713000|-376345000|2017-11-30
+B|2017|Content|1560463000|-627622000|2017-11-30
+B|2017|Human resource|1472535000|301499000|2017-11-30
+B|2018|Development promotion and support|2900708000|174827000|2018-11-30
+B|2018|Content|364626000|-749338000|2018-11-30
+B|2018|Human resource|1737503000|369331000|2018-11-30
+B|2019|Development promotion and support|2630000000|132000000|2019-11-30
+B|2019|Human resource|1841000000|376000000|2019-11-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|122000000|9000000|2019-11-30
-B|2020|Development promotion and support, Reportable segments[member]|2221000000|103000000|2020-11-30
-B|2020|Human resource, Reportable segments[member]|1829000000|415000000|2020-11-30
+B|2020|Development promotion and support|2221000000|103000000|2020-11-30
+B|2020|Human resource|1829000000|415000000|2020-11-30
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|83000000|5000000|2020-11-30
-B|2021|Development promotion and support, Reportable segments[member]|2310000000|12000000|2021-11-30
-B|2021|Human resource, Reportable segments[member]|1668000000|340000000|2021-11-30
+B|2021|Development promotion and support|2310000000|12000000|2021-11-30
+B|2021|Human resource|1668000000|340000000|2021-11-30
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7000000|0|2021-11-30
 B|2022|Development promotion and support|2763000000|425000000|2022-11-30
 B|2022|Human resource|1746000000|445000000|2022-11-30

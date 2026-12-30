@@ -1,9 +1,9 @@
-#|7985|ネポン株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Thermal component, Reportable segments[member]|7462744000|1346818000|2018-03-31
-B|2018|Sanitary equipment, Reportable segments[member]|568398000|99471000|2018-03-31
+#|7985|ネポン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Thermal component|7462744000|1346818000|2018-03-31
+B|2018|Sanitary equipment|568398000|99471000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|51965000|-21358000|2018-03-31
-B|2019|Thermal component, Reportable segments[member]|7532759000|1379303000|2019-03-31
-B|2019|Sanitary equipment, Reportable segments[member]|554534000|105414000|2019-03-31
+B|2019|Thermal component|7532759000|1379303000|2019-03-31
+B|2019|Sanitary equipment|554534000|105414000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31521000|-23994000|2019-03-31
 B|2020|Thermal component|7721260000|1318779000|2020-03-31
 B|2020|Sanitary equipment|484396000|95829000|2020-03-31

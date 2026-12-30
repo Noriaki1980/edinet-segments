@@ -1,4 +1,4 @@
-#|2674|株式会社ハードオフコーポレーション|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|2674|株式会社ハードオフコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|reuse business|16938579000|1722222000|2018-03-31
 B|2018|franchise business|1581790000|1036101000|2018-03-31
 B|2019|reuse business|17537178000|1897063000|2019-03-31

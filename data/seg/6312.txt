@@ -1,12 +1,12 @@
 #|6312|フロイント産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-02-28 · 9 FYs
-B|2019|Machinery Business Segment, Reportable segments [member]|12368175000|737344000|2019-02-28
-B|2019|Chemicals and Foods Business Segment, Reportable segments [member]|6040062000|1024775000|2019-02-28
-B|2020|Machinery Business Segment, Reportable segments [member]|11118858000|311116000|2020-02-28
-B|2020|Chemicals and Foods Business Segment, Reportable segments [member]|5654018000|781690000|2020-02-28
-B|2020|Machinery Business Segment, Reportable segments [member]|11118858000|311116000|2020-02-29
-B|2020|Chemicals and Foods Business Segment, Reportable segments [member]|5654018000|781690000|2020-02-29
-B|2021|Machinery Business Segment, Reportable segments [member]|11171415000|1084329000|2021-02-28
-B|2021|Chemicals and Foods Business Segment, Reportable segments [member]|5593974000|546112000|2021-02-28
+B|2019|Machinery Business Segment|12368175000|737344000|2019-02-28
+B|2019|Chemicals and Foods Business Segment|6040062000|1024775000|2019-02-28
+B|2020|Machinery Business Segment|11118858000|311116000|2020-02-28
+B|2020|Chemicals and Foods Business Segment|5654018000|781690000|2020-02-28
+B|2020|Machinery Business Segment|11118858000|311116000|2020-02-29
+B|2020|Chemicals and Foods Business Segment|5654018000|781690000|2020-02-29
+B|2021|Machinery Business Segment|11171415000|1084329000|2021-02-28
+B|2021|Chemicals and Foods Business Segment|5593974000|546112000|2021-02-28
 B|2022|Machinery Business Segment|11836513000|623434000|2022-02-28
 B|2022|Chemicals and Foods Business Segment|5795729000|884892000|2022-02-28
 B|2023|Machinery Business Segment|13448982000|59461000|2023-02-28

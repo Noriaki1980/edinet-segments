@@ -1,4 +1,4 @@
-#|5016|ＪＸ金属株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 3 FYs
+#|5016|ＪＸ金属株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 3 FYs
 B|2024|Semiconductor materials|122582000000|26410000000|2024-03-31
 B|2024|ICT materials|186279000000|933000000|2024-03-31
 B|2024|Metals and Recycling|1201109000000|77240000000|2024-03-31
@@ -8,6 +8,6 @@ B|2025|ICT materials|260885000000|25085000000|2025-03-31
 B|2025|Metals and Recycling|304066000000|74517000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2561000000|-1648000000|2025-03-31
 B|2026|Semiconductor materials|176565000000|39492000000|2026-03-31
-B|2026|ICT materials, Reportable segment [member]|314595000000|31477000000|2026-03-31
+B|2026|ICT materials|314595000000|31477000000|2026-03-31
 B|2026|Metals and Recycling|390912000000|139465000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2566000000|1821000000|2026-03-31

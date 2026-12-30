@@ -1,4 +1,4 @@
-#|7459|株式会社メディパルホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|7459|株式会社メディパルホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Prescription Pharmaceutical Wholesale Business|2117054000000|19435000000|2018-03-31
 B|2018|Cosmetics, Daily Necessities and OTC Pharmaceutical Wholesale Business|966171000000|22977000000|2018-03-31
 B|2018|Animal Health Products and Food Processing Raw Materials Wholesale Business|63088000000|1513000000|2018-03-31

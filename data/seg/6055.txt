@@ -1,19 +1,19 @@
-#|6055|ジャパンマテリアル株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Electronics related, Reportable segments [member]|26447517000|6443881000|2018-03-31
-B|2018|Graphics solution, Reportable segments [member]|1170224000|204821000|2018-03-31
-B|2018|Solar power business, Reportable segments [member]|213269000|54103000|2018-03-31
-B|2019|Electronics related, Reportable segments [member]|34380630000|8700761000|2019-03-31
-B|2019|Graphics solution, Reportable segments [member]|1337779000|227960000|2019-03-31
-B|2019|Solar power business, Reportable segments [member]|208968000|62671000|2019-03-31
-B|2020|Electronics related, Reportable segments [member]|32615422000|8596048000|2020-03-31
-B|2020|Graphics solution, Reportable segments [member]|1413753000|317015000|2020-03-31
-B|2020|Solar power business, Reportable segments [member]|204899000|75194000|2020-03-31
-B|2021|Electronics related, Reportable segments [member]|33902907000|9519763000|2021-03-31
-B|2021|Graphics solution, Reportable segments [member]|1134476000|226661000|2021-03-31
-B|2021|Solar power business, Reportable segments [member]|209773000|86388000|2021-03-31
-B|2022|Electronics related, Reportable segments [member]|36563062000|10221421000|2022-03-31
-B|2022|Graphics solution, Reportable segments [member]|1226495000|187131000|2022-03-31
-B|2022|Solar power business, Reportable segments [member]|199116000|89746000|2022-03-31
+#|6055|ジャパンマテリアル株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electronics related|26447517000|6443881000|2018-03-31
+B|2018|Graphics solution|1170224000|204821000|2018-03-31
+B|2018|Solar power business|213269000|54103000|2018-03-31
+B|2019|Electronics related|34380630000|8700761000|2019-03-31
+B|2019|Graphics solution|1337779000|227960000|2019-03-31
+B|2019|Solar power business|208968000|62671000|2019-03-31
+B|2020|Electronics related|32615422000|8596048000|2020-03-31
+B|2020|Graphics solution|1413753000|317015000|2020-03-31
+B|2020|Solar power business|204899000|75194000|2020-03-31
+B|2021|Electronics related|33902907000|9519763000|2021-03-31
+B|2021|Graphics solution|1134476000|226661000|2021-03-31
+B|2021|Solar power business|209773000|86388000|2021-03-31
+B|2022|Electronics related|36563062000|10221421000|2022-03-31
+B|2022|Graphics solution|1226495000|187131000|2022-03-31
+B|2022|Solar power business|199116000|89746000|2022-03-31
 B|2023|Electronics related|44991656000|12282979000|2023-03-31
 B|2023|Graphics solution|1336964000|230726000|2023-03-31
 B|2023|Solar power business|205461000|109100000|2023-03-31

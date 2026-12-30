@@ -1,4 +1,4 @@
-#|2471|株式会社エスプール|IFRS|JPY|updated 2026-12-26 · latest FYE 2025-11-30 · 9 FYs
+#|2471|株式会社エスプール|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-11-30 · 9 FYs
 B|2017|Business solution segment|3991110000|728054000|2017-11-30
 B|2017|Human solution segment|7705138000|680769000|2017-11-30
 B|2018|Business solution segment|4429000000|874000000|2018-11-30

@@ -1,4 +1,4 @@
-#|2349|株式会社エヌアイデイ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|2349|株式会社エヌアイデイ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Embedded Solution Business|2956392000|144715000|2018-03-31
 B|2018|ICT Innovation Business|3880816000|365667000|2018-03-31
 B|2018|Financial System Business|4462911000|790482000|2018-03-31

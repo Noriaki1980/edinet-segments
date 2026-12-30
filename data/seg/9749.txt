@@ -1,28 +1,28 @@
 #|9749|富士ソフト株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-12-31 · 9 FYs
-B|2016|SI business, Reportable segments [member]|152824983000|7517982000|2016-12-31
-B|2016|Facility business, Reportable segments [member]|2708734000|1026479000|2016-12-31
+B|2016|SI business|152824983000|7517982000|2016-12-31
+B|2016|Facility business|2708734000|1026479000|2016-12-31
 B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8684788000|254839000|2016-12-31
-B|2017|SI business, Reportable segments [member]|167376891000|8049013000|2017-12-31
-B|2017|Facility business, Reportable segments [member]|2696262000|1112091000|2017-12-31
+B|2017|SI business|167376891000|8049013000|2017-12-31
+B|2017|Facility business|2696262000|1112091000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10699937000|546500000|2017-12-31
-B|2018|SI business, Reportable segments [member]|189277008000|9697589000|2018-12-31
-B|2018|Facility business, Reportable segments [member]|2909847000|1131561000|2018-12-31
+B|2018|SI business|189277008000|9697589000|2018-12-31
+B|2018|Facility business|2909847000|1131561000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12142330000|572005000|2018-12-31
-B|2019|SI business, Reportable segments [member]|215508000000|11737000000|2019-12-31
-B|2019|Facility business, Reportable segments [member]|2899000000|1211000000|2019-12-31
+B|2019|SI business|215508000000|11737000000|2019-12-31
+B|2019|Facility business|2899000000|1211000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12667000000|317000000|2019-12-31
-B|2020|SI business, Reportable segments [member]|227995000000|14908000000|2020-12-31
-B|2020|Facility business, Reportable segments [member]|2653000000|810000000|2020-12-31
+B|2020|SI business|227995000000|14908000000|2020-12-31
+B|2020|Facility business|2653000000|810000000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10304000000|253000000|2020-12-31
-B|2021|SI business, Reportable segments [member]|244897000000|15490000000|2021-12-31
-B|2021|Facility business, Reportable segments [member]|2612000000|956000000|2021-12-31
+B|2021|SI business|244897000000|15490000000|2021-12-31
+B|2021|Facility business|2612000000|956000000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10381000000|391000000|2021-12-31
-B|2022|SI business, Reportable segments [member]|263143000000|16775000000|2022-12-31
-B|2022|Facility business, Reportable segments [member]|2654000000|815000000|2022-12-31
+B|2022|SI business|263143000000|16775000000|2022-12-31
+B|2022|Facility business|2654000000|815000000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12985000000|682000000|2022-12-31
 B|2023|SI business|282418000000|18904000000|2023-12-31
-B|2023|Facility business, Reportable segments [member]|2906000000|1010000000|2023-12-31
+B|2023|Facility business|2906000000|1010000000|2023-12-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13530000000|768000000|2023-12-31
 B|2024|SI business|300080000000|21254000000|2024-12-31
-B|2024|Facility business, Reportable segments [member]|2861000000|-36000000|2024-12-31
+B|2024|Facility business|2861000000|-36000000|2024-12-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14541000000|814000000|2024-12-31

@@ -1,4 +1,4 @@
-#|4202|株式会社ダイセル|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|4202|株式会社ダイセル|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Cellulosic derivatives|89071000000|19354000000|2018-03-31
 B|2018|Organic chemicals|82043000000|7918000000|2018-03-31
 B|2018|Plastics|168260000000|23253000000|2018-03-31
@@ -26,19 +26,19 @@ B|2022|Safety|69455000000|5189000000|2022-03-31
 B|2022|Materials|122820000000|24771000000|2022-03-31
 B|2022|Engineering Plastics|212267000000|25758000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|11409000000|1766000000|2022-03-31
-B|2023|Medical / Healthcare, Reportable segment [member]|22518000000|699000000|2023-03-31
+B|2023|Medical / Healthcare|22518000000|699000000|2023-03-31
 B|2023|Smart|29599000000|-642000000|2023-03-31
 B|2023|Safety|83981000000|-143000000|2023-03-31
-B|2023|Materials, Reporatble segment [member]|154813000000|21936000000|2023-03-31
+B|2023|Materials, Reporatble segment|154813000000|21936000000|2023-03-31
 B|2023|Engineering Plastics|238062000000|25310000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9051000000|347000000|2023-03-31
-B|2024|Medical / Healthcare, Reportable segment [member]|13927000000|791000000|2024-03-31
+B|2024|Medical / Healthcare|13927000000|791000000|2024-03-31
 B|2024|Smart|30715000000|-2855000000|2024-03-31
 B|2024|Safety|95574000000|2991000000|2024-03-31
 B|2024|Materials|185341000000|42741000000|2024-03-31
 B|2024|Engineering Plastics|226821000000|18301000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5676000000|422000000|2024-03-31
-B|2025|Medical / Healthcare, Reportable segment [member]|14438000000|261000000|2025-03-31
+B|2025|Medical / Healthcare|14438000000|261000000|2025-03-31
 B|2025|Smart|37314000000|-780000000|2025-03-31
 B|2025|Safety|97620000000|3931000000|2025-03-31
 B|2025|Materials|183404000000|29626000000|2025-03-31
@@ -47,6 +47,6 @@ B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2026|Medical / Healthcare|16227000000|427000000|2026-03-31
 B|2026|Smart|37746000000|536000000|2026-03-31
 B|2026|Safety|104164000000|6095000000|2026-03-31
-B|2026|Materials, Reporatble segment [member]|161324000000|14953000000|2026-03-31
-B|2026|Engineering Plastics, Reportable segment [member]|254718000000|19151000000|2026-03-31
+B|2026|Materials, Reporatble segment|161324000000|14953000000|2026-03-31
+B|2026|Engineering Plastics|254718000000|19151000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5448000000|904000000|2026-03-31

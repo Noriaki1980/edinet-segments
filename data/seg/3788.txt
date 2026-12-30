@@ -1,20 +1,20 @@
-#|3788|GMOグローバルサイン・ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
-B|2017|CloudHosting, Reportable segments [member]|5574398000|308548000|2017-12-31
-B|2017|Security, Reportable segments [member]|5557944000|980616000|2017-12-31
-B|2017|Solution, Reportable segments [member]|1074621000|-196489000|2017-12-31
-B|2018|CloudHosting, Reportable segments [member]|5456306000|442538000|2018-12-31
-B|2018|Security, Reportable segments [member]|6260042000|1472186000|2018-12-31
-B|2018|Solution, Reportable segments [member]|1022527000|-363917000|2018-12-31
-B|2019|CloudHosting, Reportable segments [member]|5448580000|924236000|2019-12-31
-B|2019|Security, Reportable segments [member]|6667146000|1664647000|2019-12-31
-B|2019|Solution, Reportable segments [member]|993852000|-485852000|2019-12-31
-B|2020|Security, Reportable segments [member]|6640892000|1549441000|2020-12-31
-B|2020|CloudHosting, Reportable segments [member]|5522745000|1069759000|2020-12-31
-B|2020|Solution, Reportable segments [member]|1169046000|-485446000|2020-12-31
-B|2021|Digital Certificate and eSignature Segment, Reportable segment [member]|7503468000|1088251000|2021-12-31
-B|2021|Cloud Infrastructure Segment, Reportable segment [member]|5605666000|1206348000|2021-12-31
-B|2021|Digital Transformation, Reportable segment [member]|937036000|-250163000|2021-12-31
-B|2022|Digital Certificate and eSignature Segment, Reportable segment [member]|9238736000|1365281000|2022-12-31
+#|3788|GMOグローバルサイン・ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|CloudHosting|5574398000|308548000|2017-12-31
+B|2017|Security|5557944000|980616000|2017-12-31
+B|2017|Solution|1074621000|-196489000|2017-12-31
+B|2018|CloudHosting|5456306000|442538000|2018-12-31
+B|2018|Security|6260042000|1472186000|2018-12-31
+B|2018|Solution|1022527000|-363917000|2018-12-31
+B|2019|CloudHosting|5448580000|924236000|2019-12-31
+B|2019|Security|6667146000|1664647000|2019-12-31
+B|2019|Solution|993852000|-485852000|2019-12-31
+B|2020|Security|6640892000|1549441000|2020-12-31
+B|2020|CloudHosting|5522745000|1069759000|2020-12-31
+B|2020|Solution|1169046000|-485446000|2020-12-31
+B|2021|Digital Certificate and eSignature Segment|7503468000|1088251000|2021-12-31
+B|2021|Cloud Infrastructure Segment|5605666000|1206348000|2021-12-31
+B|2021|Digital Transformation|937036000|-250163000|2021-12-31
+B|2022|Digital Certificate and eSignature Segment|9238736000|1365281000|2022-12-31
 B|2022|Cloud Infrastructure|5619062000|1267511000|2022-12-31
 B|2022|Digital Transformation|1102265000|-290919000|2022-12-31
 B|2023|Digital Certificate and eSignature|10643813000|1374483000|2023-12-31
@@ -22,7 +22,7 @@ B|2023|Cloud Infrastructure|5739425000|986256000|2023-12-31
 B|2023|Digital Transformation|1116724000|-51446000|2023-12-31
 B|2024|Digital Certificate and eSignature|11942679000|1151680000|2024-12-31
 B|2024|Cloud Infrastructure|6313463000|154619000|2024-12-31
-B|2024|Digital Transformation, Reportable segment [member]|909942000|-72801000|2024-12-31
+B|2024|Digital Transformation|909942000|-72801000|2024-12-31
 B|2025|Digital Certificate and eSignature|12845957000|1343998000|2025-12-31
 B|2025|Cloud Infrastructure|6947623000|194422000|2025-12-31
 B|2025|Digital Transformation|877180000|-89987000|2025-12-31

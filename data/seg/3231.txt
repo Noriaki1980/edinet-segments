@@ -1,4 +1,4 @@
-#|3231|野村不動産ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|3231|野村不動産ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Residential Development Business|357774000000|24516000000|2018-03-31
 B|2018|Leasing Business|132501000000|35232000000|2018-03-31
 B|2018|Investment Management Business|9378000000|5911000000|2018-03-31

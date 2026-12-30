@@ -1,7 +1,7 @@
-#|3250|株式会社エー・ディー・ワークス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2019-03-31 · 3 FYs
-B|2017|Real estate, Reportable segments[member]|17034533000|1551625000|2017-03-31
-B|2017|Stock type fee business, Reportable segments[member]|1935239000|651632000|2017-03-31
-B|2018|Real estate, Reportable segments[member]|19827605000|1497001000|2018-03-31
-B|2018|Stock type fee business, Reportable segments[member]|2471620000|884984000|2018-03-31
-B|2019|Real estate, Reportable segments[member]|21879325000|2548422000|2019-03-31
-B|2019|The stock-type fee business, Reportable segments [member]|2981828000|881795000|2019-03-31
+#|3250|株式会社エー・ディー・ワークス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 3 FYs
+B|2017|Real estate|17034533000|1551625000|2017-03-31
+B|2017|Stock type fee business|1935239000|651632000|2017-03-31
+B|2018|Real estate|19827605000|1497001000|2018-03-31
+B|2018|Stock type fee business|2471620000|884984000|2018-03-31
+B|2019|Real estate|21879325000|2548422000|2019-03-31
+B|2019|The stock-type fee business|2981828000|881795000|2019-03-31

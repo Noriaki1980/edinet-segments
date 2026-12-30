@@ -1,32 +1,32 @@
-#|7180|株式会社九州フィナンシャルグループ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|The Higo Bank,Bank, Reportable segment [member]|70043000000|17971000000|2018-03-31
-B|2018|The Kagoshima Bank,Bank, Reportable segment [member]|65944000000|15711000000|2018-03-31
-B|2018|Leasing, Reportable segments [member]|30028000000|1427000000|2018-03-31
+#|7180|株式会社九州フィナンシャルグループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|The Higo Bank,Bank|70043000000|17971000000|2018-03-31
+B|2018|The Kagoshima Bank,Bank|65944000000|15711000000|2018-03-31
+B|2018|Leasing|30028000000|1427000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3906000000|645000000|2018-03-31
 B|2018|Adjustments|-5226000000|-6373000000|2018-03-31
-B|2019|The Higo Bank,Bank, Reportable segment [member]|75173000000|18170000000|2019-03-31
-B|2019|The Kagoshima Bank,Bank, Reportable segment [member]|64288000000|17418000000|2019-03-31
-B|2019|Leasing, Reportable segments [member]|28829000000|1596000000|2019-03-31
+B|2019|The Higo Bank,Bank|75173000000|18170000000|2019-03-31
+B|2019|The Kagoshima Bank,Bank|64288000000|17418000000|2019-03-31
+B|2019|Leasing|28829000000|1596000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5006000000|1125000000|2019-03-31
 B|2019|Adjustments|-2974000000|-4592000000|2019-03-31
-B|2020|The Higo Bank,Bank, Reportable segment [member]|74098000000|18559000000|2020-03-31
-B|2020|The Kagoshima Bank,Bank, Reportable segment [member]|63327000000|16216000000|2020-03-31
-B|2020|Leasing, Reportable segments [member]|31184000000|1349000000|2020-03-31
+B|2020|The Higo Bank,Bank|74098000000|18559000000|2020-03-31
+B|2020|The Kagoshima Bank,Bank|63327000000|16216000000|2020-03-31
+B|2020|Leasing|31184000000|1349000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5324000000|1090000000|2020-03-31
 B|2020|Adjustments|-1794000000|-10182000000|2020-03-31
-B|2021|The Higo Bank,Bank, Reportable segment [member]|72843000000|12253000000|2021-03-31
-B|2021|The Kagoshima Bank,Bank, Reportable segment [member]|68333000000|10414000000|2021-03-31
-B|2021|Leasing, Reportable segments [member]|36094000000|1363000000|2021-03-31
+B|2021|The Higo Bank,Bank|72843000000|12253000000|2021-03-31
+B|2021|The Kagoshima Bank,Bank|68333000000|10414000000|2021-03-31
+B|2021|Leasing|36094000000|1363000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5928000000|1669000000|2021-03-31
 B|2021|Adjustments|-2302000000|-4018000000|2021-03-31
-B|2022|The Higo Bank,Bank, Reportable segment [member]|78759000000|16880000000|2022-03-31
-B|2022|The Kagoshima Bank,Bank, Reportable segment [member]|66363000000|10970000000|2022-03-31
-B|2022|Leasing, Reportable segments [member]|37190000000|1315000000|2022-03-31
+B|2022|The Higo Bank,Bank|78759000000|16880000000|2022-03-31
+B|2022|The Kagoshima Bank,Bank|66363000000|10970000000|2022-03-31
+B|2022|Leasing|37190000000|1315000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7102000000|3065000000|2022-03-31
 B|2022|Adjustments|-1785000000|-7574000000|2022-03-31
-B|2023|The Higo Bank,Bank, Reportable segment [member]|88968000000|20676000000|2023-03-31
-B|2023|The Kagoshima Bank,Bank, Reportable segment [member]|83230000000|15051000000|2023-03-31
-B|2023|Leasing, Reportable segments [member]|37554000000|2211000000|2023-03-31
+B|2023|The Higo Bank,Bank|88968000000|20676000000|2023-03-31
+B|2023|The Kagoshima Bank,Bank|83230000000|15051000000|2023-03-31
+B|2023|Leasing|37554000000|2211000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7261000000|2298000000|2023-03-31
 B|2023|Adjustments|-2645000000|-4641000000|2023-03-31
 B|2024|The Higo Bank|98446000000|19368000000|2024-03-31
@@ -34,13 +34,13 @@ B|2024|The Kagoshima Bank|80826000000|18848000000|2024-03-31
 B|2024|Leasing|37276000000|2057000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7722000000|1445000000|2024-03-31
 B|2024|Adjustments|-1720000000|-3281000000|2024-03-31
-B|2025|The Higo Bank,Bank, Reportable segment [member]|117044000000|22189000000|2025-03-31
+B|2025|The Higo Bank,Bank|117044000000|22189000000|2025-03-31
 B|2025|The Kagoshima Bank|88196000000|19478000000|2025-03-31
-B|2025|Leasing, Reportable segments [member]|38867000000|1696000000|2025-03-31
+B|2025|Leasing|38867000000|1696000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8324000000|1416000000|2025-03-31
 B|2025|Adjustments|-1140000000|-1790000000|2025-03-31
-B|2026|The Higo Bank,Bank, Reportable segment [member]|119946000000|26725000000|2026-03-31
-B|2026|The Kagoshima Bank,Bank, Reportable segment [member]|95121000000|26432000000|2026-03-31
+B|2026|The Higo Bank,Bank|119946000000|26725000000|2026-03-31
+B|2026|The Kagoshima Bank,Bank|95121000000|26432000000|2026-03-31
 B|2026|Leasing|40707000000|1388000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9303000000|1961000000|2026-03-31
 B|2026|Adjustments|-1827000000|-2741000000|2026-03-31

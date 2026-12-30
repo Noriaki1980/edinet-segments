@@ -1,4 +1,4 @@
-#|8157|都築電気株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-03-31 · 8 FYs
+#|8157|都築電気株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Information Network Solutions|80802000000|2093000000|2017-03-31
 B|2017|Electronic Devices|24347000000|38000000|2017-03-31
 B|2018|Information Network Solutions|82320000000|2248000000|2018-03-31
@@ -7,11 +7,11 @@ B|2019|Information Network Solutions|93704000000|3054000000|2019-03-31
 B|2019|Electronic Devices|25168000000|260000000|2019-03-31
 B|2020|Information Network Solutions|102104000000|4289000000|2020-03-31
 B|2020|Electronic Devices|23261000000|163000000|2020-03-31
-B|2021|Information Network Solutions, Reportable segment [member]|97848000000|2960000000|2021-03-31
-B|2021|Electronic Devices, Reportable segment [member]|22155000000|242000000|2021-03-31
-B|2022|Information Network Solutions, Reportable segment [member]|92319000000|3400000000|2022-03-31
-B|2022|Electronic Devices, Reportable segment [member]|26996000000|592000000|2022-03-31
-B|2023|Information Network Solutions, Reportable segment [member]|93905000000|4155000000|2023-03-31
-B|2023|Electronic Devices, Reportable segment [member]|29993000000|954000000|2023-03-31
-B|2024|Information Network Solutions, Reportable segment [member]|102523000000|5925000000|2024-03-31
-B|2024|Electronic Devices, Reportable segment [member]|22333000000|487000000|2024-03-31
+B|2021|Information Network Solutions|97848000000|2960000000|2021-03-31
+B|2021|Electronic Devices|22155000000|242000000|2021-03-31
+B|2022|Information Network Solutions|92319000000|3400000000|2022-03-31
+B|2022|Electronic Devices|26996000000|592000000|2022-03-31
+B|2023|Information Network Solutions|93905000000|4155000000|2023-03-31
+B|2023|Electronic Devices|29993000000|954000000|2023-03-31
+B|2024|Information Network Solutions|102523000000|5925000000|2024-03-31
+B|2024|Electronic Devices|22333000000|487000000|2024-03-31

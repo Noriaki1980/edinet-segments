@@ -1,14 +1,14 @@
-#|5368|日本インシュレーション株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 8 FYs
-B|2019|Construction related, Reportable segment [member]|4853843000|1123568000|2019-03-31
-B|2019|Plant related, Reportable segment [member]|6913110000|1285661000|2019-03-31
-B|2020|Construction related, Reportable segment [member]|5558473000|1311233000|2020-03-31
-B|2020|Plant related, Reportable segment [member]|8637408000|1611431000|2020-03-31
-B|2021|Construction related, Reportable segment [member]|5168713000|1431151000|2021-03-31
-B|2021|Plant related, Reportable segment [member]|9132525000|1744801000|2021-03-31
+#|5368|日本インシュレーション株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Construction related|4853843000|1123568000|2019-03-31
+B|2019|Plant related|6913110000|1285661000|2019-03-31
+B|2020|Construction related|5558473000|1311233000|2020-03-31
+B|2020|Plant related|8637408000|1611431000|2020-03-31
+B|2021|Construction related|5168713000|1431151000|2021-03-31
+B|2021|Plant related|9132525000|1744801000|2021-03-31
 B|2022|Construction related|5002320000|1218595000|2022-03-31
 B|2022|Plant related|9116522000|1615183000|2022-03-31
 B|2023|Construction related|4937936000|973277000|2023-03-31
-B|2023|Plant related, Reportable segment [member]|7382164000|1095619000|2023-03-31
+B|2023|Plant related|7382164000|1095619000|2023-03-31
 B|2024|Construction related|4603413000|906162000|2024-03-31
 B|2024|Plant related|7934358000|1535267000|2024-03-31
 B|2025|Construction related|4458325000|800018000|2025-03-31

@@ -1,12 +1,12 @@
 #|3067|株式会社東京一番フーズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
-B|2018|Restaurant business, Reportable segment [member]|3669342000|100421000|2018-09-30
-B|2018|Outside sale business, Reportable segment [member]|634830000|13981000|2018-09-30
-B|2019|Restaurant business, Reportable segment [member]|3753889000|125952000|2019-09-30
-B|2019|Outside sale business, Reportable segment [member]|865906000|40817000|2019-09-30
-B|2020|Restaurant business, Reportable segment [member]|3399032000|-507070000|2020-09-30
-B|2020|Outside sale business, Reportable segment [member]|576065000|-23816000|2020-09-30
-B|2021|Restaurant business, Reportable segment [member]|3861378000|-1138972000|2021-09-30
-B|2021|Outside sale business, Reportable segment [member]|657222000|18470000|2021-09-30
+B|2018|Restaurant business|3669342000|100421000|2018-09-30
+B|2018|Outside sale business|634830000|13981000|2018-09-30
+B|2019|Restaurant business|3753889000|125952000|2019-09-30
+B|2019|Outside sale business|865906000|40817000|2019-09-30
+B|2020|Restaurant business|3399032000|-507070000|2020-09-30
+B|2020|Outside sale business|576065000|-23816000|2020-09-30
+B|2021|Restaurant business|3861378000|-1138972000|2021-09-30
+B|2021|Outside sale business|657222000|18470000|2021-09-30
 B|2022|Restaurant business|5343615000|-464567000|2022-09-30
 B|2022|Outside sale business|718577000|86907000|2022-09-30
 B|2023|Restaurant business|6620524000|68466000|2023-09-30
@@ -14,8 +14,8 @@ B|2023|Outside sale business|636550000|59734000|2023-09-30
 B|2024|Restaurant business|6718538000|215496000|2024-09-30
 B|2024|Outside sale business|733632000|2279000|2024-09-30
 B|2025|Restaurant business|6534775000|237007000|2025-09-30
-B|2025|Outside sale business, Reportable segment [member]|683444000|-54790000|2025-09-30
+B|2025|Outside sale business|683444000|-54790000|2025-09-30
 B|2025|Real Estate Rental Business|32651000|15706000|2025-09-30
-B|2026|Restaurant business, Reportable segment [member]|6367876000|46147000|2026-09-30
+B|2026|Restaurant business|6367876000|46147000|2026-09-30
 B|2026|Outside sale business|773705000|28139000|2026-09-30
 B|2026|Real Estate Rental Business|58095000|77334000|2026-09-30

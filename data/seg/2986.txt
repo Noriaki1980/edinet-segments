@@ -1,4 +1,4 @@
-#|2986|株式会社ＬＡホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 6 FYs
+#|2986|株式会社ＬＡホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 6 FYs
 B|2020|New-built real estate sales department|10121018000|1424931000|2020-12-31
 B|2020|Reproducing real estate sales department|2871216000|60249000|2020-12-31
 B|2020|Real Estate Leasing Division business department|688453000|252675000|2020-12-31

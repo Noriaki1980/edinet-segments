@@ -1,23 +1,23 @@
-#|7970|信越ポリマー株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Electronic devices, Reportable segments [member]|19554000000|1529000000|2018-03-31
-B|2018|Precision molding products, Reportable segments [member]|34369000000|5057000000|2018-03-31
-B|2018|Housing and living materials, Reportable segments [member]|18703000000|448000000|2018-03-31
+#|7970|信越ポリマー株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electronic devices|19554000000|1529000000|2018-03-31
+B|2018|Precision molding products|34369000000|5057000000|2018-03-31
+B|2018|Housing and living materials|18703000000|448000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6715000000|171000000|2018-03-31
-B|2019|Electronic devices, Reportable segments [member]|20699000000|1492000000|2019-03-31
-B|2019|Precision molding products, Reportable segments [member]|37089000000|5904000000|2019-03-31
-B|2019|Housing and living materials, Reportable segments [member]|19931000000|535000000|2019-03-31
+B|2019|Electronic devices|20699000000|1492000000|2019-03-31
+B|2019|Precision molding products|37089000000|5904000000|2019-03-31
+B|2019|Housing and living materials|19931000000|535000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7740000000|220000000|2019-03-31
-B|2020|Electronic devices, Reportable segments [member]|19725000000|1644000000|2020-03-31
-B|2020|Precision molding products, Reportable segments [member]|33451000000|5125000000|2020-03-31
-B|2020|Housing and living materials, Reportable segments [member]|19009000000|508000000|2020-03-31
+B|2020|Electronic devices|19725000000|1644000000|2020-03-31
+B|2020|Precision molding products|33451000000|5125000000|2020-03-31
+B|2020|Housing and living materials|19009000000|508000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8067000000|478000000|2020-03-31
-B|2021|Electronic devices, Reportable segments [member]|18037000000|889000000|2021-03-31
-B|2021|Precision molding products, Reportable segments [member]|34160000000|5517000000|2021-03-31
-B|2021|Housing and living materials, Reportable segments [member]|17736000000|539000000|2021-03-31
+B|2021|Electronic devices|18037000000|889000000|2021-03-31
+B|2021|Precision molding products|34160000000|5517000000|2021-03-31
+B|2021|Housing and living materials|17736000000|539000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6969000000|272000000|2021-03-31
-B|2022|Electronic devices, Reportable segments [member]|21996000000|1186000000|2022-03-31
-B|2022|Precision molding products, Reportable segments [member]|42147000000|7658000000|2022-03-31
-B|2022|Housing and living materials, Reportable segments [member]|21406000000|485000000|2022-03-31
+B|2022|Electronic devices|21996000000|1186000000|2022-03-31
+B|2022|Precision molding products|42147000000|7658000000|2022-03-31
+B|2022|Housing and living materials|21406000000|485000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7090000000|400000000|2022-03-31
 B|2023|Electronic devices|24684000000|1694000000|2023-03-31
 B|2023|Precision molding products|50021000000|9867000000|2023-03-31
@@ -28,7 +28,7 @@ B|2024|Precision molding products|47602000000|7211000000|2024-03-31
 B|2024|Housing and living materials|24184000000|1374000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7085000000|389000000|2024-03-31
 B|2025|Electronic devices|24848000000|1190000000|2025-03-31
-B|2025|Precision molding products, Reportable segments [member]|56024000000|10244000000|2025-03-31
+B|2025|Precision molding products|56024000000|10244000000|2025-03-31
 B|2025|Housing and living materials|22080000000|1363000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7628000000|473000000|2025-03-31
 B|2026|Electronic devices|25726000000|1713000000|2026-03-31

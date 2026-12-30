@@ -1,28 +1,28 @@
-#|8783|ａｂｃ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-08-31 · 9 FYs
-B|2020|Financial service, Reportable segment [member]|2112392000|-247391000|2020-03-31
-B|2020|Cyber security business, Reportable segment [member]|279733000|-51429000|2020-03-31
-B|2021|Space produce business, Reportable segment [member]|360381000|-413138000|2021-03-31
-B|2021|Financial service, Reportable segment [member]|2013577000|-857179000|2021-03-31
-B|2021|Cyber security business, Reportable segment [member]|238799000|27955000|2021-03-31
-B|2021|Game business, Reportable segment [member]|40045000|-222310000|2021-03-31
-B|2022|Game business, Reportable segment [member]|44855000|-215260000|2022-03-31
-B|2022|Financial service, Reportable segment [member]|239230000|-319545000|2022-03-31
-B|2022|Cyber security business, Reportable segment [member]|166451000|-10142000|2022-03-31
-B|2022|Space produce business, Reportable segment [member]|746173000|-154147000|2022-03-31
-B|2023|Financial service, Reportable segment [member]|508663000|-1409477000|2023-03-31
-B|2023|Cyber security business, Reportable segment [member]|259540000|-138053000|2023-03-31
-B|2023|Space produce business, Reportable segment [member]|1094068000|-339145000|2023-03-31
-B|2023|Game business, Reportable segment [member]|17357000|-35249000|2023-03-31
-B|2023|Transportation business, Reportable segment [member]|473672000|-5760000|2023-03-31
+#|8783|ａｂｃ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 9 FYs
+B|2020|Financial service|2112392000|-247391000|2020-03-31
+B|2020|Cyber security business|279733000|-51429000|2020-03-31
+B|2021|Space produce business|360381000|-413138000|2021-03-31
+B|2021|Financial service|2013577000|-857179000|2021-03-31
+B|2021|Cyber security business|238799000|27955000|2021-03-31
+B|2021|Game business|40045000|-222310000|2021-03-31
+B|2022|Game business|44855000|-215260000|2022-03-31
+B|2022|Financial service|239230000|-319545000|2022-03-31
+B|2022|Cyber security business|166451000|-10142000|2022-03-31
+B|2022|Space produce business|746173000|-154147000|2022-03-31
+B|2023|Financial service|508663000|-1409477000|2023-03-31
+B|2023|Cyber security business|259540000|-138053000|2023-03-31
+B|2023|Space produce business|1094068000|-339145000|2023-03-31
+B|2023|Game business|17357000|-35249000|2023-03-31
+B|2023|Transportation business|473672000|-5760000|2023-03-31
 B|2024|Financial service|683622000|-1362250000|2024-03-31
 B|2024|Cyber security business|607175000|43707000|2024-03-31
 B|2024|Space produce business|1309357000|-666019000|2024-03-31
-B|2024|Game business, Reportable segment [member]|402524000|-143328000|2024-03-31
+B|2024|Game business|402524000|-143328000|2024-03-31
 B|2024|Transportation business|1172039000|-18593000|2024-03-31
 B|2024|Financial service|757613000|-2399438000|2024-08-31
 B|2024|Cyber security business|606785000|53738000|2024-08-31
-B|2024|Space produce business, Reportable segment [member]|1140610000|-85168000|2024-08-31
-B|2024|Game business, Reportable segment [member]|543799000|-182008000|2024-08-31
+B|2024|Space produce business|1140610000|-85168000|2024-08-31
+B|2024|Game business|543799000|-182008000|2024-08-31
 B|2024|Transportation business|263031000|-3998000|2024-08-31
 B|2025|Financial service|757613000|-2399438000|2025-03-31
 B|2025|Cyber security business|606785000|53738000|2025-03-31
@@ -31,8 +31,8 @@ B|2025|Game business|543799000|-182008000|2025-03-31
 B|2025|Transportation business|263031000|-3998000|2025-03-31
 B|2025|Financial service|202360000|-890411000|2025-08-31
 B|2025|Cyber security business|381750000|55544000|2025-08-31
-B|2025|Space produce business, Reportable segment [member]|271842000|-37913000|2025-08-31
-B|2025|Game business, Reportable segment [member]|162455000|-67772000|2025-08-31
+B|2025|Space produce business|271842000|-37913000|2025-08-31
+B|2025|Game business|162455000|-67772000|2025-08-31
 B|2025|Health care Business|91217000|18159000|2025-08-31
 B|2026|Financial service|479572000|-3382810000|2026-08-31
 B|2026|Cyber security business|981820000|90223000|2026-08-31

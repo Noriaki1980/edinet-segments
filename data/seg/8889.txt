@@ -1,26 +1,26 @@
 #|8889|ＡＰＡＭＡＮ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-09-30 · 8 FYs
-B|2016|Brokerage Business, Reportable segments [member]|10833000000|1918000000|2016-09-30
-B|2016|PM Business, Reportable segments [member]|23782000000|1391000000|2016-09-30
-B|2016|PI Fund Business, Reportable segments [member]|1623000000|62000000|2016-09-30
+B|2016|Brokerage Business|10833000000|1918000000|2016-09-30
+B|2016|PM Business|23782000000|1391000000|2016-09-30
+B|2016|PI Fund Business|1623000000|62000000|2016-09-30
 B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1144000000|-32000000|2016-09-30
-B|2017|Brokerage Business, Reportable segments [member]|11468000000|1841000000|2017-09-30
-B|2017|PM Business, Reportable segments [member]|25797000000|1575000000|2017-09-30
-B|2017|PI Fund Business, Reportable segments [member]|1593000000|65000000|2017-09-30
+B|2017|Brokerage Business|11468000000|1841000000|2017-09-30
+B|2017|PM Business|25797000000|1575000000|2017-09-30
+B|2017|PI Fund Business|1593000000|65000000|2017-09-30
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1402000000|-80000000|2017-09-30
-B|2018|Brokerage Business, Reportable segments [member]|1302000000|-462000000|2018-09-30
-B|2018|PM Business, Reportable segments [member]|33306000000|1973000000|2018-09-30
-B|2018|PI Fund Business, Reportable segments [member]|6180000000|1147000000|2018-09-30
+B|2018|Brokerage Business|1302000000|-462000000|2018-09-30
+B|2018|PM Business|33306000000|1973000000|2018-09-30
+B|2018|PI Fund Business|6180000000|1147000000|2018-09-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|892000000|-345000000|2018-09-30
-B|2019|Sharing economy, Reportable segment [member]|2852000000|352000000|2019-09-30
-B|2019|Platform, Reportable segment [member]|35660000000|1837000000|2019-09-30
-B|2019|Cloud technology, Reportable segment [member]|6933000000|1263000000|2019-09-30
+B|2019|Sharing economy|2852000000|352000000|2019-09-30
+B|2019|Platform|35660000000|1837000000|2019-09-30
+B|2019|Cloud technology|6933000000|1263000000|2019-09-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|487000000|-398000000|2019-09-30
-B|2020|Platform, Reportable segment [member]|34757000000|1819000000|2020-09-30
-B|2020|Cloud technology, Reportable segment [member]|6737000000|847000000|2020-09-30
-B|2020|Sharing economy, Reportable segment [member]|2237000000|-720000000|2020-09-30
+B|2020|Platform|34757000000|1819000000|2020-09-30
+B|2020|Cloud technology|6737000000|847000000|2020-09-30
+B|2020|Sharing economy|2237000000|-720000000|2020-09-30
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|386000000|-386000000|2020-09-30
-B|2021|Platform, Reportable segment [member]|35693000000|1994000000|2021-09-30
-B|2021|Technology, Reportable segment [member]|6811000000|919000000|2021-09-30
+B|2021|Platform|35693000000|1994000000|2021-09-30
+B|2021|Technology|6811000000|919000000|2021-09-30
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1913000000|-859000000|2021-09-30
 B|2022|Platform|36040000000|2646000000|2022-09-30
 B|2022|Technology|7094000000|952000000|2022-09-30

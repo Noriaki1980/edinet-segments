@@ -1,42 +1,42 @@
 #|6879|株式会社ＩＭＡＧＩＣＡ　ＧＲＯＵＰ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
-B|2017|Imaging contents, Reportable segment [member]|21411118000|908642000|2017-03-31
-B|2017|Imaging production, Reportable segment [member]|25611178000|995485000|2017-03-31
-B|2017|Media localization, Reportable segments [member]|21465631000|-1161309000|2017-03-31
-B|2017|Imaging system, Reportable segments [member]|13396660000|1235270000|2017-03-31
+B|2017|Imaging contents|21411118000|908642000|2017-03-31
+B|2017|Imaging production|25611178000|995485000|2017-03-31
+B|2017|Media localization|21465631000|-1161309000|2017-03-31
+B|2017|Imaging system|13396660000|1235270000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5586883000|195775000|2017-03-31
 B|2017|Adjustments|114880000|-386251000|2017-03-31
-B|2018|Imaging contents, Reportable segment [member]|25114451000|799212000|2018-03-31
-B|2018|Imaging production, Reportable segment [member]|26982069000|1209810000|2018-03-31
-B|2018|Media localization, Reportable segments [member]|24472361000|-674142000|2018-03-31
-B|2018|Imaging system, Reportable segments [member]|14637521000|1449462000|2018-03-31
+B|2018|Imaging contents|25114451000|799212000|2018-03-31
+B|2018|Imaging production|26982069000|1209810000|2018-03-31
+B|2018|Media localization|24472361000|-674142000|2018-03-31
+B|2018|Imaging system|14637521000|1449462000|2018-03-31
 B|2018|Adjustments|145554000|-360272000|2018-03-31
-B|2019|Imaging production, Reportable segment [member]|26570985000|677699000|2019-03-31
-B|2019|Media localization, Reportable segments [member]|24630007000|-1257694000|2019-03-31
-B|2019|Imaging contents, Reportable segment [member]|23213514000|43355000|2019-03-31
-B|2019|Imaging system, Reportable segments [member]|15600909000|1896925000|2019-03-31
+B|2019|Imaging production|26570985000|677699000|2019-03-31
+B|2019|Media localization|24630007000|-1257694000|2019-03-31
+B|2019|Imaging contents|23213514000|43355000|2019-03-31
+B|2019|Imaging system|15600909000|1896925000|2019-03-31
 B|2019|Adjustments|196915000|-433622000|2019-03-31
-B|2020|Imaging production, Reportable segment [member]|25461130000|431944000|2020-03-31
-B|2020|Media localization, Reportable segments [member]|22584951000|-768691000|2020-03-31
-B|2020|Imaging contents, Reportable segment [member]|25938151000|-359560000|2020-03-31
-B|2020|Imaging system, Reportable segments [member]|20015927000|2714477000|2020-03-31
+B|2020|Imaging production|25461130000|431944000|2020-03-31
+B|2020|Media localization|22584951000|-768691000|2020-03-31
+B|2020|Imaging contents|25938151000|-359560000|2020-03-31
+B|2020|Imaging system|20015927000|2714477000|2020-03-31
 B|2020|Adjustments|90542000|-655131000|2020-03-31
-B|2021|Imaging production, Reportable segment [member]|47379971000|-2222275000|2021-03-31
-B|2021|Imaging contents, Reportable segment [member]|19630096000|-440895000|2021-03-31
-B|2021|Imaging system, Reportable segments [member]|19261382000|2045404000|2021-03-31
+B|2021|Imaging production|47379971000|-2222275000|2021-03-31
+B|2021|Imaging contents|19630096000|-440895000|2021-03-31
+B|2021|Imaging system|19261382000|2045404000|2021-03-31
 B|2021|Adjustments|455800000|-466994000|2021-03-31
-B|2022|Imaging production, Reportable segment [member]|40902341000|1726100000|2022-03-31
-B|2022|Imaging system, Reportable segments [member]|16981276000|1740806000|2022-03-31
-B|2022|Imaging contents, Reportable segment [member]|21328985000|582216000|2022-03-31
+B|2022|Imaging production|40902341000|1726100000|2022-03-31
+B|2022|Imaging system|16981276000|1740806000|2022-03-31
+B|2022|Imaging contents|21328985000|582216000|2022-03-31
 B|2022|Adjustments|971553000|-631352000|2022-03-31
 B|2023|Imaging production|52563615000|2532715000|2023-03-31
 B|2023|Imaging contents|23397103000|535234000|2023-03-31
-B|2023|Imaging system, Reportable segments [member]|18173043000|2086987000|2023-03-31
+B|2023|Imaging system|18173043000|2086987000|2023-03-31
 B|2023|Adjustments|13944000|-1286037000|2023-03-31
-B|2024|Production technology services, Reportable segment [member]|52547746000|1430304000|2024-03-31
+B|2024|Production technology services|52547746000|1430304000|2024-03-31
 B|2024|Imaging contents|28091795000|1276056000|2024-03-31
-B|2024|Imaging system, Reportable segments [member]|19036354000|2404840000|2024-03-31
+B|2024|Imaging system|19036354000|2404840000|2024-03-31
 B|2024|Adjustments|8848000|-1187161000|2024-03-31
 B|2025|Production technology services|51942739000|-759680000|2025-03-31
 B|2025|Imaging contents|26318620000|2176372000|2025-03-31
-B|2025|Imaging system, Reportable segments [member]|18601599000|2372596000|2025-03-31
+B|2025|Imaging system|18601599000|2372596000|2025-03-31
 B|2025|Adjustments|47390000|-1310147000|2025-03-31

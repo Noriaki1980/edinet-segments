@@ -1,19 +1,19 @@
-#|5987|株式会社オーネックス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+#|5987|株式会社オーネックス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Metal heat treatment and processing business|5461879000|269923000|2018-06-30
 B|2018|Transportation business|664733000|45108000|2018-06-30
-B|2019|Metal heat treatment and processing business, Reportable segments [member]|5539499000|185093000|2019-06-30
-B|2019|Transportation business, Reportable segments [member]|713491000|54480000|2019-06-30
-B|2020|Metal heat treatment and processing business, Reportable segments [member]|4665412000|-21925000|2020-06-30
-B|2020|Transportation business, Reportable segments [member]|651654000|7933000|2020-06-30
-B|2021|Metal heat treatment and processing business, Reportable segments [member]|4515652000|-152987000|2021-06-30
-B|2021|Transportation business, Reportable segments [member]|550830000|20018000|2021-06-30
+B|2019|Metal heat treatment and processing business|5539499000|185093000|2019-06-30
+B|2019|Transportation business|713491000|54480000|2019-06-30
+B|2020|Metal heat treatment and processing business|4665412000|-21925000|2020-06-30
+B|2020|Transportation business|651654000|7933000|2020-06-30
+B|2021|Metal heat treatment and processing business|4515652000|-152987000|2021-06-30
+B|2021|Transportation business|550830000|20018000|2021-06-30
 B|2022|Metal heat treatment and processing business|4747159000|68770000|2022-06-30
-B|2022|Transportation business, Reportable segments [member]|555794000|25502000|2022-06-30
+B|2022|Transportation business|555794000|25502000|2022-06-30
 B|2023|Metal heat treatment and processing business|4771282000|29392000|2023-06-30
 B|2023|Transportation business|593723000|26362000|2023-06-30
-B|2024|Metal heat treatment and processing business, Reportable segments [member]|4430857000|20696000|2024-06-30
+B|2024|Metal heat treatment and processing business|4430857000|20696000|2024-06-30
 B|2024|Transportation business|536642000|14549000|2024-06-30
-B|2025|Metal heat treatment and processing business, Reportable segments [member]|4450421000|-102034000|2025-06-30
+B|2025|Metal heat treatment and processing business|4450421000|-102034000|2025-06-30
 B|2025|Transportation business|602905000|33664000|2025-06-30
-B|2026|Metal heat treatment and processing business, Reportable segments [member]|4680039000|320064000|2026-06-30
+B|2026|Metal heat treatment and processing business|4680039000|320064000|2026-06-30
 B|2026|Transportation business|614892000|30363000|2026-06-30

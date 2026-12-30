@@ -1,20 +1,20 @@
-#|6331|三菱化工機株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6331|三菱化工機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Engineering Operations|20012000000|-235000000|2018-03-31
 B|2018|Machinery Operations|12324000000|1253000000|2018-03-31
 B|2019|Engineering Operations|23596000000|-251000000|2019-03-31
 B|2019|Machinery Operations|14582000000|1348000000|2019-03-31
-B|2020|Engineering Operations, Reportable segments [member]|31624000000|1199000000|2020-03-31
-B|2020|Machinery Operations, Reportable segments [member]|13438000000|1023000000|2020-03-31
-B|2021|Engineering Operations, Reportable segments [member]|36796000000|1877000000|2021-03-31
-B|2021|Machinery Operations, Reportable segments [member]|11957000000|867000000|2021-03-31
-B|2022|Engineering Operations, Reportable segments [member]|33212000000|1436000000|2022-03-31
-B|2022|Machinery Operations, Reportable segments [member]|12225000000|1334000000|2022-03-31
+B|2020|Engineering Operations|31624000000|1199000000|2020-03-31
+B|2020|Machinery Operations|13438000000|1023000000|2020-03-31
+B|2021|Engineering Operations|36796000000|1877000000|2021-03-31
+B|2021|Machinery Operations|11957000000|867000000|2021-03-31
+B|2022|Engineering Operations|33212000000|1436000000|2022-03-31
+B|2022|Machinery Operations|12225000000|1334000000|2022-03-31
 B|2023|Engineering Operations|31247000000|308000000|2023-03-31
-B|2023|Machinery Operations, Reportable segments [member]|13342000000|2212000000|2023-03-31
+B|2023|Machinery Operations|13342000000|2212000000|2023-03-31
 B|2024|Engineering Operations|32512000000|1588000000|2024-03-31
 B|2024|Machinery Operations|15261000000|2822000000|2024-03-31
 B|2025|Engineering Operations|41171000000|1924000000|2025-03-31
 B|2025|Machinery Operations|18031000000|3770000000|2025-03-31
 B|2026|Engineering Operations|45747000000|3124000000|2026-03-31
 B|2026|Machinery Operations|20170000000|5410000000|2026-03-31
-B|2026|GreenTransformationOperationsReportableSegmentMember, Reportable segment [member]|18322000000|645000000|2026-03-31
+B|2026|GreenTransformationOperationsReportableSegmentMember|18322000000|645000000|2026-03-31

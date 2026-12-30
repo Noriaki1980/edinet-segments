@@ -1,27 +1,27 @@
-#|9274|ＫＰＰグループホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|9274|ＫＰＰグループホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Wholesale Trade Of Pulp, Paper And Paper Products Based In Japan|309670000000|4521000000|2018-03-31
 B|2018|Wholesale Trade Of Pulp, Paper And Paper Products Based In Overseas Offices|66810000000|-91000000|2018-03-31
 B|2018|Leasing Renting Of Real Estate|1233000000|561000000|2018-03-31
-B|2019|Wholesale Trade Of Pulp, Paper And Paper Products Based In Japan, Reportable segments [member]|312301000000|4567000000|2019-03-31
-B|2019|Wholesale Trade Of Pulp, Paper And Paper Products Based In Overseas Offices, Reportable segments [member]|71474000000|30000000|2019-03-31
-B|2019|Leasing Renting Of Real Estate, Reportable segments [member]|1197000000|599000000|2019-03-31
-B|2020|Wholesale Trade Of Pulp, Paper And Paper Products Based In Japan, Reportable segments [member]|290738000000|4088000000|2020-03-31
-B|2020|Wholesale Trade Of Pulp, Paper And Paper Products Based In Overseas Offices, Reportable segments [member]|89446000000|179000000|2020-03-31
-B|2020|Leasing Renting Of Real Estate, Reportable segments [member]|1212000000|590000000|2020-03-31
-B|2021|Wholesale Trade Of Pulp, Paper And Paper Products Based In Japan, Reportable segments [member]|252104000000|3710000000|2021-03-31
-B|2021|Wholesale Trade Of Pulp, Paper And Paper Products Based In Overseas Offices, Reportable segments [member]|177052000000|-10557000000|2021-03-31
-B|2021|Leasing Renting Of Real Estate, Reportable segments [member]|1247000000|629000000|2021-03-31
-B|2022|Wholesale Trade Of Pulp, Paper And Paper Products Based In Japan, Reportable segments [member]|256282000000|4982000000|2022-03-31
-B|2022|Wholesale Trade Of Pulp, Paper And Paper Products Based In Overseas Offices, Reportable segments [member]|305901000000|7160000000|2022-03-31
-B|2022|Leasing Renting Of Real Estate, Reportable segments [member]|1230000000|176000000|2022-03-31
-B|2023|Northeast Asia, Reportable segments [member]|305461000000|3432000000|2023-03-31
-B|2023|Europe,South America, Reportable segments [member]|303709000000|16453000000|2023-03-31
-B|2023|Asia Pacific, Reportable segment [member]|49269000000|2186000000|2023-03-31
-B|2023|Leasing Renting Of Real Estate, Reportable segments [member]|1216000000|115000000|2023-03-31
-B|2024|Northeast Asia, Reportable segments [member]|304594000000|3421000000|2024-03-31
-B|2024|Europe,Americas, Reportable segments [member]|285726000000|10474000000|2024-03-31
-B|2024|Asia Pacific, Reportable segment [member]|52593000000|2151000000|2024-03-31
-B|2024|Leasing Renting Of Real Estate, Reportable segments [member]|1521000000|579000000|2024-03-31
+B|2019|Wholesale Trade Of Pulp, Paper And Paper Products Based In Japan|312301000000|4567000000|2019-03-31
+B|2019|Wholesale Trade Of Pulp, Paper And Paper Products Based In Overseas Offices|71474000000|30000000|2019-03-31
+B|2019|Leasing Renting Of Real Estate|1197000000|599000000|2019-03-31
+B|2020|Wholesale Trade Of Pulp, Paper And Paper Products Based In Japan|290738000000|4088000000|2020-03-31
+B|2020|Wholesale Trade Of Pulp, Paper And Paper Products Based In Overseas Offices|89446000000|179000000|2020-03-31
+B|2020|Leasing Renting Of Real Estate|1212000000|590000000|2020-03-31
+B|2021|Wholesale Trade Of Pulp, Paper And Paper Products Based In Japan|252104000000|3710000000|2021-03-31
+B|2021|Wholesale Trade Of Pulp, Paper And Paper Products Based In Overseas Offices|177052000000|-10557000000|2021-03-31
+B|2021|Leasing Renting Of Real Estate|1247000000|629000000|2021-03-31
+B|2022|Wholesale Trade Of Pulp, Paper And Paper Products Based In Japan|256282000000|4982000000|2022-03-31
+B|2022|Wholesale Trade Of Pulp, Paper And Paper Products Based In Overseas Offices|305901000000|7160000000|2022-03-31
+B|2022|Leasing Renting Of Real Estate|1230000000|176000000|2022-03-31
+B|2023|Northeast Asia|305461000000|3432000000|2023-03-31
+B|2023|Europe,South America|303709000000|16453000000|2023-03-31
+B|2023|Asia Pacific|49269000000|2186000000|2023-03-31
+B|2023|Leasing Renting Of Real Estate|1216000000|115000000|2023-03-31
+B|2024|Northeast Asia|304594000000|3421000000|2024-03-31
+B|2024|Europe,Americas|285726000000|10474000000|2024-03-31
+B|2024|Asia Pacific|52593000000|2151000000|2024-03-31
+B|2024|Leasing Renting Of Real Estate|1521000000|579000000|2024-03-31
 B|2025|Northeast Asia|303649000000|2895000000|2025-03-31
 B|2025|Europe,Americas|298460000000|7757000000|2025-03-31
 B|2025|Asia Pacific|66428000000|3000000000|2025-03-31

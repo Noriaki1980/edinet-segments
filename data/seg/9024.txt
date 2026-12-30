@@ -1,4 +1,4 @@
-#|9024|株式会社西武ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|9024|株式会社西武ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Urban Transportation and Regional|153566000000|27254000000|2018-03-31
 B|2018|Hotel and Leisure|196337000000|17299000000|2018-03-31
 B|2018|Real Estate|54768000000|15818000000|2018-03-31

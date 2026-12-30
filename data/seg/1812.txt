@@ -1,46 +1,46 @@
-#|1812|鹿島建設株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Engineering, Reportable segments [member]|366588000000|57404000000|2018-03-31
-B|2018|Construction, Reportable segments [member]|750343000000|70934000000|2018-03-31
-B|2018|Development, Reportable segments [member]|43457000000|6849000000|2018-03-31
-B|2018|Domestic associate companies, Reportable segments [member]|233124000000|16299000000|2018-03-31
-B|2018|Overseas associate companies, Reportable segments [member]|437112000000|1687000000|2018-03-31
-B|2019|Domestic associate companies, Reportable segments [member]|243348000000|16522000000|2019-03-31
-B|2019|Overseas associate companies, Reportable segments [member]|455591000000|6283000000|2019-03-31
-B|2019|Engineering, Reportable segments [member]|301063000000|35235000000|2019-03-31
-B|2019|Construction, Reportable segments [member]|925847000000|79626000000|2019-03-31
-B|2019|Development, Reportable segments [member]|48417000000|5430000000|2019-03-31
-B|2020|Domestic associate companies, Reportable segments [member]|243206000000|17750000000|2020-03-31
-B|2020|Overseas associate companies, Reportable segments [member]|468453000000|4539000000|2020-03-31
-B|2020|Engineering, Reportable segments [member]|288098000000|17195000000|2020-03-31
-B|2020|Construction, Reportable segments [member]|955279000000|85321000000|2020-03-31
-B|2020|Development, Reportable segments [member]|55713000000|8528000000|2020-03-31
-B|2021|Domestic associate companies, Reportable segments [member]|233945000000|17115000000|2021-03-31
-B|2021|Overseas associate companies, Reportable segments [member]|488224000000|6863000000|2021-03-31
-B|2021|Engineering, Reportable segments [member]|334791000000|29858000000|2021-03-31
-B|2021|Construction, Reportable segments [member]|781326000000|57834000000|2021-03-31
-B|2021|Development, Reportable segments [member]|68888000000|17452000000|2021-03-31
-B|2022|Domestic associate companies, Reportable segments [member]|221188000000|16292000000|2022-03-31
-B|2022|Overseas associate companies, Reportable segments [member]|623143000000|26461000000|2022-03-31
-B|2022|Engineering, Reportable segments [member]|271839000000|19683000000|2022-03-31
-B|2022|Construction, Reportable segments [member]|915217000000|50109000000|2022-03-31
-B|2022|Development, Reportable segments [member]|48306000000|11296000000|2022-03-31
-B|2023|Domestic associate companies, Reportable segments [member]|236790000000|17417000000|2023-03-31
-B|2023|Overseas associate companies, Reportable segments [member]|738268000000|22738000000|2023-03-31
-B|2023|Engineering, Reportable segments [member]|301622000000|29302000000|2023-03-31
-B|2023|Construction, Reportable segments [member]|1073733000000|46677000000|2023-03-31
-B|2023|Development, Reportable segments [member]|41163000000|7194000000|2023-03-31
-B|2024|Domestic associate companies, Reportable segments [member]|257540000000|24174000000|2024-03-31
-B|2024|Overseas associate companies, Reportable segments [member]|859371000000|16920000000|2024-03-31
-B|2024|Engineering, Reportable segments [member]|363333000000|23268000000|2024-03-31
-B|2024|Construction, Reportable segments [member]|1102932000000|53311000000|2024-03-31
-B|2024|Development, Reportable segments [member]|81997000000|18431000000|2024-03-31
-B|2025|Domestic associate companies, Reportable segments [member]|242463000000|16403000000|2025-03-31
+#|1812|鹿島建設株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Engineering|366588000000|57404000000|2018-03-31
+B|2018|Construction|750343000000|70934000000|2018-03-31
+B|2018|Development|43457000000|6849000000|2018-03-31
+B|2018|Domestic associate companies|233124000000|16299000000|2018-03-31
+B|2018|Overseas associate companies|437112000000|1687000000|2018-03-31
+B|2019|Domestic associate companies|243348000000|16522000000|2019-03-31
+B|2019|Overseas associate companies|455591000000|6283000000|2019-03-31
+B|2019|Engineering|301063000000|35235000000|2019-03-31
+B|2019|Construction|925847000000|79626000000|2019-03-31
+B|2019|Development|48417000000|5430000000|2019-03-31
+B|2020|Domestic associate companies|243206000000|17750000000|2020-03-31
+B|2020|Overseas associate companies|468453000000|4539000000|2020-03-31
+B|2020|Engineering|288098000000|17195000000|2020-03-31
+B|2020|Construction|955279000000|85321000000|2020-03-31
+B|2020|Development|55713000000|8528000000|2020-03-31
+B|2021|Domestic associate companies|233945000000|17115000000|2021-03-31
+B|2021|Overseas associate companies|488224000000|6863000000|2021-03-31
+B|2021|Engineering|334791000000|29858000000|2021-03-31
+B|2021|Construction|781326000000|57834000000|2021-03-31
+B|2021|Development|68888000000|17452000000|2021-03-31
+B|2022|Domestic associate companies|221188000000|16292000000|2022-03-31
+B|2022|Overseas associate companies|623143000000|26461000000|2022-03-31
+B|2022|Engineering|271839000000|19683000000|2022-03-31
+B|2022|Construction|915217000000|50109000000|2022-03-31
+B|2022|Development|48306000000|11296000000|2022-03-31
+B|2023|Domestic associate companies|236790000000|17417000000|2023-03-31
+B|2023|Overseas associate companies|738268000000|22738000000|2023-03-31
+B|2023|Engineering|301622000000|29302000000|2023-03-31
+B|2023|Construction|1073733000000|46677000000|2023-03-31
+B|2023|Development|41163000000|7194000000|2023-03-31
+B|2024|Domestic associate companies|257540000000|24174000000|2024-03-31
+B|2024|Overseas associate companies|859371000000|16920000000|2024-03-31
+B|2024|Engineering|363333000000|23268000000|2024-03-31
+B|2024|Construction|1102932000000|53311000000|2024-03-31
+B|2024|Development|81997000000|18431000000|2024-03-31
+B|2025|Domestic associate companies|242463000000|16403000000|2025-03-31
 B|2025|Overseas associate companies|1114353000000|20070000000|2025-03-31
 B|2025|Engineering|404143000000|35703000000|2025-03-31
 B|2025|Construction|1052902000000|51225000000|2025-03-31
 B|2025|Development|97953000000|27838000000|2025-03-31
-B|2026|Domestic associate companies, Reportable segments [member]|271117000000|35774000000|2026-03-31
-B|2026|Overseas associate companies, Reportable segments [member]|1091795000000|26655000000|2026-03-31
+B|2026|Domestic associate companies|271117000000|35774000000|2026-03-31
+B|2026|Overseas associate companies|1091795000000|26655000000|2026-03-31
 B|2026|Engineering|430767000000|76742000000|2026-03-31
 B|2026|Construction|1180918000000|83292000000|2026-03-31
 B|2026|Development|92676000000|17607000000|2026-03-31

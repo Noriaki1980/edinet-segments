@@ -1,7 +1,7 @@
-#|3384|株式会社アークコア|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2019-02-28 · 3 FYs
-B|2017|Motorcycle, Reportable segments [member]|2811594000|-108773000|2017-02-28
-B|2017|Fitness, Reportable segments [member]|206574000|-163684000|2017-02-28
-B|2018|Motorcycle, Reportable segments [member]|2559627000|-103114000|2018-02-28
-B|2018|Fitness, Reportable segments [member]|407577000|38651000|2018-02-28
-B|2019|Motorcycle, Reportable segments [member]|2204306000|25469000|2019-02-28
-B|2019|Fitness, Reportable segments [member]|457099000|81039000|2019-02-28
+#|3384|株式会社アークコア|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-02-28 · 3 FYs
+B|2017|Motorcycle|2811594000|-108773000|2017-02-28
+B|2017|Fitness|206574000|-163684000|2017-02-28
+B|2018|Motorcycle|2559627000|-103114000|2018-02-28
+B|2018|Fitness|407577000|38651000|2018-02-28
+B|2019|Motorcycle|2204306000|25469000|2019-02-28
+B|2019|Fitness|457099000|81039000|2019-02-28

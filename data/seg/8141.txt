@@ -1,4 +1,4 @@
-#|8141|新光商事株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8141|新光商事株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Electronic equipment component|101655000000|4797000000|2018-03-31
 B|2018|Assembly product|19938000000|355000000|2018-03-31
 B|2018|Other equipment|6333000000|255000000|2018-03-31
@@ -11,18 +11,18 @@ B|2020|Other equipment|4110000000|338000000|2020-03-31
 B|2021|Electronic equipment component|88106000000|3059000000|2021-03-31
 B|2021|Assembly product|11222000000|253000000|2021-03-31
 B|2021|Other equipment|3569000000|269000000|2021-03-31
-B|2022|Electronic equipment component, Reportable segment [member]|119335000000|5951000000|2022-03-31
-B|2022|Assembly product, Reportable segment [member]|12306000000|76000000|2022-03-31
-B|2022|Other equipment, Reportable segment [member]|3563000000|178000000|2022-03-31
-B|2023|Electronic equipment component, Reportable segment [member]|158115000000|8418000000|2023-03-31
-B|2023|Assembly product, Reportable segment [member]|16110000000|642000000|2023-03-31
-B|2023|Other equipment, Reportable segment [member]|4851000000|315000000|2023-03-31
-B|2024|Electronic equipment component, Reportable segment [member]|153371000000|6056000000|2024-03-31
-B|2024|Assembly product, Reportable segment [member]|17937000000|825000000|2024-03-31
-B|2024|Other equipment, Reportable segment [member]|4538000000|284000000|2024-03-31
+B|2022|Electronic equipment component|119335000000|5951000000|2022-03-31
+B|2022|Assembly product|12306000000|76000000|2022-03-31
+B|2022|Other equipment|3563000000|178000000|2022-03-31
+B|2023|Electronic equipment component|158115000000|8418000000|2023-03-31
+B|2023|Assembly product|16110000000|642000000|2023-03-31
+B|2023|Other equipment|4851000000|315000000|2023-03-31
+B|2024|Electronic equipment component|153371000000|6056000000|2024-03-31
+B|2024|Assembly product|17937000000|825000000|2024-03-31
+B|2024|Other equipment|4538000000|284000000|2024-03-31
 B|2025|Electronic equipment component|91930000000|1557000000|2025-03-31
 B|2025|Assembly product|16599000000|669000000|2025-03-31
-B|2025|Other equipment, Reportable segment [member]|7478000000|399000000|2025-03-31
+B|2025|Other equipment|7478000000|399000000|2025-03-31
 B|2026|Electronic equipment component|64523000000|2346000000|2026-03-31
 B|2026|Assembly product|14055000000|327000000|2026-03-31
-B|2026|Other equipment, Reportable segment [member]|20533000000|393000000|2026-03-31
+B|2026|Other equipment|20533000000|393000000|2026-03-31

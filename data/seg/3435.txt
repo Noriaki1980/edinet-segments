@@ -1,12 +1,12 @@
-#|3435|サンコーテクノ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Fastening, Reportable segments [member]|12865298000|1674704000|2018-03-31
-B|2018|Functional materials, Reportable segment [member]|3460934000|412363000|2018-03-31
-B|2019|Functional materials, Reportable segment [member]|3028803000|265998000|2019-03-31
-B|2019|Fastening, Reportable segments [member]|13997178000|1840574000|2019-03-31
-B|2020|Fastening, Reportable segments [member]|14007925000|1886234000|2020-03-31
-B|2020|Functional materials, Reportable segment [member]|4482986000|455047000|2020-03-31
-B|2021|Fastening, Reportable segments [member]|13588213000|1761332000|2021-03-31
-B|2021|Functional materials, Reportable segment [member]|4352412000|526573000|2021-03-31
+#|3435|サンコーテクノ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Fastening|12865298000|1674704000|2018-03-31
+B|2018|Functional materials|3460934000|412363000|2018-03-31
+B|2019|Functional materials|3028803000|265998000|2019-03-31
+B|2019|Fastening|13997178000|1840574000|2019-03-31
+B|2020|Fastening|14007925000|1886234000|2020-03-31
+B|2020|Functional materials|4482986000|455047000|2020-03-31
+B|2021|Fastening|13588213000|1761332000|2021-03-31
+B|2021|Functional materials|4352412000|526573000|2021-03-31
 B|2022|Fastening|14201521000|2022683000|2022-03-31
 B|2022|Functional materials|4533968000|547125000|2022-03-31
 B|2023|Fastening|15988740000|2267904000|2023-03-31

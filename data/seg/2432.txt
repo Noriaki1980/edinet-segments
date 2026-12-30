@@ -1,31 +1,31 @@
-#|2432|株式会社ディー・エヌ・エー|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Game business, Reportable segment [member]|97917000000|25117000000|2018-03-31
-B|2018|E-commerce Business, Reportable segment [member]|15351000000|484000000|2018-03-31
-B|2018|Sports Business, Reportable segment [member]|16713000000|1822000000|2018-03-31
-B|2018|Automotive Business, Reportable segment [member]|147000000|-1870000000|2018-03-31
-B|2018|Healthcare Business, Reportable segment [member]|2125000000|-926000000|2018-03-31
-B|2018|New businesses and others, Reportable segment [member]|7137000000|-2688000000|2018-03-31
-B|2019|Game business, Reportable segment [member]|83530000000|18273000000|2019-03-31
-B|2019|E-commerce Business, Reportable segment [member]|11638000000|1299000000|2019-03-31
-B|2019|Sports Business, Reportable segment [member]|17950000000|1454000000|2019-03-31
-B|2019|Automotive Business, Reportable segment [member]|197000000|-3610000000|2019-03-31
-B|2019|Healthcare Business, Reportable segment [member]|2233000000|-1240000000|2019-03-31
-B|2019|New businesses and others, Reportable segment [member]|8568000000|-2439000000|2019-03-31
-B|2020|Game business, Reportable segment [member]|83805000000|14225000000|2020-03-31
-B|2020|Automotive Business, Reportable segment [member]|1506000000|-7877000000|2020-03-31
-B|2020|Sports Business, Reportable segment [member]|20022000000|1203000000|2020-03-31
-B|2020|Healthcare Business, Reportable segment [member]|1785000000|-1559000000|2020-03-31
-B|2020|New businesses and others, Reportable segment [member]|14269000000|-2379000000|2020-03-31
-B|2021|Game business, Reportable segment [member]|91289000000|18869000000|2021-03-31
-B|2021|Sports Business, Reportable segment [member]|12689000000|-3589000000|2021-03-31
-B|2021|Live Streaming Business, Reportable segment [member]|24211000000|5191000000|2021-03-31
-B|2021|Healthcare Business, Reportable segment [member]|2099000000|-1194000000|2021-03-31
-B|2021|New businesses and others, Reportable segment [member]|6683000000|-162000000|2021-03-31
-B|2022|Game business, Reportable segment [member]|74681000000|11596000000|2022-03-31
-B|2022|Sports Business, Reportable segment [member]|14686000000|-2575000000|2022-03-31
-B|2022|Live Streaming Business, Reportable segment [member]|34664000000|3484000000|2022-03-31
-B|2022|Healthcare Business, Reportable segment [member]|3000000000|-624000000|2022-03-31
-B|2022|New businesses and others, Reportable segment [member]|3838000000|-326000000|2022-03-31
+#|2432|株式会社ディー・エヌ・エー|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Game business|97917000000|25117000000|2018-03-31
+B|2018|E-commerce Business|15351000000|484000000|2018-03-31
+B|2018|Sports Business|16713000000|1822000000|2018-03-31
+B|2018|Automotive Business|147000000|-1870000000|2018-03-31
+B|2018|Healthcare Business|2125000000|-926000000|2018-03-31
+B|2018|New businesses and others|7137000000|-2688000000|2018-03-31
+B|2019|Game business|83530000000|18273000000|2019-03-31
+B|2019|E-commerce Business|11638000000|1299000000|2019-03-31
+B|2019|Sports Business|17950000000|1454000000|2019-03-31
+B|2019|Automotive Business|197000000|-3610000000|2019-03-31
+B|2019|Healthcare Business|2233000000|-1240000000|2019-03-31
+B|2019|New businesses and others|8568000000|-2439000000|2019-03-31
+B|2020|Game business|83805000000|14225000000|2020-03-31
+B|2020|Automotive Business|1506000000|-7877000000|2020-03-31
+B|2020|Sports Business|20022000000|1203000000|2020-03-31
+B|2020|Healthcare Business|1785000000|-1559000000|2020-03-31
+B|2020|New businesses and others|14269000000|-2379000000|2020-03-31
+B|2021|Game business|91289000000|18869000000|2021-03-31
+B|2021|Sports Business|12689000000|-3589000000|2021-03-31
+B|2021|Live Streaming Business|24211000000|5191000000|2021-03-31
+B|2021|Healthcare Business|2099000000|-1194000000|2021-03-31
+B|2021|New businesses and others|6683000000|-162000000|2021-03-31
+B|2022|Game business|74681000000|11596000000|2022-03-31
+B|2022|Sports Business|14686000000|-2575000000|2022-03-31
+B|2022|Live Streaming Business|34664000000|3484000000|2022-03-31
+B|2022|Healthcare Business|3000000000|-624000000|2022-03-31
+B|2022|New businesses and others|3838000000|-326000000|2022-03-31
 B|2023|Game business|63961000000|9582000000|2023-03-31
 B|2023|Live Streaming Business|40106000000|-572000000|2023-03-31
 B|2023|Sports Business|20941000000|-23000000|2023-03-31
@@ -34,15 +34,15 @@ B|2023|New businesses and others|2923000000|-882000000|2023-03-31
 B|2024|Game business|53895000000|3456000000|2024-03-31
 B|2024|Live Streaming Business|42579000000|339000000|2024-03-31
 B|2024|Sports Business|27264000000|2125000000|2024-03-31
-B|2024|Healthcare and medical business, Reportable segment [member]|9963000000|-3640000000|2024-03-31
+B|2024|Healthcare and medical business|9963000000|-3640000000|2024-03-31
 B|2024|New businesses and others|3033000000|-1303000000|2024-03-31
 B|2025|Game business|77982000000|38577000000|2025-03-31
 B|2025|Live Streaming Business|40562000000|-201000000|2025-03-31
-B|2025|Sports Business, Reportable segment [member]|31113000000|2836000000|2025-03-31
+B|2025|Sports Business|31113000000|2836000000|2025-03-31
 B|2025|Healthcare and medical business|10733000000|-3619000000|2025-03-31
 B|2025|New businesses and others|3607000000|-1124000000|2025-03-31
 B|2026|Game business|64176000000|29656000000|2026-03-31
 B|2026|Live Streaming Business|39790000000|3984000000|2026-03-31
 B|2026|Sports Smart City Business|32651000000|1795000000|2026-03-31
 B|2026|Healthcare and medical business|8705000000|-2329000000|2026-03-31
-B|2026|New businesses and others, Reportable segment [member]|2379000000|-1550000000|2026-03-31
+B|2026|New businesses and others|2379000000|-1550000000|2026-03-31

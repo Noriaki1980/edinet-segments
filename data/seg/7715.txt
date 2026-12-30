@@ -1,4 +1,4 @@
-#|7715|長野計器株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|7715|長野計器株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Pressure gauge|22420179000|528959000|2018-03-31
 B|2018|Pressure sensor|15244087000|1529823000|2018-03-31
 B|2018|Pressure control device|5665779000|548899000|2018-03-31

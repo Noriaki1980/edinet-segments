@@ -1,47 +1,47 @@
 #|9479|株式会社インプレスホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
-B|2017|IT, Reportable segments [member]|5229099000|-32424000|2017-03-31
-B|2017|Music, Reportable segments [member]|1806059000|55074000|2017-03-31
-B|2017|Design, Reportable segments [member]|794819000|37265000|2017-03-31
-B|2017|Mountain and Nature, Reportable segments [member]|1813661000|-9021000|2017-03-31
-B|2017|Mobile Service, Reportable segments [member]|1351785000|158250000|2017-03-31
+B|2017|IT|5229099000|-32424000|2017-03-31
+B|2017|Music|1806059000|55074000|2017-03-31
+B|2017|Design|794819000|37265000|2017-03-31
+B|2017|Mountain and Nature|1813661000|-9021000|2017-03-31
+B|2017|Mobile Service|1351785000|158250000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|285483000|-349000|2017-03-31
-B|2018|IT, Reportable segments [member]|5296994000|54542000|2018-03-31
-B|2018|Music, Reportable segments [member]|1959149000|26906000|2018-03-31
-B|2018|Design, Reportable segments [member]|876984000|11170000|2018-03-31
-B|2018|Mountain and Nature, Reportable segments [member]|1754978000|60467000|2018-03-31
-B|2018|Mobile Service, Reportable segments [member]|1468136000|154667000|2018-03-31
+B|2018|IT|5296994000|54542000|2018-03-31
+B|2018|Music|1959149000|26906000|2018-03-31
+B|2018|Design|876984000|11170000|2018-03-31
+B|2018|Mountain and Nature|1754978000|60467000|2018-03-31
+B|2018|Mobile Service|1468136000|154667000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|541468000|26722000|2018-03-31
-B|2019|IT, Reportable segments [member]|5463960000|138453000|2019-03-31
-B|2019|Music, Reportable segments [member]|1802697000|38351000|2019-03-31
-B|2019|Design, Reportable segments [member]|888685000|15427000|2019-03-31
-B|2019|Mountain and Nature, Reportable segments [member]|1864776000|110792000|2019-03-31
-B|2019|Mobile Service, Reportable segments [member]|1753784000|183415000|2019-03-31
+B|2019|IT|5463960000|138453000|2019-03-31
+B|2019|Music|1802697000|38351000|2019-03-31
+B|2019|Design|888685000|15427000|2019-03-31
+B|2019|Mountain and Nature|1864776000|110792000|2019-03-31
+B|2019|Mobile Service|1753784000|183415000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1063553000|-5554000|2019-03-31
-B|2020|IT, Reportable segments [member]|5791259000|281655000|2020-03-31
-B|2020|Music, Reportable segments [member]|1888428000|42429000|2020-03-31
-B|2020|Design, Reportable segments [member]|886759000|20259000|2020-03-31
-B|2020|Mountain and Nature, Reportable segments [member]|1854271000|127439000|2020-03-31
-B|2020|Mobile Service, Reportable segments [member]|1900335000|271542000|2020-03-31
+B|2020|IT|5791259000|281655000|2020-03-31
+B|2020|Music|1888428000|42429000|2020-03-31
+B|2020|Design|886759000|20259000|2020-03-31
+B|2020|Mountain and Nature|1854271000|127439000|2020-03-31
+B|2020|Mobile Service|1900335000|271542000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1186074000|8241000|2020-03-31
-B|2021|IT, Reportable segments [member]|6161479000|776788000|2021-03-31
-B|2021|Music, Reportable segments [member]|1764590000|14728000|2021-03-31
-B|2021|Mountain and Nature, Reportable segments [member]|1812654000|46219000|2021-03-31
-B|2021|Mobile Service, Reportable segments [member]|2079560000|375783000|2021-03-31
+B|2021|IT|6161479000|776788000|2021-03-31
+B|2021|Music|1764590000|14728000|2021-03-31
+B|2021|Mountain and Nature|1812654000|46219000|2021-03-31
+B|2021|Mobile Service|2079560000|375783000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1158531000|-1804000|2021-03-31
-B|2021|Design, Reportable segments [member]|1072782000|83078000|2021-03-31
-B|2022|IT, Reportable segments [member]|6618169000|1144115000|2022-03-31
-B|2022|Music, Reportable segments [member]|1942022000|114800000|2022-03-31
-B|2022|Design, Reportable segments [member]|1033165000|-14860000|2022-03-31
-B|2022|Mountain and Nature, Reportable segments [member]|1803296000|51256000|2022-03-31
-B|2022|AirLine And Train, Reportable segment [member]|816939000|-105980000|2022-03-31
-B|2022|Mobile Service, Reportable segments [member]|1693686000|308886000|2022-03-31
+B|2021|Design|1072782000|83078000|2021-03-31
+B|2022|IT|6618169000|1144115000|2022-03-31
+B|2022|Music|1942022000|114800000|2022-03-31
+B|2022|Design|1033165000|-14860000|2022-03-31
+B|2022|Mountain and Nature|1803296000|51256000|2022-03-31
+B|2022|AirLine And Train|816939000|-105980000|2022-03-31
+B|2022|Mobile Service|1693686000|308886000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|871480000|10048000|2022-03-31
-B|2023|IT, Reportable segments [member]|6321518000|903020000|2023-03-31
-B|2023|Music, Reportable segments [member]|1840156000|-109598000|2023-03-31
-B|2023|Design, Reportable segments [member]|991966000|-75791000|2023-03-31
-B|2023|Mountain and Nature, Reportable segments [member]|1667504000|-32286000|2023-03-31
-B|2023|Mobile Service, Reportable segments [member]|1813587000|386243000|2023-03-31
-B|2023|AirLine And Train, Reportable segment [member]|1392153000|-88702000|2023-03-31
+B|2023|IT|6321518000|903020000|2023-03-31
+B|2023|Music|1840156000|-109598000|2023-03-31
+B|2023|Design|991966000|-75791000|2023-03-31
+B|2023|Mountain and Nature|1667504000|-32286000|2023-03-31
+B|2023|Mobile Service|1813587000|386243000|2023-03-31
+B|2023|AirLine And Train|1392153000|-88702000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1134259000|-5683000|2023-03-31
 B|2024|IT|6168140000|474413000|2024-03-31
 B|2024|Music|1920236000|-115189000|2024-03-31

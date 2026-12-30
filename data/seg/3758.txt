@@ -1,17 +1,17 @@
-#|3758|株式会社アエリア|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Information technology service business, Reportable segments [member]|4616792000|440075000|2017-12-31
-B|2017|Contents business, Reportable segments [member]|8874393000|2420282000|2017-12-31
-B|2017|Asset Management, Reportable segment [member]|2380671000|-94514000|2017-12-31
-B|2018|Information technology service business, Reportable segments [member]|6039000000|481000000|2018-12-31
-B|2018|Contents business, Reportable segments [member]|14213000000|922000000|2018-12-31
-B|2018|Asset Management, Reportable segment [member]|10008000000|452000000|2018-12-31
+#|3758|株式会社アエリア|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Information technology service business|4616792000|440075000|2017-12-31
+B|2017|Contents business|8874393000|2420282000|2017-12-31
+B|2017|Asset Management|2380671000|-94514000|2017-12-31
+B|2018|Information technology service business|6039000000|481000000|2018-12-31
+B|2018|Contents business|14213000000|922000000|2018-12-31
+B|2018|Asset Management|10008000000|452000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1209000000|-25000000|2018-12-31
-B|2019|Information technology service business, Reportable segments [member]|5136000000|447000000|2019-12-31
-B|2019|Contents business, Reportable segments [member]|16841000000|1759000000|2019-12-31
-B|2019|Asset Management, Reportable segment [member]|6369000000|57000000|2019-12-31
-B|2020|Information technology service business, Reportable segments [member]|3640000000|98000000|2020-12-31
-B|2020|Contents business, Reportable segments [member]|14637000000|287000000|2020-12-31
-B|2020|Asset Management, Reportable segment [member]|7422000000|-23000000|2020-12-31
+B|2019|Information technology service business|5136000000|447000000|2019-12-31
+B|2019|Contents business|16841000000|1759000000|2019-12-31
+B|2019|Asset Management|6369000000|57000000|2019-12-31
+B|2020|Information technology service business|3640000000|98000000|2020-12-31
+B|2020|Contents business|14637000000|287000000|2020-12-31
+B|2020|Asset Management|7422000000|-23000000|2020-12-31
 B|2021|Information technology service business|2942000000|63000000|2021-12-31
 B|2021|Contents business|12329000000|853000000|2021-12-31
 B|2021|Asset Management|6269000000|-77000000|2021-12-31

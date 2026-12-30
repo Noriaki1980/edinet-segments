@@ -1,4 +1,4 @@
-#|6561|株式会社ＨＡＮＡＴＯＵＲ　ＪＡＰＡＮ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+#|6561|株式会社ＨＡＮＡＴＯＵＲ　ＪＡＰＡＮ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Travel Business|2766782000|1365388000|2017-12-31
 B|2017|Bus business|1194634000|245454000|2017-12-31
 B|2017|Tax-free sales business|3240902000|451246000|2017-12-31
@@ -9,19 +9,19 @@ B|2018|Bus business|1296491000|105465000|2018-12-31
 B|2018|Tax-free sales business|2555090000|192885000|2018-12-31
 B|2018|Hotels Facilities operation business|1198129000|64335000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|83937000|-72422000|2018-12-31
-B|2019|Travel Business, Reportable segments [member]|1847880000|443958000|2019-12-31
-B|2019|Bus business, Reportable segments [member]|1251491000|139127000|2019-12-31
-B|2019|Tax-free sales business, Reportable segments [member]|1535197000|-22271000|2019-12-31
-B|2019|Hotels Facilities operation business, Reportable segments [member]|1842704000|171373000|2019-12-31
+B|2019|Travel Business|1847880000|443958000|2019-12-31
+B|2019|Bus business|1251491000|139127000|2019-12-31
+B|2019|Tax-free sales business|1535197000|-22271000|2019-12-31
+B|2019|Hotels Facilities operation business|1842704000|171373000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|116317000|-48983000|2019-12-31
-B|2020|Travel Business, Reportable segments [member]|135144000|-355323000|2020-12-31
-B|2020|Bus business, Reportable segments [member]|140989000|-416998000|2020-12-31
-B|2020|Tax-free sales business, Reportable segments [member]|102718000|-143576000|2020-12-31
-B|2020|Hotels Facilities operation business, Reportable segments [member]|565485000|-942103000|2020-12-31
+B|2020|Travel Business|135144000|-355323000|2020-12-31
+B|2020|Bus business|140989000|-416998000|2020-12-31
+B|2020|Tax-free sales business|102718000|-143576000|2020-12-31
+B|2020|Hotels Facilities operation business|565485000|-942103000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3830000|3383000|2020-12-31
-B|2021|Travel Business, Reportable segments [member]|25164000|-196316000|2021-12-31
-B|2021|Bus business, Reportable segments [member]|208035000|-180805000|2021-12-31
-B|2021|Hotels Facilities operation business, Reportable segments [member]|631049000|-1401598000|2021-12-31
+B|2021|Travel Business|25164000|-196316000|2021-12-31
+B|2021|Bus business|208035000|-180805000|2021-12-31
+B|2021|Hotels Facilities operation business|631049000|-1401598000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|155000|1083000|2021-12-31
 B|2022|Travel Business|385854000|-24625000|2022-12-31
 B|2022|Bus business|124895000|-214673000|2022-12-31

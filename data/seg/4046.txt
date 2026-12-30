@@ -1,13 +1,13 @@
-#|4046|株式会社大阪ソーダ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Basic Chemical Products, Reportable segment [member]|44513000000|2221000000|2018-03-31
-B|2018|Functional Chemical Products, Reportable segment [member]|40680000000|6017000000|2018-03-31
-B|2018|Housing Facilities and others, Reportable segment [member]|16038000000|137000000|2018-03-31
-B|2019|Basic Chemical Products, Reportable segment [member]|48955000000|5124000000|2019-03-31
-B|2019|Functional Chemical Products, Reportable segment [member]|43005000000|5459000000|2019-03-31
-B|2019|Housing Facilities and others, Reportable segment [member]|15912000000|169000000|2019-03-31
-B|2020|Basic Chemical Products, Reportable segment [member]|48263000000|4854000000|2020-03-31
-B|2020|Functional Chemical Products, Reportable segment [member]|41639000000|5537000000|2020-03-31
-B|2020|Housing Facilities and others, Reportable segment [member]|15574000000|475000000|2020-03-31
+#|4046|株式会社大阪ソーダ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Basic Chemical Products|44513000000|2221000000|2018-03-31
+B|2018|Functional Chemical Products|40680000000|6017000000|2018-03-31
+B|2018|Housing Facilities and others|16038000000|137000000|2018-03-31
+B|2019|Basic Chemical Products|48955000000|5124000000|2019-03-31
+B|2019|Functional Chemical Products|43005000000|5459000000|2019-03-31
+B|2019|Housing Facilities and others|15912000000|169000000|2019-03-31
+B|2020|Basic Chemical Products|48263000000|4854000000|2020-03-31
+B|2020|Functional Chemical Products|41639000000|5537000000|2020-03-31
+B|2020|Housing Facilities and others|15574000000|475000000|2020-03-31
 B|2021|Basic Chemical Products|42416000000|3555000000|2021-03-31
 B|2021|Functional Chemical Products|40744000000|5780000000|2021-03-31
 B|2021|Housing Facilities and others|14106000000|254000000|2021-03-31

@@ -1,28 +1,28 @@
-#|3237|株式会社イントランス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Principal investment, Reportable segments [member]|1922051000|205259000|2018-03-31
-B|2018|Solution, Reportable segments [member]|514088000|181984000|2018-03-31
+#|3237|株式会社イントランス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Principal investment|1922051000|205259000|2018-03-31
+B|2018|Solution|514088000|181984000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|187802000|-8492000|2018-03-31
-B|2019|Principal investment, Reportable segments [member]|2103901000|551163000|2019-03-31
-B|2019|Solution, Reportable segments [member]|462540000|142422000|2019-03-31
+B|2019|Principal investment|2103901000|551163000|2019-03-31
+B|2019|Solution|462540000|142422000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|186219000|-12222000|2019-03-31
-B|2020|Principal investment, Reportable segments [member]|587558000|-390826000|2020-03-31
-B|2020|Solution, Reportable segments [member]|395751000|-246389000|2020-03-31
+B|2020|Principal investment|587558000|-390826000|2020-03-31
+B|2020|Solution|395751000|-246389000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|191135000|-6302000|2020-03-31
-B|2021|Principal investment, Reportable segments [member]|617196000|-466915000|2021-03-31
-B|2021|Solution, Reportable segments [member]|376913000|-71147000|2021-03-31
+B|2021|Principal investment|617196000|-466915000|2021-03-31
+B|2021|Solution|376913000|-71147000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|181842000|18303000|2021-03-31
 B|2022|Principal investment|1895068000|521057000|2022-03-31
 B|2022|Solution|256213000|-70443000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|200268000|-19182000|2022-03-31
-B|2023|Real estate business, Reportable segment [member]|271449000|34244000|2023-03-31
+B|2023|Real estate business|271449000|34244000|2023-03-31
 B|2023|Hotel operating business|123837000|-146018000|2023-03-31
 B|2023|Herb garden operating business|202900000|-26758000|2023-03-31
 B|2024|Real estate business|742501000|299439000|2024-03-31
 B|2024|Hotel operating business|446183000|-77223000|2024-03-31
-B|2024|Herb garden operating business, Reportable segment [member]|103533000|-4175000|2024-03-31
+B|2024|Herb garden operating business|103533000|-4175000|2024-03-31
 B|2025|Real estate business|243764000|41056000|2025-03-31
 B|2025|Hotel operating business|581151000|-60705000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|106000|-25487000|2025-03-31
-B|2026|Real estate business, Reportable segment [member]|378773000|38462000|2026-03-31
+B|2026|Real estate business|378773000|38462000|2026-03-31
 B|2026|Hotel operating business|694732000|-61789000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|234000|-23547000|2026-03-31

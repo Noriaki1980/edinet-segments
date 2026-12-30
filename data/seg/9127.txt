@@ -1,16 +1,16 @@
-#|9127|玉井商船株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|International shipping, Reportable segments [member]|3937471000|98403000|2018-03-31
-B|2018|Coastal shipping, Reportable segments [member]|930299000|106331000|2018-03-31
-B|2018|Real estate rent business, Reportable segments [member]|144077000|43474000|2018-03-31
-B|2019|International shipping, Reportable segments [member]|4531044000|662925000|2019-03-31
-B|2019|Coastal shipping, Reportable segments [member]|818803000|30130000|2019-03-31
-B|2019|Real estate rent business, Reportable segments [member]|138211000|52071000|2019-03-31
-B|2020|International shipping, Reportable segments [member]|4210573000|178518000|2020-03-31
-B|2020|Coastal shipping, Reportable segments [member]|808958000|-11672000|2020-03-31
-B|2020|Real estate rent business, Reportable segments [member]|137164000|57502000|2020-03-31
-B|2021|International shipping, Reportable segments [member]|3826981000|360185000|2021-03-31
-B|2021|Coastal shipping, Reportable segments [member]|796331000|-11363000|2021-03-31
-B|2021|Real estate rent business, Reportable segments [member]|100141000|27785000|2021-03-31
+#|9127|玉井商船株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|International shipping|3937471000|98403000|2018-03-31
+B|2018|Coastal shipping|930299000|106331000|2018-03-31
+B|2018|Real estate rent business|144077000|43474000|2018-03-31
+B|2019|International shipping|4531044000|662925000|2019-03-31
+B|2019|Coastal shipping|818803000|30130000|2019-03-31
+B|2019|Real estate rent business|138211000|52071000|2019-03-31
+B|2020|International shipping|4210573000|178518000|2020-03-31
+B|2020|Coastal shipping|808958000|-11672000|2020-03-31
+B|2020|Real estate rent business|137164000|57502000|2020-03-31
+B|2021|International shipping|3826981000|360185000|2021-03-31
+B|2021|Coastal shipping|796331000|-11363000|2021-03-31
+B|2021|Real estate rent business|100141000|27785000|2021-03-31
 B|2022|International shipping|5694195000|1937591000|2022-03-31
 B|2022|Real estate rent business|110149000|46525000|2022-03-31
 B|2022|Coastal shipping|930485000|39870000|2022-03-31
@@ -24,5 +24,5 @@ B|2025|International shipping|4280746000|1276072000|2025-03-31
 B|2025|Coastal shipping|992268000|67520000|2025-03-31
 B|2025|Real estate rent business|116037000|31481000|2025-03-31
 B|2026|International shipping|4047288000|996168000|2026-03-31
-B|2026|Coastal shipping, Reportable segments [member]|950535000|93634000|2026-03-31
+B|2026|Coastal shipping|950535000|93634000|2026-03-31
 B|2026|Real estate rent business|124204000|51518000|2026-03-31

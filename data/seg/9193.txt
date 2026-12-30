@@ -1,16 +1,16 @@
-#|9193|東京汽船株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Tug boat, Reportable segments [member]|8949563000|689823000|2018-03-31
-B|2018|Passenger ship, Reportable segments [member]|2511306000|-50049000|2018-03-31
-B|2018|In-house stand and restaurant, Reportable segments [member]|819997000|1246000|2018-03-31
-B|2019|Tug boat, Reportable segments [member]|9383407000|930025000|2019-03-31
-B|2019|Passenger ship, Reportable segments [member]|2558612000|-38865000|2019-03-31
-B|2019|In-house stand and restaurant, Reportable segments [member]|771766000|-7691000|2019-03-31
-B|2020|Tug boat, Reportable segments [member]|8901307000|535920000|2020-03-31
-B|2020|Passenger ship, Reportable segments [member]|2280991000|-325967000|2020-03-31
-B|2020|In-house stand and restaurant, Reportable segments [member]|643324000|-39791000|2020-03-31
-B|2021|Tug boat, Reportable segments [member]|8117827000|27423000|2021-03-31
-B|2021|Passenger ship, Reportable segments [member]|1398350000|-580594000|2021-03-31
-B|2021|In-house stand and restaurant, Reportable segments [member]|373321000|-68158000|2021-03-31
+#|9193|東京汽船株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Tug boat|8949563000|689823000|2018-03-31
+B|2018|Passenger ship|2511306000|-50049000|2018-03-31
+B|2018|In-house stand and restaurant|819997000|1246000|2018-03-31
+B|2019|Tug boat|9383407000|930025000|2019-03-31
+B|2019|Passenger ship|2558612000|-38865000|2019-03-31
+B|2019|In-house stand and restaurant|771766000|-7691000|2019-03-31
+B|2020|Tug boat|8901307000|535920000|2020-03-31
+B|2020|Passenger ship|2280991000|-325967000|2020-03-31
+B|2020|In-house stand and restaurant|643324000|-39791000|2020-03-31
+B|2021|Tug boat|8117827000|27423000|2021-03-31
+B|2021|Passenger ship|1398350000|-580594000|2021-03-31
+B|2021|In-house stand and restaurant|373321000|-68158000|2021-03-31
 B|2022|Tug boat|8648611000|-519000|2022-03-31
 B|2022|Passenger ship|1605991000|-555265000|2022-03-31
 B|2022|In-house stand and restaurant|444976000|-35482000|2022-03-31

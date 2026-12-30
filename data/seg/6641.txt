@@ -1,24 +1,24 @@
 #|6641|日新電機株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
-B|2017|Power system equipment, Reportable segments [member]|48341000000|5243000000|2017-03-31
-B|2017|Charged beam equipment and processing, Reportable segments [member]|40298000000|11559000000|2017-03-31
-B|2017|Renewable energy and environment, Reportable segments [member]|15851000000|1519000000|2017-03-31
-B|2017|Life cycle engineering, Reportable segments [member]|22418000000|3352000000|2017-03-31
-B|2018|Power system equipment, Reportable segments [member]|50365000000|5918000000|2018-03-31
-B|2018|Charged beam equipment and processing, Reportable segments [member]|36723000000|6823000000|2018-03-31
-B|2018|Renewable energy and environment, Reportable segments [member]|15969000000|1879000000|2018-03-31
-B|2018|Life cycle engineering, Reportable segments [member]|23944000000|4018000000|2018-03-31
-B|2019|Power system equipment, Reportable segments [member]|57320000000|6898000000|2019-03-31
-B|2019|Charged beam equipment and processing, Reportable segments [member]|30410000000|5682000000|2019-03-31
-B|2019|Renewable energy and environment, Reportable segments [member]|12624000000|1398000000|2019-03-31
-B|2019|Life cycle engineering, Reportable segments [member]|25832000000|3910000000|2019-03-31
-B|2020|Power system equipment, Reportable segments [member]|58579000000|6864000000|2020-03-31
-B|2020|Charged beam equipment and processing, Reportable segments [member]|19637000000|428000000|2020-03-31
-B|2020|Renewable energy and environment, Reportable segments [member]|13303000000|1616000000|2020-03-31
-B|2020|Life cycle engineering, Reportable segments [member]|25979000000|4119000000|2020-03-31
-B|2021|Power system equipment, Reportable segments [member]|60182000000|8408000000|2021-03-31
-B|2021|Charged beam equipment and processing, Reportable segments [member]|24010000000|2208000000|2021-03-31
-B|2021|Renewable energy and environment, Reportable segments [member]|12981000000|2021000000|2021-03-31
-B|2021|Life cycle engineering, Reportable segments [member]|27488000000|4669000000|2021-03-31
+B|2017|Power system equipment|48341000000|5243000000|2017-03-31
+B|2017|Charged beam equipment and processing|40298000000|11559000000|2017-03-31
+B|2017|Renewable energy and environment|15851000000|1519000000|2017-03-31
+B|2017|Life cycle engineering|22418000000|3352000000|2017-03-31
+B|2018|Power system equipment|50365000000|5918000000|2018-03-31
+B|2018|Charged beam equipment and processing|36723000000|6823000000|2018-03-31
+B|2018|Renewable energy and environment|15969000000|1879000000|2018-03-31
+B|2018|Life cycle engineering|23944000000|4018000000|2018-03-31
+B|2019|Power system equipment|57320000000|6898000000|2019-03-31
+B|2019|Charged beam equipment and processing|30410000000|5682000000|2019-03-31
+B|2019|Renewable energy and environment|12624000000|1398000000|2019-03-31
+B|2019|Life cycle engineering|25832000000|3910000000|2019-03-31
+B|2020|Power system equipment|58579000000|6864000000|2020-03-31
+B|2020|Charged beam equipment and processing|19637000000|428000000|2020-03-31
+B|2020|Renewable energy and environment|13303000000|1616000000|2020-03-31
+B|2020|Life cycle engineering|25979000000|4119000000|2020-03-31
+B|2021|Power system equipment|60182000000|8408000000|2021-03-31
+B|2021|Charged beam equipment and processing|24010000000|2208000000|2021-03-31
+B|2021|Renewable energy and environment|12981000000|2021000000|2021-03-31
+B|2021|Life cycle engineering|27488000000|4669000000|2021-03-31
 B|2022|Power Supply and Environment System|90209000000|13673000000|2022-03-31
 B|2022|Beam and Plasma|35206000000|5837000000|2022-03-31
 B|2022|Equipment and Parts Solution|6712000000|545000000|2022-03-31

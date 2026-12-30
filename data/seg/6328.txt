@@ -1,4 +1,4 @@
-#|6328|荏原実業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+#|6328|荏原実業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
 B|2017|Environmental related|5468000000|698000000|2017-12-31
 B|2017|Water processing related|11092000000|970000000|2017-12-31
 B|2017|Pneumatic and Hydraulic machinery and air conditioning equipment related|9549000000|767000000|2017-12-31

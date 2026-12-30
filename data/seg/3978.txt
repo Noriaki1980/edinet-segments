@@ -1,4 +1,4 @@
-#|3978|株式会社マクロミル|IFRS|JPY|updated 2026-12-27 · latest FYE 2024-06-30 · 7 FYs
+#|3978|株式会社マクロミル|IFRS|JPY|updated 2026-12-28 · latest FYE 2024-06-30 · 7 FYs
 B|2018|Japan and Korea Business|30928000000|7030000000|2018-06-30
 B|2018|Overseas Business (ex-Korea)|9095000000|576000000|2018-06-30
 B|2019|Japan and Korea Business|35000000000|7091000000|2019-06-30
@@ -7,8 +7,8 @@ B|2020|Japan and Korea Business|32987000000|5712000000|2020-06-30
 B|2020|Overseas Business (ex-Korea)|8283000000|-5315000000|2020-06-30
 B|2021|Japan and Korea Business|34008000000|5076000000|2021-06-30
 B|2021|Overseas Business (ex-Korea)|9166000000|286000000|2021-06-30
-B|2022|Japan and Korea Business, Reportable segment [member]|37640000000|5038000000|2022-06-30
-B|2022|Overseas Business (ex-Korea), Reportable segment [member]|12169000000|841000000|2022-06-30
+B|2022|Japan and Korea Business|37640000000|5038000000|2022-06-30
+B|2022|Overseas Business (ex-Korea)|12169000000|841000000|2022-06-30
 B|2023|Japan Business|34909000000|3966000000|2023-06-30
 B|2023|Korea Business|5707000000|532000000|2023-06-30
 B|2024|Japan Business|37719000000|4267000000|2024-06-30

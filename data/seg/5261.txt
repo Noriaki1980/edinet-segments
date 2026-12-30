@@ -1,4 +1,4 @@
-#|5261|リソルホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|5261|リソルホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Hotel operating business|8289401000|1211971000|2018-03-31
 B|2018|Golf operating business|10619325000|1665640000|2018-03-31
 B|2018|Development business|2433718000|890223000|2018-03-31

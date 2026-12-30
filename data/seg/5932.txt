@@ -1,46 +1,46 @@
-#|5932|三協立山株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-05-31 · 9 FYs
-B|2018|Building materials, Reportable segments[member]|196943000000|-2107000000|2018-05-31
-B|2018|Material, Reportable segments[member]|46178000000|3814000000|2018-05-31
-B|2018|Commercial facility, Reportable segments[member]|38584000000|1081000000|2018-05-31
-B|2018|International, Reportable segments[member]|46558000000|-1535000000|2018-05-31
+#|5932|三協立山株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Building materials|196943000000|-2107000000|2018-05-31
+B|2018|Material|46178000000|3814000000|2018-05-31
+B|2018|Commercial facility|38584000000|1081000000|2018-05-31
+B|2018|International|46558000000|-1535000000|2018-05-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|145000000|104000000|2018-05-31
-B|2019|Building materials, Reportable segments[member]|205563000000|749000000|2019-05-31
-B|2019|Material, Reportable segments[member]|45458000000|2802000000|2019-05-31
-B|2019|Commercial facility, Reportable segments[member]|39567000000|48000000|2019-05-31
-B|2019|International, Reportable segments[member]|47075000000|-2704000000|2019-05-31
+B|2019|Building materials|205563000000|749000000|2019-05-31
+B|2019|Material|45458000000|2802000000|2019-05-31
+B|2019|Commercial facility|39567000000|48000000|2019-05-31
+B|2019|International|47075000000|-2704000000|2019-05-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|124000000|96000000|2019-05-31
-B|2020|Building materials, Reportable segments[member]|195314000000|4574000000|2020-05-31
-B|2020|Material, Reportable segments[member]|38718000000|1340000000|2020-05-31
-B|2020|Commercial facility, Reportable segments[member]|38436000000|622000000|2020-05-31
-B|2020|International, Reportable segments[member]|41097000000|-4290000000|2020-05-31
+B|2020|Building materials|195314000000|4574000000|2020-05-31
+B|2020|Material|38718000000|1340000000|2020-05-31
+B|2020|Commercial facility|38436000000|622000000|2020-05-31
+B|2020|International|41097000000|-4290000000|2020-05-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|125000000|-140000000|2020-05-31
-B|2021|Building materials, Reportable segments[member]|180652000000|3723000000|2021-05-31
-B|2021|Material, Reportable segments[member]|39675000000|2575000000|2021-05-31
-B|2021|Commercial facility, Reportable segments[member]|38894000000|2094000000|2021-05-31
-B|2021|International, Reportable segments[member]|41807000000|-3586000000|2021-05-31
+B|2021|Building materials|180652000000|3723000000|2021-05-31
+B|2021|Material|39675000000|2575000000|2021-05-31
+B|2021|Commercial facility|38894000000|2094000000|2021-05-31
+B|2021|International|41807000000|-3586000000|2021-05-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|154000000|-148000000|2021-05-31
-B|2022|Building materials, Reportable segments[member]|182191000000|2515000000|2022-05-31
-B|2022|Material, Reportable segments[member]|53397000000|2614000000|2022-05-31
-B|2022|Commercial facility, Reportable segments[member]|40749000000|1718000000|2022-05-31
-B|2022|International, Reportable segments[member]|62624000000|-3147000000|2022-05-31
+B|2022|Building materials|182191000000|2515000000|2022-05-31
+B|2022|Material|53397000000|2614000000|2022-05-31
+B|2022|Commercial facility|40749000000|1718000000|2022-05-31
+B|2022|International|62624000000|-3147000000|2022-05-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1590000000|177000000|2022-05-31
-B|2023|Building materials, Reportable segments[member]|187141000000|-118000000|2023-05-31
-B|2023|Material, Reportable segments[member]|58550000000|3211000000|2023-05-31
-B|2023|Commercial facility, Reportable segments[member]|41631000000|603000000|2023-05-31
-B|2023|International, Reportable segments[member]|82857000000|-833000000|2023-05-31
+B|2023|Building materials|187141000000|-118000000|2023-05-31
+B|2023|Material|58550000000|3211000000|2023-05-31
+B|2023|Commercial facility|41631000000|603000000|2023-05-31
+B|2023|International|82857000000|-833000000|2023-05-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|204000000|-103000000|2023-05-31
-B|2024|Building materials, Reportable segments[member]|182270000000|2228000000|2024-05-31
-B|2024|Material, Reportable segments[member]|53085000000|1467000000|2024-05-31
+B|2024|Building materials|182270000000|2228000000|2024-05-31
+B|2024|Material|53085000000|1467000000|2024-05-31
 B|2024|Commercial facility|42672000000|1534000000|2024-05-31
 B|2024|International|74636000000|-1306000000|2024-05-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|362000000|-42000000|2024-05-31
-B|2025|Building materials, Reportable segments[member]|178652000000|236000000|2025-05-31
+B|2025|Building materials|178652000000|236000000|2025-05-31
 B|2025|Material|59781000000|2602000000|2025-05-31
 B|2025|Commercial facility|44522000000|1460000000|2025-05-31
 B|2025|International|76145000000|-2598000000|2025-05-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|322000000|-63000000|2025-05-31
 B|2026|Building materials|167537000000|1069000000|2026-05-31
 B|2026|Material|67729000000|2353000000|2026-05-31
-B|2026|Commercial facility, Reportable segments[member]|42599000000|718000000|2026-05-31
+B|2026|Commercial facility|42599000000|718000000|2026-05-31
 B|2026|International|79221000000|-2433000000|2026-05-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|446000000|-76000000|2026-05-31

@@ -1,30 +1,30 @@
-#|4045|東亞合成株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Commodity chemicals, Reportable segments [member]|66630000000|5795000000|2017-12-31
-B|2017|Polymer and Oligomer, Reportable segments [member]|28096000000|4429000000|2017-12-31
-B|2017|Adhesive material, Reportable segments [member]|12010000000|2659000000|2017-12-31
-B|2017|Performance chemicals, Reportable segments [member]|7791000000|2397000000|2017-12-31
-B|2017|Plastics, Reportable segments [member]|26828000000|1946000000|2017-12-31
+#|4045|東亞合成株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Commodity chemicals|66630000000|5795000000|2017-12-31
+B|2017|Polymer and Oligomer|28096000000|4429000000|2017-12-31
+B|2017|Adhesive material|12010000000|2659000000|2017-12-31
+B|2017|Performance chemicals|7791000000|2397000000|2017-12-31
+B|2017|Plastics|26828000000|1946000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3350000000|218000000|2017-12-31
-B|2018|Commodity chemicals, Reportable segments [member]|69908000000|6654000000|2018-12-31
-B|2018|Polymer and Oligomer, Reportable segments [member]|29506000000|2977000000|2018-12-31
-B|2018|Adhesive material, Reportable segments [member]|11914000000|2567000000|2018-12-31
-B|2018|Performance chemicals, Reportable segments [member]|8095000000|2548000000|2018-12-31
-B|2018|Plastics, Reportable segments [member]|27167000000|1427000000|2018-12-31
+B|2018|Commodity chemicals|69908000000|6654000000|2018-12-31
+B|2018|Polymer and Oligomer|29506000000|2977000000|2018-12-31
+B|2018|Adhesive material|11914000000|2567000000|2018-12-31
+B|2018|Performance chemicals|8095000000|2548000000|2018-12-31
+B|2018|Plastics|27167000000|1427000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3474000000|230000000|2018-12-31
-B|2019|Commodity chemicals, Reportable segments [member]|65667000000|5442000000|2019-12-31
-B|2019|Polymer and Oligomer, Reportable segments [member]|29112000000|3526000000|2019-12-31
-B|2019|Adhesive material, Reportable segments [member]|11174000000|1356000000|2019-12-31
-B|2019|Performance chemicals, Reportable segments [member]|8148000000|2116000000|2019-12-31
-B|2019|Plastics, Reportable segments [member]|27079000000|1233000000|2019-12-31
+B|2019|Commodity chemicals|65667000000|5442000000|2019-12-31
+B|2019|Polymer and Oligomer|29112000000|3526000000|2019-12-31
+B|2019|Adhesive material|11174000000|1356000000|2019-12-31
+B|2019|Performance chemicals|8148000000|2116000000|2019-12-31
+B|2019|Plastics|27079000000|1233000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3772000000|132000000|2019-12-31
-B|2020|Commodity chemicals, Reportable segments [member]|58495000000|4550000000|2020-12-31
-B|2020|Polymer and Oligomer, Reportable segments [member]|26944000000|3141000000|2020-12-31
-B|2020|Adhesive material, Reportable segments [member]|10054000000|781000000|2020-12-31
-B|2020|Performance chemicals, Reportable segments [member]|8980000000|2690000000|2020-12-31
-B|2020|Plastics, Reportable segments [member]|25285000000|1188000000|2020-12-31
+B|2020|Commodity chemicals|58495000000|4550000000|2020-12-31
+B|2020|Polymer and Oligomer|26944000000|3141000000|2020-12-31
+B|2020|Adhesive material|10054000000|781000000|2020-12-31
+B|2020|Performance chemicals|8980000000|2690000000|2020-12-31
+B|2020|Plastics|25285000000|1188000000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3633000000|-45000000|2020-12-31
 B|2021|Commodity chemicals|70312000000|7992000000|2021-12-31
-B|2021|Polymer and Oligomer, Reportable segments [member]|34904000000|5276000000|2021-12-31
+B|2021|Polymer and Oligomer|34904000000|5276000000|2021-12-31
 B|2021|Adhesive material|11364000000|666000000|2021-12-31
 B|2021|Performance chemicals|9752000000|2627000000|2021-12-31
 B|2021|Plastics|26131000000|1433000000|2021-12-31
@@ -33,23 +33,23 @@ B|2022|Commodity chemicals|74225000000|6691000000|2022-12-31
 B|2022|Polymer and Oligomer|35807000000|4258000000|2022-12-31
 B|2022|Adhesive material|11134000000|-255000000|2022-12-31
 B|2022|Performance chemicals|10466000000|2361000000|2022-12-31
-B|2022|Plastics, Reportable segments [member]|27754000000|1759000000|2022-12-31
+B|2022|Plastics|27754000000|1759000000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1436000000|-434000000|2022-12-31
 B|2023|Commodity chemicals|73488000000|6769000000|2023-12-31
 B|2023|Polymer and Oligomer|33765000000|3182000000|2023-12-31
 B|2023|Adhesive material|12410000000|361000000|2023-12-31
-B|2023|Performance chemicals, Reportable segments [member]|9943000000|1547000000|2023-12-31
+B|2023|Performance chemicals|9943000000|1547000000|2023-12-31
 B|2023|Plastics|27867000000|1473000000|2023-12-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1896000000|-854000000|2023-12-31
 B|2024|Commodity chemicals|79145000000|8501000000|2024-12-31
 B|2024|Polymer and Oligomer|35187000000|3779000000|2024-12-31
 B|2024|Adhesive material|13344000000|409000000|2024-12-31
 B|2024|Performance chemicals|10196000000|1275000000|2024-12-31
-B|2024|Plastics, Reportable segments [member]|27702000000|1761000000|2024-12-31
+B|2024|Plastics|27702000000|1761000000|2024-12-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2018000000|-1471000000|2024-12-31
 B|2025|Commodity chemicals|71772000000|8752000000|2025-12-31
 B|2025|Polymer and Oligomer|36169000000|3018000000|2025-12-31
 B|2025|Adhesive material|13607000000|323000000|2025-12-31
 B|2025|Performance chemicals|10225000000|1177000000|2025-12-31
-B|2025|Plastics, Reportable segments [member]|28177000000|2754000000|2025-12-31
+B|2025|Plastics|28177000000|2754000000|2025-12-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2360000000|398000000|2025-12-31

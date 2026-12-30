@@ -1,53 +1,53 @@
-#|8151|株式会社東陽テクニカ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
-B|2018|Information and communications technologies, Reportable segments [member]|4457407000|335999000|2018-09-30
-B|2018|Mechatronics/noise and vibration, Reportable segments [member]|5605379000|1040405000|2018-09-30
-B|2018|Materials/energy, Reportable segments [member]|3917156000|609743000|2018-09-30
-B|2018|Electromagnetic compatibility/antenna systems, Reportable segments [member]|3361126000|6252000|2018-09-30
-B|2018|Ocean/defense and security, Reportable segments [member]|2152109000|652544000|2018-09-30
-B|2018|Software quality and productivity, Reportable segments [member]|1409147000|322032000|2018-09-30
-B|2018|Nano imaging, Reportable segments [member]|908325000|51616000|2018-09-30
-B|2018|Medical systems, Reportable segments [member]|937677000|26489000|2018-09-30
-B|2018|Security and Lab Company, Reportable segment [member]|842386000|-230836000|2018-09-30
-B|2019|Mechatronics/noise and vibration, Reportable segments [member]|5856972000|1204171000|2019-09-30
-B|2019|Materials/energy, Reportable segments [member]|4295984000|562885000|2019-09-30
-B|2019|Electromagnetic compatibility/antenna systems, Reportable segments [member]|3267212000|175346000|2019-09-30
-B|2019|Life science/Materials [member]|1720357000|82503000|2019-09-30
-B|2019|Information and Communications Technologies/Information Securities [member]|7016695000|442187000|2019-09-30
-B|2019|Ocean/defense and security, Reportable segments [member]|2038410000|600884000|2019-09-30
-B|2019|Software quality and productivity, Reportable segments [member]|1351893000|165460000|2019-09-30
-B|2020|Information and Communications Technologies/Information Securities [member]|6388101000|78247000|2020-09-30
-B|2020|Mechatronics/noise and vibration, Reportable segments [member]|4911892000|948546000|2020-09-30
-B|2020|Materials/energy, Reportable segments [member]|3955500000|570396000|2020-09-30
-B|2020|Life science/Materials [member]|1029021000|-95239000|2020-09-30
-B|2020|Electromagnetic compatibility/antenna systems, Reportable segments [member]|3940596000|289458000|2020-09-30
-B|2020|Ocean/defense and security, Reportable segments [member]|1395523000|224189000|2020-09-30
-B|2020|Software quality and productivity, Reportable segments [member]|1483944000|246211000|2020-09-30
-B|2021|Information and Communications Technologies/Information Securities [member]|6845495000|761418000|2021-09-30
-B|2021|Materials/energy, Reportable segments [member]|4897892000|848199000|2021-09-30
-B|2021|Electromagnetic compatibility/antenna systems, Reportable segments [member]|3265473000|266990000|2021-09-30
-B|2021|Life science/Materials [member]|1121804000|-11668000|2021-09-30
-B|2021|Mechatronics/noise and vibration, Reportable segments [member]|4359681000|741760000|2021-09-30
-B|2021|Ocean/defense and security, Reportable segments [member]|1300490000|216619000|2021-09-30
-B|2021|Software quality and productivity, Reportable segments [member]|1720796000|380861000|2021-09-30
-B|2022|Materials/energy, Reportable segments [member]|6036351000|1397662000|2022-09-30
-B|2022|Electromagnetic compatibility/antenna systems, Reportable segments [member]|4324094000|287887000|2022-09-30
-B|2022|Life science/Materials, Reportable segments [member]|849104000|-9316000|2022-09-30
-B|2022|Information and Communications Technologies/Information Securities [member]|6806918000|693687000|2022-09-30
-B|2022|Mechatronics/noise and vibration, Reportable segments [member]|4926197000|894443000|2022-09-30
-B|2022|Ocean/defense and security, Reportable segments [member]|1712362000|300087000|2022-09-30
-B|2022|Software quality and productivity, Reportable segments [member]|1835168000|377244000|2022-09-30
-B|2023|Materials/energy, Reportable segments [member]|6897511000|1513740000|2023-09-30
-B|2023|Electromagnetic compatibility/antenna systems, Reportable segments [member]|5429048000|274083000|2023-09-30
-B|2023|Lifescience, Reportable segments [member]|787030000|31502000|2023-09-30
-B|2023|Information and Communications Technologies/Information Securities [member]|6650870000|254606000|2023-09-30
-B|2023|Mechatronics/noise and vibration, Reportable segments [member]|4699783000|372221000|2023-09-30
-B|2023|Ocean/defense and security, Reportable segments [member]|1743890000|272752000|2023-09-30
-B|2023|Software quality and productivity, Reportable segments [member]|1964454000|422907000|2023-09-30
-B|2024|Mechatronics/noise and vibration, Reportable segments [member]|7664064000|1595416000|2024-09-30
+#|8151|株式会社東陽テクニカ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Information and communications technologies|4457407000|335999000|2018-09-30
+B|2018|Mechatronics/noise and vibration|5605379000|1040405000|2018-09-30
+B|2018|Materials/energy|3917156000|609743000|2018-09-30
+B|2018|Electromagnetic compatibility/antenna systems|3361126000|6252000|2018-09-30
+B|2018|Ocean/defense and security|2152109000|652544000|2018-09-30
+B|2018|Software quality and productivity|1409147000|322032000|2018-09-30
+B|2018|Nano imaging|908325000|51616000|2018-09-30
+B|2018|Medical systems|937677000|26489000|2018-09-30
+B|2018|Security and Lab Company|842386000|-230836000|2018-09-30
+B|2019|Mechatronics/noise and vibration|5856972000|1204171000|2019-09-30
+B|2019|Materials/energy|4295984000|562885000|2019-09-30
+B|2019|Electromagnetic compatibility/antenna systems|3267212000|175346000|2019-09-30
+B|2019|Life science/Materials|1720357000|82503000|2019-09-30
+B|2019|Information and Communications Technologies/Information Securities|7016695000|442187000|2019-09-30
+B|2019|Ocean/defense and security|2038410000|600884000|2019-09-30
+B|2019|Software quality and productivity|1351893000|165460000|2019-09-30
+B|2020|Information and Communications Technologies/Information Securities|6388101000|78247000|2020-09-30
+B|2020|Mechatronics/noise and vibration|4911892000|948546000|2020-09-30
+B|2020|Materials/energy|3955500000|570396000|2020-09-30
+B|2020|Life science/Materials|1029021000|-95239000|2020-09-30
+B|2020|Electromagnetic compatibility/antenna systems|3940596000|289458000|2020-09-30
+B|2020|Ocean/defense and security|1395523000|224189000|2020-09-30
+B|2020|Software quality and productivity|1483944000|246211000|2020-09-30
+B|2021|Information and Communications Technologies/Information Securities|6845495000|761418000|2021-09-30
+B|2021|Materials/energy|4897892000|848199000|2021-09-30
+B|2021|Electromagnetic compatibility/antenna systems|3265473000|266990000|2021-09-30
+B|2021|Life science/Materials|1121804000|-11668000|2021-09-30
+B|2021|Mechatronics/noise and vibration|4359681000|741760000|2021-09-30
+B|2021|Ocean/defense and security|1300490000|216619000|2021-09-30
+B|2021|Software quality and productivity|1720796000|380861000|2021-09-30
+B|2022|Materials/energy|6036351000|1397662000|2022-09-30
+B|2022|Electromagnetic compatibility/antenna systems|4324094000|287887000|2022-09-30
+B|2022|Life science/Materials|849104000|-9316000|2022-09-30
+B|2022|Information and Communications Technologies/Information Securities|6806918000|693687000|2022-09-30
+B|2022|Mechatronics/noise and vibration|4926197000|894443000|2022-09-30
+B|2022|Ocean/defense and security|1712362000|300087000|2022-09-30
+B|2022|Software quality and productivity|1835168000|377244000|2022-09-30
+B|2023|Materials/energy|6897511000|1513740000|2023-09-30
+B|2023|Electromagnetic compatibility/antenna systems|5429048000|274083000|2023-09-30
+B|2023|Lifescience|787030000|31502000|2023-09-30
+B|2023|Information and Communications Technologies/Information Securities|6650870000|254606000|2023-09-30
+B|2023|Mechatronics/noise and vibration|4699783000|372221000|2023-09-30
+B|2023|Ocean/defense and security|1743890000|272752000|2023-09-30
+B|2023|Software quality and productivity|1964454000|422907000|2023-09-30
+B|2024|Mechatronics/noise and vibration|7664064000|1595416000|2024-09-30
 B|2024|Materials/energy|9909169000|2106123000|2024-09-30
 B|2024|Electromagnetic compatibility/antenna systems|4681028000|237351000|2024-09-30
 B|2024|Lifescience|916786000|82754000|2024-09-30
-B|2024|Information and Communications Technologies/Information Securities [member]|7481264000|388463000|2024-09-30
+B|2024|Information and Communications Technologies/Information Securities|7481264000|388463000|2024-09-30
 B|2024|Ocean/defense and security|2261549000|461421000|2024-09-30
 B|2024|Software quality and productivity|2128719000|406252000|2024-09-30
 B|2025|Advanced Mobility|7595828000|707740000|2025-09-30

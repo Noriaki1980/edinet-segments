@@ -1,41 +1,41 @@
-#|9034|南総通運株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Truck transportation, Reportable segments [member]|4726439000|369902000|2018-03-31
-B|2018|Warehouse, Reportable segments [member]|2905899000|812953000|2018-03-31
-B|2018|Incidental, Reportable segments [member]|3773056000|182268000|2018-03-31
-B|2018|Real estate, Reportable segments [member]|943920000|621131000|2018-03-31
-B|2018|Construction, Reportable segments [member]|772152000|101104000|2018-03-31
+#|9034|南総通運株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Truck transportation|4726439000|369902000|2018-03-31
+B|2018|Warehouse|2905899000|812953000|2018-03-31
+B|2018|Incidental|3773056000|182268000|2018-03-31
+B|2018|Real estate|943920000|621131000|2018-03-31
+B|2018|Construction|772152000|101104000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|371673000|2404000|2018-03-31
-B|2019|Truck transportation, Reportable segments [member]|4928425000|296934000|2019-03-31
-B|2019|Warehouse, Reportable segments [member]|3277431000|1012418000|2019-03-31
-B|2019|Incidental, Reportable segments [member]|3860814000|130787000|2019-03-31
-B|2019|Real estate, Reportable segments [member]|1019974000|650512000|2019-03-31
-B|2019|Construction, Reportable segments [member]|202115000|47384000|2019-03-31
+B|2019|Truck transportation|4928425000|296934000|2019-03-31
+B|2019|Warehouse|3277431000|1012418000|2019-03-31
+B|2019|Incidental|3860814000|130787000|2019-03-31
+B|2019|Real estate|1019974000|650512000|2019-03-31
+B|2019|Construction|202115000|47384000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|397666000|7337000|2019-03-31
-B|2020|Truck transportation, Reportable segments [member]|5270732000|415204000|2020-03-31
-B|2020|Warehouse, Reportable segments [member]|3655593000|1003252000|2020-03-31
-B|2020|Incidental, Reportable segments [member]|3887461000|217017000|2020-03-31
-B|2020|Real estate, Reportable segments [member]|951540000|427380000|2020-03-31
-B|2020|Construction, Reportable segments [member]|265844000|29063000|2020-03-31
+B|2020|Truck transportation|5270732000|415204000|2020-03-31
+B|2020|Warehouse|3655593000|1003252000|2020-03-31
+B|2020|Incidental|3887461000|217017000|2020-03-31
+B|2020|Real estate|951540000|427380000|2020-03-31
+B|2020|Construction|265844000|29063000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|395873000|-1730000|2020-03-31
-B|2021|Truck transportation, Reportable segments [member]|5014053000|334568000|2021-03-31
-B|2021|Warehouse, Reportable segments [member]|3390183000|945573000|2021-03-31
-B|2021|Incidental, Reportable segments [member]|3487581000|45486000|2021-03-31
-B|2021|Real estate, Reportable segments [member]|965740000|624291000|2021-03-31
-B|2021|Construction, Reportable segments [member]|247337000|144128000|2021-03-31
+B|2021|Truck transportation|5014053000|334568000|2021-03-31
+B|2021|Warehouse|3390183000|945573000|2021-03-31
+B|2021|Incidental|3487581000|45486000|2021-03-31
+B|2021|Real estate|965740000|624291000|2021-03-31
+B|2021|Construction|247337000|144128000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|278452000|-43418000|2021-03-31
-B|2022|Truck transportation, Reportable segments [member]|5483029000|401485000|2022-03-31
+B|2022|Truck transportation|5483029000|401485000|2022-03-31
 B|2022|Warehouse|3423403000|1053931000|2022-03-31
 B|2022|Incidental|3468582000|9400000|2022-03-31
 B|2022|Real estate|952513000|609153000|2022-03-31
 B|2022|Construction|655143000|190560000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|316649000|-16647000|2022-03-31
-B|2023|Truck transportation, Reportable segments [member]|5767040000|512887000|2023-03-31
+B|2023|Truck transportation|5767040000|512887000|2023-03-31
 B|2023|Warehouse|3753298000|1062007000|2023-03-31
 B|2023|Incidental|3532820000|94970000|2023-03-31
-B|2023|Real estate, Reportable segments [member]|925096000|559175000|2023-03-31
+B|2023|Real estate|925096000|559175000|2023-03-31
 B|2023|Construction|96205000|78380000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|349884000|7848000|2023-03-31
-B|2024|Truck transportation, Reportable segments [member]|6155240000|542194000|2024-03-31
+B|2024|Truck transportation|6155240000|542194000|2024-03-31
 B|2024|Warehouse|4283522000|1341962000|2024-03-31
 B|2024|Incidental|3662086000|166424000|2024-03-31
 B|2024|Real estate|960583000|590687000|2024-03-31
@@ -44,12 +44,12 @@ B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2025|Truck transportation|6570368000|554817000|2025-03-31
 B|2025|Warehouse|4396282000|1397086000|2025-03-31
 B|2025|Incidental|3733623000|209912000|2025-03-31
-B|2025|Real estate, Reportable segments [member]|883661000|636747000|2025-03-31
+B|2025|Real estate|883661000|636747000|2025-03-31
 B|2025|Construction|172296000|-12743000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|350054000|-11747000|2025-03-31
 B|2026|Truck transportation|7056154000|575010000|2026-03-31
 B|2026|Warehouse|4579662000|1541151000|2026-03-31
 B|2026|Incidental|3685188000|184339000|2026-03-31
-B|2026|Real estate, Reportable segments [member]|724649000|483940000|2026-03-31
+B|2026|Real estate|724649000|483940000|2026-03-31
 B|2026|Construction|165770000|9095000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|287509000|-5518000|2026-03-31

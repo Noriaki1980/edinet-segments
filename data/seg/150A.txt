@@ -1,7 +1,7 @@
-#|150A|株式会社JSH|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 2 FYs
+#|150A|株式会社JSH|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 2 FYs
 B|2025|Home care medicine business|1454225000|164516000|2025-03-31
-B|2025|Regional revitalization business, Reportable segment [member]|2508781000|555026000|2025-03-31
+B|2025|Regional revitalization business|2508781000|555026000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4000000|1868000|2025-03-31
 B|2026|Home care medicine business|1440338000|-196087000|2026-03-31
-B|2026|Regional revitalization business, Reportable segment [member]|3205411000|776106000|2026-03-31
+B|2026|Regional revitalization business|3205411000|776106000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|94451000|-62940000|2026-03-31

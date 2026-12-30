@@ -1,22 +1,22 @@
-#|1418|インターライフホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
-B|2020|Engineering facilities construction, Reportable segments [member]|12876960000|608030000|2020-02-28
-B|2020|Temporary employee agency training education, Reportable segments [member]|2531126000|9440000|2020-02-28
-B|2020|Store support service, Reportable segments [member]|3305755000|120864000|2020-02-28
-B|2020|Realestate business, Reportable segments [member]|198492000|114911000|2020-02-28
-B|2020|Other business, Reportable segments [member]|140746000|37954000|2020-02-28
-B|2020|Engineering facilities construction, Reportable segments [member]|12876960000|608030000|2020-02-29
-B|2020|Temporary employee agency training education, Reportable segments [member]|2531126000|9440000|2020-02-29
-B|2020|Store support service, Reportable segments [member]|3305755000|120864000|2020-02-29
-B|2020|Realestate business, Reportable segments [member]|198492000|114911000|2020-02-29
-B|2020|Other business, Reportable segments [member]|140746000|37954000|2020-02-29
-B|2021|Engineering facilities construction, Reportable segments [member]|9965309000|209237000|2021-02-28
-B|2021|Temporary employee agency training education, Reportable segments [member]|2239685000|-56319000|2021-02-28
-B|2021|Store support service, Reportable segments [member]|2171914000|3387000|2021-02-28
-B|2021|Realestate business, Reportable segments [member]|315225000|178876000|2021-02-28
-B|2021|Other business, Reportable segments [member]|131230000|31948000|2021-02-28
+#|1418|インターライフホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Engineering facilities construction|12876960000|608030000|2020-02-28
+B|2020|Temporary employee agency training education|2531126000|9440000|2020-02-28
+B|2020|Store support service|3305755000|120864000|2020-02-28
+B|2020|Realestate business|198492000|114911000|2020-02-28
+B|2020|Other business|140746000|37954000|2020-02-28
+B|2020|Engineering facilities construction|12876960000|608030000|2020-02-29
+B|2020|Temporary employee agency training education|2531126000|9440000|2020-02-29
+B|2020|Store support service|3305755000|120864000|2020-02-29
+B|2020|Realestate business|198492000|114911000|2020-02-29
+B|2020|Other business|140746000|37954000|2020-02-29
+B|2021|Engineering facilities construction|9965309000|209237000|2021-02-28
+B|2021|Temporary employee agency training education|2239685000|-56319000|2021-02-28
+B|2021|Store support service|2171914000|3387000|2021-02-28
+B|2021|Realestate business|315225000|178876000|2021-02-28
+B|2021|Other business|131230000|31948000|2021-02-28
 B|2022|Engineering facilities construction|9204511000|180587000|2022-02-28
 B|2022|Communication and Temporary employee agency training education|2376138000|33039000|2022-02-28
-B|2022|Realestate business, Reportable segments [member]|98680000|13112000|2022-02-28
+B|2022|Realestate business|98680000|13112000|2022-02-28
 B|2022|Other business|115057000|24797000|2022-02-28
 B|2023|Interior engineering|5500718000|71991000|2023-02-28
 B|2023|Sound, lighting setup business equipment|3560418000|154922000|2023-02-28

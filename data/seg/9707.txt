@@ -4,9 +4,9 @@ B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2018|Nursing care serves|45129484000|4119573000|2018-03-31
 B|2018|Foodservice Division|3699844000|19511000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|325483000|85368000|2018-03-31
-B|2019|Nursing care service, Reportable segments [member]|47650929000|5181537000|2019-03-31
-B|2019|Foodservice Division, Reportable segments [member]|7046866000|68752000|2019-03-31
+B|2019|Nursing care service|47650929000|5181537000|2019-03-31
+B|2019|Foodservice Division|7046866000|68752000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|124623000|55265000|2019-03-31
-B|2020|Nursing care service, Reportable segments [member]|50098760000|5188418000|2020-03-31
-B|2020|Foodservice Division, Reportable segments [member]|6999268000|-79877000|2020-03-31
+B|2020|Nursing care service|50098760000|5188418000|2020-03-31
+B|2020|Foodservice Division|6999268000|-79877000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|334499000|-137368000|2020-03-31

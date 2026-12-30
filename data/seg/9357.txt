@@ -1,15 +1,15 @@
-#|9357|名港海運株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Domestic shipping and related, Reportable segments[member]|63611516000|3751966000|2018-03-31
-B|2018|Leasing, Reportable segments[member]|1014573000|635752000|2018-03-31
-B|2019|Domestic shipping and related, Reportable segments[member]|71270315000|4595634000|2019-03-31
-B|2019|Leasing, Reportable segments[member]|1194420000|739813000|2019-03-31
-B|2020|Domestic shipping and related, Reportable segments[member]|69499740000|4150759000|2020-03-31
-B|2020|Leasing, Reportable segments[member]|1403659000|745025000|2020-03-31
-B|2021|Domestic shipping and related, Reportable segments[member]|65458809000|2734177000|2021-03-31
-B|2021|Leasing, Reportable segments[member]|1595516000|831682000|2021-03-31
+#|9357|名港海運株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Domestic shipping and related|63611516000|3751966000|2018-03-31
+B|2018|Leasing|1014573000|635752000|2018-03-31
+B|2019|Domestic shipping and related|71270315000|4595634000|2019-03-31
+B|2019|Leasing|1194420000|739813000|2019-03-31
+B|2020|Domestic shipping and related|69499740000|4150759000|2020-03-31
+B|2020|Leasing|1403659000|745025000|2020-03-31
+B|2021|Domestic shipping and related|65458809000|2734177000|2021-03-31
+B|2021|Leasing|1595516000|831682000|2021-03-31
 B|2022|Domestic shipping and related|79610119000|5713314000|2022-03-31
 B|2022|Leasing|1663235000|728309000|2022-03-31
-B|2023|Domestic shipping and related, Reportable segments[member]|82381597000|5500656000|2023-03-31
+B|2023|Domestic shipping and related|82381597000|5500656000|2023-03-31
 B|2023|Leasing|1719709000|727958000|2023-03-31
 B|2024|Domestic shipping and related|75999335000|4403986000|2024-03-31
 B|2024|Leasing|1699083000|842104000|2024-03-31

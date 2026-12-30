@@ -1,15 +1,15 @@
-#|2810|ハウス食品グループ本社株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Spices and processed food, Reportable segments[member]|135766000000|12081000000|2018-03-31
-B|2018|Healthy food, Reportable segments[member]|31391000000|907000000|2018-03-31
-B|2018|Overseas food products, Reportable segments [member]|22691000000|2847000000|2018-03-31
-B|2018|Food restaurant, Reportable segments [member]|51965000000|-406000000|2018-03-31
-B|2018|Other foods related, Reportable segments [member]|50028000000|1865000000|2018-03-31
+#|2810|ハウス食品グループ本社株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Spices and processed food|135766000000|12081000000|2018-03-31
+B|2018|Healthy food|31391000000|907000000|2018-03-31
+B|2018|Overseas food products|22691000000|2847000000|2018-03-31
+B|2018|Food restaurant|51965000000|-406000000|2018-03-31
+B|2018|Other foods related|50028000000|1865000000|2018-03-31
 B|2018|Adjustments|56000000|-1008000000|2018-03-31
-B|2019|Spices and processed food, Reportable segments[member]|137091000000|12669000000|2019-03-31
-B|2019|Healthy food, Reportable segments[member]|30610000000|1421000000|2019-03-31
-B|2019|Overseas food products, Reportable segments [member]|26222000000|3584000000|2019-03-31
-B|2019|Food restaurant, Reportable segments [member]|52056000000|-561000000|2019-03-31
-B|2019|Other foods related, Reportable segments [member]|50668000000|2045000000|2019-03-31
+B|2019|Spices and processed food|137091000000|12669000000|2019-03-31
+B|2019|Healthy food|30610000000|1421000000|2019-03-31
+B|2019|Overseas food products|26222000000|3584000000|2019-03-31
+B|2019|Food restaurant|52056000000|-561000000|2019-03-31
+B|2019|Other foods related|50668000000|2045000000|2019-03-31
 B|2019|Adjustments|49000000|-1599000000|2019-03-31
 B|2020|Spices and processed food|140820000000|14111000000|2020-03-31
 B|2020|Healthy food|27600000000|521000000|2020-03-31

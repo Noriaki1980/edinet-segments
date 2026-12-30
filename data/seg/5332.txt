@@ -1,4 +1,4 @@
-#|5332|ＴＯＴＯ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|5332|ＴＯＴＯ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Japan housing equipment business|425609000000|28669000000|2018-03-31
 B|2018|China|71966000000|18145000000|2018-03-31
 B|2018|Asia Oceania|31656000000|6728000000|2018-03-31
@@ -71,11 +71,11 @@ B|2025|Europe business|4882000000|-812000000|2025-03-31
 B|2025|Advanced Ceramics business|50325000000|20419000000|2025-03-31
 B|2025|Global Housing Equipment Business|673852000000|30922000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|277000000|50000000|2025-03-31
-B|2026|Japan housing equipment business, Reportable segment [member]|479663000000|20253000000|2026-03-31
+B|2026|Japan housing equipment business|479663000000|20253000000|2026-03-31
 B|2026|Americas|75623000000|4790000000|2026-03-31
 B|2026|Asia Oceania|54914000000|10239000000|2026-03-31
 B|2026|Europe|5677000000|-428000000|2026-03-31
 B|2026|Mainland China Business|53863000000|-6934000000|2026-03-31
 B|2026|Advanced Ceramics business|67414000000|28943000000|2026-03-31
-B|2026|Global Housing Equipment Business, Reportable segment [member]|669742000000|27921000000|2026-03-31
+B|2026|Global Housing Equipment Business|669742000000|27921000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|285000000|66000000|2026-03-31

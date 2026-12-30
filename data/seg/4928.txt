@@ -1,18 +1,18 @@
-#|4928|株式会社ノエビアホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-09-30 · 9 FYs
-B|2018|Cosmetics, Reportable segments[member]|42616000000|12155000000|2018-09-30
-B|2018|Medicine and grocery, Reportable segments[member]|13199000000|1309000000|2018-09-30
+#|4928|株式会社ノエビアホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Cosmetics|42616000000|12155000000|2018-09-30
+B|2018|Medicine and grocery|13199000000|1309000000|2018-09-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2013000000|135000000|2018-09-30
-B|2019|Cosmetics, Reportable segments[member]|45175000000|13183000000|2019-09-30
-B|2019|Medicine and grocery, Reportable segments[member]|12036000000|1312000000|2019-09-30
+B|2019|Cosmetics|45175000000|13183000000|2019-09-30
+B|2019|Medicine and grocery|12036000000|1312000000|2019-09-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2041000000|70000000|2019-09-30
-B|2020|Cosmetics, Reportable segments[member]|38742000000|9505000000|2020-09-30
-B|2020|Medicine and grocery, Reportable segments[member]|11273000000|1261000000|2020-09-30
+B|2020|Cosmetics|38742000000|9505000000|2020-09-30
+B|2020|Medicine and grocery|11273000000|1261000000|2020-09-30
 B|2020|Other|1825000000|10000000|2020-09-30
-B|2021|Cosmetics, Reportable segments[member]|38325000000|9600000000|2021-09-30
-B|2021|Medicine and grocery, Reportable segments[member]|11117000000|1442000000|2021-09-30
+B|2021|Cosmetics|38325000000|9600000000|2021-09-30
+B|2021|Medicine and grocery|11117000000|1442000000|2021-09-30
 B|2021|Other|1828000000|156000000|2021-09-30
-B|2022|Cosmetics, Reportable segments[member]|47032000000|10814000000|2022-09-30
-B|2022|Medicine and grocery, Reportable segments[member]|11408000000|1157000000|2022-09-30
+B|2022|Cosmetics|47032000000|10814000000|2022-09-30
+B|2022|Medicine and grocery|11408000000|1157000000|2022-09-30
 B|2022|Other|2703000000|381000000|2022-09-30
 B|2023|Cosmetics|48175000000|11867000000|2023-09-30
 B|2023|Medicine and grocery|11985000000|1185000000|2023-09-30

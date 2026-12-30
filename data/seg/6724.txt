@@ -1,4 +1,4 @@
-#|6724|セイコーエプソン株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6724|セイコーエプソン株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Printing Solutions Segment|736239000000|94896000000|2018-03-31
 B|2018|Visual Communications Segment|198889000000|24423000000|2018-03-31
 B|2018|Wearable and Industrial Products Segment|158535000000|7154000000|2018-03-31

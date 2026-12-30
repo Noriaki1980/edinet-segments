@@ -1,27 +1,27 @@
 #|9070|トナミホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
-B|2017|Logistics related, Reportable segments[member]|115592000000|4475000000|2017-03-31
-B|2017|Information processing, Reportable segments[member]|2853000000|311000000|2017-03-31
-B|2017|Sales, Reportable segments[member]|5734000000|294000000|2017-03-31
+B|2017|Logistics related|115592000000|4475000000|2017-03-31
+B|2017|Information processing|2853000000|311000000|2017-03-31
+B|2017|Sales|5734000000|294000000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1328000000|149000000|2017-03-31
-B|2018|Logistics related, Reportable segments[member]|120751000000|4977000000|2018-03-31
-B|2018|Information processing, Reportable segments[member]|2673000000|292000000|2018-03-31
-B|2018|Sales, Reportable segments[member]|5857000000|308000000|2018-03-31
+B|2018|Logistics related|120751000000|4977000000|2018-03-31
+B|2018|Information processing|2673000000|292000000|2018-03-31
+B|2018|Sales|5857000000|308000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1604000000|100000000|2018-03-31
-B|2019|Logistics related, Reportable segments[member]|126211000000|6600000000|2019-03-31
-B|2019|Information processing, Reportable segments[member]|2836000000|341000000|2019-03-31
-B|2019|Sales, Reportable segments[member]|6723000000|304000000|2019-03-31
+B|2019|Logistics related|126211000000|6600000000|2019-03-31
+B|2019|Information processing|2836000000|341000000|2019-03-31
+B|2019|Sales|6723000000|304000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1665000000|113000000|2019-03-31
-B|2020|Logistics related, Reportable segments[member]|126778000000|6263000000|2020-03-31
-B|2020|Information processing, Reportable segments[member]|3064000000|394000000|2020-03-31
-B|2020|Sales, Reportable segments[member]|6620000000|221000000|2020-03-31
+B|2020|Logistics related|126778000000|6263000000|2020-03-31
+B|2020|Information processing|3064000000|394000000|2020-03-31
+B|2020|Sales|6620000000|221000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1704000000|120000000|2020-03-31
-B|2021|Logistics related, Reportable segments[member]|123750000000|5891000000|2021-03-31
-B|2021|Information processing, Reportable segments[member]|3162000000|350000000|2021-03-31
-B|2021|Sales, Reportable segments[member]|6048000000|243000000|2021-03-31
+B|2021|Logistics related|123750000000|5891000000|2021-03-31
+B|2021|Information processing|3162000000|350000000|2021-03-31
+B|2021|Sales|6048000000|243000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1734000000|182000000|2021-03-31
-B|2022|Logistics related, Reportable segments[member]|127691000000|6455000000|2022-03-31
-B|2022|Information processing, Reportable segments[member]|2733000000|444000000|2022-03-31
-B|2022|Sales, Reportable segments[member]|3025000000|261000000|2022-03-31
+B|2022|Logistics related|127691000000|6455000000|2022-03-31
+B|2022|Information processing|2733000000|444000000|2022-03-31
+B|2022|Sales|3025000000|261000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1911000000|404000000|2022-03-31
 B|2023|Logistics related|133545000000|6483000000|2023-03-31
 B|2023|Information processing|3198000000|517000000|2023-03-31
@@ -33,5 +33,5 @@ B|2024|Sales|3050000000|247000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1941000000|284000000|2024-03-31
 B|2025|Logistics related|145290000000|6158000000|2025-03-31
 B|2025|Information processing|3300000000|517000000|2025-03-31
-B|2025|Sales, Reportable segments[member]|6033000000|197000000|2025-03-31
+B|2025|Sales|6033000000|197000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2065000000|314000000|2025-03-31

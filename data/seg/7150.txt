@@ -1,6 +1,6 @@
-#|7150|株式会社島根銀行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Banking, Reportable segments[member]|8038000000|1723000000|2018-03-31
-B|2018|Leasing, Reportable segments[member]|2498000000|39000000|2018-03-31
+#|7150|株式会社島根銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Banking|8038000000|1723000000|2018-03-31
+B|2018|Leasing|2498000000|39000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|0|2018-03-31
 B|2019|Banking|6479000000|432000000|2019-03-31
 B|2019|Leasing|2096000000|73000000|2019-03-31
@@ -8,11 +8,11 @@ B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2020|Banking|6793000000|-1906000000|2020-03-31
 B|2020|Leasing|2048000000|6000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2000000|2000000|2020-03-31
-B|2021|Banking, Reportable segment [member]|6336000000|371000000|2021-03-31
-B|2021|Leasing, Reportable segment [member]|1845000000|51000000|2021-03-31
+B|2021|Banking|6336000000|371000000|2021-03-31
+B|2021|Leasing|1845000000|51000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000000|1000000|2021-03-31
-B|2022|Banking, Reportable segment [member]|6325000000|260000000|2022-03-31
-B|2022|Leasing, Reportable segment [member]|1883000000|32000000|2022-03-31
+B|2022|Banking|6325000000|260000000|2022-03-31
+B|2022|Leasing|1883000000|32000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000000|1000000|2022-03-31
 B|2023|Banking|6173000000|358000000|2023-03-31
 B|2023|Leasing|1901000000|67000000|2023-03-31

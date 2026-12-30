@@ -1,33 +1,33 @@
-#|3021|株式会社パシフィックネット|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 9 FYs
-B|2018|LCM, Reportable segment [member]|1688892000|291698000|2018-05-31
-B|2018|Reuse, Reportable segment [member]|2625473000|269348000|2018-05-31
-B|2018|Communication Device, Reportable segment [member]|100988000|15022000|2018-05-31
+#|3021|株式会社パシフィックネット|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+B|2018|LCM|1688892000|291698000|2018-05-31
+B|2018|Reuse|2625473000|269348000|2018-05-31
+B|2018|Communication Device|100988000|15022000|2018-05-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16500000|4226000|2018-05-31
-B|2019|LCM, Reportable segment [member]|2029601000|323256000|2019-05-31
-B|2019|Remarketing, Reportable segment [member]|1776811000|303958000|2019-05-31
-B|2019|Communication Device, Reportable segment [member]|363747000|53012000|2019-05-31
+B|2019|LCM|2029601000|323256000|2019-05-31
+B|2019|Remarketing|1776811000|303958000|2019-05-31
+B|2019|Communication Device|363747000|53012000|2019-05-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6928000|-23523000|2019-05-31
-B|2020|IT Subscription Disposition, Reportable segment [member]|2180832000|277848000|2020-05-31
-B|2020|IT Asset Disposition, Reportable segment [member]|2080430000|531479000|2020-05-31
-B|2020|Communication Device, Reportable segment [member]|297082000|52258000|2020-05-31
+B|2020|IT Subscription Disposition|2180832000|277848000|2020-05-31
+B|2020|IT Asset Disposition|2080430000|531479000|2020-05-31
+B|2020|Communication Device|297082000|52258000|2020-05-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8496000|-18306000|2020-05-31
-B|2021|IT Subscription Disposition, Reportable segment [member]|2930394000|515971000|2021-05-31
-B|2021|IT Asset Disposition, Reportable segment [member]|2164758000|754394000|2021-05-31
-B|2021|Communication Device, Reportable segment [member]|123459000|-33925000|2021-05-31
+B|2021|IT Subscription Disposition|2930394000|515971000|2021-05-31
+B|2021|IT Asset Disposition|2164758000|754394000|2021-05-31
+B|2021|Communication Device|123459000|-33925000|2021-05-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5800000|-16795000|2021-05-31
 B|2022|IT Subscription Disposition|3482635000|406676000|2022-05-31
 B|2022|IT Asset Disposition|1939265000|574153000|2022-05-31
-B|2022|Communication Device, Reportable segment [member]|77545000|-66032000|2022-05-31
+B|2022|Communication Device|77545000|-66032000|2022-05-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7770000|-14489000|2022-05-31
-B|2023|IT Subscription Disposition, Reportable segment [member]|4309255000|639263000|2023-05-31
+B|2023|IT Subscription Disposition|4309255000|639263000|2023-05-31
 B|2023|IT Asset Disposition|1867005000|485150000|2023-05-31
 B|2023|Communication Device|222771000|18729000|2023-05-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5450000|-554000|2023-05-31
 B|2024|IT Subscription Disposition|4883602000|630559000|2024-05-31
-B|2024|IT Asset Disposition, Reportable segment [member]|1800232000|573841000|2024-05-31
+B|2024|IT Asset Disposition|1800232000|573841000|2024-05-31
 B|2024|Communication Device|237479000|40715000|2024-05-31
 B|2025|IT Subscription Disposition|5717511000|687901000|2025-05-31
-B|2025|IT Asset Disposition, Reportable segment [member]|2063720000|741704000|2025-05-31
+B|2025|IT Asset Disposition|2063720000|741704000|2025-05-31
 B|2025|Communication Device|318308000|65549000|2025-05-31
 B|2026|IT Subscription Disposition|6800127000|731993000|2026-05-31
 B|2026|IT Asset Disposition|3297078000|1362018000|2026-05-31

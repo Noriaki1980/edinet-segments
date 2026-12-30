@@ -1,23 +1,23 @@
-#|6469|株式会社放電精密加工研究所|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
-B|2020|Electrical discharge and surface treatment, Reportable segments [member]|5936681000|70103000|2020-02-28
-B|2020|Dies and molds, Reportable segments [member]|3706630000|717028000|2020-02-28
-B|2020|Machineies equipment, Reportable segments [member]|1484005000|68056000|2020-02-28
-B|2020|Electrical discharge and surface treatment, Reportable segments [member]|5936681000|70103000|2020-02-29
-B|2020|Dies and molds, Reportable segments [member]|3706630000|717028000|2020-02-29
-B|2020|Machineies equipment, Reportable segments [member]|1484005000|68056000|2020-02-29
-B|2021|Electrical discharge and surface treatment, Reportable segments [member]|5818954000|-67317000|2021-02-28
-B|2021|Dies and molds, Reportable segments [member]|4010408000|353955000|2021-02-28
-B|2021|Machineies equipment, Reportable segments [member]|1097776000|63830000|2021-02-28
+#|6469|株式会社放電精密加工研究所|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Electrical discharge and surface treatment|5936681000|70103000|2020-02-28
+B|2020|Dies and molds|3706630000|717028000|2020-02-28
+B|2020|Machineies equipment|1484005000|68056000|2020-02-28
+B|2020|Electrical discharge and surface treatment|5936681000|70103000|2020-02-29
+B|2020|Dies and molds|3706630000|717028000|2020-02-29
+B|2020|Machineies equipment|1484005000|68056000|2020-02-29
+B|2021|Electrical discharge and surface treatment|5818954000|-67317000|2021-02-28
+B|2021|Dies and molds|4010408000|353955000|2021-02-28
+B|2021|Machineies equipment|1097776000|63830000|2021-02-28
 B|2022|Electrical discharge and surface treatment|6820294000|622573000|2022-02-28
 B|2022|Dies and molds|4216409000|724448000|2022-02-28
-B|2022|Machineies equipment, Reportable segments [member]|1939936000|200485000|2022-02-28
+B|2022|Machineies equipment|1939936000|200485000|2022-02-28
 B|2023|Electrical discharge and surface treatment|6484783000|212324000|2023-02-28
 B|2023|Dies and molds|3793183000|429611000|2023-02-28
-B|2023|Machineies equipment, Reportable segments [member]|1401847000|-25612000|2023-02-28
+B|2023|Machineies equipment|1401847000|-25612000|2023-02-28
 B|2024|Electrical discharge and surface treatment|7326920000|735288000|2024-02-28
 B|2024|Dies and molds|3600046000|452976000|2024-02-28
 B|2024|Machineies equipment|1233552000|62334000|2024-02-28
-B|2024|Electrical discharge and surface treatment, Reportable segments [member]|7326920000|735288000|2024-02-29
+B|2024|Electrical discharge and surface treatment|7326920000|735288000|2024-02-29
 B|2024|Dies and molds|3600046000|452976000|2024-02-29
 B|2024|Machineies equipment|1233552000|62334000|2024-02-29
 B|2025|Electrical discharge and surface treatment|8635023000|1435345000|2025-02-28

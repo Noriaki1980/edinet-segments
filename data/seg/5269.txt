@@ -1,26 +1,26 @@
-#|5269|日本コンクリート工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Foundation, Reportable segments [member]|24460971000|1044232000|2018-03-31
-B|2018|Concrete secondary product, Reportable segments [member]|17715937000|2332870000|2018-03-31
-B|2018|Lease and solar light business, Reportable segment [member]|273968000|142327000|2018-03-31
-B|2019|Foundation, Reportable segments [member]|29785417000|1925280000|2019-03-31
-B|2019|Concrete secondary product, Reportable segments [member]|19886529000|1680243000|2019-03-31
-B|2019|Lease and solar light business, Reportable segment [member]|303402000|153878000|2019-03-31
-B|2020|Foundation, Reportable segments [member]|26205228000|-68465000|2020-03-31
-B|2020|Concrete secondary product, Reportable segments [member]|19320773000|1455162000|2020-03-31
-B|2020|Lease and solar light business, Reportable segment [member]|298173000|157726000|2020-03-31
-B|2021|Foundation, Reportable segments [member]|24319048000|1256363000|2021-03-31
-B|2021|Concrete secondary product, Reportable segments [member]|24255707000|3092490000|2021-03-31
-B|2021|Lease and solar light business, Reportable segment [member]|302296000|175408000|2021-03-31
-B|2022|Foundation, Reportable segments [member]|18995549000|227029000|2022-03-31
-B|2022|Concrete secondary product, Reportable segments [member]|28069941000|2551001000|2022-03-31
-B|2022|Lease and solar light business, Reportable segment [member]|311157000|182578000|2022-03-31
-B|2023|Foundation, Reportable segments [member]|28232929000|515730000|2023-03-31
-B|2023|Concrete secondary product, Reportable segments [member]|24460563000|660246000|2023-03-31
-B|2023|Lease and solar light business, Reportable segment [member]|292583000|184086000|2023-03-31
-B|2024|Foundation, Reportable segments [member]|26537236000|1228802000|2024-03-31
-B|2024|Concrete secondary product, Reportable segments [member]|26811426000|2032787000|2024-03-31
-B|2024|Lease and solar light business, Reportable segment [member]|302008000|184384000|2024-03-31
-B|2025|Foundation, Reportable segments [member]|24223794000|117958000|2025-03-31
+#|5269|日本コンクリート工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Foundation|24460971000|1044232000|2018-03-31
+B|2018|Concrete secondary product|17715937000|2332870000|2018-03-31
+B|2018|Lease and solar light business|273968000|142327000|2018-03-31
+B|2019|Foundation|29785417000|1925280000|2019-03-31
+B|2019|Concrete secondary product|19886529000|1680243000|2019-03-31
+B|2019|Lease and solar light business|303402000|153878000|2019-03-31
+B|2020|Foundation|26205228000|-68465000|2020-03-31
+B|2020|Concrete secondary product|19320773000|1455162000|2020-03-31
+B|2020|Lease and solar light business|298173000|157726000|2020-03-31
+B|2021|Foundation|24319048000|1256363000|2021-03-31
+B|2021|Concrete secondary product|24255707000|3092490000|2021-03-31
+B|2021|Lease and solar light business|302296000|175408000|2021-03-31
+B|2022|Foundation|18995549000|227029000|2022-03-31
+B|2022|Concrete secondary product|28069941000|2551001000|2022-03-31
+B|2022|Lease and solar light business|311157000|182578000|2022-03-31
+B|2023|Foundation|28232929000|515730000|2023-03-31
+B|2023|Concrete secondary product|24460563000|660246000|2023-03-31
+B|2023|Lease and solar light business|292583000|184086000|2023-03-31
+B|2024|Foundation|26537236000|1228802000|2024-03-31
+B|2024|Concrete secondary product|26811426000|2032787000|2024-03-31
+B|2024|Lease and solar light business|302008000|184384000|2024-03-31
+B|2025|Foundation|24223794000|117958000|2025-03-31
 B|2025|Concrete secondary product|28121810000|2350366000|2025-03-31
 B|2025|Lease and solar light business|307265000|190121000|2025-03-31
 B|2026|Foundation|22013287000|-190304000|2026-03-31

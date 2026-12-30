@@ -1,4 +1,4 @@
-#|8012|長瀬産業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8012|長瀬産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Functional Materials|176068000000|5170000000|2018-03-31
 B|2018|Advanced Materials and Processing|262831000000|6700000000|2018-03-31
 B|2018|Electronics|129324000000|8917000000|2018-03-31

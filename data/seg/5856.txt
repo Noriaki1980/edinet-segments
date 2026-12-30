@@ -1,34 +1,34 @@
 #|5856|株式会社エルアイイーエイチ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
-B|2017|Die-casting business, Reportable segments [member]|951042000|16637000|2017-03-31
-B|2017|Food distribution business, Reportable segments [member]|9498028000|413765000|2017-03-31
-B|2017|Alcoholic beverages producing business, Reportable segments [member]|2637258000|164132000|2017-03-31
-B|2017|Educational related business, Reportable segments [member]|3265113000|-138251000|2017-03-31
-B|2017|Reform business, Reportable segments [member]|817481000|55083000|2017-03-31
+B|2017|Die-casting business|951042000|16637000|2017-03-31
+B|2017|Food distribution business|9498028000|413765000|2017-03-31
+B|2017|Alcoholic beverages producing business|2637258000|164132000|2017-03-31
+B|2017|Educational related business|3265113000|-138251000|2017-03-31
+B|2017|Reform business|817481000|55083000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2844000|39363000|2017-03-31
-B|2018|Food distribution business, Reportable segments [member]|9579525000|460391000|2018-03-31
-B|2018|Alcoholic beverages producing business, Reportable segments [member]|2599948000|166117000|2018-03-31
-B|2018|Educational related business, Reportable segments [member]|2939983000|43856000|2018-03-31
-B|2018|Reform business, Reportable segments [member]|608461000|10362000|2018-03-31
+B|2018|Food distribution business|9579525000|460391000|2018-03-31
+B|2018|Alcoholic beverages producing business|2599948000|166117000|2018-03-31
+B|2018|Educational related business|2939983000|43856000|2018-03-31
+B|2018|Reform business|608461000|10362000|2018-03-31
 B|2018|Other|2504000|31180000|2018-03-31
-B|2019|Food distribution business, Reportable segments [member]|9595998000|447119000|2019-03-31
-B|2019|Alcoholic beverages producing business, Reportable segments [member]|2347576000|92267000|2019-03-31
-B|2019|Educational related business, Reportable segments [member]|2144584000|-8364000|2019-03-31
-B|2019|Reform business, Reportable segments [member]|724090000|16661000|2019-03-31
+B|2019|Food distribution business|9595998000|447119000|2019-03-31
+B|2019|Alcoholic beverages producing business|2347576000|92267000|2019-03-31
+B|2019|Educational related business|2144584000|-8364000|2019-03-31
+B|2019|Reform business|724090000|16661000|2019-03-31
 B|2019|Other|652801000|36238000|2019-03-31
-B|2020|Food distribution business, Reportable segments [member]|10635047000|560506000|2020-03-31
-B|2020|Alcoholic beverages producing business, Reportable segments [member]|2090377000|116070000|2020-03-31
-B|2020|Educational related business, Reportable segments [member]|1777572000|-563920000|2020-03-31
-B|2020|Reform business, Reportable segments [member]|755280000|27508000|2020-03-31
+B|2020|Food distribution business|10635047000|560506000|2020-03-31
+B|2020|Alcoholic beverages producing business|2090377000|116070000|2020-03-31
+B|2020|Educational related business|1777572000|-563920000|2020-03-31
+B|2020|Reform business|755280000|27508000|2020-03-31
 B|2020|Other|677128000|53887000|2020-03-31
-B|2021|Food distribution business, Reportable segments [member]|11799597000|774275000|2021-03-31
-B|2021|Alcoholic beverages producing business, Reportable segments [member]|1930813000|154072000|2021-03-31
-B|2021|Educational related business, Reportable segments [member]|1417773000|66454000|2021-03-31
+B|2021|Food distribution business|11799597000|774275000|2021-03-31
+B|2021|Alcoholic beverages producing business|1930813000|154072000|2021-03-31
+B|2021|Educational related business|1417773000|66454000|2021-03-31
 B|2021|Other|622864000|25291000|2021-03-31
 B|2022|Food distribution business|11940514000|751437000|2022-03-31
 B|2022|Alcoholic beverages producing business|1768979000|165884000|2022-03-31
 B|2022|Educational related business|1811754000|-37589000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1042000|-678000|2022-03-31
-B|2023|Food distribution business, Reportable segments [member]|14464793000|505447000|2023-03-31
+B|2023|Food distribution business|14464793000|505447000|2023-03-31
 B|2023|Alcoholic beverages producing business|1843456000|173245000|2023-03-31
 B|2023|Educational related business|1608809000|-183195000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|743000|-842000|2023-03-31

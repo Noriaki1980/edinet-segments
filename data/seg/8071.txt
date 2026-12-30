@@ -1,43 +1,43 @@
-#|8071|東海エレクトロニクス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Device solution Kanto and Koshinetsu company, Reportable segments[member]|3711947000|449206000|2018-03-31
-B|2018|Device solution Chubu and Kansai 1st company, Reportable segments [member]|9052083000|446829000|2018-03-31
-B|2018|Device solution Chubu and Kansai 2nd company, Reportable segments [member]|16835303000|776301000|2018-03-31
-B|2018|Overseas solution company, Reportable segments[member]|9922558000|131921000|2018-03-31
-B|2018|System solution company, Reportable segments[member]|2281463000|136547000|2018-03-31
-B|2019|Kanto and Koshinetsu company, Reportable segment [member]|3803851000|209403000|2019-03-31
-B|2019|Chubu and Kansai 1st company, Reportable segments [member]|8686004000|380819000|2019-03-31
-B|2019|Chubu and Kansai 2nd company, Reportable segments [member]|17155582000|695747000|2019-03-31
-B|2019|Overseas solution company, Reportable segments[member]|9516506000|-256000|2019-03-31
-B|2019|System solution company, Reportable segments[member]|2376431000|214802000|2019-03-31
-B|2020|Kanto and Koshinetsu company, Reportable segment [member]|3159360000|87154000|2020-03-31
-B|2020|Chubu and Kansai 1st company, Reportable segments [member]|7353274000|177805000|2020-03-31
-B|2020|Chubu and Kansai 2nd company, Reportable segments [member]|16538376000|615182000|2020-03-31
-B|2020|Overseas solution company, Reportable segments[member]|8631108000|-24617000|2020-03-31
-B|2020|System solution company, Reportable segments[member]|2163467000|179752000|2020-03-31
-B|2021|Kanto and Koshinetsu company, Reportable segment [member]|2976034000|56449000|2021-03-31
-B|2021|Chubu and Kansai 1st company, Reportable segments [member]|6740658000|206185000|2021-03-31
-B|2021|Chubu and Kansai 2nd company, Reportable segments [member]|4316225000|13645000|2021-03-31
-B|2021|Chubu and, Reportable segment [member]|21748596000|806639000|2021-03-31
-B|2021|Overseas solution company, Reportable segments[member]|8729322000|119005000|2021-03-31
-B|2021|System solution company, Reportable segments[member]|2165394000|220783000|2021-03-31
-B|2022|Kanto and Koshinetsu company, Reportable segment [member]|3890021000|168276000|2022-03-31
-B|2022|Chubu and Kansai 1st company, Reportable segments [member]|8877839000|408606000|2022-03-31
-B|2022|Chubu and Kansai 2nd company, Reportable segments [member]|5360343000|94021000|2022-03-31
-B|2022|Chubu and, Reportable segment [member]|28454894000|1532891000|2022-03-31
-B|2022|Overseas solution company, Reportable segments[member]|11578348000|313667000|2022-03-31
-B|2022|System solution company, Reportable segments[member]|2597873000|250333000|2022-03-31
-B|2023|Kanto and Koshinetsu company, Reportable segment [member]|4492027000|352548000|2023-03-31
-B|2023|Chubu and Kansai 1st company, Reportable segments [member]|10461401000|623888000|2023-03-31
-B|2023|Chubu and Kansai 2nd company, Reportable segments [member]|5872107000|85167000|2023-03-31
-B|2023|Chubu and, Reportable segment [member]|26913713000|649347000|2023-03-31
-B|2023|Overseas solution company, Reportable segments[member]|13940038000|230610000|2023-03-31
-B|2023|System solution company, Reportable segments[member]|2815986000|338886000|2023-03-31
-B|2024|Kanto and Koshinetsu company, Reportable segment [member]|4193373000|274858000|2024-03-31
-B|2024|Chubu and Kansai 1st company, Reportable segments [member]|9015634000|469115000|2024-03-31
-B|2024|Chubu and Kansai 2nd company, Reportable segments [member]|6825630000|105366000|2024-03-31
-B|2024|Chubu and, Reportable segment [member]|22806770000|1033542000|2024-03-31
-B|2024|Overseas solution company, Reportable segments[member]|15301089000|154424000|2024-03-31
-B|2024|System solution company, Reportable segments[member]|2690790000|193514000|2024-03-31
+#|8071|東海エレクトロニクス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Device solution Kanto and Koshinetsu company|3711947000|449206000|2018-03-31
+B|2018|Device solution Chubu and Kansai 1st company|9052083000|446829000|2018-03-31
+B|2018|Device solution Chubu and Kansai 2nd company|16835303000|776301000|2018-03-31
+B|2018|Overseas solution company|9922558000|131921000|2018-03-31
+B|2018|System solution company|2281463000|136547000|2018-03-31
+B|2019|Kanto and Koshinetsu company|3803851000|209403000|2019-03-31
+B|2019|Chubu and Kansai 1st company|8686004000|380819000|2019-03-31
+B|2019|Chubu and Kansai 2nd company|17155582000|695747000|2019-03-31
+B|2019|Overseas solution company|9516506000|-256000|2019-03-31
+B|2019|System solution company|2376431000|214802000|2019-03-31
+B|2020|Kanto and Koshinetsu company|3159360000|87154000|2020-03-31
+B|2020|Chubu and Kansai 1st company|7353274000|177805000|2020-03-31
+B|2020|Chubu and Kansai 2nd company|16538376000|615182000|2020-03-31
+B|2020|Overseas solution company|8631108000|-24617000|2020-03-31
+B|2020|System solution company|2163467000|179752000|2020-03-31
+B|2021|Kanto and Koshinetsu company|2976034000|56449000|2021-03-31
+B|2021|Chubu and Kansai 1st company|6740658000|206185000|2021-03-31
+B|2021|Chubu and Kansai 2nd company|4316225000|13645000|2021-03-31
+B|2021|Chubu and|21748596000|806639000|2021-03-31
+B|2021|Overseas solution company|8729322000|119005000|2021-03-31
+B|2021|System solution company|2165394000|220783000|2021-03-31
+B|2022|Kanto and Koshinetsu company|3890021000|168276000|2022-03-31
+B|2022|Chubu and Kansai 1st company|8877839000|408606000|2022-03-31
+B|2022|Chubu and Kansai 2nd company|5360343000|94021000|2022-03-31
+B|2022|Chubu and|28454894000|1532891000|2022-03-31
+B|2022|Overseas solution company|11578348000|313667000|2022-03-31
+B|2022|System solution company|2597873000|250333000|2022-03-31
+B|2023|Kanto and Koshinetsu company|4492027000|352548000|2023-03-31
+B|2023|Chubu and Kansai 1st company|10461401000|623888000|2023-03-31
+B|2023|Chubu and Kansai 2nd company|5872107000|85167000|2023-03-31
+B|2023|Chubu and|26913713000|649347000|2023-03-31
+B|2023|Overseas solution company|13940038000|230610000|2023-03-31
+B|2023|System solution company|2815986000|338886000|2023-03-31
+B|2024|Kanto and Koshinetsu company|4193373000|274858000|2024-03-31
+B|2024|Chubu and Kansai 1st company|9015634000|469115000|2024-03-31
+B|2024|Chubu and Kansai 2nd company|6825630000|105366000|2024-03-31
+B|2024|Chubu and|22806770000|1033542000|2024-03-31
+B|2024|Overseas solution company|15301089000|154424000|2024-03-31
+B|2024|System solution company|2690790000|193514000|2024-03-31
 B|2025|Kanto and Koshinetsu company|4128070000|242998000|2025-03-31
 B|2025|Chubu and Kansai 1st company|6219524000|201067000|2025-03-31
 B|2025|Chubu and Kansai 2nd company|6322470000|179576000|2025-03-31
@@ -46,6 +46,6 @@ B|2025|Overseas solution company|15570604000|212296000|2025-03-31
 B|2025|System solution company|2254637000|253411000|2025-03-31
 B|2026|Kanto and Koshinetsu company|3753546000|80653000|2026-03-31
 B|2026|Chubu and Kansai 1st company|7999981000|259063000|2026-03-31
-B|2026|Chubu and Kansai 2nd company, Reportable segments [member]|11998161000|658604000|2026-03-31
+B|2026|Chubu and Kansai 2nd company|11998161000|658604000|2026-03-31
 B|2026|Overseas solution company|13601557000|-35849000|2026-03-31
 B|2026|System solution company|2008779000|643476000|2026-03-31

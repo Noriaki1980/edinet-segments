@@ -1,9 +1,9 @@
-#|4013|勤次郎株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 4 FYs
-B|2022|HRM segment, Reportable segment [member]|3534375000|461239000|2022-12-31
-B|2022|Real estate rental segment, Reportable segment [member]|16438000|-2011000|2022-12-31
+#|4013|勤次郎株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 4 FYs
+B|2022|HRM segment|3534375000|461239000|2022-12-31
+B|2022|Real estate rental segment|16438000|-2011000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|733000|-14857000|2022-12-31
-B|2023|HRM segment, Reportable segment [member]|3729527000|483607000|2023-12-31
-B|2023|Real estate rental segment, Reportable segment [member]|193812000|88557000|2023-12-31
+B|2023|HRM segment|3729527000|483607000|2023-12-31
+B|2023|Real estate rental segment|193812000|88557000|2023-12-31
 B|2024|HRM segment|4215307000|667854000|2024-12-31
 B|2024|Real estate rental segment|161346000|62002000|2024-12-31
 B|2025|HRM segment|5216039000|1451503000|2025-12-31

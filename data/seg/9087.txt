@@ -1,16 +1,16 @@
-#|9087|タカセ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Transportation, Reportable segments[member]|63467000|30036000|2018-03-31
-B|2018|Distribution processing, Reportable segments[member]|113876000|87122000|2018-03-31
+#|9087|タカセ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Transportation|63467000|30036000|2018-03-31
+B|2018|Distribution processing|113876000|87122000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30731000|18259000|2018-03-31
-B|2019|Transportation, Reportable segments[member]|45488000|54538000|2019-03-31
-B|2019|Distribution processing, Reportable segments[member]|27285000|81417000|2019-03-31
+B|2019|Transportation|45488000|54538000|2019-03-31
+B|2019|Distribution processing|27285000|81417000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31493000|17423000|2019-03-31
-B|2020|Transportation, Reportable segments[member]|44499000|36287000|2020-03-31
-B|2020|Distribution processing, Reportable segments[member]|14953000|74835000|2020-03-31
+B|2020|Transportation|44499000|36287000|2020-03-31
+B|2020|Distribution processing|14953000|74835000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31178000|18265000|2020-03-31
-B|2021|Transportation, Reportable segments[member]|22218000|12362000|2021-03-31
+B|2021|Transportation|22218000|12362000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31049000|10479000|2021-03-31
-B|2021|Distribution processing, Reportable segments[member]|10544000|16997000|2021-03-31
+B|2021|Distribution processing|10544000|16997000|2021-03-31
 B|2022|Transportation|28564000|3720000|2022-03-31
 B|2022|Distribution processing|10076000|10067000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31095000|14161000|2022-03-31
@@ -20,7 +20,7 @@ B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2024|Transportation|54086000|-2080000|2024-03-31
 B|2024|Distribution processing|2325000|18635000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|30110000|5244000|2024-03-31
-B|2025|Transportation, Reportable segments[member]|58416000|-3474000|2025-03-31
+B|2025|Transportation|58416000|-3474000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28671000|7527000|2025-03-31
 B|2026|Transportation|52102000|2114000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|28626000|4660000|2026-03-31

@@ -1,4 +1,4 @@
-#|7537|丸文株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|7537|丸文株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Electronic Devices business|296524000000|1240000000|2018-03-31
 B|2018|Electronic Systems business|50983000000|2542000000|2018-03-31
 B|2019|Electronic Devices business|275073000000|2590000000|2019-03-31

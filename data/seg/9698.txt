@@ -1,4 +1,4 @@
-#|9698|株式会社クレオ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|9698|株式会社クレオ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Solutions Service Business|3018000000|414000000|2018-03-31
 B|2018|Contracted Development Business|1404000000|267000000|2018-03-31
 B|2018|West Japan Business|1378000000|139000000|2018-03-31

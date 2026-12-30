@@ -1,4 +1,4 @@
-#|6871|株式会社日本マイクロニクス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
+#|6871|株式会社日本マイクロニクス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
 B|2018|Probe Card Business|25415000000|5179000000|2018-09-30
 B|2018|Test Equipment Business|4675000000|593000000|2018-09-30
 B|2019|Probe Card Business|25544000000|4341000000|2019-09-30

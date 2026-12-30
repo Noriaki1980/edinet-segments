@@ -1,4 +1,4 @@
-#|5195|バンドー化学株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|5195|バンドー化学株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Automotive parts|41616000000|3263000000|2018-03-31
 B|2018|Industrial products|32281000000|1907000000|2018-03-31
 B|2018|High performance elastomer product|15127000000|429000000|2018-03-31

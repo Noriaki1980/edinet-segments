@@ -1,32 +1,32 @@
-#|6676|株式会社バッファロー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-03-31 · 9 FYs
+#|6676|株式会社バッファロー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
 B|2017|Peripherals|73009000000|4673000000|2017-03-31
 B|2017|Finance|1547000000|806000000|2017-03-31
 B|2017|Other|1000000|2674000000|2017-03-31
 B|2018|Peripherals|70210000000|4314000000|2018-03-31
 B|2018|Finance|2107000000|1091000000|2018-03-31
 B|2018|Other|1000000|3327000000|2018-03-31
-B|2019|Information Technology related reportable segments|70783000000|3822000000|2019-03-31
+B|2019|Information Technology related|70783000000|3822000000|2019-03-31
 B|2019|Food|35900000000|1146000000|2019-03-31
 B|2019|Finance|2306000000|1334000000|2019-03-31
 B|2019|Other Operating|3000000|3987000000|2019-03-31
-B|2020|Information Technology related reportable segments|78557000000|2738000000|2020-03-31
+B|2020|Information Technology related|78557000000|2738000000|2020-03-31
 B|2020|Food|34690000000|1990000000|2020-03-31
 B|2020|Finance|1640000000|570000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000000|3187000000|2020-03-31
-B|2021|Information Technology related reportable segments|97929000000|7963000000|2021-03-31
+B|2021|Information Technology related|97929000000|7963000000|2021-03-31
 B|2021|Food|31195000000|2187000000|2021-03-31
 B|2021|Finance|785000000|-63000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000000|2567000000|2021-03-31
-B|2022|Information Technology related reportable segments|112161000000|11856000000|2022-03-31
+B|2022|Information Technology related|112161000000|11856000000|2022-03-31
 B|2022|Food|31317000000|2219000000|2022-03-31
 B|2022|Finance|657000000|170000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000000|4475000000|2022-03-31
-B|2023|Information Technology related reportable segments|108011000000|3440000000|2023-03-31
+B|2023|Information Technology related|108011000000|3440000000|2023-03-31
 B|2023|Food|34115000000|2210000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|449000000|5457000000|2023-03-31
-B|2024|Information Technology related reportable segments|106573000000|388000000|2024-03-31
+B|2024|Information Technology related|106573000000|388000000|2024-03-31
 B|2024|Food|38973000000|3347000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|225000000|9327000000|2024-03-31
-B|2025|Information Technology related reportable segments|121100000000|7573000000|2025-03-31
+B|2025|Information Technology related|121100000000|7573000000|2025-03-31
 B|2025|Food|21862000000|2629000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|207000000|1201000000|2025-03-31

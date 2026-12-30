@@ -1,4 +1,4 @@
-#|6305|日立建機株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6305|日立建機株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Construction Machinery Business|866866000000|93509000000|2018-03-31
 B|2018|Solution Business|92287000000|2228000000|2018-03-31
 B|2019|Construction Machinery Business|937727000000|101702000000|2019-03-31
@@ -14,6 +14,6 @@ B|2023|Solution Business|125365000000|10351000000|2023-03-31
 B|2024|Construction machinery business|1282273000000|148346000000|2024-03-31
 B|2024|Specialized parts and service business|123655000000|14344000000|2024-03-31
 B|2025|Construction machinery business|1243914000000|140590000000|2025-03-31
-B|2025|Specialized parts and service business, Reportable segment [member]|127371000000|14140000000|2025-03-31
+B|2025|Specialized parts and service business|127371000000|14140000000|2025-03-31
 B|2026|Construction machinery business|1268519000000|119286000000|2026-03-31
 B|2026|Specialized parts and service business|136974000000|10858000000|2026-03-31

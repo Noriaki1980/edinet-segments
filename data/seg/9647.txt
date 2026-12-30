@@ -1,25 +1,25 @@
-#|9647|株式会社協和コンサルタンツ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-11-30 · 9 FYs
-B|2017|Construction consultant, Reportable segments[member]|4546185000|320547000|2017-11-30
-B|2017|Information processing, Reportable segments[member]|1228809000|14665000|2017-11-30
-B|2017|Real estate leasing and management[member]|3838000|33459000|2017-11-30
-B|2018|Construction consultant, Reportable segments[member]|4729494000|326125000|2018-11-30
-B|2018|Information processing, Reportable segments[member]|1184513000|17084000|2018-11-30
-B|2018|Real estate leasing and management[member]|3684000|32271000|2018-11-30
-B|2019|Construction consultant, Reportable segments[member]|5010941000|332936000|2019-11-30
-B|2019|Information processing, Reportable segments[member]|1440469000|50476000|2019-11-30
-B|2019|Real estate leasing and management[member]|3857000|33009000|2019-11-30
-B|2020|Construction consultant, Reportable segments[member]|5219465000|415318000|2020-11-30
-B|2020|Information processing, Reportable segments[member]|1390275000|35974000|2020-11-30
-B|2020|Real estate leasing and management[member]|3665000|34511000|2020-11-30
-B|2021|Construction consultant, Reportable segments[member]|5848292000|568224000|2021-11-30
-B|2021|Information processing, Reportable segments[member]|1477870000|43267000|2021-11-30
-B|2021|Real estate leasing and management[member]|3823000|34927000|2021-11-30
+#|9647|株式会社協和コンサルタンツ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-11-30 · 9 FYs
+B|2017|Construction consultant|4546185000|320547000|2017-11-30
+B|2017|Information processing|1228809000|14665000|2017-11-30
+B|2017|Real estate leasing and management|3838000|33459000|2017-11-30
+B|2018|Construction consultant|4729494000|326125000|2018-11-30
+B|2018|Information processing|1184513000|17084000|2018-11-30
+B|2018|Real estate leasing and management|3684000|32271000|2018-11-30
+B|2019|Construction consultant|5010941000|332936000|2019-11-30
+B|2019|Information processing|1440469000|50476000|2019-11-30
+B|2019|Real estate leasing and management|3857000|33009000|2019-11-30
+B|2020|Construction consultant|5219465000|415318000|2020-11-30
+B|2020|Information processing|1390275000|35974000|2020-11-30
+B|2020|Real estate leasing and management|3665000|34511000|2020-11-30
+B|2021|Construction consultant|5848292000|568224000|2021-11-30
+B|2021|Information processing|1477870000|43267000|2021-11-30
+B|2021|Real estate leasing and management|3823000|34927000|2021-11-30
 B|2022|Construction consultant|6047175000|613757000|2022-11-30
-B|2022|Information processing, Reportable segments[member]|1693512000|57578000|2022-11-30
+B|2022|Information processing|1693512000|57578000|2022-11-30
 B|2022|Real estate leasing and management|3785000|29464000|2022-11-30
 B|2023|Construction consultant|6144326000|769775000|2023-11-30
 B|2023|Information processing|1531467000|2013000|2023-11-30
-B|2023|Real estate leasing and management[member]|3968000|23876000|2023-11-30
+B|2023|Real estate leasing and management|3968000|23876000|2023-11-30
 B|2024|Construction consultant|6514242000|874569000|2024-11-30
 B|2024|Information processing|1543866000|13473000|2024-11-30
 B|2024|Real estate leasing and management|3604000|25650000|2024-11-30

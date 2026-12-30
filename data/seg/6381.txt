@@ -1,22 +1,22 @@
-#|6381|アネスト岩田株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Japan, Reportable segments[member]|17875396000|4026664000|2018-03-31
-B|2018|Europe, Reportable segments[member]|3892452000|214132000|2018-03-31
-B|2018|Asia, Reportable segments[member]|6641736000|668215000|2018-03-31
+#|6381|アネスト岩田株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan|17875396000|4026664000|2018-03-31
+B|2018|Europe|3892452000|214132000|2018-03-31
+B|2018|Asia|6641736000|668215000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4407896000|102249000|2018-03-31
-B|2019|Japan, Reportable segments[member]|17522648000|3957946000|2019-03-31
-B|2019|Europe, Reportable segments[member]|4482081000|166616000|2019-03-31
-B|2019|Asia, Reportable segments[member]|11854108000|1162112000|2019-03-31
+B|2019|Japan|17522648000|3957946000|2019-03-31
+B|2019|Europe|4482081000|166616000|2019-03-31
+B|2019|Asia|11854108000|1162112000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4948420000|196980000|2019-03-31
-B|2020|Japan, Reportable segments[member]|17735977000|3405580000|2020-03-31
-B|2020|Europe, Reportable segments[member]|4431565000|236363000|2020-03-31
-B|2020|Asia, Reportable segments[member]|11850874000|1121900000|2020-03-31
+B|2020|Japan|17735977000|3405580000|2020-03-31
+B|2020|Europe|4431565000|236363000|2020-03-31
+B|2020|Asia|11850874000|1121900000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5072894000|185352000|2020-03-31
-B|2021|Japan, Reportable segments[member]|15753411000|2618417000|2021-03-31
-B|2021|Europe, Reportable segments[member]|4229412000|301487000|2021-03-31
-B|2021|Asia, Reportable segments[member]|10956482000|1045668000|2021-03-31
+B|2021|Japan|15753411000|2618417000|2021-03-31
+B|2021|Europe|4229412000|301487000|2021-03-31
+B|2021|Asia|10956482000|1045668000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4649209000|435619000|2021-03-31
 B|2022|Japan|16313829000|3304185000|2022-03-31
-B|2022|Europe, Reportable segments[member]|5484837000|447743000|2022-03-31
+B|2022|Europe|5484837000|447743000|2022-03-31
 B|2022|Asia|14492597000|1475891000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6045747000|728432000|2022-03-31
 B|2023|Japan|17473853000|3519925000|2023-03-31

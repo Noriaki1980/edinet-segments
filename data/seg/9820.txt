@@ -1,37 +1,37 @@
-#|9820|エムティジェネックス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Renewal, Reportable segments [member]|694972000|81295000|2018-03-31
-B|2018|Parking lot, Reportable segments [member]|1041643000|115045000|2018-03-31
-B|2018|Housing and building management, Reportable segments [member]|445636000|28228000|2018-03-31
-B|2018|Insurance agency, Reportable segments [member]|53190000|28108000|2018-03-31
-B|2019|Renewal, Reportable segments [member]|754133000|86994000|2019-03-31
-B|2019|Parking lot, Reportable segments [member]|1202809000|168844000|2019-03-31
-B|2019|Housing and building management, Reportable segments [member]|462677000|24428000|2019-03-31
-B|2019|Insurance agency, Reportable segments [member]|57077000|31090000|2019-03-31
-B|2020|Renewal, Reportable segments [member]|1433642000|296577000|2020-03-31
-B|2020|Parking lot, Reportable segments [member]|1308452000|165064000|2020-03-31
-B|2020|Housing and building management, Reportable segments [member]|469250000|29280000|2020-03-31
-B|2020|Insurance agency, Reportable segments [member]|53328000|27357000|2020-03-31
-B|2021|Renewal, Reportable segments [member]|1216058000|281797000|2021-03-31
-B|2021|Parking lot, Reportable segments [member]|1150362000|167869000|2021-03-31
-B|2021|Facilities maintenance and management, Reportable segment [member]|588090000|21783000|2021-03-31
-B|2021|Insurance agency, Reportable segments [member]|55116000|25365000|2021-03-31
+#|9820|エムティジェネックス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Renewal|694972000|81295000|2018-03-31
+B|2018|Parking lot|1041643000|115045000|2018-03-31
+B|2018|Housing and building management|445636000|28228000|2018-03-31
+B|2018|Insurance agency|53190000|28108000|2018-03-31
+B|2019|Renewal|754133000|86994000|2019-03-31
+B|2019|Parking lot|1202809000|168844000|2019-03-31
+B|2019|Housing and building management|462677000|24428000|2019-03-31
+B|2019|Insurance agency|57077000|31090000|2019-03-31
+B|2020|Renewal|1433642000|296577000|2020-03-31
+B|2020|Parking lot|1308452000|165064000|2020-03-31
+B|2020|Housing and building management|469250000|29280000|2020-03-31
+B|2020|Insurance agency|53328000|27357000|2020-03-31
+B|2021|Renewal|1216058000|281797000|2021-03-31
+B|2021|Parking lot|1150362000|167869000|2021-03-31
+B|2021|Facilities maintenance and management|588090000|21783000|2021-03-31
+B|2021|Insurance agency|55116000|25365000|2021-03-31
 B|2022|Renewal|853716000|231453000|2022-03-31
 B|2022|Parking lot|1268011000|210839000|2022-03-31
 B|2022|Facilities maintenance and management|792627000|15501000|2022-03-31
-B|2022|Insurance agency, Reportable segments [member]|56079000|28567000|2022-03-31
+B|2022|Insurance agency|56079000|28567000|2022-03-31
 B|2023|Renewal|1043144000|250824000|2023-03-31
 B|2023|Parking lot|1351579000|247172000|2023-03-31
 B|2023|Facilities maintenance and management|806946000|-5168000|2023-03-31
-B|2023|Insurance agency, Reportable segments [member]|61519000|31321000|2023-03-31
+B|2023|Insurance agency|61519000|31321000|2023-03-31
 B|2024|Renewal|1430991000|314405000|2024-03-31
 B|2024|Parking lot|1458894000|291653000|2024-03-31
 B|2024|Facilities maintenance and management|843615000|32419000|2024-03-31
-B|2024|Insurance agency, Reportable segments [member]|57457000|26396000|2024-03-31
+B|2024|Insurance agency|57457000|26396000|2024-03-31
 B|2025|Renewal|1467443000|227361000|2025-03-31
 B|2025|Parking lot|1458786000|272407000|2025-03-31
 B|2025|Facilities maintenance and management|955298000|80080000|2025-03-31
-B|2025|Insurance agency, Reportable segments [member]|69026000|35964000|2025-03-31
+B|2025|Insurance agency|69026000|35964000|2025-03-31
 B|2026|Renewal|2000074000|276751000|2026-03-31
-B|2026|Parking lot, Reportable segments [member]|1592608000|290909000|2026-03-31
+B|2026|Parking lot|1592608000|290909000|2026-03-31
 B|2026|Facilities maintenance and management|1056611000|85402000|2026-03-31
 B|2026|Insurance agency|65009000|29712000|2026-03-31

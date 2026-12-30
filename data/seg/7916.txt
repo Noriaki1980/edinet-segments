@@ -1,20 +1,20 @@
-#|7916|光村印刷株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Publishing, Reportable segments [member]|14769982000|102904000|2018-03-31
-B|2018|Electronic parts manufacturing, Reportable segments [member]|1390359000|-162662000|2018-03-31
-B|2018|Real estate rent and other, Reportable segments [member]|312691000|324530000|2018-03-31
-B|2019|Publishing, Reportable segments [member]|16006411000|-25414000|2019-03-31
-B|2019|Electronic parts manufacturing, Reportable segments [member]|1394264000|-236609000|2019-03-31
-B|2019|Real estate rent and other, Reportable segments [member]|360023000|335829000|2019-03-31
-B|2020|Publishing, Reportable segments [member]|16460541000|-126185000|2020-03-31
-B|2020|Electronic parts manufacturing, Reportable segments [member]|1298390000|-387058000|2020-03-31
-B|2020|Real estate rent and other, Reportable segments [member]|368935000|360628000|2020-03-31
-B|2021|Publishing, Reportable segments [member]|14430166000|-521744000|2021-03-31
-B|2021|Electronic parts manufacturing, Reportable segments [member]|1129286000|-396339000|2021-03-31
-B|2021|Real estate rent and other, Reportable segments [member]|378016000|375291000|2021-03-31
-B|2022|Publishing, Reportable segments [member]|14293883000|226921000|2022-03-31
+#|7916|光村印刷株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Publishing|14769982000|102904000|2018-03-31
+B|2018|Electronic parts manufacturing|1390359000|-162662000|2018-03-31
+B|2018|Real estate rent and other|312691000|324530000|2018-03-31
+B|2019|Publishing|16006411000|-25414000|2019-03-31
+B|2019|Electronic parts manufacturing|1394264000|-236609000|2019-03-31
+B|2019|Real estate rent and other|360023000|335829000|2019-03-31
+B|2020|Publishing|16460541000|-126185000|2020-03-31
+B|2020|Electronic parts manufacturing|1298390000|-387058000|2020-03-31
+B|2020|Real estate rent and other|368935000|360628000|2020-03-31
+B|2021|Publishing|14430166000|-521744000|2021-03-31
+B|2021|Electronic parts manufacturing|1129286000|-396339000|2021-03-31
+B|2021|Real estate rent and other|378016000|375291000|2021-03-31
+B|2022|Publishing|14293883000|226921000|2022-03-31
 B|2022|Electronic parts manufacturing|733475000|-390199000|2022-03-31
 B|2022|Real estate rent and other|385190000|384233000|2022-03-31
-B|2023|Publishing, Reportable segments [member]|13809721000|-451014000|2023-03-31
+B|2023|Publishing|13809721000|-451014000|2023-03-31
 B|2023|Electronic parts manufacturing|597344000|4831000|2023-03-31
 B|2023|Real estate rent and other|384263000|359462000|2023-03-31
 B|2024|Publishing|13989943000|-390805000|2024-03-31

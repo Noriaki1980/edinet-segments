@@ -1,4 +1,4 @@
-#|4651|株式会社サニックスホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|4651|株式会社サニックスホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Solar Engineering|17870000000|1668000000|2018-03-31
 B|2018|Home Sanitation (HS) Division|8922000000|1471000000|2018-03-31
 B|2018|Establishment Sanitation (ES) Division|1444000000|179000000|2018-03-31
@@ -34,10 +34,10 @@ B|2024|Establishment Sanitation|2700000000|67000000|2024-03-31
 B|2024|Power Producer and Supplier|2598000000|100000000|2024-03-31
 B|2024|Environmental Resources Development (ERD) Division|18886000000|4722000000|2024-03-31
 B|2024|Solar Engineering|1267000000|-59000000|2024-03-31
-B|2025|Photovoltaic,Reportable segment [member]|9372000000|288000000|2025-03-31
-B|2025|Home Sanitation,Repotable segment [member]|11787000000|1761000000|2025-03-31
+B|2025|Photovoltaic|9372000000|288000000|2025-03-31
+B|2025|Home Sanitation,Repotable segment|11787000000|1761000000|2025-03-31
 B|2025|Establishment Sanitation|2571000000|103000000|2025-03-31
-B|2025|Power Producer and Supplier,Reportable segment [member]|2697000000|169000000|2025-03-31
+B|2025|Power Producer and Supplier|2697000000|169000000|2025-03-31
 B|2025|Environmental Resources Development (ERD) Division|17729000000|2635000000|2025-03-31
 B|2025|Solar Engineering|1193000000|-41000000|2025-03-31
 B|2026|Energy|8752000000|40000000|2026-03-31

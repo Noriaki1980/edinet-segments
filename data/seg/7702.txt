@@ -1,30 +1,30 @@
-#|7702|株式会社ジェイ・エム・エス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Japan, Reportable segments [member]|37957000000|795000000|2018-03-31
-B|2018|Singapore, Reportable segments [member]|9363000000|656000000|2018-03-31
-B|2018|China, Reportable segments [member]|1434000000|27000000|2018-03-31
+#|7702|株式会社ジェイ・エム・エス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Japan|37957000000|795000000|2018-03-31
+B|2018|Singapore|9363000000|656000000|2018-03-31
+B|2018|China|1434000000|27000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7765000000|308000000|2018-03-31
-B|2019|Japan, Reportable segments [member]|38630000000|808000000|2019-03-31
-B|2019|Singapore, Reportable segments [member]|9907000000|1076000000|2019-03-31
-B|2019|China, Reportable segments [member]|1561000000|29000000|2019-03-31
-B|2019|Germany, Reportable segments [member]|3107000000|295000000|2019-03-31
+B|2019|Japan|38630000000|808000000|2019-03-31
+B|2019|Singapore|9907000000|1076000000|2019-03-31
+B|2019|China|1561000000|29000000|2019-03-31
+B|2019|Germany|3107000000|295000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4852000000|165000000|2019-03-31
-B|2020|Japan, Reportable segments [member]|38017000000|1240000000|2020-03-31
-B|2020|Singapore, Reportable segments [member]|10838000000|1514000000|2020-03-31
-B|2020|China, Reportable segments [member]|1492000000|29000000|2020-03-31
-B|2020|Philippines, Reportable segments [member]|5000000|34000000|2020-03-31
-B|2020|Germany, Reportable segments [member]|3170000000|236000000|2020-03-31
+B|2020|Japan|38017000000|1240000000|2020-03-31
+B|2020|Singapore|10838000000|1514000000|2020-03-31
+B|2020|China|1492000000|29000000|2020-03-31
+B|2020|Philippines|5000000|34000000|2020-03-31
+B|2020|Germany|3170000000|236000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5044000000|164000000|2020-03-31
-B|2021|Japan, Reportable segments [member]|38116000000|1167000000|2021-03-31
-B|2021|Singapore, Reportable segments [member]|10769000000|696000000|2021-03-31
-B|2021|China, Reportable segments [member]|1517000000|232000000|2021-03-31
-B|2021|Philippines, Reportable segments [member]|15000000|144000000|2021-03-31
-B|2021|Germany, Reportable segments [member]|3128000000|221000000|2021-03-31
+B|2021|Japan|38116000000|1167000000|2021-03-31
+B|2021|Singapore|10769000000|696000000|2021-03-31
+B|2021|China|1517000000|232000000|2021-03-31
+B|2021|Philippines|15000000|144000000|2021-03-31
+B|2021|Germany|3128000000|221000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4031000000|210000000|2021-03-31
-B|2022|Japan, Reportable segments [member]|39764000000|1083000000|2022-03-31
-B|2022|Singapore, Reportable segments [member]|9084000000|-75000000|2022-03-31
-B|2022|China, Reportable segments [member]|1821000000|35000000|2022-03-31
-B|2022|Philippines, Reportable segments [member]|11000000|251000000|2022-03-31
-B|2022|Germany, Reportable segments [member]|3428000000|131000000|2022-03-31
+B|2022|Japan|39764000000|1083000000|2022-03-31
+B|2022|Singapore|9084000000|-75000000|2022-03-31
+B|2022|China|1821000000|35000000|2022-03-31
+B|2022|Philippines|11000000|251000000|2022-03-31
+B|2022|Germany|3428000000|131000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4059000000|-6000000|2022-03-31
 B|2023|Japan|40597000000|378000000|2023-03-31
 B|2023|Singapore|11709000000|159000000|2023-03-31

@@ -1,23 +1,23 @@
-#|9533|東邦瓦斯株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Gas, Reportable segments [member]|294781000000|19849000000|2018-03-31
-B|2018|Gas appliance sales and related construction, Reportable segments [member]|33986000000|231000000|2018-03-31
-B|2018|LPG and other energy, Reportable segments [member]|78411000000|1342000000|2018-03-31
+#|9533|東邦瓦斯株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Gas|294781000000|19849000000|2018-03-31
+B|2018|Gas appliance sales and related construction|33986000000|231000000|2018-03-31
+B|2018|LPG and other energy|78411000000|1342000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|21689000000|1464000000|2018-03-31
-B|2019|Gas, Reportable segments [member]|312089000000|12249000000|2019-03-31
-B|2019|LPG and other energy, Reportable segments [member]|91680000000|1567000000|2019-03-31
+B|2019|Gas|312089000000|12249000000|2019-03-31
+B|2019|LPG and other energy|91680000000|1567000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24208000000|1890000000|2019-03-31
-B|2019|Gas appliance sales and related construction, Reportable segments [member]|33220000000|799000000|2019-03-31
-B|2020|Gas, Reportable segments [member]|302798000000|15158000000|2020-03-31
-B|2020|LPG,electricity and other energy, Reportable segment [member]|107151000000|1272000000|2020-03-31
+B|2019|Gas appliance sales and related construction|33220000000|799000000|2019-03-31
+B|2020|Gas|302798000000|15158000000|2020-03-31
+B|2020|LPG,electricity and other energy|107151000000|1272000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|37738000000|2519000000|2020-03-31
-B|2020|Gas appliance sales and related construction, Reportable segments [member]|37934000000|1058000000|2020-03-31
-B|2021|Gas, Reportable segments [member]|255616000000|9398000000|2021-03-31
-B|2021|LPG,electricity and other energy, Reportable segment [member]|121016000000|-970000000|2021-03-31
+B|2020|Gas appliance sales and related construction|37934000000|1058000000|2020-03-31
+B|2021|Gas|255616000000|9398000000|2021-03-31
+B|2021|LPG,electricity and other energy|121016000000|-970000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27356000000|3322000000|2021-03-31
-B|2021|Gas appliance sales and related construction, Reportable segments [member]|30787000000|463000000|2021-03-31
-B|2022|Gas, Reportable segments [member]|322327000000|9007000000|2022-03-31
-B|2022|LPG and other energy, Reportable segments [member]|93894000000|2023000000|2022-03-31
-B|2022|Electricity, Reportable segments [member]|71203000000|2403000000|2022-03-31
+B|2021|Gas appliance sales and related construction|30787000000|463000000|2021-03-31
+B|2022|Gas|322327000000|9007000000|2022-03-31
+B|2022|LPG and other energy|93894000000|2023000000|2022-03-31
+B|2022|Electricity|71203000000|2403000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|27889000000|3107000000|2022-03-31
 B|2023|Gas|455695000000|46123000000|2023-03-31
 B|2023|LPG and other energy|108853000000|2379000000|2023-03-31

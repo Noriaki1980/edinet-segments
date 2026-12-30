@@ -1,21 +1,21 @@
-#|4404|ミヨシ油脂株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Foods business, Reportable segments [member]|32090000000|543000000|2017-12-31
-B|2017|Oil chemicals business, Reportable segments [member]|14034000000|524000000|2017-12-31
+#|4404|ミヨシ油脂株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Foods business|32090000000|543000000|2017-12-31
+B|2017|Oil chemicals business|14034000000|524000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|164000000|60000000|2017-12-31
-B|2018|Foods business, Reportable segments [member]|30904000000|97000000|2018-12-31
-B|2018|Oil chemicals business, Reportable segments [member]|14624000000|579000000|2018-12-31
+B|2018|Foods business|30904000000|97000000|2018-12-31
+B|2018|Oil chemicals business|14624000000|579000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|131000000|69000000|2018-12-31
-B|2019|Foods business, Reportable segments [member]|30259000000|161000000|2019-12-31
-B|2019|Oil chemicals business, Reportable segments [member]|14532000000|967000000|2019-12-31
+B|2019|Foods business|30259000000|161000000|2019-12-31
+B|2019|Oil chemicals business|14532000000|967000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|148000000|65000000|2019-12-31
-B|2020|Foods business, Reportable segments [member]|29115000000|158000000|2020-12-31
-B|2020|Oil chemicals business, Reportable segments [member]|13666000000|929000000|2020-12-31
+B|2020|Foods business|29115000000|158000000|2020-12-31
+B|2020|Oil chemicals business|13666000000|929000000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|298000000|38000000|2020-12-31
 B|2021|Foods business|31771000000|153000000|2021-12-31
 B|2021|Oil chemicals business|15182000000|495000000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|523000000|49000000|2021-12-31
 B|2022|Foods business|35725000000|-1675000000|2022-12-31
-B|2022|Oil chemicals business, Reportable segments [member]|16578000000|-11000000|2022-12-31
+B|2022|Oil chemicals business|16578000000|-11000000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|439000000|82000000|2022-12-31
 B|2023|Foods business|38217000000|1233000000|2023-12-31
 B|2023|Oil chemicals business|17366000000|1085000000|2023-12-31
@@ -24,5 +24,5 @@ B|2024|Foods business|39704000000|1926000000|2024-12-31
 B|2024|Oil chemicals business|16728000000|1026000000|2024-12-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|601000000|9000000|2024-12-31
 B|2025|Foods business|42093000000|1442000000|2025-12-31
-B|2025|Oil chemicals business, Reportable segments [member]|16904000000|444000000|2025-12-31
+B|2025|Oil chemicals business|16904000000|444000000|2025-12-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|476000000|73000000|2025-12-31

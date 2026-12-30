@@ -1,4 +1,4 @@
-#|4978|株式会社リプロセル|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|4978|株式会社リプロセル|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Research Support Business|872625000|-173310000|2018-03-31
 B|2018|Medical Business|53630000|-7980000|2018-03-31
 B|2019|Research Support Business|934211000|85177000|2019-03-31

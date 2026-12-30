@@ -1,4 +1,4 @@
-#|9037|株式会社ハマキョウレックス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|9037|株式会社ハマキョウレックス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Logistics center|52326000000|6007000000|2018-03-31
 B|2018|Motor truck transportation|51150000000|3015000000|2018-03-31
 B|2019|Logistics center|61450000000|6576000000|2019-03-31

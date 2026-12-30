@@ -1,15 +1,15 @@
-#|2726|株式会社パルグループホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
-B|2020|Clothing, Reportable segments [member]|97102000000|6701000000|2020-02-28
-B|2020|Miscellaneous goods, Reportable segments [member]|34968000000|2329000000|2020-02-28
+#|2726|株式会社パルグループホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Clothing|97102000000|6701000000|2020-02-28
+B|2020|Miscellaneous goods|34968000000|2329000000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|92000000|1000000|2020-02-28
-B|2020|Clothing, Reportable segments [member]|97102000000|6701000000|2020-02-29
-B|2020|Miscellaneous goods, Reportable segments [member]|34968000000|2329000000|2020-02-29
+B|2020|Clothing|97102000000|6701000000|2020-02-29
+B|2020|Miscellaneous goods|34968000000|2329000000|2020-02-29
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|92000000|1000000|2020-02-29
-B|2021|Clothing, Reportable segments [member]|75540000000|-759000000|2021-02-28
-B|2021|Miscellaneous goods, Reportable segments [member]|32904000000|2144000000|2021-02-28
+B|2021|Clothing|75540000000|-759000000|2021-02-28
+B|2021|Miscellaneous goods|32904000000|2144000000|2021-02-28
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|77000000|-30000000|2021-02-28
-B|2022|Clothing, Reportable segments [member]|87109000000|3354000000|2022-02-28
-B|2022|Miscellaneous goods, Reportable segments [member]|46997000000|4176000000|2022-02-28
+B|2022|Clothing|87109000000|3354000000|2022-02-28
+B|2022|Miscellaneous goods|46997000000|4176000000|2022-02-28
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|93000000|-39000000|2022-02-28
 B|2023|Clothing|105781000000|12516000000|2023-02-28
 B|2023|Miscellaneous goods|58559000000|3285000000|2023-02-28

@@ -1,4 +1,4 @@
-#|7343|ブロードマインド株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 2 FYs
+#|7343|ブロードマインド株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 2 FYs
 B|2025|Financial partner|4754898000|435557000|2025-03-31
 B|2025|Real estate sales|1208721000|43783000|2025-03-31
 B|2026|Financial partner|4810610000|600711000|2026-03-31

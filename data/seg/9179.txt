@@ -1,20 +1,20 @@
 #|9179|川崎近海汽船株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
-B|2017|Home waters, Reportable segments[member]|11380179000|-1750092000|2017-03-31
-B|2017|Coastal shipping, Reportable segments[member]|26108733000|3180279000|2017-03-31
+B|2017|Home waters|11380179000|-1750092000|2017-03-31
+B|2017|Coastal shipping|26108733000|3180279000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2982000|450000|2017-03-31
-B|2018|Home waters, Reportable segments[member]|11762103000|-796891000|2018-03-31
-B|2018|Coastal shipping, Reportable segments[member]|27875572000|3277796000|2018-03-31
-B|2018|Offshore Support Vessels, Reportable segment [member]|1621380000|54824000|2018-03-31
+B|2018|Home waters|11762103000|-796891000|2018-03-31
+B|2018|Coastal shipping|27875572000|3277796000|2018-03-31
+B|2018|Offshore Support Vessels|1621380000|54824000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3279000|868000|2018-03-31
-B|2019|Home waters, Reportable segments[member]|12966692000|41062000|2019-03-31
-B|2019|Coastal shipping, Reportable segments[member]|30722189000|1816062000|2019-03-31
-B|2019|Offshore Support Vessels, Reportable segment [member]|2042760000|147576000|2019-03-31
+B|2019|Home waters|12966692000|41062000|2019-03-31
+B|2019|Coastal shipping|30722189000|1816062000|2019-03-31
+B|2019|Offshore Support Vessels|2042760000|147576000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3353000|768000|2019-03-31
-B|2020|Home waters, Reportable segments[member]|11935532000|-350371000|2020-03-31
-B|2020|Coastal shipping, Reportable segments[member]|30339576000|2085556000|2020-03-31
-B|2020|Offshore Support Vessels, Reportable segment [member]|2059015000|177271000|2020-03-31
+B|2020|Home waters|11935532000|-350371000|2020-03-31
+B|2020|Coastal shipping|30339576000|2085556000|2020-03-31
+B|2020|Offshore Support Vessels|2059015000|177271000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3063000|658000|2020-03-31
-B|2021|Home waters, Reportable segments[member]|9494190000|-291032000|2021-03-31
-B|2021|Coastal shipping, Reportable segments[member]|26140031000|1142275000|2021-03-31
-B|2021|Offshore Support Vessels, Reportable segment [member]|1421673000|-448303000|2021-03-31
+B|2021|Home waters|9494190000|-291032000|2021-03-31
+B|2021|Coastal shipping|26140031000|1142275000|2021-03-31
+B|2021|Offshore Support Vessels|1421673000|-448303000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3539000|1363000|2021-03-31

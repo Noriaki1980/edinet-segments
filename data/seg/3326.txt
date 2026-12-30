@@ -1,4 +1,4 @@
-#|3326|株式会社ランシステム|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|3326|株式会社ランシステム|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2019|Direct management store business segment|5988902000|317633000|2019-06-30
 B|2019|External sales business segment|1652796000|221209000|2019-06-30
 B|2019|real estate business segment|402523000|112958000|2019-06-30
@@ -35,4 +35,4 @@ B|2025|System business|2102712000|148453000|2025-03-31
 B|2025|Real estate business segment|85169000|59643000|2025-03-31
 B|2026|Entertainment Business|3138446000|267267000|2026-03-31
 B|2026|System business|2207524000|184628000|2026-03-31
-B|2026|Real estate business segment Reportable segment [member]|84326000|54644000|2026-03-31
+B|2026|Real estate business segment|84326000|54644000|2026-03-31

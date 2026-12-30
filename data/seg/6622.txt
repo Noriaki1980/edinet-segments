@@ -1,35 +1,35 @@
-#|6622|株式会社ダイヘン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Power products, Reportable segments [member]|66160000000|4218000000|2018-03-31
-B|2018|Welding and mechatronics, Reportable segments [member]|44400000000|3361000000|2018-03-31
-B|2018|Advanced components, Reportable segments [member]|38685000000|6417000000|2018-03-31
+#|6622|株式会社ダイヘン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Power products|66160000000|4218000000|2018-03-31
+B|2018|Welding and mechatronics|44400000000|3361000000|2018-03-31
+B|2018|Advanced components|38685000000|6417000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|201000000|87000000|2018-03-31
-B|2019|Power products, Reportable segments [member]|65005000000|3796000000|2019-03-31
-B|2019|Welding and mechatronics, Reportable segments [member]|44601000000|4494000000|2019-03-31
-B|2019|Advanced components, Reportable segments [member]|33650000000|3952000000|2019-03-31
+B|2019|Power products|65005000000|3796000000|2019-03-31
+B|2019|Welding and mechatronics|44601000000|4494000000|2019-03-31
+B|2019|Advanced components|33650000000|3952000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|199000000|77000000|2019-03-31
-B|2020|Power products, Reportable segments [member]|68812000000|6234000000|2020-03-31
-B|2020|Welding and mechatronics, Reportable segments [member]|45251000000|4011000000|2020-03-31
-B|2020|Advanced components, Reportable segments [member]|30780000000|3271000000|2020-03-31
+B|2020|Power products|68812000000|6234000000|2020-03-31
+B|2020|Welding and mechatronics|45251000000|4011000000|2020-03-31
+B|2020|Advanced components|30780000000|3271000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|200000000|63000000|2020-03-31
-B|2021|Power products, Reportable segments [member]|65842000000|6749000000|2021-03-31
-B|2021|Welding and mechatronics, Reportable segments [member]|42076000000|3812000000|2021-03-31
-B|2021|Advanced components, Reportable segments [member]|37027000000|6181000000|2021-03-31
+B|2021|Power products|65842000000|6749000000|2021-03-31
+B|2021|Welding and mechatronics|42076000000|3812000000|2021-03-31
+B|2021|Advanced components|37027000000|6181000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|197000000|68000000|2021-03-31
-B|2022|Power products, Reportable segments [member]|68507000000|5563000000|2022-03-31
-B|2022|Welding and mechatronics, Reportable segments [member]|46343000000|3820000000|2022-03-31
-B|2022|Advanced components, Reportable segments [member]|45580000000|8785000000|2022-03-31
+B|2022|Power products|68507000000|5563000000|2022-03-31
+B|2022|Welding and mechatronics|46343000000|3820000000|2022-03-31
+B|2022|Advanced components|45580000000|8785000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|187000000|56000000|2022-03-31
 B|2023|Power products|75371000000|3664000000|2023-03-31
 B|2023|Welding and mechatronics|50774000000|5686000000|2023-03-31
 B|2023|Advanced components|58961000000|11008000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|180000000|55000000|2023-03-31
-B|2024|Energy Management, Reportable segment [member]|97602000000|8343000000|2024-03-31
+B|2024|Energy Management|97602000000|8343000000|2024-03-31
 B|2024|Factory Automation|34848000000|4103000000|2024-03-31
 B|2024|Material Processing|55934000000|6324000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|185000000|28000000|2024-03-31
 B|2025|Energy Management|120815000000|11477000000|2025-03-31
 B|2025|Factory Automation|32719000000|2275000000|2025-03-31
-B|2025|Material Processing, Reportable segment [member]|72649000000|6985000000|2025-03-31
+B|2025|Material Processing|72649000000|6985000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|191000000|33000000|2025-03-31
 B|2026|Energy Management|128220000000|14165000000|2026-03-31
 B|2026|Factory Automation|32896000000|1971000000|2026-03-31

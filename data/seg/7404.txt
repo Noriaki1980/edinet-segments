@@ -1,16 +1,16 @@
 #|7404|昭和飛行機工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 3 FYs
-B|2017|Transportation equipment related, Reportable segments [member]|8636251000|196478000|2017-03-31
-B|2017|Leasing, Reportable segments [member]|6780474000|2046268000|2017-03-31
-B|2017|Hotel, sports, and leisure, Reportable segments [member]|4391816000|-267110000|2017-03-31
-B|2017|Retail, Reportable segments [member]|3195030000|42136000|2017-03-31
+B|2017|Transportation equipment related|8636251000|196478000|2017-03-31
+B|2017|Leasing|6780474000|2046268000|2017-03-31
+B|2017|Hotel, sports, and leisure|4391816000|-267110000|2017-03-31
+B|2017|Retail|3195030000|42136000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|426854000|-125236000|2017-03-31
-B|2018|Transportation equipment related, Reportable segments [member]|9178692000|337134000|2018-03-31
-B|2018|Leasing, Reportable segments [member]|6913500000|2191306000|2018-03-31
-B|2018|Hotel, sports, and leisure, Reportable segments [member]|4388802000|-304194000|2018-03-31
-B|2018|Retail, Reportable segments [member]|3331597000|56755000|2018-03-31
+B|2018|Transportation equipment related|9178692000|337134000|2018-03-31
+B|2018|Leasing|6913500000|2191306000|2018-03-31
+B|2018|Hotel, sports, and leisure|4388802000|-304194000|2018-03-31
+B|2018|Retail|3331597000|56755000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|447684000|-113337000|2018-03-31
-B|2019|Transportation equipment related, Reportable segments [member]|10116240000|382000000|2019-03-31
-B|2019|Retail, Reportable segments [member]|3225245000|79279000|2019-03-31
-B|2019|Leasing, Reportable segments [member]|7050196000|2383365000|2019-03-31
-B|2019|Hotel, sports, and leisure, Reportable segments [member]|4512717000|-391417000|2019-03-31
+B|2019|Transportation equipment related|10116240000|382000000|2019-03-31
+B|2019|Retail|3225245000|79279000|2019-03-31
+B|2019|Leasing|7050196000|2383365000|2019-03-31
+B|2019|Hotel, sports, and leisure|4512717000|-391417000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|500209000|-65814000|2019-03-31

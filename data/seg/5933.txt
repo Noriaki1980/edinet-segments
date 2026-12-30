@@ -1,16 +1,16 @@
-#|5933|アルインコ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-20 · 9 FYs
-B|2018|Construction machinery, Reportable segments [member]|17798697000|2029487000|2018-03-20
-B|2018|Leasing, Reportable segments [member]|15887432000|228892000|2018-03-20
-B|2018|Housing equipment, Reportable segments [member]|12806039000|663109000|2018-03-20
-B|2018|Electric equipment, Reportable segments [member]|3604781000|106475000|2018-03-20
-B|2019|Construction machinery, Reportable segments [member]|19331843000|2424171000|2019-03-20
-B|2019|Leasing, Reportable segments [member]|17173863000|310812000|2019-03-20
-B|2019|Housing equipment, Reportable segments [member]|14110737000|515184000|2019-03-20
-B|2019|Electric equipment, Reportable segments [member]|3246089000|-89090000|2019-03-20
-B|2020|Leasing, Reportable segments [member]|17192901000|555863000|2020-03-20
-B|2020|Construction machinery, Reportable segments [member]|20051086000|2463593000|2020-03-20
-B|2020|Housing equipment, Reportable segments [member]|14910593000|354233000|2020-03-20
-B|2020|Electric equipment, Reportable segments [member]|3458563000|19000|2020-03-20
+#|5933|アルインコ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-20 · 9 FYs
+B|2018|Construction machinery|17798697000|2029487000|2018-03-20
+B|2018|Leasing|15887432000|228892000|2018-03-20
+B|2018|Housing equipment|12806039000|663109000|2018-03-20
+B|2018|Electric equipment|3604781000|106475000|2018-03-20
+B|2019|Construction machinery|19331843000|2424171000|2019-03-20
+B|2019|Leasing|17173863000|310812000|2019-03-20
+B|2019|Housing equipment|14110737000|515184000|2019-03-20
+B|2019|Electric equipment|3246089000|-89090000|2019-03-20
+B|2020|Leasing|17192901000|555863000|2020-03-20
+B|2020|Construction machinery|20051086000|2463593000|2020-03-20
+B|2020|Housing equipment|14910593000|354233000|2020-03-20
+B|2020|Electric equipment|3458563000|19000|2020-03-20
 B|2021|Leasing|15265180000|56141000|2021-03-20
 B|2021|Construction machinery|17400080000|1410828000|2021-03-20
 B|2021|Housing equipment|16925106000|1029621000|2021-03-20

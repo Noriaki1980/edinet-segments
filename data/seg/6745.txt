@@ -1,13 +1,13 @@
-#|6745|ホーチキ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2022-03-31 · 6 FYs
-B|2017|Disaster prevention, Reportable segments [member]|59994000000|9465000000|2017-03-31
-B|2017|Information technology and other, Reportable segments [member]|13093000000|266000000|2017-03-31
-B|2018|Disaster prevention, Reportable segments [member]|62663000000|8947000000|2018-03-31
-B|2018|Information technology and other, Reportable segments [member]|13298000000|118000000|2018-03-31
-B|2019|Disaster prevention, Reportable segments [member]|65756000000|9390000000|2019-03-31
-B|2019|Information technology and other, Reportable segments [member]|12194000000|-110000000|2019-03-31
-B|2020|Disaster prevention, Reportable segments [member]|67539000000|9365000000|2020-03-31
-B|2020|Information technology and other, Reportable segments [member]|13012000000|187000000|2020-03-31
-B|2021|Disaster prevention, Reportable segments [member]|63629000000|9078000000|2021-03-31
-B|2021|Information technology and other, Reportable segments [member]|12938000000|374000000|2021-03-31
+#|6745|ホーチキ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 6 FYs
+B|2017|Disaster prevention|59994000000|9465000000|2017-03-31
+B|2017|Information technology and other|13093000000|266000000|2017-03-31
+B|2018|Disaster prevention|62663000000|8947000000|2018-03-31
+B|2018|Information technology and other|13298000000|118000000|2018-03-31
+B|2019|Disaster prevention|65756000000|9390000000|2019-03-31
+B|2019|Information technology and other|12194000000|-110000000|2019-03-31
+B|2020|Disaster prevention|67539000000|9365000000|2020-03-31
+B|2020|Information technology and other|13012000000|187000000|2020-03-31
+B|2021|Disaster prevention|63629000000|9078000000|2021-03-31
+B|2021|Information technology and other|12938000000|374000000|2021-03-31
 B|2022|Disaster prevention|68210000000|9696000000|2022-03-31
 B|2022|Information technology and other|13040000000|491000000|2022-03-31

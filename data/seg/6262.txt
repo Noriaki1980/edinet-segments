@@ -1,17 +1,17 @@
-#|6262|株式会社ＰＥＧＡＳＵＳ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Industrial sewing machine, Reportable segments [member]|14206488000|3126286000|2018-03-31
-B|2018|Die casting parts, Reportable segments [member]|2772242000|204505000|2018-03-31
-B|2019|Industrial sewing machine, Reportable segments [member]|16193467000|3423813000|2019-03-31
-B|2019|Die casting parts, Reportable segments [member]|2697639000|59942000|2019-03-31
-B|2020|Industrial sewing machine, Reportable segments [member]|12263399000|1623332000|2020-03-31
-B|2020|Die casting parts, Reportable segments [member]|2705870000|-1092000|2020-03-31
-B|2021|Industrial sewing machine, Reportable segments [member]|9622848000|1399161000|2021-03-31
-B|2021|Die casting parts, Reportable segments [member]|2799605000|133515000|2021-03-31
+#|6262|株式会社ＰＥＧＡＳＵＳ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Industrial sewing machine|14206488000|3126286000|2018-03-31
+B|2018|Die casting parts|2772242000|204505000|2018-03-31
+B|2019|Industrial sewing machine|16193467000|3423813000|2019-03-31
+B|2019|Die casting parts|2697639000|59942000|2019-03-31
+B|2020|Industrial sewing machine|12263399000|1623332000|2020-03-31
+B|2020|Die casting parts|2705870000|-1092000|2020-03-31
+B|2021|Industrial sewing machine|9622848000|1399161000|2021-03-31
+B|2021|Die casting parts|2799605000|133515000|2021-03-31
 B|2022|Industrial sewing machine|16482534000|2723597000|2022-03-31
 B|2022|Automotive Division|4015833000|174741000|2022-03-31
 B|2023|Industrial sewing machine|18922021000|3268362000|2023-03-31
 B|2023|Automotive Division|6366485000|558677000|2023-03-31
-B|2024|Industrial sewing machine, Reportable segments [member]|9620746000|-69076000|2024-03-31
+B|2024|Industrial sewing machine|9620746000|-69076000|2024-03-31
 B|2024|Automotive Division|7921828000|1199887000|2024-03-31
 B|2025|Apparel Machinery Division|13852874000|1414333000|2025-03-31
 B|2025|Automotive Division|8187450000|1264522000|2025-03-31

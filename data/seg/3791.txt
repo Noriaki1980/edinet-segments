@@ -1,4 +1,4 @@
-#|3791|株式会社ＩＧポート|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-31 · 9 FYs
+#|3791|株式会社ＩＧポート|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
 B|2018|Picture production business|4596639000|-686368000|2018-05-31
 B|2018|Publishing business|1734896000|385701000|2018-05-31
 B|2018|Copyright business|1780657000|687168000|2018-05-31

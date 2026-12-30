@@ -1,4 +1,4 @@
-#|2687|株式会社シー・ヴイ・エス・ベイエリア|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
+#|2687|株式会社シー・ヴイ・エス・ベイエリア|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Hotel business|1639740000|125319000|2020-02-28
 B|2020|Apartment concierge business|5458357000|226356000|2020-02-28
 B|2020|Cleaning business|1140180000|52144000|2020-02-28

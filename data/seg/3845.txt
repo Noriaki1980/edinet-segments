@@ -1,4 +1,4 @@
-#|3845|株式会社アイフリークモバイル|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-03-31 · 6 FYs
+#|3845|株式会社アイフリークモバイル|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 6 FYs
 B|2019|Mobile contents|372871000|52633000|2019-03-31
 B|2019|Contents creator service|799814000|43125000|2019-03-31
 B|2019|IP|14794000|-220709000|2019-03-31

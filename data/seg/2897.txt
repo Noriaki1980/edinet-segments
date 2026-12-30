@@ -1,4 +1,4 @@
-#|2897|日清食品ホールディングス株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|2897|日清食品ホールディングス株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Nissin Food Products|232932000000|28291000000|2018-03-31
 B|2018|Myojo Foods|41487000000|2056000000|2018-03-31
 B|2018|Chilled and frozen foods|64004000000|2140000000|2018-03-31

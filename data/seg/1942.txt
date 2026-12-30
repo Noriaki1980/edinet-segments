@@ -1,4 +1,4 @@
-#|1942|株式会社関電工|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|1942|株式会社関電工|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|ENGINEERING|496633000000|27491000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10571000000|1706000000|2018-03-31
 B|2019|ENGINEERING|551976000000|27861000000|2019-03-31

@@ -1,4 +1,4 @@
-#|2612|かどや製油株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|2612|かどや製油株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Sesame oil|24846000000|4347000000|2018-03-31
 B|2018|Edible sesame seed|5731000000|704000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23000000|11000000|2018-03-31

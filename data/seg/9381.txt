@@ -1,12 +1,12 @@
-#|9381|株式会社エーアイテイー|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
-B|2020|Japan, Reportable segments [member]|35443613000|1072504000|2020-02-28
-B|2020|China, Reportable segments [member]|8432378000|410900000|2020-02-28
+#|9381|株式会社エーアイテイー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Japan|35443613000|1072504000|2020-02-28
+B|2020|China|8432378000|410900000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1127854000|92578000|2020-02-28
-B|2020|Japan, Reportable segments [member]|35443613000|1072504000|2020-02-29
-B|2020|China, Reportable segments [member]|8432378000|410900000|2020-02-29
+B|2020|Japan|35443613000|1072504000|2020-02-29
+B|2020|China|8432378000|410900000|2020-02-29
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1127854000|92578000|2020-02-29
-B|2021|Japan, Reportable segments [member]|36961950000|1607335000|2021-02-28
-B|2021|China, Reportable segments [member]|7650446000|619955000|2021-02-28
+B|2021|Japan|36961950000|1607335000|2021-02-28
+B|2021|China|7650446000|619955000|2021-02-28
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1184723000|77626000|2021-02-28
 B|2022|Japan|50268000000|3102000000|2022-02-28
 B|2022|China|8353000000|390000000|2022-02-28
@@ -17,7 +17,7 @@ B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2024|Japan|43837000000|3548000000|2024-02-28
 B|2024|China|6432000000|604000000|2024-02-28
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1130000000|176000000|2024-02-28
-B|2024|Japan, Reportable segments [member]|43837000000|3548000000|2024-02-29
+B|2024|Japan|43837000000|3548000000|2024-02-29
 B|2024|China|6432000000|604000000|2024-02-29
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1130000000|176000000|2024-02-29
 B|2025|Japan|47143000000|3185000000|2025-02-28

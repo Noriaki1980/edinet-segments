@@ -1,19 +1,19 @@
-#|6436|アマノ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Time information system business, Reportable segments [member]|91268000000|13044000000|2018-03-31
-B|2018|Environment related system business, Reportable segments [member]|33136000000|5189000000|2018-03-31
-B|2019|Time information system business, Reportable segments [member]|96665000000|13590000000|2019-03-31
-B|2019|Environment related system business, Reportable segments [member]|35047000000|5621000000|2019-03-31
-B|2020|Time information system business, Reportable segments [member]|100016000000|15658000000|2020-03-31
-B|2020|Environment related system business, Reportable segments [member]|33068000000|4756000000|2020-03-31
-B|2021|Time information system business, Reportable segments [member]|84590000000|9654000000|2021-03-31
-B|2021|Environment related system business, Reportable segments [member]|29007000000|4033000000|2021-03-31
+#|6436|アマノ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Time information system business|91268000000|13044000000|2018-03-31
+B|2018|Environment related system business|33136000000|5189000000|2018-03-31
+B|2019|Time information system business|96665000000|13590000000|2019-03-31
+B|2019|Environment related system business|35047000000|5621000000|2019-03-31
+B|2020|Time information system business|100016000000|15658000000|2020-03-31
+B|2020|Environment related system business|33068000000|4756000000|2020-03-31
+B|2021|Time information system business|84590000000|9654000000|2021-03-31
+B|2021|Environment related system business|29007000000|4033000000|2021-03-31
 B|2022|Time information system business|87090000000|12569000000|2022-03-31
 B|2022|Environment related system business|31339000000|4136000000|2022-03-31
 B|2023|Time information system business|98903000000|14927000000|2023-03-31
 B|2023|Environment related system business|33906000000|4705000000|2023-03-31
-B|2024|Time information system business, Reportable segments [member]|116840000000|19029000000|2024-03-31
+B|2024|Time information system business|116840000000|19029000000|2024-03-31
 B|2024|Environment related system business|36024000000|4548000000|2024-03-31
 B|2025|Time information system business|135849000000|22831000000|2025-03-31
 B|2025|Environment related system business|39574000000|4525000000|2025-03-31
 B|2026|Time information system business|136925000000|22064000000|2026-03-31
-B|2026|Environment related system business, Reportable segments [member]|39541000000|4918000000|2026-03-31
+B|2026|Environment related system business|39541000000|4918000000|2026-03-31

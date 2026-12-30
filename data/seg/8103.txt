@@ -1,33 +1,33 @@
-#|8103|明和産業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Chemical related, Reportable segments [member]|34162000000|367000000|2018-03-31
-B|2018|Petroleum Products related, Reportable segment [member]|36774000000|715000000|2018-03-31
-B|2018|Functional Materials Division, Reportable segments[member]|19424000000|577000000|2018-03-31
-B|2018|Plastics division, Reportable segment [member]|28964000000|114000000|2018-03-31
-B|2018|Construction materials division, Reportable segment [member]|21883000000|272000000|2018-03-31
+#|8103|明和産業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Chemical related|34162000000|367000000|2018-03-31
+B|2018|Petroleum Products related|36774000000|715000000|2018-03-31
+B|2018|Functional Materials Division|19424000000|577000000|2018-03-31
+B|2018|Plastics division|28964000000|114000000|2018-03-31
+B|2018|Construction materials division|21883000000|272000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|584000000|-74000000|2018-03-31
-B|2019|Business Division 1, Reportable segments [member]|38701000000|913000000|2019-03-31
-B|2019|Business Division 2, Reportable segments [member]|42436000000|864000000|2019-03-31
-B|2019|Business Division 3, Reportable segments [member]|70671000000|902000000|2019-03-31
-B|2019|Automotive Division, Reportable segments [member]|2385000000|352000000|2019-03-31
+B|2019|Business Division 1|38701000000|913000000|2019-03-31
+B|2019|Business Division 2|42436000000|864000000|2019-03-31
+B|2019|Business Division 3|70671000000|902000000|2019-03-31
+B|2019|Automotive Division|2385000000|352000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|409000000|-95000000|2019-03-31
-B|2020|Business Division 1, Reportable segments [member]|26195000000|-319000000|2020-03-31
-B|2020|Business Division 2, Reportable segments [member]|38899000000|1061000000|2020-03-31
-B|2020|Business Division 3, Reportable segments [member]|69230000000|1018000000|2020-03-31
-B|2020|Automotive Division, Reportable segments [member]|2357000000|-60000000|2020-03-31
+B|2020|Business Division 1|26195000000|-319000000|2020-03-31
+B|2020|Business Division 2|38899000000|1061000000|2020-03-31
+B|2020|Business Division 3|69230000000|1018000000|2020-03-31
+B|2020|Automotive Division|2357000000|-60000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|353000000|-156000000|2020-03-31
-B|2021|Business Division 1, Reportable segments [member]|21165000000|234000000|2021-03-31
-B|2021|Business Division 2, Reportable segments [member]|41825000000|1218000000|2021-03-31
-B|2021|Business Division 3, Reportable segments [member]|60977000000|1048000000|2021-03-31
-B|2021|Automobile Business / Battery Materials Business Division, Reportable segment [member]|6233000000|-661000000|2021-03-31
-B|2022|Business Division 1, Reportable segments [member]|24780000000|835000000|2022-03-31
-B|2022|Business Division 2, Reportable segments [member]|48469000000|1836000000|2022-03-31
-B|2022|Business Division 3, Reportable segments [member]|62715000000|1157000000|2022-03-31
-B|2022|Automobile Business / Battery Materials Business Division, Reportable segment [member]|5424000000|-438000000|2022-03-31
+B|2021|Business Division 1|21165000000|234000000|2021-03-31
+B|2021|Business Division 2|41825000000|1218000000|2021-03-31
+B|2021|Business Division 3|60977000000|1048000000|2021-03-31
+B|2021|Automobile Business / Battery Materials Business Division|6233000000|-661000000|2021-03-31
+B|2022|Business Division 1|24780000000|835000000|2022-03-31
+B|2022|Business Division 2|48469000000|1836000000|2022-03-31
+B|2022|Business Division 3|62715000000|1157000000|2022-03-31
+B|2022|Automobile Business / Battery Materials Business Division|5424000000|-438000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1635000000|10000000|2022-03-31
-B|2023|Business Division 1, Reportable segments [member]|41357000000|1583000000|2023-03-31
-B|2023|Business Division 2, Reportable segments [member]|49731000000|1637000000|2023-03-31
-B|2023|Business Division 3, Reportable segments [member]|57761000000|1072000000|2023-03-31
-B|2023|Automobile Business / Battery Materials Business Division, Reportable segment [member]|6024000000|-1489000000|2023-03-31
+B|2023|Business Division 1|41357000000|1583000000|2023-03-31
+B|2023|Business Division 2|49731000000|1637000000|2023-03-31
+B|2023|Business Division 3|57761000000|1072000000|2023-03-31
+B|2023|Automobile Business / Battery Materials Business Division|6024000000|-1489000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1787000000|-3000000|2023-03-31
 B|2024|Business Division 1|42722000000|1518000000|2024-03-31
 B|2024|Business Division 2|49356000000|979000000|2024-03-31
@@ -36,10 +36,10 @@ B|2024|Automobile Business / Battery Materials Business Division|7527000000|3730
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|-150000000|2024-03-31
 B|2025|Business Division 1|42340000000|2370000000|2025-03-31
 B|2025|Business Division 2|43790000000|804000000|2025-03-31
-B|2025|Business Division 3, Reportable segments [member]|59880000000|1031000000|2025-03-31
+B|2025|Business Division 3|59880000000|1031000000|2025-03-31
 B|2025|Automobile Business / Battery Materials Business Division|10715000000|408000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|-205000000|2025-03-31
 B|2026|Business Division 1|44698000000|2500000000|2026-03-31
 B|2026|Business Division 2|40435000000|925000000|2026-03-31
-B|2026|Business Division 3, Reportable segments [member]|66959000000|953000000|2026-03-31
+B|2026|Business Division 3|66959000000|953000000|2026-03-31
 B|2026|Battery Business / Automobile Business DivisionDivision|12834000000|23000000|2026-03-31

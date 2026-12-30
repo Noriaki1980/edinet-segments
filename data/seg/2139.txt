@@ -1,5 +1,5 @@
-#|2139|株式会社中広|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2023-03-31 · 3 FYs
-B|2021|Media advertising business, Reportable segment [member]|6022437000|102712000|2021-03-31
+#|2139|株式会社中広|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 3 FYs
+B|2021|Media advertising business|6022437000|102712000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|528793000|-30991000|2021-03-31
 B|2022|Media advertising business|6559903000|418178000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|500861000|4532000|2022-03-31

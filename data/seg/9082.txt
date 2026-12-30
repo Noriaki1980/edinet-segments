@@ -1,16 +1,16 @@
-#|9082|大和自動車交通株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|General passenger vehicle transportation, Reportable segments[member]|12467000000|5000000|2018-03-31
-B|2018|Real estate, Reportable segments[member]|975000000|396000000|2018-03-31
-B|2018|Sales, Reportable segments[member]|3286000000|113000000|2018-03-31
-B|2019|General passenger vehicle transportation, Reportable segments[member]|12601000000|-131000000|2019-03-31
-B|2019|Real estate, Reportable segments[member]|936000000|378000000|2019-03-31
-B|2019|Sales, Reportable segments[member]|3390000000|89000000|2019-03-31
-B|2020|General passenger vehicle transportation, Reportable segments[member]|11945000000|-81000000|2020-03-31
-B|2020|Real estate, Reportable segments[member]|931000000|577000000|2020-03-31
-B|2020|Sales, Reportable segments[member]|3150000000|46000000|2020-03-31
-B|2021|General passenger vehicle transportation, Reportable segments[member]|7458000000|-3061000000|2021-03-31
-B|2021|Real estate, Reportable segments[member]|1432000000|296000000|2021-03-31
-B|2021|Sales, Reportable segments[member]|2642000000|-62000000|2021-03-31
+#|9082|大和自動車交通株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|General passenger vehicle transportation|12467000000|5000000|2018-03-31
+B|2018|Real estate|975000000|396000000|2018-03-31
+B|2018|Sales|3286000000|113000000|2018-03-31
+B|2019|General passenger vehicle transportation|12601000000|-131000000|2019-03-31
+B|2019|Real estate|936000000|378000000|2019-03-31
+B|2019|Sales|3390000000|89000000|2019-03-31
+B|2020|General passenger vehicle transportation|11945000000|-81000000|2020-03-31
+B|2020|Real estate|931000000|577000000|2020-03-31
+B|2020|Sales|3150000000|46000000|2020-03-31
+B|2021|General passenger vehicle transportation|7458000000|-3061000000|2021-03-31
+B|2021|Real estate|1432000000|296000000|2021-03-31
+B|2021|Sales|2642000000|-62000000|2021-03-31
 B|2022|General passenger vehicle transportation|10049000000|-619000000|2022-03-31
 B|2022|Real estate|897000000|215000000|2022-03-31
 B|2022|Sales|2151000000|68000000|2022-03-31

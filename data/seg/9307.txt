@@ -1,28 +1,28 @@
-#|9307|株式会社杉村倉庫|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Logistics business, Reportable segments [member]|8474833000|410004000|2018-03-31
-B|2018|Real estate business, Reportable segments [member]|1282708000|1053122000|2018-03-31
+#|9307|株式会社杉村倉庫|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Logistics business|8474833000|410004000|2018-03-31
+B|2018|Real estate business|1282708000|1053122000|2018-03-31
 B|2018|Other|309967000|93498000|2018-03-31
-B|2019|Logistics business, Reportable segments [member]|8546435000|606529000|2019-03-31
-B|2019|Real estate business, Reportable segments [member]|1322108000|1058753000|2019-03-31
+B|2019|Logistics business|8546435000|606529000|2019-03-31
+B|2019|Real estate business|1322108000|1058753000|2019-03-31
 B|2019|Other|306000000|89714000|2019-03-31
-B|2020|Logistics business, Reportable segments [member]|8646508000|709443000|2020-03-31
-B|2020|Real estate business, Reportable segments [member]|1299805000|963012000|2020-03-31
+B|2020|Logistics business|8646508000|709443000|2020-03-31
+B|2020|Real estate business|1299805000|963012000|2020-03-31
 B|2020|Other|320184000|106458000|2020-03-31
-B|2021|Logistics business, Reportable segments [member]|8585277000|741492000|2021-03-31
-B|2021|Real estate business, Reportable segments [member]|1267416000|958323000|2021-03-31
+B|2021|Logistics business|8585277000|741492000|2021-03-31
+B|2021|Real estate business|1267416000|958323000|2021-03-31
 B|2021|Other|351841000|135564000|2021-03-31
-B|2022|Logistics business, Reportable segments [member]|8536167000|649025000|2022-03-31
-B|2022|Real estate business, Reportable segments [member]|1294345000|911366000|2022-03-31
+B|2022|Logistics business|8536167000|649025000|2022-03-31
+B|2022|Real estate business|1294345000|911366000|2022-03-31
 B|2022|Other|361336000|151991000|2022-03-31
 B|2023|Logistics business|8907428000|598905000|2023-03-31
-B|2023|Real estate business, Reportable segments [member]|1299046000|854055000|2023-03-31
+B|2023|Real estate business|1299046000|854055000|2023-03-31
 B|2023|Other|347443000|130685000|2023-03-31
 B|2024|Logistics business|9213048000|860566000|2024-03-31
 B|2024|Real estate business|1306083000|868253000|2024-03-31
 B|2024|Other|331862000|117914000|2024-03-31
-B|2025|Logistics business, Reportable segments [member]|9591622000|1041902000|2025-03-31
+B|2025|Logistics business|9591622000|1041902000|2025-03-31
 B|2025|Real estate business|1328982000|882796000|2025-03-31
 B|2025|Other|314874000|91022000|2025-03-31
-B|2026|Logistics business, Reportable segments [member]|9581914000|1083621000|2026-03-31
-B|2026|Real estate business, Reportable segments [member]|1342560000|876555000|2026-03-31
+B|2026|Logistics business|9581914000|1083621000|2026-03-31
+B|2026|Real estate business|1342560000|876555000|2026-03-31
 B|2026|Other|318000000|97997000|2026-03-31

@@ -1,36 +1,36 @@
-#|9418|株式会社U-NEXT HOLDINGS|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-08-31 · 9 FYs
-B|2018|Store support service, Reportable segments [member]|32166000000|6063000000|2018-08-31
-B|2018|Communication service, Reportable segments [member]|27345000000|2390000000|2018-08-31
-B|2018|Business software service, Reportable segments [member]|13808000000|2506000000|2018-08-31
-B|2018|Content distribution service, Reportable segments [member]|17238000000|125000000|2018-08-31
-B|2018|Energy service, Reportable segments [member]|13743000000|-482000000|2018-08-31
-B|2018|Media service, Reportable segments [member]|3595000000|245000000|2018-08-31
+#|9418|株式会社U-NEXT HOLDINGS|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Store support service|32166000000|6063000000|2018-08-31
+B|2018|Communication service|27345000000|2390000000|2018-08-31
+B|2018|Business software service|13808000000|2506000000|2018-08-31
+B|2018|Content distribution service|17238000000|125000000|2018-08-31
+B|2018|Energy service|13743000000|-482000000|2018-08-31
+B|2018|Media service|3595000000|245000000|2018-08-31
 B|2018|Adjustments|34000000|-4842000000|2018-08-31
-B|2019|Store support service, Reportable segments [member]|48138000000|7703000000|2019-08-31
-B|2019|Communication service, Reportable segments [member]|38654000000|2643000000|2019-08-31
-B|2019|Business software service, Reportable segments [member]|20295000000|3512000000|2019-08-31
-B|2019|Content distribution service, Reportable segments [member]|33423000000|431000000|2019-08-31
-B|2019|Energy service, Reportable segments [member]|30022000000|-368000000|2019-08-31
-B|2019|Media service, Reportable segments [member]|5232000000|355000000|2019-08-31
+B|2019|Store support service|48138000000|7703000000|2019-08-31
+B|2019|Communication service|38654000000|2643000000|2019-08-31
+B|2019|Business software service|20295000000|3512000000|2019-08-31
+B|2019|Content distribution service|33423000000|431000000|2019-08-31
+B|2019|Energy service|30022000000|-368000000|2019-08-31
+B|2019|Media service|5232000000|355000000|2019-08-31
 B|2019|Adjustments|3000000|-6036000000|2019-08-31
-B|2020|Store support service, Reportable segments [member]|51512000000|8840000000|2020-08-31
-B|2020|Communication service, Reportable segments [member]|42402000000|4034000000|2020-08-31
-B|2020|Business software service, Reportable segments [member]|20103000000|3451000000|2020-08-31
-B|2020|Content distribution service, Reportable segments [member]|45597000000|746000000|2020-08-31
-B|2020|Energy service, Reportable segments [member]|29453000000|98000000|2020-08-31
-B|2020|Media service, Reportable segments [member]|4090000000|-36000000|2020-08-31
+B|2020|Store support service|51512000000|8840000000|2020-08-31
+B|2020|Communication service|42402000000|4034000000|2020-08-31
+B|2020|Business software service|20103000000|3451000000|2020-08-31
+B|2020|Content distribution service|45597000000|746000000|2020-08-31
+B|2020|Energy service|29453000000|98000000|2020-08-31
+B|2020|Media service|4090000000|-36000000|2020-08-31
 B|2020|Adjustments|32000000|-6252000000|2020-08-31
-B|2021|Store support service, Reportable segments [member]|55493000000|8590000000|2021-08-31
-B|2021|Communication service, Reportable segments [member]|46413000000|4534000000|2021-08-31
-B|2021|Business software service, Reportable segments [member]|18861000000|2898000000|2021-08-31
-B|2021|Content distribution service, Reportable segments [member]|59635000000|5731000000|2021-08-31
-B|2021|Energy service, Reportable segments [member]|27926000000|354000000|2021-08-31
+B|2021|Store support service|55493000000|8590000000|2021-08-31
+B|2021|Communication service|46413000000|4534000000|2021-08-31
+B|2021|Business software service|18861000000|2898000000|2021-08-31
+B|2021|Content distribution service|59635000000|5731000000|2021-08-31
+B|2021|Energy service|27926000000|354000000|2021-08-31
 B|2021|Adjustments|21000000|-6500000000|2021-08-31
-B|2022|Content distribution service, Reportable segments [member]|71140000000|6294000000|2022-08-31
-B|2022|Store support service, Reportable segments [member]|57467000000|9048000000|2022-08-31
-B|2022|Communication service, Reportable segments [member]|48574000000|5367000000|2022-08-31
-B|2022|Business software service, Reportable segments [member]|19087000000|3277000000|2022-08-31
-B|2022|Energy service, Reportable segments [member]|41624000000|512000000|2022-08-31
+B|2022|Content distribution service|71140000000|6294000000|2022-08-31
+B|2022|Store support service|57467000000|9048000000|2022-08-31
+B|2022|Communication service|48574000000|5367000000|2022-08-31
+B|2022|Business software service|19087000000|3277000000|2022-08-31
+B|2022|Energy service|41624000000|512000000|2022-08-31
 B|2022|Adjustments|32000000|-7178000000|2022-08-31
 B|2023|Content distribution service|84853000000|6252000000|2023-08-31
 B|2023|Store support service|62749000000|9831000000|2023-08-31
@@ -47,7 +47,7 @@ B|2024|Adjustments|35000000|-9227000000|2024-08-31
 B|2025|Content distribution service|127990000000|9648000000|2025-08-31
 B|2025|Store and facility solution service|95287000000|16361000000|2025-08-31
 B|2025|Communication and energy service|156825000000|13186000000|2025-08-31
-B|2025|Financial, realty and global service, Reportable segment [member]|10249000000|1484000000|2025-08-31
+B|2025|Financial, realty and global service|10249000000|1484000000|2025-08-31
 B|2025|Adjustments|55000000|-9109000000|2025-08-31
 B|2026|Content distribution service|144038000000|11276000000|2026-08-31
 B|2026|Store and facility solution service|107698000000|16849000000|2026-08-31

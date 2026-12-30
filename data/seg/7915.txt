@@ -1,37 +1,37 @@
-#|7915|NISSHA株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Industrial Materials, Reportable segments [member]|37283000000|1281000000|2017-12-31
-B|2017|Devices, Reportable segments [member]|97206000000|7016000000|2017-12-31
-B|2017|Life Innovation, Reportable segment [member]|14081000000|244000000|2017-12-31
-B|2017|Information and Communication, Reportable segments [member]|10673000000|-445000000|2017-12-31
+#|7915|NISSHA株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Industrial Materials|37283000000|1281000000|2017-12-31
+B|2017|Devices|97206000000|7016000000|2017-12-31
+B|2017|Life Innovation|14081000000|244000000|2017-12-31
+B|2017|Information and Communication|10673000000|-445000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|273000000|85000000|2017-12-31
-B|2018|Industrial Materials, Reportable segments [member]|47124000000|138000000|2018-12-31
-B|2018|Devices, Reportable segments [member]|123541000000|11449000000|2018-12-31
-B|2018|Medical Technologies, Reportable segment [member]|22351000000|-60000000|2018-12-31
-B|2018|Information and Communication, Reportable segments [member]|13935000000|-618000000|2018-12-31
+B|2018|Industrial Materials|47124000000|138000000|2018-12-31
+B|2018|Devices|123541000000|11449000000|2018-12-31
+B|2018|Medical Technologies|22351000000|-60000000|2018-12-31
+B|2018|Information and Communication|13935000000|-618000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|452000000|108000000|2018-12-31
-B|2019|Industrial Materials, Reportable segment [member]|46279000000|-7278000000|2019-12-31
-B|2019|Devices, Reportable segment [member]|96196000000|-11769000000|2019-12-31
-B|2019|Medical Technologies, Reportable segment [member]|24077000000|918000000|2019-12-31
-B|2019|Information and Communication, Reportable segment [member]|6950000000|5463000000|2019-12-31
+B|2019|Industrial Materials|46279000000|-7278000000|2019-12-31
+B|2019|Devices|96196000000|-11769000000|2019-12-31
+B|2019|Medical Technologies|24077000000|918000000|2019-12-31
+B|2019|Information and Communication|6950000000|5463000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|532000000|23000000|2019-12-31
-B|2020|Industrial Materials, Reportable segment [member]|48858000000|869000000|2020-12-31
-B|2020|Devices, Reportable segment [member]|102708000000|10131000000|2020-12-31
-B|2020|Medical Technologies, Reportable segment [member]|20568000000|989000000|2020-12-31
-B|2020|Information and Communication, Reportable segment [member]|6233000000|-377000000|2020-12-31
+B|2020|Industrial Materials|48858000000|869000000|2020-12-31
+B|2020|Devices|102708000000|10131000000|2020-12-31
+B|2020|Medical Technologies|20568000000|989000000|2020-12-31
+B|2020|Information and Communication|6233000000|-377000000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1636000000|-195000000|2020-12-31
-B|2021|Industrial Materials, Reportable segment [member]|60543000000|5161000000|2021-12-31
-B|2021|Devices, Reportable segment [member]|96971000000|14242000000|2021-12-31
-B|2021|Medical Technologies, Reportable segment [member]|24176000000|776000000|2021-12-31
+B|2021|Industrial Materials|60543000000|5161000000|2021-12-31
+B|2021|Devices|96971000000|14242000000|2021-12-31
+B|2021|Medical Technologies|24176000000|776000000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7593000000|-1067000000|2021-12-31
-B|2022|Industrial Materials, Reportable segment [member]|73558000000|3390000000|2022-12-31
-B|2022|Devices, Reportable segment [member]|79951000000|8389000000|2022-12-31
-B|2022|Medical Technologies, Reportable segment [member]|32457000000|490000000|2022-12-31
+B|2022|Industrial Materials|73558000000|3390000000|2022-12-31
+B|2022|Devices|79951000000|8389000000|2022-12-31
+B|2022|Medical Technologies|32457000000|490000000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7995000000|-757000000|2022-12-31
 B|2023|Industrial Materials|68762000000|93000000|2023-12-31
 B|2023|Devices|54862000000|-1580000000|2023-12-31
 B|2023|Medical Technologies|36011000000|1493000000|2023-12-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8088000000|-860000000|2023-12-31
-B|2024|Industrial Materials, Reportable segment [member]|74090000000|4900000000|2024-12-31
+B|2024|Industrial Materials|74090000000|4900000000|2024-12-31
 B|2024|Devices|67542000000|1798000000|2024-12-31
 B|2024|Medical Technologies|45622000000|2388000000|2024-12-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8343000000|-731000000|2024-12-31

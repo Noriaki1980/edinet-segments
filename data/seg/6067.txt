@@ -1,24 +1,24 @@
 #|6067|インパクトホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-12-31 · 7 FYs
-B|2016|Sales and Promotion, Reportable segment [member]|4510906000|662359000|2016-12-31
-B|2016|Research and Consulting, Reportable segment [member]|924078000|372248000|2016-12-31
-B|2016|ASP business, Reportable segments [member]|54350000|45228000|2016-12-31
-B|2016|Making and salling Japanese sweets business, Reportable segments [member]|1500691000|-88944000|2016-12-31
-B|2017|Sales and Promotion, Reportable segment [member]|4395658000|603809000|2017-12-31
-B|2017|Research and Consulting, Reportable segment [member]|906015000|328670000|2017-12-31
-B|2017|ASP business, Reportable segments [member]|45287000|38748000|2017-12-31
-B|2017|Making and salling Japanese sweets business, Reportable segments [member]|702422000|-10143000|2017-12-31
-B|2018|Human resources solutions, Reportable segments [member]|3852067000|475109000|2018-12-31
-B|2018|Internet of things solutions, Reportable segments [member]|1305057000|197810000|2018-12-31
-B|2018|Marketing research solutions, Reportable segments [member]|1119998000|362965000|2018-12-31
-B|2019|Human resources solutions, Reportable segments [member]|4894469000|517930000|2019-12-31
-B|2019|Internet of things solutions, Reportable segments [member]|1605372000|342747000|2019-12-31
-B|2019|Marketing research solutions, Reportable segments [member]|1409591000|368350000|2019-12-31
-B|2020|Human resources solutions, Reportable segments [member]|7752736000|653980000|2020-12-31
-B|2020|Internet of things solutions, Reportable segments [member]|2083487000|499846000|2020-12-31
-B|2020|Marketing research solutions, Reportable segments [member]|1238632000|198709000|2020-12-31
+B|2016|Sales and Promotion|4510906000|662359000|2016-12-31
+B|2016|Research and Consulting|924078000|372248000|2016-12-31
+B|2016|ASP business|54350000|45228000|2016-12-31
+B|2016|Making and salling Japanese sweets business|1500691000|-88944000|2016-12-31
+B|2017|Sales and Promotion|4395658000|603809000|2017-12-31
+B|2017|Research and Consulting|906015000|328670000|2017-12-31
+B|2017|ASP business|45287000|38748000|2017-12-31
+B|2017|Making and salling Japanese sweets business|702422000|-10143000|2017-12-31
+B|2018|Human resources solutions|3852067000|475109000|2018-12-31
+B|2018|Internet of things solutions|1305057000|197810000|2018-12-31
+B|2018|Marketing research solutions|1119998000|362965000|2018-12-31
+B|2019|Human resources solutions|4894469000|517930000|2019-12-31
+B|2019|Internet of things solutions|1605372000|342747000|2019-12-31
+B|2019|Marketing research solutions|1409591000|368350000|2019-12-31
+B|2020|Human resources solutions|7752736000|653980000|2020-12-31
+B|2020|Internet of things solutions|2083487000|499846000|2020-12-31
+B|2020|Marketing research solutions|1238632000|198709000|2020-12-31
 B|2021|Human resources solutions|8695049000|1033907000|2021-12-31
 B|2021|Internet of things solutions|3382571000|909590000|2021-12-31
 B|2021|Marketing research solutions|1255889000|295213000|2021-12-31
 B|2022|Human resources solutions|10109476000|1346095000|2022-12-31
-B|2022|Internet of things solutions, Reportable segments [member]|3006527000|558553000|2022-12-31
+B|2022|Internet of things solutions|3006527000|558553000|2022-12-31
 B|2022|Marketing research solutions|1472222000|402767000|2022-12-31

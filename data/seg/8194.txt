@@ -1,4 +1,4 @@
-#|8194|株式会社ライフコーポレーション|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-02-28 · 9 FYs
+#|8194|株式会社ライフコーポレーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Retail|713878000000|14541000000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|805000000|16000000|2020-02-28
 B|2020|Retail|713878000000|14541000000|2020-02-29

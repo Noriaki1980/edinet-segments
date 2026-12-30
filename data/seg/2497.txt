@@ -1,19 +1,19 @@
-#|2497|ユナイテッド株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Advertisement business, Reportable segments [member]|7736355000|569032000|2018-03-31
-B|2018|Contents business, Reportable segments [member]|5755777000|1105494000|2018-03-31
-B|2018|Investment business, Reportable segments [member]|952287000|837559000|2018-03-31
-B|2019|Adtechnology business, Reportable segments [member]|6412930000|48083000|2019-03-31
-B|2019|Game business, Reportable segment [member]|2645236000|-629271000|2019-03-31
-B|2019|Contents business, Reportable segments [member]|4635516000|-328821000|2019-03-31
-B|2019|Investment business, Reportable segments [member]|13886888000|13487988000|2019-03-31
-B|2020|Adtechnology business, Reportable segments [member]|6274529000|599196000|2020-03-31
-B|2020|Game business, Reportable segment [member]|2529475000|-630284000|2020-03-31
-B|2020|Contents business, Reportable segments [member]|5032037000|-404712000|2020-03-31
-B|2020|Investment business, Reportable segments [member]|7075529000|6549591000|2020-03-31
-B|2021|Adtechnology business, Reportable segments [member]|5490752000|771968000|2021-03-31
-B|2021|Contents business, Reportable segments [member]|2370640000|243223000|2021-03-31
-B|2021|DX platform business, Reportable segment [member]|2539235000|-141778000|2021-03-31
-B|2021|Investment business, Reportable segments [member]|5937907000|5647504000|2021-03-31
+#|2497|ユナイテッド株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Advertisement business|7736355000|569032000|2018-03-31
+B|2018|Contents business|5755777000|1105494000|2018-03-31
+B|2018|Investment business|952287000|837559000|2018-03-31
+B|2019|Adtechnology business|6412930000|48083000|2019-03-31
+B|2019|Game business|2645236000|-629271000|2019-03-31
+B|2019|Contents business|4635516000|-328821000|2019-03-31
+B|2019|Investment business|13886888000|13487988000|2019-03-31
+B|2020|Adtechnology business|6274529000|599196000|2020-03-31
+B|2020|Game business|2529475000|-630284000|2020-03-31
+B|2020|Contents business|5032037000|-404712000|2020-03-31
+B|2020|Investment business|7075529000|6549591000|2020-03-31
+B|2021|Adtechnology business|5490752000|771968000|2021-03-31
+B|2021|Contents business|2370640000|243223000|2021-03-31
+B|2021|DX platform business|2539235000|-141778000|2021-03-31
+B|2021|Investment business|5937907000|5647504000|2021-03-31
 B|2021|Adjustments|-7000|-914349000|2021-03-31
 B|2022|Ad technology business|917804000|453546000|2022-03-31
 B|2022|Contents business|2884257000|418802000|2022-03-31
@@ -22,16 +22,16 @@ B|2022|Investment business|6580227000|6206125000|2022-03-31
 B|2023|Ad technology business|959569000|477382000|2023-03-31
 B|2023|Contents business|2814696000|41693000|2023-03-31
 B|2023|DX platform business|2337606000|-406181000|2023-03-31
-B|2023|Investment business, Reportable segments [member]|7028514000|6620363000|2023-03-31
+B|2023|Investment business|7028514000|6620363000|2023-03-31
 B|2024|Ad technology and content business|4188492000|432555000|2024-03-31
-B|2024|Investment business, Reportable segment [member]|6635741000|5924120000|2024-03-31
-B|2024|Education business, Reportable segment [member]|1235134000|-100450000|2024-03-31
+B|2024|Investment business|6635741000|5924120000|2024-03-31
+B|2024|Education business|1235134000|-100450000|2024-03-31
 B|2024|Personnel matching business|514485000|-421045000|2024-03-31
 B|2025|Ad technology and content business|4622338000|323891000|2025-03-31
 B|2025|Investment business|4974755000|3907427000|2025-03-31
 B|2025|Education business|1778907000|-438585000|2025-03-31
 B|2025|Personnel matching business|659734000|-155828000|2025-03-31
 B|2026|Ad technology and content business|3997563000|132545000|2026-03-31
-B|2026|Investment business, Reportable segment [member]|399507000|-186123000|2026-03-31
+B|2026|Investment business|399507000|-186123000|2026-03-31
 B|2026|Education business|3674471000|-164653000|2026-03-31
 B|2026|Personnel matching business|791531000|-39330000|2026-03-31

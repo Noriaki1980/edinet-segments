@@ -1,4 +1,4 @@
-#|8228|株式会社マルイチ産商|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8228|株式会社マルイチ産商|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Marine Product Business|127418000000|979000000|2018-03-31
 B|2018|General Food Business|29014000000|170000000|2018-03-31
 B|2018|Livestock Business|31526000000|555000000|2018-03-31

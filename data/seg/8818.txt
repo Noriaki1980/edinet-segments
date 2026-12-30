@@ -1,11 +1,11 @@
-#|8818|京阪神ビルディング株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2021-03-31 · 5 FYs
-B|2017|Land and building leasing, Reportable segments [member]|14197951000|5623154000|2017-03-31
+#|8818|京阪神ビルディング株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2021-03-31 · 5 FYs
+B|2017|Land and building leasing|14197951000|5623154000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|182739000|10699000|2017-03-31
-B|2018|Land and building leasing, Reportable segments [member]|14678565000|5966606000|2018-03-31
+B|2018|Land and building leasing|14678565000|5966606000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|121356000|20809000|2018-03-31
-B|2019|Land and building leasing, Reportable segments [member]|14942514000|6189598000|2019-03-31
+B|2019|Land and building leasing|14942514000|6189598000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|52585000|-10173000|2019-03-31
-B|2020|Land and building leasing, Reportable segments [member]|15220482000|6155637000|2020-03-31
+B|2020|Land and building leasing|15220482000|6155637000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|98593000|-4059000|2020-03-31
-B|2021|Land and building leasing, Reportable segments [member]|15317348000|6140207000|2021-03-31
+B|2021|Land and building leasing|15317348000|6140207000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|16612000|-17560000|2021-03-31

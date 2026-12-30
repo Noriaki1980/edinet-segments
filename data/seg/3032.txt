@@ -1,4 +1,4 @@
-#|3032|株式会社ゴルフ・ドゥ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|3032|株式会社ゴルフ・ドゥ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|direct management|3427988000|134857000|2018-03-31
 B|2018|franchise business|426944000|166758000|2018-03-31
 B|2018|wholesale business|1531319000|97754000|2018-03-31

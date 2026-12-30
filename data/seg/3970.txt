@@ -1,11 +1,11 @@
-#|3970|株式会社イノベーション|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 8 FYs
-B|2019|Online media service, Reportable segment [member]|1175348000|335886000|2019-03-31
-B|2019|Sales cloud service, Reportable segment [member]|309357000|54367000|2019-03-31
+#|3970|株式会社イノベーション|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Online media service|1175348000|335886000|2019-03-31
+B|2019|Sales cloud service|309357000|54367000|2019-03-31
 B|2019|Other|3000000|1402000|2019-03-31
-B|2020|Online media service, Reportable segment [member]|1692733000|558646000|2020-03-31
-B|2020|Sales cloud service, Reportable segment [member]|329313000|69923000|2020-03-31
-B|2021|Online media service, Reportable segment [member]|2440936000|859640000|2021-03-31
-B|2021|IT solution service, Reportable segment [member]|472911000|136876000|2021-03-31
+B|2020|Online media service|1692733000|558646000|2020-03-31
+B|2020|Sales cloud service|329313000|69923000|2020-03-31
+B|2021|Online media service|2440936000|859640000|2021-03-31
+B|2021|IT solution service|472911000|136876000|2021-03-31
 B|2021|Other|168060000|26829000|2021-03-31
 B|2021|Adjustments|1632000|-505666000|2021-03-31
 B|2022|Online media service|3243908000|1225312000|2022-03-31

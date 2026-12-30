@@ -1,38 +1,38 @@
-#|6862|ミナトホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Device related, Reportable segments [member]|11826217000|391515000|2018-03-31
-B|2018|Touch panel related, Reportable segments [member]|725204000|118010000|2018-03-31
-B|2018|System development related, Reportable segments [member]|575921000|36968000|2018-03-31
-B|2018|Memory module related, Reportable segment [member]|691528000|39260000|2018-03-31
+#|6862|ミナトホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Device related|11826217000|391515000|2018-03-31
+B|2018|Touch panel related|725204000|118010000|2018-03-31
+B|2018|System development related|575921000|36968000|2018-03-31
+B|2018|Memory module related|691528000|39260000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|67549000|-2534000|2018-03-31
-B|2019|Device programming and display solution related, Reportable segment [member]|1281396000|104200000|2019-03-31
+B|2019|Device programming and display solution related|1281396000|104200000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|107057000|-34000000|2019-03-31
-B|2019|Memory module related, Reportable segment [member]|13802674000|472730000|2019-03-31
-B|2019|System development related, Reportable segments [member]|659199000|50874000|2019-03-31
-B|2020|Device programming and display solution related, Reportable segment [member]|1285991000|-12698000|2020-03-31
+B|2019|Memory module related|13802674000|472730000|2019-03-31
+B|2019|System development related|659199000|50874000|2019-03-31
+B|2020|Device programming and display solution related|1285991000|-12698000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|155279000|-23447000|2020-03-31
-B|2020|Memory module related, Reportable segment [member]|10022695000|670225000|2020-03-31
-B|2020|System development related, Reportable segments [member]|613443000|48453000|2020-03-31
+B|2020|Memory module related|10022695000|670225000|2020-03-31
+B|2020|System development related|613443000|48453000|2020-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|203716000|599000|2021-03-31
-B|2021|Memory module business, Reportable segment [member]|9051189000|446652000|2021-03-31
-B|2021|Telework Solution Business, Reportable segment [member]|2103011000|115231000|2021-03-31
-B|2021|Digital Device Peripherals Buiness, Reportable segment [member]|3072085000|85162000|2021-03-31
-B|2021|Device programming and display solution business, Reportable segment [member]|923600000|-61640000|2021-03-31
-B|2021|System development business, Reportable segment [member]|567069000|58721000|2021-03-31
-B|2022|Device programming and display solution business, Reportable segment [member]|2058593000|418930000|2022-03-31
+B|2021|Memory module business|9051189000|446652000|2021-03-31
+B|2021|Telework Solution Business|2103011000|115231000|2021-03-31
+B|2021|Digital Device Peripherals Buiness|3072085000|85162000|2021-03-31
+B|2021|Device programming and display solution business|923600000|-61640000|2021-03-31
+B|2021|System development business|567069000|58721000|2021-03-31
+B|2022|Device programming and display solution business|2058593000|418930000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|592729000|6749000|2022-03-31
-B|2022|Memory module business, Reportable segment [member]|10872177000|726726000|2022-03-31
-B|2022|Telework Solution Business, Reportable segment [member]|2754861000|96476000|2022-03-31
-B|2022|Digital Device Peripherals Buiness, Reportable segment [member]|6476593000|-103012000|2022-03-31
-B|2022|System development business, Reportable segment [member]|1823827000|130969000|2022-03-31
-B|2023|Device programming and display solution business, Reportable segment [member]|1850609000|501804000|2023-03-31
+B|2022|Memory module business|10872177000|726726000|2022-03-31
+B|2022|Telework Solution Business|2754861000|96476000|2022-03-31
+B|2022|Digital Device Peripherals Buiness|6476593000|-103012000|2022-03-31
+B|2022|System development business|1823827000|130969000|2022-03-31
+B|2023|Device programming and display solution business|1850609000|501804000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1261141000|75866000|2023-03-31
-B|2023|Memory module business, Reportable segment [member]|9094769000|771206000|2023-03-31
-B|2023|Telework Solution Business, Reportable segment [member]|2288849000|27228000|2023-03-31
-B|2023|Digital Device Peripherals Buiness, Reportable segment [member]|6118292000|40703000|2023-03-31
-B|2023|System development business, Reportable segment [member]|1985423000|181131000|2023-03-31
-B|2024|Digital engineering, Reportable segment [member]|3489113000|1223815000|2024-03-31
-B|2024|Digital device, Reportable segment [member]|7820359000|716676000|2024-03-31
-B|2024|ICT products, Reportable segment [member]|6828531000|138574000|2024-03-31
+B|2023|Memory module business|9094769000|771206000|2023-03-31
+B|2023|Telework Solution Business|2288849000|27228000|2023-03-31
+B|2023|Digital Device Peripherals Buiness|6118292000|40703000|2023-03-31
+B|2023|System development business|1985423000|181131000|2023-03-31
+B|2024|Digital engineering|3489113000|1223815000|2024-03-31
+B|2024|Digital device|7820359000|716676000|2024-03-31
+B|2024|ICT products|6828531000|138574000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|880413000|116500000|2024-03-31
 B|2025|Digital engineering|2783846000|-74905000|2025-03-31
 B|2025|Digital device|13745122000|1477684000|2025-03-31

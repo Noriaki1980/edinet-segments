@@ -1,16 +1,16 @@
 #|9086|株式会社日立物流|IFRS|JPY|updated 2026-12-28 · latest FYE 2022-03-31 · 5 FYs
-B|2018|Domestic logistics, Reportable segment [member]|417835000000|21740000000|2018-03-31
-B|2018|Global logistics, Reportable segment [member]|260285000000|6280000000|2018-03-31
+B|2018|Domestic logistics|417835000000|21740000000|2018-03-31
+B|2018|Global logistics|260285000000|6280000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22271000000|1783000000|2018-03-31
-B|2019|Domestic logistics, Reportable segment [member]|432793000000|22099000000|2019-03-31
-B|2019|Global logistics, Reportable segment [member]|255828000000|7108000000|2019-03-31
+B|2019|Domestic logistics|432793000000|22099000000|2019-03-31
+B|2019|Global logistics|255828000000|7108000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|20210000000|1985000000|2019-03-31
-B|2020|Domestic logistics, Reportable segment [member]|435311000000|26063000000|2020-03-31
-B|2020|Global logistics, Reportable segment [member]|219761000000|6502000000|2020-03-31
+B|2020|Domestic logistics|435311000000|26063000000|2020-03-31
+B|2020|Global logistics|219761000000|6502000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|17214000000|918000000|2020-03-31
-B|2021|Domestic logistics, Reportable segment [member]|421190000000|25176000000|2021-03-31
-B|2021|Global logistics, Reportable segment [member]|216258000000|10340000000|2021-03-31
+B|2021|Domestic logistics|421190000000|25176000000|2021-03-31
+B|2021|Global logistics|216258000000|10340000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|14932000000|1195000000|2021-03-31
-B|2022|Domestic logistics, Reportable segment [member]|417162000000|23678000000|2022-03-31
-B|2022|Global logistics, Reportable segment [member]|313494000000|13642000000|2022-03-31
+B|2022|Domestic logistics|417162000000|23678000000|2022-03-31
+B|2022|Global logistics|313494000000|13642000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12956000000|1376000000|2022-03-31

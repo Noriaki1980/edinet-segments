@@ -1,16 +1,16 @@
-#|7122|近畿車輛株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Rolling stock business, Reportable segment [member]|60884000000|5155000000|2018-03-31
-B|2018|Lease of real estate business, Reportable segment [member]|792000000|688000000|2018-03-31
-B|2019|Rolling stock business, Reportable segment [member]|64545000000|2579000000|2019-03-31
-B|2019|Lease of real estate business, Reportable segment [member]|792000000|686000000|2019-03-31
-B|2020|Rolling stock business, Reportable segment [member]|40260000000|-44000000|2020-03-31
-B|2020|Lease of real estate business, Reportable segment [member]|792000000|691000000|2020-03-31
-B|2021|Rolling stock business, Reportable segment [member]|48618000000|760000000|2021-03-31
-B|2021|Lease of real estate business, Reportable segment [member]|801000000|622000000|2021-03-31
-B|2022|Rolling stock business, Reportable segment [member]|38530000000|2175000000|2022-03-31
-B|2022|Lease of real estate business, Reportable segment [member]|803000000|698000000|2022-03-31
-B|2023|Rolling stock business, Reportable segment [member]|35059000000|1625000000|2023-03-31
-B|2023|Lease of real estate business, Reportable segment [member]|814000000|709000000|2023-03-31
+#|7122|近畿車輛株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Rolling stock business|60884000000|5155000000|2018-03-31
+B|2018|Lease of real estate business|792000000|688000000|2018-03-31
+B|2019|Rolling stock business|64545000000|2579000000|2019-03-31
+B|2019|Lease of real estate business|792000000|686000000|2019-03-31
+B|2020|Rolling stock business|40260000000|-44000000|2020-03-31
+B|2020|Lease of real estate business|792000000|691000000|2020-03-31
+B|2021|Rolling stock business|48618000000|760000000|2021-03-31
+B|2021|Lease of real estate business|801000000|622000000|2021-03-31
+B|2022|Rolling stock business|38530000000|2175000000|2022-03-31
+B|2022|Lease of real estate business|803000000|698000000|2022-03-31
+B|2023|Rolling stock business|35059000000|1625000000|2023-03-31
+B|2023|Lease of real estate business|814000000|709000000|2023-03-31
 B|2024|Rolling stock business|42338000000|5108000000|2024-03-31
 B|2024|Lease of real estate business|816000000|707000000|2024-03-31
 B|2025|Rolling stock business|29440000000|745000000|2025-03-31

@@ -1,37 +1,37 @@
-#|8086|ニプロ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Medical treatment related, Reportable segments[member]|300117000000|36522000000|2018-03-31
-B|2018|Medicine related, Reportable segments[member]|66846000000|13104000000|2018-03-31
-B|2018|PharmaPackaging, Reportable segment [member]|28404000000|-1308000000|2018-03-31
+#|8086|ニプロ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Medical treatment related|300117000000|36522000000|2018-03-31
+B|2018|Medicine related|66846000000|13104000000|2018-03-31
+B|2018|PharmaPackaging|28404000000|-1308000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|29000000|75000000|2018-03-31
-B|2019|Medical treatment related, Reportable segments[member]|327359000000|36722000000|2019-03-31
-B|2019|Medicine related, Reportable segments[member]|63482000000|10662000000|2019-03-31
-B|2019|PharmaPackaging, Reportable segment [member]|35526000000|778000000|2019-03-31
+B|2019|Medical treatment related|327359000000|36722000000|2019-03-31
+B|2019|Medicine related|63482000000|10662000000|2019-03-31
+B|2019|PharmaPackaging|35526000000|778000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31000000|146000000|2019-03-31
-B|2020|Medical treatment related, Reportable segments[member]|335767000000|36249000000|2020-03-31
-B|2020|Medicine related, Reportable segments[member]|70357000000|13196000000|2020-03-31
-B|2020|PharmaPackaging, Reportable segment [member]|36217000000|675000000|2020-03-31
+B|2020|Medical treatment related|335767000000|36249000000|2020-03-31
+B|2020|Medicine related|70357000000|13196000000|2020-03-31
+B|2020|PharmaPackaging|36217000000|675000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|174000000|176000000|2020-03-31
-B|2021|Medical treatment related, Reportable segments[member]|347648000000|39415000000|2021-03-31
-B|2021|Medicine related, Reportable segments[member]|68564000000|10072000000|2021-03-31
-B|2021|PharmaPackaging, Reportable segment [member]|38655000000|1992000000|2021-03-31
+B|2021|Medical treatment related|347648000000|39415000000|2021-03-31
+B|2021|Medicine related|68564000000|10072000000|2021-03-31
+B|2021|PharmaPackaging|38655000000|1992000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|691000000|376000000|2021-03-31
-B|2022|Medical treatment related, Reportable segments[member]|373481000000|39241000000|2022-03-31
-B|2022|Medicine related, Reportable segments[member]|74386000000|9826000000|2022-03-31
-B|2022|PharmaPackaging, Reportable segment [member]|46361000000|2889000000|2022-03-31
+B|2022|Medical treatment related|373481000000|39241000000|2022-03-31
+B|2022|Medicine related|74386000000|9826000000|2022-03-31
+B|2022|PharmaPackaging|46361000000|2889000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|559000000|101000000|2022-03-31
 B|2023|Medical treatment related|419957000000|38599000000|2023-03-31
 B|2023|Medicine related|72734000000|5615000000|2023-03-31
 B|2023|PharmaPackaging|51754000000|2739000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|752000000|257000000|2023-03-31
-B|2024|Medical treatment related, Reportable segments[member]|453613000000|42321000000|2024-03-31
-B|2024|Medicine related, Reportable segments[member]|74320000000|4432000000|2024-03-31
+B|2024|Medical treatment related|453613000000|42321000000|2024-03-31
+B|2024|Medicine related|74320000000|4432000000|2024-03-31
 B|2024|PharmaPackaging|58035000000|2452000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|816000000|80000000|2024-03-31
 B|2025|Medical treatment related|505078000000|46632000000|2025-03-31
 B|2025|Medicine related|79125000000|10625000000|2025-03-31
 B|2025|PharmaPackaging|59262000000|-272000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1119000000|245000000|2025-03-31
-B|2026|Medical treatment related, Reportable segments[member]|523615000000|52338000000|2026-03-31
-B|2026|Medicine related, Reportable segments[member]|81107000000|12096000000|2026-03-31
+B|2026|Medical treatment related|523615000000|52338000000|2026-03-31
+B|2026|Medicine related|81107000000|12096000000|2026-03-31
 B|2026|PharmaPackaging|54687000000|-1585000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1128000000|940000000|2026-03-31

@@ -1,12 +1,12 @@
-#|3185|夢展望株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Apparel business, Reportable segment [member]|2998990000|215962000|2018-03-31
-B|2018|Jewelry business, Reportable segment [member]|859536000|-27701000|2018-03-31
-B|2018|Toy business, Reportable segment [member]|976131000|27462000|2018-03-31
-B|2018|Consulting, Reportable segment [member]|240900000|190749000|2018-03-31
-B|2019|Apparel business, Reportable segment [member]|4399945000|262237000|2019-03-31
-B|2019|Jewelry business, Reportable segment [member]|1055333000|-84342000|2019-03-31
-B|2019|Toy business, Reportable segment [member]|1375083000|102290000|2019-03-31
-B|2019|Consulting, Reportable segment [member]|87276000|6329000|2019-03-31
+#|3185|夢展望株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Apparel business|2998990000|215962000|2018-03-31
+B|2018|Jewelry business|859536000|-27701000|2018-03-31
+B|2018|Toy business|976131000|27462000|2018-03-31
+B|2018|Consulting|240900000|190749000|2018-03-31
+B|2019|Apparel business|4399945000|262237000|2019-03-31
+B|2019|Jewelry business|1055333000|-84342000|2019-03-31
+B|2019|Toy business|1375083000|102290000|2019-03-31
+B|2019|Consulting|87276000|6329000|2019-03-31
 B|2020|Apparel segments|5540937000|53642000|2020-03-31
 B|2020|Jewelry segment|1168400000|156554000|2020-03-31
 B|2020|Toy segment|1129543000|44052000|2020-03-31

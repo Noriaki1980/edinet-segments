@@ -1,4 +1,4 @@
-#|3927|株式会社フーバーブレイン|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 5 FYs
+#|3927|株式会社フーバーブレイン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 5 FYs
 B|2022|IT Tool Business|1043855000|104233000|2022-03-31
 B|2022|IT Service Business|639066000|90184000|2022-03-31
 B|2023|IT Tool Business|1443705000|192807000|2023-03-31

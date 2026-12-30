@@ -1,4 +1,4 @@
-#|4238|ミライアル株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-01-31 · 9 FYs
+#|4238|ミライアル株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 9 FYs
 B|2018|plastic molding|7038616000|1231536000|2018-01-31
 B|2018|molders|1325973000|250378000|2018-01-31
 B|2018|Real estate and other|127038000|45514000|2018-01-31

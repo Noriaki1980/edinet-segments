@@ -1,25 +1,25 @@
-#|6087|株式会社アビスト|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2022-09-30 · 7 FYs
-B|2016|Design and development outsourcing services, Reportable segment [member]|7029961000|1299327000|2016-09-30
-B|2016|Hydrogen water production and sales, Reportable segment [member]|328141000|-34928000|2016-09-30
+#|6087|株式会社アビスト|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-09-30 · 7 FYs
+B|2016|Design and development outsourcing services|7029961000|1299327000|2016-09-30
+B|2016|Hydrogen water production and sales|328141000|-34928000|2016-09-30
 B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|29371000|17372000|2016-09-30
-B|2017|Design and development outsourcing services, Reportable segment [member]|7940921000|1497610000|2017-09-30
-B|2017|Hydrogen water production and sales, Reportable segment [member]|196984000|-24704000|2017-09-30
+B|2017|Design and development outsourcing services|7940921000|1497610000|2017-09-30
+B|2017|Hydrogen water production and sales|196984000|-24704000|2017-09-30
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31106000|21129000|2017-09-30
-B|2018|Design and development outsourcing services, Reportable segment [member]|8593977000|1596784000|2018-09-30
-B|2018|Hydrogen water production and sales, Reportable segment [member]|135330000|-19222000|2018-09-30
+B|2018|Design and development outsourcing services|8593977000|1596784000|2018-09-30
+B|2018|Hydrogen water production and sales|135330000|-19222000|2018-09-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|31985000|20971000|2018-09-30
-B|2019|Three-d printing business, Reportable segment [member]|45945000|-229081000|2019-09-30
-B|2019|Design and development outsourcing services, Reportable segment [member]|8870163000|2166719000|2019-09-30
-B|2019|Beaty and health products, Reportable segment [member]|150405000|1388000|2019-09-30
-B|2019|Real estate leasing business, Reportable segment [member]|61706000|30283000|2019-09-30
-B|2020|Design and development outsourcing services, Reportable segment [member]|8914091000|1741620000|2020-09-30
-B|2020|Three-d printing business, Reportable segment [member]|77686000|-217171000|2020-09-30
-B|2020|Beaty and health products, Reportable segment [member]|183264000|-48565000|2020-09-30
-B|2020|Real estate leasing business, Reportable segment [member]|90771000|46249000|2020-09-30
-B|2021|Design and development outsourcing services, Reportable segment [member]|8711788000|1281715000|2021-09-30
-B|2021|Three-d printing business, Reportable segment [member]|71405000|-86487000|2021-09-30
-B|2021|Beaty and health products, Reportable segment [member]|161549000|-6895000|2021-09-30
-B|2021|Real estate leasing business, Reportable segment [member]|77217000|28377000|2021-09-30
+B|2019|Three-d printing business|45945000|-229081000|2019-09-30
+B|2019|Design and development outsourcing services|8870163000|2166719000|2019-09-30
+B|2019|Beaty and health products|150405000|1388000|2019-09-30
+B|2019|Real estate leasing business|61706000|30283000|2019-09-30
+B|2020|Design and development outsourcing services|8914091000|1741620000|2020-09-30
+B|2020|Three-d printing business|77686000|-217171000|2020-09-30
+B|2020|Beaty and health products|183264000|-48565000|2020-09-30
+B|2020|Real estate leasing business|90771000|46249000|2020-09-30
+B|2021|Design and development outsourcing services|8711788000|1281715000|2021-09-30
+B|2021|Three-d printing business|71405000|-86487000|2021-09-30
+B|2021|Beaty and health products|161549000|-6895000|2021-09-30
+B|2021|Real estate leasing business|77217000|28377000|2021-09-30
 B|2022|Design and development outsourcing services|9147217000|1673158000|2022-09-30
 B|2022|Three-d printing business|76504000|-39570000|2022-09-30
 B|2022|Beaty and health products|79424000|-27835000|2022-09-30

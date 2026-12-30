@@ -1,4 +1,4 @@
-#|1719|株式会社 安藤・間（呼称：安藤ハザマ）|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|1719|株式会社 安藤・間（呼称：安藤ハザマ）|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Civil engineering|127589000000|22365000000|2018-03-31
 B|2018|Building construction|215944000000|16561000000|2018-03-31
 B|2018|Consolidated subsidiaries|27026000000|1441000000|2018-03-31
@@ -7,31 +7,31 @@ B|2019|Civil engineering|118759000000|18078000000|2019-03-31
 B|2019|Building construction|208850000000|9141000000|2019-03-31
 B|2019|Consolidated subsidiaries|27325000000|1151000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5035000000|704000000|2019-03-31
-B|2020|Civil engineering, Reportable segments [member]|124276000000|16245000000|2020-03-31
-B|2020|Building construction, Reportable segments [member]|227210000000|11926000000|2020-03-31
-B|2020|Consolidated subsidiaries, Reportable segments [member]|21745000000|1396000000|2020-03-31
+B|2020|Civil engineering|124276000000|16245000000|2020-03-31
+B|2020|Building construction|227210000000|11926000000|2020-03-31
+B|2020|Consolidated subsidiaries|21745000000|1396000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4903000000|844000000|2020-03-31
-B|2021|Civil engineering, Reportable segments [member]|135942000000|17679000000|2021-03-31
-B|2021|Building construction, Reportable segments [member]|192104000000|13106000000|2021-03-31
-B|2021|Consolidated subsidiaries, Reportable segments [member]|19091000000|1639000000|2021-03-31
+B|2021|Civil engineering|135942000000|17679000000|2021-03-31
+B|2021|Building construction|192104000000|13106000000|2021-03-31
+B|2021|Consolidated subsidiaries|19091000000|1639000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4863000000|672000000|2021-03-31
-B|2022|Civil engineering, Reportable segments [member]|131928000000|15824000000|2022-03-31
-B|2022|Building construction, Reportable segments [member]|178526000000|13331000000|2022-03-31
-B|2022|Consolidated subsidiaries, Reportable segments [member]|24776000000|2489000000|2022-03-31
+B|2022|Civil engineering|131928000000|15824000000|2022-03-31
+B|2022|Building construction|178526000000|13331000000|2022-03-31
+B|2022|Consolidated subsidiaries|24776000000|2489000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5061000000|596000000|2022-03-31
-B|2023|Civil engineering, Reportable segments [member]|133438000000|14999000000|2023-03-31
-B|2023|Building construction, Reportable segments [member]|206148000000|9390000000|2023-03-31
-B|2023|Consolidated subsidiaries, Reportable segments [member]|27405000000|1597000000|2023-03-31
+B|2023|Civil engineering|133438000000|14999000000|2023-03-31
+B|2023|Building construction|206148000000|9390000000|2023-03-31
+B|2023|Consolidated subsidiaries|27405000000|1597000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5153000000|208000000|2023-03-31
-B|2024|Civil engineering, Reportable segments [member]|133163000000|14100000000|2024-03-31
-B|2024|Building construction, Reportable segments [member]|224188000000|8972000000|2024-03-31
-B|2024|Consolidated subsidiaries, Reportable segments [member]|31654000000|1774000000|2024-03-31
+B|2024|Civil engineering|133163000000|14100000000|2024-03-31
+B|2024|Building construction|224188000000|8972000000|2024-03-31
+B|2024|Consolidated subsidiaries|31654000000|1774000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5121000000|167000000|2024-03-31
 B|2025|Civil engineering|132785000000|15173000000|2025-03-31
 B|2025|Building construction|261348000000|26903000000|2025-03-31
 B|2025|Consolidated subsidiaries|23792000000|1060000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7234000000|680000000|2025-03-31
-B|2026|Civil engineering, Reportable segments [member]|140863000000|15484000000|2026-03-31
+B|2026|Civil engineering|140863000000|15484000000|2026-03-31
 B|2026|Building construction|262273000000|24371000000|2026-03-31
 B|2026|Consolidated subsidiaries|26522000000|2020000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9956000000|997000000|2026-03-31

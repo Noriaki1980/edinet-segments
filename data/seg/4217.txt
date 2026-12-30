@@ -1,7 +1,7 @@
-#|4217|日立化成株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2020-03-31 · 3 FYs
-B|2018|Functional materials, Reportable segment [member]|297051000000|46836000000|2018-03-31
-B|2018|Advanced components and systems, Reportable segment [member]|372183000000|-612000000|2018-03-31
-B|2019|Functional materials, Reportable segment [member]|292845000000|36858000000|2019-03-31
-B|2019|Advanced components and systems, Reportable segment [member]|388180000000|-504000000|2019-03-31
-B|2020|Functional materials, Reportable segment [member]|238303000000|30676000000|2020-03-31
-B|2020|Advanced components and systems, Reportable segment [member]|393130000000|-7606000000|2020-03-31
+#|4217|日立化成株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 3 FYs
+B|2018|Functional materials|297051000000|46836000000|2018-03-31
+B|2018|Advanced components and systems|372183000000|-612000000|2018-03-31
+B|2019|Functional materials|292845000000|36858000000|2019-03-31
+B|2019|Advanced components and systems|388180000000|-504000000|2019-03-31
+B|2020|Functional materials|238303000000|30676000000|2020-03-31
+B|2020|Advanced components and systems|393130000000|-7606000000|2020-03-31

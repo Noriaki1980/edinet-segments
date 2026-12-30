@@ -1,4 +1,4 @@
-#|8303|株式会社SBI新生銀行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8303|株式会社SBI新生銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2017|Corporate business|16362000000|4013000000|2017-03-31
 B|2017|Structured finance|21896000000|11863000000|2017-03-31
 B|2017|Principal transactions|11286000000|6174000000|2017-03-31

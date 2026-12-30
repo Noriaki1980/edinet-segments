@@ -1,25 +1,25 @@
-#|8715|アニコム ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8715|アニコム ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|property and casualty insurance|31795000000|31795000000|2018-03-31
 B|2018|Veterinary hospital support|207000000|207000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|337000000|337000000|2018-03-31
 B|2019|property and casualty insurance|34962000000|34962000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|866000000|1258000000|2019-03-31
-B|2020|Property and casualty insurance, Reportable segment [member]|39622000000|39622000000|2020-03-31
+B|2020|Property and casualty insurance|39622000000|39622000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1843000000|2307000000|2020-03-31
-B|2021|Property and casualty insurance, Reportable segment [member]|43812000000|43990000000|2021-03-31
-B|2021|Internet service for pets, Reportable segment [member]|1571000000|1726000000|2021-03-31
+B|2021|Property and casualty insurance|43812000000|43990000000|2021-03-31
+B|2021|Internet service for pets|1571000000|1726000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2665000000|3178000000|2021-03-31
-B|2022|Property and casualty insurance, Reportable segment [member]|48030000000|48267000000|2022-03-31
-B|2022|Internet service for pets, Reportable segment [member]|1753000000|1896000000|2022-03-31
+B|2022|Property and casualty insurance|48030000000|48267000000|2022-03-31
+B|2022|Internet service for pets|1753000000|1896000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3238000000|3344000000|2022-03-31
 B|2023|Property and casualty insurance|51624000000|51885000000|2023-03-31
-B|2023|Internet service for pets, Reportable segment [member]|1750000000|1872000000|2023-03-31
+B|2023|Internet service for pets|1750000000|1872000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3152000000|3439000000|2023-03-31
 B|2024|Property and casualty insurance|55024000000|55313000000|2024-03-31
 B|2024|Internet service for pets|2027000000|2371000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3385000000|3588000000|2024-03-31
 B|2025|Property and casualty insurance|60479000000|60805000000|2025-03-31
-B|2025|Internet service for pets, Reportable segment [member]|2263000000|2767000000|2025-03-31
+B|2025|Internet service for pets|2263000000|2767000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4940000000|5221000000|2025-03-31
 B|2026|Property and casualty insurance|65817000000|66133000000|2026-03-31
 B|2026|Internet service for pets|2270000000|2475000000|2026-03-31

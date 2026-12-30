@@ -1,4 +1,4 @@
-#|8945|サンネクスタグループ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+#|8945|サンネクスタグループ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Corporate housing management services|3563534000|635744000|2018-06-30
 B|2018|Condominium and building management services|3783640000|70470000|2018-06-30
 B|2018|Other|534883000|98271000|2018-06-30

@@ -1,22 +1,22 @@
-#|2282|日本ハム株式会社|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Processed Foods Business Division, Reportable segment [member]|342040000000|5865000000|2018-03-31
-B|2018|Fresh Meats Business Division, Reportable segment [member]|664914000000|47167000000|2018-03-31
-B|2018|Affiliated Business Division, Reportable segment [member]|159671000000|1651000000|2018-03-31
-B|2018|Overseas Business Division, Reportable segment [member]|125877000000|-4703000000|2018-03-31
+#|2282|日本ハム株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Processed Foods Business Division|342040000000|5865000000|2018-03-31
+B|2018|Fresh Meats Business Division|664914000000|47167000000|2018-03-31
+B|2018|Affiliated Business Division|159671000000|1651000000|2018-03-31
+B|2018|Overseas Business Division|125877000000|-4703000000|2018-03-31
 B|2018|Reconciling items|-34039000000|-4150000000|2018-03-31
-B|2019|Processed Foods Business Division, Reportable segment [member]|338854000000|7797000000|2019-03-31
-B|2019|Fresh Meats Business Division, Reportable segment [member]|649820000000|35743000000|2019-03-31
-B|2019|Affiliated Business Division, Reportable segment [member]|151781000000|441000000|2019-03-31
-B|2019|Overseas Business Division, Reportable segment [member]|128540000000|-3753000000|2019-03-31
+B|2019|Processed Foods Business Division|338854000000|7797000000|2019-03-31
+B|2019|Fresh Meats Business Division|649820000000|35743000000|2019-03-31
+B|2019|Affiliated Business Division|151781000000|441000000|2019-03-31
+B|2019|Overseas Business Division|128540000000|-3753000000|2019-03-31
 B|2019|Reconciling items|-34815000000|-7963000000|2019-03-31
-B|2020|Processed Foods Business Division, Reportable segment [member]|339089000000|11357000000|2020-03-31
-B|2020|Fresh Meats Business Division, Reportable segment [member]|658664000000|32773000000|2020-03-31
-B|2020|Affiliated Business Division, Reportable segment [member]|139443000000|1095000000|2020-03-31
-B|2020|Overseas Business Division, Reportable segment [member]|129610000000|1849000000|2020-03-31
+B|2020|Processed Foods Business Division|339089000000|11357000000|2020-03-31
+B|2020|Fresh Meats Business Division|658664000000|32773000000|2020-03-31
+B|2020|Affiliated Business Division|139443000000|1095000000|2020-03-31
+B|2020|Overseas Business Division|129610000000|1849000000|2020-03-31
 B|2020|Reconciling items|-36980000000|-3302000000|2020-03-31
-B|2021|Processed Foods Business Division, Reportable segment [member]|498079000000|17908000000|2021-03-31
-B|2021|Fresh Meats Business Division, Reportable segment [member]|611741000000|41113000000|2021-03-31
-B|2021|Overseas Business Division, Reportable segment [member]|112348000000|-94000000|2021-03-31
+B|2021|Processed Foods Business Division|498079000000|17908000000|2021-03-31
+B|2021|Fresh Meats Business Division|611741000000|41113000000|2021-03-31
+B|2021|Overseas Business Division|112348000000|-94000000|2021-03-31
 B|2021|Reconciling items|-46067000000|-6501000000|2021-03-31
 B|2022|Processed Foods Business Division|469953000000|14679000000|2022-03-31
 B|2022|Fresh Meats Business Division|621531000000|35573000000|2022-03-31
@@ -24,9 +24,9 @@ B|2022|Overseas Business Division|142799000000|2409000000|2022-03-31
 B|2022|Other|10631000000|-1569000000|2022-03-31
 B|2022|Reconciling items|1528000000|-2976000000|2022-03-31
 B|2022|Consolidated (before adjustment for discontinued operations)|1246442000000|48116000000|2022-03-31
-B|2022|Transfer to discontinued operations [member]|-72053000000|-2295000000|2022-03-31
+B|2022|Transfer to discontinued operations|-72053000000|-2295000000|2022-03-31
 B|2023|Processed Foods Business Division|390397000000|5018000000|2023-03-31
-B|2023|Fresh Meats Business Division, Reportable segment [member]|685332000000|29082000000|2023-03-31
+B|2023|Fresh Meats Business Division|685332000000|29082000000|2023-03-31
 B|2023|Overseas Business Division|186449000000|-5036000000|2023-03-31
 B|2023|Other|13818000000|-483000000|2023-03-31
 B|2023|Reconciling items|13999000000|-2985000000|2023-03-31
@@ -41,7 +41,7 @@ B|2024|Consolidated (before adjustment for discontinued operations)|131405500000
 B|2024|Transfer to discontinued operations|-10623000000|958000000|2024-03-31
 B|2025|Processed Foods Business Division|392235000000|10748000000|2025-03-31
 B|2025|Fresh Meats Business Division|758429000000|28868000000|2025-03-31
-B|2025|Overseas Business Division, Reportable segment [member]|192436000000|4477000000|2025-03-31
+B|2025|Overseas Business Division|192436000000|4477000000|2025-03-31
 B|2025|Ballpark Business Division|23781000000|3347000000|2025-03-31
 B|2025|Reconciling items|3672000000|-4900000000|2025-03-31
 B|2025|Consolidated (before adjustment for discontinued operations)|1370553000000|42540000000|2025-03-31

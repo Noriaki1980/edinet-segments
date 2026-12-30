@@ -1,4 +1,4 @@
-#|7065|ユーピーアール株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-08-31 · 9 FYs
+#|7065|ユーピーアール株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 9 FYs
 B|2018|Logistics business|9509839000|1687630000|2018-08-31
 B|2018|Connected business|857384000|-30510000|2018-08-31
 B|2019|Logistics business|10528030000|1792866000|2019-08-31

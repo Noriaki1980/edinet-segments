@@ -1,29 +1,29 @@
-#|5707|東邦亜鉛株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|5707|東邦亜鉛株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Smelting|94984000000|3328000000|2018-03-31
 B|2018|Mineral resource|20173000000|7350000000|2018-03-31
 B|2018|Electronic components and materials|6190000000|560000000|2018-03-31
 B|2018|Environment and recycling|5394000000|2011000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|6881000000|846000000|2018-03-31
-B|2019|Smelting, Reportable segments [member]|81457000000|-4149000000|2019-03-31
-B|2019|Mineral resource, Reportable segments [member]|20544000000|2489000000|2019-03-31
-B|2019|Electronic components and materials, Reportable segments [member]|5861000000|589000000|2019-03-31
-B|2019|Environment and recycling, Reportable segments [member]|4703000000|1325000000|2019-03-31
-B|2019|Engineering,Construction and Plant Engineering,Reportable segments [member]|1915000000|-566000000|2019-03-31
+B|2019|Smelting|81457000000|-4149000000|2019-03-31
+B|2019|Mineral resource|20544000000|2489000000|2019-03-31
+B|2019|Electronic components and materials|5861000000|589000000|2019-03-31
+B|2019|Environment and recycling|4703000000|1325000000|2019-03-31
+B|2019|Engineering,Construction and Plant Engineering|1915000000|-566000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3069000000|424000000|2019-03-31
-B|2020|Smelting, Reportable segments [member]|73639000000|-10067000000|2020-03-31
-B|2020|Mineral resource, Reportable segments [member]|9647000000|-5444000000|2020-03-31
-B|2020|Electronic components and materials, Reportable segments [member]|4928000000|434000000|2020-03-31
-B|2020|Environment and recycling, Reportable segments [member]|4181000000|762000000|2020-03-31
-B|2020|Engineering,Construction and Plant Engineering,Reportable segments [member]|2213000000|151000000|2020-03-31
+B|2020|Smelting|73639000000|-10067000000|2020-03-31
+B|2020|Mineral resource|9647000000|-5444000000|2020-03-31
+B|2020|Electronic components and materials|4928000000|434000000|2020-03-31
+B|2020|Environment and recycling|4181000000|762000000|2020-03-31
+B|2020|Engineering,Construction and Plant Engineering|2213000000|151000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2834000000|416000000|2020-03-31
-B|2021|Smelting, Reportable segments [member]|84364000000|5791000000|2021-03-31
-B|2021|Mineral resource, Reportable segments [member]|6426000000|-1436000000|2021-03-31
-B|2021|Electronic components and materials, Reportable segments [member]|4133000000|266000000|2021-03-31
-B|2021|Environment and recycling, Reportable segments [member]|3711000000|917000000|2021-03-31
-B|2021|Engineering,Construction and Plant Engineering,Reportable segments [member]|1924000000|214000000|2021-03-31
+B|2021|Smelting|84364000000|5791000000|2021-03-31
+B|2021|Mineral resource|6426000000|-1436000000|2021-03-31
+B|2021|Electronic components and materials|4133000000|266000000|2021-03-31
+B|2021|Environment and recycling|3711000000|917000000|2021-03-31
+B|2021|Engineering,Construction and Plant Engineering|1924000000|214000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2908000000|583000000|2021-03-31
 B|2022|Smelting|101428000000|6470000000|2022-03-31
-B|2022|Environment and recycling, Reportable segments [member]|4583000000|1481000000|2022-03-31
+B|2022|Environment and recycling|4583000000|1481000000|2022-03-31
 B|2022|Mineral resource|7969000000|1535000000|2022-03-31
 B|2022|Electronic components and advanced materials|5267000000|665000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5031000000|855000000|2022-03-31
@@ -40,10 +40,10 @@ B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2025|Smelting|104968000000|2325000000|2025-03-31
 B|2025|Environment and recycling|6353000000|1669000000|2025-03-31
 B|2025|Mineral resource|6489000000|460000000|2025-03-31
-B|2025|Electronic components and advanced materials, Reportable segment [member]|4601000000|478000000|2025-03-31
+B|2025|Electronic components and advanced materials|4601000000|478000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3854000000|474000000|2025-03-31
-B|2026|Smelting, Reportable segments [member]|103131000000|3793000000|2026-03-31
-B|2026|Environment and recycling, Reportable segments [member]|6926000000|920000000|2026-03-31
+B|2026|Smelting|103131000000|3793000000|2026-03-31
+B|2026|Environment and recycling|6926000000|920000000|2026-03-31
 B|2026|Electronic components and advanced materials|3519000000|455000000|2026-03-31
 B|2026|Metal recycling business|7521000000|1451000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4451000000|307000000|2026-03-31

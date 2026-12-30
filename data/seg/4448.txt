@@ -1,9 +1,9 @@
-#|4448|株式会社kubell|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-12-31 · 4 FYs
-B|2021|Chatwork business, Reportable segment [member]|3153280000|-734479000|2021-12-31
-B|2021|Security business, Reportable segment [member]|219005000|46394000|2021-12-31
-B|2022|Chatwork segment, Reportable segment [member]|4368844000|-775766000|2022-12-31
-B|2022|Security segment, Reportable segment [member]|224334000|56492000|2022-12-31
-B|2023|Chatwork segment, Reportable segment [member]|6297246000|-724672000|2023-12-31
-B|2023|Security segment, Reportable segment [member]|187960000|39965000|2023-12-31
+#|4448|株式会社kubell|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-12-31 · 4 FYs
+B|2021|Chatwork business|3153280000|-734479000|2021-12-31
+B|2021|Security business|219005000|46394000|2021-12-31
+B|2022|Chatwork segment|4368844000|-775766000|2022-12-31
+B|2022|Security segment|224334000|56492000|2022-12-31
+B|2023|Chatwork segment|6297246000|-724672000|2023-12-31
+B|2023|Security segment|187960000|39965000|2023-12-31
 B|2024|Chatwork segment|8323984000|75949000|2024-12-31
 B|2024|Security segment|146733000|20906000|2024-12-31

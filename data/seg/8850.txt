@@ -1,4 +1,4 @@
-#|8850|スターツコーポレーション株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8850|スターツコーポレーション株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Construction business|51159000000|7062000000|2018-03-31
 B|2018|Lease intermediation business|6452000000|2085000000|2018-03-31
 B|2018|buying and selling intermediation business|5852000000|1823000000|2018-03-31

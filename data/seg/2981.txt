@@ -1,21 +1,21 @@
-#|2981|株式会社ランディックス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 8 FYs
-B|2019|Sumuzu, Reportable segment [member]|6363274000|1017518000|2019-03-31
-B|2019|Lease, Reportable segment [member]|75178000|38240000|2019-03-31
+#|2981|株式会社ランディックス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Sumuzu|6363274000|1017518000|2019-03-31
+B|2019|Lease|75178000|38240000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2640000|2640000|2019-03-31
-B|2020|Sumuzu, Reportable segment [member]|8013071000|1204723000|2020-03-31
-B|2020|Lease, Reportable segment [member]|71076000|36870000|2020-03-31
+B|2020|Sumuzu|8013071000|1204723000|2020-03-31
+B|2020|Lease|71076000|36870000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2337000|2337000|2020-03-31
-B|2021|Sumuzu, Reportable segment [member]|8151521000|880139000|2021-03-31
-B|2021|Lease, Reportable segment [member]|54430000|23026000|2021-03-31
+B|2021|Sumuzu|8151521000|880139000|2021-03-31
+B|2021|Lease|54430000|23026000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1426000|1424000|2021-03-31
-B|2022|Sumuzu, Reportable segment [member]|11075950000|1730503000|2022-03-31
-B|2022|Lease, Reportable segment [member]|52252000|8031000|2022-03-31
+B|2022|Sumuzu|11075950000|1730503000|2022-03-31
+B|2022|Lease|52252000|8031000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1131000|1131000|2022-03-31
-B|2023|Sumuzu, Reportable segment [member]|14906569000|1962475000|2023-03-31
-B|2023|Lease, Reportable segment [member]|109462000|52515000|2023-03-31
+B|2023|Sumuzu|14906569000|1962475000|2023-03-31
+B|2023|Lease|109462000|52515000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|995000|995000|2023-03-31
 B|2024|Sumuzu|16938462000|1586525000|2024-03-31
-B|2024|Lease, Reportable segment [member]|102000000|45667000|2024-03-31
+B|2024|Lease|102000000|45667000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1006000|1006000|2024-03-31
 B|2025|Sumuzu|20150672000|2612060000|2025-03-31
 B|2025|Lease|116407000|36509000|2025-03-31

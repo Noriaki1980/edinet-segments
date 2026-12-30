@@ -1,37 +1,37 @@
-#|2927|株式会社ＡＦＣ－ＨＤアムスライフサイエンス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-08-31 · 9 FYs
-B|2018|Health care, Reportable segments[member]|14609640000|1622069000|2018-08-31
-B|2018|Medical products, Reportable segments[member]|1186002000|-62475000|2018-08-31
-B|2019|Health care, Reportable segments[member]|14974546000|1517897000|2019-08-31
-B|2019|Medical products, Reportable segments[member]|1278342000|-43907000|2019-08-31
-B|2020|Health care, Reportable segments[member]|14490400000|1671358000|2020-08-31
-B|2020|Medical products, Reportable segments[member]|1328881000|24567000|2020-08-31
-B|2021|Health care, Reportable segments[member]|17431110000|2977530000|2021-08-31
-B|2021|Medical products, Reportable segments[member]|1573328000|145773000|2021-08-31
-B|2021|Department store business, Reportable segment [member]|3206085000|-118318000|2021-08-31
-B|2021|Food service business, Reportable segment [member]|157551000|-87181000|2021-08-31
+#|2927|株式会社ＡＦＣ－ＨＤアムスライフサイエンス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-08-31 · 9 FYs
+B|2018|Health care|14609640000|1622069000|2018-08-31
+B|2018|Medical products|1186002000|-62475000|2018-08-31
+B|2019|Health care|14974546000|1517897000|2019-08-31
+B|2019|Medical products|1278342000|-43907000|2019-08-31
+B|2020|Health care|14490400000|1671358000|2020-08-31
+B|2020|Medical products|1328881000|24567000|2020-08-31
+B|2021|Health care|17431110000|2977530000|2021-08-31
+B|2021|Medical products|1573328000|145773000|2021-08-31
+B|2021|Department store business|3206085000|-118318000|2021-08-31
+B|2021|Food service business|157551000|-87181000|2021-08-31
 B|2022|Health care|15136419000|1999649000|2022-08-31
 B|2022|Medical products|1775952000|184248000|2022-08-31
 B|2022|Department store business|4700424000|-249461000|2022-08-31
 B|2022|Food service business|920510000|-354797000|2022-08-31
 B|2022|Other|463820000|5979000|2022-08-31
-B|2023|Health care, Reportable segments[member]|15249817000|1991977000|2023-08-31
-B|2023|Medical products, Reportable segments[member]|2087128000|202207000|2023-08-31
-B|2023|Department store business, Reportable segment [member]|5203982000|94647000|2023-08-31
-B|2023|Food service business, Reportable segment [member]|1482588000|-119366000|2023-08-31
+B|2023|Health care|15249817000|1991977000|2023-08-31
+B|2023|Medical products|2087128000|202207000|2023-08-31
+B|2023|Department store business|5203982000|94647000|2023-08-31
+B|2023|Food service business|1482588000|-119366000|2023-08-31
 B|2023|Other|1555491000|-18500000|2023-08-31
 B|2024|Health care|18099200000|2711589000|2024-08-31
 B|2024|Medical products|2310475000|215651000|2024-08-31
 B|2024|Department store business|4945949000|33397000|2024-08-31
-B|2024|Food service business, Reportable segment [member]|2164564000|-70977000|2024-08-31
-B|2024|Real Estate and Consignment Business, Reportable segment [member]|1907549000|-267824000|2024-08-31
+B|2024|Food service business|2164564000|-70977000|2024-08-31
+B|2024|Real Estate and Consignment Business|1907549000|-267824000|2024-08-31
 B|2024|Other|757711000|-98109000|2024-08-31
 B|2025|Health care|18903255000|2452542000|2025-08-31
 B|2025|Medical products|2471470000|230769000|2025-08-31
 B|2025|Department store business|4614824000|61801000|2025-08-31
-B|2025|Food service business, Reportable segment [member]|2364799000|-74871000|2025-08-31
-B|2025|Real Estate and Consignment Business, Reportable segment [member]|2662691000|16571000|2025-08-31
+B|2025|Food service business|2364799000|-74871000|2025-08-31
+B|2025|Real Estate and Consignment Business|2662691000|16571000|2025-08-31
 B|2025|Other|1637980000|-210806000|2025-08-31
-B|2026|Health care, Reportable segments[member]|20034189000|2350459000|2026-08-31
+B|2026|Health care|20034189000|2350459000|2026-08-31
 B|2026|Medical products|2569426000|317633000|2026-08-31
 B|2026|Department store business|4568697000|64873000|2026-08-31
 B|2026|Food service business|2549607000|-16485000|2026-08-31

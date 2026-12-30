@@ -1,42 +1,42 @@
-#|4118|株式会社カネカ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Material Solutions Unit, Reportable segment [member]|238880000000|27109000000|2018-03-31
-B|2018|Quality of Life Solutions Unit, Reportable segment [member]|149360000000|13730000000|2018-03-31
-B|2018|Health Care Solutions Unit, Reportable segment [member]|45856000000|9849000000|2018-03-31
-B|2018|Nutrition Solutions Unit, Reportable segment [member]|160930000000|6531000000|2018-03-31
+#|4118|株式会社カネカ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Material Solutions Unit|238880000000|27109000000|2018-03-31
+B|2018|Quality of Life Solutions Unit|149360000000|13730000000|2018-03-31
+B|2018|Health Care Solutions Unit|45856000000|9849000000|2018-03-31
+B|2018|Nutrition Solutions Unit|160930000000|6531000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1114000000|520000000|2018-03-31
-B|2019|Material Solutions Unit, Reportable segment [member]|255918000000|25961000000|2019-03-31
-B|2019|Quality of Life Solutions Unit, Reportable segment [member]|156674000000|15092000000|2019-03-31
-B|2019|Health Care Solutions Unit, Reportable segment [member]|47442000000|10583000000|2019-03-31
-B|2019|Nutrition Solutions Unit, Reportable segment [member]|158968000000|5930000000|2019-03-31
+B|2019|Material Solutions Unit|255918000000|25961000000|2019-03-31
+B|2019|Quality of Life Solutions Unit|156674000000|15092000000|2019-03-31
+B|2019|Health Care Solutions Unit|47442000000|10583000000|2019-03-31
+B|2019|Nutrition Solutions Unit|158968000000|5930000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2040000000|1464000000|2019-03-31
-B|2020|Material Solutions Unit, Reportable segment [member]|241795000000|20625000000|2020-03-31
-B|2020|Quality of Life Solutions Unit, Reportable segment [member]|154837000000|14189000000|2020-03-31
-B|2020|Health Care Solutions Unit, Reportable segment [member]|46352000000|8917000000|2020-03-31
-B|2020|Nutrition Solutions Unit, Reportable segment [member]|157431000000|5647000000|2020-03-31
+B|2020|Material Solutions Unit|241795000000|20625000000|2020-03-31
+B|2020|Quality of Life Solutions Unit|154837000000|14189000000|2020-03-31
+B|2020|Health Care Solutions Unit|46352000000|8917000000|2020-03-31
+B|2020|Nutrition Solutions Unit|157431000000|5647000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1097000000|547000000|2020-03-31
-B|2021|Material Solutions Unit, Reportable segment [member]|230509000000|23272000000|2021-03-31
-B|2021|Quality of Life Solutions Unit, Reportable segment [member]|140976000000|10650000000|2021-03-31
-B|2021|Health Care Solutions Unit, Reportable segment [member]|52422000000|11436000000|2021-03-31
-B|2021|Nutrition Solutions Unit, Reportable segment [member]|152368000000|4879000000|2021-03-31
+B|2021|Material Solutions Unit|230509000000|23272000000|2021-03-31
+B|2021|Quality of Life Solutions Unit|140976000000|10650000000|2021-03-31
+B|2021|Health Care Solutions Unit|52422000000|11436000000|2021-03-31
+B|2021|Nutrition Solutions Unit|152368000000|4879000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1149000000|598000000|2021-03-31
-B|2022|Material Solutions Unit, Reportable segment [member]|299908000000|36385000000|2022-03-31
-B|2022|Quality of Life Solutions Unit, Reportable segment [member]|169067000000|16942000000|2022-03-31
-B|2022|Health Care Solutions Unit, Reportable segment [member]|58936000000|12662000000|2022-03-31
-B|2022|Nutrition Solutions Unit, Reportable segment [member]|162554000000|5084000000|2022-03-31
+B|2022|Material Solutions Unit|299908000000|36385000000|2022-03-31
+B|2022|Quality of Life Solutions Unit|169067000000|16942000000|2022-03-31
+B|2022|Health Care Solutions Unit|58936000000|12662000000|2022-03-31
+B|2022|Nutrition Solutions Unit|162554000000|5084000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1062000000|501000000|2022-03-31
 B|2023|Material Solutions Unit|333854000000|27449000000|2023-03-31
-B|2023|Quality of Life Solutions Unit, Reportable segment [member]|172766000000|16131000000|2023-03-31
+B|2023|Quality of Life Solutions Unit|172766000000|16131000000|2023-03-31
 B|2023|Health Care Solutions Unit|70786000000|15682000000|2023-03-31
 B|2023|Nutrition Solutions Unit|177339000000|7585000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1074000000|554000000|2023-03-31
-B|2024|Material Solutions Unit, Reportable segment [member]|322902000000|27495000000|2024-03-31
+B|2024|Material Solutions Unit|322902000000|27495000000|2024-03-31
 B|2024|Quality of Life Solutions Unit|176182000000|15361000000|2024-03-31
 B|2024|Health Care Solutions Unit|74856000000|12941000000|2024-03-31
 B|2024|Nutrition Solutions Unit|187182000000|12076000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1178000000|667000000|2024-03-31
 B|2025|Material Solutions Unit|342906000000|30961000000|2025-03-31
 B|2025|Quality of Life Solutions Unit|190984000000|20027000000|2025-03-31
-B|2025|Health Care Solutions Unit, Reportable segment [member]|77284000000|13399000000|2025-03-31
+B|2025|Health Care Solutions Unit|77284000000|13399000000|2025-03-31
 B|2025|Nutrition Solutions Unit|194972000000|13072000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1052000000|517000000|2025-03-31
 B|2026|Material Solutions Unit|327235000000|24928000000|2026-03-31

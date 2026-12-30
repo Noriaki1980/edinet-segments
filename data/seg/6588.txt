@@ -1,16 +1,16 @@
-#|6588|東芝テック株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Retail Solutions Business, Reportable segments [member]|324411000000|17255000000|2018-03-31
-B|2018|Printing Solutions Business, Reportable segments [member]|188878000000|7291000000|2018-03-31
-B|2019|Retail Solutions Business, Reportable segments [member]|292180000000|12323000000|2019-03-31
-B|2019|Printing Solutions Business, Reportable segments [member]|184644000000|5666000000|2019-03-31
-B|2020|Retail Solutions Business, Reportable segments [member]|311281000000|14344000000|2020-03-31
-B|2020|Printing Solutions Business, Reportable segments [member]|172517000000|-366000000|2020-03-31
-B|2021|Retail Solutions Business, Reportable segments [member]|267219000000|13325000000|2021-03-31
-B|2021|Printing Solutions Business, Reportable segments [member]|138474000000|-5061000000|2021-03-31
-B|2022|Retail Solutions Business, Reportable segments [member]|266884000000|10609000000|2022-03-31
-B|2022|Workplace solutions Business, Reportable segment [member]|178433000000|957000000|2022-03-31
-B|2023|Retail Solutions Business, Reportable segments [member]|296915000000|9196000000|2023-03-31
-B|2023|Workplace solutions Business, Reportable segment [member]|213851000000|6882000000|2023-03-31
+#|6588|東芝テック株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Retail Solutions Business|324411000000|17255000000|2018-03-31
+B|2018|Printing Solutions Business|188878000000|7291000000|2018-03-31
+B|2019|Retail Solutions Business|292180000000|12323000000|2019-03-31
+B|2019|Printing Solutions Business|184644000000|5666000000|2019-03-31
+B|2020|Retail Solutions Business|311281000000|14344000000|2020-03-31
+B|2020|Printing Solutions Business|172517000000|-366000000|2020-03-31
+B|2021|Retail Solutions Business|267219000000|13325000000|2021-03-31
+B|2021|Printing Solutions Business|138474000000|-5061000000|2021-03-31
+B|2022|Retail Solutions Business|266884000000|10609000000|2022-03-31
+B|2022|Workplace solutions Business|178433000000|957000000|2022-03-31
+B|2023|Retail Solutions Business|296915000000|9196000000|2023-03-31
+B|2023|Workplace solutions Business|213851000000|6882000000|2023-03-31
 B|2024|Retail Solutions Business|310865000000|2251000000|2024-03-31
 B|2024|Workplace solutions Business|237269000000|13602000000|2024-03-31
 B|2025|Retail Solutions Business|333523000000|8098000000|2025-03-31

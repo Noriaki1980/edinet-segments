@@ -1,6 +1,6 @@
-#|2138|クルーズ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Shoplist, Reportable segments [member]|21455260000|866226000|2018-03-31
-B|2018|Internet contents, Reportable segments[member]|2701934000|526508000|2018-03-31
+#|2138|クルーズ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Shoplist|21455260000|866226000|2018-03-31
+B|2018|Internet contents|2701934000|526508000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1329206000|-667435000|2018-03-31
 B|2019|Shoplist|24966721000|-335755000|2019-03-31
 B|2019|Internet contents|2211881000|342602000|2019-03-31

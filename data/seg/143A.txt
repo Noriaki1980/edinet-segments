@@ -1,4 +1,4 @@
-#|143A|イシン株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 4 FYs
+#|143A|イシン株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 4 FYs
 B|2023|Public-private co-creation business|417140000|74237000|2023-03-31
 B|2023|Global innovation business|334942000|114214000|2023-03-31
 B|2023|Media PR business|395922000|246139000|2023-03-31
@@ -10,5 +10,5 @@ B|2025|Global innovation business|412976000|162450000|2025-03-31
 B|2025|Media PR business|433936000|249690000|2025-03-31
 B|2026|Public-private co-creation business|552389000|163592000|2026-03-31
 B|2026|Global innovation business|381454000|116166000|2026-03-31
-B|2026|Media PR business, Reportable segment [member]|369283000|229836000|2026-03-31
+B|2026|Media PR business|369283000|229836000|2026-03-31
 B|2026|HR business|125752000|-71761000|2026-03-31

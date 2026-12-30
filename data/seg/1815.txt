@@ -1,4 +1,4 @@
-#|1815|鉄建建設株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|1815|鉄建建設株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Civil engineering|95293000000|5217000000|2018-03-31
 B|2018|Architectural construction|71353000000|912000000|2018-03-31
 B|2018|Real estate|736000000|291000000|2018-03-31

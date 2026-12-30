@@ -1,13 +1,13 @@
-#|4707|株式会社キタック|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-10-20 · 5 FYs
-B|2021|Construction consultant, Reportable segments[member]|2370579000|667179000|2021-10-20
-B|2021|Real estate rent and other, Reportable segments[member]|174690000|57488000|2021-10-20
-B|2022|Construction consultant, Reportable segments[member]|2519380000|723357000|2022-10-20
+#|4707|株式会社キタック|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-10-20 · 5 FYs
+B|2021|Construction consultant|2370579000|667179000|2021-10-20
+B|2021|Real estate rent and other|174690000|57488000|2021-10-20
+B|2022|Construction consultant|2519380000|723357000|2022-10-20
 B|2022|Real estate rent and other|182283000|61823000|2022-10-20
 B|2023|Construction consultant|2596197000|792638000|2023-10-20
-B|2023|Real estate rent and other, Reportable segments[member]|185073000|73434000|2023-10-20
-B|2024|Construction consultant, Reportable segments[member]|3029359000|1025413000|2024-10-20
+B|2023|Real estate rent and other|185073000|73434000|2023-10-20
+B|2024|Construction consultant|3029359000|1025413000|2024-10-20
 B|2024|WebSolutionBusinessReportableSegmentMember|124273000|12702000|2024-10-20
 B|2024|Real estate rent and other|189324000|67479000|2024-10-20
-B|2025|Construction consultant, Reportable segments[member]|3100327000|960586000|2025-10-20
+B|2025|Construction consultant|3100327000|960586000|2025-10-20
 B|2025|WebSolutionBusinessReportableSegmentMember|181131000|17084000|2025-10-20
-B|2025|Real estate rent and other, Reportable segments[member]|186127000|45927000|2025-10-20
+B|2025|Real estate rent and other|186127000|45927000|2025-10-20

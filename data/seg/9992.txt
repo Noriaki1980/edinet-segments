@@ -1,13 +1,13 @@
 #|9992|株式会社理研グリーン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2018-10-31 · 3 FYs
-B|2016|Afforestation related chemicals and materials, Reportable segments [member]|8117571000|537358000|2016-10-31
-B|2016|Industrial chemicals, Reportable segments[member]|1693191000|121853000|2016-10-31
-B|2016|Afforestation engineering, Reportable segments[member]|1373697000|20434000|2016-10-31
+B|2016|Afforestation related chemicals and materials|8117571000|537358000|2016-10-31
+B|2016|Industrial chemicals|1693191000|121853000|2016-10-31
+B|2016|Afforestation engineering|1373697000|20434000|2016-10-31
 B|2016|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|448386000|64422000|2016-10-31
-B|2017|Afforestation related chemicals and materials, Reportable segments [member]|5595639000|679331000|2017-10-31
-B|2017|Industrial chemicals, Reportable segments[member]|1059534000|72039000|2017-10-31
-B|2017|Afforestation engineering, Reportable segments[member]|381166000|-48140000|2017-10-31
+B|2017|Afforestation related chemicals and materials|5595639000|679331000|2017-10-31
+B|2017|Industrial chemicals|1059534000|72039000|2017-10-31
+B|2017|Afforestation engineering|381166000|-48140000|2017-10-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|244919000|38419000|2017-10-31
-B|2018|Afforestation related chemicals and materials, Reportable segments [member]|8458766000|761972000|2018-10-31
-B|2018|Industrial chemicals, Reportable segments[member]|1801895000|131093000|2018-10-31
-B|2018|Afforestation engineering, Reportable segments[member]|1347206000|15341000|2018-10-31
+B|2018|Afforestation related chemicals and materials|8458766000|761972000|2018-10-31
+B|2018|Industrial chemicals|1801895000|131093000|2018-10-31
+B|2018|Afforestation engineering|1347206000|15341000|2018-10-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|416846000|69218000|2018-10-31

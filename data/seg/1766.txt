@@ -1,27 +1,27 @@
-#|1766|東建コーポレーション株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-04-30 · 9 FYs
-B|2018|Construction, Reportable segments [member]|167983000000|20846000000|2018-04-30
-B|2018|Leasing, Reportable segments [member]|157682000000|7401000000|2018-04-30
+#|1766|東建コーポレーション株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-04-30 · 9 FYs
+B|2018|Construction|167983000000|20846000000|2018-04-30
+B|2018|Leasing|157682000000|7401000000|2018-04-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2902000000|356000000|2018-04-30
-B|2019|Construction, Reportable segments [member]|156901000000|15647000000|2019-04-30
-B|2019|Leasing, Reportable segments [member]|168761000000|8233000000|2019-04-30
+B|2019|Construction|156901000000|15647000000|2019-04-30
+B|2019|Leasing|168761000000|8233000000|2019-04-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2861000000|324000000|2019-04-30
-B|2020|Construction, Reportable segments [member]|142095000000|11109000000|2020-04-30
-B|2020|Leasing, Reportable segments [member]|178640000000|10064000000|2020-04-30
+B|2020|Construction|142095000000|11109000000|2020-04-30
+B|2020|Leasing|178640000000|10064000000|2020-04-30
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2649000000|40000000|2020-04-30
-B|2021|Construction, Reportable segments [member]|119469000000|11212000000|2021-04-30
-B|2021|Leasing, Reportable segments [member]|187988000000|11589000000|2021-04-30
+B|2021|Construction|119469000000|11212000000|2021-04-30
+B|2021|Leasing|187988000000|11589000000|2021-04-30
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2352000000|-186000000|2021-04-30
 B|2022|Construction|113404000000|8461000000|2022-04-30
 B|2022|Leasing|195879000000|13878000000|2022-04-30
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2302000000|53000000|2022-04-30
 B|2023|Construction|112773000000|1744000000|2023-04-30
-B|2023|Leasing, Reportable segments [member]|201764000000|14495000000|2023-04-30
+B|2023|Leasing|201764000000|14495000000|2023-04-30
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2311000000|-9000000|2023-04-30
 B|2024|Construction|131486000000|5396000000|2024-04-30
 B|2024|Leasing|207156000000|14507000000|2024-04-30
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2192000000|99000000|2024-04-30
 B|2025|Construction|151131000000|15407000000|2025-04-30
-B|2025|Leasing, Reportable segments [member]|213284000000|14137000000|2025-04-30
+B|2025|Leasing|213284000000|14137000000|2025-04-30
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2224000000|120000000|2025-04-30
 B|2026|Construction|164106000000|17219000000|2026-04-30
 B|2026|Leasing|220237000000|14242000000|2026-04-30

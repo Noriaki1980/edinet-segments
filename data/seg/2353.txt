@@ -1,4 +1,4 @@
-#|2353|日本駐車場開発株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-07-31 · 9 FYs
+#|2353|日本駐車場開発株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-07-31 · 9 FYs
 B|2018|Parking|13220914000|2911677000|2018-07-31
 B|2018|Skiing|6386189000|624860000|2018-07-31
 B|2018|Theme park|2829181000|547801000|2018-07-31
@@ -7,21 +7,21 @@ B|2019|Parking|13877735000|3331858000|2019-07-31
 B|2019|Skiing|6599588000|629782000|2019-07-31
 B|2019|Theme park|3337609000|603205000|2019-07-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|566666000|109778000|2019-07-31
-B|2020|Parking, Reportable segment [member]|13921159000|2947172000|2020-07-31
-B|2020|Skiing, Reportable segment [member]|6063487000|317279000|2020-07-31
-B|2020|Theme park, Reportable segment [member]|2492424000|-217557000|2020-07-31
+B|2020|Parking|13921159000|2947172000|2020-07-31
+B|2020|Skiing|6063487000|317279000|2020-07-31
+B|2020|Theme park|2492424000|-217557000|2020-07-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|502722000|40078000|2020-07-31
-B|2021|Parking, Reportable segment [member]|14235490000|3218127000|2021-07-31
-B|2021|Skiing, Reportable segment [member]|4546786000|-428508000|2021-07-31
-B|2021|Theme park, Reportable segment [member]|4387615000|761057000|2021-07-31
+B|2021|Parking|14235490000|3218127000|2021-07-31
+B|2021|Skiing|4546786000|-428508000|2021-07-31
+B|2021|Theme park|4387615000|761057000|2021-07-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|615999000|93750000|2021-07-31
-B|2022|Parking, Reportable segment [member]|14581081000|3546275000|2022-07-31
-B|2022|Skiing, Reportable segment [member]|5569459000|254066000|2022-07-31
-B|2022|Theme park, Reportable segment [member]|5481361000|1061327000|2022-07-31
+B|2022|Parking|14581081000|3546275000|2022-07-31
+B|2022|Skiing|5569459000|254066000|2022-07-31
+B|2022|Theme park|5481361000|1061327000|2022-07-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|639503000|121338000|2022-07-31
-B|2023|Parking, Reportable segment [member]|15585579000|3779513000|2023-07-31
-B|2023|Skiing, Reportable segment [member]|6818527000|1036467000|2023-07-31
-B|2023|Theme park, Reportable segment [member]|6647664000|1319653000|2023-07-31
+B|2023|Parking|15585579000|3779513000|2023-07-31
+B|2023|Skiing|6818527000|1036467000|2023-07-31
+B|2023|Theme park|6647664000|1319653000|2023-07-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2803548000|551803000|2023-07-31
 B|2024|Parking|17172413000|4226792000|2024-07-31
 B|2024|Skiing|8159750000|1552455000|2024-07-31

@@ -1,4 +1,4 @@
-#|6513|株式会社オリジン|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6513|株式会社オリジン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Electronics Business|9578367000|1021986000|2018-03-31
 B|2018|Mechatronics Business|975232000|-672063000|2018-03-31
 B|2018|Chemitronics Business|11795786000|1998931000|2018-03-31

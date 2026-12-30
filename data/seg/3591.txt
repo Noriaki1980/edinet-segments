@@ -1,4 +1,4 @@
-#|3591|株式会社ワコールホールディングス|IFRS|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 5 FYs
+#|3591|株式会社ワコールホールディングス|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 5 FYs
 B|2022|Wacoal Business (Domestic)|88128000000|604000000|2022-03-31
 B|2022|Wacoal Business (Overseas)|59214000000|2055000000|2022-03-31
 B|2022|Peach John Business|12200000000|1650000000|2022-03-31

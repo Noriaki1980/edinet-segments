@@ -1,37 +1,37 @@
-#|9311|アサガミ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Logistics business, Reportable segments [member]|23110660000|1350981000|2018-03-31
-B|2018|Real estate business, Reportable segments [member]|2085659000|1551709000|2018-03-31
-B|2018|Printing business, Reportable segments [member]|20963353000|883642000|2018-03-31
+#|9311|アサガミ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Logistics business|23110660000|1350981000|2018-03-31
+B|2018|Real estate business|2085659000|1551709000|2018-03-31
+B|2018|Printing business|20963353000|883642000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|536441000|84645000|2018-03-31
-B|2019|Logistics business, Reportable segments [member]|22455970000|1309640000|2019-03-31
-B|2019|Real estate business, Reportable segments [member]|2062802000|1593438000|2019-03-31
-B|2019|Printing business, Reportable segments [member]|20786497000|637978000|2019-03-31
+B|2019|Logistics business|22455970000|1309640000|2019-03-31
+B|2019|Real estate business|2062802000|1593438000|2019-03-31
+B|2019|Printing business|20786497000|637978000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|533881000|82171000|2019-03-31
-B|2020|Logistics business, Reportable segments [member]|22329167000|1576284000|2020-03-31
-B|2020|Real estate business, Reportable segments [member]|2059035000|1706516000|2020-03-31
-B|2020|Printing business, Reportable segments [member]|19934845000|298212000|2020-03-31
+B|2020|Logistics business|22329167000|1576284000|2020-03-31
+B|2020|Real estate business|2059035000|1706516000|2020-03-31
+B|2020|Printing business|19934845000|298212000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|571271000|102294000|2020-03-31
-B|2021|Logistics business, Reportable segments [member]|19917296000|1582644000|2021-03-31
-B|2021|Real estate business, Reportable segments [member]|1986111000|1631407000|2021-03-31
-B|2021|Printing business, Reportable segments [member]|16236913000|-798596000|2021-03-31
+B|2021|Logistics business|19917296000|1582644000|2021-03-31
+B|2021|Real estate business|1986111000|1631407000|2021-03-31
+B|2021|Printing business|16236913000|-798596000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|641415000|119509000|2021-03-31
-B|2022|Logistics business, Reportable segments [member]|22629371000|1983559000|2022-03-31
-B|2022|Real estate business, Reportable segments [member]|2030625000|1679840000|2022-03-31
-B|2022|Printing business, Reportable segments [member]|16170333000|142637000|2022-03-31
+B|2022|Logistics business|22629371000|1983559000|2022-03-31
+B|2022|Real estate business|2030625000|1679840000|2022-03-31
+B|2022|Printing business|16170333000|142637000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|695891000|191507000|2022-03-31
-B|2023|Logistics business, Reportable segments [member]|22449085000|1971198000|2023-03-31
-B|2023|Real estate business, Reportable segments [member]|2027482000|1652053000|2023-03-31
+B|2023|Logistics business|22449085000|1971198000|2023-03-31
+B|2023|Real estate business|2027482000|1652053000|2023-03-31
 B|2023|Printing business|15976002000|69611000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|638975000|128670000|2023-03-31
-B|2024|Logistics business, Reportable segments [member]|22026412000|1993264000|2024-03-31
+B|2024|Logistics business|22026412000|1993264000|2024-03-31
 B|2024|Real estate business|1897429000|1560501000|2024-03-31
 B|2024|Printing business|15205103000|143161000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|505079000|66286000|2024-03-31
 B|2025|Logistics business|21772053000|1977945000|2025-03-31
 B|2025|Real estate business|1938941000|1779665000|2025-03-31
-B|2025|Printing business, Reportable segments [member]|14725848000|415961000|2025-03-31
+B|2025|Printing business|14725848000|415961000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|506938000|61887000|2025-03-31
 B|2026|Logistics business|22756094000|2221793000|2026-03-31
 B|2026|Real estate business|1923860000|1681865000|2026-03-31
-B|2026|Printing business, Reportable segments [member]|13868858000|875671000|2026-03-31
+B|2026|Printing business|13868858000|875671000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|574267000|83698000|2026-03-31

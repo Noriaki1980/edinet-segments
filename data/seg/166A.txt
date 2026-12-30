@@ -1,4 +1,4 @@
-#|166A|株式会社タスキホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 3 FYs
+#|166A|株式会社タスキホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 3 FYs
 B|2024|Life Platform segment|47251895000|4084373000|2024-09-30
 B|2024|Finance Consulting segment|202408000|102669000|2024-09-30
 B|2024|Adjustments|1128000|-121758000|2024-09-30

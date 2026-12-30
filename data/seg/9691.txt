@@ -1,19 +1,19 @@
-#|9691|株式会社両毛システムズ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Public business, Reportable segments[member]|6321110000|552733000|2018-03-31
-B|2018|Social and industrial business, Reportable segments[member]|7612405000|1390423000|2018-03-31
-B|2019|Public business, Reportable segments[member]|7043401000|323899000|2019-03-31
-B|2019|Social and industrial business, Reportable segments[member]|8470585000|1907258000|2019-03-31
-B|2020|Public business, Reportable segments[member]|6679312000|766886000|2020-03-31
-B|2020|Social and industrial business, Reportable segments[member]|9167240000|2118712000|2020-03-31
-B|2021|Public business, Reportable segments[member]|8253821000|1542472000|2021-03-31
-B|2021|Social and industrial business, Reportable segments[member]|8386875000|1723655000|2021-03-31
+#|9691|株式会社両毛システムズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Public business|6321110000|552733000|2018-03-31
+B|2018|Social and industrial business|7612405000|1390423000|2018-03-31
+B|2019|Public business|7043401000|323899000|2019-03-31
+B|2019|Social and industrial business|8470585000|1907258000|2019-03-31
+B|2020|Public business|6679312000|766886000|2020-03-31
+B|2020|Social and industrial business|9167240000|2118712000|2020-03-31
+B|2021|Public business|8253821000|1542472000|2021-03-31
+B|2021|Social and industrial business|8386875000|1723655000|2021-03-31
 B|2022|Public business|7490486000|1445195000|2022-03-31
 B|2022|Social and industrial business|8009661000|1844439000|2022-03-31
 B|2023|Public business|8630625000|1906174000|2023-03-31
 B|2023|Social and industrial business|8603393000|1758058000|2023-03-31
-B|2024|Public business, Reportable segments[member]|8963600000|1667598000|2024-03-31
+B|2024|Public business|8963600000|1667598000|2024-03-31
 B|2024|Social and industrial business|9207227000|2106046000|2024-03-31
 B|2025|Public business|12454243000|2086706000|2025-03-31
 B|2025|Social and industrial business|10032184000|2086607000|2025-03-31
 B|2026|Public business|14759250000|3070155000|2026-03-31
-B|2026|Social and industrial business, Reportable segments[member]|10975757000|2047462000|2026-03-31
+B|2026|Social and industrial business|10975757000|2047462000|2026-03-31

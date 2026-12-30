@@ -1,4 +1,4 @@
-#|7538|株式会社大水|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|7538|株式会社大水|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Marine products business|129878000000|503000000|2018-03-31
 B|2018|Cold storage business|181000000|2000000|2018-03-31
 B|2019|Marine products business|128462000000|416000000|2019-03-31

@@ -1,4 +1,4 @@
-#|7460|株式会社ヤギ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 7 FYs
+#|7460|株式会社ヤギ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 7 FYs
 B|2020|Material segment|34831579000|-53116000|2020-03-31
 B|2020|Apparel segment|64837831000|1921390000|2020-03-31
 B|2020|Brand/Lifestyle segment|18806508000|1004458000|2020-03-31

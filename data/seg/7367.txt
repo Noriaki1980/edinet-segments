@@ -1,5 +1,5 @@
-#|7367|株式会社セルム|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 2 FYs
+#|7367|株式会社セルム|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 2 FYs
 B|2025|Organizational and Talent Development Segment|7680831000|1587740000|2025-03-31
-B|2025|Stakeholder Relations Segment, Reportable segment [member]|503810000|-7102000|2025-03-31
-B|2026|Organizational and Talent Development Segment, Reportable segment [member]|7851416000|1577770000|2026-03-31
-B|2026|Stakeholder Relations Segment, Reportable segment [member]|2456797000|134961000|2026-03-31
+B|2025|Stakeholder Relations Segment|503810000|-7102000|2025-03-31
+B|2026|Organizational and Talent Development Segment|7851416000|1577770000|2026-03-31
+B|2026|Stakeholder Relations Segment|2456797000|134961000|2026-03-31

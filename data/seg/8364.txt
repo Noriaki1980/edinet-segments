@@ -1,27 +1,27 @@
-#|8364|株式会社清水銀行|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Banking, Reportable segments[member]|21896000000|3394000000|2018-03-31
-B|2018|Leasing and credit card, Reportable segments[member]|5316000000|223000000|2018-03-31
+#|8364|株式会社清水銀行|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Banking|21896000000|3394000000|2018-03-31
+B|2018|Leasing and credit card|5316000000|223000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|424000000|145000000|2018-03-31
-B|2019|Banking, Reportable segments[member]|22569000000|3411000000|2019-03-31
-B|2019|Leasing and credit card, Reportable segments[member]|5670000000|225000000|2019-03-31
+B|2019|Banking|22569000000|3411000000|2019-03-31
+B|2019|Leasing and credit card|5670000000|225000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|434000000|286000000|2019-03-31
-B|2020|Banking, Reportable segments[member]|22850000000|-4464000000|2020-03-31
-B|2020|Leasing and credit card, Reportable segments[member]|5703000000|226000000|2020-03-31
+B|2020|Banking|22850000000|-4464000000|2020-03-31
+B|2020|Leasing and credit card|5703000000|226000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|419000000|210000000|2020-03-31
-B|2021|Banking, Reportable segments[member]|21469000000|3370000000|2021-03-31
-B|2021|Leasing and credit card, Reportable segments[member]|5901000000|244000000|2021-03-31
+B|2021|Banking|21469000000|3370000000|2021-03-31
+B|2021|Leasing and credit card|5901000000|244000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|411000000|71000000|2021-03-31
-B|2022|Banking, Reportable segments[member]|20977000000|3445000000|2022-03-31
-B|2022|Leasing and credit card, Reportable segments[member]|6015000000|241000000|2022-03-31
+B|2022|Banking|20977000000|3445000000|2022-03-31
+B|2022|Leasing and credit card|6015000000|241000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|428000000|324000000|2022-03-31
-B|2023|Banking, Reportable segments[member]|21717000000|1175000000|2023-03-31
-B|2023|Leasing and credit card, Reportable segments[member]|6256000000|201000000|2023-03-31
+B|2023|Banking|21717000000|1175000000|2023-03-31
+B|2023|Leasing and credit card|6256000000|201000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|428000000|221000000|2023-03-31
 B|2024|Banking|22998000000|-4075000000|2024-03-31
 B|2024|Leasing and credit card|6469000000|184000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|436000000|261000000|2024-03-31
 B|2025|Banking|22372000000|2034000000|2025-03-31
-B|2025|Leasing and credit card, Reportable segments[member]|6331000000|272000000|2025-03-31
+B|2025|Leasing and credit card|6331000000|272000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|439000000|245000000|2025-03-31
 B|2026|Banking|26822000000|2975000000|2026-03-31
 B|2026|Leasing and credit card|6384000000|279000000|2026-03-31

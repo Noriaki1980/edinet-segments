@@ -1,4 +1,4 @@
-#|7561|株式会社ハークスレイ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|7561|株式会社ハークスレイ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Takeout food business|18925979000|1113241000|2018-03-31
 B|2018|Consignment store business|23853826000|494375000|2018-03-31
 B|2018|Store management business|616471000|356237000|2018-03-31

@@ -1,4 +1,4 @@
-#|3817|株式会社ＳＲＡホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|3817|株式会社ＳＲＡホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Systems Development|21843000000|3654000000|2018-03-31
 B|2018|System Operations and Infrastructure Development|4640000000|1202000000|2018-03-31
 B|2018|Product Sales|12926000000|835000000|2018-03-31

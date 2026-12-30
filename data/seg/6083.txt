@@ -1,20 +1,20 @@
-#|6083|ＥＲＩホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-05-31 · 9 FYs
-B|2018|Confirmation and inspection, Reportable segments[member]|7059020000|678258000|2018-05-31
-B|2018|Housing performance evaluation and related, Reportable segments[member]|3199141000|-18754000|2018-05-31
-B|2018|Solution, Reportable segments [member]|1012934000|122027000|2018-05-31
+#|6083|ＥＲＩホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-31 · 9 FYs
+B|2018|Confirmation and inspection|7059020000|678258000|2018-05-31
+B|2018|Housing performance evaluation and related|3199141000|-18754000|2018-05-31
+B|2018|Solution|1012934000|122027000|2018-05-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1826397000|-58776000|2018-05-31
-B|2019|Confirmation and inspection, Reportable segments[member]|7898998000|723298000|2019-05-31
-B|2019|Housing performance evaluation and related, Reportable segments[member]|3695709000|95049000|2019-05-31
-B|2019|Solution, Reportable segments [member]|1205499000|83298000|2019-05-31
+B|2019|Confirmation and inspection|7898998000|723298000|2019-05-31
+B|2019|Housing performance evaluation and related|3695709000|95049000|2019-05-31
+B|2019|Solution|1205499000|83298000|2019-05-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2276610000|-17136000|2019-05-31
-B|2020|Confirmation and inspection, Reportable segments[member]|7613628000|469973000|2020-05-31
-B|2020|Housing performance evaluation and related, Reportable segments[member]|3772052000|211615000|2020-05-31
-B|2020|Solution, Reportable segments [member]|1462300000|144904000|2020-05-31
+B|2020|Confirmation and inspection|7613628000|469973000|2020-05-31
+B|2020|Housing performance evaluation and related|3772052000|211615000|2020-05-31
+B|2020|Solution|1462300000|144904000|2020-05-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1994754000|-245589000|2020-05-31
-B|2021|Housing performance evaluation and related, Reportable segments[member]|3479580000|92532000|2021-05-31
-B|2021|Solution, Reportable segments [member]|1442458000|81354000|2021-05-31
+B|2021|Housing performance evaluation and related|3479580000|92532000|2021-05-31
+B|2021|Solution|1442458000|81354000|2021-05-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1626294000|-22976000|2021-05-31
-B|2021|Confirmation and inspection and related, Reportable segments [member]|7849433000|316535000|2021-05-31
+B|2021|Confirmation and inspection and related|7849433000|316535000|2021-05-31
 B|2022|Housing performance evaluation and related|3698788000|388385000|2022-05-31
 B|2022|Solution|1527750000|149160000|2022-05-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2106523000|363490000|2022-05-31
@@ -25,12 +25,12 @@ B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2023|Confirmation and inspection and related|9093118000|1170609000|2023-05-31
 B|2024|Confirmation and inspection and related|8777016000|1028973000|2024-05-31
 B|2024|Housing performance evaluation and related|3617185000|436784000|2024-05-31
-B|2024|Solution, Reportable segments [member]|2730670000|264316000|2024-05-31
+B|2024|Solution|2730670000|264316000|2024-05-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2897570000|327053000|2024-05-31
 B|2025|Confirmation and inspection and related|8767374000|974641000|2025-05-31
 B|2025|Housing performance evaluation and related|3465397000|400252000|2025-05-31
-B|2025|Solution, Reportable segments [member]|4494413000|481613000|2025-05-31
+B|2025|Solution|4494413000|481613000|2025-05-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3038308000|255080000|2025-05-31
-B|2026|Confirmation, Reportable segment [member]|18792056000|4289723000|2026-05-31
+B|2026|Confirmation|18792056000|4289723000|2026-05-31
 B|2026|Infrastructure/Stock Consulting,Environmental Assessment and related services|5609196000|664009000|2026-05-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|303137000|-8722000|2026-05-31

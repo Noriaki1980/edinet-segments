@@ -1,4 +1,4 @@
-#|7781|株式会社平山ホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-06-30 · 9 FYs
+#|7781|株式会社平山ホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-06-30 · 9 FYs
 B|2018|Outsourcing Business|10471220000|1039324000|2018-06-30
 B|2018|Technology field|1106668000|42662000|2018-06-30
 B|2018|Overseas business|1787244000|-20438000|2018-06-30
@@ -31,7 +31,7 @@ B|2025|Outsourcing Business|29386234000|1849338000|2025-06-30
 B|2025|Technology field|3099576000|100578000|2025-06-30
 B|2025|Overseas business|2408744000|59258000|2025-06-30
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1325713000|370762000|2025-06-30
-B|2026|Insourcing Business, Reportable segment [member]|30766313000|2544253000|2026-06-30
+B|2026|Insourcing Business|30766313000|2544253000|2026-06-30
 B|2026|Technology field|3173344000|82876000|2026-06-30
 B|2026|Overseas business|2464871000|57268000|2026-06-30
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1410855000|424365000|2026-06-30

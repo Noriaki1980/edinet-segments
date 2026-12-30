@@ -1,6 +1,6 @@
-#|3690|株式会社イルグルム|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-09-30 · 9 FYs
-B|2018|Marketing platform, Reportable segments [member]|1530402000|-120894000|2018-09-30
-B|2018|Commercial distribution platform, Reportable segments [member]|274483000|22433000|2018-09-30
+#|3690|株式会社イルグルム|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-09-30 · 9 FYs
+B|2018|Marketing platform|1530402000|-120894000|2018-09-30
+B|2018|Commercial distribution platform|274483000|22433000|2018-09-30
 B|2019|Marketing platform|1951112000|46051000|2019-09-30
 B|2019|Commercial distribution platform|253269000|38885000|2019-09-30
 B|2020|Marketing platform|2317866000|198548000|2020-09-30

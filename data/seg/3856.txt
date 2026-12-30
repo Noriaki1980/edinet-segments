@@ -1,16 +1,16 @@
-#|3856|Abalance株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2019|IT business, Reportable segments [member]|172269000|62676000|2019-06-30
-B|2019|Sales of construction equipment business, Reportable segments [member]|595642000|2678000|2019-06-30
-B|2019|Green energy, Reportable segment [member]|5177920000|931937000|2019-06-30
+#|3856|Abalance株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2019|IT business|172269000|62676000|2019-06-30
+B|2019|Sales of construction equipment business|595642000|2678000|2019-06-30
+B|2019|Green energy|5177920000|931937000|2019-06-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|38868000|-20219000|2019-06-30
-B|2020|IT business, Reportable segments [member]|58543000|-40715000|2020-06-30
-B|2020|Sales of construction equipment business, Reportable segments [member]|257874000|-49505000|2020-06-30
-B|2020|Green energy, Reportable segment [member]|6248778000|817141000|2020-06-30
+B|2020|IT business|58543000|-40715000|2020-06-30
+B|2020|Sales of construction equipment business|257874000|-49505000|2020-06-30
+B|2020|Green energy|6248778000|817141000|2020-06-30
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|112837000|-6317000|2020-06-30
-B|2021|Solar panel manufacturing business, Reportable segment [member]|21013000000|731000000|2021-06-30
-B|2021|Green energy, Reportable segment [member]|5311000000|1005000000|2021-06-30
-B|2021|IT business, Reportable segments [member]|50000000|16000000|2021-06-30
-B|2021|Photocatalytic business, Reportable segment [member]|170000000|32000000|2021-06-30
+B|2021|Solar panel manufacturing business|21013000000|731000000|2021-06-30
+B|2021|Green energy|5311000000|1005000000|2021-06-30
+B|2021|IT business|50000000|16000000|2021-06-30
+B|2021|Photocatalytic business|170000000|32000000|2021-06-30
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|355000000|-54000000|2021-06-30
 B|2022|Solar panel manufacturing business|81501000000|1238000000|2022-06-30
 B|2022|Green energy|10234000000|1204000000|2022-06-30
@@ -18,7 +18,7 @@ B|2022|IT business|292000000|7000000|2022-06-30
 B|2022|Photocatalytic business|80000000|-17000000|2022-06-30
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|326000000|-45000000|2022-06-30
 B|2023|Green energy|10130000000|1837000000|2023-06-30
-B|2023|Solar panel manufacturing business, Reportable segment [member]|206568000000|12701000000|2023-06-30
+B|2023|Solar panel manufacturing business|206568000000|12701000000|2023-06-30
 B|2023|IT business|600000000|47000000|2023-06-30
 B|2023|Photocatalytic business|40000000|-40000000|2023-06-30
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|75000000|-120000000|2023-06-30
@@ -33,6 +33,6 @@ B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Ge
 B|2025|Green energy|7441000000|752000000|2025-03-31
 B|2025|Solar panel manufacturing business|64348000000|3489000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|626000000|-10000000|2025-03-31
-B|2026|Green energy, Reportable segment [member]|7879000000|803000000|2026-03-31
+B|2026|Green energy|7879000000|803000000|2026-03-31
 B|2026|Solar panel manufacturing business|111768000000|13952000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|522000000|-139000000|2026-03-31

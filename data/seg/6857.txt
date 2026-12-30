@@ -1,4 +1,4 @@
-#|6857|株式会社アドバンテスト|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|6857|株式会社アドバンテスト|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Semiconductor and Component Test System Business|140864000000|28917000000|2018-03-31
 B|2018|Mechatronics System Business|35893000000|-2738000000|2018-03-31
 B|2018|Services, Support and Others|30466000000|4197000000|2018-03-31

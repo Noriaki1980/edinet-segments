@@ -1,23 +1,23 @@
 #|9263|株式会社ビジョナリーホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2023-04-30 · 6 FYs
-B|2018|Eyewear retailing, Reportable segments[member]|21285560000|893117000|2018-04-30
-B|2018|Electronic commerce, Reportable segment [member]|489574000|76067000|2018-04-30
+B|2018|Eyewear retailing|21285560000|893117000|2018-04-30
+B|2018|Electronic commerce|489574000|76067000|2018-04-30
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1059000|-40827000|2018-04-30
-B|2019|Retailing business, Reportable segment [member]|25291267000|1375720000|2019-04-30
-B|2019|Electronic commerce, Reportable segment [member]|581178000|87647000|2019-04-30
-B|2019|Wholesale business, Reportable segment [member]|605762000|170940000|2019-04-30
+B|2019|Retailing business|25291267000|1375720000|2019-04-30
+B|2019|Electronic commerce|581178000|87647000|2019-04-30
+B|2019|Wholesale business|605762000|170940000|2019-04-30
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7409000|-102378000|2019-04-30
-B|2020|Retailing business, Reportable segment [member]|25591060000|526519000|2020-04-30
-B|2020|Wholesale business, Reportable segment [member]|1051409000|-4975000|2020-04-30
-B|2020|Electronic commerce, Reportable segment [member]|685047000|147346000|2020-04-30
-B|2020|Wearable device business, Reportable segment [member]|10885000|-72201000|2020-04-30
-B|2021|Retailing business, Reportable segment [member]|24457602000|1397488000|2021-04-30
-B|2021|Electronic commerce, Reportable segment [member]|736872000|126008000|2021-04-30
-B|2021|Wholesale business, Reportable segment [member]|855939000|-80438000|2021-04-30
+B|2020|Retailing business|25591060000|526519000|2020-04-30
+B|2020|Wholesale business|1051409000|-4975000|2020-04-30
+B|2020|Electronic commerce|685047000|147346000|2020-04-30
+B|2020|Wearable device business|10885000|-72201000|2020-04-30
+B|2021|Retailing business|24457602000|1397488000|2021-04-30
+B|2021|Electronic commerce|736872000|126008000|2021-04-30
+B|2021|Wholesale business|855939000|-80438000|2021-04-30
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8956000|-14077000|2021-04-30
-B|2022|Retailing business, Reportable segment [member]|24192289000|1457110000|2022-04-30
-B|2022|Wholesale business, Reportable segment [member]|1010749000|145795000|2022-04-30
-B|2022|Electronic commerce, Reportable segment [member]|861359000|263937000|2022-04-30
+B|2022|Retailing business|24192289000|1457110000|2022-04-30
+B|2022|Wholesale business|1010749000|145795000|2022-04-30
+B|2022|Electronic commerce|861359000|263937000|2022-04-30
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4338000|1992000|2022-04-30
-B|2023|Retailing business, Reportable segment [member]|24916767000|1719688000|2023-04-30
+B|2023|Retailing business|24916767000|1719688000|2023-04-30
 B|2023|Electronic commerce|871940000|367914000|2023-04-30
 B|2023|Wholesale business|1212763000|210222000|2023-04-30

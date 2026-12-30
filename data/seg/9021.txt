@@ -1,7 +1,7 @@
-#|9021|西日本旅客鉄道株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Transportation, Reportable segments [member]|950887000000|130319000000|2018-03-31
-B|2018|Logistics, Reportable segments [member]|239822000000|7294000000|2018-03-31
-B|2018|Real estate, Reportable segments [member]|139680000000|35792000000|2018-03-31
+#|9021|西日本旅客鉄道株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Transportation|950887000000|130319000000|2018-03-31
+B|2018|Logistics|239822000000|7294000000|2018-03-31
+B|2018|Real estate|139680000000|35792000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|170055000000|19962000000|2018-03-31
 B|2019|Transportation|953913000000|136287000000|2019-03-31
 B|2019|Logistics|245525000000|6142000000|2019-03-31

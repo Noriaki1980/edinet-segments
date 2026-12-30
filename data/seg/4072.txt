@@ -1,4 +1,4 @@
-#|4072|株式会社電算システムホールディングス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 5 FYs
+#|4072|株式会社電算システムホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 5 FYs
 B|2021|information technology service|30685000000|2307000000|2021-12-31
 B|2021|collection agency services|19670000000|899000000|2021-12-31
 B|2022|information technology service|31385000000|1585000000|2022-12-31

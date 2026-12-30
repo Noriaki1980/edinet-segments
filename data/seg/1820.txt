@@ -1,34 +1,34 @@
-#|1820|西松建設株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Civil engineering, Reportable segments [member]|95807000000|9527000000|2018-03-31
-B|2018|Building construction, Reportable segments [member]|179777000000|11281000000|2018-03-31
-B|2018|Development and Real estate business, Reportable segment [member]|8827000000|1944000000|2018-03-31
-B|2019|Development and Real estate business, Reportable segment [member]|9339000000|1812000000|2019-03-31
-B|2019|Civil engineering, Reportable segments [member]|117982000000|9389000000|2019-03-31
-B|2019|Building construction, Reportable segments [member]|221997000000|13742000000|2019-03-31
-B|2020|Development and Real estate business, Reportable segment [member]|9586000000|1964000000|2020-03-31
-B|2020|Civil engineering, Reportable segments [member]|141177000000|15526000000|2020-03-31
-B|2020|Building construction, Reportable segments [member]|240856000000|7832000000|2020-03-31
-B|2021|Development and Real estate business, Reportable segment [member]|11992000000|3347000000|2021-03-31
-B|2021|Civil engineering, Reportable segments [member]|127397000000|8410000000|2021-03-31
-B|2021|Building construction, Reportable segments [member]|196851000000|9198000000|2021-03-31
-B|2022|Development and Real estate business, Reportable segment [member]|17517000000|4779000000|2022-03-31
-B|2022|Civil engineering, Reportable segments [member]|121973000000|12356000000|2022-03-31
-B|2022|Building construction, Reportable segments [member]|184263000000|6404000000|2022-03-31
+#|1820|西松建設株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Civil engineering|95807000000|9527000000|2018-03-31
+B|2018|Building construction|179777000000|11281000000|2018-03-31
+B|2018|Development and Real estate business|8827000000|1944000000|2018-03-31
+B|2019|Development and Real estate business|9339000000|1812000000|2019-03-31
+B|2019|Civil engineering|117982000000|9389000000|2019-03-31
+B|2019|Building construction|221997000000|13742000000|2019-03-31
+B|2020|Development and Real estate business|9586000000|1964000000|2020-03-31
+B|2020|Civil engineering|141177000000|15526000000|2020-03-31
+B|2020|Building construction|240856000000|7832000000|2020-03-31
+B|2021|Development and Real estate business|11992000000|3347000000|2021-03-31
+B|2021|Civil engineering|127397000000|8410000000|2021-03-31
+B|2021|Building construction|196851000000|9198000000|2021-03-31
+B|2022|Development and Real estate business|17517000000|4779000000|2022-03-31
+B|2022|Civil engineering|121973000000|12356000000|2022-03-31
+B|2022|Building construction|184263000000|6404000000|2022-03-31
 B|2023|Development and Real estate business|32461000000|10343000000|2023-03-31
 B|2023|Civil engineering|119810000000|7722000000|2023-03-31
 B|2023|Building construction|187485000000|-5426000000|2023-03-31
 B|2024|Civil engineering|106963000000|11100000000|2024-03-31
 B|2024|Building construction|235195000000|348000000|2024-03-31
-B|2024|International Business, Reportable segment [member]|30884000000|-553000000|2024-03-31
+B|2024|International Business|30884000000|-553000000|2024-03-31
 B|2024|Asset Value-Added Business|28380000000|8899000000|2024-03-31
 B|2024|Regional Environmental Solutions Business|209000000|-821000000|2024-03-31
 B|2025|Civil engineering|107994000000|8839000000|2025-03-31
 B|2025|Building construction|193154000000|6421000000|2025-03-31
-B|2025|International Business, Reportable segment [member]|38317000000|-802000000|2025-03-31
+B|2025|International Business|38317000000|-802000000|2025-03-31
 B|2025|Asset Value-Added Business|26808000000|7479000000|2025-03-31
 B|2025|Regional Environmental Solutions Business|535000000|-734000000|2025-03-31
 B|2026|Civil engineering|121904000000|9120000000|2026-03-31
-B|2026|Building construction, Reportable segments [member]|216729000000|13790000000|2026-03-31
+B|2026|Building construction|216729000000|13790000000|2026-03-31
 B|2026|International Business|31630000000|-2363000000|2026-03-31
 B|2026|Asset Value-Added Business|25016000000|7730000000|2026-03-31
-B|2026|Regional Environmental Solutions Business, Reportable segment [member]|748000000|-805000000|2026-03-31
+B|2026|Regional Environmental Solutions Business|748000000|-805000000|2026-03-31

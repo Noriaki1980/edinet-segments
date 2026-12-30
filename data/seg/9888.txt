@@ -1,16 +1,16 @@
-#|9888|株式会社ＵＥＸ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Sale of stainless steel and other metal materials, Reportable segments[member]|45101466000|1322400000|2018-03-31
-B|2018|Manufacturing and sale of stainless steel and other metal processed products, Reportable segments[member]|1074663000|133669000|2018-03-31
-B|2018|Manufacturing and sale of machinery and engineering, Reportable segments[member]|1185733000|81108000|2018-03-31
-B|2019|Sale of stainless steel and other metal materials, Reportable segments[member]|47524155000|1225677000|2019-03-31
-B|2019|Manufacturing and sale of stainless steel and other metal processed products, Reportable segments[member]|1117545000|162105000|2019-03-31
-B|2019|Manufacturing and sale of machinery and engineering, Reportable segments[member]|896965000|78975000|2019-03-31
-B|2020|Sale of stainless steel and other metal materials, Reportable segments[member]|54530945000|855998000|2020-03-31
-B|2020|Manufacturing and sale of stainless steel and other metal processed products, Reportable segments[member]|1106295000|179851000|2020-03-31
-B|2020|Manufacturing and sale of machinery and engineering, Reportable segments[member]|795561000|73963000|2020-03-31
-B|2021|Sale of stainless steel and other metal materials, Reportable segments[member]|47559166000|247042000|2021-03-31
-B|2021|Manufacturing and sale of stainless steel and other metal processed products, Reportable segments[member]|1045880000|121503000|2021-03-31
-B|2021|Manufacturing and sale of machinery and engineering, Reportable segments[member]|774347000|77125000|2021-03-31
+#|9888|株式会社ＵＥＸ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Sale of stainless steel and other metal materials|45101466000|1322400000|2018-03-31
+B|2018|Manufacturing and sale of stainless steel and other metal processed products|1074663000|133669000|2018-03-31
+B|2018|Manufacturing and sale of machinery and engineering|1185733000|81108000|2018-03-31
+B|2019|Sale of stainless steel and other metal materials|47524155000|1225677000|2019-03-31
+B|2019|Manufacturing and sale of stainless steel and other metal processed products|1117545000|162105000|2019-03-31
+B|2019|Manufacturing and sale of machinery and engineering|896965000|78975000|2019-03-31
+B|2020|Sale of stainless steel and other metal materials|54530945000|855998000|2020-03-31
+B|2020|Manufacturing and sale of stainless steel and other metal processed products|1106295000|179851000|2020-03-31
+B|2020|Manufacturing and sale of machinery and engineering|795561000|73963000|2020-03-31
+B|2021|Sale of stainless steel and other metal materials|47559166000|247042000|2021-03-31
+B|2021|Manufacturing and sale of stainless steel and other metal processed products|1045880000|121503000|2021-03-31
+B|2021|Manufacturing and sale of machinery and engineering|774347000|77125000|2021-03-31
 B|2022|Sale of stainless steel and other metal materials|43624608000|1922557000|2022-03-31
 B|2022|Manufacturing and sale of stainless steel and other metal processed products|1174645000|149959000|2022-03-31
 B|2022|Manufacturing and sale of machinery and engineering|725220000|47901000|2022-03-31
@@ -19,10 +19,10 @@ B|2023|Manufacturing and sale of stainless steel and other metal processed produ
 B|2023|Manufacturing and sale of machinery and engineering|554871000|5206000|2023-03-31
 B|2024|Sale of stainless steel and other metal materials|50182457000|2037057000|2024-03-31
 B|2024|Manufacturing and sale of stainless steel and other metal processed products|1413408000|43837000|2024-03-31
-B|2024|Manufacturing and sale of machinery and engineering, Reportable segments[member]|517536000|4079000|2024-03-31
+B|2024|Manufacturing and sale of machinery and engineering|517536000|4079000|2024-03-31
 B|2025|Sale of stainless steel and other metal materials|48096489000|1682161000|2025-03-31
-B|2025|Manufacturing and sale of stainless steel and other metal processed products, Reportable segments[member]|1281184000|25306000|2025-03-31
+B|2025|Manufacturing and sale of stainless steel and other metal processed products|1281184000|25306000|2025-03-31
 B|2025|Manufacturing and sale of machinery and engineering|903317000|61004000|2025-03-31
-B|2026|Sale of stainless steel and other metal materials, Reportable segments[member]|47391595000|1203852000|2026-03-31
+B|2026|Sale of stainless steel and other metal materials|47391595000|1203852000|2026-03-31
 B|2026|Manufacturing and sale of stainless steel and other metal processed products|1262444000|-32254000|2026-03-31
 B|2026|Manufacturing and sale of machinery and engineering|1070920000|118425000|2026-03-31

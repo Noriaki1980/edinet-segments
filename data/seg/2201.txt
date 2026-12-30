@@ -1,36 +1,36 @@
-#|2201|森永製菓株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Grocery manufacturing, Reportable segments [member]|195788000000|19276000000|2018-03-31
-B|2018|Grocery wholesale, Reportable segments [member]|6686000000|534000000|2018-03-31
-B|2018|Real estate and service, Reportable segments [member]|2036000000|722000000|2018-03-31
+#|2201|森永製菓株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Grocery manufacturing|195788000000|19276000000|2018-03-31
+B|2018|Grocery wholesale|6686000000|534000000|2018-03-31
+B|2018|Real estate and service|2036000000|722000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|511000000|68000000|2018-03-31
-B|2019|Grocery manufacturing, Reportable segments [member]|196216000000|19608000000|2019-03-31
+B|2019|Grocery manufacturing|196216000000|19608000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|578000000|93000000|2019-03-31
-B|2019|Grocery wholesale, Reportable segments [member]|6664000000|536000000|2019-03-31
-B|2019|Real estate and service, Reportable segments [member]|1909000000|835000000|2019-03-31
-B|2020|Grocery manufacturing, Reportable segments [member]|200117000000|20836000000|2020-03-31
+B|2019|Grocery wholesale|6664000000|536000000|2019-03-31
+B|2019|Real estate and service|1909000000|835000000|2019-03-31
+B|2020|Grocery manufacturing|200117000000|20836000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|624000000|126000000|2020-03-31
-B|2020|Grocery wholesale, Reportable segments [member]|6234000000|461000000|2020-03-31
-B|2020|Real estate and service, Reportable segments [member]|1901000000|824000000|2020-03-31
-B|2021|Grocery manufacturing, Reportable segments [member]|191878000000|18795000000|2021-03-31
+B|2020|Grocery wholesale|6234000000|461000000|2020-03-31
+B|2020|Real estate and service|1901000000|824000000|2020-03-31
+B|2021|Grocery manufacturing|191878000000|18795000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|636000000|190000000|2021-03-31
-B|2021|Grocery wholesale, Reportable segments [member]|5649000000|280000000|2021-03-31
-B|2021|Real estate and service, Reportable segments [member]|1825000000|790000000|2021-03-31
-B|2022|Grocery manufacturing, Reportable segments [member]|172750000000|17439000000|2022-03-31
+B|2021|Grocery wholesale|5649000000|280000000|2021-03-31
+B|2021|Real estate and service|1825000000|790000000|2021-03-31
+B|2022|Grocery manufacturing|172750000000|17439000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|649000000|179000000|2022-03-31
 B|2022|Grocery wholesale|5935000000|346000000|2022-03-31
 B|2022|Real estate and service|1915000000|873000000|2022-03-31
 B|2023|Grocery manufacturing|185491000000|14828000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|679000000|103000000|2023-03-31
 B|2023|Grocery wholesale|6277000000|274000000|2023-03-31
-B|2023|Real estate and service, Reportable segments [member]|1924000000|847000000|2023-03-31
+B|2023|Real estate and service|1924000000|847000000|2023-03-31
 B|2024|Grocery manufacturing|203810000000|19909000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|737000000|142000000|2024-03-31
 B|2024|Grocery wholesale|6909000000|377000000|2024-03-31
 B|2024|Real estate and service|1911000000|834000000|2024-03-31
-B|2025|Grocery manufacturing, Reportable segments [member]|217578000000|19862000000|2025-03-31
+B|2025|Grocery manufacturing|217578000000|19862000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|817000000|165000000|2025-03-31
-B|2025|Grocery wholesale, Reportable segments [member]|8690000000|1441000000|2025-03-31
-B|2025|Real estate and service, Reportable segments [member]|1870000000|801000000|2025-03-31
+B|2025|Grocery wholesale|8690000000|1441000000|2025-03-31
+B|2025|Real estate and service|1870000000|801000000|2025-03-31
 B|2026|Grocery manufacturing|225167000000|22327000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|809000000|145000000|2026-03-31
 B|2026|Grocery wholesale|8798000000|690000000|2026-03-31

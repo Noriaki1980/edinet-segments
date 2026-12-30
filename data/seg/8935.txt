@@ -1,4 +1,4 @@
-#|8935|株式会社ＦＪネクストホールディングス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|8935|株式会社ＦＪネクストホールディングス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|real estate development business|59570000000|5915000000|2018-03-31
 B|2018|real estate management business|2336000000|858000000|2018-03-31
 B|2018|construction business|4251000000|386000000|2018-03-31

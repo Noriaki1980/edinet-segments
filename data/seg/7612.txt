@@ -1,6 +1,6 @@
 #|7612|株式会社Ｎｕｔｓ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2019-03-31 · 2 FYs
-B|2018|Contents, Reportable segments [member]|35575000|-168100000|2018-03-31
-B|2018|Amusement, Reportable segments [member]|111431000|-3975000|2018-03-31
-B|2019|Contents, Reportable segments [member]|22962000|-5310000|2019-03-31
-B|2019|Amusement, Reportable segments [member]|79476000|11441000|2019-03-31
-B|2019|Business Alliance, Reportable segment [member]|18850000|-31956000|2019-03-31
+B|2018|Contents|35575000|-168100000|2018-03-31
+B|2018|Amusement|111431000|-3975000|2018-03-31
+B|2019|Contents|22962000|-5310000|2019-03-31
+B|2019|Amusement|79476000|11441000|2019-03-31
+B|2019|Business Alliance|18850000|-31956000|2019-03-31

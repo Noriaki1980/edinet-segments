@@ -1,35 +1,35 @@
-#|5334|日本特殊陶業株式会社|IFRS|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Automotive components, Reportable segments [member]|348198000000|68098000000|2018-03-31
-B|2018|Semiconductor, Technical ceramics, Reportable segments [member]|17901000000|-2571000000|2018-03-31
-B|2018|Ceramics, Technical ceramics, Reportable segments [member]|39834000000|1589000000|2018-03-31
-B|2018|Technical ceramics, Reportable segments [member]|57735000000|-982000000|2018-03-31
+#|5334|日本特殊陶業株式会社|IFRS|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Automotive components|348198000000|68098000000|2018-03-31
+B|2018|Semiconductor, Technical ceramics|17901000000|-2571000000|2018-03-31
+B|2018|Ceramics, Technical ceramics|39834000000|1589000000|2018-03-31
+B|2018|Technical ceramics|57735000000|-982000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3977000000|163000000|2018-03-31
-B|2019|Automotive components, Reportable segments [member]|356680000000|61196000000|2019-03-31
-B|2019|Semiconductor, Technical ceramics, Reportable segments [member]|17075000000|-1554000000|2019-03-31
-B|2019|Ceramics, Technical ceramics, Reportable segments [member]|40677000000|2796000000|2019-03-31
-B|2019|Technical ceramics, Reportable segments [member]|57753000000|1241000000|2019-03-31
+B|2019|Automotive components|356680000000|61196000000|2019-03-31
+B|2019|Semiconductor, Technical ceramics|17075000000|-1554000000|2019-03-31
+B|2019|Ceramics, Technical ceramics|40677000000|2796000000|2019-03-31
+B|2019|Technical ceramics|57753000000|1241000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10579000000|-3765000000|2019-03-31
-B|2020|Automotive components, Reportable segment [member]|348711000000|51757000000|2020-03-31
-B|2020|Semiconductor, Technical ceramics, Reportable segment [member]|16517000000|538000000|2020-03-31
-B|2020|Ceramics, Technical ceramics, Reportable segment [member]|35702000000|-1014000000|2020-03-31
-B|2020|Technical ceramics, Reportable segment [member]|52220000000|-475000000|2020-03-31
+B|2020|Automotive components|348711000000|51757000000|2020-03-31
+B|2020|Semiconductor, Technical ceramics|16517000000|538000000|2020-03-31
+B|2020|Ceramics, Technical ceramics|35702000000|-1014000000|2020-03-31
+B|2020|Technical ceramics|52220000000|-475000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|25141000000|-2834000000|2020-03-31
-B|2021|Automotive components, Reportable segment [member]|338612000000|56633000000|2021-03-31
-B|2021|Ceramic components, Reportable segment [member]|38915000000|1849000000|2021-03-31
-B|2021|Medical components, Reportable segment [member]|24805000000|-1184000000|2021-03-31
-B|2021|New Business components, Reportable segment [member]|19905000000|-10434000000|2021-03-31
+B|2021|Automotive components|338612000000|56633000000|2021-03-31
+B|2021|Ceramic components|38915000000|1849000000|2021-03-31
+B|2021|Medical components|24805000000|-1184000000|2021-03-31
+B|2021|New Business components|19905000000|-10434000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5307000000|526000000|2021-03-31
-B|2022|Automotive components, Reportable segment [member]|387775000000|74342000000|2022-03-31
-B|2022|New Business components, Reportable segment [member]|4600000000|-13605000000|2022-03-31
-B|2022|Ceramic components, Reportable segment [member]|93423000000|14683000000|2022-03-31
+B|2022|Automotive components|387775000000|74342000000|2022-03-31
+B|2022|New Business components|4600000000|-13605000000|2022-03-31
+B|2022|Ceramic components|93423000000|14683000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5934000000|92000000|2022-03-31
-B|2023|Automotive components, Reportable segment [member]|443980000000|93260000000|2023-03-31
-B|2023|New Business components, Reportable segment [member]|4487000000|-17092000000|2023-03-31
-B|2023|Ceramic components, Reportable segment [member]|108787000000|11005000000|2023-03-31
+B|2023|Automotive components|443980000000|93260000000|2023-03-31
+B|2023|New Business components|4487000000|-17092000000|2023-03-31
+B|2023|Ceramic components|108787000000|11005000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5303000000|2045000000|2023-03-31
-B|2024|Automotive components, Reportable segment [member]|505355000000|121245000000|2024-03-31
-B|2024|Ceramic components, Reportable segment [member]|95810000000|-591000000|2024-03-31
-B|2024|New Business components, Reportable segment [member]|5143000000|-13247000000|2024-03-31
+B|2024|Automotive components|505355000000|121245000000|2024-03-31
+B|2024|Ceramic components|95810000000|-591000000|2024-03-31
+B|2024|New Business components|5143000000|-13247000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8177000000|184000000|2024-03-31
 B|2025|Automotive components|538894000000|140856000000|2025-03-31
 B|2025|Ceramic components|100141000000|39000000|2025-03-31

@@ -1,23 +1,23 @@
-#|3808|株式会社オーケーウェブ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2022-06-30 · 7 FYs
-B|2016|Social media, Reportable segments [member]|466162000|-83870000|2016-06-30
-B|2016|Enterprise solution, Reportable segments [member]|1213499000|633451000|2016-06-30
-B|2016|Multilingual CRM, Reportable segments[member]|730652000|105842000|2016-06-30
-B|2017|Social media, Reportable segments [member]|446137000|-28081000|2017-06-30
-B|2017|Enterprise solution, Reportable segments [member]|1310007000|682495000|2017-06-30
-B|2017|Multilingual CRM, Reportable segments[member]|655578000|160976000|2017-06-30
-B|2018|Knowledge Intelligence, Reportable segments [member]|675178000|13716000|2018-06-30
-B|2018|Enterprise solution, Reportable segments [member]|1388957000|745249000|2018-06-30
-B|2018|Multilingual CRM, Reportable segments[member]|617233000|165404000|2018-06-30
-B|2018|Fintech, Reportable segment [member]|1105400000|1041750000|2018-06-30
-B|2019|Consumer Service, Reportable segment [member]|718822000|150401000|2019-06-30
-B|2019|Enterprise Solution, Reportable segment [member]|1842805000|906560000|2019-06-30
-B|2019|Inbound Solution, Reportable segment [member]|846268000|209581000|2019-06-30
-B|2019|Fintech, Reportable segment [member]|1484462000|1048205000|2019-06-30
+#|3808|株式会社オーケーウェブ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2022-06-30 · 7 FYs
+B|2016|Social media|466162000|-83870000|2016-06-30
+B|2016|Enterprise solution|1213499000|633451000|2016-06-30
+B|2016|Multilingual CRM|730652000|105842000|2016-06-30
+B|2017|Social media|446137000|-28081000|2017-06-30
+B|2017|Enterprise solution|1310007000|682495000|2017-06-30
+B|2017|Multilingual CRM|655578000|160976000|2017-06-30
+B|2018|Knowledge Intelligence|675178000|13716000|2018-06-30
+B|2018|Enterprise solution|1388957000|745249000|2018-06-30
+B|2018|Multilingual CRM|617233000|165404000|2018-06-30
+B|2018|Fintech|1105400000|1041750000|2018-06-30
+B|2019|Consumer Service|718822000|150401000|2019-06-30
+B|2019|Enterprise Solution|1842805000|906560000|2019-06-30
+B|2019|Inbound Solution|846268000|209581000|2019-06-30
+B|2019|Fintech|1484462000|1048205000|2019-06-30
 B|2019|Adjustments|0|-1243551000|2019-06-30
-B|2020|Solution, Reportable segment [member]|2305410000|583616000|2020-06-30
-B|2020|Inbound Solution, Reportable segment [member]|934044000|162115000|2020-06-30
-B|2020|Fintech, Reportable segment [member]|1556063000|-327277000|2020-06-30
-B|2021|Solution, Reportable segment [member]|2131788000|910807000|2021-06-30
-B|2021|Platform, Reportable segment [member]|64887000|-583546000|2021-06-30
-B|2022|Platform, Reportable segment [member]|795470000|-667689000|2022-06-30
+B|2020|Solution|2305410000|583616000|2020-06-30
+B|2020|Inbound Solution|934044000|162115000|2020-06-30
+B|2020|Fintech|1556063000|-327277000|2020-06-30
+B|2021|Solution|2131788000|910807000|2021-06-30
+B|2021|Platform|64887000|-583546000|2021-06-30
+B|2022|Platform|795470000|-667689000|2022-06-30
 B|2022|BSP|37003000|-134861000|2022-06-30

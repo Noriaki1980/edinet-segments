@@ -1,12 +1,12 @@
-#|3544|サツドラホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-05-15 · 8 FYs
-B|2019|Retail business, Reportable segment [member]|84175000000|384000000|2019-05-15
-B|2019|IT solution business, Reportable segment [member]|321000000|-23000000|2019-05-15
+#|3544|サツドラホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-05-15 · 8 FYs
+B|2019|Retail business|84175000000|384000000|2019-05-15
+B|2019|IT solution business|321000000|-23000000|2019-05-15
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|152000000|11000000|2019-05-15
-B|2020|Retail business, Reportable segment [member]|88924000000|763000000|2020-05-15
-B|2020|IT solution business, Reportable segment [member]|102000000|-55000000|2020-05-15
+B|2020|Retail business|88924000000|763000000|2020-05-15
+B|2020|IT solution business|102000000|-55000000|2020-05-15
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|277000000|-30000000|2020-05-15
-B|2021|Retail business, Reportable segment [member]|82726000000|590000000|2021-05-15
-B|2021|IT solution business, Reportable segment [member]|98000000|19000000|2021-05-15
+B|2021|Retail business|82726000000|590000000|2021-05-15
+B|2021|IT solution business|98000000|19000000|2021-05-15
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|416000000|-22000000|2021-05-15
 B|2022|Retail business|81998000000|659000000|2022-05-15
 B|2022|IT solution business|151000000|34000000|2022-05-15

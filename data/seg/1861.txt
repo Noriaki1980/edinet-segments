@@ -1,4 +1,4 @@
-#|1861|株式会社熊谷組|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|1861|株式会社熊谷組|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|Civil engineering works|106805000000|5826000000|2018-03-31
 B|2018|Building construction works|187718000000|12119000000|2018-03-31
 B|2018|subsidiaries|79495000000|5077000000|2018-03-31

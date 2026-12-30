@@ -1,10 +1,10 @@
 #|6852|株式会社テクノ・セブン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2020-03-31 · 4 FYs
-B|2017|System/Software, Reportable segments [member]|1949430000|254985000|2017-03-31
-B|2017|Business and office equipment, Reportable segments [member]|843048000|53843000|2017-03-31
-B|2017|Leasing, Reportable segments [member]|128467000|40852000|2017-03-31
-B|2018|System/Software, Reportable segments [member]|1862072000|265221000|2018-03-31
-B|2018|Business and office equipment, Reportable segments [member]|865055000|45303000|2018-03-31
-B|2018|Leasing, Reportable segments [member]|140149000|58450000|2018-03-31
+B|2017|System/Software|1949430000|254985000|2017-03-31
+B|2017|Business and office equipment|843048000|53843000|2017-03-31
+B|2017|Leasing|128467000|40852000|2017-03-31
+B|2018|System/Software|1862072000|265221000|2018-03-31
+B|2018|Business and office equipment|865055000|45303000|2018-03-31
+B|2018|Leasing|140149000|58450000|2018-03-31
 B|2019|Leasing|138188000|58898000|2019-03-31
 B|2019|System/Software|2054879000|249232000|2019-03-31
 B|2019|Business and office equipment|813639000|43670000|2019-03-31

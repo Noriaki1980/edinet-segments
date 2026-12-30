@@ -1,4 +1,4 @@
-#|5248|株式会社テクノロジーズ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-01-31 · 5 FYs
+#|5248|株式会社テクノロジーズ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-01-31 · 5 FYs
 B|2022|IT solution business|767960000|111432000|2022-01-31
 B|2022|SaaS business|21321000|-50762000|2022-01-31
 B|2023|IT solution business|999813000|257563000|2023-01-31
@@ -7,7 +7,7 @@ B|2024|IT solution business|951095000|69363000|2024-01-31
 B|2024|Renewable energy solution business|6027144000|916407000|2024-01-31
 B|2024|SaaS business|151295000|-143271000|2024-01-31
 B|2025|Renewable energy solution business|12569647000|1691797000|2025-01-31
-B|2025|IT solution business, Reportable segment [member]|1168408000|193021000|2025-01-31
+B|2025|IT solution business|1168408000|193021000|2025-01-31
 B|2025|SaaS business|162224000|-146039000|2025-01-31
 B|2026|Renewable energy solution business|8708702000|1857518000|2026-01-31
 B|2026|IT solution business|1126998000|64748000|2026-01-31

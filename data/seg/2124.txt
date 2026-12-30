@@ -1,24 +1,24 @@
-#|2124|株式会社 ジェイ エイ シー リクルートメント|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Tokyo Office, Reportable segments [member]|9904000000||2017-12-31
-B|2017|Kita-Kanto Office, Reportable segments [member]|30000000||2017-12-31
-B|2017|Yokohama Office, Reportable segments [member]|790000000||2017-12-31
-B|2017|Nagoya Office, Reportable segments [member]|758000000||2017-12-31
-B|2017|Shizuoka Office, Reportable segments [member]|143000000||2017-12-31
-B|2017|Osaka Office, Reportable segments [member]|2769000000||2017-12-31
-B|2017|Kyoto Office, Reportable segments [member]|414000000||2017-12-31
-B|2017|Kobe Office, Reportable segments [member]|363000000||2017-12-31
-B|2017|Chugoku Office, Reportable segments [member]|95000000||2017-12-31
-B|2017|JAC International, Reportable segments [member]|433000000||2017-12-31
-B|2017|CC Consulting, Reportable segments [member]|340000000||2017-12-31
-B|2018|Local Recruitment Business, Reportable segment [member]|18725000000||2018-12-31
-B|2018|Local Recruitment Advertising Business, Reportable segment [member]|325000000||2018-12-31
-B|2018|Overseas Business, Reportable segment [member]|4013000000||2018-12-31
-B|2019|Local Recruitment Business, Reportable segment [member]|20846000000||2019-12-31
-B|2019|Local Recruitment Advertising Business, Reportable segment [member]|347000000||2019-12-31
-B|2019|Overseas Business, Reportable segment [member]|2976000000||2019-12-31
-B|2020|Local Recruitment Business, Reportable segment [member]|19394000000||2020-12-31
-B|2020|Local Recruitment Advertising Business, Reportable segment [member]|228000000||2020-12-31
-B|2020|Overseas Business, Reportable segment [member]|1991000000||2020-12-31
+#|2124|株式会社 ジェイ エイ シー リクルートメント|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Tokyo Office|9904000000||2017-12-31
+B|2017|Kita-Kanto Office|30000000||2017-12-31
+B|2017|Yokohama Office|790000000||2017-12-31
+B|2017|Nagoya Office|758000000||2017-12-31
+B|2017|Shizuoka Office|143000000||2017-12-31
+B|2017|Osaka Office|2769000000||2017-12-31
+B|2017|Kyoto Office|414000000||2017-12-31
+B|2017|Kobe Office|363000000||2017-12-31
+B|2017|Chugoku Office|95000000||2017-12-31
+B|2017|JAC International|433000000||2017-12-31
+B|2017|CC Consulting|340000000||2017-12-31
+B|2018|Local Recruitment Business|18725000000||2018-12-31
+B|2018|Local Recruitment Advertising Business|325000000||2018-12-31
+B|2018|Overseas Business|4013000000||2018-12-31
+B|2019|Local Recruitment Business|20846000000||2019-12-31
+B|2019|Local Recruitment Advertising Business|347000000||2019-12-31
+B|2019|Overseas Business|2976000000||2019-12-31
+B|2020|Local Recruitment Business|19394000000||2020-12-31
+B|2020|Local Recruitment Advertising Business|228000000||2020-12-31
+B|2020|Overseas Business|1991000000||2020-12-31
 B|2021|Local Recruitment Business|22273000000||2021-12-31
 B|2021|Local Recruitment Advertising Business|246000000||2021-12-31
 B|2021|Overseas Business|2332000000||2021-12-31
@@ -31,6 +31,6 @@ B|2023|Overseas Business|3677000000||2023-12-31
 B|2024|Local Recruitment Business|35009000000||2024-12-31
 B|2024|Local Recruitment Advertising Business|401000000||2024-12-31
 B|2024|Overseas Business|3745000000||2024-12-31
-B|2025|Local Recruitment Business, Reportable segment [member]|41660000000||2025-12-31
+B|2025|Local Recruitment Business|41660000000||2025-12-31
 B|2025|Local Recruitment Advertising Business|397000000||2025-12-31
-B|2025|Overseas Business, Reportable segment [member]|4031000000||2025-12-31
+B|2025|Overseas Business|4031000000||2025-12-31

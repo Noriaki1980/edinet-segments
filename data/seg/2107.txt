@@ -1,17 +1,17 @@
-#|2107|東洋精糖株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2024-03-31 · 8 FYs
-B|2017|Sugar business, Reportable segments [member]|13363000000|1143000000|2017-03-31
-B|2017|Functional ingredients business, Reportable segments [member]|1007000000|68000000|2017-03-31
-B|2018|Sugar business, Reportable segments [member]|12789000000|1130000000|2018-03-31
-B|2018|Functional ingredients business, Reportable segments [member]|1135000000|155000000|2018-03-31
-B|2019|Functional ingredients business, Reportable segments [member]|1176000000|195000000|2019-03-31
-B|2019|Sugar business, Reportable segments [member]|12500000000|1287000000|2019-03-31
-B|2020|Functional ingredients business, Reportable segments [member]|1138000000|175000000|2020-03-31
-B|2020|Sugar business, Reportable segments [member]|12376000000|1372000000|2020-03-31
-B|2021|Functional ingredients business, Reportable segments [member]|1099000000|160000000|2021-03-31
-B|2021|Sugar business, Reportable segments [member]|11808000000|1251000000|2021-03-31
+#|2107|東洋精糖株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
+B|2017|Sugar business|13363000000|1143000000|2017-03-31
+B|2017|Functional ingredients business|1007000000|68000000|2017-03-31
+B|2018|Sugar business|12789000000|1130000000|2018-03-31
+B|2018|Functional ingredients business|1135000000|155000000|2018-03-31
+B|2019|Functional ingredients business|1176000000|195000000|2019-03-31
+B|2019|Sugar business|12500000000|1287000000|2019-03-31
+B|2020|Functional ingredients business|1138000000|175000000|2020-03-31
+B|2020|Sugar business|12376000000|1372000000|2020-03-31
+B|2021|Functional ingredients business|1099000000|160000000|2021-03-31
+B|2021|Sugar business|11808000000|1251000000|2021-03-31
 B|2022|Sugar business|12165000000|1035000000|2022-03-31
 B|2022|Functional ingredients business|1237000000|203000000|2022-03-31
 B|2023|Sugar business|13562000000|801000000|2023-03-31
-B|2023|Functional ingredients business, Reportable segments [member]|1568000000|245000000|2023-03-31
+B|2023|Functional ingredients business|1568000000|245000000|2023-03-31
 B|2024|Sugar business|15623000000|1318000000|2024-03-31
 B|2024|Functional ingredients business|1784000000|343000000|2024-03-31

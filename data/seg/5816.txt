@@ -1,16 +1,16 @@
-#|5816|オーナンバ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Japan, Reportable segments [member]|20751549000|236813000|2017-12-31
-B|2017|Europe and America, Reportable segment [member]|7430873000|109214000|2017-12-31
-B|2017|Asia (Japan excluded), Reportable segments [member]|8250178000|163668000|2017-12-31
-B|2018|Japan, Reportable segments [member]|21154691000|511903000|2018-12-31
-B|2018|Europe and America, Reportable segment [member]|7757179000|9643000|2018-12-31
-B|2018|Asia (Japan excluded), Reportable segments [member]|7518894000|325519000|2018-12-31
-B|2019|Japan, Reportable segments [member]|20543846000|496581000|2019-12-31
-B|2019|Europe and America, Reportable segment [member]|8375457000|-39522000|2019-12-31
-B|2019|Asia (Japan excluded), Reportable segments [member]|6830829000|401502000|2019-12-31
-B|2020|Japan, Reportable segments [member]|17646055000|74372000|2020-12-31
-B|2020|Europe and America, Reportable segment [member]|7268472000|57481000|2020-12-31
-B|2020|Asia (Japan excluded), Reportable segments [member]|6475405000|628901000|2020-12-31
+#|5816|オーナンバ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Japan|20751549000|236813000|2017-12-31
+B|2017|Europe and America|7430873000|109214000|2017-12-31
+B|2017|Asia (Japan excluded)|8250178000|163668000|2017-12-31
+B|2018|Japan|21154691000|511903000|2018-12-31
+B|2018|Europe and America|7757179000|9643000|2018-12-31
+B|2018|Asia (Japan excluded)|7518894000|325519000|2018-12-31
+B|2019|Japan|20543846000|496581000|2019-12-31
+B|2019|Europe and America|8375457000|-39522000|2019-12-31
+B|2019|Asia (Japan excluded)|6830829000|401502000|2019-12-31
+B|2020|Japan|17646055000|74372000|2020-12-31
+B|2020|Europe and America|7268472000|57481000|2020-12-31
+B|2020|Asia (Japan excluded)|6475405000|628901000|2020-12-31
 B|2021|Japan|21435787000|641647000|2021-12-31
 B|2021|Europe and America|8190605000|-179204000|2021-12-31
 B|2021|Asia (Japan excluded)|7326594000|731104000|2021-12-31

@@ -1,4 +1,4 @@
-#|3093|株式会社トレジャー・ファクトリー|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
+#|3093|株式会社トレジャー・ファクトリー|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
 B|2020|Element|18556217000|1997649000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|566970000|70699000|2020-02-28
 B|2020|Element|18556217000|1997649000|2020-02-29

@@ -1,4 +1,4 @@
-#|5741|株式会社ＵＡＣＪ|IFRS|JPY|updated 2026-12-27 · latest FYE 2023-03-31 · 7 FYs
+#|5741|株式会社ＵＡＣＪ|IFRS|JPY|updated 2026-12-28 · latest FYE 2023-03-31 · 7 FYs
 B|2017|Rolled Aluminum Products|398627000000|26763000000|2017-03-31
 B|2017|Wrought Copper Products|31286000000|703000000|2017-03-31
 B|2017|Precision-machined Components and Related Businesses|138403000000|3742000000|2017-03-31

@@ -1,22 +1,22 @@
-#|2292|エスフーズ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
-B|2020|Meat manufacturing and meat wholesale business,Reportable segments[member]|321013000000|10631000000|2020-02-28
-B|2020|Meat retailing business,Reportable segments[member]|21588000000|1031000000|2020-02-28
-B|2020|Meat food service business,Reportable segments[member]|8044000000|319000000|2020-02-28
+#|2292|エスフーズ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Meat manufacturing and meat wholesale business|321013000000|10631000000|2020-02-28
+B|2020|Meat retailing business|21588000000|1031000000|2020-02-28
+B|2020|Meat food service business|8044000000|319000000|2020-02-28
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1325000000|-15000000|2020-02-28
-B|2020|Meat manufacturing and meat wholesale business,Reportable segments[member]|321013000000|10631000000|2020-02-29
-B|2020|Meat retailing business,Reportable segments[member]|21588000000|1031000000|2020-02-29
-B|2020|Meat food service business,Reportable segments[member]|8044000000|319000000|2020-02-29
+B|2020|Meat manufacturing and meat wholesale business|321013000000|10631000000|2020-02-29
+B|2020|Meat retailing business|21588000000|1031000000|2020-02-29
+B|2020|Meat food service business|8044000000|319000000|2020-02-29
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1325000000|-15000000|2020-02-29
-B|2021|Meat manufacturing and meat wholesale business,Reportable segments[member]|296788000000|11964000000|2021-02-28
-B|2021|Meat retailing business,Reportable segments[member]|24128000000|1993000000|2021-02-28
-B|2021|Meat food service business,Reportable segments[member]|5179000000|-331000000|2021-02-28
+B|2021|Meat manufacturing and meat wholesale business|296788000000|11964000000|2021-02-28
+B|2021|Meat retailing business|24128000000|1993000000|2021-02-28
+B|2021|Meat food service business|5179000000|-331000000|2021-02-28
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1383000000|-63000000|2021-02-28
-B|2022|Meat manufacturing and meat wholesale business,Reportable segments[member]|327917000000|16916000000|2022-02-28
-B|2022|Meat retailing business,Reportable segments[member]|24952000000|1670000000|2022-02-28
-B|2022|Meat food service business,Reportable segments[member]|4574000000|-294000000|2022-02-28
+B|2022|Meat manufacturing and meat wholesale business|327917000000|16916000000|2022-02-28
+B|2022|Meat retailing business|24952000000|1670000000|2022-02-28
+B|2022|Meat food service business|4574000000|-294000000|2022-02-28
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1380000000|36000000|2022-02-28
 B|2023|Meat manufacturing and meat wholesale business|367254000000|13740000000|2023-02-28
-B|2023|Meat retailing business,Reportable segments[member]|24806000000|1589000000|2023-02-28
+B|2023|Meat retailing business|24806000000|1589000000|2023-02-28
 B|2023|Meat food service business|6292000000|162000000|2023-02-28
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|854000000|53000000|2023-02-28
 B|2024|Meat manufacturing and meat wholesale business|392680000000|11616000000|2024-02-28
@@ -32,6 +32,6 @@ B|2025|Meat retailing business|24049000000|1314000000|2025-02-28
 B|2025|Meat food service business|8126000000|486000000|2025-02-28
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|771000000|123000000|2025-02-28
 B|2026|Meat manufacturing and meat wholesale business|436641000000|9889000000|2026-02-28
-B|2026|Meat retailing business,Reportable segments[member]|24851000000|1190000000|2026-02-28
+B|2026|Meat retailing business|24851000000|1190000000|2026-02-28
 B|2026|Meat food service business|9959000000|410000000|2026-02-28
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|860000000|180000000|2026-02-28

@@ -1,4 +1,4 @@
-#|9345|ビズメイツ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 5 FYs
+#|9345|ビズメイツ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 5 FYs
 B|2021|Language Solution|2404264000|769980000|2021-12-31
 B|2021|Talent Solution|47848000|-129318000|2021-12-31
 B|2022|Language Solution|2732274000|941691000|2022-12-31

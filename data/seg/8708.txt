@@ -1,10 +1,10 @@
-#|8708|アイザワ証券グループ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 6 FYs
-B|2021|Financial Securities Business [member]|16152000000|970000000|2021-03-31
-B|2021|Asset management business [member]|207000000|-3000000|2021-03-31
-B|2021|Investment business [member]|72000000|-7000000|2021-03-31
-B|2022|Financial Securities Business [member]|14778000000|-470000000|2022-03-31
-B|2022|Asset management business [member]|631000000|21000000|2022-03-31
-B|2022|Investment business [member]|641000000|137000000|2022-03-31
+#|8708|アイザワ証券グループ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 6 FYs
+B|2021|Financial Securities Business|16152000000|970000000|2021-03-31
+B|2021|Asset management business|207000000|-3000000|2021-03-31
+B|2021|Investment business|72000000|-7000000|2021-03-31
+B|2022|Financial Securities Business|14778000000|-470000000|2022-03-31
+B|2022|Asset management business|631000000|21000000|2022-03-31
+B|2022|Investment business|641000000|137000000|2022-03-31
 B|2023|Financial Securities Business|11511000000|-2733000000|2023-03-31
 B|2023|Asset management business|292000000|-130000000|2023-03-31
 B|2023|Investment business|947000000|206000000|2023-03-31

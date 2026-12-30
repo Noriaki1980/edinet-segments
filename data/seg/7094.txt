@@ -1,18 +1,18 @@
-#|7094|株式会社ＮｅｘＴｏｎｅ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 8 FYs
-B|2019|Copyright management business, Reportable segment [member]|2598923000|505389000|2019-03-31
-B|2019|Casting business, Reportable segment [member]|487751000|71619000|2019-03-31
+#|7094|株式会社ＮｅｘＴｏｎｅ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 8 FYs
+B|2019|Copyright management business|2598923000|505389000|2019-03-31
+B|2019|Casting business|487751000|71619000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|153126000|41119000|2019-03-31
-B|2020|Copyright management business, Reportable segment [member]|3782230000|688561000|2020-03-31
+B|2020|Copyright management business|3782230000|688561000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|103303000|17030000|2020-03-31
-B|2020|Casting business, Reportable segment [member]|459947000|36683000|2020-03-31
-B|2021|Copyright management business, Reportable segment [member]|5380400000|1042183000|2021-03-31
+B|2020|Casting business|459947000|36683000|2020-03-31
+B|2021|Copyright management business|5380400000|1042183000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|87959000|32932000|2021-03-31
-B|2021|Casting business, Reportable segment [member]|654565000|56546000|2021-03-31
-B|2022|Copyright management business, Reportable segment [member]|6882203000|1257874000|2022-03-31
-B|2022|Casting business, Reportable segment [member]|528204000|41446000|2022-03-31
+B|2021|Casting business|654565000|56546000|2021-03-31
+B|2022|Copyright management business|6882203000|1257874000|2022-03-31
+B|2022|Casting business|528204000|41446000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|78828000|30014000|2022-03-31
-B|2023|Copyright management business, Reportable segment [member]|8072448000|1488256000|2023-03-31
-B|2023|Casting business, Reportable segment [member]|666828000|24000000|2023-03-31
+B|2023|Copyright management business|8072448000|1488256000|2023-03-31
+B|2023|Casting business|666828000|24000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|75400000|60236000|2023-03-31
 B|2024|Copyright management business|1123233000|523579000|2024-03-31
 B|2024|Digital content distribution sevice|7443781000|785810000|2024-03-31

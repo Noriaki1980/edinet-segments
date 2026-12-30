@@ -1,4 +1,4 @@
-#|7115|株式会社アルファパーチェス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 5 FYs
+#|7115|株式会社アルファパーチェス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 5 FYs
 B|2021|MRO business|28263108000|526762000|2021-12-31
 B|2021|FM business|9586366000|264390000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|98703000|73274000|2021-12-31

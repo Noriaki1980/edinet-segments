@@ -1,6 +1,6 @@
-#|3010|ポラリス・ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Hotel, Reportable segments [member]|4526425000|-85548000|2018-03-31
-B|2018|Real estate, Reportable segments [member]|134057000|57754000|2018-03-31
+#|3010|ポラリス・ホールディングス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Hotel|4526425000|-85548000|2018-03-31
+B|2018|Real estate|134057000|57754000|2018-03-31
 B|2019|Hotel|4967884000|-48494000|2019-03-31
 B|2019|Real estate|116167000|11685000|2019-03-31
 B|2020|Hotel|5096232000|-35033000|2020-03-31

@@ -1,4 +1,4 @@
-#|3322|アルファグループ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2024-03-31 · 8 FYs
+#|3322|アルファグループ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2024-03-31 · 8 FYs
 B|2017|Mobile segments|15939962000|154625000|2017-03-31
 B|2017|Office supply segments|6486844000|259766000|2017-03-31
 B|2017|Environmental merchandise segments|1312884000|178096000|2017-03-31

@@ -1,4 +1,4 @@
-#|3739|コムシード株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 4 FYs
+#|3739|コムシード株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 4 FYs
 B|2023|Mobile business|1820707000|29715000|2023-03-31
 B|2023|Block chain business|165192000|35934000|2023-03-31
 B|2024|Mobile business|2032460000|99783000|2024-03-31

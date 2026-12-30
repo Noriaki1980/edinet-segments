@@ -1,18 +1,18 @@
-#|3474|Ｇ－ＦＡＣＴＯＲＹ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Management support, Reportable segment [member]|1962276000|432192000|2017-12-31
-B|2017|Food and beverage, Reportable segment [member]|947002000|159872000|2017-12-31
-B|2018|Management support, Reportable segment [member]|1965985000|367123000|2018-12-31
-B|2018|Food and beverage, Reportable segment [member]|975976000|160922000|2018-12-31
-B|2019|Management support, Reportable segment [member]|2096235000|221193000|2019-12-31
-B|2019|Food and beverage, Reportable segment [member]|1855927000|104530000|2019-12-31
-B|2020|Management support, Reportable segment [member]|2030022000|254610000|2020-12-31
-B|2020|Food and beverage, Reportable segment [member]|1933931000|46304000|2020-12-31
-B|2021|Management support, Reportable segment [member]|2030069000|285701000|2021-12-31
-B|2021|Food and beverage, Reportable segment [member]|1611877000|20494000|2021-12-31
-B|2022|Management support, Reportable segment [member]|2400212000|345918000|2022-12-31
-B|2022|Food and beverage, Reportable segment [member]|2335225000|246220000|2022-12-31
+#|3474|Ｇ－ＦＡＣＴＯＲＹ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Management support|1962276000|432192000|2017-12-31
+B|2017|Food and beverage|947002000|159872000|2017-12-31
+B|2018|Management support|1965985000|367123000|2018-12-31
+B|2018|Food and beverage|975976000|160922000|2018-12-31
+B|2019|Management support|2096235000|221193000|2019-12-31
+B|2019|Food and beverage|1855927000|104530000|2019-12-31
+B|2020|Management support|2030022000|254610000|2020-12-31
+B|2020|Food and beverage|1933931000|46304000|2020-12-31
+B|2021|Management support|2030069000|285701000|2021-12-31
+B|2021|Food and beverage|1611877000|20494000|2021-12-31
+B|2022|Management support|2400212000|345918000|2022-12-31
+B|2022|Food and beverage|2335225000|246220000|2022-12-31
 B|2023|Management support|2667266000|430272000|2023-12-31
-B|2023|Food and beverage, Reportable segment [member]|2930969000|22222000|2023-12-31
+B|2023|Food and beverage|2930969000|22222000|2023-12-31
 B|2024|Management support|2896121000|452539000|2024-12-31
 B|2024|Food and beverage|3452672000|94861000|2024-12-31
 B|2025|Management support|3025985000|457723000|2025-12-31

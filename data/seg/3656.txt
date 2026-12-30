@@ -1,15 +1,15 @@
-#|3656|ＫＬａｂ株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Games, Reportable segments [member]|26602289000|9503857000|2017-12-31
+#|3656|ＫＬａｂ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Games|26602289000|9503857000|2017-12-31
 B|2017|Other|175313000|62212000|2017-12-31
-B|2018|Games, Reportable segments [member]|32371012000|10441484000|2018-12-31
+B|2018|Games|32371012000|10441484000|2018-12-31
 B|2018|Other|302725000|107089000|2018-12-31
-B|2019|Games, Reportable segments [member]|30744417000|6972204000|2019-12-31
+B|2019|Games|30744417000|6972204000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|365555000|58366000|2019-12-31
-B|2020|Games, Reportable segments [member]|33586886000|6832863000|2020-12-31
+B|2020|Games|33586886000|6832863000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|365250000|159299000|2020-12-31
-B|2021|Games, Reportable segments [member]|23564309000|2569647000|2021-12-31
+B|2021|Games|23564309000|2569647000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|330963000|150226000|2021-12-31
-B|2022|Games, Reportable segments [member]|16487105000|3109351000|2022-12-31
+B|2022|Games|16487105000|3109351000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|393821000|-86422000|2022-12-31
 B|2023|Games|10095635000|1438212000|2023-12-31
 B|2023|Block chain business|341055000|247668000|2023-12-31

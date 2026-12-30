@@ -1,7 +1,7 @@
-#|6380|オリエンタルチエン工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 2 FYs
+#|6380|オリエンタルチエン工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 2 FYs
 B|2025|Chains Reportable Segments Member|3797917000|337912000|2025-03-31
 B|2025|Metal Injection Molding Reportable Segments Member|217808000|31690000|2025-03-31
-B|2025|Real Estate Reportable segments|39957000|25697000|2025-03-31
+B|2025|Real Estate|39957000|25697000|2025-03-31
 B|2026|Chains Reportable Segments Member|3825973000|245009000|2026-03-31
 B|2026|Metal Injection Molding Reportable Segments Member|247134000|39541000|2026-03-31
-B|2026|Real Estate Reportable segments|37480000|23294000|2026-03-31
+B|2026|Real Estate|37480000|23294000|2026-03-31

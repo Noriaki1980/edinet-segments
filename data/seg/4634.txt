@@ -1,23 +1,23 @@
-#|4634|artience株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Colorants and Functional Materials Related Business, Reportable segments [member]|61355000000|5322000000|2017-12-31
-B|2017|Polymers and Coatings Related Business, Reportable segments [member]|51051000000|5868000000|2017-12-31
-B|2017|Packaging Materials Related Business, Reportable segments [member]|55167000000|2096000000|2017-12-31
-B|2017|Printing and Information Related Business, Reportable segments [member]|68976000000|2996000000|2017-12-31
+#|4634|artience株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Colorants and Functional Materials Related Business|61355000000|5322000000|2017-12-31
+B|2017|Polymers and Coatings Related Business|51051000000|5868000000|2017-12-31
+B|2017|Packaging Materials Related Business|55167000000|2096000000|2017-12-31
+B|2017|Printing and Information Related Business|68976000000|2996000000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3792000000|541000000|2017-12-31
-B|2018|Colorants and Functional Materials Related Business, Reportable segments [member]|72367000000|5390000000|2018-12-31
-B|2018|Polymers and Coatings Related Business, Reportable segments [member]|65984000000|6035000000|2018-12-31
-B|2018|Packaging Materials Related Business, Reportable segments [member]|67239000000|1491000000|2018-12-31
-B|2018|Printing and Information Related Business, Reportable segments [member]|79335000000|931000000|2018-12-31
+B|2018|Colorants and Functional Materials Related Business|72367000000|5390000000|2018-12-31
+B|2018|Polymers and Coatings Related Business|65984000000|6035000000|2018-12-31
+B|2018|Packaging Materials Related Business|67239000000|1491000000|2018-12-31
+B|2018|Printing and Information Related Business|79335000000|931000000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5280000000|1481000000|2018-12-31
-B|2019|Colorants and Functional Materials Related Business, Reportable segments [member]|65100000000|3386000000|2019-12-31
-B|2019|Polymers and Coatings Related Business, Reportable segments [member]|65623000000|6013000000|2019-12-31
-B|2019|Packaging Materials Related Business, Reportable segments [member]|67328000000|3058000000|2019-12-31
-B|2019|Printing and Information Related Business, Reportable segments [member]|76641000000|314000000|2019-12-31
+B|2019|Colorants and Functional Materials Related Business|65100000000|3386000000|2019-12-31
+B|2019|Polymers and Coatings Related Business|65623000000|6013000000|2019-12-31
+B|2019|Packaging Materials Related Business|67328000000|3058000000|2019-12-31
+B|2019|Printing and Information Related Business|76641000000|314000000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5198000000|424000000|2019-12-31
-B|2020|Colorants and Functional Materials Related Business, Reportable segments [member]|59365000000|2610000000|2020-12-31
-B|2020|Polymers and Coatings Related Business, Reportable segments [member]|62050000000|5937000000|2020-12-31
-B|2020|Packaging Materials Related Business, Reportable segments [member]|65977000000|3885000000|2020-12-31
-B|2020|Printing and Information Related Business, Reportable segments [member]|65577000000|247000000|2020-12-31
+B|2020|Colorants and Functional Materials Related Business|59365000000|2610000000|2020-12-31
+B|2020|Polymers and Coatings Related Business|62050000000|5937000000|2020-12-31
+B|2020|Packaging Materials Related Business|65977000000|3885000000|2020-12-31
+B|2020|Printing and Information Related Business|65577000000|247000000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4704000000|234000000|2020-12-31
 B|2021|Colorants and Functional Materials Related Business|73217000000|5391000000|2021-12-31
 B|2021|Polymers and Coatings Related Business|70477000000|3570000000|2021-12-31
@@ -26,7 +26,7 @@ B|2021|Printing and Information Related Business|66689000000|1730000000|2021-12-
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4777000000|531000000|2021-12-31
 B|2022|Colorants and Functional Materials Related Business|78086000000|1846000000|2022-12-31
 B|2022|Polymers and Coatings Related Business|75832000000|2504000000|2022-12-31
-B|2022|Packaging Materials Related Business, Reportable segments [member]|82587000000|963000000|2022-12-31
+B|2022|Packaging Materials Related Business|82587000000|963000000|2022-12-31
 B|2022|Printing and Information Related Business|75175000000|654000000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4244000000|890000000|2022-12-31
 B|2023|Colorants and Functional Materials Related Business|79210000000|2687000000|2023-12-31
@@ -41,6 +41,6 @@ B|2024|Printing and Information Related Business|83297000000|4885000000|2024-12-
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5143000000|-381000000|2024-12-31
 B|2025|Colorants and Functional Materials Related Business|82062000000|2254000000|2025-12-31
 B|2025|Polymers and Coatings Related Business|90060000000|8292000000|2025-12-31
-B|2025|Packaging Materials Related Business, Reportable segments [member]|91751000000|5464000000|2025-12-31
+B|2025|Packaging Materials Related Business|91751000000|5464000000|2025-12-31
 B|2025|Printing and Information Related Business|80974000000|4528000000|2025-12-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|5132000000|313000000|2025-12-31

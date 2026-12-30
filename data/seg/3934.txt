@@ -1,4 +1,4 @@
-#|3934|株式会社ベネフィットジャパン|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
+#|3934|株式会社ベネフィットジャパン|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|MVNO business|4144003000|751749000|2018-03-31
 B|2018|Brokered bussiness of subscription contract|224943000|79713000|2018-03-31
 B|2018|Natural water delivery business|474140000|140560000|2018-03-31

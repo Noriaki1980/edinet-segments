@@ -1,11 +1,11 @@
-#|7271|株式会社　安　永|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Engine parts, Reportable segments[member]|20903000000|442000000|2018-03-31
-B|2018|Machine equipment, Reportable segments[member]|10353000000|1001000000|2018-03-31
-B|2018|Environmental equipment, Reportable segments [member]|3459000000|331000000|2018-03-31
+#|7271|株式会社　安　永|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Engine parts|20903000000|442000000|2018-03-31
+B|2018|Machine equipment|10353000000|1001000000|2018-03-31
+B|2018|Environmental equipment|3459000000|331000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|356000000|46000000|2018-03-31
-B|2019|Machine equipment, Reportable segments[member]|11106000000|1076000000|2019-03-31
-B|2019|Environmental equipment, Reportable segments [member]|3751000000|423000000|2019-03-31
-B|2019|Engine parts, Reportable segments[member]|22791000000|670000000|2019-03-31
+B|2019|Machine equipment|11106000000|1076000000|2019-03-31
+B|2019|Environmental equipment|3751000000|423000000|2019-03-31
+B|2019|Engine parts|22791000000|670000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|395000000|31000000|2019-03-31
 B|2020|Machine equipment|8062000000|356000000|2020-03-31
 B|2020|Environmental equipment|4036000000|503000000|2020-03-31

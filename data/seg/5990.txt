@@ -1,4 +1,4 @@
-#|5990|株式会社スーパーツール|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-15 · 9 FYs
+#|5990|株式会社スーパーツール|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-15 · 9 FYs
 B|2018|Metal products|5355657000|1112065000|2018-03-15
 B|2018|Environment related|1374719000|47571000|2018-03-15
 B|2019|Metal products|5750458000|1243409000|2019-03-15

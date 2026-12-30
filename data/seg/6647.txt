@@ -1,12 +1,12 @@
-#|6647|森尾電機㈱|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Electrical Equipment Manufacturing and Sales Businesses, Reportable segments[member]|8349485000|347892000|2018-03-31
-B|2018|Real estate related, Reportable segments[member]|149958000|76517000|2018-03-31
-B|2019|Electrical Equipment Manufacturing and Sales Businesses, Reportable segments[member]|9176220000|285309000|2019-03-31
-B|2019|Real estate related, Reportable segments[member]|147725000|75077000|2019-03-31
-B|2020|Electrical Equipment Manufacturing and Sales Businesses, Reportable segments[member]|9717432000|624098000|2020-03-31
-B|2020|Real estate related, Reportable segments[member]|149421000|74447000|2020-03-31
-B|2021|Electrical Equipment Manufacturing and Sales Businesses, Reportable segments[member]|9444086000|421528000|2021-03-31
-B|2021|Real estate related, Reportable segments[member]|147013000|73319000|2021-03-31
+#|6647|森尾電機㈱|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Electrical Equipment Manufacturing and Sales Businesses|8349485000|347892000|2018-03-31
+B|2018|Real estate related|149958000|76517000|2018-03-31
+B|2019|Electrical Equipment Manufacturing and Sales Businesses|9176220000|285309000|2019-03-31
+B|2019|Real estate related|147725000|75077000|2019-03-31
+B|2020|Electrical Equipment Manufacturing and Sales Businesses|9717432000|624098000|2020-03-31
+B|2020|Real estate related|149421000|74447000|2020-03-31
+B|2021|Electrical Equipment Manufacturing and Sales Businesses|9444086000|421528000|2021-03-31
+B|2021|Real estate related|147013000|73319000|2021-03-31
 B|2022|Electrical Equipment Manufacturing and Sales Businesses|8358081000|542225000|2022-03-31
 B|2022|Real estate related|148320000|71982000|2022-03-31
 B|2023|Electrical Equipment Manufacturing and Sales Businesses|7748499000|356252000|2023-03-31

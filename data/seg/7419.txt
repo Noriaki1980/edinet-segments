@@ -1,24 +1,24 @@
-#|7419|株式会社ノジマ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Digital home electronics retail stores, Reportable segments [member]|198820000000|10875000000|2018-03-31
-B|2018|Mobile carrier stores, Reportable segments [member]|245246000000|6169000000|2018-03-31
-B|2018|Internet business, Reportable segments [member]|49997000000|810000000|2018-03-31
+#|7419|株式会社ノジマ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Digital home electronics retail stores|198820000000|10875000000|2018-03-31
+B|2018|Mobile carrier stores|245246000000|6169000000|2018-03-31
+B|2018|Internet business|49997000000|810000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7825000000|469000000|2018-03-31
-B|2019|Digital home electronics retail stores, Reportable segments [member]|217500000000|11590000000|2019-03-31
-B|2019|Mobile carrier stores, Reportable segments [member]|237833000000|6542000000|2019-03-31
-B|2019|Internet business, Reportable segments [member]|50303000000|2762000000|2019-03-31
+B|2019|Digital home electronics retail stores|217500000000|11590000000|2019-03-31
+B|2019|Mobile carrier stores|237833000000|6542000000|2019-03-31
+B|2019|Internet business|50303000000|2762000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7419000000|750000000|2019-03-31
-B|2020|Digital home electronics retail stores, Reportable segments [member]|214850000000|13661000000|2020-03-31
-B|2020|Mobile carrier stores, Reportable segments [member]|207322000000|6773000000|2020-03-31
-B|2020|Internet business, Reportable segments [member]|47690000000|3438000000|2020-03-31
-B|2020|Overseas Business, Reportable segment [member]|46607000000|-123000000|2020-03-31
+B|2020|Digital home electronics retail stores|214850000000|13661000000|2020-03-31
+B|2020|Mobile carrier stores|207322000000|6773000000|2020-03-31
+B|2020|Internet business|47690000000|3438000000|2020-03-31
+B|2020|Overseas Business|46607000000|-123000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|7497000000|663000000|2020-03-31
-B|2021|Digital home electronics retail stores, Reportable segments [member]|244284000000|20594000000|2021-03-31
-B|2021|Mobile carrier stores, Reportable segments [member]|182493000000|8484000000|2021-03-31
-B|2021|Internet business, Reportable segments [member]|46462000000|3962000000|2021-03-31
-B|2021|Overseas Business, Reportable segment [member]|39947000000|2893000000|2021-03-31
+B|2021|Digital home electronics retail stores|244284000000|20594000000|2021-03-31
+B|2021|Mobile carrier stores|182493000000|8484000000|2021-03-31
+B|2021|Internet business|46462000000|3962000000|2021-03-31
+B|2021|Overseas Business|39947000000|2893000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10139000000|28901000000|2021-03-31
 B|2022|Digital home electronics retail stores|249905000000|20685000000|2022-03-31
-B|2022|Mobile carrier stores, Reportable segments [member]|187722000000|5887000000|2022-03-31
+B|2022|Mobile carrier stores|187722000000|5887000000|2022-03-31
 B|2022|Internet business|71956000000|5770000000|2022-03-31
 B|2022|Overseas Business|43005000000|2102000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|12399000000|1563000000|2022-03-31
@@ -29,16 +29,16 @@ B|2023|Overseas Business|51443000000|1508000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|8677000000|1328000000|2023-03-31
 B|2024|Digital home electronics retail stores|265222000000|15975000000|2024-03-31
 B|2024|Mobile carrier stores|345320000000|8430000000|2024-03-31
-B|2024|Internet business, Reportable segments [member]|65905000000|5393000000|2024-03-31
+B|2024|Internet business|65905000000|5393000000|2024-03-31
 B|2024|Overseas Business|69436000000|-329000000|2024-03-31
 B|2024|Financial business|6010000000|1795000000|2024-03-31
 B|2024|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|9406000000|1844000000|2024-03-31
 B|2025|Digital home electronics retail stores|299174000000|20092000000|2025-03-31
 B|2025|Mobile carrier stores|364639000000|19218000000|2025-03-31
-B|2025|Internet business, Reportable segments [member]|69852000000|6187000000|2025-03-31
+B|2025|Internet business|69852000000|6187000000|2025-03-31
 B|2025|Overseas Business|81359000000|953000000|2025-03-31
 B|2025|Financial business|5285000000|1153000000|2025-03-31
-B|2025|Product Buisiness, Reportable segment [member]|17514000000|854000000|2025-03-31
+B|2025|Product Buisiness|17514000000|854000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|15602000000|2798000000|2025-03-31
 B|2026|Digital home electronics retail stores|336563000000|20513000000|2026-03-31
 B|2026|Mobile carrier stores|391736000000|26912000000|2026-03-31

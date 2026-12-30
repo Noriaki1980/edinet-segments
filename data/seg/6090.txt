@@ -1,4 +1,4 @@
-#|6090|ヒューマン・メタボローム・テクノロジーズ株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-06-30 · 9 FYs
+#|6090|ヒューマン・メタボローム・テクノロジーズ株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-06-30 · 9 FYs
 B|2018|Metabolome analysis|936027000|445146000|2018-03-31
 B|2018|Biochemical marker|2150000|-185305000|2018-03-31
 B|2018|Metabolome analysis|936027000|445146000|2018-06-30

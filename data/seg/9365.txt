@@ -1,15 +1,15 @@
-#|9365|トレーディア株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Exportation, Reportable segments [member]|3203873000|77454000|2018-03-31
-B|2018|Importationi, Reportable segments [member]|5624586000|-32074000|2018-03-31
-B|2018|International, Reportable segments [member]|4964303000|2657000|2018-03-31
+#|9365|トレーディア株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Exportation|3203873000|77454000|2018-03-31
+B|2018|Importationi|5624586000|-32074000|2018-03-31
+B|2018|International|4964303000|2657000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|204991000|73488000|2018-03-31
-B|2019|Exportation, Reportable segments [member]|3247798000|75196000|2019-03-31
-B|2019|Importationi, Reportable segments [member]|5638416000|-89083000|2019-03-31
-B|2019|International, Reportable segments [member]|5882020000|54907000|2019-03-31
+B|2019|Exportation|3247798000|75196000|2019-03-31
+B|2019|Importationi|5638416000|-89083000|2019-03-31
+B|2019|International|5882020000|54907000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|205981000|63806000|2019-03-31
-B|2020|Exportation, Reportable segments [member]|2890944000|-71261000|2020-03-31
-B|2020|Importationi, Reportable segments [member]|5443732000|-19064000|2020-03-31
-B|2020|International, Reportable segments [member]|5940241000|29546000|2020-03-31
+B|2020|Exportation|2890944000|-71261000|2020-03-31
+B|2020|Importationi|5443732000|-19064000|2020-03-31
+B|2020|International|5940241000|29546000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|209648000|71926000|2020-03-31
 B|2021|Exportation|2613828000|-85386000|2021-03-31
 B|2021|Importationi|5436981000|9964000|2021-03-31

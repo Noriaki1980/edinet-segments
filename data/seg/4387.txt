@@ -1,4 +1,4 @@
-#|4387|株式会社ＺＵＵ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-03-31 · 7 FYs
+#|4387|株式会社ＺＵＵ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 7 FYs
 B|2020|Fintech platform|1846914000|-54676000|2020-03-31
 B|2020|Crowdfunding|264000|-52172000|2020-03-31
 B|2021|Fintech platform|2681997000|246642000|2021-03-31

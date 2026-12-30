@@ -1,29 +1,29 @@
-#|5974|中国工業株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|High voltage equipment, Reportable segments [member]|7061454000|276978000|2018-03-31
-B|2018|Steel structural transportation vehicle, Reportable segments [member]|499945000|78746000|2018-03-31
-B|2018|Facility equipment, Reportable segments[member]|1753089000|141799000|2018-03-31
-B|2018|Transportation, Reportable segments[member]|2714276000|59645000|2018-03-31
-B|2019|Transportation, Reportable segments[member]|2639467000|18970000|2019-03-31
-B|2019|High voltage equipment, Reportable segments [member]|7755215000|302950000|2019-03-31
-B|2019|Steel structural transportation vehicle, Reportable segments [member]|457768000|47717000|2019-03-31
-B|2019|Facility equipment, Reportable segments[member]|1931566000|154126000|2019-03-31
-B|2020|Transportation, Reportable segments[member]|2616000000|18000000|2020-03-31
-B|2020|High voltage equipment, Reportable segments [member]|7927000000|330000000|2020-03-31
-B|2020|Steel structural transportation vehicle, Reportable segments [member]|488000000|47000000|2020-03-31
-B|2020|Facility equipment, Reportable segments[member]|1960000000|142000000|2020-03-31
-B|2021|Transportation, Reportable segments[member]|2353000000|24000000|2021-03-31
-B|2021|High voltage equipment, Reportable segments [member]|8153000000|391000000|2021-03-31
-B|2021|Steel structural transportation vehicle, Reportable segments [member]|465000000|40000000|2021-03-31
-B|2021|Facility equipment, Reportable segments[member]|1904000000|157000000|2021-03-31
-B|2022|Transportation, Reportable segments[member]|2413000000|33000000|2022-03-31
-B|2022|High voltage equipment, Reportable segments [member]|8112000000|392000000|2022-03-31
-B|2022|Steel structural transportation vehicle, Reportable segments [member]|465000000|40000000|2022-03-31
-B|2022|Facility equipment, Reportable segments[member]|1875000000|101000000|2022-03-31
+#|5974|中国工業株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|High voltage equipment|7061454000|276978000|2018-03-31
+B|2018|Steel structural transportation vehicle|499945000|78746000|2018-03-31
+B|2018|Facility equipment|1753089000|141799000|2018-03-31
+B|2018|Transportation|2714276000|59645000|2018-03-31
+B|2019|Transportation|2639467000|18970000|2019-03-31
+B|2019|High voltage equipment|7755215000|302950000|2019-03-31
+B|2019|Steel structural transportation vehicle|457768000|47717000|2019-03-31
+B|2019|Facility equipment|1931566000|154126000|2019-03-31
+B|2020|Transportation|2616000000|18000000|2020-03-31
+B|2020|High voltage equipment|7927000000|330000000|2020-03-31
+B|2020|Steel structural transportation vehicle|488000000|47000000|2020-03-31
+B|2020|Facility equipment|1960000000|142000000|2020-03-31
+B|2021|Transportation|2353000000|24000000|2021-03-31
+B|2021|High voltage equipment|8153000000|391000000|2021-03-31
+B|2021|Steel structural transportation vehicle|465000000|40000000|2021-03-31
+B|2021|Facility equipment|1904000000|157000000|2021-03-31
+B|2022|Transportation|2413000000|33000000|2022-03-31
+B|2022|High voltage equipment|8112000000|392000000|2022-03-31
+B|2022|Steel structural transportation vehicle|465000000|40000000|2022-03-31
+B|2022|Facility equipment|1875000000|101000000|2022-03-31
 B|2023|High voltage equipment|8835000000|547000000|2023-03-31
 B|2023|Transportation|2314000000|-16000000|2023-03-31
 B|2023|Steel structural transportation vehicle|489000000|5000000|2023-03-31
 B|2023|Facility equipment|1748000000|145000000|2023-03-31
-B|2024|High voltage equipment, Reportable segments [member]|8859000000|519000000|2024-03-31
+B|2024|High voltage equipment|8859000000|519000000|2024-03-31
 B|2024|Transportation|2268000000|11000000|2024-03-31
 B|2024|Steel structural transportation vehicle|524000000|32000000|2024-03-31
 B|2024|Facility equipment|1680000000|114000000|2024-03-31
@@ -31,7 +31,7 @@ B|2025|High voltage equipment|9421000000|718000000|2025-03-31
 B|2025|Transportation|2187000000|4000000|2025-03-31
 B|2025|Steel structural transportation vehicle|512000000|44000000|2025-03-31
 B|2025|Facility equipment|1722000000|117000000|2025-03-31
-B|2026|High voltage equipment, Reportable segments [member]|9069000000|633000000|2026-03-31
-B|2026|Transportation, Reportable segments[member]|2188000000|10000000|2026-03-31
+B|2026|High voltage equipment|9069000000|633000000|2026-03-31
+B|2026|Transportation|2188000000|10000000|2026-03-31
 B|2026|Steel structural transportation vehicle|536000000|24000000|2026-03-31
 B|2026|Facility equipment|1957000000|144000000|2026-03-31

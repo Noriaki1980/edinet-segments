@@ -1,19 +1,19 @@
-#|6560|株式会社エル・ティー・エス|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Professional service business, Reportable segment [member]|2260258000|173081000|2017-12-31
-B|2017|Platform business, Reportable segment [member]|147783000|11162000|2017-12-31
-B|2018|Professional service business, Reportable segment [member]|2855092000|259523000|2018-12-31
-B|2018|Platform business, Reportable segment [member]|134170000|10768000|2018-12-31
-B|2019|Professional service business, Reportable segment [member]|3654760000|311987000|2019-12-31
-B|2019|Platform business, Reportable segment [member]|135880000|-4197000|2019-12-31
-B|2020|Professional service business, Reportable segment [member]|5367051000|432969000|2020-12-31
-B|2020|Platform business, Reportable segment [member]|188683000|45639000|2020-12-31
+#|6560|株式会社エル・ティー・エス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Professional service business|2260258000|173081000|2017-12-31
+B|2017|Platform business|147783000|11162000|2017-12-31
+B|2018|Professional service business|2855092000|259523000|2018-12-31
+B|2018|Platform business|134170000|10768000|2018-12-31
+B|2019|Professional service business|3654760000|311987000|2019-12-31
+B|2019|Platform business|135880000|-4197000|2019-12-31
+B|2020|Professional service business|5367051000|432969000|2020-12-31
+B|2020|Platform business|188683000|45639000|2020-12-31
 B|2021|Professional service business|7117733000|550462000|2021-12-31
 B|2021|Platform business|257471000|49736000|2021-12-31
-B|2022|Professional service business, Reportable segment [member]|8447926000|484115000|2022-12-31
+B|2022|Professional service business|8447926000|484115000|2022-12-31
 B|2022|Platform business|1189281000|17310000|2022-12-31
-B|2023|Professional service business, Reportable segment [member]|10922933000|652500000|2023-12-31
+B|2023|Professional service business|10922933000|652500000|2023-12-31
 B|2023|Platform business|1319726000|64670000|2023-12-31
-B|2024|Professional service business, Reportable segment [member]|14875000000|1031000000|2024-12-31
+B|2024|Professional service business|14875000000|1031000000|2024-12-31
 B|2024|Platform business|1716000000|76000000|2024-12-31
 B|2025|Professional service business|15608000000|1211000000|2025-12-31
-B|2025|Platform business, Reportable segment [member]|1492000000|-25000000|2025-12-31
+B|2025|Platform business|1492000000|-25000000|2025-12-31

@@ -1,22 +1,22 @@
-#|2425|株式会社ケアサービス|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-03-31 · 9 FYs
-B|2017|nursing care service, Reportable segments [member]|6066592000|630300000|2017-03-31
-B|2017|Angel Care(Yukan) Service, Reportable segments [member]|1767847000|394237000|2017-03-31
-B|2017|housing service for the elderly, Reportable segments [member]|601212000|37902000|2017-03-31
-B|2018|nursing care service, Reportable segments [member]|6149132000|731537000|2018-03-31
-B|2018|Angel Care(Yukan) Service, Reportable segments [member]|1908494000|431057000|2018-03-31
-B|2018|housing service for the elderly, Reportable segments [member]|554237000|3571000|2018-03-31
-B|2019|nursing care service, Reportable segments [member]|6321063000|686263000|2019-03-31
-B|2019|Angel Care(Yukan) Service, Reportable segments [member]|1994070000|438801000|2019-03-31
-B|2019|housing service for the elderly, Reportable segments [member]|591358000|-13935000|2019-03-31
-B|2020|nursing care service, Reportable segments [member]|6556126000|589493000|2020-03-31
-B|2020|Angel Care(Yukan) Service, Reportable segments [member]|2055175000|377500000|2020-03-31
-B|2020|housing service for the elderly, Reportable segments [member]|444280000|17302000|2020-03-31
-B|2021|Nursing Service, Reportable segment [member]|6476395000|573321000|2021-03-31
-B|2021|Others, Reportable segment [member]|2210293000|467969000|2021-03-31
-B|2022|Nursing Service, Reportable segment [member]|6561926000|503745000|2022-03-31
-B|2022|Others, Reportable segment [member]|2403825000|554084000|2022-03-31
+#|2425|株式会社ケアサービス|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|nursing care service|6066592000|630300000|2017-03-31
+B|2017|Angel Care(Yukan) Service|1767847000|394237000|2017-03-31
+B|2017|housing service for the elderly|601212000|37902000|2017-03-31
+B|2018|nursing care service|6149132000|731537000|2018-03-31
+B|2018|Angel Care(Yukan) Service|1908494000|431057000|2018-03-31
+B|2018|housing service for the elderly|554237000|3571000|2018-03-31
+B|2019|nursing care service|6321063000|686263000|2019-03-31
+B|2019|Angel Care(Yukan) Service|1994070000|438801000|2019-03-31
+B|2019|housing service for the elderly|591358000|-13935000|2019-03-31
+B|2020|nursing care service|6556126000|589493000|2020-03-31
+B|2020|Angel Care(Yukan) Service|2055175000|377500000|2020-03-31
+B|2020|housing service for the elderly|444280000|17302000|2020-03-31
+B|2021|Nursing Service|6476395000|573321000|2021-03-31
+B|2021|Others|2210293000|467969000|2021-03-31
+B|2022|Nursing Service|6561926000|503745000|2022-03-31
+B|2022|Others|2403825000|554084000|2022-03-31
 B|2023|Nursing Service|6680681000|530180000|2023-03-31
-B|2023|Others, Reportable segment [member]|2556498000|610198000|2023-03-31
+B|2023|Others|2556498000|610198000|2023-03-31
 B|2024|Nursing Service|6940772000|522608000|2024-03-31
 B|2024|Others|2696498000|636921000|2024-03-31
 B|2025|Nursing Service|6867303000|437346000|2025-03-31

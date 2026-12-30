@@ -1,28 +1,28 @@
-#|8572|アコム株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Loan and credit card business, Reportable segment [member]|139826000000|46864000000|2018-03-31
-B|2018|Guarantee business, Reportable segment [member]|65171000000|17808000000|2018-03-31
-B|2018|Overseas finance business, Reportable segment [member]|51895000000|15478000000|2018-03-31
-B|2018|Loan servicing business, Reportable segment [member]|6560000000|615000000|2018-03-31
+#|8572|アコム株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Loan and credit card business|139826000000|46864000000|2018-03-31
+B|2018|Guarantee business|65171000000|17808000000|2018-03-31
+B|2018|Overseas finance business|51895000000|15478000000|2018-03-31
+B|2018|Loan servicing business|6560000000|615000000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|0|81000000|2018-03-31
-B|2019|Loan and credit card business, Reportable segment [member]|144826000000|11804000000|2019-03-31
-B|2019|Guarantee business, Reportable segment [member]|69341000000|25241000000|2019-03-31
-B|2019|Overseas finance business, Reportable segment [member]|56984000000|19802000000|2019-03-31
-B|2019|Loan servicing business, Reportable segment [member]|5893000000|390000000|2019-03-31
+B|2019|Loan and credit card business|144826000000|11804000000|2019-03-31
+B|2019|Guarantee business|69341000000|25241000000|2019-03-31
+B|2019|Overseas finance business|56984000000|19802000000|2019-03-31
+B|2019|Loan servicing business|5893000000|390000000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|23000000|78000000|2019-03-31
-B|2020|Loan and credit card business, Reportable segment [member]|149266000000|28056000000|2020-03-31
-B|2020|Guarantee business, Reportable segment [member]|68569000000|25000000000|2020-03-31
-B|2020|Overseas finance business, Reportable segment [member]|56314000000|22394000000|2020-03-31
-B|2020|Loan servicing business, Reportable segment [member]|5358000000|464000000|2020-03-31
+B|2020|Loan and credit card business|149266000000|28056000000|2020-03-31
+B|2020|Guarantee business|68569000000|25000000000|2020-03-31
+B|2020|Overseas finance business|56314000000|22394000000|2020-03-31
+B|2020|Loan servicing business|5358000000|464000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|1000000|71000000|2020-03-31
-B|2021|Loan and credit card business, Reportable segment [member]|144407000000|52725000000|2021-03-31
-B|2021|Guarantee business, Reportable segment [member]|64245000000|25041000000|2021-03-31
-B|2021|Overseas finance business, Reportable segment [member]|52136000000|19879000000|2021-03-31
-B|2021|Loan servicing business, Reportable segment [member]|5504000000|528000000|2021-03-31
+B|2021|Loan and credit card business|144407000000|52725000000|2021-03-31
+B|2021|Guarantee business|64245000000|25041000000|2021-03-31
+B|2021|Overseas finance business|52136000000|19879000000|2021-03-31
+B|2021|Loan servicing business|5504000000|528000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|22000000|90000000|2021-03-31
 B|2022|Loan and credit card business|142296000000|-8879000000|2022-03-31
-B|2022|Guarantee business, Reportable segment [member]|62861000000|23991000000|2022-03-31
+B|2022|Guarantee business|62861000000|23991000000|2022-03-31
 B|2022|Overseas finance business|51262000000|18347000000|2022-03-31
-B|2022|Loan servicing business, Reportable segment [member]|5662000000|1641000000|2022-03-31
+B|2022|Loan servicing business|5662000000|1641000000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|71000000|139000000|2022-03-31
 B|2023|Loan and credit card business|145170000000|40686000000|2023-03-31
 B|2023|Guarantee business|66278000000|25643000000|2023-03-31
@@ -40,7 +40,7 @@ B|2025|Overseas finance business|65436000000|19355000000|2025-03-31
 B|2025|Loan servicing business|6517000000|1277000000|2025-03-31
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2000000|237000000|2025-03-31
 B|2026|Loan and credit card business|181880000000|53588000000|2026-03-31
-B|2026|Guarantee business, Reportable segment [member]|81039000000|22269000000|2026-03-31
+B|2026|Guarantee business|81039000000|22269000000|2026-03-31
 B|2026|Overseas finance business|67493000000|22865000000|2026-03-31
 B|2026|Loan servicing business|7194000000|1348000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|102000000|310000000|2026-03-31

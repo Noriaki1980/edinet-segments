@@ -1,37 +1,37 @@
-#|3353|株式会社メディカル一光グループ|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2026-02-28 · 9 FYs
-B|2020|Dispensing pharmacy, Reportable segments [member]|22898374000|1436046000|2020-02-28
-B|2020|Health care, Reportable segments [member]|6250786000|315249000|2020-02-28
-B|2020|Medical products wholesale, Reportable segments [member]|2661075000|82959000|2020-02-28
-B|2020|Real estate, Reportable segments [member]|232217000|133923000|2020-02-28
-B|2020|Dispensing pharmacy, Reportable segments [member]|22898374000|1436046000|2020-02-29
-B|2020|Health care, Reportable segments [member]|6357586000|400474000|2020-02-29
-B|2020|Medical products wholesale, Reportable segments [member]|2661075000|82959000|2020-02-29
-B|2020|Real estate, Reportable segments [member]|125417000|48698000|2020-02-29
-B|2021|Dispensing pharmacy, Reportable segments [member]|22038529000|1307238000|2021-02-28
-B|2021|Health care, Reportable segments [member]|6680494000|167399000|2021-02-28
-B|2021|Medical products wholesale, Reportable segments [member]|2657630000|82730000|2021-02-28
-B|2021|Real estate, Reportable segments [member]|227013000|119053000|2021-02-28
-B|2022|Dispensing pharmacy, Reportable segments [member]|22731094000|1549896000|2022-02-28
-B|2022|Health care, Reportable segments [member]|7813769000|218558000|2022-02-28
-B|2022|Medical products wholesale, Reportable segments [member]|2819452000|113755000|2022-02-28
-B|2022|Real estate, Reportable segments [member]|231673000|129625000|2022-02-28
+#|3353|株式会社メディカル一光グループ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-02-28 · 9 FYs
+B|2020|Dispensing pharmacy|22898374000|1436046000|2020-02-28
+B|2020|Health care|6250786000|315249000|2020-02-28
+B|2020|Medical products wholesale|2661075000|82959000|2020-02-28
+B|2020|Real estate|232217000|133923000|2020-02-28
+B|2020|Dispensing pharmacy|22898374000|1436046000|2020-02-29
+B|2020|Health care|6357586000|400474000|2020-02-29
+B|2020|Medical products wholesale|2661075000|82959000|2020-02-29
+B|2020|Real estate|125417000|48698000|2020-02-29
+B|2021|Dispensing pharmacy|22038529000|1307238000|2021-02-28
+B|2021|Health care|6680494000|167399000|2021-02-28
+B|2021|Medical products wholesale|2657630000|82730000|2021-02-28
+B|2021|Real estate|227013000|119053000|2021-02-28
+B|2022|Dispensing pharmacy|22731094000|1549896000|2022-02-28
+B|2022|Health care|7813769000|218558000|2022-02-28
+B|2022|Medical products wholesale|2819452000|113755000|2022-02-28
+B|2022|Real estate|231673000|129625000|2022-02-28
 B|2023|Dispensing pharmacy|23094707000|1490609000|2023-02-28
 B|2023|Health care|7671388000|-28636000|2023-02-28
 B|2023|Medical products wholesale|2944318000|57373000|2023-02-28
 B|2023|Real estate|187182000|124606000|2023-02-28
 B|2024|Dispensing pharmacy|23536541000|1405560000|2024-02-28
-B|2024|Health care, Reportable segments [member]|7747132000|173749000|2024-02-28
+B|2024|Health care|7747132000|173749000|2024-02-28
 B|2024|Medical products wholesale|8436330000|176552000|2024-02-28
-B|2024|Real estate, Reportable segments [member]|180984000|131890000|2024-02-28
+B|2024|Real estate|180984000|131890000|2024-02-28
 B|2024|Dispensing pharmacy|23536541000|1405560000|2024-02-29
 B|2024|Health care|7747132000|173749000|2024-02-29
 B|2024|Medical products wholesale|8436330000|176552000|2024-02-29
 B|2024|Real estate|180984000|131890000|2024-02-29
 B|2025|Dispensing pharmacy|24709993000|1234207000|2025-02-28
-B|2025|Health care, Reportable segments [member]|8121830000|163324000|2025-02-28
+B|2025|Health care|8121830000|163324000|2025-02-28
 B|2025|Medical products wholesale|15357915000|344912000|2025-02-28
-B|2025|Real estate, Reportable segments [member]|203748000|137928000|2025-02-28
+B|2025|Real estate|203748000|137928000|2025-02-28
 B|2026|Dispensing pharmacy|26291141000|1373467000|2026-02-28
 B|2026|Health care|8990039000|111525000|2026-02-28
-B|2026|Medical products wholesale, Reportable segments [member]|19447001000|287217000|2026-02-28
+B|2026|Medical products wholesale|19447001000|287217000|2026-02-28
 B|2026|Real estate|254336000|144612000|2026-02-28

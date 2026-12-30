@@ -1,37 +1,37 @@
-#|5986|モリテック スチール株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
-B|2018|Metal materials, Reportable segments [member]|16997011000|551057000|2018-03-31
-B|2018|Heat-treated products, Reportable segments [member]|1581185000|251152000|2018-03-31
-B|2018|Press worked products, Reportable segments [member]|7109907000|887897000|2018-03-31
-B|2018|Overseas, Reportable segments[member]|3751998000|305656000|2018-03-31
-B|2019|Metal materials, Reportable segments [member]|16736375000|541673000|2019-03-31
-B|2019|Heat-treated products, Reportable segments [member]|1515996000|171891000|2019-03-31
-B|2019|Press worked products, Reportable segments [member]|7134602000|838720000|2019-03-31
-B|2019|Overseas, Reportable segments[member]|4002957000|345744000|2019-03-31
-B|2020|Metal materials, Reportable segments [member]|14930040000|406767000|2020-03-31
-B|2020|Heat-treated products, Reportable segments [member]|1312481000|98279000|2020-03-31
-B|2020|Press worked products, Reportable segments [member]|6667545000|496589000|2020-03-31
-B|2020|Overseas, Reportable segments[member]|3768208000|37308000|2020-03-31
-B|2021|Metal materials, Reportable segments [member]|12493022000|290624000|2021-03-31
-B|2021|Heat-treated products, Reportable segments [member]|1072977000|111792000|2021-03-31
-B|2021|Press worked products, Reportable segments [member]|5105605000|-102991000|2021-03-31
-B|2021|Overseas, Reportable segments[member]|3621266000|-1988000|2021-03-31
-B|2022|Metal materials, Reportable segments [member]|15460149000|340996000|2022-03-31
-B|2022|Heat-treated products, Reportable segments [member]|1555469000|334339000|2022-03-31
-B|2022|Press worked products, Reportable segments [member]|6544400000|323983000|2022-03-31
-B|2022|Overseas, Reportable segments[member]|4004500000|-11180000|2022-03-31
-B|2023|Metal materials, Reportable segments [member]|23822474000|489520000|2023-03-31
-B|2023|Heat-treated products, Reportable segments [member]|1884037000|409427000|2023-03-31
-B|2023|Press worked products, Reportable segments [member]|6637981000|108561000|2023-03-31
-B|2023|Overseas, Reportable segments[member]|3989807000|-267344000|2023-03-31
+#|5986|モリテック スチール株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
+B|2018|Metal materials|16997011000|551057000|2018-03-31
+B|2018|Heat-treated products|1581185000|251152000|2018-03-31
+B|2018|Press worked products|7109907000|887897000|2018-03-31
+B|2018|Overseas|3751998000|305656000|2018-03-31
+B|2019|Metal materials|16736375000|541673000|2019-03-31
+B|2019|Heat-treated products|1515996000|171891000|2019-03-31
+B|2019|Press worked products|7134602000|838720000|2019-03-31
+B|2019|Overseas|4002957000|345744000|2019-03-31
+B|2020|Metal materials|14930040000|406767000|2020-03-31
+B|2020|Heat-treated products|1312481000|98279000|2020-03-31
+B|2020|Press worked products|6667545000|496589000|2020-03-31
+B|2020|Overseas|3768208000|37308000|2020-03-31
+B|2021|Metal materials|12493022000|290624000|2021-03-31
+B|2021|Heat-treated products|1072977000|111792000|2021-03-31
+B|2021|Press worked products|5105605000|-102991000|2021-03-31
+B|2021|Overseas|3621266000|-1988000|2021-03-31
+B|2022|Metal materials|15460149000|340996000|2022-03-31
+B|2022|Heat-treated products|1555469000|334339000|2022-03-31
+B|2022|Press worked products|6544400000|323983000|2022-03-31
+B|2022|Overseas|4004500000|-11180000|2022-03-31
+B|2023|Metal materials|23822474000|489520000|2023-03-31
+B|2023|Heat-treated products|1884037000|409427000|2023-03-31
+B|2023|Press worked products|6637981000|108561000|2023-03-31
+B|2023|Overseas|3989807000|-267344000|2023-03-31
 B|2024|Metal materials|37019965000|461633000|2024-03-31
 B|2024|Heat-treated products|1549968000|151309000|2024-03-31
 B|2024|Press worked products|7289511000|731949000|2024-03-31
-B|2024|Overseas, Reportable segments[member]|4915513000|-382018000|2024-03-31
+B|2024|Overseas|4915513000|-382018000|2024-03-31
 B|2025|Metal materials|36294198000|408241000|2025-03-31
 B|2025|Heat-treated products|1516040000|130284000|2025-03-31
 B|2025|Press worked products|7174085000|644843000|2025-03-31
-B|2025|Overseas, Reportable segments[member]|5514338000|79576000|2025-03-31
+B|2025|Overseas|5514338000|79576000|2025-03-31
 B|2026|Metal materials|33462020000|403937000|2026-03-31
 B|2026|Heat-treated products|1599821000|135403000|2026-03-31
-B|2026|Press worked products, Reportable segments [member]|7360928000|499838000|2026-03-31
+B|2026|Press worked products|7360928000|499838000|2026-03-31
 B|2026|Overseas|5770041000|300235000|2026-03-31

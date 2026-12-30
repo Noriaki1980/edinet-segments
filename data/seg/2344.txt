@@ -1,39 +1,39 @@
-#|2344|平安レイサービス株式会社|Japan GAAP|JPY|updated 2026-12-26 · latest FYE 2025-03-31 · 9 FYs
-B|2017|Marriage, Reportable segments [member]|443535000|61887000|2017-03-31
-B|2017|Funeral, Reportable segments [member]|8740928000|2623461000|2017-03-31
-B|2017|Mutual aid association, Reportable segments [member]|65000|137177000|2017-03-31
-B|2017|Nursing care, Reportable segments [member]|1016801000|20442000|2017-03-31
+#|2344|平安レイサービス株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-03-31 · 9 FYs
+B|2017|Marriage|443535000|61887000|2017-03-31
+B|2017|Funeral|8740928000|2623461000|2017-03-31
+B|2017|Mutual aid association|65000|137177000|2017-03-31
+B|2017|Nursing care|1016801000|20442000|2017-03-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3929000|856000|2017-03-31
-B|2018|Marriage, Reportable segments [member]|456112000|65567000|2018-03-31
-B|2018|Funeral, Reportable segments [member]|8469858000|2454479000|2018-03-31
-B|2018|Mutual aid association, Reportable segments [member]|17000|136666000|2018-03-31
-B|2018|Nursing care, Reportable segments [member]|1087931000|16371000|2018-03-31
+B|2018|Marriage|456112000|65567000|2018-03-31
+B|2018|Funeral|8469858000|2454479000|2018-03-31
+B|2018|Mutual aid association|17000|136666000|2018-03-31
+B|2018|Nursing care|1087931000|16371000|2018-03-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2882000|710000|2018-03-31
-B|2019|Marriage, Reportable segments [member]|419705000|56338000|2019-03-31
-B|2019|Funeral, Reportable segments [member]|8553908000|2597196000|2019-03-31
-B|2019|Mutual aid association, Reportable segments [member]|142000|126635000|2019-03-31
-B|2019|Nursing care, Reportable segments [member]|1090829000|29889000|2019-03-31
+B|2019|Marriage|419705000|56338000|2019-03-31
+B|2019|Funeral|8553908000|2597196000|2019-03-31
+B|2019|Mutual aid association|142000|126635000|2019-03-31
+B|2019|Nursing care|1090829000|29889000|2019-03-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3014000|1150000|2019-03-31
-B|2020|Marriage, Reportable segments [member]|363204000|34999000|2020-03-31
-B|2020|Funeral, Reportable segments [member]|8349513000|2427441000|2020-03-31
-B|2020|Mutual aid association, Reportable segments [member]|37000|113478000|2020-03-31
-B|2020|Nursing care, Reportable segments [member]|1085189000|28024000|2020-03-31
+B|2020|Marriage|363204000|34999000|2020-03-31
+B|2020|Funeral|8349513000|2427441000|2020-03-31
+B|2020|Mutual aid association|37000|113478000|2020-03-31
+B|2020|Nursing care|1085189000|28024000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3958000|1215000|2020-03-31
-B|2021|Marriage, Reportable segments [member]|191837000|-29011000|2021-03-31
-B|2021|Funeral, Reportable segments [member]|7045646000|1686076000|2021-03-31
-B|2021|Nursing care, Reportable segments [member]|1093580000|43108000|2021-03-31
+B|2021|Marriage|191837000|-29011000|2021-03-31
+B|2021|Funeral|7045646000|1686076000|2021-03-31
+B|2021|Nursing care|1093580000|43108000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|13087000|1280000|2021-03-31
-B|2022|Marriage, Reportable segments [member]|256513000|28510000|2022-03-31
+B|2022|Marriage|256513000|28510000|2022-03-31
 B|2022|Funeral|7608650000|1998719000|2022-03-31
 B|2022|Mutual aid association|74000|90137000|2022-03-31
 B|2022|Nursing care|1082506000|28514000|2022-03-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|24574000|2849000|2022-03-31
-B|2023|Marriage, Reportable segments [member]|274388000|35605000|2023-03-31
+B|2023|Marriage|274388000|35605000|2023-03-31
 B|2023|Funeral|8302221000|2232657000|2023-03-31
 B|2023|Mutual aid association|19000|107852000|2023-03-31
-B|2023|Nursing care, Reportable segments [member]|1082231000|35927000|2023-03-31
+B|2023|Nursing care|1082231000|35927000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|10731000|65000|2023-03-31
-B|2024|Marriage, Reportable segments [member]|286396000|43446000|2024-03-31
+B|2024|Marriage|286396000|43446000|2024-03-31
 B|2024|Funeral|8681807000|2476123000|2024-03-31
 B|2024|Mutual aid association|34000|122688000|2024-03-31
 B|2024|Nursing care|1097278000|21473000|2024-03-31

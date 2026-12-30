@@ -1,23 +1,23 @@
-#|7228|株式会社デイトナ|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2025-12-31 · 9 FYs
-B|2017|Wholesale business in Japan, Reportable segments [member]|4166908000|313859000|2017-12-31
-B|2017|Wholesale business in Asia, Reportable segments [member]|478814000|40521000|2017-12-31
-B|2017|Retail business, Reportable segments [member]|1526136000|14520000|2017-12-31
+#|7228|株式会社デイトナ|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2025-12-31 · 9 FYs
+B|2017|Wholesale business in Japan|4166908000|313859000|2017-12-31
+B|2017|Wholesale business in Asia|478814000|40521000|2017-12-31
+B|2017|Retail business|1526136000|14520000|2017-12-31
 B|2017|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|75868000|-6880000|2017-12-31
-B|2018|Wholesale business in Japan, Reportable segments [member]|5788936000|514703000|2018-12-31
-B|2018|Wholesale business in Asia, Reportable segments [member]|224662000|-9500000|2018-12-31
-B|2018|Retail business, Reportable segments [member]|1985907000|114363000|2018-12-31
+B|2018|Wholesale business in Japan|5788936000|514703000|2018-12-31
+B|2018|Wholesale business in Asia|224662000|-9500000|2018-12-31
+B|2018|Retail business|1985907000|114363000|2018-12-31
 B|2018|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|98287000|-5079000|2018-12-31
-B|2019|Wholesale business in Japan, Reportable segments [member]|6359240000|595887000|2019-12-31
-B|2019|Wholesale business in Asia, Reportable segments [member]|85761000|-26496000|2019-12-31
-B|2019|Retail business, Reportable segments [member]|2033032000|84862000|2019-12-31
+B|2019|Wholesale business in Japan|6359240000|595887000|2019-12-31
+B|2019|Wholesale business in Asia|85761000|-26496000|2019-12-31
+B|2019|Retail business|2033032000|84862000|2019-12-31
 B|2019|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|128528000|2732000|2019-12-31
-B|2020|Wholesale business in Japan, Reportable segments [member]|7427803000|1073706000|2020-12-31
-B|2020|Wholesale business in Asia, Reportable segments [member]|68141000|-32899000|2020-12-31
-B|2020|Retail business, Reportable segments [member]|2231837000|130233000|2020-12-31
+B|2020|Wholesale business in Japan|7427803000|1073706000|2020-12-31
+B|2020|Wholesale business in Asia|68141000|-32899000|2020-12-31
+B|2020|Retail business|2231837000|130233000|2020-12-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|182954000|-475000|2020-12-31
-B|2021|Wholesale business in Japan, Reportable segments [member]|9656982000|1606051000|2021-12-31
-B|2021|Wholesale business in Asia, Reportable segments [member]|210691000|5829000|2021-12-31
-B|2021|Retail business, Reportable segments [member]|2396668000|188933000|2021-12-31
+B|2021|Wholesale business in Japan|9656982000|1606051000|2021-12-31
+B|2021|Wholesale business in Asia|210691000|5829000|2021-12-31
+B|2021|Retail business|2396668000|188933000|2021-12-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|272363000|26071000|2021-12-31
 B|2022|Wholesale business in Japan|11031939000|1714063000|2022-12-31
 B|2022|Wholesale business in Asia|552589000|93297000|2022-12-31
@@ -25,7 +25,7 @@ B|2022|Retail business|2652740000|212176000|2022-12-31
 B|2022|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|348884000|34379000|2022-12-31
 B|2023|Wholesale business in Japan|10251271000|1261668000|2023-12-31
 B|2023|Wholesale business in Asia|1014220000|251318000|2023-12-31
-B|2023|Retail business, Reportable segments [member]|2305759000|104575000|2023-12-31
+B|2023|Retail business|2305759000|104575000|2023-12-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|389796000|33310000|2023-12-31
 B|2024|Wholesale business in Japan|10307209000|1081823000|2024-12-31
 B|2024|Wholesale business in Asia|1687601000|414001000|2024-12-31

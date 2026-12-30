@@ -1,4 +1,4 @@
-#|7721|東京計器株式会社|Japan GAAP|JPY|updated 2026-12-27 · latest FYE 2026-03-31 · 9 FYs
+#|7721|東京計器株式会社|Japan GAAP|JPY|updated 2026-12-28 · latest FYE 2026-03-31 · 9 FYs
 B|2018|MARINE SEGMENT|8858000000|161000000|2018-03-31
 B|2018|HYDRAULIC EQUIPMENT SEGMENT|12853000000|235000000|2018-03-31
 B|2018|FLOW METERS SEGMENT|2381000000|118000000|2018-03-31
@@ -17,10 +17,10 @@ B|2020|FLOW METERS SEGMENT|3745000000|545000000|2020-03-31
 B|2020|DEFENSE SYSTEMS AND INFORMATION AND COMMUNICATIONS SEGMENT|19264000000|931000000|2020-03-31
 B|2020|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3283000000|464000000|2020-03-31
 B|2020|Adjustments|3000000|-75000000|2020-03-31
-B|2021|Marine, Reportable segment [member]|8522000000|246000000|2021-03-31
-B|2021|Hydraulic Equipment, Reportable segment [member]|10351000000|-424000000|2021-03-31
-B|2021|Flow Meters, Reportable segment [member]|4003000000|647000000|2021-03-31
-B|2021|Defense Systems And Information And Communications, Reportable segment [member]|16281000000|537000000|2021-03-31
+B|2021|Marine|8522000000|246000000|2021-03-31
+B|2021|Hydraulic Equipment|10351000000|-424000000|2021-03-31
+B|2021|Flow Meters|4003000000|647000000|2021-03-31
+B|2021|Defense Systems And Information And Communications|16281000000|537000000|2021-03-31
 B|2021|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|2924000000|330000000|2021-03-31
 B|2021|Adjustments|1000000|-87000000|2021-03-31
 B|2022|Marine|8700000000|388000000|2022-03-31
@@ -35,7 +35,7 @@ B|2023|Flow Meters|4452000000|527000000|2023-03-31
 B|2023|Defense Systems And Information And Communications|14765000000|-94000000|2023-03-31
 B|2023|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|3718000000|675000000|2023-03-31
 B|2023|Adjustments|3000000|-92000000|2023-03-31
-B|2024|Marine, Reportable segment [member]|11016000000|1006000000|2024-03-31
+B|2024|Marine|11016000000|1006000000|2024-03-31
 B|2024|Hydraulic Equipment|11675000000|273000000|2024-03-31
 B|2024|Flow Meters|4772000000|733000000|2024-03-31
 B|2024|Defense Systems And Information And Communications|16185000000|362000000|2024-03-31
@@ -48,7 +48,7 @@ B|2025|Defense Systems And Information And Communications|24394000000|1635000000
 B|2025|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4247000000|756000000|2025-03-31
 B|2025|Adjustments|1000000|-73000000|2025-03-31
 B|2026|Marine|13675000000|1317000000|2026-03-31
-B|2026|Hydraulic Equipment, Reportable segment [member]|11836000000|222000000|2026-03-31
+B|2026|Hydraulic Equipment|11836000000|222000000|2026-03-31
 B|2026|Flow Meters|5410000000|873000000|2026-03-31
 B|2026|Defense Systems And Information And Communications|26015000000|2344000000|2026-03-31
 B|2026|Operating Segments Not Included In Reportable Segments & Other Revenue Generating Business Activities|4249000000|684000000|2026-03-31
