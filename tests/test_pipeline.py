@@ -55,6 +55,12 @@ def instance(fye: str, prior: str, seg: dict, geo: dict, rev_el="RevenuesFromExt
                     parts.append(ctx(cid2, y0(end), end, axis, q, "jpcrp_cor:NonConsolidatedMember"))
                     facts.append(f'<jpcrp_cor:RevenuesFromExternalCustomers contextRef="{cid2}" unitRef="JPY" decimals="-6">1</jpcrp_cor:RevenuesFromExternalCustomers>')
     facts.append(f'<jpigp_cor:RevenueIFRS contextRef="CurrentYearDuration" unitRef="JPY" decimals="-6">12957100000000</jpigp_cor:RevenueIFRS>')
+    # company-wide totals (no segment axis) — used for single-segment companies
+    facts.append(f'<jpigp_cor:RevenueIFRS contextRef="Prior1YearDuration" unitRef="JPY" decimals="-6">12000000000000</jpigp_cor:RevenueIFRS>')
+    facts.append(f'<jpigp_cor:OperatingProfitLossIFRS contextRef="CurrentYearDuration" unitRef="JPY" decimals="-6">1400000000000</jpigp_cor:OperatingProfitLossIFRS>')
+    facts.append(f'<jpigp_cor:OperatingProfitLossIFRS contextRef="Prior1YearDuration" unitRef="JPY" decimals="-6">1200000000000</jpigp_cor:OperatingProfitLossIFRS>')
+    facts.append(f'<jpcrp_cor:NetSalesSummaryOfBusinessResults contextRef="CurrentYearDuration" unitRef="JPY" decimals="-6">1</jpcrp_cor:NetSalesSummaryOfBusinessResults>')
+    facts.append(f'<jpcrp_cor:OrdinaryIncome contextRef="CurrentYearDuration" unitRef="JPY" decimals="-6">2</jpcrp_cor:OrdinaryIncome>')
     dei = (f'<jpdei_cor:CurrentFiscalYearEndDateDEI contextRef="FilingDateInstant">{fye}</jpdei_cor:CurrentFiscalYearEndDateDEI>'
            '<jpdei_cor:AccountingStandardsDEI contextRef="FilingDateInstant">IFRS</jpdei_cor:AccountingStandardsDEI>'
            '<jpdei_cor:FilerNameInJapaneseDEI contextRef="FilingDateInstant">ソニーグループ株式会社</jpdei_cor:FilerNameInJapaneseDEI>')
@@ -195,9 +201,21 @@ def main():
         # --- --all: every listed company in the index; single-segment → header-only feed; 2nd run downloads nothing
         es.main(["--all", "--years", "2", "--skip-index"])
         one = (tmp / "data/seg/1814.txt").read_text(encoding="utf-8")
-        assert one.startswith("#|1814|大末建設株式会社||JPY|no segment breakdown") and one.count("\n") == 1, one
+        assert one.startswith("#|1814|ソニーグループ株式会社|IFRS|JPY|single segment — consolidated totals"), one
+        rows1 = [l.split("|") for l in one.splitlines()[1:]]
+        assert rows1 == [["B", "2025", "Total (single segment)", "12000000000000", "1200000000000", "2025-03-31"],
+                         ["B", "2026", "Total (single segment)", "12957100000000", "1400000000000", "2026-03-31"]], rows1
         st = es.load_state()
-        assert st["1814"]["status"] == "none" and st["6758"]["status"] == "ok", st
+        assert st["1814"]["status"] == "single" and st["6758"]["status"] == "ok", st
+        # totals picker unit check: plain context only, summary / ordinary-income elements ignored
+        t = es.consolidated_totals([("NetSales", "CurrentYearDuration", 5.0, "JPY"), ("NetSalesSummaryOfBusinessResults", "CurrentYearDuration", 9.0, "JPY"),
+                                    ("OrdinaryIncome", "CurrentYearDuration", 3.0, "JPY"), ("OperatingIncome", "CurrentYearDuration", 2.0, "JPY"),
+                                    ("NetSales", "CurrentYearDuration_NonConsolidatedMember", 4.0, "JPY")],
+                                   {"CurrentYearDuration": [], "CurrentYearDuration_NonConsolidatedMember": [("ConsolidatedOrNonConsolidatedAxis", "NonConsolidatedMember")]})
+        assert t["CurrentYearDuration"] == {"revenue": 5.0, "profit": 2.0, "basis": "consolidated", "rev_el": "NetSales", "profit_el": "OperatingIncome"}, t
+        t = es.consolidated_totals([("NetSales", "CurrentYearDuration_NonConsolidatedMember", 4.0, "JPY")],
+                                   {"CurrentYearDuration_NonConsolidatedMember": [("ConsolidatedOrNonConsolidatedAxis", "NonConsolidatedMember")]})
+        assert t["CurrentYearDuration"]["basis"] == "non-consolidated" and t["CurrentYearDuration"]["profit"] is None, t
         n = api.downloads
         es.main(["--all", "--years", "2", "--skip-index"])
         assert api.downloads == n, "up-to-date companies must not be downloaded again"

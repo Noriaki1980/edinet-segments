@@ -208,7 +208,7 @@ STD_MEMBER_NAMES = {
 }
 
 
-FEED_FMT = 2   # bump to rebuild every feed from the cache (no download) when the output format changes
+FEED_FMT = 3   # bump to rebuild every feed from the cache (no download) when the output format changes
 
 
 def clean_name(name: str) -> str:
@@ -389,6 +389,31 @@ def parse_xbrl(zbytes: bytes, lang: str = "en") -> dict:
     diag.append("AXES: " + " | ".join(f"{a}: {', '.join(ms[:8])}" for a, ms in axes_members.items()
                                       if a not in ("ConsolidatedOrNonConsolidatedAxis",))[:6000])
     out["diag"] = diag
+    out["totals"] = consolidated_totals(facts, ctx)
+    return out
+
+
+def consolidated_totals(facts, ctx) -> dict:
+    """company-wide revenue / operating profit (no segment axis) — used when the report has no segment breakdown.
+    Consolidated figures first (plain CurrentYearDuration context), non-consolidated only for companies without subsidiaries."""
+    out = {}
+    for period in ("CurrentYearDuration", "Prior1YearDuration"):
+        cons, ncons = {}, {}
+        for local, cref, v, unit in facts:
+            if cref == period and not ctx.get(cref):
+                cons.setdefault(local, v)
+            elif cref == period + "_NonConsolidatedMember":
+                ncons.setdefault(local, v)
+        for basis, src in (("consolidated", cons), ("non-consolidated", ncons)):
+            revs = sorted((sc, len(l), l) for l in src if (sc := _score(l, "rev")) is not None)
+            if not revs:
+                continue
+            rev = revs[0][2]
+            profs = sorted((sc, len(l), l) for l in src if (sc := _score(l, "profit")) is not None and sc <= 1
+                           and "segment" not in l.lower() and "ordinary" not in l.lower())
+            out[period] = {"revenue": src[rev], "profit": src[profs[0][2]] if profs else None,
+                           "basis": basis, "rev_el": rev, "profit_el": profs[0][2] if profs else None}
+            break
     return out
 
 
@@ -421,19 +446,19 @@ def reports_for(code: str, idx: dict[str, dict]) -> list[dict]:
     return group_reports(idx).get(code, [])
 
 
-def parsed(api, doc_id: str, lang: str) -> dict:
+def parsed(api, doc_id: str, lang: str, need_totals: bool = False) -> dict:
     """XBRL → segment rows. Cached compactly (gzip, no diagnostics) in data/cache/parsed/<docID>.json.gz."""
     pz, pj = PARSED_DIR / f"{doc_id}.json.gz", PARSED_DIR / f"{doc_id}.json"
     for path, opener in ((pz, gzip.open), (pj, open)):
         if path.exists():
             with opener(path, "rt", encoding="utf-8") as f:
                 j = json.load(f)
-            if j.get("lang") == lang and j.get("v", 0) >= 4:
+            if j.get("lang") == lang and j.get("v", 0) >= 4 and (not need_totals or "totals" in j):
                 if path == pj:                      # migrate the old uncompressed cache
                     _save_cache(pz, j); pj.unlink()
                 return j
     j = parse_xbrl(api.xbrl_zip(doc_id), lang)
-    j.update(docID=doc_id, lang=lang, v=5)
+    j.update(docID=doc_id, lang=lang, v=6)
     _save_cache(pz, j)
     return j
 
@@ -504,6 +529,41 @@ def build_feed(code: str, reps: list[dict], api, lang: str, max_years: int, toda
                 if row.get("revenue") is None:
                     continue
                 lines.append("|".join([kind, fy, clean_name(row["name"]), fmt(row["revenue"]), fmt(row.get("profit")), end]))
+    return "\n".join(lines) + "\n"
+
+
+def build_total_feed(code: str, reps: list[dict], api, lang: str, max_years: int, today: dt.date) -> str | None:
+    """single-segment company: one row per year with company-wide revenue / operating profit, so Excel still shows the totals"""
+    years, meta = {}, {"filer": "", "standard": "", "currency": "JPY"}
+    for order, r in enumerate(reps[:max_years + 1]):
+        try:
+            j = parsed(api, r["docID"], lang, need_totals=True)
+        except Exception as e:   # noqa: BLE001
+            log(f"  {code}: {r['docID']} ({r['periodEnd']}) skipped — {e}")
+            continue
+        fye = j.get("fyEnd") or r["periodEnd"]
+        if not meta["filer"]:
+            meta.update(filer=j.get("filer") or r["filerName"], standard=j.get("standard", ""), currency=j.get("currency", "JPY"))
+        for period, k in (("CurrentYearDuration", 0), ("Prior1YearDuration", 1)):
+            t = (j.get("totals") or {}).get(period)
+            if not t or t.get("revenue") is None:
+                continue
+            end = fye if k == 0 else prior_end(fye)
+            rank = (k, order)                       # the year's own filing first, then newer filings' prior-year column
+            if end not in years or rank < years[end][0]:
+                years[end] = (rank, t)
+    if not years:
+        return None
+    ends = sorted(years, reverse=True)[:max_years]
+    basis = years[ends[0]][1]["basis"]
+    name = {("en", "consolidated"): "Total (single segment)", ("en", "non-consolidated"): "Total, non-consolidated (single segment)",
+            ("ja", "consolidated"): "連結合計（単一セグメント）", ("ja", "non-consolidated"): "単体合計（単一セグメント）"}[(lang, basis)]
+    fmt = lambda v: "" if v is None else str(int(round(v)))
+    lines = [f"#|{code}|{meta['filer']}|{meta['standard']}|{meta['currency']}|single segment — {basis} totals · updated {today.isoformat()} · latest FYE {ends[0]} · {len(ends)} FYs"]
+    for end in sorted(ends):
+        t = years[end][1]
+        lines.append("|".join(["B", end[:4], name, fmt(t["revenue"]), fmt(t.get("profit")), end]))
+    log(f"  {code}: single segment → {basis} totals for {len(ends)} FYs ({years[ends[0]][1].get('rev_el')} / {years[ends[0]][1].get('profit_el')})")
     return "\n".join(lines) + "\n"
 
 
@@ -598,12 +658,18 @@ def main(argv=None):
         except Exception as e:  # noqa: BLE001 — never let one company stop the run
             log(f"{code}: failed — {e}")
             continue
-        if feed is None:      # single-segment companies: header only, so Excel can say so
+        status = "ok"
+        if feed is None:      # single-segment company: company-wide totals as one row per year
+            try:
+                feed = build_total_feed(code, reps, api, a.lang, a.years, today)
+            except Exception as e:  # noqa: BLE001
+                log(f"{code}: totals failed — {e}")
+                feed = None
+            status = "single"
+        if feed is None:      # nothing usable at all: header only, so Excel can say so
             name = reps[0].get("filerName", "")
             feed = f"#|{code}|{name}||JPY|no segment breakdown in the annual report (single segment) · checked {today.isoformat()}\n"
             status = "none"
-        else:
-            status = "ok"
         (SEG_DIR / f"{code}.txt").write_text(feed, encoding="utf-8", newline="\n")
         state[code] = {"docs": docs, "status": status, "rows": feed.count("\n") - 1, "updated": today.isoformat(), "fmt": FEED_FMT}
         built += 1
@@ -618,10 +684,11 @@ def main(argv=None):
     universe = len(groups) if a.all else len(watch)
     done = sum(1 for c in (groups if a.all else watch) if c in state)
     ok = sum(1 for v in state.values() if v.get("status") == "ok")
+    single = sum(1 for v in state.values() if v.get("status") == "single")
     none = sum(1 for v in state.values() if v.get("status") == "none")
     n_active = sum(1 for c in groups if active(c)) if a.all else universe
     done_active = sum(1 for c in groups if active(c) and c in state) if a.all else done
-    summary = (f"updated {today.isoformat()}\ncompanies built: {done}/{universe} (ok {ok}, single segment {none}); "
+    summary = (f"updated {today.isoformat()}\ncompanies built: {done}/{universe} (ok {ok}, single segment {single}, no data {none}); "
                f"currently listed: {done_active}/{n_active}; "
                f"this run: {built} built, {skipped} up to date, {deferred} deferred to the next run\n")
     lines = [f"{c}|{state.get(c, {}).get('status', 'pending')}|{state.get(c, {}).get('rows', 0)} rows" for c in watch]
